@@ -48,7 +48,7 @@ origin to that tag on every page that uses it.
   Event images live in `images/events/` as WebP under 200 KB, with sources
   and licences recorded in `images/events/CREDITS.md`; CC BY / CC BY-SA
   images must also keep their visible credit line in the Events section.
-- **Enrolment form** — the 2026 form is a Google Form, opened in a new tab
+- **Enrolment form** — the form is a Google Form, opened in a new tab
   from the "Open the enrolment form" button in the `#enrolment` section of
   `index.html` (deliberately **not** an iframe: it has five pages and collects
   sensitive data, and an embedded scroll area is poor on mobile and for
@@ -61,8 +61,11 @@ origin to that tag on every page that uses it.
   *Allow response editing* settings, and "no Google account needed" requires
   file-upload questions and "Limit to 1 response" to stay off. Keep the
   response spreadsheet in a school-owned account, shared with at least two
-  people. `enrolment-form-2026.pdf` stays as the printable fallback — replace
-  it and its link text for a new year.
+  people. `enrolment-form.pdf` stays as the printable fallback — it is
+  deliberately year-neutral (the form itself carries no year, and the
+  `#enrolment` section text avoids one too), so the section stays the same
+  across years. Replace the file and update the link in `index.html` only if
+  the form itself changes.
 - **Characters** — don't edit `learn/char-data.js` by hand. Add or change an
   entry in the curated table at the top of `scripts/build-char-data.py`
   (character, pinyin, gloss, theme group, example word) and run
