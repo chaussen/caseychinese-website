@@ -158,6 +158,8 @@ a{color:inherit;}
 border-bottom:1px solid var(--line);}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px;}
 .nav a{text-decoration:none;font-size:13.5px;font-weight:600;white-space:nowrap;}
+.nav .brand{display:block;flex-shrink:0;line-height:0;}
+.nav .brand-logo{height:36px;width:auto;display:block;}
 .nav .links{display:flex;gap:18px;}
 .nav .links a:hover{color:var(--red-deep);}
 .crumbs{font-size:12.5px;color:var(--ink-mute);margin:22px 0 0;}
@@ -253,7 +255,7 @@ def head(title, desc, canonical_path, og_title=None, extra=""):
 def nav_html():
     return """<nav class="nav" aria-label="Site">
   <div class="wrap nav-inner">
-    <a href="../../index.html">Casey Foundation Chinese School · <span lang="zh-Hans">Casey 中文学校</span></a>
+    <a href="../../index.html" class="brand"><img src="../../images/logo.png" alt="Casey Foundation Chinese School · Casey 中文学校" class="brand-logo" width="1212" height="208" /></a>
     <div class="links">
       <a href="index.html">All 300 characters</a>
       <a href="../../characters.html">Interactive explorer</a>
