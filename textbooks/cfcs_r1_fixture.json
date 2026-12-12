@@ -1,0 +1,253 @@
+{
+ "_about": "Round 1 calibration fixture. Every line John's verdict rejected, paired with the line that replaced it. This is the eval any idiomaticity gate is scored on: it must flag `bad` and stay quiet on `good`. Adjudicated by John Wang, 12 September 2026. V19 added 13 Sep 2026: a compound case where the corpus is silent and only Layer C can adjudicate.",
+ "collocation": [
+  {
+   "id": "V1",
+   "bad": "我会说屈原的事。",
+   "good": "我会讲屈原的故事。",
+   "pair": [
+    "说",
+    "事"
+   ],
+   "band": 2,
+   "why": "tell the story of X · 说……的事 is not the Chinese collocation"
+  },
+  {
+   "id": "V2",
+   "bad": "你们队最有力。",
+   "good": "你们队最有精神。",
+   "pair": [
+    "队",
+    "有力"
+   ],
+   "band": 2,
+   "why": "your team is the strongest · 有力 does not describe a team"
+  },
+  {
+   "id": "V3",
+   "bad": "早上的公园里有很多人在动。",
+   "good": "早上的公园里有很多人在活动。",
+   "pair": [
+    "人",
+    "动"
+   ],
+   "band": 2,
+   "why": "many people are moving · 在动 is too general"
+  },
+  {
+   "id": "V4",
+   "bad": "大海这几天生病了，头很热，不想吃饭。",
+   "good": "我这几天生病了，发烧，没胃口。",
+   "pair": [
+    "头",
+    "热"
+   ],
+   "band": 3,
+   "why": "his head is hot · Chinese says 发烧"
+  },
+  {
+   "id": "V5",
+   "bad": "织女在天上织云，织得最好。",
+   "good": "织女在天上织云彩，织得最巧。",
+   "pair": [
+    "织",
+    "云"
+   ],
+   "band": 3,
+   "why": "weaves clouds · 织云 is not a collocation; 织得最好 should be 织得最巧"
+  },
+  {
+   "id": "V6",
+   "bad": "一个四个字的成语，后面常常有一个很老很老的故事。",
+   "good": "很多四字成语的背后都有一个古老的故事。",
+   "pair": [
+    "老",
+    "故事"
+   ],
+   "band": 3,
+   "why": "four-character idiom · fixed term is 四字成语; 很老的故事 should be 古老的故事"
+  },
+  {
+   "id": "V7",
+   "bad": "一个放纸和塑料，一个放玻璃，一个放草和吃的。",
+   "good": "一个装可以回收的纸、塑料和玻璃，一个装花园里的草和树枝。",
+   "pair": [
+    "放",
+    "吃的"
+   ],
+   "band": 3,
+   "why": "for grass and food · 吃的 as a noun is not textbook-standard"
+  },
+  {
+   "id": "V8",
+   "bad": "火里的东西一下一下地响。",
+   "good": "火里的竹子烧得一声一声地响。",
+   "pair": [
+    "东西",
+    "响"
+   ],
+   "band": 3,
+   "why": "making sounds one after another"
+  },
+  {
+   "id": "V9",
+   "bad": "外面画的是很多人在一个地方。",
+   "good": "外面画着很多人在一个地方。",
+   "pair": [
+    "画",
+    "是"
+   ],
+   "band": 2,
+   "why": "The drawing outside is many people · 画的是 should be 画着"
+  },
+  {
+   "id": "V10",
+   "bad": "你在几班？",
+   "good": "你在哪个班？",
+   "pair": [
+    "在",
+    "几班"
+   ],
+   "band": 2,
+   "why": "Which class are you in?"
+  },
+  {
+   "id": "V11",
+   "bad": "城里有电车，一张卡就可以坐。",
+   "good": "城里有电车，有票就能坐。",
+   "pair": [
+    "卡",
+    "坐"
+   ],
+   "band": 3,
+   "why": "one card is enough to ride"
+  },
+  {
+   "id": "V12",
+   "bad": "上海一个城市的人，就跟整个澳洲差不多。",
+   "good": "上海一个城市的人口，就跟整个澳洲差不多。",
+   "pair": [
+    "城市",
+    "人"
+   ],
+   "band": 3,
+   "why": "population · 人 should be 人口"
+  },
+  {
+   "id": "V13",
+   "bad": "四句读完，你会听出每一句最后的字都差不多。",
+   "good": "读完四句，你就能听出第一、二、四句最后一个字的读音很像。",
+   "pair": [
+    "读完",
+    "听出"
+   ],
+   "band": 3,
+   "why": "After reading four lines, you will hear"
+  },
+  {
+   "id": "V14",
+   "bad": "用得久了要走开。",
+   "good": "用久了要站起来。",
+   "pair": [
+    "久",
+    "走开"
+   ],
+   "band": 3,
+   "why": "If you use it for a long time you need to walk away"
+  },
+  {
+   "id": "V15",
+   "bad": "天上没有从前那么黑。",
+   "good": "夜里的天空太亮，星星就看不到那么多了。",
+   "pair": [
+    "天上",
+    "黑"
+   ],
+   "band": 3,
+   "why": "The sky is not as dark as before"
+  },
+  {
+   "id": "V16",
+   "bad": "庙会上有香，有吃的，有玩的。",
+   "good": "一条街上有小吃，有玩的，也有人进庙里烧香。",
+   "pair": [
+    "有",
+    "香"
+   ],
+   "band": 3,
+   "why": "There is incense, food and things to play with"
+  },
+  {
+   "id": "V17",
+   "bad": "画你的教室。",
+   "good": "把你的教室画出来。",
+   "pair": [
+    "画",
+    "教室"
+   ],
+   "band": 1,
+   "why": "Draw your classroom · Chinese textbook imperative is 画一画 / 把…画出来"
+  },
+  {
+   "id": "V18",
+   "bad": "够好的回答：说出一个地方，加一句为什么。",
+   "good": "说出一个地方，再说一句为什么。",
+   "pair": [
+    "加",
+    "一句"
+   ],
+   "band": 3,
+   "why": "a good enough answer / add a why"
+  },
+  {
+   "id": "V19",
+   "band": 4,
+   "bad": "他说了三分钟，声音始终没有大起来。",
+   "good": "他说了三分钟，声音一直没有变大。",
+   "pair": [
+    "声音",
+    "大起来"
+   ],
+   "also_rejected": "他说了三分钟，声音始终没有提高。",
+   "why": "Three faults compounding, which is the point of this entry. (a) COLLOCATION: 声音+大起来 is unattested; 提高 does not take 声音 either — the collocation is 提高音量. (b) ASPECT FRAME: 始终 modifies a persisting state, 起来 marks the onset of a change; they fight. (c) REGISTER: 大起来 is colloquial, 始终没有 is written — the line mixes 语体. A gate that checks only (a) passes the repair 声音始终没有提高, which John also rejects.",
+   "adjudicator_note": "John Wang, native speaker, 13 Sep 2026. Corpus could not settle this: 音量 occurs 4.4/M and 提高+音量 is unattested in a 60M-character corpus. Native judgement beat the corpus here."
+  }
+ ],
+ "structure": [
+  {
+   "id": "S1",
+   "band": 4,
+   "bad": "它不问你家里有没有钱：一个在地里做工的人家，儿子只要书读得好，也可以去考。可是它问男女——一千多年里，女子不能去考。",
+   "good": "不管你家里有没有钱都可以应考：在田里干活的人家，儿子只要书读得好，也能去考；考中了，就能做官。但是不允许女性应考——整整一千多年里，没有一个女性参加过科举。",
+   "why": "unanchored 它 as subject twice; 问 used of an institution; English conditional skeleton"
+  },
+  {
+   "id": "S2",
+   "band": 4,
+   "bad": "你们家里来的那一个人，有的是祖父母，有的是父母，有的就是你自己。",
+   "good": "你们家里第一个来到这里的人，有的是祖父母，有的是父母，也有的就是你自己。",
+   "why": "the person who came from your family; singular/plural clash"
+  },
+  {
+   "id": "S3",
+   "band": 4,
+   "bad": "那一年，这里定了一条法：中国人上岸要先给一大笔钱。船就把他们放在很远的海边，他们一路走过来，走了好几个星期。",
+   "good": "一八五五年，维多利亚立法向上岸的中国人征收一笔很高的人头税。船主为了避开这笔钱，就把人送到南澳的罗布上岸；从罗布到金矿要走四百多公里，他们走了好几个星期才到。",
+   "why": "unanchored 这里; 给 for 交; dropped-them-off calque; 一路走过来 duplicates 走了好几个星期"
+  },
+  {
+   "id": "S4",
+   "band": 4,
+   "bad": "每个人在小纸上写三样：自己出生的地方、父母出生的地方、祖父母出生的地方。",
+   "good": "每人拿一张小纸，写下三个地方：自己出生的地方、父母出生的地方、祖父母出生的地方。",
+   "why": "write three things on a small piece of paper"
+  },
+  {
+   "id": "S5",
+   "band": 4,
+   "bad": "三样里，写你知道的就行；",
+   "good": "知道的就写，不知道的可以写“我要回去问”。",
+   "why": "Of the three, just write what you know; semicolon misuse; no route for not knowing"
+  }
+ ]
+}
