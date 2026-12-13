@@ -9,6 +9,8 @@
   "bands": [ …4 band objects… ] }
 ```
 
+**Series length (ruled R5, 14 Dec 2026).** The series is **three textbooks**: Foundation, Elementary and Intermediate. The fourth band (Senior/高级, Book 4) is a retained draft, not part of the shipped series: it is validated and rendered like the others so that it can be reopened later, but no wording in the shipped books may promise it ("four books" is out of date — see `CFCS_R5_DECISIONS_OPEN.md`). Nothing in the book content needs to change for this; the number of books is a property of the series, not of a unit.
+
 ## `band`
 | Field | Type | Notes |
 |---|---|---|

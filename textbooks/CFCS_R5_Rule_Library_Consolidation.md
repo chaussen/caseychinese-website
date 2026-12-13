@@ -153,3 +153,33 @@ As fixes land, the count goes down and the check goes green.
 | `render_r5.py` | all four books and the index regenerate |
 
 The governance validator's error count is unchanged by the progression swap, which is the expected result: it reads `band`, `unit`, `tier` and `pinyin`, all of which are identical in both copies.
+
+---
+
+## 11. Series length, and the loose ends before this commit
+
+### 11.1 Three textbooks
+
+Recorded as **LEDGER-0320** and in the schema's top-level section: Foundation, Elementary and Intermediate ship; Book 4 (Senior) is a retained draft — validated and rendered like the others so it can be reopened, but not part of the series.
+
+This needs no content edit, which is the useful part. I checked every front-matter string in all four books for a promise of a fourth: **there is none.** B3's letter to the student says "这是你的第三本中文书" / "This is your third Chinese book"; B4's says you have three books behind you and that this one is different. The only places still describing the series as four are the governing documents and review artefacts — the Oracle's header ("four-band"), `D10_README.md` ("Bands 1–4"), and the R3/R5 questionnaires and findings. Those are historical records; I left the archive as written rather than rewriting it, and the schema now carries the current rule.
+
+### 11.2 D3 closed
+
+LEDGER-0266 `superseded` → LEDGER-0319 `fixed` with the three applied edits, and LEDGER-0320 records your sign-off. Content: B1U7 speaking model and extension reading both say 三本中文书 now, in Chinese and pinyin (and the English gloss). Verified: no 两本 left in B1U7, and no other unit in any book states the number.
+
+### 11.3 Loose ends found, and what happened to each
+
+| Loose end | State |
+|---|---|
+| Repo `validate.py` (reduced) next to `validate_governance.py` (governance) | Both kept; the reduced one for continuity only. `AGENTS.md` names the governance one as the check to run. |
+| `library-rules/` unreviewed copies | Tracked as provenance, named read-only; no tool reads them. |
+| Ledger entries that quote text still present | Three: LEDGER-0259, 0277, 0290. All benign — the quote is the question or the stem, and the fixed answer or value is present. |
+| Ledger `fix-pending` | One: LEDGER-0317 (回乡偶书), which is on the fix-pass list. |
+| Ledger entry shapes | Not uniform: `applied`, `john_answer`, `part`, `decided_by`, `note` are optional, and LEDGER-0001–0003 have no `round`. Left alone deliberately — rewriting history for uniformity is a worse risk than the inconsistency. |
+| Front-matter numbers | B2's "128 认一认 by the end of Book 2" is 8 a unit × 16 units, true; B3 88 core and B4 104 core match the files. No stale claim found. |
+| Untracked files in the repo root | `.review/`, `audio-fix/`, the 校园阳光 mp3 series belong to other work and are not committed. |
+
+### 11.4 Still clearly open
+
+**P3** (B4 length), **P4** (culture floor tiering), **P2** (which field carries `review_rows`), **P10** (the five radical replacements) and **P11/P14** (one series instruction lexicon) now have written defaults in `CFCS_R5_DECISIONS_OPEN.md`. With no answer, the fix pass uses the default and marks the change provisional. The six F1 blockers are still in the books — the only user-facing errors left — and they are the first thing the fix pass touches.

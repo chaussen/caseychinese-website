@@ -1,0 +1,46 @@
+# AGENTS.md — working in this repository
+
+Whoever you are — a chat session, Claude Code, a design agent, a person — this repository is the only source of truth for the CFCS textbook series. If a rule, a ledger, a schema or a progression table reaches you as an upload or from another folder, it is a **proposal**, not an authority. It becomes authority only by landing here and being signed.
+
+## Where things live
+
+| What | Where |
+|---|---|
+| The four books | `textbooks/content_b1.json` … `content_b4.json` — the only authority for what is printed |
+| Which character is taught where | `textbooks/character_progression_v2.json` — byte-exact master, do not hand-edit |
+| Block payloads and fields | `textbooks/Content_Schema_v2_1.md` |
+| S tiers, strict contexts, density | `textbooks/S_Tier_Policy.md` |
+| Review procedure and severity | `textbooks/CFCS_QA_Oracle_v1_3.md` |
+| Authoring loop and budgets | `textbooks/Rebuild_Workflow_v4.md` |
+| Settled rulings | `textbooks/CFCS_QA_Decisions_Ledger.json` — **only John (or someone he delegates to in writing) writes entries** |
+| What is decided but not yet applied | `textbooks/CFCS_R5_DECISIONS_OPEN.md` — read this before starting work |
+| How the rules were reconciled | `textbooks/CFCS_R5_Rule_Library_Consolidation.md` |
+| Reader edition | `textbooks/_r5_reader/` — generated, never edited by hand |
+| Provenance of the externally packaged rules | `textbooks/library-rules/` — read-only; no tool reads it |
+
+## The rules that stop sessions drifting
+
+1. **One source per fact.** A number lives in one file. Budgets live in `Rebuild_Workflow_v4.md` and in each content file's measured figures; do not copy them into scripts that can drift.
+2. **Validate before delivering.** Run `python3 textbooks/validate_governance.py content_bN.json` (structure, palette, culture gloss, recycling, density, back-matter currency) and `python3 textbooks/r5_check.py` (the Round 5 decisions). Both must be at zero for the thing you touched before you call it done.
+3. **Fix requests are field patches.** Quote unit, block, current text, wanted text. No global find-and-replace. Everything a fix touches is provisional until John signs it.
+4. **Generated blocks are generated.** `front_matter.contents`, `back_matter.appendix`, `back_matter.review` and `unit.s_support` come from `build_backmatter.py`; run it, never patch them by hand. It is idempotent — run twice and diff.
+5. **Never edit the ledger to match the content.** The ledger records what was decided; the content records what is printed. A disagreement between them is a finding to report, not a patch to apply.
+6. **The reader is output.** `render_r5.py` rebuilds `_r5_reader/`; PDFs are ignored build artifacts.
+7. **Proposals, not overrides.** A new or different version of any rule file (validator, schema, progression) must be brought here as a diff against the current file, listed in `CFCS_R5_DECISIONS_OPEN.md`, and signed. Never overwrite a governing file silently, and never let a chat memory outrank a file.
+8. **Read the ledger first.** `CFCS_QA_Decisions_Ledger.json` `_about.how_a_reviewer_uses_it` governs what may be reopened: a ruled locator comes back only as an observation with new evidence.
+
+## Checks in one line
+
+```
+cd textbooks
+python3 validate_governance.py content_b1.json   # governance engine
+python3 r5_check.py                             # Round 5 decisions, all books
+python3 build_backmatter.py content_b1.json     # regenerate, then re-run both
+python3 render_r5.py                            # reader HTML
+```
+
+## History
+
+- Round 1–3: build, audit, fix. Rulings in the ledger.
+- Round 4: harness plan only, no review.
+- Round 5: structure audit (22 findings), content review (94 findings), questionnaire, reader, answers, rule-library consolidation. Open items in `CFCS_R5_DECISIONS_OPEN.md`.
