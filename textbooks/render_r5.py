@@ -5,6 +5,23 @@ import json, os, html, re
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, '_r5_reader')
 os.makedirs(OUT, exist_ok=True)
+# LEDGER-0318: from Band 3 the 课文 is read from characters whatever its form.
+# line_pinyin stays in the content as authored data but is not rendered there.
+# BAND / RENDER_TEXT_PINYIN (optional env overrides) let the design agent change
+# its own renderer without depending on this one.
+BANDS = [int(x) for x in os.environ.get('R5_BANDS', '1 2 3 4').split()]
+MIN_RENDER_BAND = int(os.environ.get('R5_MIN_TEXT_PINYIN_BAND', '3'))
+
+
+def render_text_pinyin(band, text_block):
+    """True when the 课文 pinyin is printed for this band and text form."""
+    if band >= MIN_RENDER_BAND:
+        return False
+    if text_block.get('form') == 'prose':
+        return bool(text_block.get('paragraphs_pinyin'))
+    return any(t.get('line_pinyin') for t in text_block.get('turns') or [])
+
+CURRENT_BAND = [1]
 
 def esc(s):
     return html.escape(str(s if s is not None else ''))
@@ -155,13 +172,14 @@ def render_text(b):
     st = b.get('setting')
     if st:
         out.append(zh_block(st.get('zh',''), None) + p(st.get('en',''), 'en'))
+    show_py = render_text_pinyin(CURRENT_BAND[0], b)
     if b.get('paragraphs_zh'):
         pys = b.get('paragraphs_pinyin') or []
         for i, z in enumerate(b['paragraphs_zh']):
-            out.append(zh_block(z, pys[i] if i < len(pys) else None))
+            out.append(zh_block(z, pys[i] if i < len(pys) and show_py else None))
     for t in b.get('turns', []) or []:
         out.append(f'<p class="turn"><span class="speaker">{esc(t.get("speaker_zh",""))}</span>：{esc(t.get("line_zh",""))}</p>')
-        if t.get('line_pinyin'):
+        if t.get('line_pinyin') and show_py:
             out.append(pyline(t['line_pinyin']))
     for i, q in enumerate(b.get('after_tasks', []), 1):
         out.append(zh_block(f'{i}. {q.get("zh","")}', None) + p(q.get('en',''), 'en'))
@@ -419,7 +437,8 @@ def page(title, body):
 
 def main():
     books = []
-    for b in (1, 2, 3, 4):
+    for b in BANDS:
+        CURRENT_BAND[0] = b
         d = json.load(open(os.path.join(BASE, f'content_b{b}.json')))
         bd = d['bands'][0]
         body = [f'<div class="front"><div class="unitno">CFCS Chinese · Book {b}</div>',
@@ -442,6 +461,9 @@ def main():
     idx = ['<div class="front"><div class="unitno">CFCS Chinese</div><h1>读本 / Reader</h1>',
            p('A minimal reading edition generated from content_b1..b4.json. Four books, 32 units, 384 blocks.', 'en'),
            '<ul class="toc">']
+    if len(BANDS) < 4:
+        print('partial render: regenerated book(s)', BANDS, '- index.html left untouched')
+        return
     for b, fn, nu, nb in books:
         idx.append(f'<li><a href="{fn}">Book {b}</a> — {nu} units, {nb} blocks · <a href="book{b}.pdf">PDF</a></li>')
     idx.append('</ul></div>')
