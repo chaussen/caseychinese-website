@@ -1,0 +1,452 @@
+#!/usr/bin/env python3
+# Render a minimal readable edition from content_b1..b4.json.
+import json, os, html, re
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(BASE, '_r5_reader')
+os.makedirs(OUT, exist_ok=True)
+
+def esc(s):
+    return html.escape(str(s if s is not None else ''))
+
+def h(tag, text, cls=None):
+    c = f' class="{cls}"' if cls else ''
+    return f'<{tag}{c}>{text}</{tag}>'
+
+def p(text, cls=None):
+    return h('p', esc(text), cls)
+
+def pyline(text):
+    if not text:
+        return ''
+    return f'<p class="py">{esc(text)}</p>'
+
+def zh_block(zh, py=None):
+    out = p(zh, 'zh')
+    if py:
+        out += pyline(py)
+    return out
+
+def table(headers, rows, cls=''):
+    out = [f'<table class="{cls}">', '<thead><tr>']
+    out += [f'<th>{esc(x)}</th>' for x in headers]
+    out += ['</tr></thead><tbody>']
+    for r in rows:
+        out.append('<tr>' + ''.join(f'<td>{x}</td>' for x in r) + '</tr>')
+    out += ['</tbody></table>']
+    return '\n'.join(out)
+
+def charboxes(chars):
+    return '<div class="boxes">' + ''.join(f'<span class="box">{esc(c)}</span>' for c in chars) + '</div>'
+
+def fmt_answer(a):
+    if a is None:
+        return ''
+    if isinstance(a, list):
+        return ' / '.join(esc(x) for x in a)
+    if isinstance(a, dict):
+        return esc(a.get('zh') or a.get('en') or json.dumps(a, ensure_ascii=False))
+    return esc(a)
+
+def render_front(fm):
+    out = ['<section class="front">']
+    ds = fm.get('dear_student', {})
+    if ds:
+        out.append(h('h1', esc(ds.get('title_zh', '写给学生'))))
+        zhs = ds.get('paragraphs', [])
+        pys = ds.get('paragraphs_pinyin') or []
+        for i, z in enumerate(zhs):
+            out.append(zh_block(z, pys[i] if i < len(pys) else None))
+        if ds.get('en'):
+            out.append(p(ds['en'], 'en'))
+    cv = fm.get('conventions', [])
+    if cv:
+        out.append(h('h2', '体例 / How to use this book'))
+        out.append(table(['', '拼音', 'English'], [[esc(x.get('zh','')), esc(x.get('pinyin','')), esc(x.get('en',''))] for x in cv]))
+    ct = fm.get('contents', {}).get('rows', [])
+    if ct:
+        out.append(h('h2', '目录 / Contents'))
+        rows = []
+        for r in ct:
+            rows.append([esc(r.get('unit_number')), esc(r.get('title_zh')), esc(r.get('title_en')),
+                         esc(''.join(r.get('core_characters', []))), esc(''.join(r.get('extension_characters', [])))])
+        out.append(table(['课', '题目', 'English', '会写', '拓展'], rows))
+    ss = fm.get('s_support')
+    if ss:
+        out.append(h('h2', '支持字 / Supported characters'))
+        if isinstance(ss, list):
+            out.append(charboxes(ss))
+        elif isinstance(ss, dict):
+            out.append(p(ss.get('zh') or ss.get('en') or '', 'en'))
+    pp = fm.get('pinyin_page')
+    if pp:
+        out.append(h('h2', esc(pp.get('title_zh', '拼音')) + ' / ' + esc(pp.get('title_en', ''))))
+        if pp.get('body_en'):
+            for para in str(pp['body_en']).split('\n\n'):
+                out.append(p(para, 'en'))
+        tones = pp.get('tones', [])
+        if tones:
+            out.append(table(['调', '例', '意思', '形状'], [[esc(t.get('mark','')), esc(t.get('example','')), esc(t.get('meaning_en','')), esc(t.get('shape_en',''))] for t in tones]))
+    out.append('</section>')
+    return '\n'.join(out)
+
+def render_review(b):
+    out = [h('h2', '复习 / Review')]
+    if b.get('read_chars'):
+        out.append(h('h3', '读一读'))
+        out.append(charboxes(b['read_chars']))
+    for s in b.get('say_prompts', []):
+        out.append(zh_block(s.get('zh',''), None) + p(s.get('en',''), 'en'))
+    ft = b.get('find_task')
+    if ft:
+        out.append(zh_block(ft.get('zh',''), None) + p(ft.get('en',''), 'en'))
+    return '\n'.join(out)
+
+def render_recite(b):
+    out = [h('h2', '诵读 / Recite')]
+    title = b.get('title_zh','')
+    out.append(h('h3', esc(title) + ' · ' + esc(b.get('title_en',''))))
+    meta = ' · '.join(x for x in [b.get('author',''), b.get('dynasty',''), b.get('kind','')] if x)
+    if meta:
+        out.append(p(meta, 'meta'))
+    for line in b.get('lines', []):
+        out.append(zh_block(line.get('zh',''), line.get('pinyin')))
+    if b.get('gloss_en'):
+        out.append(p(b['gloss_en'], 'en'))
+    return '\n'.join(out)
+
+def render_chars(b):
+    out = [h('h2', '写字 / Characters')]
+    cards = b.get('cards', [])
+    out.append('<div class="cards">')
+    for c in cards:
+        out.append('<div class="card">')
+        out.append(f'<div class="char">{esc(c.get("character",""))}</div>')
+        out.append(f'<div class="pinyin">{esc(c.get("pinyin",""))}</div>')
+        out.append(f'<div>{esc(c.get("meaning_en",""))}</div>')
+        out.append(f'<div class="meta">{esc(c.get("stroke_count",""))}画 · 部首 {esc(c.get("radical",""))}</div>')
+        et = c.get('etymology', {})
+        if et.get('zh'):
+            out.append(p(et['zh'], 'small'))
+        comps = c.get('compounds', [])
+        if comps:
+            out.append('<div class="small">' + '<br>'.join(f'{esc(x.get("word",""))} {esc(x.get("pinyin",""))} {esc(x.get("meaning_en",""))}' for x in comps) + '</div>')
+        ex = c.get('example_sentence', {})
+        if ex.get('zh'):
+            out.append(p(ex['zh'], 'example') + pyline(ex.get('pinyin')))
+        out.append('</div>')
+    out.append('</div>')
+    if b.get('recognise_row'):
+        out.append(h('h3', '认一认 / Recognise'))
+        out.append(charboxes(b['recognise_row']))
+    return '\n'.join(out)
+
+def render_vocab(b):
+    out = [h('h2', '词语 / Vocabulary')]
+    rows = [[esc(r.get('word','')), esc(r.get('pinyin','')), esc(r.get('meaning_en','')), f'<span class="tier">{esc(TIER_ZH.get(r.get("tier",""), r.get("tier","")))}</span>'] for r in b.get('rows', [])]
+    out.append(table(['词', '拼音', 'English', '层级'], rows))
+    if b.get('must_know'):
+        out.append(p('必会：' + '、'.join(b['must_know']), 'must'))
+    return '\n'.join(out)
+
+def render_text(b):
+    out = [h('h2', '课文 / Text')]
+    out.append(h('h3', esc(b.get('title_zh',''))))
+    st = b.get('setting')
+    if st:
+        out.append(zh_block(st.get('zh',''), None) + p(st.get('en',''), 'en'))
+    if b.get('paragraphs_zh'):
+        pys = b.get('paragraphs_pinyin') or []
+        for i, z in enumerate(b['paragraphs_zh']):
+            out.append(zh_block(z, pys[i] if i < len(pys) else None))
+    for t in b.get('turns', []) or []:
+        out.append(f'<p class="turn"><span class="speaker">{esc(t.get("speaker_zh",""))}</span>：{esc(t.get("line_zh",""))}</p>')
+        if t.get('line_pinyin'):
+            out.append(pyline(t['line_pinyin']))
+    for i, q in enumerate(b.get('after_tasks', []), 1):
+        out.append(zh_block(f'{i}. {q.get("zh","")}', None) + p(q.get('en',''), 'en'))
+    return '\n'.join(out)
+
+def render_culture(b):
+    out = [h('h2', '文化 / Culture')]
+    out.append(zh_block(b.get('body_zh',''), None))
+    if b.get('body_en'):
+        out.append(p(b['body_en'], 'en'))
+    terms = b.get('terms', [])
+    if terms:
+        out.append(h('h3', '词语'))
+        out.append(table(['词', '拼音', 'English'], [[esc(x.get('zh','')), esc(x.get('pinyin','')), esc(x.get('en',''))] for x in terms]))
+    gl = b.get('glossed', []) or []
+    if gl:
+        out.append(table(['词', '拼音', 'English'], [[esc(x.get('zh','')), esc(x.get('pinyin','')), esc(x.get('en',''))] for x in gl]))
+    return '\n'.join(out)
+
+KIND_ZH = {
+    'listen_point': '听一听，指一指', 'listening': '听一听，答一答', 'match': '连一连',
+    'find_radical': '找部首', 'fill_blank': '填一填', 'choose': '选一选', 'reorder': '排一排',
+    'true_false': '对 / 不对', 'read_answer': '读一读，答一答', 'ask_answer': '问一问，答一答',
+    'write_sentence': '写一写', 'translate': '翻译', 'draw_label': '画一画，写一写',
+}
+STREAM_ZH = {'core': '核心', 'L': '拓展'}
+TIER_ZH = {'core': '核心', 'L': '拓展'}
+
+def render_exercises(b):
+    out = [h('h2', '练习 / Exercises')]
+    for i in b.get('items', []):
+        out.append('<div class="ex">')
+        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(KIND_ZH.get(i.get("kind",""), i.get("kind","")))} · {esc(STREAM_ZH.get(i.get("stream",""), i.get("stream","")))}</div>')
+        out.append(zh_block(i.get('prompt_zh',''), None) + p(i.get('prompt_en',''), 'en'))
+        if i.get('stem_zh'):
+            stems = i['stem_zh'] if isinstance(i['stem_zh'], list) else [i['stem_zh']]
+            for s in stems:
+                out.append(p('· ' + esc(s), 'stem'))
+        if i.get('questions_zh'):
+            qs = i['questions_zh'] if isinstance(i['questions_zh'], list) else [i['questions_zh']]
+            for q in qs:
+                out.append(p('? ' + esc(q), 'stem'))
+        if i.get('options'):
+            out.append('<div class="opts">' + ''.join(f'<span class="opt">{esc(x)}</span>' for x in i['options']) + '</div>')
+        if i.get('pairs'):
+            out.append(table(['', ''], [[esc(x.get('left','')), esc(x.get('right',''))] for x in i['pairs']]))
+        if i.get('script_zh'):
+            out.append(p('听力材料：' + ' / '.join(i['script_zh']), 'small'))
+        if i.get('answer') is not None:
+            out.append(p('答案：' + fmt_answer(i.get('answer')), 'ans'))
+        if i.get('answer_note'):
+            out.append(p('说明：' + fmt_answer(i.get('answer_note')), 'small'))
+        out.append('</div>')
+    return '\n'.join(out)
+
+def render_activity(b):
+    out = [h('h2', '活动 / Activity')]
+    out.append(h('h3', esc(b.get('title_zh','')) + ' · ' + esc(b.get('title_en',''))))
+    for s in b.get('steps', []):
+        if isinstance(s, dict):
+            out.append(zh_block(s.get('zh',''), None) + p(s.get('en',''), 'en'))
+        else:
+            out.append(p('· ' + esc(s)))
+    sm = b.get('say_model')
+    if sm:
+        out.append(h('h3', '说一说'))
+        out.append(zh_block(sm.get('zh',''), sm.get('pinyin')) + p(sm.get('en',''), 'en'))
+    if b.get('minimum'):
+        out.append(p('最低要求：' + fmt_answer(b['minimum']), 'small'))
+    return '\n'.join(out)
+
+def render_speaking(b):
+    m = b.get('model', {})
+    out = [h('h2', '口语 / Speaking')]
+    out.append(zh_block(m.get('zh',''), m.get('pinyin')) + p(m.get('en',''), 'en'))
+    return '\n'.join(out)
+
+def render_ican(b):
+    out = [h('h2', '这一课我会 / I can')]
+    out.append('<ul class="ican">' + ''.join(f'<li>{esc(s.get("zh",""))}<br><span class="en">{esc(s.get("en",""))}</span></li>' for s in b.get('statements', [])) + '</ul>')
+    if b.get('closing_line_zh'):
+        out.append(p(b['closing_line_zh'], 'small'))
+    return '\n'.join(out)
+
+def render_home(b):
+    out = [h('h2', '带回家 / Take home')]
+    for tr in b.get('tracks', []):
+        out.append(h('h3', esc(tr.get('stream',''))))
+        rows = []
+        for d in tr.get('days', []):
+            rows.append([esc(d.get('day','')), esc(d.get('task_zh','')), esc(d.get('task_en',''))])
+        out.append(table(['Day', '任务', 'English'], rows))
+    return '\n'.join(out)
+
+def render_extension(b):
+    out = [h('h2', '拓展 / Extension')]
+    cards = b.get('cards', [])
+    if cards:
+        out.append('<div class="cards">')
+        for c in cards:
+            out.append(f'<div class="card small"><div class="char">{esc(c.get("character",""))}</div><div class="pinyin">{esc(c.get("pinyin",""))}</div><div>{esc(c.get("meaning_en",""))}</div></div>')
+        out.append('</div>')
+    rc = b.get('radical_corner')
+    if rc:
+        out.append(h('h3', '部首 / Radical'))
+        out.append(f'<div class="radical">{esc(rc.get("radical",""))}</div>')
+        out.append(zh_block(rc.get('explain_zh',''), None) + p(rc.get('explain_en',''), 'en'))
+        fam = rc.get('family', [])
+        if fam:
+            out.append('<div class="small">' + ' · '.join(f'{esc(x.get("character",""))} {esc(x.get("pinyin",""))} {esc(x.get("meaning_en",""))}' for x in fam) + '</div>')
+    rd = b.get('reading')
+    if rd:
+        out.append(h('h3', '拓展阅读 · ' + esc(rd.get('title_zh',''))))
+        pys = rd.get('paragraphs_pinyin') or []
+        for i, z in enumerate(rd.get('paragraphs_zh', [])):
+            out.append(zh_block(z, pys[i] if i < len(pys) else None))
+        for i, q in enumerate(rd.get('after_tasks', []), 1):
+            out.append(zh_block(f'{i}. {q.get("zh","")}', None) + p(q.get('en',''), 'en'))
+        if rd.get('notes'):
+            out.append(p(fmt_answer(rd['notes']), 'small'))
+    wt = b.get('writing_task')
+    if wt:
+        out.append(h('h3', '写一写 / Writing'))
+        out.append(zh_block(wt.get('zh',''), None) + p(wt.get('en',''), 'en'))
+        if wt.get('scaffold_zh'):
+            out.append('<ul class="scaffold">' + ''.join(f'<li>{esc(x)}</li>' for x in wt['scaffold_zh']) + '</ul>')
+    return '\n'.join(out)
+
+RENDERERS = {
+    'review': render_review, 'recite': render_recite, 'characters_core': render_chars,
+    'vocabulary': render_vocab, 'text': render_text, 'culture': render_culture,
+    'exercises': render_exercises, 'activity': render_activity, 'speaking': render_speaking,
+    'i_can': render_ican, 'take_home': render_home, 'extension': render_extension,
+}
+
+def render_unit(u, band_no):
+    out = [f'<section class="unit" id="u{u["unit_number"]}">']
+    out.append(f'<div class="unitno">第 {u["unit_number"]} 课 · Unit {u["unit_number"]}</div>')
+    out.append(h('h1', esc(u.get('title_zh','')) + ' <span class="en">' + esc(u.get('title_en','')) + '</span>'))
+    for b in u.get('blocks', []):
+        fn = RENDERERS.get(b.get('type'))
+        if fn:
+            out.append(f'<div class="block {esc(b.get("type"))}">' + fn(b) + '</div>')
+    out.append('</section>')
+    return '\n'.join(out)
+
+def render_appendix(ap):
+    out = ['<section class="appendix">', h('h1', '附录 / Appendix')]
+    def chars_table(items, title, extra=True):
+        out.append(h('h2', title))
+        if extra:
+            out.append(table(['#', '字', '拼音', 'English', '画', '部首', '课'], [[esc(x.get('n','')), esc(x.get('character','')), esc(x.get('pinyin','')), esc(x.get('meaning_en','')), esc(x.get('strokes','')), esc(x.get('radical','')), esc(x.get('unit',''))] for x in items]))
+        else:
+            out.append(table(['#', '字', '课'], [[esc(x.get('n','')), esc(x.get('character','')), esc(x.get('unit',''))] for x in items]))
+    chars_table(ap.get('core_characters', []), '会写字')
+    chars_table(ap.get('extension_characters', []), '拓展字')
+    chars_table(ap.get('recognise_characters', []), '会认字', extra=False)
+    vi = ap.get('vocabulary_index', [])
+    if vi:
+        out.append(h('h2', '词语索引'))
+        out.append(table(['词', '拼音', 'English', '层级', '课'], [[esc(x.get('word','')), esc(x.get('pinyin','')), esc(x.get('meaning_en','')), f'<span class="tier">{esc(TIER_ZH.get(x.get("tier",""), x.get("tier","")))}</span>', esc(','.join(str(u) for u in x.get('units', [])))] for x in vi]))
+    poems = ap.get('poems', [])
+    if poems:
+        out.append(h('h2', '诵读篇目'))
+        out.append(table(['课', '篇名', 'English', '作者', '朝代'], [[esc(x.get('unit','')), esc(x.get('title_zh','')), esc(x.get('title_en','')), esc(x.get('author','')), esc(x.get('dynasty',''))] for x in poems]))
+    rc = ap.get('radical_corners', [])
+    if rc:
+        out.append(h('h2', '部首'))
+        out.append(table(['课', '部首', '同族字'], [[esc(x.get('unit','')), esc(x.get('radical','')), esc(' '.join(x.get('family', [])))] for x in rc]))
+    ss = ap.get('s_support_index', [])
+    if ss:
+        out.append(h('h2', '支持字'))
+        out.append(table(['课', '字'], [[esc(x.get('unit','')), esc(' '.join(x.get('characters', [])))] for x in ss]))
+    tot = ap.get('totals')
+    if tot:
+        out.append(h('h2', '总计'))
+        out.append(table(['项', '数'], [[esc(k), esc(v)] for k, v in tot.items()]))
+    out.append('</section>')
+    return '\n'.join(out)
+
+def render_back_review(rv):
+    out = ['<section class="backreview">', h('h1', '复习 / Review')]
+    out.append(h('h2', esc(rv.get('title_zh','')) + ' · ' + esc(rv.get('title_en',''))))
+    for b in rv.get('blocks', []):
+        t = b.get('type')
+        if t == 'review':
+            out.append(render_review(b))
+        elif t == 'recite_index':
+            out.append(h('h2', '诵读'))
+            out.append(table(['课', '篇名', 'English', '作者'], [[esc(x.get('unit','')), esc(x.get('title_zh','')), esc(x.get('title_en','')), esc(x.get('author',''))] for x in b.get('items', [])]))
+        elif t == 'character_recall':
+            out.append(h('h2', '字词回想'))
+            out.append(table(['课', '题目', '会写', '拓展'], [[esc(x.get('unit','')), esc(x.get('title_zh','')), esc(''.join(x.get('core', []))), esc(''.join(x.get('extension', [])))] for x in b.get('rows', [])]))
+        elif t == 'vocabulary_review':
+            out.append(h('h2', '词语复习'))
+            if b.get('say_task'):
+                out.append(zh_block(b['say_task'].get('zh',''), None) + p(b['say_task'].get('en',''), 'en'))
+            for u in b.get('units', []):
+                out.append(h('h3', esc(u.get('title_zh',''))))
+                out.append(table(['词', '拼音'], [[esc(w.get('word','')), esc(w.get('pinyin',''))] for w in u.get('words', [])]))
+        elif t == 'i_can':
+            out.append(render_ican(b))
+    out.append('</section>')
+    return '\n'.join(out)
+
+CSS = """
+@page { size: A4; margin: 18mm 16mm; }
+* { box-sizing: border-box; }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.4rem 4rem; color: #111; background: #fff;
+       font-family: "Noto Serif CJK SC", "Songti SC", "SimSun", serif; line-height: 1.75; font-size: 16px; }
+h1 { font-size: 1.9rem; line-height: 1.3; margin: 2.2rem 0 1rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 .7rem; border-bottom: 1px solid #ddd; padding-bottom: .2rem; }
+h3 { font-size: 1.08rem; margin: 1.2rem 0 .4rem; }
+p { margin: .35rem 0; }
+.zh { font-size: 1.06rem; }
+.py { color: #555; font-size: .9rem; margin: -.1rem 0 .7rem; }
+.en { color: #333; font-size: .94rem; }
+.small { color: #444; font-size: .88rem; }
+.meta { color: #666; font-size: .85rem; }
+.example { margin-top: .4rem; }
+.turn { margin: .5rem 0 .1rem; }
+.speaker { font-weight: 600; }
+table { border-collapse: collapse; width: 100%; margin: .6rem 0 1rem; font-size: .9rem; }
+th, td { border-bottom: 1px solid #ddd; padding: .28rem .35rem; text-align: left; vertical-align: top; }
+th { background: #f5f5f5; font-weight: 600; }
+.cards { display: flex; flex-wrap: wrap; gap: .5rem; }
+.card { border: 1px solid #ddd; padding: .6rem .7rem; flex: 1 1 14rem; max-width: 16rem; vertical-align: top; }
+.card.small { flex: 0 1 9rem; max-width: 10rem; }
+.char { font-size: 2.1rem; line-height: 1.1; }
+.pinyin { color: #555; font-size: .9rem; }
+.boxes { display: flex; flex-wrap: wrap; gap: .3rem; margin: .4rem 0 .8rem; }
+.box { border: 1px solid #bbb; padding: .15rem .45rem; font-size: 1.15rem; }
+.ex { margin: .9rem 0 1.2rem; padding-bottom: .6rem; border-bottom: 1px dotted #ddd; }
+.exhead { font-weight: 600; color: #333; font-size: .9rem; }
+.stem { margin-left: .6rem; }
+.opts { margin: .3rem 0 .3rem .6rem; }
+.opt { display: inline-block; border: 1px solid #ddd; padding: .1rem .4rem; margin: .15rem .25rem .15rem 0; }
+.ans { color: #555; font-size: .9rem; }
+.must { font-weight: 600; }
+.tier { white-space: nowrap; }
+.ican { padding-left: 1.2rem; }
+.scaffold { color: #333; }
+.radical { font-size: 2rem; }
+.unit, .appendix, .backreview { page-break-before: always; }
+.unit:first-of-type { page-break-before: auto; }
+.front { page-break-after: always; }
+.unitno { color: #666; font-size: .9rem; letter-spacing: .05em; }
+.toc a { color: #111; text-decoration: none; }
+.toc li { margin: .2rem 0; }
+@media print { body { max-width: none; padding: 0; font-size: 11.5pt; } .card, .ex, tr { break-inside: avoid; page-break-inside: avoid; } h1, h2, h3 { break-after: avoid; page-break-after: avoid; } a { color: #000; text-decoration: none; } .unit, .appendix, .backreview { page-break-before: always; } }
+"""
+
+def page(title, body):
+    return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><style>{CSS}</style></head><body>{body}</body></html>'
+
+def main():
+    books = []
+    for b in (1, 2, 3, 4):
+        d = json.load(open(os.path.join(BASE, f'content_b{b}.json')))
+        bd = d['bands'][0]
+        body = [f'<div class="front"><div class="unitno">CFCS Chinese · Book {b}</div>',
+                f'<h1>{esc(bd.get("band_name_zh",""))} <span class="en">{esc(bd.get("band_name_en",""))}</span></h1>',
+                p(esc(d.get('series_title_zh','CFCS Chinese')), 'en')]
+        units = bd.get('units', [])
+        body.append('<div class="toc"><h2>目录</h2><ol>')
+        for u in units:
+            body.append(f'<li><a href="#u{u["unit_number"]}">{esc(u.get("title_zh",""))} · {esc(u.get("title_en",""))}</a></li>')
+        body.append('</ol></div></div>')
+        body.append(render_front(bd.get('front_matter', {})))
+        for u in units:
+            body.append(render_unit(u, b))
+        body.append(render_appendix(bd.get('back_matter', {}).get('appendix', {})))
+        body.append(render_back_review(bd.get('back_matter', {}).get('review', {})))
+        fn = f'book{b}.html'
+        open(os.path.join(OUT, fn), 'w').write(page(f'CFCS Book {b}', '\n'.join(body)))
+        books.append((b, fn, len(units), sum(len(u.get('blocks', [])) for u in units)))
+        print('wrote', fn, 'units', len(units), 'blocks', sum(len(u.get('blocks', [])) for u in units))
+    idx = ['<div class="front"><div class="unitno">CFCS Chinese</div><h1>读本 / Reader</h1>',
+           p('A minimal reading edition generated from content_b1..b4.json. Four books, 32 units, 384 blocks.', 'en'),
+           '<ul class="toc">']
+    for b, fn, nu, nb in books:
+        idx.append(f'<li><a href="{fn}">Book {b}</a> — {nu} units, {nb} blocks · <a href="book{b}.pdf">PDF</a></li>')
+    idx.append('</ul></div>')
+    open(os.path.join(OUT, 'index.html'), 'w').write(page('CFCS Reader', '\n'.join(idx)))
+    print('wrote index.html')
+
+if __name__ == '__main__':
+    main()

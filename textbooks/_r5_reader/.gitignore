@@ -1,0 +1,6 @@
+# R5 reader build output (HTML/PDF generated from content_b1..b4.json)
+# HTML: python3 render_r5.py
+# PDF: chromium --headless --no-pdf-header-footer --print-to-pdf=bookN.pdf bookN.html
+__pycache__/
+_r5_digest/
+*.pdf
