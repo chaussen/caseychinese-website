@@ -46,5 +46,19 @@ Date: 14 December 2026. This file is the live list of decisions that have been t
 
 ## Environment note
 
-The `library-rules/` validator version was written out again by Claude and never checked against a byte-exact master. Everything it encodes is now either reproduced in `validate_governance.py`, encoded in `r5_check.py`, or listed above as open. When a future agent produces a different version of a rule file, it is a proposal until it is reviewed in this repository and signed.
+The packaged library validator was written out again by Claude and never checked against a byte-exact master (the folder has since been deleted after consolidation). Everything it encodes is now either reproduced in `validate_governance.py`, encoded in `r5_check.py`, or listed above as open. When a future agent produces a different version of a rule file, it is a proposal until it is reviewed in this repository and signed.
 
+
+## Provenance of the files deleted in commit (this commit)
+
+`textbooks/library-rules/` was removed after consolidation. It had arrived as a package (14 Dec 2026) whose own README admitted that two of its files were "written out again by Claude" and three were "not byte-checked". Its contents, and what happened to each:
+
+| Library file | Disposition |
+|---|---|
+| `character_progression_v2.json` | **Adopted verbatim**. Repo copy is byte-identical (`cmp` clean). The only authoritative file in the package. |
+| `validate.py` | **Merged** into `textbooks/validate_governance.py` (same file, working-directory assumption removed so it resolves the progression next to the content). It is a reconstruction, not a byte-exact original — treated as the better engine, not as law. |
+| `build_backmatter.py` | **Superseded** by the repo copy (23,405 B vs 20,736 B). The library copy `from validate import strict_strings, cum_WR, s_set, ...` and was only buildable inside `library-rules/`; the repo copy is self-contained, has a broader strict-context scan (no `prompt_zh` / `find_task` exemption), and produces byte-identical output on all four books. |
+| `Content_Schema_v2_1.md`, `S_Tier_Policy.md`, `CFCS_QA_Oracle_v1_3.md`, `Rebuild_Workflow_v4.md` | **Copied** to the repo root first (identical bytes). |
+| `README.txt` | Read; its provenance statements are recorded above. |
+
+Nothing was deleted before being either adopted, merged, or replaced by a file verified to produce the same output. The verification is in section 10; the full reconciliation is in `CFCS_R5_Rule_Library_Consolidation.md`.

@@ -170,12 +170,12 @@ I have done the bookkeeping rather than leaving you to file it:
 | The Round 5 decisions no tool checked | `r5_check.py` | **New**: canonical kinds, no `optional`, family-task scan, vocabulary rows/floor/must_know, review scope, culture/speaking floors, currency. Reports 752. |
 | Back-matter generation | `build_backmatter.py` (repo copy, 23,405 B) | Governs: it is the copy that has been run against the books and the one the currency check tests. The library copy is older but produces identical output today. |
 | Block payloads and fields | `Content_Schema_v2_1.md` | Copied to the repo root; the gap in its exercise-kind list is §6.3. |
-| S tiers, density, strict contexts | `S_Tier_Policy.md` | Copied to the repo root; it was previously only inside `library-rules/`. |
+| S tiers, density, strict contexts | `S_Tier_Policy.md` | Copied to the repo root from the packaged folder, which was deleted after consolidation. |
 | Review procedure and severity | `CFCS_QA_Oracle_v1_3.md` | Copied to the repo root. |
 | Authoring loop and per-band budgets | `Rebuild_Workflow_v4.md` | Copied to the repo root. |
 | Settled rulings | `CFCS_QA_Decisions_Ledger.json` (v2.4) | Now carries a provenance note: 0317–0319 are reviewer drafts awaiting signature. |
 
-`library-rules/` is kept unchanged as the provenance record of what arrived from outside. No tool reads it any more. Its own README already warned that four of its seven files were reconstructed or unchecked; that is precisely why they could not simply overwrite the repo.
+The packaged folder was merged and then deleted; the disposition of each of its files is recorded in CFCS_R5_DECISIONS_OPEN.md. Its own README already warned that four of its seven files were reconstructed or unchecked; that is precisely why they could not simply overwrite the repo.
 
 ### 6.3 What consolidating exposed (three genuine library defects)
 

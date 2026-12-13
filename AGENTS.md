@@ -16,7 +16,7 @@ Whoever you are — a chat session, Claude Code, a design agent, a person — th
 | What is decided but not yet applied | `textbooks/CFCS_R5_DECISIONS_OPEN.md` — read this before starting work |
 | How the rules were reconciled | `textbooks/CFCS_R5_Rule_Library_Consolidation.md` |
 | Reader edition | `textbooks/_r5_reader/` — generated, never edited by hand |
-| Provenance of the externally packaged rules | `textbooks/library-rules/` — read-only; no tool reads it |
+| Disposition of the externally packaged rules | `textbooks/CFCS_R5_DECISIONS_OPEN.md` — the package folder was deleted after consolidation |
 
 ## The rules that stop sessions drifting
 

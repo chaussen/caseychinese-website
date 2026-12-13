@@ -2,7 +2,7 @@
 """
 CFCS governance validator (library version, consolidated 14 Dec 2026).
 
-Taken verbatim from textbooks/library-rules/validate.py — the version that
+Taken from the packaged library validator (folder deleted after consolidation) — the version that
 implements Rebuild_Workflow_v4, S_Tier_Policy and the Schema v2.1 amendments —
 with one change: the progression master, the back-matter generator and
 build_backmatter's imports resolve next to the CONTENT FILE, not the working

@@ -123,7 +123,7 @@ Three R3 answers never reached the content (P2(a) radical tasks in Band 4, P3 me
 | `Content_Schema_v2_1.md`, `S_Tier_Policy.md`, `CFCS_QA_Oracle_v1_3.md`, `Rebuild_Workflow_v4.md` | **Copied** to the repo root; previously only inside `library-rules/` |
 | `CFCS_QA_Decisions_Ledger.json` | **v2.4**: `LEDGER-0266` superseded, `LEDGER-0319` drafted, provenance note added |
 | `r5_check.py` | **New**: the Round 5 decisions no tool enforced — canonical kinds (P15), no `optional` (P13), family-task scan (P8), vocabulary rows/floor/must_know (P2), review scope (P5), culture and speaking floors (P4), plus the currency check |
-| `library-rules/` | Kept, unmodified, as the provenance record of what came from outside. No tool reads it |
+| `library-rules/` | **Deleted after consolidation**; what each of its files became is tabulated in `CFCS_R5_DECISIONS_OPEN.md` |
 
 `r5_check.py` currently reports **752 failures** across the series. That is the fix list, not a surprise:
 
@@ -173,7 +173,7 @@ LEDGER-0266 `superseded` → LEDGER-0319 `fixed` with the three applied edits, a
 | Loose end | State |
 |---|---|
 | Repo `validate.py` (reduced) next to `validate_governance.py` (governance) | Both kept; the reduced one for continuity only. `AGENTS.md` names the governance one as the check to run. |
-| `library-rules/` unreviewed copies | Tracked as provenance, named read-only; no tool reads them. |
+| `library-rules/` unreviewed copies | Deleted after every file was adopted, merged or replaced by an equivalent; the disposition table is in `CFCS_R5_DECISIONS_OPEN.md`. |
 | Ledger entries that quote text still present | Three: LEDGER-0259, 0277, 0290. All benign — the quote is the question or the stem, and the fixed answer or value is present. |
 | Ledger `fix-pending` | One: LEDGER-0317 (回乡偶书), which is on the fix-pass list. |
 | Ledger entry shapes | Not uniform: `applied`, `john_answer`, `part`, `decided_by`, `note` are optional, and LEDGER-0001–0003 have no `round`. Left alone deliberately — rewriting history for uniformity is a worse risk than the inconsistency. |
