@@ -1,3717 +1,3314 @@
 {
- "_note": "Reconstructed from CFCS_QA_Reference_Pack.json first_taught.W (W entries, tier core|ext).",
+ "version": "2.0",
+ "date": "2026-08-22",
+ "purpose": "Master W-character progression for the full-series rebuild. Single source of truth for which character is Write-taught where. No character appears twice: later units recycle earlier characters in texts and exercises as review, never as a new card. Glosses, 组词, 例句 and etymology are authored at unit-build time, not here.",
+ "targets_per_unit": {
+  "band_1": {
+   "core": 7,
+   "ext": 3
+  },
+  "band_2": {
+   "core": 9,
+   "ext": 4
+  },
+  "band_3": {
+   "core": 11,
+   "ext": 5
+  },
+  "band_4": {
+   "core": 13,
+   "ext": 6
+  }
+ },
+ "totals": {
+  "band_1": 80,
+  "band_2": 104,
+  "band_3": 128,
+  "band_4": 152,
+  "series_distinct_W": 464
+ },
+ "unit_themes": {
+  "B1U1": "你好 Hello!",
+  "B1U2": "我的家 My Family",
+  "B1U3": "数字与颜色 Numbers & Colours",
+  "B1U4": "我的身体 My Body",
+  "B1U5": "动物朋友 Animal Friends",
+  "B1U6": "好吃的 Yummy Food",
+  "B1U7": "我的教室 My Classroom",
+  "B1U8": "春节 Spring Festival",
+  "B2U1": "我的一天 My Day",
+  "B2U2": "我的学校 My School",
+  "B2U3": "天气与季节 Weather & Seasons",
+  "B2U4": "活动与运动 Hobbies & Sport",
+  "B2U5": "在澳大利亚 Life in Australia",
+  "B2U6": "购物 Shopping & Money",
+  "B2U7": "中秋与端午 Mid-Autumn & Dragon Boat",
+  "B2U8": "我的朋友 My Friends",
+  "B3U1": "我的社区 My Community",
+  "B3U2": "饮食和健康 Food & Health",
+  "B3U3": "旅行 Travel & Transport",
+  "B3U4": "中国和澳大利亚 Two Countries",
+  "B3U5": "故事和传说 Stories & Legends",
+  "B3U6": "科技和生活 Tech in Daily Life",
+  "B3U7": "保护环境 Protect the Environment",
+  "B3U8": "节日文化 Festivals in Depth",
+  "B4U1": "我的未来 My Future",
+  "B4U2": "媒体与流行文化 Media & Pop Culture",
+  "B4U3": "社会议题 Social Issues",
+  "B4U4": "历史与文化 History & Culture",
+  "B4U5": "学习与工作 Study & Work",
+  "B4U6": "跨文化身份 Intercultural Identity",
+  "B4U7": "文学与艺术 Literature & Art",
+  "B4U8": "演讲与表达 Presentation & Speaking"
+ },
  "characters": [
   {
    "character": "你",
-   "tier": "core",
+   "pinyin": "nǐ",
    "band": 1,
    "unit": 1,
-   "pinyin": "nǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "好",
-   "tier": "core",
+   "pinyin": "hǎo",
    "band": 1,
    "unit": 1,
-   "pinyin": "hǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "我",
-   "tier": "core",
+   "pinyin": "wǒ",
    "band": 1,
    "unit": 1,
-   "pinyin": "wǒ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "是",
-   "tier": "core",
+   "pinyin": "shì",
    "band": 1,
    "unit": 1,
-   "pinyin": "shì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "叫",
-   "tier": "core",
+   "pinyin": "jiào",
    "band": 1,
    "unit": 1,
-   "pinyin": "jiào",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "人",
-   "tier": "core",
+   "pinyin": "rén",
    "band": 1,
    "unit": 1,
-   "pinyin": "rén",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "再",
-   "tier": "core",
+   "pinyin": "zài",
    "band": 1,
    "unit": 1,
-   "pinyin": "zài",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "见",
-   "tier": "ext",
+   "pinyin": "jiàn",
    "band": 1,
    "unit": 1,
-   "pinyin": "jiàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "他",
-   "tier": "ext",
+   "pinyin": "tā",
    "band": 1,
    "unit": 1,
-   "pinyin": "tā",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "她",
-   "tier": "ext",
+   "pinyin": "tā",
    "band": 1,
    "unit": 1,
-   "pinyin": "tā",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "的",
-   "tier": "core",
+   "pinyin": "de",
    "band": 1,
    "unit": 2,
-   "pinyin": "de",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "爸",
-   "tier": "core",
+   "pinyin": "bà",
    "band": 1,
    "unit": 2,
-   "pinyin": "bà",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "妈",
-   "tier": "core",
+   "pinyin": "mā",
    "band": 1,
    "unit": 2,
-   "pinyin": "mā",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "家",
-   "tier": "core",
+   "pinyin": "jiā",
    "band": 1,
    "unit": 2,
-   "pinyin": "jiā",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "有",
-   "tier": "core",
+   "pinyin": "yǒu",
    "band": 1,
    "unit": 2,
-   "pinyin": "yǒu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "几",
-   "tier": "core",
+   "pinyin": "jǐ",
    "band": 1,
    "unit": 2,
-   "pinyin": "jǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "口",
-   "tier": "core",
+   "pinyin": "kǒu",
    "band": 1,
    "unit": 2,
-   "pinyin": "kǒu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "哥",
-   "tier": "ext",
+   "pinyin": "gē",
    "band": 1,
    "unit": 2,
-   "pinyin": "gē",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "姐",
-   "tier": "ext",
+   "pinyin": "jiě",
    "band": 1,
    "unit": 2,
-   "pinyin": "jiě",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "弟",
-   "tier": "ext",
+   "pinyin": "dì",
    "band": 1,
    "unit": 2,
-   "pinyin": "dì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "一",
-   "tier": "core",
+   "pinyin": "yī",
    "band": 1,
    "unit": 3,
-   "pinyin": "yī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "二",
-   "tier": "core",
+   "pinyin": "èr",
    "band": 1,
    "unit": 3,
-   "pinyin": "èr",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "三",
-   "tier": "core",
+   "pinyin": "sān",
    "band": 1,
    "unit": 3,
-   "pinyin": "sān",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "四",
-   "tier": "core",
+   "pinyin": "sì",
    "band": 1,
    "unit": 3,
-   "pinyin": "sì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "五",
-   "tier": "core",
+   "pinyin": "wǔ",
    "band": 1,
    "unit": 3,
-   "pinyin": "wǔ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "六",
-   "tier": "core",
+   "pinyin": "liù",
    "band": 1,
    "unit": 3,
-   "pinyin": "liù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "十",
-   "tier": "core",
+   "pinyin": "shí",
    "band": 1,
    "unit": 3,
-   "pinyin": "shí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "七",
-   "tier": "ext",
+   "pinyin": "qī",
    "band": 1,
    "unit": 3,
-   "pinyin": "qī",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "八",
-   "tier": "ext",
+   "pinyin": "bā",
    "band": 1,
    "unit": 3,
-   "pinyin": "bā",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "九",
-   "tier": "ext",
+   "pinyin": "jiǔ",
    "band": 1,
    "unit": 3,
-   "pinyin": "jiǔ",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "头",
-   "tier": "core",
+   "pinyin": "tóu",
    "band": 1,
    "unit": 4,
-   "pinyin": "tóu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "手",
-   "tier": "core",
+   "pinyin": "shǒu",
    "band": 1,
    "unit": 4,
-   "pinyin": "shǒu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "目",
-   "tier": "core",
+   "pinyin": "mù",
    "band": 1,
    "unit": 4,
-   "pinyin": "mù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "耳",
-   "tier": "core",
+   "pinyin": "ěr",
    "band": 1,
    "unit": 4,
-   "pinyin": "ěr",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "大",
-   "tier": "core",
+   "pinyin": "dà",
    "band": 1,
    "unit": 4,
-   "pinyin": "dà",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "小",
-   "tier": "core",
+   "pinyin": "xiǎo",
    "band": 1,
    "unit": 4,
-   "pinyin": "xiǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "足",
-   "tier": "core",
+   "pinyin": "zú",
    "band": 1,
    "unit": 4,
-   "pinyin": "zú",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "长",
-   "tier": "ext",
+   "pinyin": "cháng / zhǎng",
    "band": 1,
    "unit": 4,
-   "pinyin": "cháng / zhǎng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "毛",
-   "tier": "ext",
+   "pinyin": "máo",
    "band": 1,
    "unit": 4,
-   "pinyin": "máo",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "牙",
-   "tier": "ext",
+   "pinyin": "yá",
    "band": 1,
    "unit": 4,
-   "pinyin": "yá",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "马",
-   "tier": "core",
+   "pinyin": "mǎ",
    "band": 1,
    "unit": 5,
-   "pinyin": "mǎ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "鸟",
-   "tier": "core",
+   "pinyin": "niǎo",
    "band": 1,
    "unit": 5,
-   "pinyin": "niǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "鱼",
-   "tier": "core",
+   "pinyin": "yú",
    "band": 1,
    "unit": 5,
-   "pinyin": "yú",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "虫",
-   "tier": "core",
+   "pinyin": "chóng",
    "band": 1,
    "unit": 5,
-   "pinyin": "chóng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "猫",
-   "tier": "core",
+   "pinyin": "māo",
    "band": 1,
    "unit": 5,
-   "pinyin": "māo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "狗",
-   "tier": "core",
+   "pinyin": "gǒu",
    "band": 1,
    "unit": 5,
-   "pinyin": "gǒu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "爱",
-   "tier": "core",
+   "pinyin": "ài",
    "band": 1,
    "unit": 5,
-   "pinyin": "ài",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "兔",
-   "tier": "ext",
+   "pinyin": "tù",
    "band": 1,
    "unit": 5,
-   "pinyin": "tù",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "牛",
-   "tier": "ext",
+   "pinyin": "niú",
    "band": 1,
    "unit": 5,
-   "pinyin": "niú",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "羊",
-   "tier": "ext",
+   "pinyin": "yáng",
    "band": 1,
    "unit": 5,
-   "pinyin": "yáng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "吃",
-   "tier": "core",
+   "pinyin": "chī",
    "band": 1,
    "unit": 6,
-   "pinyin": "chī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "喝",
-   "tier": "core",
+   "pinyin": "hē",
    "band": 1,
    "unit": 6,
-   "pinyin": "hē",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "米",
-   "tier": "core",
+   "pinyin": "mǐ",
    "band": 1,
    "unit": 6,
-   "pinyin": "mǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "水",
-   "tier": "core",
+   "pinyin": "shuǐ",
    "band": 1,
    "unit": 6,
-   "pinyin": "shuǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "果",
-   "tier": "core",
+   "pinyin": "guǒ",
    "band": 1,
    "unit": 6,
-   "pinyin": "guǒ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "菜",
-   "tier": "core",
+   "pinyin": "cài",
    "band": 1,
    "unit": 6,
-   "pinyin": "cài",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "肉",
-   "tier": "core",
+   "pinyin": "ròu",
    "band": 1,
    "unit": 6,
-   "pinyin": "ròu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "面",
-   "tier": "ext",
+   "pinyin": "miàn",
    "band": 1,
    "unit": 6,
-   "pinyin": "miàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "蛋",
-   "tier": "ext",
+   "pinyin": "dàn",
    "band": 1,
    "unit": 6,
-   "pinyin": "dàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "包",
-   "tier": "ext",
+   "pinyin": "bāo",
    "band": 1,
    "unit": 6,
-   "pinyin": "bāo",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "书",
-   "tier": "core",
+   "pinyin": "shū",
    "band": 1,
    "unit": 7,
-   "pinyin": "shū",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "笔",
-   "tier": "core",
+   "pinyin": "bǐ",
    "band": 1,
    "unit": 7,
-   "pinyin": "bǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "门",
-   "tier": "core",
+   "pinyin": "mén",
    "band": 1,
    "unit": 7,
-   "pinyin": "mén",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "上",
-   "tier": "core",
+   "pinyin": "shàng",
    "band": 1,
    "unit": 7,
-   "pinyin": "shàng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "下",
-   "tier": "core",
+   "pinyin": "xià",
    "band": 1,
    "unit": 7,
-   "pinyin": "xià",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "中",
-   "tier": "core",
+   "pinyin": "zhōng",
    "band": 1,
    "unit": 7,
-   "pinyin": "zhōng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "看",
-   "tier": "core",
+   "pinyin": "kàn",
    "band": 1,
    "unit": 7,
-   "pinyin": "kàn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "写",
-   "tier": "ext",
+   "pinyin": "xiě",
    "band": 1,
    "unit": 7,
-   "pinyin": "xiě",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "坐",
-   "tier": "ext",
+   "pinyin": "zuò",
    "band": 1,
    "unit": 7,
-   "pinyin": "zuò",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "纸",
-   "tier": "ext",
+   "pinyin": "zhǐ",
    "band": 1,
    "unit": 7,
-   "pinyin": "zhǐ",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "春",
-   "tier": "core",
+   "pinyin": "chūn",
    "band": 1,
    "unit": 8,
-   "pinyin": "chūn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "节",
-   "tier": "core",
+   "pinyin": "jié",
    "band": 1,
    "unit": 8,
-   "pinyin": "jié",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "年",
-   "tier": "core",
+   "pinyin": "nián",
    "band": 1,
    "unit": 8,
-   "pinyin": "nián",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "红",
-   "tier": "core",
+   "pinyin": "hóng",
    "band": 1,
    "unit": 8,
-   "pinyin": "hóng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "火",
-   "tier": "core",
+   "pinyin": "huǒ",
    "band": 1,
    "unit": 8,
-   "pinyin": "huǒ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "乐",
-   "tier": "core",
+   "pinyin": "lè / yuè",
    "band": 1,
    "unit": 8,
-   "pinyin": "lè / yuè",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "龙",
-   "tier": "core",
+   "pinyin": "lóng",
    "band": 1,
    "unit": 8,
-   "pinyin": "lóng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "灯",
-   "tier": "ext",
+   "pinyin": "dēng",
    "band": 1,
    "unit": 8,
-   "pinyin": "dēng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "新",
-   "tier": "ext",
+   "pinyin": "xīn",
    "band": 1,
    "unit": 8,
-   "pinyin": "xīn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "岁",
-   "tier": "ext",
+   "pinyin": "suì",
    "band": 1,
    "unit": 8,
-   "pinyin": "suì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "天",
-   "tier": "core",
+   "pinyin": "tiān",
    "band": 2,
    "unit": 1,
-   "pinyin": "tiān",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "早",
-   "tier": "core",
+   "pinyin": "zǎo",
    "band": 2,
    "unit": 1,
-   "pinyin": "zǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "晚",
-   "tier": "core",
+   "pinyin": "wǎn",
    "band": 2,
    "unit": 1,
-   "pinyin": "wǎn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "时",
-   "tier": "core",
+   "pinyin": "shí",
    "band": 2,
    "unit": 1,
-   "pinyin": "shí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "候",
-   "tier": "core",
+   "pinyin": "hòu",
    "band": 2,
    "unit": 1,
-   "pinyin": "hòu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "点",
-   "tier": "core",
+   "pinyin": "diǎn",
    "band": 2,
    "unit": 1,
-   "pinyin": "diǎn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "分",
-   "tier": "core",
+   "pinyin": "fēn",
    "band": 2,
    "unit": 1,
-   "pinyin": "fēn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "起",
-   "tier": "core",
+   "pinyin": "qǐ",
    "band": 2,
    "unit": 1,
-   "pinyin": "qǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "睡",
-   "tier": "core",
+   "pinyin": "shuì",
    "band": 2,
    "unit": 1,
-   "pinyin": "shuì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "半",
-   "tier": "ext",
+   "pinyin": "bàn",
    "band": 2,
    "unit": 1,
-   "pinyin": "bàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "午",
-   "tier": "ext",
+   "pinyin": "wǔ",
    "band": 2,
    "unit": 1,
-   "pinyin": "wǔ",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "床",
-   "tier": "ext",
+   "pinyin": "chuáng",
    "band": 2,
    "unit": 1,
-   "pinyin": "chuáng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "刷",
-   "tier": "ext",
+   "pinyin": "shuā",
    "band": 2,
    "unit": 1,
-   "pinyin": "shuā",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "学",
-   "tier": "core",
+   "pinyin": "xué",
    "band": 2,
    "unit": 2,
-   "pinyin": "xué",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "校",
-   "tier": "core",
+   "pinyin": "xiào",
    "band": 2,
    "unit": 2,
-   "pinyin": "xiào",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "同",
-   "tier": "core",
+   "pinyin": "tóng",
    "band": 2,
    "unit": 2,
-   "pinyin": "tóng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "老",
-   "tier": "core",
+   "pinyin": "lǎo",
    "band": 2,
    "unit": 2,
-   "pinyin": "lǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "师",
-   "tier": "core",
+   "pinyin": "shī",
    "band": 2,
    "unit": 2,
-   "pinyin": "shī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "生",
-   "tier": "core",
+   "pinyin": "shēng",
    "band": 2,
    "unit": 2,
-   "pinyin": "shēng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "课",
-   "tier": "core",
+   "pinyin": "kè",
    "band": 2,
    "unit": 2,
-   "pinyin": "kè",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "文",
-   "tier": "core",
+   "pinyin": "wén",
    "band": 2,
    "unit": 2,
-   "pinyin": "wén",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "字",
-   "tier": "core",
+   "pinyin": "zì",
    "band": 2,
    "unit": 2,
-   "pinyin": "zì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "班",
-   "tier": "ext",
+   "pinyin": "bān",
    "band": 2,
    "unit": 2,
-   "pinyin": "bān",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "教",
-   "tier": "ext",
+   "pinyin": "jiāo / jiào",
    "band": 2,
    "unit": 2,
-   "pinyin": "jiāo / jiào",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "室",
-   "tier": "ext",
+   "pinyin": "shì",
    "band": 2,
    "unit": 2,
-   "pinyin": "shì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "读",
-   "tier": "ext",
+   "pinyin": "dú",
    "band": 2,
    "unit": 2,
-   "pinyin": "dú",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "气",
-   "tier": "core",
+   "pinyin": "qì",
    "band": 2,
    "unit": 3,
-   "pinyin": "qì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "冷",
-   "tier": "core",
+   "pinyin": "lěng",
    "band": 2,
    "unit": 3,
-   "pinyin": "lěng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "热",
-   "tier": "core",
+   "pinyin": "rè",
    "band": 2,
    "unit": 3,
-   "pinyin": "rè",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "风",
-   "tier": "core",
+   "pinyin": "fēng",
    "band": 2,
    "unit": 3,
-   "pinyin": "fēng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "雨",
-   "tier": "core",
+   "pinyin": "yǔ",
    "band": 2,
    "unit": 3,
-   "pinyin": "yǔ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "雪",
-   "tier": "core",
+   "pinyin": "xuě",
    "band": 2,
    "unit": 3,
-   "pinyin": "xuě",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "夏",
-   "tier": "core",
+   "pinyin": "xià",
    "band": 2,
    "unit": 3,
-   "pinyin": "xià",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "秋",
-   "tier": "core",
+   "pinyin": "qiū",
    "band": 2,
    "unit": 3,
-   "pinyin": "qiū",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "冬",
-   "tier": "core",
+   "pinyin": "dōng",
    "band": 2,
    "unit": 3,
-   "pinyin": "dōng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "阴",
-   "tier": "ext",
+   "pinyin": "yīn",
    "band": 2,
    "unit": 3,
-   "pinyin": "yīn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "晴",
-   "tier": "ext",
+   "pinyin": "qíng",
    "band": 2,
    "unit": 3,
-   "pinyin": "qíng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "季",
-   "tier": "ext",
+   "pinyin": "jì",
    "band": 2,
    "unit": 3,
-   "pinyin": "jì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "云",
-   "tier": "ext",
+   "pinyin": "yún",
    "band": 2,
    "unit": 3,
-   "pinyin": "yún",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "打",
-   "tier": "core",
+   "pinyin": "dǎ",
    "band": 2,
    "unit": 4,
-   "pinyin": "dǎ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "球",
-   "tier": "core",
+   "pinyin": "qiú",
    "band": 2,
    "unit": 4,
-   "pinyin": "qiú",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "跑",
-   "tier": "core",
+   "pinyin": "pǎo",
    "band": 2,
    "unit": 4,
-   "pinyin": "pǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "跳",
-   "tier": "core",
+   "pinyin": "tiào",
    "band": 2,
    "unit": 4,
-   "pinyin": "tiào",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "游",
-   "tier": "core",
+   "pinyin": "yóu",
    "band": 2,
    "unit": 4,
-   "pinyin": "yóu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "泳",
-   "tier": "core",
+   "pinyin": "yǒng",
    "band": 2,
    "unit": 4,
-   "pinyin": "yǒng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "踢",
-   "tier": "core",
+   "pinyin": "tī",
    "band": 2,
    "unit": 4,
-   "pinyin": "tī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "运",
-   "tier": "core",
+   "pinyin": "yùn",
    "band": 2,
    "unit": 4,
-   "pinyin": "yùn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "动",
-   "tier": "core",
+   "pinyin": "dòng",
    "band": 2,
    "unit": 4,
-   "pinyin": "dòng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "步",
-   "tier": "ext",
+   "pinyin": "bù",
    "band": 2,
    "unit": 4,
-   "pinyin": "bù",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "唱",
-   "tier": "ext",
+   "pinyin": "chàng",
    "band": 2,
    "unit": 4,
-   "pinyin": "chàng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "歌",
-   "tier": "ext",
+   "pinyin": "gē",
    "band": 2,
    "unit": 4,
-   "pinyin": "gē",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "画",
-   "tier": "ext",
+   "pinyin": "huà",
    "band": 2,
    "unit": 4,
-   "pinyin": "huà",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "在",
-   "tier": "core",
+   "pinyin": "zài",
    "band": 2,
    "unit": 5,
-   "pinyin": "zài",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "住",
-   "tier": "core",
+   "pinyin": "zhù",
    "band": 2,
    "unit": 5,
-   "pinyin": "zhù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "澳",
-   "tier": "core",
+   "pinyin": "ào",
    "band": 2,
    "unit": 5,
-   "pinyin": "ào",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "洲",
-   "tier": "core",
+   "pinyin": "zhōu",
    "band": 2,
    "unit": 5,
-   "pinyin": "zhōu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "海",
-   "tier": "core",
+   "pinyin": "hǎi",
    "band": 2,
    "unit": 5,
-   "pinyin": "hǎi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "山",
-   "tier": "core",
+   "pinyin": "shān",
    "band": 2,
    "unit": 5,
-   "pinyin": "shān",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "城",
-   "tier": "core",
+   "pinyin": "chéng",
    "band": 2,
    "unit": 5,
-   "pinyin": "chéng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "市",
-   "tier": "core",
+   "pinyin": "shì",
    "band": 2,
    "unit": 5,
-   "pinyin": "shì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "地",
-   "tier": "core",
+   "pinyin": "dì / de",
    "band": 2,
    "unit": 5,
-   "pinyin": "dì / de",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "街",
-   "tier": "ext",
+   "pinyin": "jiē",
    "band": 2,
    "unit": 5,
-   "pinyin": "jiē",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "公",
-   "tier": "ext",
+   "pinyin": "gōng",
    "band": 2,
    "unit": 5,
-   "pinyin": "gōng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "园",
-   "tier": "ext",
+   "pinyin": "yuán",
    "band": 2,
    "unit": 5,
-   "pinyin": "yuán",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "河",
-   "tier": "ext",
+   "pinyin": "hé",
    "band": 2,
    "unit": 5,
-   "pinyin": "hé",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "买",
-   "tier": "core",
+   "pinyin": "mǎi",
    "band": 2,
    "unit": 6,
-   "pinyin": "mǎi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "卖",
-   "tier": "core",
+   "pinyin": "mài",
    "band": 2,
    "unit": 6,
-   "pinyin": "mài",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "钱",
-   "tier": "core",
+   "pinyin": "qián",
    "band": 2,
    "unit": 6,
-   "pinyin": "qián",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "多",
-   "tier": "core",
+   "pinyin": "duō",
    "band": 2,
    "unit": 6,
-   "pinyin": "duō",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "少",
-   "tier": "core",
+   "pinyin": "shǎo",
    "band": 2,
    "unit": 6,
-   "pinyin": "shǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "块",
-   "tier": "core",
+   "pinyin": "kuài",
    "band": 2,
    "unit": 6,
-   "pinyin": "kuài",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "元",
-   "tier": "core",
+   "pinyin": "yuán",
    "band": 2,
    "unit": 6,
-   "pinyin": "yuán",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "贵",
-   "tier": "core",
+   "pinyin": "guì",
    "band": 2,
    "unit": 6,
-   "pinyin": "guì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "要",
-   "tier": "core",
+   "pinyin": "yào",
    "band": 2,
    "unit": 6,
-   "pinyin": "yào",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "店",
-   "tier": "ext",
+   "pinyin": "diàn",
    "band": 2,
    "unit": 6,
-   "pinyin": "diàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "便",
-   "tier": "ext",
+   "pinyin": "biàn / pián",
    "band": 2,
    "unit": 6,
-   "pinyin": "biàn / pián",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "宜",
-   "tier": "ext",
+   "pinyin": "yí",
    "band": 2,
    "unit": 6,
-   "pinyin": "yí",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "角",
-   "tier": "ext",
+   "pinyin": "jiǎo",
    "band": 2,
    "unit": 6,
-   "pinyin": "jiǎo",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "月",
-   "tier": "core",
+   "pinyin": "yuè",
    "band": 2,
    "unit": 7,
-   "pinyin": "yuè",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "饼",
-   "tier": "core",
+   "pinyin": "bǐng",
    "band": 2,
    "unit": 7,
-   "pinyin": "bǐng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "甜",
-   "tier": "core",
+   "pinyin": "tián",
    "band": 2,
    "unit": 7,
-   "pinyin": "tián",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "船",
-   "tier": "core",
+   "pinyin": "chuán",
    "band": 2,
    "unit": 7,
-   "pinyin": "chuán",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "圆",
-   "tier": "core",
+   "pinyin": "yuán",
    "band": 2,
    "unit": 7,
-   "pinyin": "yuán",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "团",
-   "tier": "core",
+   "pinyin": "tuán",
    "band": 2,
    "unit": 7,
-   "pinyin": "tuán",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "过",
-   "tier": "core",
+   "pinyin": "guò",
    "band": 2,
    "unit": 7,
-   "pinyin": "guò",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "亮",
-   "tier": "core",
+   "pinyin": "liàng",
    "band": 2,
    "unit": 7,
-   "pinyin": "liàng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "吗",
-   "tier": "core",
+   "pinyin": "ma",
    "band": 2,
    "unit": 7,
-   "pinyin": "ma",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "端",
-   "tier": "ext",
+   "pinyin": "duān",
    "band": 2,
    "unit": 7,
-   "pinyin": "duān",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "粽",
-   "tier": "ext",
+   "pinyin": "zòng",
    "band": 2,
    "unit": 7,
-   "pinyin": "zòng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "赛",
-   "tier": "ext",
+   "pinyin": "sài",
    "band": 2,
    "unit": 7,
-   "pinyin": "sài",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "思",
-   "tier": "ext",
+   "pinyin": "sī",
    "band": 2,
    "unit": 7,
-   "pinyin": "sī",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "朋",
-   "tier": "core",
+   "pinyin": "péng",
    "band": 2,
    "unit": 8,
-   "pinyin": "péng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "友",
-   "tier": "core",
+   "pinyin": "yǒu",
    "band": 2,
    "unit": 8,
-   "pinyin": "yǒu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "高",
-   "tier": "core",
+   "pinyin": "gāo",
    "band": 2,
    "unit": 8,
-   "pinyin": "gāo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "矮",
-   "tier": "core",
+   "pinyin": "ǎi",
    "band": 2,
    "unit": 8,
-   "pinyin": "ǎi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "和",
-   "tier": "core",
+   "pinyin": "hé",
    "band": 2,
    "unit": 8,
-   "pinyin": "hé",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "很",
-   "tier": "core",
+   "pinyin": "hěn",
    "band": 2,
    "unit": 8,
-   "pinyin": "hěn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "喜",
-   "tier": "core",
+   "pinyin": "xǐ",
    "band": 2,
    "unit": 8,
-   "pinyin": "xǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "欢",
-   "tier": "core",
+   "pinyin": "huān",
    "band": 2,
    "unit": 8,
-   "pinyin": "huān",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "会",
-   "tier": "core",
+   "pinyin": "huì",
    "band": 2,
    "unit": 8,
-   "pinyin": "huì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "帮",
-   "tier": "ext",
+   "pinyin": "bāng",
    "band": 2,
    "unit": 8,
-   "pinyin": "bāng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "助",
-   "tier": "ext",
+   "pinyin": "zhù",
    "band": 2,
    "unit": 8,
-   "pinyin": "zhù",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "聪",
-   "tier": "ext",
+   "pinyin": "cōng",
    "band": 2,
    "unit": 8,
-   "pinyin": "cōng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "明",
-   "tier": "ext",
+   "pinyin": "míng",
    "band": 2,
    "unit": 8,
-   "pinyin": "míng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "区",
-   "tier": "core",
+   "pinyin": "qū",
    "band": 3,
    "unit": 1,
-   "pinyin": "qū",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "社",
-   "tier": "core",
+   "pinyin": "shè",
    "band": 3,
    "unit": 1,
-   "pinyin": "shè",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "近",
-   "tier": "core",
+   "pinyin": "jìn",
    "band": 3,
    "unit": 1,
-   "pinyin": "jìn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "远",
-   "tier": "core",
+   "pinyin": "yuǎn",
    "band": 3,
    "unit": 1,
-   "pinyin": "yuǎn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "边",
-   "tier": "core",
+   "pinyin": "biān",
    "band": 3,
    "unit": 1,
-   "pinyin": "biān",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "馆",
-   "tier": "core",
+   "pinyin": "guǎn",
    "band": 3,
    "unit": 1,
-   "pinyin": "guǎn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "银",
-   "tier": "core",
+   "pinyin": "yín",
    "band": 3,
    "unit": 1,
-   "pinyin": "yín",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "行",
-   "tier": "core",
+   "pinyin": "xíng / háng",
    "band": 3,
    "unit": 1,
-   "pinyin": "xíng / háng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "医",
-   "tier": "core",
+   "pinyin": "yī",
    "band": 3,
    "unit": 1,
-   "pinyin": "yī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "院",
-   "tier": "core",
+   "pinyin": "yuàn",
    "band": 3,
    "unit": 1,
-   "pinyin": "yuàn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "图",
-   "tier": "core",
+   "pinyin": "tú",
    "band": 3,
    "unit": 1,
-   "pinyin": "tú",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "邮",
-   "tier": "ext",
+   "pinyin": "yóu",
    "band": 3,
    "unit": 1,
-   "pinyin": "yóu",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "局",
-   "tier": "ext",
+   "pinyin": "jú",
    "band": 3,
    "unit": 1,
-   "pinyin": "jú",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "超",
-   "tier": "ext",
+   "pinyin": "chāo",
    "band": 3,
    "unit": 1,
-   "pinyin": "chāo",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "旁",
-   "tier": "ext",
+   "pinyin": "páng",
    "band": 3,
    "unit": 1,
-   "pinyin": "páng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "路",
-   "tier": "ext",
+   "pinyin": "lù",
    "band": 3,
    "unit": 1,
-   "pinyin": "lù",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "饭",
-   "tier": "core",
+   "pinyin": "fàn",
    "band": 3,
    "unit": 2,
-   "pinyin": "fàn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "身",
-   "tier": "core",
+   "pinyin": "shēn",
    "band": 3,
    "unit": 2,
-   "pinyin": "shēn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "体",
-   "tier": "core",
+   "pinyin": "tǐ",
    "band": 3,
    "unit": 2,
-   "pinyin": "tǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "健",
-   "tier": "core",
+   "pinyin": "jiàn",
    "band": 3,
    "unit": 2,
-   "pinyin": "jiàn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "康",
-   "tier": "core",
+   "pinyin": "kāng",
    "band": 3,
    "unit": 2,
-   "pinyin": "kāng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "常",
-   "tier": "core",
+   "pinyin": "cháng",
    "band": 3,
    "unit": 2,
-   "pinyin": "cháng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "营",
-   "tier": "core",
+   "pinyin": "yíng",
    "band": 3,
    "unit": 2,
-   "pinyin": "yíng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "养",
-   "tier": "core",
+   "pinyin": "yǎng",
    "band": 3,
    "unit": 2,
-   "pinyin": "yǎng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "蔬",
-   "tier": "core",
+   "pinyin": "shū",
    "band": 3,
    "unit": 2,
-   "pinyin": "shū",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "鲜",
-   "tier": "core",
+   "pinyin": "xiān",
    "band": 3,
    "unit": 2,
-   "pinyin": "xiān",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "得",
-   "tier": "core",
+   "pinyin": "dé / de",
    "band": 3,
    "unit": 2,
-   "pinyin": "dé / de",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "炼",
-   "tier": "ext",
+   "pinyin": "liàn",
    "band": 3,
    "unit": 2,
-   "pinyin": "liàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "渴",
-   "tier": "ext",
+   "pinyin": "kě",
    "band": 3,
    "unit": 2,
-   "pinyin": "kě",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "饿",
-   "tier": "ext",
+   "pinyin": "è",
    "band": 3,
    "unit": 2,
-   "pinyin": "è",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "瘦",
-   "tier": "ext",
+   "pinyin": "shòu",
    "band": 3,
    "unit": 2,
-   "pinyin": "shòu",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "胖",
-   "tier": "ext",
+   "pinyin": "pàng",
    "band": 3,
    "unit": 2,
-   "pinyin": "pàng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "旅",
-   "tier": "core",
+   "pinyin": "lǚ",
    "band": 3,
    "unit": 3,
-   "pinyin": "lǚ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "车",
-   "tier": "core",
+   "pinyin": "chē",
    "band": 3,
    "unit": 3,
-   "pinyin": "chē",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "汽",
-   "tier": "core",
+   "pinyin": "qì",
    "band": 3,
    "unit": 3,
-   "pinyin": "qì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "飞",
-   "tier": "core",
+   "pinyin": "fēi",
    "band": 3,
    "unit": 3,
-   "pinyin": "fēi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "机",
-   "tier": "core",
+   "pinyin": "jī",
    "band": 3,
    "unit": 3,
-   "pinyin": "jī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "票",
-   "tier": "core",
+   "pinyin": "piào",
    "band": 3,
    "unit": 3,
-   "pinyin": "piào",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "乘",
-   "tier": "core",
+   "pinyin": "chéng",
    "band": 3,
    "unit": 3,
-   "pinyin": "chéng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "开",
-   "tier": "core",
+   "pinyin": "kāi",
    "band": 3,
    "unit": 3,
-   "pinyin": "kāi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "骑",
-   "tier": "core",
+   "pinyin": "qí",
    "band": 3,
    "unit": 3,
-   "pinyin": "qí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "站",
-   "tier": "core",
+   "pinyin": "zhàn",
    "band": 3,
    "unit": 3,
-   "pinyin": "zhàn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "到",
-   "tier": "core",
+   "pinyin": "dào",
    "band": 3,
    "unit": 3,
-   "pinyin": "dào",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "铁",
-   "tier": "ext",
+   "pinyin": "tiě",
    "band": 3,
    "unit": 3,
-   "pinyin": "tiě",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "航",
-   "tier": "ext",
+   "pinyin": "háng",
    "band": 3,
    "unit": 3,
-   "pinyin": "háng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "照",
-   "tier": "ext",
+   "pinyin": "zhào",
    "band": 3,
    "unit": 3,
-   "pinyin": "zhào",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "签",
-   "tier": "ext",
+   "pinyin": "qiān",
    "band": 3,
    "unit": 3,
-   "pinyin": "qiān",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "途",
-   "tier": "ext",
+   "pinyin": "tú",
    "band": 3,
    "unit": 3,
-   "pinyin": "tú",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "国",
-   "tier": "core",
+   "pinyin": "guó",
    "band": 3,
    "unit": 4,
-   "pinyin": "guó",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "比",
-   "tier": "core",
+   "pinyin": "bǐ",
    "band": 3,
    "unit": 4,
-   "pinyin": "bǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "较",
-   "tier": "core",
+   "pinyin": "jiào",
    "band": 3,
    "unit": 4,
-   "pinyin": "jiào",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "跟",
-   "tier": "core",
+   "pinyin": "gēn",
    "band": 3,
    "unit": 4,
-   "pinyin": "gēn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "最",
-   "tier": "core",
+   "pinyin": "zuì",
    "band": 3,
    "unit": 4,
-   "pinyin": "zuì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "南",
-   "tier": "core",
+   "pinyin": "nán",
    "band": 3,
    "unit": 4,
-   "pinyin": "nán",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "北",
-   "tier": "core",
+   "pinyin": "běi",
    "band": 3,
    "unit": 4,
-   "pinyin": "běi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "东",
-   "tier": "core",
+   "pinyin": "dōng",
    "band": 3,
    "unit": 4,
-   "pinyin": "dōng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "西",
-   "tier": "core",
+   "pinyin": "xī",
    "band": 3,
    "unit": 4,
-   "pinyin": "xī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "样",
-   "tier": "core",
+   "pinyin": "yàng",
    "band": 3,
    "unit": 4,
-   "pinyin": "yàng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "别",
-   "tier": "core",
+   "pinyin": "bié",
    "band": 3,
    "unit": 4,
-   "pinyin": "bié",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "首",
-   "tier": "ext",
+   "pinyin": "shǒu",
    "band": 3,
    "unit": 4,
-   "pinyin": "shǒu",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "都",
-   "tier": "ext",
+   "pinyin": "dōu / dū",
    "band": 3,
    "unit": 4,
-   "pinyin": "dōu / dū",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "京",
-   "tier": "ext",
+   "pinyin": "jīng",
    "band": 3,
    "unit": 4,
-   "pinyin": "jīng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "万",
-   "tier": "ext",
+   "pinyin": "wàn",
    "band": 3,
    "unit": 4,
-   "pinyin": "wàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "亿",
-   "tier": "ext",
+   "pinyin": "yì",
    "band": 3,
    "unit": 4,
-   "pinyin": "yì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "故",
-   "tier": "core",
+   "pinyin": "gù",
    "band": 3,
    "unit": 5,
-   "pinyin": "gù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "事",
-   "tier": "core",
+   "pinyin": "shì",
    "band": 3,
    "unit": 5,
-   "pinyin": "shì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "传",
-   "tier": "core",
+   "pinyin": "chuán",
    "band": 3,
    "unit": 5,
-   "pinyin": "chuán",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "说",
-   "tier": "core",
+   "pinyin": "shuō",
    "band": 3,
    "unit": 5,
-   "pinyin": "shuō",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "王",
-   "tier": "core",
+   "pinyin": "wáng",
    "band": 3,
    "unit": 5,
-   "pinyin": "wáng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "从",
-   "tier": "core",
+   "pinyin": "cóng",
    "band": 3,
    "unit": 5,
-   "pinyin": "cóng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "前",
-   "tier": "core",
+   "pinyin": "qián",
    "band": 3,
    "unit": 5,
-   "pinyin": "qián",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "后",
-   "tier": "core",
+   "pinyin": "hòu",
    "band": 3,
    "unit": 5,
-   "pinyin": "hòu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "变",
-   "tier": "core",
+   "pinyin": "biàn",
    "band": 3,
    "unit": 5,
-   "pinyin": "biàn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "成",
-   "tier": "core",
+   "pinyin": "chéng",
    "band": 3,
    "unit": 5,
-   "pinyin": "chéng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "久",
-   "tier": "core",
+   "pinyin": "jiǔ",
    "band": 3,
    "unit": 5,
-   "pinyin": "jiǔ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "神",
-   "tier": "ext",
+   "pinyin": "shén",
    "band": 3,
    "unit": 5,
-   "pinyin": "shén",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "话",
-   "tier": "ext",
+   "pinyin": "huà",
    "band": 3,
    "unit": 5,
-   "pinyin": "huà",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "仙",
-   "tier": "ext",
+   "pinyin": "xiān",
    "band": 3,
    "unit": 5,
-   "pinyin": "xiān",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "完",
-   "tier": "ext",
+   "pinyin": "wán",
    "band": 3,
    "unit": 5,
-   "pinyin": "wán",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "怕",
-   "tier": "ext",
+   "pinyin": "pà",
    "band": 3,
    "unit": 5,
-   "pinyin": "pà",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "科",
-   "tier": "core",
+   "pinyin": "kē",
    "band": 3,
    "unit": 6,
-   "pinyin": "kē",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "技",
-   "tier": "core",
+   "pinyin": "jì",
    "band": 3,
    "unit": 6,
-   "pinyin": "jì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "电",
-   "tier": "core",
+   "pinyin": "diàn",
    "band": 3,
    "unit": 6,
-   "pinyin": "diàn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "脑",
-   "tier": "core",
+   "pinyin": "nǎo",
    "band": 3,
    "unit": 6,
-   "pinyin": "nǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "网",
-   "tier": "core",
+   "pinyin": "wǎng",
    "band": 3,
    "unit": 6,
-   "pinyin": "wǎng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "视",
-   "tier": "core",
+   "pinyin": "shì",
    "band": 3,
    "unit": 6,
-   "pinyin": "shì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "信",
-   "tier": "core",
+   "pinyin": "xìn",
    "band": 3,
    "unit": 6,
-   "pinyin": "xìn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "息",
-   "tier": "core",
+   "pinyin": "xī",
    "band": 3,
    "unit": 6,
-   "pinyin": "xī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "用",
-   "tier": "core",
+   "pinyin": "yòng",
    "band": 3,
    "unit": 6,
-   "pinyin": "yòng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "能",
-   "tier": "core",
+   "pinyin": "néng",
    "band": 3,
    "unit": 6,
-   "pinyin": "néng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "玩",
-   "tier": "core",
+   "pinyin": "wán",
    "band": 3,
    "unit": 6,
-   "pinyin": "wán",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "件",
-   "tier": "ext",
+   "pinyin": "jiàn",
    "band": 3,
    "unit": 6,
-   "pinyin": "jiàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "软",
-   "tier": "ext",
+   "pinyin": "ruǎn",
    "band": 3,
    "unit": 6,
-   "pinyin": "ruǎn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "屏",
-   "tier": "ext",
+   "pinyin": "píng",
    "band": 3,
    "unit": 6,
-   "pinyin": "píng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "聊",
-   "tier": "ext",
+   "pinyin": "liáo",
    "band": 3,
    "unit": 6,
-   "pinyin": "liáo",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "戏",
-   "tier": "ext",
+   "pinyin": "xì",
    "band": 3,
    "unit": 6,
-   "pinyin": "xì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "环",
-   "tier": "core",
+   "pinyin": "huán",
    "band": 3,
    "unit": 7,
-   "pinyin": "huán",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "境",
-   "tier": "core",
+   "pinyin": "jìng",
    "band": 3,
    "unit": 7,
-   "pinyin": "jìng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "保",
-   "tier": "core",
+   "pinyin": "bǎo",
    "band": 3,
    "unit": 7,
-   "pinyin": "bǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "护",
-   "tier": "core",
+   "pinyin": "hù",
    "band": 3,
    "unit": 7,
-   "pinyin": "hù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "树",
-   "tier": "core",
+   "pinyin": "shù",
    "band": 3,
    "unit": 7,
-   "pinyin": "shù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "草",
-   "tier": "core",
+   "pinyin": "cǎo",
    "band": 3,
    "unit": 7,
-   "pinyin": "cǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "净",
-   "tier": "core",
+   "pinyin": "jìng",
    "band": 3,
    "unit": 7,
-   "pinyin": "jìng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "垃",
-   "tier": "core",
+   "pinyin": "lā",
    "band": 3,
    "unit": 7,
-   "pinyin": "lā",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "圾",
-   "tier": "core",
+   "pinyin": "jī",
    "band": 3,
    "unit": 7,
-   "pinyin": "jī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "扔",
-   "tier": "core",
+   "pinyin": "rēng",
    "band": 3,
    "unit": 7,
-   "pinyin": "rēng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "空",
-   "tier": "core",
+   "pinyin": "kōng",
    "band": 3,
    "unit": 7,
-   "pinyin": "kōng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "染",
-   "tier": "ext",
+   "pinyin": "rǎn",
    "band": 3,
    "unit": 7,
-   "pinyin": "rǎn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "污",
-   "tier": "ext",
+   "pinyin": "wū",
    "band": 3,
    "unit": 7,
-   "pinyin": "wū",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "废",
-   "tier": "ext",
+   "pinyin": "fèi",
    "band": 3,
    "unit": 7,
-   "pinyin": "fèi",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "类",
-   "tier": "ext",
+   "pinyin": "lèi",
    "band": 3,
    "unit": 7,
-   "pinyin": "lèi",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "收",
-   "tier": "ext",
+   "pinyin": "shōu",
    "band": 3,
    "unit": 7,
-   "pinyin": "shōu",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "除",
-   "tier": "core",
+   "pinyin": "chú",
    "band": 3,
    "unit": 8,
-   "pinyin": "chú",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "夕",
-   "tier": "core",
+   "pinyin": "xī",
    "band": 3,
    "unit": 8,
-   "pinyin": "xī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "饺",
-   "tier": "core",
+   "pinyin": "jiǎo",
    "band": 3,
    "unit": 8,
-   "pinyin": "jiǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "拜",
-   "tier": "core",
+   "pinyin": "bài",
    "band": 3,
    "unit": 8,
-   "pinyin": "bài",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "俗",
-   "tier": "core",
+   "pinyin": "sú",
    "band": 3,
    "unit": 8,
-   "pinyin": "sú",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "联",
-   "tier": "core",
+   "pinyin": "lián",
    "band": 3,
    "unit": 8,
-   "pinyin": "lián",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "庆",
-   "tier": "core",
+   "pinyin": "qìng",
    "band": 3,
    "unit": 8,
-   "pinyin": "qìng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "祝",
-   "tier": "core",
+   "pinyin": "zhù",
    "band": 3,
    "unit": 8,
-   "pinyin": "zhù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "送",
-   "tier": "core",
+   "pinyin": "sòng",
    "band": 3,
    "unit": 8,
-   "pinyin": "sòng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "礼",
-   "tier": "core",
+   "pinyin": "lǐ",
    "band": 3,
    "unit": 8,
-   "pinyin": "lǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "物",
-   "tier": "core",
+   "pinyin": "wù",
    "band": 3,
    "unit": 8,
-   "pinyin": "wù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "宵",
-   "tier": "ext",
+   "pinyin": "xiāo",
    "band": 3,
    "unit": 8,
-   "pinyin": "xiāo",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "庙",
-   "tier": "ext",
+   "pinyin": "miào",
    "band": 3,
    "unit": 8,
-   "pinyin": "miào",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "舞",
-   "tier": "ext",
+   "pinyin": "wǔ",
    "band": 3,
    "unit": 8,
-   "pinyin": "wǔ",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "狮",
-   "tier": "ext",
+   "pinyin": "shī",
    "band": 3,
    "unit": 8,
-   "pinyin": "shī",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "压",
-   "tier": "ext",
+   "pinyin": "yā",
    "band": 3,
    "unit": 8,
-   "pinyin": "yā",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "将",
-   "tier": "core",
+   "pinyin": "jiāng",
    "band": 4,
    "unit": 1,
-   "pinyin": "jiāng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "来",
-   "tier": "core",
+   "pinyin": "lái",
    "band": 4,
    "unit": 1,
-   "pinyin": "lái",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "希",
-   "tier": "core",
+   "pinyin": "xī",
    "band": 4,
    "unit": 1,
-   "pinyin": "xī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "望",
-   "tier": "core",
+   "pinyin": "wàng",
    "band": 4,
    "unit": 1,
-   "pinyin": "wàng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "未",
-   "tier": "core",
+   "pinyin": "wèi",
    "band": 4,
    "unit": 1,
-   "pinyin": "wèi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "努",
-   "tier": "core",
+   "pinyin": "nǔ",
    "band": 4,
    "unit": 1,
-   "pinyin": "nǔ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "力",
-   "tier": "core",
+   "pinyin": "lì",
    "band": 4,
    "unit": 1,
-   "pinyin": "lì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "功",
-   "tier": "core",
+   "pinyin": "gōng",
    "band": 4,
    "unit": 1,
-   "pinyin": "gōng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "想",
-   "tier": "core",
+   "pinyin": "xiǎng",
    "band": 4,
    "unit": 1,
-   "pinyin": "xiǎng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "梦",
-   "tier": "core",
+   "pinyin": "mèng",
    "band": 4,
    "unit": 1,
-   "pinyin": "mèng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "业",
-   "tier": "core",
+   "pinyin": "yè",
    "band": 4,
    "unit": 1,
-   "pinyin": "yè",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "选",
-   "tier": "core",
+   "pinyin": "xuǎn",
    "band": 4,
    "unit": 1,
-   "pinyin": "xuǎn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "择",
-   "tier": "core",
+   "pinyin": "zé",
    "band": 4,
    "unit": 1,
-   "pinyin": "zé",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "愿",
-   "tier": "ext",
+   "pinyin": "yuàn",
    "band": 4,
    "unit": 1,
-   "pinyin": "yuàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "标",
-   "tier": "ext",
+   "pinyin": "biāo",
    "band": 4,
    "unit": 1,
-   "pinyin": "biāo",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "实",
-   "tier": "ext",
+   "pinyin": "shí",
    "band": 4,
    "unit": 1,
-   "pinyin": "shí",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "现",
-   "tier": "ext",
+   "pinyin": "xiàn",
    "band": 4,
    "unit": 1,
-   "pinyin": "xiàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "计",
-   "tier": "ext",
+   "pinyin": "jì",
    "band": 4,
    "unit": 1,
-   "pinyin": "jì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "划",
-   "tier": "ext",
+   "pinyin": "huà",
    "band": 4,
    "unit": 1,
-   "pinyin": "huà",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "媒",
-   "tier": "core",
+   "pinyin": "méi",
    "band": 4,
    "unit": 2,
-   "pinyin": "méi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "闻",
-   "tier": "core",
+   "pinyin": "wén",
    "band": 4,
    "unit": 2,
-   "pinyin": "wén",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "流",
-   "tier": "core",
+   "pinyin": "liú",
    "band": 4,
    "unit": 2,
-   "pinyin": "liú",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "音",
-   "tier": "core",
+   "pinyin": "yīn",
    "band": 4,
    "unit": 2,
-   "pinyin": "yīn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "影",
-   "tier": "core",
+   "pinyin": "yǐng",
    "band": 4,
    "unit": 2,
-   "pinyin": "yǐng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "响",
-   "tier": "core",
+   "pinyin": "xiǎng",
    "band": 4,
    "unit": 2,
-   "pinyin": "xiǎng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "台",
-   "tier": "core",
+   "pinyin": "tái",
    "band": 4,
    "unit": 2,
-   "pinyin": "tái",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "播",
-   "tier": "core",
+   "pinyin": "bō",
    "band": 4,
    "unit": 2,
-   "pinyin": "bō",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "星",
-   "tier": "core",
+   "pinyin": "xīng",
    "band": 4,
    "unit": 2,
-   "pinyin": "xīng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "迷",
-   "tier": "core",
+   "pinyin": "mí",
    "band": 4,
    "unit": 2,
-   "pinyin": "mí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "假",
-   "tier": "core",
+   "pinyin": "jiǎ",
    "band": 4,
    "unit": 2,
-   "pinyin": "jiǎ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "真",
-   "tier": "core",
+   "pinyin": "zhēn",
    "band": 4,
    "unit": 2,
-   "pinyin": "zhēn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "众",
-   "tier": "core",
+   "pinyin": "zhòng",
    "band": 4,
    "unit": 2,
-   "pinyin": "zhòng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "娱",
-   "tier": "ext",
+   "pinyin": "yú",
    "band": 4,
    "unit": 2,
-   "pinyin": "yú",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "剧",
-   "tier": "ext",
+   "pinyin": "jù",
    "band": 4,
    "unit": 2,
-   "pinyin": "jù",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "集",
-   "tier": "ext",
+   "pinyin": "jí",
    "band": 4,
    "unit": 2,
-   "pinyin": "jí",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "版",
-   "tier": "ext",
+   "pinyin": "bǎn",
    "band": 4,
    "unit": 2,
-   "pinyin": "bǎn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "粉",
-   "tier": "ext",
+   "pinyin": "fěn",
    "band": 4,
    "unit": 2,
-   "pinyin": "fěn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "评",
-   "tier": "ext",
+   "pinyin": "píng",
    "band": 4,
    "unit": 2,
-   "pinyin": "píng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "议",
-   "tier": "core",
+   "pinyin": "yì",
    "band": 4,
    "unit": 3,
-   "pinyin": "yì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "题",
-   "tier": "core",
+   "pinyin": "tí",
    "band": 4,
    "unit": 3,
-   "pinyin": "tí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "论",
-   "tier": "core",
+   "pinyin": "lùn",
    "band": 4,
    "unit": 3,
-   "pinyin": "lùn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "解",
-   "tier": "core",
+   "pinyin": "jiě",
    "band": 4,
    "unit": 3,
-   "pinyin": "jiě",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "决",
-   "tier": "core",
+   "pinyin": "jué",
    "band": 4,
    "unit": 3,
-   "pinyin": "jué",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "被",
-   "tier": "core",
+   "pinyin": "bèi",
    "band": 4,
    "unit": 3,
-   "pinyin": "bèi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "该",
-   "tier": "core",
+   "pinyin": "gāi",
    "band": 4,
    "unit": 3,
-   "pinyin": "gāi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "应",
-   "tier": "core",
+   "pinyin": "yīng",
    "band": 4,
    "unit": 3,
-   "pinyin": "yīng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "平",
-   "tier": "core",
+   "pinyin": "píng",
    "band": 4,
    "unit": 3,
-   "pinyin": "píng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "等",
-   "tier": "core",
+   "pinyin": "děng",
    "band": 4,
    "unit": 3,
-   "pinyin": "děng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "权",
-   "tier": "core",
+   "pinyin": "quán",
    "band": 4,
    "unit": 3,
-   "pinyin": "quán",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "利",
-   "tier": "core",
+   "pinyin": "lì",
    "band": 4,
    "unit": 3,
-   "pinyin": "lì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "法",
-   "tier": "core",
+   "pinyin": "fǎ",
    "band": 4,
    "unit": 3,
-   "pinyin": "fǎ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "讨",
-   "tier": "ext",
+   "pinyin": "tǎo",
    "band": 4,
    "unit": 3,
-   "pinyin": "tǎo",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "观",
-   "tier": "ext",
+   "pinyin": "guān",
    "band": 4,
    "unit": 3,
-   "pinyin": "guān",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "争",
-   "tier": "ext",
+   "pinyin": "zhēng",
    "band": 4,
    "unit": 3,
-   "pinyin": "zhēng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "持",
-   "tier": "ext",
+   "pinyin": "chí",
    "band": 4,
    "unit": 3,
-   "pinyin": "chí",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "反",
-   "tier": "ext",
+   "pinyin": "fǎn",
    "band": 4,
    "unit": 3,
-   "pinyin": "fǎn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "支",
-   "tier": "ext",
+   "pinyin": "zhī",
    "band": 4,
    "unit": 3,
-   "pinyin": "zhī",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "历",
-   "tier": "core",
+   "pinyin": "lì",
    "band": 4,
    "unit": 4,
-   "pinyin": "lì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "史",
-   "tier": "core",
+   "pinyin": "shǐ",
    "band": 4,
    "unit": 4,
-   "pinyin": "shǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "化",
-   "tier": "core",
+   "pinyin": "huà",
    "band": 4,
    "unit": 4,
-   "pinyin": "huà",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "统",
-   "tier": "core",
+   "pinyin": "tǒng",
    "band": 4,
    "unit": 4,
-   "pinyin": "tǒng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "展",
-   "tier": "core",
+   "pinyin": "zhǎn",
    "band": 4,
    "unit": 4,
-   "pinyin": "zhǎn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "代",
-   "tier": "core",
+   "pinyin": "dài",
    "band": 4,
    "unit": 4,
-   "pinyin": "dài",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "朝",
-   "tier": "core",
+   "pinyin": "cháo",
    "band": 4,
    "unit": 4,
-   "pinyin": "cháo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "帝",
-   "tier": "core",
+   "pinyin": "dì",
    "band": 4,
    "unit": 4,
-   "pinyin": "dì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "丝",
-   "tier": "core",
+   "pinyin": "sī",
    "band": 4,
    "unit": 4,
-   "pinyin": "sī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "绸",
-   "tier": "core",
+   "pinyin": "chóu",
    "band": 4,
    "unit": 4,
-   "pinyin": "chóu",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "古",
-   "tier": "core",
+   "pinyin": "gǔ",
    "band": 4,
    "unit": 4,
-   "pinyin": "gǔ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "遗",
-   "tier": "core",
+   "pinyin": "yí",
    "band": 4,
    "unit": 4,
-   "pinyin": "yí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "产",
-   "tier": "core",
+   "pinyin": "chǎn",
    "band": 4,
    "unit": 4,
-   "pinyin": "chǎn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "皇",
-   "tier": "ext",
+   "pinyin": "huáng",
    "band": 4,
    "unit": 4,
-   "pinyin": "huáng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "秦",
-   "tier": "ext",
+   "pinyin": "qín",
    "band": 4,
    "unit": 4,
-   "pinyin": "qín",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "唐",
-   "tier": "ext",
+   "pinyin": "táng",
    "band": 4,
    "unit": 4,
-   "pinyin": "táng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "汉",
-   "tier": "ext",
+   "pinyin": "hàn",
    "band": 4,
    "unit": 4,
-   "pinyin": "hàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "纪",
-   "tier": "ext",
+   "pinyin": "jì",
    "band": 4,
    "unit": 4,
-   "pinyin": "jì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "迹",
-   "tier": "ext",
+   "pinyin": "jì",
    "band": 4,
    "unit": 4,
-   "pinyin": "jì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "习",
-   "tier": "core",
+   "pinyin": "xí",
    "band": 4,
    "unit": 5,
-   "pinyin": "xí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "工",
-   "tier": "core",
+   "pinyin": "gōng",
    "band": 4,
    "unit": 5,
-   "pinyin": "gōng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "作",
-   "tier": "core",
+   "pinyin": "zuò",
    "band": 4,
    "unit": 5,
-   "pinyin": "zuò",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "职",
-   "tier": "core",
+   "pinyin": "zhí",
    "band": 4,
    "unit": 5,
-   "pinyin": "zhí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "找",
-   "tier": "core",
+   "pinyin": "zhǎo",
    "band": 4,
    "unit": 5,
-   "pinyin": "zhǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "司",
-   "tier": "core",
+   "pinyin": "sī",
    "band": 4,
    "unit": 5,
-   "pinyin": "sī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "经",
-   "tier": "core",
+   "pinyin": "jīng",
    "band": 4,
    "unit": 5,
-   "pinyin": "jīng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "验",
-   "tier": "core",
+   "pinyin": "yàn",
    "band": 4,
    "unit": 5,
-   "pinyin": "yàn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "聘",
-   "tier": "core",
+   "pinyin": "pìn",
    "band": 4,
    "unit": 5,
-   "pinyin": "pìn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "薪",
-   "tier": "core",
+   "pinyin": "xīn",
    "band": 4,
    "unit": 5,
-   "pinyin": "xīn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "份",
-   "tier": "core",
+   "pinyin": "fèn",
    "band": 4,
    "unit": 5,
-   "pinyin": "fèn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "适",
-   "tier": "core",
+   "pinyin": "shì",
    "band": 4,
    "unit": 5,
-   "pinyin": "shì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "合",
-   "tier": "core",
+   "pinyin": "hé",
    "band": 4,
    "unit": 5,
-   "pinyin": "hé",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "简",
-   "tier": "ext",
+   "pinyin": "jiǎn",
    "band": 4,
    "unit": 5,
-   "pinyin": "jiǎn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "申",
-   "tier": "ext",
+   "pinyin": "shēn",
    "band": 4,
    "unit": 5,
-   "pinyin": "shēn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "请",
-   "tier": "ext",
+   "pinyin": "qǐng",
    "band": 4,
    "unit": 5,
-   "pinyin": "qǐng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "资",
-   "tier": "ext",
+   "pinyin": "zī",
    "band": 4,
    "unit": 5,
-   "pinyin": "zī",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "退",
-   "tier": "ext",
+   "pinyin": "tuì",
    "band": 4,
    "unit": 5,
-   "pinyin": "tuì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "休",
-   "tier": "ext",
+   "pinyin": "xiū",
    "band": 4,
    "unit": 5,
-   "pinyin": "xiū",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "跨",
-   "tier": "core",
+   "pinyin": "kuà",
    "band": 4,
    "unit": 6,
-   "pinyin": "kuà",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "认",
-   "tier": "core",
+   "pinyin": "rèn",
    "band": 4,
    "unit": 6,
-   "pinyin": "rèn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "识",
-   "tier": "core",
+   "pinyin": "shí",
    "band": 4,
    "unit": 6,
-   "pinyin": "shí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "己",
-   "tier": "core",
+   "pinyin": "jǐ",
    "band": 4,
    "unit": 6,
-   "pinyin": "jǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "属",
-   "tier": "core",
+   "pinyin": "shǔ",
    "band": 4,
    "unit": 6,
-   "pinyin": "shǔ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "既",
-   "tier": "core",
+   "pinyin": "jì",
    "band": 4,
    "unit": 6,
-   "pinyin": "jì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "根",
-   "tier": "core",
+   "pinyin": "gēn",
    "band": 4,
    "unit": 6,
-   "pinyin": "gēn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "融",
-   "tier": "core",
+   "pinyin": "róng",
    "band": 4,
    "unit": 6,
-   "pinyin": "róng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "移",
-   "tier": "core",
+   "pinyin": "yí",
    "band": 4,
    "unit": 6,
-   "pinyin": "yí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "民",
-   "tier": "core",
+   "pinyin": "mín",
    "band": 4,
    "unit": 6,
-   "pinyin": "mín",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "籍",
-   "tier": "core",
+   "pinyin": "jí",
    "band": 4,
    "unit": 6,
-   "pinyin": "jí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "华",
-   "tier": "core",
+   "pinyin": "huá",
    "band": 4,
    "unit": 6,
-   "pinyin": "huá",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "侨",
-   "tier": "core",
+   "pinyin": "qiáo",
    "band": 4,
    "unit": 6,
-   "pinyin": "qiáo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "裔",
-   "tier": "ext",
+   "pinyin": "yì",
    "band": 4,
    "unit": 6,
-   "pinyin": "yì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "异",
-   "tier": "ext",
+   "pinyin": "yì",
    "band": 4,
    "unit": 6,
-   "pinyin": "yì",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "乡",
-   "tier": "ext",
+   "pinyin": "xiāng",
    "band": 4,
    "unit": 6,
-   "pinyin": "xiāng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "祖",
-   "tier": "ext",
+   "pinyin": "zǔ",
    "band": 4,
    "unit": 6,
-   "pinyin": "zǔ",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "彼",
-   "tier": "ext",
+   "pinyin": "bǐ",
    "band": 4,
    "unit": 6,
-   "pinyin": "bǐ",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "此",
-   "tier": "ext",
+   "pinyin": "cǐ",
    "band": 4,
    "unit": 6,
-   "pinyin": "cǐ",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "诗",
-   "tier": "core",
+   "pinyin": "shī",
    "band": 4,
    "unit": 7,
-   "pinyin": "shī",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "词",
-   "tier": "core",
+   "pinyin": "cí",
    "band": 4,
    "unit": 7,
-   "pinyin": "cí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "表",
-   "tier": "core",
+   "pinyin": "biǎo",
    "band": 4,
    "unit": 7,
-   "pinyin": "biǎo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "达",
-   "tier": "core",
+   "pinyin": "dá",
    "band": 4,
    "unit": 7,
-   "pinyin": "dá",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "描",
-   "tier": "core",
+   "pinyin": "miáo",
    "band": 4,
    "unit": 7,
-   "pinyin": "miáo",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "艺",
-   "tier": "core",
+   "pinyin": "yì",
    "band": 4,
    "unit": 7,
-   "pinyin": "yì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "术",
-   "tier": "core",
+   "pinyin": "shù",
    "band": 4,
    "unit": 7,
-   "pinyin": "shù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "情",
-   "tier": "core",
+   "pinyin": "qíng",
    "band": 4,
    "unit": 7,
-   "pinyin": "qíng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "景",
-   "tier": "core",
+   "pinyin": "jǐng",
    "band": 4,
    "unit": 7,
-   "pinyin": "jǐng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "意",
-   "tier": "core",
+   "pinyin": "yì",
    "band": 4,
    "unit": 7,
-   "pinyin": "yì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "美",
-   "tier": "core",
+   "pinyin": "měi",
    "band": 4,
    "unit": 7,
-   "pinyin": "měi",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "句",
-   "tier": "core",
+   "pinyin": "jù",
    "band": 4,
    "unit": 7,
-   "pinyin": "jù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "段",
-   "tier": "core",
+   "pinyin": "duàn",
    "band": 4,
    "unit": 7,
-   "pinyin": "duàn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "散",
-   "tier": "ext",
+   "pinyin": "sàn",
    "band": 4,
    "unit": 7,
-   "pinyin": "sàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "篇",
-   "tier": "ext",
+   "pinyin": "piān",
    "band": 4,
    "unit": 7,
-   "pinyin": "piān",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "韵",
-   "tier": "ext",
+   "pinyin": "yùn",
    "band": 4,
    "unit": 7,
-   "pinyin": "yùn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "律",
-   "tier": "ext",
+   "pinyin": "lǜ",
    "band": 4,
    "unit": 7,
-   "pinyin": "lǜ",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "喻",
-   "tier": "ext",
+   "pinyin": "yù",
    "band": 4,
    "unit": 7,
-   "pinyin": "yù",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "仿",
-   "tier": "ext",
+   "pinyin": "fǎng",
    "band": 4,
    "unit": 7,
-   "pinyin": "fǎng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "演",
-   "tier": "core",
+   "pinyin": "yǎn",
    "band": 4,
    "unit": 8,
-   "pinyin": "yǎn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "讲",
-   "tier": "core",
+   "pinyin": "jiǎng",
    "band": 4,
    "unit": 8,
-   "pinyin": "jiǎng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "顺",
-   "tier": "core",
+   "pinyin": "shùn",
    "band": 4,
    "unit": 8,
-   "pinyin": "shùn",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "其",
-   "tier": "core",
+   "pinyin": "qí",
    "band": 4,
    "unit": 8,
-   "pinyin": "qí",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "总",
-   "tier": "core",
+   "pinyin": "zǒng",
    "band": 4,
    "unit": 8,
-   "pinyin": "zǒng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "结",
-   "tier": "core",
+   "pinyin": "jié",
    "band": 4,
    "unit": 8,
-   "pinyin": "jié",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "始",
-   "tier": "core",
+   "pinyin": "shǐ",
    "band": 4,
    "unit": 8,
-   "pinyin": "shǐ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "终",
-   "tier": "core",
+   "pinyin": "zhōng",
    "band": 4,
    "unit": 8,
-   "pinyin": "zhōng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "据",
-   "tier": "core",
+   "pinyin": "jù",
    "band": 4,
    "unit": 8,
-   "pinyin": "jù",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "例",
-   "tier": "core",
+   "pinyin": "lì",
    "band": 4,
    "unit": 8,
-   "pinyin": "lì",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "如",
-   "tier": "core",
+   "pinyin": "rú",
    "band": 4,
    "unit": 8,
-   "pinyin": "rú",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "清",
-   "tier": "core",
+   "pinyin": "qīng",
    "band": 4,
    "unit": 8,
-   "pinyin": "qīng",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "楚",
-   "tier": "core",
+   "pinyin": "chǔ",
    "band": 4,
    "unit": 8,
-   "pinyin": "chǔ",
-   "meaning_en": null
+   "tier": "core"
   },
   {
    "character": "稿",
-   "tier": "ext",
+   "pinyin": "gǎo",
    "band": 4,
    "unit": 8,
-   "pinyin": "gǎo",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "辩",
-   "tier": "ext",
+   "pinyin": "biàn",
    "band": 4,
    "unit": 8,
-   "pinyin": "biàn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "吸",
-   "tier": "ext",
+   "pinyin": "xī",
    "band": 4,
    "unit": 8,
-   "pinyin": "xī",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "引",
-   "tier": "ext",
+   "pinyin": "yǐn",
    "band": 4,
    "unit": 8,
-   "pinyin": "yǐn",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "停",
-   "tier": "ext",
+   "pinyin": "tíng",
    "band": 4,
    "unit": 8,
-   "pinyin": "tíng",
-   "meaning_en": null
+   "tier": "ext"
   },
   {
    "character": "顿",
-   "tier": "ext",
+   "pinyin": "dùn",
    "band": 4,
    "unit": 8,
-   "pinyin": "dùn",
-   "meaning_en": null
+   "tier": "ext"
   }
  ]
 }

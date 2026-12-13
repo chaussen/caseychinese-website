@@ -1,0 +1,3314 @@
+{
+ "version": "2.0",
+ "date": "2026-08-22",
+ "purpose": "Master W-character progression for the full-series rebuild. Single source of truth for which character is Write-taught where. No character appears twice: later units recycle earlier characters in texts and exercises as review, never as a new card. Glosses, 组词, 例句 and etymology are authored at unit-build time, not here.",
+ "targets_per_unit": {
+  "band_1": {
+   "core": 7,
+   "ext": 3
+  },
+  "band_2": {
+   "core": 9,
+   "ext": 4
+  },
+  "band_3": {
+   "core": 11,
+   "ext": 5
+  },
+  "band_4": {
+   "core": 13,
+   "ext": 6
+  }
+ },
+ "totals": {
+  "band_1": 80,
+  "band_2": 104,
+  "band_3": 128,
+  "band_4": 152,
+  "series_distinct_W": 464
+ },
+ "unit_themes": {
+  "B1U1": "你好 Hello!",
+  "B1U2": "我的家 My Family",
+  "B1U3": "数字与颜色 Numbers & Colours",
+  "B1U4": "我的身体 My Body",
+  "B1U5": "动物朋友 Animal Friends",
+  "B1U6": "好吃的 Yummy Food",
+  "B1U7": "我的教室 My Classroom",
+  "B1U8": "春节 Spring Festival",
+  "B2U1": "我的一天 My Day",
+  "B2U2": "我的学校 My School",
+  "B2U3": "天气与季节 Weather & Seasons",
+  "B2U4": "活动与运动 Hobbies & Sport",
+  "B2U5": "在澳大利亚 Life in Australia",
+  "B2U6": "购物 Shopping & Money",
+  "B2U7": "中秋与端午 Mid-Autumn & Dragon Boat",
+  "B2U8": "我的朋友 My Friends",
+  "B3U1": "我的社区 My Community",
+  "B3U2": "饮食和健康 Food & Health",
+  "B3U3": "旅行 Travel & Transport",
+  "B3U4": "中国和澳大利亚 Two Countries",
+  "B3U5": "故事和传说 Stories & Legends",
+  "B3U6": "科技和生活 Tech in Daily Life",
+  "B3U7": "保护环境 Protect the Environment",
+  "B3U8": "节日文化 Festivals in Depth",
+  "B4U1": "我的未来 My Future",
+  "B4U2": "媒体与流行文化 Media & Pop Culture",
+  "B4U3": "社会议题 Social Issues",
+  "B4U4": "历史与文化 History & Culture",
+  "B4U5": "学习与工作 Study & Work",
+  "B4U6": "跨文化身份 Intercultural Identity",
+  "B4U7": "文学与艺术 Literature & Art",
+  "B4U8": "演讲与表达 Presentation & Speaking"
+ },
+ "characters": [
+  {
+   "character": "你",
+   "pinyin": "nǐ",
+   "band": 1,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "好",
+   "pinyin": "hǎo",
+   "band": 1,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "我",
+   "pinyin": "wǒ",
+   "band": 1,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "是",
+   "pinyin": "shì",
+   "band": 1,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "叫",
+   "pinyin": "jiào",
+   "band": 1,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "人",
+   "pinyin": "rén",
+   "band": 1,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "再",
+   "pinyin": "zài",
+   "band": 1,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "见",
+   "pinyin": "jiàn",
+   "band": 1,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "他",
+   "pinyin": "tā",
+   "band": 1,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "她",
+   "pinyin": "tā",
+   "band": 1,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "的",
+   "pinyin": "de",
+   "band": 1,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "爸",
+   "pinyin": "bà",
+   "band": 1,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "妈",
+   "pinyin": "mā",
+   "band": 1,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "家",
+   "pinyin": "jiā",
+   "band": 1,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "有",
+   "pinyin": "yǒu",
+   "band": 1,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "几",
+   "pinyin": "jǐ",
+   "band": 1,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "口",
+   "pinyin": "kǒu",
+   "band": 1,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "哥",
+   "pinyin": "gē",
+   "band": 1,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "姐",
+   "pinyin": "jiě",
+   "band": 1,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "弟",
+   "pinyin": "dì",
+   "band": 1,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "一",
+   "pinyin": "yī",
+   "band": 1,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "二",
+   "pinyin": "èr",
+   "band": 1,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "三",
+   "pinyin": "sān",
+   "band": 1,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "四",
+   "pinyin": "sì",
+   "band": 1,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "五",
+   "pinyin": "wǔ",
+   "band": 1,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "六",
+   "pinyin": "liù",
+   "band": 1,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "十",
+   "pinyin": "shí",
+   "band": 1,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "七",
+   "pinyin": "qī",
+   "band": 1,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "八",
+   "pinyin": "bā",
+   "band": 1,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "九",
+   "pinyin": "jiǔ",
+   "band": 1,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "头",
+   "pinyin": "tóu",
+   "band": 1,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "手",
+   "pinyin": "shǒu",
+   "band": 1,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "目",
+   "pinyin": "mù",
+   "band": 1,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "耳",
+   "pinyin": "ěr",
+   "band": 1,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "大",
+   "pinyin": "dà",
+   "band": 1,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "小",
+   "pinyin": "xiǎo",
+   "band": 1,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "足",
+   "pinyin": "zú",
+   "band": 1,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "长",
+   "pinyin": "cháng / zhǎng",
+   "band": 1,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "毛",
+   "pinyin": "máo",
+   "band": 1,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "牙",
+   "pinyin": "yá",
+   "band": 1,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "马",
+   "pinyin": "mǎ",
+   "band": 1,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "鸟",
+   "pinyin": "niǎo",
+   "band": 1,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "鱼",
+   "pinyin": "yú",
+   "band": 1,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "虫",
+   "pinyin": "chóng",
+   "band": 1,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "猫",
+   "pinyin": "māo",
+   "band": 1,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "狗",
+   "pinyin": "gǒu",
+   "band": 1,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "爱",
+   "pinyin": "ài",
+   "band": 1,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "兔",
+   "pinyin": "tù",
+   "band": 1,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "牛",
+   "pinyin": "niú",
+   "band": 1,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "羊",
+   "pinyin": "yáng",
+   "band": 1,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "吃",
+   "pinyin": "chī",
+   "band": 1,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "喝",
+   "pinyin": "hē",
+   "band": 1,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "米",
+   "pinyin": "mǐ",
+   "band": 1,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "水",
+   "pinyin": "shuǐ",
+   "band": 1,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "果",
+   "pinyin": "guǒ",
+   "band": 1,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "菜",
+   "pinyin": "cài",
+   "band": 1,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "肉",
+   "pinyin": "ròu",
+   "band": 1,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "面",
+   "pinyin": "miàn",
+   "band": 1,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "蛋",
+   "pinyin": "dàn",
+   "band": 1,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "包",
+   "pinyin": "bāo",
+   "band": 1,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "书",
+   "pinyin": "shū",
+   "band": 1,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "笔",
+   "pinyin": "bǐ",
+   "band": 1,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "门",
+   "pinyin": "mén",
+   "band": 1,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "上",
+   "pinyin": "shàng",
+   "band": 1,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "下",
+   "pinyin": "xià",
+   "band": 1,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "中",
+   "pinyin": "zhōng",
+   "band": 1,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "看",
+   "pinyin": "kàn",
+   "band": 1,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "写",
+   "pinyin": "xiě",
+   "band": 1,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "坐",
+   "pinyin": "zuò",
+   "band": 1,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "纸",
+   "pinyin": "zhǐ",
+   "band": 1,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "春",
+   "pinyin": "chūn",
+   "band": 1,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "节",
+   "pinyin": "jié",
+   "band": 1,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "年",
+   "pinyin": "nián",
+   "band": 1,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "红",
+   "pinyin": "hóng",
+   "band": 1,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "火",
+   "pinyin": "huǒ",
+   "band": 1,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "乐",
+   "pinyin": "lè / yuè",
+   "band": 1,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "龙",
+   "pinyin": "lóng",
+   "band": 1,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "灯",
+   "pinyin": "dēng",
+   "band": 1,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "新",
+   "pinyin": "xīn",
+   "band": 1,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "岁",
+   "pinyin": "suì",
+   "band": 1,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "天",
+   "pinyin": "tiān",
+   "band": 2,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "早",
+   "pinyin": "zǎo",
+   "band": 2,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "晚",
+   "pinyin": "wǎn",
+   "band": 2,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "时",
+   "pinyin": "shí",
+   "band": 2,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "候",
+   "pinyin": "hòu",
+   "band": 2,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "点",
+   "pinyin": "diǎn",
+   "band": 2,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "分",
+   "pinyin": "fēn",
+   "band": 2,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "起",
+   "pinyin": "qǐ",
+   "band": 2,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "睡",
+   "pinyin": "shuì",
+   "band": 2,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "半",
+   "pinyin": "bàn",
+   "band": 2,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "午",
+   "pinyin": "wǔ",
+   "band": 2,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "床",
+   "pinyin": "chuáng",
+   "band": 2,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "刷",
+   "pinyin": "shuā",
+   "band": 2,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "学",
+   "pinyin": "xué",
+   "band": 2,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "校",
+   "pinyin": "xiào",
+   "band": 2,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "同",
+   "pinyin": "tóng",
+   "band": 2,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "老",
+   "pinyin": "lǎo",
+   "band": 2,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "师",
+   "pinyin": "shī",
+   "band": 2,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "生",
+   "pinyin": "shēng",
+   "band": 2,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "课",
+   "pinyin": "kè",
+   "band": 2,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "文",
+   "pinyin": "wén",
+   "band": 2,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "字",
+   "pinyin": "zì",
+   "band": 2,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "班",
+   "pinyin": "bān",
+   "band": 2,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "教",
+   "pinyin": "jiāo / jiào",
+   "band": 2,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "室",
+   "pinyin": "shì",
+   "band": 2,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "读",
+   "pinyin": "dú",
+   "band": 2,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "气",
+   "pinyin": "qì",
+   "band": 2,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "冷",
+   "pinyin": "lěng",
+   "band": 2,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "热",
+   "pinyin": "rè",
+   "band": 2,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "风",
+   "pinyin": "fēng",
+   "band": 2,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "雨",
+   "pinyin": "yǔ",
+   "band": 2,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "雪",
+   "pinyin": "xuě",
+   "band": 2,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "夏",
+   "pinyin": "xià",
+   "band": 2,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "秋",
+   "pinyin": "qiū",
+   "band": 2,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "冬",
+   "pinyin": "dōng",
+   "band": 2,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "阴",
+   "pinyin": "yīn",
+   "band": 2,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "晴",
+   "pinyin": "qíng",
+   "band": 2,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "季",
+   "pinyin": "jì",
+   "band": 2,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "云",
+   "pinyin": "yún",
+   "band": 2,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "打",
+   "pinyin": "dǎ",
+   "band": 2,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "球",
+   "pinyin": "qiú",
+   "band": 2,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "跑",
+   "pinyin": "pǎo",
+   "band": 2,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "跳",
+   "pinyin": "tiào",
+   "band": 2,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "游",
+   "pinyin": "yóu",
+   "band": 2,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "泳",
+   "pinyin": "yǒng",
+   "band": 2,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "踢",
+   "pinyin": "tī",
+   "band": 2,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "运",
+   "pinyin": "yùn",
+   "band": 2,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "动",
+   "pinyin": "dòng",
+   "band": 2,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "步",
+   "pinyin": "bù",
+   "band": 2,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "唱",
+   "pinyin": "chàng",
+   "band": 2,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "歌",
+   "pinyin": "gē",
+   "band": 2,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "画",
+   "pinyin": "huà",
+   "band": 2,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "在",
+   "pinyin": "zài",
+   "band": 2,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "住",
+   "pinyin": "zhù",
+   "band": 2,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "澳",
+   "pinyin": "ào",
+   "band": 2,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "洲",
+   "pinyin": "zhōu",
+   "band": 2,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "海",
+   "pinyin": "hǎi",
+   "band": 2,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "山",
+   "pinyin": "shān",
+   "band": 2,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "城",
+   "pinyin": "chéng",
+   "band": 2,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "市",
+   "pinyin": "shì",
+   "band": 2,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "地",
+   "pinyin": "dì / de",
+   "band": 2,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "街",
+   "pinyin": "jiē",
+   "band": 2,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "公",
+   "pinyin": "gōng",
+   "band": 2,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "园",
+   "pinyin": "yuán",
+   "band": 2,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "河",
+   "pinyin": "hé",
+   "band": 2,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "买",
+   "pinyin": "mǎi",
+   "band": 2,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "卖",
+   "pinyin": "mài",
+   "band": 2,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "钱",
+   "pinyin": "qián",
+   "band": 2,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "多",
+   "pinyin": "duō",
+   "band": 2,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "少",
+   "pinyin": "shǎo",
+   "band": 2,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "块",
+   "pinyin": "kuài",
+   "band": 2,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "元",
+   "pinyin": "yuán",
+   "band": 2,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "贵",
+   "pinyin": "guì",
+   "band": 2,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "要",
+   "pinyin": "yào",
+   "band": 2,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "店",
+   "pinyin": "diàn",
+   "band": 2,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "便",
+   "pinyin": "biàn / pián",
+   "band": 2,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "宜",
+   "pinyin": "yí",
+   "band": 2,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "角",
+   "pinyin": "jiǎo",
+   "band": 2,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "月",
+   "pinyin": "yuè",
+   "band": 2,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "饼",
+   "pinyin": "bǐng",
+   "band": 2,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "甜",
+   "pinyin": "tián",
+   "band": 2,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "船",
+   "pinyin": "chuán",
+   "band": 2,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "圆",
+   "pinyin": "yuán",
+   "band": 2,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "团",
+   "pinyin": "tuán",
+   "band": 2,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "过",
+   "pinyin": "guò",
+   "band": 2,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "亮",
+   "pinyin": "liàng",
+   "band": 2,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "吗",
+   "pinyin": "ma",
+   "band": 2,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "端",
+   "pinyin": "duān",
+   "band": 2,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "粽",
+   "pinyin": "zòng",
+   "band": 2,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "赛",
+   "pinyin": "sài",
+   "band": 2,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "思",
+   "pinyin": "sī",
+   "band": 2,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "朋",
+   "pinyin": "péng",
+   "band": 2,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "友",
+   "pinyin": "yǒu",
+   "band": 2,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "高",
+   "pinyin": "gāo",
+   "band": 2,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "矮",
+   "pinyin": "ǎi",
+   "band": 2,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "和",
+   "pinyin": "hé",
+   "band": 2,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "很",
+   "pinyin": "hěn",
+   "band": 2,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "喜",
+   "pinyin": "xǐ",
+   "band": 2,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "欢",
+   "pinyin": "huān",
+   "band": 2,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "会",
+   "pinyin": "huì",
+   "band": 2,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "帮",
+   "pinyin": "bāng",
+   "band": 2,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "助",
+   "pinyin": "zhù",
+   "band": 2,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "聪",
+   "pinyin": "cōng",
+   "band": 2,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "明",
+   "pinyin": "míng",
+   "band": 2,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "区",
+   "pinyin": "qū",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "社",
+   "pinyin": "shè",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "近",
+   "pinyin": "jìn",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "远",
+   "pinyin": "yuǎn",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "边",
+   "pinyin": "biān",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "馆",
+   "pinyin": "guǎn",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "银",
+   "pinyin": "yín",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "行",
+   "pinyin": "xíng / háng",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "医",
+   "pinyin": "yī",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "院",
+   "pinyin": "yuàn",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "图",
+   "pinyin": "tú",
+   "band": 3,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "邮",
+   "pinyin": "yóu",
+   "band": 3,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "局",
+   "pinyin": "jú",
+   "band": 3,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "超",
+   "pinyin": "chāo",
+   "band": 3,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "旁",
+   "pinyin": "páng",
+   "band": 3,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "路",
+   "pinyin": "lù",
+   "band": 3,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "饭",
+   "pinyin": "fàn",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "身",
+   "pinyin": "shēn",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "体",
+   "pinyin": "tǐ",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "健",
+   "pinyin": "jiàn",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "康",
+   "pinyin": "kāng",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "常",
+   "pinyin": "cháng",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "营",
+   "pinyin": "yíng",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "养",
+   "pinyin": "yǎng",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "蔬",
+   "pinyin": "shū",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "鲜",
+   "pinyin": "xiān",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "得",
+   "pinyin": "dé / de",
+   "band": 3,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "炼",
+   "pinyin": "liàn",
+   "band": 3,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "渴",
+   "pinyin": "kě",
+   "band": 3,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "饿",
+   "pinyin": "è",
+   "band": 3,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "瘦",
+   "pinyin": "shòu",
+   "band": 3,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "胖",
+   "pinyin": "pàng",
+   "band": 3,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "旅",
+   "pinyin": "lǚ",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "车",
+   "pinyin": "chē",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "汽",
+   "pinyin": "qì",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "飞",
+   "pinyin": "fēi",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "机",
+   "pinyin": "jī",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "票",
+   "pinyin": "piào",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "乘",
+   "pinyin": "chéng",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "开",
+   "pinyin": "kāi",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "骑",
+   "pinyin": "qí",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "站",
+   "pinyin": "zhàn",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "到",
+   "pinyin": "dào",
+   "band": 3,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "铁",
+   "pinyin": "tiě",
+   "band": 3,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "航",
+   "pinyin": "háng",
+   "band": 3,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "照",
+   "pinyin": "zhào",
+   "band": 3,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "签",
+   "pinyin": "qiān",
+   "band": 3,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "途",
+   "pinyin": "tú",
+   "band": 3,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "国",
+   "pinyin": "guó",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "比",
+   "pinyin": "bǐ",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "较",
+   "pinyin": "jiào",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "跟",
+   "pinyin": "gēn",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "最",
+   "pinyin": "zuì",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "南",
+   "pinyin": "nán",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "北",
+   "pinyin": "běi",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "东",
+   "pinyin": "dōng",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "西",
+   "pinyin": "xī",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "样",
+   "pinyin": "yàng",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "别",
+   "pinyin": "bié",
+   "band": 3,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "首",
+   "pinyin": "shǒu",
+   "band": 3,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "都",
+   "pinyin": "dōu / dū",
+   "band": 3,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "京",
+   "pinyin": "jīng",
+   "band": 3,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "万",
+   "pinyin": "wàn",
+   "band": 3,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "亿",
+   "pinyin": "yì",
+   "band": 3,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "故",
+   "pinyin": "gù",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "事",
+   "pinyin": "shì",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "传",
+   "pinyin": "chuán",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "说",
+   "pinyin": "shuō",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "王",
+   "pinyin": "wáng",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "从",
+   "pinyin": "cóng",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "前",
+   "pinyin": "qián",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "后",
+   "pinyin": "hòu",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "变",
+   "pinyin": "biàn",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "成",
+   "pinyin": "chéng",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "久",
+   "pinyin": "jiǔ",
+   "band": 3,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "神",
+   "pinyin": "shén",
+   "band": 3,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "话",
+   "pinyin": "huà",
+   "band": 3,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "仙",
+   "pinyin": "xiān",
+   "band": 3,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "完",
+   "pinyin": "wán",
+   "band": 3,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "怕",
+   "pinyin": "pà",
+   "band": 3,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "科",
+   "pinyin": "kē",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "技",
+   "pinyin": "jì",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "电",
+   "pinyin": "diàn",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "脑",
+   "pinyin": "nǎo",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "网",
+   "pinyin": "wǎng",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "视",
+   "pinyin": "shì",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "信",
+   "pinyin": "xìn",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "息",
+   "pinyin": "xī",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "用",
+   "pinyin": "yòng",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "能",
+   "pinyin": "néng",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "玩",
+   "pinyin": "wán",
+   "band": 3,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "件",
+   "pinyin": "jiàn",
+   "band": 3,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "软",
+   "pinyin": "ruǎn",
+   "band": 3,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "屏",
+   "pinyin": "píng",
+   "band": 3,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "聊",
+   "pinyin": "liáo",
+   "band": 3,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "戏",
+   "pinyin": "xì",
+   "band": 3,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "环",
+   "pinyin": "huán",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "境",
+   "pinyin": "jìng",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "保",
+   "pinyin": "bǎo",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "护",
+   "pinyin": "hù",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "树",
+   "pinyin": "shù",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "草",
+   "pinyin": "cǎo",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "净",
+   "pinyin": "jìng",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "垃",
+   "pinyin": "lā",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "圾",
+   "pinyin": "jī",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "扔",
+   "pinyin": "rēng",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "空",
+   "pinyin": "kōng",
+   "band": 3,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "染",
+   "pinyin": "rǎn",
+   "band": 3,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "污",
+   "pinyin": "wū",
+   "band": 3,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "废",
+   "pinyin": "fèi",
+   "band": 3,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "类",
+   "pinyin": "lèi",
+   "band": 3,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "收",
+   "pinyin": "shōu",
+   "band": 3,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "除",
+   "pinyin": "chú",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "夕",
+   "pinyin": "xī",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "饺",
+   "pinyin": "jiǎo",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "拜",
+   "pinyin": "bài",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "俗",
+   "pinyin": "sú",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "联",
+   "pinyin": "lián",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "庆",
+   "pinyin": "qìng",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "祝",
+   "pinyin": "zhù",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "送",
+   "pinyin": "sòng",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "礼",
+   "pinyin": "lǐ",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "物",
+   "pinyin": "wù",
+   "band": 3,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "宵",
+   "pinyin": "xiāo",
+   "band": 3,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "庙",
+   "pinyin": "miào",
+   "band": 3,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "舞",
+   "pinyin": "wǔ",
+   "band": 3,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "狮",
+   "pinyin": "shī",
+   "band": 3,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "压",
+   "pinyin": "yā",
+   "band": 3,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "将",
+   "pinyin": "jiāng",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "来",
+   "pinyin": "lái",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "希",
+   "pinyin": "xī",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "望",
+   "pinyin": "wàng",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "未",
+   "pinyin": "wèi",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "努",
+   "pinyin": "nǔ",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "力",
+   "pinyin": "lì",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "功",
+   "pinyin": "gōng",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "想",
+   "pinyin": "xiǎng",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "梦",
+   "pinyin": "mèng",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "业",
+   "pinyin": "yè",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "选",
+   "pinyin": "xuǎn",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "择",
+   "pinyin": "zé",
+   "band": 4,
+   "unit": 1,
+   "tier": "core"
+  },
+  {
+   "character": "愿",
+   "pinyin": "yuàn",
+   "band": 4,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "标",
+   "pinyin": "biāo",
+   "band": 4,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "实",
+   "pinyin": "shí",
+   "band": 4,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "现",
+   "pinyin": "xiàn",
+   "band": 4,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "计",
+   "pinyin": "jì",
+   "band": 4,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "划",
+   "pinyin": "huà",
+   "band": 4,
+   "unit": 1,
+   "tier": "ext"
+  },
+  {
+   "character": "媒",
+   "pinyin": "méi",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "闻",
+   "pinyin": "wén",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "流",
+   "pinyin": "liú",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "音",
+   "pinyin": "yīn",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "影",
+   "pinyin": "yǐng",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "响",
+   "pinyin": "xiǎng",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "台",
+   "pinyin": "tái",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "播",
+   "pinyin": "bō",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "星",
+   "pinyin": "xīng",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "迷",
+   "pinyin": "mí",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "假",
+   "pinyin": "jiǎ",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "真",
+   "pinyin": "zhēn",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "众",
+   "pinyin": "zhòng",
+   "band": 4,
+   "unit": 2,
+   "tier": "core"
+  },
+  {
+   "character": "娱",
+   "pinyin": "yú",
+   "band": 4,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "剧",
+   "pinyin": "jù",
+   "band": 4,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "集",
+   "pinyin": "jí",
+   "band": 4,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "版",
+   "pinyin": "bǎn",
+   "band": 4,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "粉",
+   "pinyin": "fěn",
+   "band": 4,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "评",
+   "pinyin": "píng",
+   "band": 4,
+   "unit": 2,
+   "tier": "ext"
+  },
+  {
+   "character": "议",
+   "pinyin": "yì",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "题",
+   "pinyin": "tí",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "论",
+   "pinyin": "lùn",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "解",
+   "pinyin": "jiě",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "决",
+   "pinyin": "jué",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "被",
+   "pinyin": "bèi",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "该",
+   "pinyin": "gāi",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "应",
+   "pinyin": "yīng",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "平",
+   "pinyin": "píng",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "等",
+   "pinyin": "děng",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "权",
+   "pinyin": "quán",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "利",
+   "pinyin": "lì",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "法",
+   "pinyin": "fǎ",
+   "band": 4,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "讨",
+   "pinyin": "tǎo",
+   "band": 4,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "观",
+   "pinyin": "guān",
+   "band": 4,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "争",
+   "pinyin": "zhēng",
+   "band": 4,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "持",
+   "pinyin": "chí",
+   "band": 4,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "反",
+   "pinyin": "fǎn",
+   "band": 4,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "支",
+   "pinyin": "zhī",
+   "band": 4,
+   "unit": 3,
+   "tier": "ext"
+  },
+  {
+   "character": "历",
+   "pinyin": "lì",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "史",
+   "pinyin": "shǐ",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "化",
+   "pinyin": "huà",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "统",
+   "pinyin": "tǒng",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "展",
+   "pinyin": "zhǎn",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "代",
+   "pinyin": "dài",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "朝",
+   "pinyin": "cháo",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "帝",
+   "pinyin": "dì",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "丝",
+   "pinyin": "sī",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "绸",
+   "pinyin": "chóu",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "古",
+   "pinyin": "gǔ",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "遗",
+   "pinyin": "yí",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "产",
+   "pinyin": "chǎn",
+   "band": 4,
+   "unit": 4,
+   "tier": "core"
+  },
+  {
+   "character": "皇",
+   "pinyin": "huáng",
+   "band": 4,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "秦",
+   "pinyin": "qín",
+   "band": 4,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "唐",
+   "pinyin": "táng",
+   "band": 4,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "汉",
+   "pinyin": "hàn",
+   "band": 4,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "纪",
+   "pinyin": "jì",
+   "band": 4,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "迹",
+   "pinyin": "jì",
+   "band": 4,
+   "unit": 4,
+   "tier": "ext"
+  },
+  {
+   "character": "习",
+   "pinyin": "xí",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "工",
+   "pinyin": "gōng",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "作",
+   "pinyin": "zuò",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "职",
+   "pinyin": "zhí",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "找",
+   "pinyin": "zhǎo",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "司",
+   "pinyin": "sī",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "经",
+   "pinyin": "jīng",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "验",
+   "pinyin": "yàn",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "聘",
+   "pinyin": "pìn",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "薪",
+   "pinyin": "xīn",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "份",
+   "pinyin": "fèn",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "适",
+   "pinyin": "shì",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "合",
+   "pinyin": "hé",
+   "band": 4,
+   "unit": 5,
+   "tier": "core"
+  },
+  {
+   "character": "简",
+   "pinyin": "jiǎn",
+   "band": 4,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "申",
+   "pinyin": "shēn",
+   "band": 4,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "请",
+   "pinyin": "qǐng",
+   "band": 4,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "资",
+   "pinyin": "zī",
+   "band": 4,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "退",
+   "pinyin": "tuì",
+   "band": 4,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "休",
+   "pinyin": "xiū",
+   "band": 4,
+   "unit": 5,
+   "tier": "ext"
+  },
+  {
+   "character": "跨",
+   "pinyin": "kuà",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "认",
+   "pinyin": "rèn",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "识",
+   "pinyin": "shí",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "己",
+   "pinyin": "jǐ",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "属",
+   "pinyin": "shǔ",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "既",
+   "pinyin": "jì",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "根",
+   "pinyin": "gēn",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "融",
+   "pinyin": "róng",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "移",
+   "pinyin": "yí",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "民",
+   "pinyin": "mín",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "籍",
+   "pinyin": "jí",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "华",
+   "pinyin": "huá",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "侨",
+   "pinyin": "qiáo",
+   "band": 4,
+   "unit": 6,
+   "tier": "core"
+  },
+  {
+   "character": "裔",
+   "pinyin": "yì",
+   "band": 4,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "异",
+   "pinyin": "yì",
+   "band": 4,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "乡",
+   "pinyin": "xiāng",
+   "band": 4,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "祖",
+   "pinyin": "zǔ",
+   "band": 4,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "彼",
+   "pinyin": "bǐ",
+   "band": 4,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "此",
+   "pinyin": "cǐ",
+   "band": 4,
+   "unit": 6,
+   "tier": "ext"
+  },
+  {
+   "character": "诗",
+   "pinyin": "shī",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "词",
+   "pinyin": "cí",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "表",
+   "pinyin": "biǎo",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "达",
+   "pinyin": "dá",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "描",
+   "pinyin": "miáo",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "艺",
+   "pinyin": "yì",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "术",
+   "pinyin": "shù",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "情",
+   "pinyin": "qíng",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "景",
+   "pinyin": "jǐng",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "意",
+   "pinyin": "yì",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "美",
+   "pinyin": "měi",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "句",
+   "pinyin": "jù",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "段",
+   "pinyin": "duàn",
+   "band": 4,
+   "unit": 7,
+   "tier": "core"
+  },
+  {
+   "character": "散",
+   "pinyin": "sàn",
+   "band": 4,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "篇",
+   "pinyin": "piān",
+   "band": 4,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "韵",
+   "pinyin": "yùn",
+   "band": 4,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "律",
+   "pinyin": "lǜ",
+   "band": 4,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "喻",
+   "pinyin": "yù",
+   "band": 4,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "仿",
+   "pinyin": "fǎng",
+   "band": 4,
+   "unit": 7,
+   "tier": "ext"
+  },
+  {
+   "character": "演",
+   "pinyin": "yǎn",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "讲",
+   "pinyin": "jiǎng",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "顺",
+   "pinyin": "shùn",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "其",
+   "pinyin": "qí",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "总",
+   "pinyin": "zǒng",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "结",
+   "pinyin": "jié",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "始",
+   "pinyin": "shǐ",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "终",
+   "pinyin": "zhōng",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "据",
+   "pinyin": "jù",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "例",
+   "pinyin": "lì",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "如",
+   "pinyin": "rú",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "清",
+   "pinyin": "qīng",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "楚",
+   "pinyin": "chǔ",
+   "band": 4,
+   "unit": 8,
+   "tier": "core"
+  },
+  {
+   "character": "稿",
+   "pinyin": "gǎo",
+   "band": 4,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "辩",
+   "pinyin": "biàn",
+   "band": 4,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "吸",
+   "pinyin": "xī",
+   "band": 4,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "引",
+   "pinyin": "yǐn",
+   "band": 4,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "停",
+   "pinyin": "tíng",
+   "band": 4,
+   "unit": 8,
+   "tier": "ext"
+  },
+  {
+   "character": "顿",
+   "pinyin": "dùn",
+   "band": 4,
+   "unit": 8,
+   "tier": "ext"
+  }
+ ]
+}

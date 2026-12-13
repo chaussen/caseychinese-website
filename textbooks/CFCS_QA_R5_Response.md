@@ -132,3 +132,64 @@ The parties: your answers, the rules the reference pack enforces, and the conten
 - I read "opt out" as A where you meant B (P6) and I proposed a 3–4 range for B3 L items where you wanted a fixed 4 (P9). Both accepted.
 - I claimed 元日 and 回乡偶书 were both deliberate repeats (Part 4 item 5). You are right: only 元日 is; LEDGER-0317 stands and I will apply it.
 - I listed "南京 in the south" as a defect and then withdrew it before filing. It stays withdrawn.
+---
+
+## 6. Library answer: what governs, what was consolidated, and what still diverges
+
+Full write-up: **CFCS_R5_Rule_Library_Consolidation.md**. This section is the short version and the decisions it leaves open.
+
+### 6.1 The direct answer to "D3" and "LEDGER-0266"
+
+**D3** is the Round 5 content decision on how many Chinese books are in 明明's school bag in **B1U7**. The questionnaire asked "How many Chinese books in 明明's bag?" and your answer was **A: three, everywhere, including the speaking model — this supersedes the 两本 in LEDGER-0266.**
+
+The file state, checked just now:
+
+| Locator | Says | Correct under D3 |
+|---|---|---|
+| `B1U7 › text.paragraphs_zh` | 我的书包里有**三本**中文书 | ✅ keep |
+| `B1U7 › exercises` items 7 and 8 key | **三本**中文书 | ✅ keep |
+| `B1U7 › speaking.model.zh` | 我的书包里有**两本**中文书、一本笔记本 | ❌ change to 三本 |
+| `B1U7 › extension.reading.paragraphs_zh[0]` | 有**两本**中文书，一个笔记本 | ❌ change to 三本 |
+
+So D3 is not just "the speaking model" — the extension reading is the second place that carried LEDGER-0266's 两本. Both change.
+
+**LEDGER-0266** is in [CFCS_QA_Decisions_Ledger.json](/home/zni/projects/caseychinese-website/textbooks/CFCS_QA_Decisions_Ledger.json#L4954): locator `B1U7 › speaking › model`, "Retells the narrator's bag as 三本中文书 while the same unit's extension reading states 两本", ruling "→ 两本中文书、一本笔记本", status `ruled`, `disposition: fixed`, round 2. It is what made the speaking model disagree with the unit text.
+
+I have done the bookkeeping rather than leaving you to file it:
+
+- `LEDGER-0266` is now `status: "superseded"`, `superseded_by: "LEDGER-0319"`, with a note that it is superseded by R5 D3 and not itself evidence.
+- New `LEDGER-0319` (appended, [line 5726](/home/zni/projects/caseychinese-website/textbooks/CFCS_QA_Decisions_Ledger.json#L5726)) records D3 as the ruling: three everywhere, both blocks named.
+- Both are marked `disposition: "draft"` — the ledger's own rule is that only the president writes entries, so these are drafted for your signature, not asserted. Say the word and I flip them to `ruled` / `fixed`.
+
+### 6.2 Which file governs which rule now
+
+| Rule | Governing file in the repo | Note |
+|---|---|---|
+| Which character is taught where | `character_progression_v2.json` | **Replaced** by the library master (byte-exact, v2.0, 2026-08-22). The old repo copy said of itself that it was *reconstructed from the reference pack*, and the pack says it is not authority. |
+| Structure, budgets, palette, culture gloss, recycling, S-density, back-matter currency | `validate_governance.py` | **New**: the library validator with its working-directory assumption removed. Reports 45 errors on the current books. |
+| The Round 5 decisions no tool checked | `r5_check.py` | **New**: canonical kinds, no `optional`, family-task scan, vocabulary rows/floor/must_know, review scope, culture/speaking floors, currency. Reports 752. |
+| Back-matter generation | `build_backmatter.py` (repo copy, 23,405 B) | Governs: it is the copy that has been run against the books and the one the currency check tests. The library copy is older but produces identical output today. |
+| Block payloads and fields | `Content_Schema_v2_1.md` | Copied to the repo root; the gap in its exercise-kind list is §6.3. |
+| S tiers, density, strict contexts | `S_Tier_Policy.md` | Copied to the repo root; it was previously only inside `library-rules/`. |
+| Review procedure and severity | `CFCS_QA_Oracle_v1_3.md` | Copied to the repo root. |
+| Authoring loop and per-band budgets | `Rebuild_Workflow_v4.md` | Copied to the repo root. |
+| Settled rulings | `CFCS_QA_Decisions_Ledger.json` (v2.4) | Now carries a provenance note: 0317–0319 are reviewer drafts awaiting signature. |
+
+`library-rules/` is kept unchanged as the provenance record of what arrived from outside. No tool reads it any more. Its own README already warned that four of its seven files were reconstructed or unchecked; that is precisely why they could not simply overwrite the repo.
+
+### 6.3 What consolidating exposed (three genuine library defects)
+
+1. **The exercise-kind list is self-contradictory.** Schema v2.1 lists twelve kinds, then its own Amendment adds `listening`; its own text says `listen_point` is for Band 1 and `listening` for the rest, and nothing enforces either. Your P15 answer settles it. Adopted list (needs your tick): `listen_point | listen_answer | match | fill_blank | choose | reorder | true_false | read_answer | ask_answer | write_sentence | write_paragraph | translate | draw_label | find_radical`, with `listening` renamed to `listen_answer`, `write_paragraph` added, and the band retirements treated as content rules rather than kind rules.
+2. **The instruction lexicon is per-book and they disagree.** 61 / 38 / 41 / 38 characters, and the union is 90. 说 读 写 听 画 圈 找 遍 are in B1's list and missing from B2–B4's, so the governance validator flags ordinary instruction words in B2–B4 as never-taught breaches. 字 is in no list (and is W only at B2U2); 指 花 属 色 appear in none. Recommendation: one series lexicon, stored once, printed once; band additions kept as a documented list. That is the practical form of your P11/P14. **Not merged yet** — merging changes every book's S set, hence every `s_support`, hence the appendix, so it needs your sign-off.
+3. **`ACTUAL` vocabulary floors and P2 disagree by construction.** The library sets a floor of 41/51/27/24 on *cumulative* rows (B2 ships 82 rows in U7); your P2 makes rows new-words-only and applies the floor to rows + `review_rows`. Both can be satisfied, but only if `review_rows` is generated; the field does not exist yet, and `review.recycle_words` (already present in B3U2–U8 and B4U2–U8, 12–14 words each, empty in U1) is the natural carrier for it. Tell me to use `review.recycle_words` for this and the two documents stop fighting.
+
+### 6.4 Measured, not remembered: corrections to my own statements
+
+| I said | Measured now |
+|---|---|
+| "56 family tasks, 29 ask-family" | 66 take-home tasks mention a family member; **27** ask a question (B1 7, B2 8, B3 3, B4 9); 39 are audience-only |
+| "B2 reviews 10/13, B4 15/19" | B1 10/10 every unit; B2 **10/13** (all core, one ext, four ext dropped); B3 **0/16, 0/16, 14/16, 16/16, 16/16, 11/16, 11/16**; B4 13/19 then **15/19** ×6; U1 entry reviews carry 6 (B1), 10 (B2), 17 (B3), 14 (B4) characters |
+| "repo validator 18 warnings" | repo `validate.py` now reports 16 warnings at its ±10 tolerance; the governance validator reports **45 errors** at the true ceiling (15 culture-not-glossed, 26 closed-vocabulary lines, 4 length) |
+| "library files may diverge" | progression: **no content divergence** (464/464 same characters, order, band, unit, tier, pinyin; only `meaning_en: null` and metadata differed). Back matter: **current in all four books** (regeneration diff is empty). |
+
+One more measured result worth knowing: with the four lexicons unioned and cast names plus 字指花属色 added, the governance validator still reports 43 lines, of which **24 are closed-vocabulary lines covering 66 distinct characters** (与 丝 之 习 件 倒 借 其 华 可 吉 启 喜 国 地 墓 墨 始 宗 实 客 寄 尔 尾 巴 当 戈 拉 拿 挂 收 族 月 朵 欢 气 治 活 烧 物 特 球 瑞 留 眼 睛 矿 管 维 编 考 落 装 译 购 贴 起 身 辑 达 迪 通 金 靠 饭 黑). Some are proper nouns inside B4's dynasty and geography material that the culture exemption covers only in `body_zh`, not in card example sentences — that is a real rule gap, not a typo, and I would fix it in the schema (extend the culture exemption to proper nouns) rather than in 66 content edits.
