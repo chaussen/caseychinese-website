@@ -1,0 +1,42 @@
+# keep the chord/backing; notch out only the old lead's C#5 harmonics, add TTS 笔 at C#5.   usage: build16.py out.wav
+import wave,subprocess,sys,os,numpy as np
+from scipy.signal import stft,istft
+sr=44100;outp=sys.argv[1];F0=float(os.environ.get('F0','554.37'));DEPTH=float(os.environ.get('DEPTH','0.99'));CF=float(os.environ.get('CF','0.1'));VF=float(os.environ.get('VF','0.9'))
+T0,T1=18.38,18.73;XF=0.05
+V=dict(f='tts/zh-CN-XiaoyiNeural_slow.wav',c=(0.27,0.345),v=(0.36,0.56),f0=279.)
+def rd(p):
+    w=wave.open(p);return np.frombuffer(w.readframes(w.getnframes()),np.int16).reshape(-1,w.getnchannels()).astype(float)
+def wr(p,a):
+    w=wave.open(p,'w');w.setnchannels(a.shape[1]);w.setsampwidth(2);w.setframerate(sr);w.writeframes(np.clip(a,-32768,32767).astype(np.int16).tobytes());w.close()
+def rb(a,st,tag):
+    wr(f'{tag}_i.wav',a);subprocess.run(['rubberband','-3','-F','-p',f'{st:.4f}',f'{tag}_i.wav',f'{tag}_o.wav'],check=True,capture_output=True);return rd(f'{tag}_o.wav')
+S=lambda t:int(round(t*sr));o=rd('final.wav');a,b=S(T0),S(T1);n=b-a
+# --- notch the old lead (harmonics of F0) in this window only
+P=S(0.15);seg=o[a-P:b+P].T
+f_,t_,Z=stft(seg,sr,nperseg=4096,noverlap=3072)
+g=np.ones_like(f_)
+for k in range(1,9):
+    hk=F0*k;sig=max(14.0,0.022*hk);g-=DEPTH*np.exp(-0.5*((f_-hk)/sig)**4)
+g=np.clip(g,0,1)
+ratio=np.abs(Z[0]-Z[1])/(np.abs(Z[0])+np.abs(Z[1])+1e-9);mk=np.clip((ratio-0.25)/0.35,0,1)
+hf=np.clip((f_-380)/150,0,1)[:,None];mk=1-hf*(1-(CF+(1-CF)*mk))     # above ~2-3 kHz drop centre-panned (the old x/i formants)
+_,y=istft(Z*g[None,:,None]*mk[None],sr,nperseg=4096,noverlap=3072);y=y.T[P:P+n]
+removed=o[a:b]-y;rm=np.sqrt((removed**2).mean())
+# --- TTS 笔 at C#5
+tt=rd(V['f']).mean(1,keepdims=True);tt=np.repeat(tt,2,1);st=12*np.log2(F0/V['f0'])
+cons=rb(tt[S(V['c'][0]):S(V['c'][1])],st,'c16');v=rb(tt[S(V['v'][0]):S(V['v'][1])],st,'v16');need=n-len(cons)+S(0.02);X=S(0.04);sus=v
+while len(sus)<need+X: v=v[::-1]; w=np.linspace(0,1,X)[:,None]; sus=np.vstack([sus[:-X],sus[-X:]*(1-w)+v[:X]*w,v[X:]])
+sus=sus[:need].copy();w=np.linspace(0,1,S(0.02))[:,None]
+fx=np.vstack([cons[:-len(w)],cons[-len(w):]*(1-w)+sus[:len(w)]*w,sus[len(w):]])[:n];fx[-S(0.05):]*=np.linspace(1,0,S(0.05))[:,None]
+fx*=VF*rm/np.sqrt((fx**2).mean())
+patch=y+fx
+E=S(XF);ew=np.ones(n);ew[:E]=np.linspace(0,1,E);ew[-E:]=np.linspace(1,0,E)
+np.save(outp+'.patch.npy',patch)
+out=o.copy()
+for d in (0,S(51.6)): out[a+d:b+d]=o[a+d:b+d]*(1-ew[:,None])+patch*ew[:,None]
+wr(outp,out);print('removed rms',round(rm),'orig rms',round(np.sqrt((o[a:b]**2).mean())),'st',round(st,2))
+# diagnostics: band levels before/after (mid)
+def lv(x,f):
+    x=x.mean(1)*np.hanning(n);N=1<<16;X=np.abs(np.fft.rfft(x,N));fr=np.fft.rfftfreq(N,1/sr);return 20*np.log10(X[(fr>f-6)&(fr<f+6)].max()+1)
+for nm,f in (('F#4',370),('A4',440),('C#5',554.4),('D5',583),('2xC#5',1108.7)):
+    print(nm,round(lv(o[a:b],f)),'->',round(lv(patch,f)))

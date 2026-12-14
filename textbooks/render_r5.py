@@ -472,6 +472,9 @@ table.lexicon td { font-size: 1.05rem; }
 def page(title, body):
     return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><style>{CSS}</style></head><body>{body}</body></html>'
 
+PDF_VERSION = 'R5v1'   # version stamped into the committed reading PDFs
+
+
 def main():
     books = []
     for b in BANDS:
@@ -502,7 +505,7 @@ def main():
         print('partial render: regenerated book(s)', BANDS, '- index.html left untouched')
         return
     for b, fn, nu, nb in books:
-        idx.append(f'<li><a href="{fn}">Book {b}</a> — {nu} units, {nb} blocks · <a href="book{b}.pdf">PDF</a></li>')
+        idx.append(f'<li><a href="{fn}">Book {b}</a> — {nu} units, {nb} blocks · <a href="book{b}_{PDF_VERSION}.pdf">PDF ({PDF_VERSION})</a></li>')
     idx.append('</ul></div>')
     open(os.path.join(OUT, 'index.html'), 'w').write(page('CFCS Reader', '\n'.join(idx)))
     print('wrote index.html')
