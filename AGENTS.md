@@ -28,6 +28,7 @@ Whoever you are — a chat session, Claude Code, a design agent, a person — th
 6. **The reader is output.** `render_r5.py` rebuilds `_r5_reader/`; PDFs are ignored build artifacts.
 7. **Proposals, not overrides.** A new or different version of any rule file (validator, schema, progression) must be brought here as a diff against the current file, listed in `CFCS_R5_DECISIONS_OPEN.md`, and signed. Never overwrite a governing file silently, and never let a chat memory outrank a file.
 8. **Read the ledger first.** `CFCS_QA_Decisions_Ledger.json` `_about.how_a_reviewer_uses_it` governs what may be reopened: a ruled locator comes back only as an observation with new evidence.
+9. **Vocabulary follows content (ruled by John, 14 Dec 2026).** When options conflict, expand the vocabulary rather than simplify or drop correct content: add an `L`-tier vocabulary row with pinyin and English, or a glossed culture entry. Do not rewrite a correct sentence to fit a smaller word list, and do not stop using a correct word because it is not yet taught.
 
 ## Checks in one line
 

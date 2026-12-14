@@ -62,3 +62,21 @@ The packaged library validator was written out again by Claude and never checked
 | `README.txt` | Read; its provenance statements are recorded above. |
 
 Nothing was deleted before being either adopted, merged, or replaced by a file verified to produce the same output. The verification is in section 10; the full reconciliation is in `CFCS_R5_Rule_Library_Consolidation.md`.
+
+
+## Rule added 14 Dec 2026 (John): vocabulary follows content
+
+When several options exist, prefer enlarging the vocabulary over simplifying or dropping correct content. Applied in this fix pass by adding L-tier vocabulary rows (with pinyin and English) for words needed by the text, exercises and culture blocks, and by adding culture glosses where the relaxed culture palette needed them. No textbook sentence was rewritten to make it fit a smaller word list.
+
+## blocker status after this pass
+
+- B1U3 张 + 一张 vocabulary row + 张 in `s_support`; all six worksheet 个 → 张.
+- B2U1 十分 = quite; 一分 = one minute; 十点十分 stays on the 点 card.
+- B2U4 世界 shìjiè; 天下 dropped per John (old/literary form not wanted).
+- B3U8 倒过来 added as a vocabulary row (pinyin/English) and in `s_support`; 反过来 = the other way round; comprehension question, exercise 11 and the true/false stem corrected.
+- B4U4 key ✓.
+- B4U5 stem `这家书店在招＿＿周末的店员。` keyed 聘.
+
+Applying the new vocabulary rule also cleared every remaining closed-vocabulary and culture-gloss breach in all four books, and brought all texts and readings within the printed +10% ceilings (B1U8 reading 93→80; B2U2 266→264; B2U6 272→264; B4U1 551→550). `validate_governance.py` now reports 0 errors / 0 warnings for B1, B2, B3 and B4.
+
+Note: `r5_check.py` reports extra vocabulary-repeat failures because the newly added rows repeat words across units. Those are pending conversion to `review_rows` under P2; they are not palette failures.

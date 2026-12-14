@@ -1875,7 +1875,6 @@
       }
      ],
      "s_support": [
-      "习",
       "况",
       "匚",
       "即",
@@ -4114,6 +4113,12 @@
          "pinyin": "diànchē",
          "meaning_en": "a tram",
          "tier": "core"
+        },
+        {
+         "word": "件",
+         "pinyin": "jiàn",
+         "meaning_en": "measure word for items, luggage, clothes",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -4199,6 +4204,11 @@
          "zh": "票",
          "pinyin": "piào",
          "en": "a ticket"
+        },
+        {
+         "zh": "辆",
+         "pinyin": "liàng",
+         "en": "measure word for vehicles"
         }
        ]
       },
@@ -5618,6 +5628,18 @@
          "pinyin": "érqiě",
          "meaning_en": "and what is more",
          "tier": "L"
+        },
+        {
+         "word": "达到",
+         "pinyin": "dádào",
+         "meaning_en": "to reach; to achieve",
+         "tier": "L"
+        },
+        {
+         "word": "通",
+         "pinyin": "tōng",
+         "meaning_en": "to go through; to understand",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -5781,6 +5803,13 @@
          "zh": "长城",
          "pinyin": "Chángchéng",
          "en": "the Great Wall"
+        }
+       ],
+       "glossed": [
+        {
+         "zh": "墨尔本",
+         "pinyin": "Mò’ěrběn",
+         "en": "Melbourne"
         }
        ]
       },
@@ -8829,6 +8858,24 @@
          "pinyin": "luàn",
          "meaning_en": "in disorder; any old way",
          "tier": "L"
+        },
+        {
+         "word": "其",
+         "pinyin": "qí",
+         "meaning_en": "its; that",
+         "tier": "L"
+        },
+        {
+         "word": "其实",
+         "pinyin": "qíshí",
+         "meaning_en": "actually, in fact",
+         "tier": "L"
+        },
+        {
+         "word": "寄",
+         "pinyin": "jì",
+         "meaning_en": "to post, send by mail",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -10275,6 +10322,12 @@
          "pinyin": "lājī fēnlèi",
          "meaning_en": "rubbish sorting",
          "tier": "L"
+        },
+        {
+         "word": "装",
+         "pinyin": "zhuāng",
+         "meaning_en": "to pack; to load",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -11653,7 +11706,13 @@
         {
          "word": "反过来",
          "pinyin": "fǎnguòlai",
-         "meaning_en": "the other way up; upside down",
+         "meaning_en": "the other way round; conversely",
+         "tier": "core"
+        },
+        {
+         "word": "倒过来",
+         "pinyin": "dàoguòlai",
+         "meaning_en": "upside down; turned over",
          "tier": "core"
         },
         {
@@ -11787,6 +11846,12 @@
          "pinyin": "xiāng",
          "meaning_en": "incense; fragrant",
          "tier": "L"
+        },
+        {
+         "word": "烧香",
+         "pinyin": "shāoxiāng",
+         "meaning_en": "to burn incense",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -11826,7 +11891,7 @@
          "en": "Name the four things this family does on New Year's Eve, one at a time."
         },
         {
-         "zh": "“福”字为什么要反过来贴？",
+         "zh": "“福”字为什么要倒过来贴？",
          "en": "Why is the 福 character pasted the other way up?"
         },
         {
@@ -11983,8 +12048,7 @@
           "礼",
           "祝",
           "神",
-          "社",
-          "福"
+          "社"
          ],
          "optional": false,
          "stream": "core"
@@ -12048,7 +12112,7 @@
          "prompt_en": "Read the text. Tick if true, cross if false.",
          "stem_zh": [
           "在澳洲，春节在夏天。",
-          "“福”字要正过来贴。",
+          "“福”字要正着贴。",
           "奶奶说饺子的样子跟从前的钱差不多。",
           "在澳洲，他们除夕晚上也有鞭炮。",
           "第二天他们去拜年，大人给小朋友送礼物。"
@@ -12177,7 +12241,7 @@
           "大人给小朋友送礼物。",
           "过年送红包是中国人的风俗。",
           "祝你身体健康！",
-          "“福”字要反过来贴。"
+          "“福”字要倒过来贴。"
          ],
          "optional": false,
          "stream": "L",
@@ -15352,6 +15416,16 @@
        "unit": 5
       },
       {
+       "word": "达到",
+       "pinyin": "dádào",
+       "meaning_en": "to reach; to achieve",
+       "tier": "L",
+       "units": [
+        4
+       ],
+       "unit": 4
+      },
+      {
        "word": "袋子",
        "pinyin": "dàizi",
        "meaning_en": "bag",
@@ -15370,6 +15444,16 @@
         3
        ],
        "unit": 3
+      },
+      {
+       "word": "倒过来",
+       "pinyin": "dàoguòlai",
+       "meaning_en": "upside down; turned over",
+       "tier": "core",
+       "units": [
+        8
+       ],
+       "unit": 8
       },
       {
        "word": "导游",
@@ -15554,7 +15638,7 @@
       {
        "word": "反过来",
        "pinyin": "fǎnguòlai",
-       "meaning_en": "the other way up; upside down",
+       "meaning_en": "the other way round; conversely",
        "tier": "core",
        "units": [
         8
@@ -15920,6 +16004,26 @@
         1
        ],
        "unit": 1
+      },
+      {
+       "word": "寄",
+       "pinyin": "jì",
+       "meaning_en": "to post, send by mail",
+       "tier": "L",
+       "units": [
+        6
+       ],
+       "unit": 6
+      },
+      {
+       "word": "件",
+       "pinyin": "jiàn",
+       "meaning_en": "measure word for items, luggage, clothes",
+       "tier": "L",
+       "units": [
+        3
+       ],
+       "unit": 3
       },
       {
        "word": "健康",
@@ -16332,6 +16436,16 @@
        "unit": 6
       },
       {
+       "word": "其",
+       "pinyin": "qí",
+       "meaning_en": "its; that",
+       "tier": "L",
+       "units": [
+        6
+       ],
+       "unit": 6
+      },
+      {
        "word": "签证",
        "pinyin": "qiānzhèng",
        "meaning_en": "visa",
@@ -16380,6 +16494,16 @@
         4
        ],
        "unit": 4
+      },
+      {
+       "word": "其实",
+       "pinyin": "qíshí",
+       "meaning_en": "actually, in fact",
+       "tier": "L",
+       "units": [
+        6
+       ],
+       "unit": 6
       },
       {
        "word": "七夕",
@@ -16470,6 +16594,16 @@
         6
        ],
        "unit": 6
+      },
+      {
+       "word": "烧香",
+       "pinyin": "shāoxiāng",
+       "meaning_en": "to burn incense",
+       "tier": "L",
+       "units": [
+        8
+       ],
+       "unit": 8
       },
       {
        "word": "生病",
@@ -16730,6 +16864,16 @@
         8
        ],
        "unit": 8
+      },
+      {
+       "word": "通",
+       "pinyin": "tōng",
+       "meaning_en": "to go through; to understand",
+       "tier": "L",
+       "units": [
+        4
+       ],
+       "unit": 4
       },
       {
        "word": "团圆饭",
@@ -17274,6 +17418,16 @@
        "unit": 2
       },
       {
+       "word": "装",
+       "pinyin": "zhuāng",
+       "meaning_en": "to pack; to load",
+       "tier": "L",
+       "units": [
+        7
+       ],
+       "unit": 7
+      },
+      {
        "word": "自行车",
        "pinyin": "zìxíngchē",
        "meaning_en": "bicycle",
@@ -17504,7 +17658,6 @@
       {
        "unit": 1,
        "characters": [
-        "习",
         "况",
         "匚",
         "即",
@@ -17863,9 +18016,9 @@
       "extension_W": 40,
       "band_W_total": 128,
       "recognise_R": 64,
-      "vocabulary_rows": 232,
+      "vocabulary_rows": 241,
       "distinct_W_cumulative_end_of_band": 312,
-      "s_support_declared": 316
+      "s_support_declared": 315
      }
     }
    }
@@ -17873,7 +18026,52 @@
  ],
  "s_tier_policy": {
   "note": "Standard v2 §4.2. Strict contexts require W or R cumulatively, or S. S = declared pinyin-supported: this unit's vocabulary rows + culture terms + the standing instruction lexicon below. Contexts that are S by construction (every char glossed/ruby-ed on the page) are exempt from the strict scan: recite lines/title/author, character_card.etymology, radical_corner.explain, exercise prompt_zh, review.find_task. S token density is measured over strict contexts and capped at 20%.",
-  "instruction_lexicon": "亚利句各圈展录或拓拼数段着组者背至英解遍释钟镜阅音题介绍方法找选词难换案全快成正度",
+  "instruction_lexicon": [
+   "亚",
+   "利",
+   "句",
+   "各",
+   "圈",
+   "展",
+   "录",
+   "或",
+   "拓",
+   "拼",
+   "数",
+   "段",
+   "着",
+   "组",
+   "者",
+   "背",
+   "至",
+   "英",
+   "解",
+   "遍",
+   "释",
+   "钟",
+   "镜",
+   "阅",
+   "音",
+   "题",
+   "介",
+   "绍",
+   "方",
+   "法",
+   "找",
+   "选",
+   "词",
+   "难",
+   "换",
+   "案",
+   "全",
+   "快",
+   "成",
+   "正",
+   "度",
+   "习",
+   "字",
+   "小"
+  ],
   "etymology_tagging": "`documented` is reserved for etymologies whose analysis is attested in the historical script record. `mnemonic` is used wherever the analysis holds together only because of the simplified glyph. The test is what the analysis rests on, not which script the components happen to be printed in: 红/纸 analysed through 纟, and 课/读 through 讠, stay `documented`, because simplification changed only how an attested component is written. Locked at Band 2 open, 2026-08-30; retroactive pass applied to B1 头 笔 灯 and B3 边 体 炼."
  }
 }

@@ -2247,6 +2247,13 @@
          "pinyin": "āyí",
          "en": "aunty — and how you address any adult woman"
         }
+       ],
+       "glossed": [
+        {
+         "zh": "可以",
+         "pinyin": "kěyǐ",
+         "en": "can; may"
+        }
        ]
       },
       {
@@ -3311,6 +3318,12 @@
          "tier": "core"
         },
         {
+         "word": "一张",
+         "pinyin": "yì zhāng",
+         "meaning_en": "one (flat sheet, card, or page)",
+         "tier": "core"
+        },
+        {
          "word": "第一",
          "pinyin": "dì-yī",
          "meaning_en": "first",
@@ -3459,6 +3472,30 @@
          "pinyin": "yíyàng",
          "meaning_en": "the same",
          "tier": "L"
+        },
+        {
+         "word": "与",
+         "pinyin": "yǔ",
+         "meaning_en": "and (literary); with",
+         "tier": "L"
+        },
+        {
+         "word": "中国",
+         "pinyin": "Zhōngguó",
+         "meaning_en": "China",
+         "tier": "L"
+        },
+        {
+         "word": "小",
+         "pinyin": "xiǎo",
+         "meaning_en": "small",
+         "tier": "L"
+        },
+        {
+         "word": "字",
+         "pinyin": "zì",
+         "meaning_en": "character, written word",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -3542,6 +3579,11 @@
        ],
        "glossed": [
         {
+         "zh": "以前",
+         "pinyin": "yǐqián",
+         "en": "before; in the past"
+        },
+        {
          "zh": "办丧事",
          "pinyin": "bàn sāngshì",
          "en": "to hold a funeral"
@@ -3580,6 +3622,11 @@
          "zh": "办喜事",
          "pinyin": "bàn xǐshì",
          "en": "to hold a wedding or celebration"
+        },
+        {
+         "zh": "中国",
+         "pinyin": "Zhōngguó",
+         "en": "China"
         }
        ]
       },
@@ -3730,7 +3777,7 @@
          "prompt_en": "Put these in order to make a sentence.",
          "options": [
           "十",
-          "个",
+          "张",
           "有",
           "我",
           "卡片"
@@ -3739,7 +3786,7 @@
           "我",
           "有",
           "十",
-          "个",
+          "张",
           "卡片"
          ],
          "optional": false,
@@ -3775,7 +3822,7 @@
          "prompt_zh": "读课文，回答问题。",
          "prompt_en": "Read the text and answer.",
          "questions_zh": [
-          "明明有几个卡片？",
+          "明明有几张卡片？",
           "红色的有几个？",
           "小红家有几口人？"
          ],
@@ -3816,12 +3863,12 @@
          "prompt_en": "Write it out.",
          "stem_zh": [
           "写：我家有＿＿口人。",
-          "写：我有＿＿个卡片。",
+          "写：我有＿＿张卡片。",
           "写：我喜欢＿＿色。"
          ],
          "answer": [
           "我家有五口人。",
-          "我有十个卡片。",
+          "我有十张卡片。",
           "我喜欢红色。"
          ],
          "optional": false,
@@ -3859,7 +3906,7 @@
          "stem_zh": [
           "画十张卡片，每张写上颜色：红、黄、蓝、绿、白、黑。"
          ],
-         "answer": "画十个，一个一个写上颜色。",
+         "answer": "画十张，一张一张写上颜色。",
          "optional": true,
          "stream": "L"
         }
@@ -3894,7 +3941,7 @@
        },
        "minimum": {
         "zh": "每人都要说：“我有……张。”“我喜欢……色。”",
-        "en": "Everyone must say both: 我有…个 and 我喜欢…色."
+        "en": "Everyone must say both: 我有…张 and 我喜欢…色."
        }
       },
       {
@@ -3997,7 +4044,7 @@
           },
           {
            "day": 5,
-           "task_zh": "写一写：我有＿＿个卡片，＿＿个是红色的。",
+           "task_zh": "写一写：我有＿＿张卡片，＿＿张是红色的。",
            "task_en": "Write it out: how many cards you have, and how many are red."
           }
          ]
@@ -4168,10 +4215,10 @@
         ]
        },
        "writing_task": {
-        "zh": "写一写：你有几个卡片？是什么颜色的？你最喜欢哪一个？",
+        "zh": "写一写：你有几张卡片？是什么颜色的？你最喜欢哪一个？",
         "en": "Write about your cards: how many you have, what colours they are, and which one you like best.",
         "scaffold_zh": [
-         "我有＿＿个卡片。",
+         "我有＿＿张卡片。",
          "有＿＿个是红色的。",
          "我最喜欢＿＿色的。"
         ]
@@ -4806,6 +4853,54 @@
          "pinyin": "shuā",
          "meaning_en": "to brush",
          "tier": "core"
+        },
+        {
+         "word": "指",
+         "pinyin": "zhǐ",
+         "meaning_en": "to point at; to point out",
+         "tier": "core"
+        },
+        {
+         "word": "举手",
+         "pinyin": "jǔshǒu",
+         "meaning_en": "to put a hand up",
+         "tier": "core"
+        },
+        {
+         "word": "可以",
+         "pinyin": "kěyǐ",
+         "meaning_en": "can; may",
+         "tier": "L"
+        },
+        {
+         "word": "红",
+         "pinyin": "hóng",
+         "meaning_en": "red",
+         "tier": "L"
+        },
+        {
+         "word": "起",
+         "pinyin": "qǐ",
+         "meaning_en": "to rise; to get up",
+         "tier": "L"
+        },
+        {
+         "word": "黑",
+         "pinyin": "hēi",
+         "meaning_en": "black",
+         "tier": "L"
+        },
+        {
+         "word": "喜欢",
+         "pinyin": "xǐhuān",
+         "meaning_en": "to like",
+         "tier": "L"
+        },
+        {
+         "word": "字",
+         "pinyin": "zì",
+         "meaning_en": "character, written word",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -4883,6 +4978,28 @@
          "zh": "身体好",
          "pinyin": "shēntǐ hǎo",
          "en": "'may your body be well' — a standard thing to wish someone"
+        }
+       ],
+       "glossed": [
+        {
+         "zh": "中国",
+         "pinyin": "Zhōngguó",
+         "en": "China"
+        },
+        {
+         "zh": "以前",
+         "pinyin": "yǐqián",
+         "en": "before; in the past"
+        },
+        {
+         "zh": "气",
+         "pinyin": "qì",
+         "en": "air; spirit"
+        },
+        {
+         "zh": "认",
+         "pinyin": "rèn",
+         "en": "to recognise"
         }
        ]
       },
@@ -5484,7 +5601,6 @@
      ],
      "s_support": [
       "为",
-      "举",
       "丿",
       "候",
       "做",
@@ -6111,6 +6227,42 @@
          "pinyin": "hěn",
          "meaning_en": "very",
          "tier": "core"
+        },
+        {
+         "word": "属",
+         "pinyin": "shǔ",
+         "meaning_en": "to belong to; to be born in (a zodiac year)",
+         "tier": "core"
+        },
+        {
+         "word": "喜欢",
+         "pinyin": "xǐhuān",
+         "meaning_en": "to like",
+         "tier": "L"
+        },
+        {
+         "word": "朵",
+         "pinyin": "duǒ",
+         "meaning_en": "measure word for flowers",
+         "tier": "L"
+        },
+        {
+         "word": "花",
+         "pinyin": "huā",
+         "meaning_en": "flower",
+         "tier": "L"
+        },
+        {
+         "word": "红",
+         "pinyin": "hóng",
+         "meaning_en": "red",
+         "tier": "L"
+        },
+        {
+         "word": "字",
+         "pinyin": "zì",
+         "meaning_en": "character, written word",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -6218,6 +6370,31 @@
          "zh": "袋鼠",
          "pinyin": "dàishǔ",
          "en": "kangaroo"
+        },
+        {
+         "zh": "澳大利亚",
+         "pinyin": "Àodàlìyà",
+         "en": "Australia"
+        },
+        {
+         "zh": "中国",
+         "pinyin": "Zhōngguó",
+         "en": "China"
+        },
+        {
+         "zh": "以前",
+         "pinyin": "yǐqián",
+         "en": "before; in the past"
+        },
+        {
+         "zh": "有利",
+         "pinyin": "yǒulì",
+         "en": "favourable, beneficial"
+        },
+        {
+         "zh": "和",
+         "pinyin": "hé",
+         "en": "and"
         }
        ]
       },
@@ -7456,6 +7633,42 @@
          "pinyin": "wǎn",
          "meaning_en": "bowl; a bowlful",
          "tier": "L"
+        },
+        {
+         "word": "喜欢",
+         "pinyin": "xǐhuān",
+         "meaning_en": "to like",
+         "tier": "L"
+        },
+        {
+         "word": "客气",
+         "pinyin": "kèqi",
+         "meaning_en": "polite",
+         "tier": "L"
+        },
+        {
+         "word": "气",
+         "pinyin": "qì",
+         "meaning_en": "air; spirit",
+         "tier": "L"
+        },
+        {
+         "word": "红",
+         "pinyin": "hóng",
+         "meaning_en": "red",
+         "tier": "L"
+        },
+        {
+         "word": "字",
+         "pinyin": "zì",
+         "meaning_en": "character, written word",
+         "tier": "L"
+        },
+        {
+         "word": "花",
+         "pinyin": "huā",
+         "meaning_en": "flower",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -7541,6 +7754,28 @@
          "zh": "好吃",
          "pinyin": "hǎochī",
          "en": "tasty — the highest praise you can give a cook"
+        }
+       ],
+       "glossed": [
+        {
+         "zh": "澳大利亚",
+         "pinyin": "Àodàlìyà",
+         "en": "Australia"
+        },
+        {
+         "zh": "中国",
+         "pinyin": "Zhōngguó",
+         "en": "China"
+        },
+        {
+         "zh": "以前",
+         "pinyin": "yǐqián",
+         "en": "before; in the past"
+        },
+        {
+         "zh": "样",
+         "pinyin": "yàng",
+         "en": "kind, sort; -shaped"
         }
        ]
       },
@@ -8838,6 +9073,18 @@
          "pinyin": "dōngxi",
          "meaning_en": "a thing, an object",
          "tier": "core"
+        },
+        {
+         "word": "喜欢",
+         "pinyin": "xǐhuān",
+         "meaning_en": "to like",
+         "tier": "L"
+        },
+        {
+         "word": "红",
+         "pinyin": "hóng",
+         "meaning_en": "red",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -8931,6 +9178,16 @@
          "zh": "起立",
          "pinyin": "qǐlì",
          "en": "to stand up (what a Chinese class does when the teacher comes in)"
+        },
+        {
+         "zh": "澳大利亚",
+         "pinyin": "Àodàlìyà",
+         "en": "Australia"
+        },
+        {
+         "zh": "中国",
+         "pinyin": "Zhōngguó",
+         "en": "China"
         }
        ]
       },
@@ -10230,6 +10487,54 @@
          "pinyin": "le",
          "meaning_en": "marks a change: 我九岁了 'I'm nine now (I wasn't before)'",
          "tier": "core"
+        },
+        {
+         "word": "挂",
+         "pinyin": "guà",
+         "meaning_en": "to hang (something) up",
+         "tier": "core"
+        },
+        {
+         "word": "吉利",
+         "pinyin": "jílì",
+         "meaning_en": "lucky, auspicious",
+         "tier": "L"
+        },
+        {
+         "word": "属相",
+         "pinyin": "shǔxiàng",
+         "meaning_en": "the animal sign of the birth-year zodiac",
+         "tier": "L"
+        },
+        {
+         "word": "眼睛",
+         "pinyin": "yǎnjing",
+         "meaning_en": "eyes",
+         "tier": "L"
+        },
+        {
+         "word": "喜欢",
+         "pinyin": "xǐhuān",
+         "meaning_en": "to like",
+         "tier": "L"
+        },
+        {
+         "word": "尾巴",
+         "pinyin": "wěiba",
+         "meaning_en": "tail",
+         "tier": "L"
+        },
+        {
+         "word": "特色",
+         "pinyin": "tèsè",
+         "meaning_en": "characteristic feature",
+         "tier": "L"
+        },
+        {
+         "word": "贴身",
+         "pinyin": "tiēshēn",
+         "meaning_en": "worn close to the body",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -10388,6 +10693,51 @@
          "zh": "吉利",
          "pinyin": "jílì",
          "en": "lucky, auspicious"
+        },
+        {
+         "zh": "属",
+         "pinyin": "shǔ",
+         "en": "to belong to; to be born in (a zodiac year)"
+        },
+        {
+         "zh": "猪",
+         "pinyin": "zhū",
+         "en": "pig"
+        },
+        {
+         "zh": "猴",
+         "pinyin": "hóu",
+         "en": "monkey"
+        },
+        {
+         "zh": "色",
+         "pinyin": "sè",
+         "en": "colour"
+        },
+        {
+         "zh": "虎",
+         "pinyin": "hǔ",
+         "en": "tiger"
+        },
+        {
+         "zh": "蛇",
+         "pinyin": "shé",
+         "en": "snake"
+        },
+        {
+         "zh": "鸡",
+         "pinyin": "jī",
+         "en": "chicken, rooster"
+        },
+        {
+         "zh": "鼠",
+         "pinyin": "shǔ",
+         "en": "rat, mouse"
+        },
+        {
+         "zh": "属相",
+         "pinyin": "shǔxiàng",
+         "en": "the animal sign of the birth-year zodiac"
         }
        ]
       },
@@ -10968,13 +11318,13 @@
         "title_zh": "学校里的舞龙",
         "paragraphs_zh": [
          "每年春节，明明的学校都有舞龙，很热闹。",
-         "十个同学一起：十个人排成一排一起舞：一个人拿龙头，九个人拿龙身和龙尾。龙很长，红红的，龙头上有两只大眼睛，也很好看。",
+         "十个同学一起舞：一个人拿龙头，九个人拿龙身和龙尾。龙很长，红红的，龙头上有两只大眼睛。",
          "大家一起走，一起看，一起说：“新年快乐！”人人都很高兴。",
          "你会不会舞龙？"
         ],
         "paragraphs_pinyin": [
          "Měi nián Chūnjié, Míngming de xuéxiào dōu yǒu wǔlóng, hěn rènao.",
-         "Shí gè tóngxué yìqǐ: yí gè rén zài qiánmiàn, jiǔ gè rén zài hòumiàn. Lóng hěn cháng, hóng hóng de, tóu shàng hái yǒu liǎng gè dà dēng, yě hěn hǎokàn.",
+         "Shí gè tóngxué yìqǐ wǔ: yí gè rén ná lóngtóu, jiǔ gè rén ná lóngshēn hé lóngwěi. Lóng hěn cháng, hónghóng de, lóngtóu shàng yǒu liǎng zhī dà yǎnjing.",
          "Dàjiā yìqǐ zǒu, yìqǐ kàn, yìqǐ shuō: “Xīnnián kuàilè!” Rén rén dōu hěn gāoxìng.",
          "Nǐ huì bu huì wǔlóng?"
         ],
@@ -12558,6 +12908,16 @@
        "unit": 5
       },
       {
+       "word": "朵",
+       "pinyin": "duǒ",
+       "meaning_en": "measure word for flowers",
+       "tier": "L",
+       "units": [
+        5
+       ],
+       "unit": 5
+      },
+      {
        "word": "多少",
        "pinyin": "duōshao",
        "meaning_en": "how many; how much",
@@ -12689,6 +13049,16 @@
        "unit": 5
       },
       {
+       "word": "挂",
+       "pinyin": "guà",
+       "meaning_en": "to hang (something) up",
+       "tier": "core",
+       "units": [
+        8
+       ],
+       "unit": 8
+      },
+      {
        "word": "关门",
        "pinyin": "guān mén",
        "meaning_en": "to close the door",
@@ -12786,11 +13156,12 @@
        "word": "黑",
        "pinyin": "hēi",
        "meaning_en": "black",
-       "tier": "core",
+       "tier": "L",
        "units": [
+        4,
         5
        ],
-       "unit": 5
+       "unit": 4
       },
       {
        "word": "黑板",
@@ -12843,11 +13214,15 @@
        "word": "红",
        "pinyin": "hóng",
        "meaning_en": "red",
-       "tier": "core",
+       "tier": "L",
        "units": [
+        4,
+        5,
+        6,
+        7,
         8
        ],
-       "unit": 8
+       "unit": 4
       },
       {
        "word": "红包",
@@ -12896,6 +13271,17 @@
        "tier": "L",
        "units": [
         5
+       ],
+       "unit": 5
+      },
+      {
+       "word": "花",
+       "pinyin": "huā",
+       "meaning_en": "flower",
+       "tier": "L",
+       "units": [
+        5,
+        6
        ],
        "unit": 5
       },
@@ -13102,6 +13488,16 @@
        "unit": 2
       },
       {
+       "word": "吉利",
+       "pinyin": "jílì",
+       "meaning_en": "lucky, auspicious",
+       "tier": "L",
+       "units": [
+        8
+       ],
+       "unit": 8
+      },
+      {
        "word": "今年",
        "pinyin": "jīnnián",
        "meaning_en": "this year",
@@ -13164,6 +13560,16 @@
        "unit": 6
       },
       {
+       "word": "举手",
+       "pinyin": "jǔshǒu",
+       "meaning_en": "to put a hand up",
+       "tier": "core",
+       "units": [
+        4
+       ],
+       "unit": 4
+      },
+      {
        "word": "开门",
        "pinyin": "kāi mén",
        "meaning_en": "to open the door",
@@ -13224,6 +13630,16 @@
        "unit": 7
       },
       {
+       "word": "客气",
+       "pinyin": "kèqi",
+       "meaning_en": "polite",
+       "tier": "L",
+       "units": [
+        6
+       ],
+       "unit": 6
+      },
+      {
        "word": "可以",
        "pinyin": "kěyǐ",
        "meaning_en": "may; can",
@@ -13232,6 +13648,16 @@
         1
        ],
        "unit": 1
+      },
+      {
+       "word": "可以",
+       "pinyin": "kěyǐ",
+       "meaning_en": "can; may",
+       "tier": "L",
+       "units": [
+        4
+       ],
+       "unit": 4
       },
       {
        "word": "可以",
@@ -13828,6 +14254,26 @@
        "unit": 3
       },
       {
+       "word": "起",
+       "pinyin": "qǐ",
+       "meaning_en": "to rise; to get up",
+       "tier": "L",
+       "units": [
+        4
+       ],
+       "unit": 4
+      },
+      {
+       "word": "气",
+       "pinyin": "qì",
+       "meaning_en": "air; spirit",
+       "tier": "L",
+       "units": [
+        6
+       ],
+       "unit": 6
+      },
+      {
        "word": "前面",
        "pinyin": "qiánmiàn",
        "meaning_en": "in front",
@@ -14078,6 +14524,16 @@
        "unit": 7
       },
       {
+       "word": "属",
+       "pinyin": "shǔ",
+       "meaning_en": "to belong to; to be born in (a zodiac year)",
+       "tier": "core",
+       "units": [
+        5
+       ],
+       "unit": 5
+      },
+      {
        "word": "刷",
        "pinyin": "shuā",
        "meaning_en": "to brush",
@@ -14126,6 +14582,16 @@
         6
        ],
        "unit": 6
+      },
+      {
+       "word": "属相",
+       "pinyin": "shǔxiàng",
+       "meaning_en": "the animal sign of the birth-year zodiac",
+       "tier": "L",
+       "units": [
+        8
+       ],
+       "unit": 8
       },
       {
        "word": "数一数",
@@ -14230,6 +14696,16 @@
        "unit": 4
       },
       {
+       "word": "特色",
+       "pinyin": "tèsè",
+       "meaning_en": "characteristic feature",
+       "tier": "L",
+       "units": [
+        8
+       ],
+       "unit": 8
+      },
+      {
        "word": "甜",
        "pinyin": "tián",
        "meaning_en": "sweet",
@@ -14248,6 +14724,16 @@
         5
        ],
        "unit": 5
+      },
+      {
+       "word": "贴身",
+       "pinyin": "tiēshēn",
+       "meaning_en": "worn close to the body",
+       "tier": "L",
+       "units": [
+        8
+       ],
+       "unit": 8
       },
       {
        "word": "同学",
@@ -14367,7 +14853,8 @@
        "meaning_en": "tail",
        "tier": "core",
        "units": [
-        5
+        5,
+        8
        ],
        "unit": 5
       },
@@ -14495,11 +14982,12 @@
        "word": "小",
        "pinyin": "xiǎo",
        "meaning_en": "small",
-       "tier": "core",
+       "tier": "L",
        "units": [
+        3,
         4
        ],
-       "unit": 4
+       "unit": 3
       },
       {
        "word": "笑",
@@ -14593,7 +15081,12 @@
        "units": [
         1,
         2,
-        3
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
        ],
        "unit": 1
       },
@@ -14725,7 +15218,8 @@
        "meaning_en": "eyes",
        "tier": "core",
        "units": [
-        4
+        4,
+        8
        ],
        "unit": 4
       },
@@ -14853,6 +15347,16 @@
        "unit": 3
       },
       {
+       "word": "一张",
+       "pinyin": "yì zhāng",
+       "meaning_en": "one (flat sheet, card, or page)",
+       "tier": "core",
+       "units": [
+        3
+       ],
+       "unit": 3
+      },
+      {
        "word": "椅子",
        "pinyin": "yǐzi",
        "meaning_en": "chair",
@@ -14911,6 +15415,16 @@
         5
        ],
        "unit": 5
+      },
+      {
+       "word": "与",
+       "pinyin": "yǔ",
+       "meaning_en": "and (literary); with",
+       "tier": "L",
+       "units": [
+        3
+       ],
+       "unit": 3
       },
       {
        "word": "再见",
@@ -14983,6 +15497,16 @@
        "unit": 4
       },
       {
+       "word": "指",
+       "pinyin": "zhǐ",
+       "meaning_en": "to point at; to point out",
+       "tier": "core",
+       "units": [
+        4
+       ],
+       "unit": 4
+      },
+      {
        "word": "纸",
        "pinyin": "zhǐ",
        "meaning_en": "paper",
@@ -15010,6 +15534,7 @@
        "units": [
         1,
         2,
+        3,
         7,
         8
        ],
@@ -15056,6 +15581,19 @@
         7
        ],
        "unit": 7
+      },
+      {
+       "word": "字",
+       "pinyin": "zì",
+       "meaning_en": "character, written word",
+       "tier": "L",
+       "units": [
+        3,
+        4,
+        5,
+        6
+       ],
+       "unit": 3
       },
       {
        "word": "字",
@@ -15448,7 +15986,6 @@
        "unit": 4,
        "characters": [
         "为",
-        "举",
         "丿",
         "候",
         "做",
@@ -15622,9 +16159,9 @@
       "extension_W": 24,
       "band_W_total": 80,
       "recognise_R": 64,
-      "vocabulary_rows": 350,
+      "vocabulary_rows": 385,
       "distinct_W_cumulative_end_of_band": 80,
-      "s_support_declared": 262
+      "s_support_declared": 261
      }
     },
     "review": {

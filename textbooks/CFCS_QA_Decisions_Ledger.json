@@ -5761,6 +5761,27 @@
     "B1U7 speaking model and extension reading set to 三本中文书 (content applied under LEDGER-0319)",
     "Content_Schema_v2_1.md top level records the three-textbook series rule"
    ]
+  },
+  {
+   "id": "LEDGER-0321",
+   "locator": "SERIES › policy › vocabulary follows content; six R5 blockers",
+   "dimension": "Consistency",
+   "type": "factual",
+   "raised_as": "blocker",
+   "finding": "John ruled: when options conflict, expand the vocabulary rather than simplify or drop correct content. Given alongside approval of the six R5 blocker fixes (1 张; 2 十分; 3 世界; 4 倒过来; 5 B4U4 key; 6 B4U5 blank). 天下 was explicitly rejected (old/literary form).",
+   "ruling": "→ Vocabulary follows content: add L-tier rows with pinyin and English, and glossed culture entries, rather than rewriting correct text or refusing a correct word because it is not yet taught. Applied to the six blockers and to every remaining strict-context breach in the four books. Six blockers fixed: 张 in B1U3 with a new 一张 row; 十分 = quite; 世界 shìjiè only; 倒过来 in B3U8 with 反过来 = the other way round; B4U4 key ✓; B4U5 stem 这家书店在招＿＿周末的店员 keyed 聘.",
+   "status": "ruled",
+   "disposition": "fixed",
+   "content_changed": true,
+   "reopened": false,
+   "round": 5,
+   "part": "F1",
+   "decided_by": "John, 14 December 2026",
+   "applied": [
+    "vocabulary rule added to AGENTS.md rule 9 and CFCS_R5_DECISIONS_OPEN.md",
+    "six blockers applied; see CFCS_R5_Blocker_Decisions.md",
+    "all governance palette and ceiling errors cleared: validate_governance.py 0/0/0/0"
+   ]
   }
  ]
 }

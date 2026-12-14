@@ -75,7 +75,47 @@
   "note": "Standard v2 §4.2 / S_Tier_Policy.md. Strict contexts require W or R cumulatively, or S. S = declared pinyin-supported: this unit's vocabulary rows + culture terms + this unit's own poem title/author + unit.s_support + the standing instruction lexicon below. Contexts that are S by construction are exempt from the strict scan: the recite block, character_card.etymology, radical_corner.explain, exercise prompt_zh, review.find_task. S density is measured over character occurrences across strict contexts and capped at the per-band ceiling (B2 35%).",
   "band_2_note": "Band 2 opened on Band 1's 58-character lexicon unchanged and was trimmed at band close, not at band open, per S_Tier_Policy.md. Twenty entries were dropped — 写找拼来给用每上下家里学中文请一到前后面 — on the dead-entry test: each one either was already W or R when Band 2 opened (写 上 下 家 学 中 文 一 面 are Band 1 W; 来 到 给 用 每 里 前 后 are Band 1 backbone R) or became R inside Band 2 without ever reaching a strict context first (找 at U6, 请 at U2), leaving the entry doing no work. 拼 is the only truly dead entry in the Band 1 sense: it occurs solely inside exercises[].prompt_zh, which is S by construction. Nothing was dropped merely for becoming W or R later — 自 己 说 走 话 问 答 听 出 带 all stay, because the units before their recognise row still need them. Band 2 ships 38 characters against Band 1's 58.",
   "etymology_tagging": "`documented` is reserved for etymologies whose analysis is attested in the historical script record. `mnemonic` is used wherever the analysis holds together only because of the simplified glyph. The test is what the analysis rests on, not which script the components happen to be printed in: 红/纸 analysed through 纟, and 课/读 through 讠, stay `documented`, because simplification changed only how an attested component is written. Locked at Band 2 open, 2026-08-30; retroactive pass applied to B1 头 笔 灯 and B3 边 体 炼. Band 2's own `mnemonic` cards: 时 点 床 师 (U1–U2), 阴 (U3), 运 动 (U4). U5 and U6 add none — every card in both units rests on attested script evidence, including 买 卖 块 园, whose accounts are stated through the traditional forms 買 賣 塊 園.",
-  "instruction_lexicon": "说读听画圈遍音次出张卡片声跟着回答问题记住课同老师带在走要会录行拓展阅自己校"
+  "instruction_lexicon": [
+   "说",
+   "读",
+   "听",
+   "画",
+   "圈",
+   "遍",
+   "音",
+   "次",
+   "出",
+   "张",
+   "卡",
+   "片",
+   "声",
+   "跟",
+   "着",
+   "回",
+   "答",
+   "问",
+   "题",
+   "记",
+   "住",
+   "课",
+   "同",
+   "老",
+   "师",
+   "带",
+   "在",
+   "走",
+   "要",
+   "会",
+   "录",
+   "行",
+   "拓",
+   "展",
+   "阅",
+   "自",
+   "己",
+   "校",
+   "明"
+  ]
  },
  "bands": [
   {
@@ -688,7 +728,7 @@
           {
            "word": "十分",
            "pinyin": "shí fēn",
-           "meaning_en": "ten past (the hour)"
+           "meaning_en": "quite; very (formal)"
           },
           {
            "word": "分开",
@@ -698,7 +738,7 @@
           {
            "word": "一分",
            "pinyin": "yì fēn",
-           "meaning_en": "one minute past (the hour)"
+           "meaning_en": "one minute — as in 现在是一点一分"
           }
          ],
          "example_sentence": {
@@ -940,7 +980,7 @@
         {
          "word": "十分",
          "pinyin": "shí fēn",
-         "meaning_en": "ten past (the hour)",
+         "meaning_en": "quite; very (formal)",
          "tier": "core"
         },
         {
@@ -2668,6 +2708,12 @@
          "pinyin": "fàn",
          "meaning_en": "cooked rice; a meal",
          "tier": "core"
+        },
+        {
+         "word": "明",
+         "pinyin": "míng",
+         "meaning_en": "bright; Ming",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -2692,12 +2738,12 @@
         "我们的教室在大门的左边。教室里有书，有纸，也有笔。",
         "上课的时候，王老师说，我们就听；王老师问，我们就答。",
         "王老师说：“读一遍。”我们就一起读一遍。",
-        "我不会写的字，我就请老师教我。老师写一遍，我跟着写一遍。老师说：“这个字，你写对了！”",
+        "我不会写的字，就请老师教我。老师写一遍，我跟着写一遍。老师说：“这个字，你写对了！”",
         "下课了，我和同学在门外说话，也走一走。",
         "放学以前，我们在教室里吃午饭。吃了饭，老师带我们出去走走。",
         "学校的大门，早上八点半开，中午十二点半关。",
         "中午十二点放学，我从学校走回家。",
-        "我很爱我的学校，也很爱我的老师和同学。",
+        "我很爱我的学校，也爱我的老师和同学。",
         "你的学校大不大？你们班有几个同学？说一说。"
        ],
        "paragraphs_pinyin": [
@@ -2707,12 +2753,12 @@
         "Wǒmen de jiàoshì zài dàmén de zuǒbian. Jiàoshì lǐ yǒu shū, yǒu zhǐ, yě yǒu bǐ.",
         "Shàngkè de shíhou, Wáng lǎoshī shuō, wǒmen tīng; Wáng lǎoshī wèn, wǒmen dá.",
         "Wáng lǎoshī shuō: \"Dú yí biàn.\" Wǒmen jiù yìqǐ dú yí biàn.",
-        "Wǒ bú huì xiě de zì, wǒ jiù qǐng lǎoshī jiāo wǒ. Lǎoshī xiě yí biàn, wǒ gēnzhe xiě yí biàn. Lǎoshī shuō: “Zhège zì, nǐ xiě duì le!”",
+        "Wǒ bú huì xiě de zì, jiù qǐng lǎoshī jiāo wǒ. Lǎoshī xiě yí biàn, wǒ gēnzhe xiě yí biàn. Lǎoshī shuō: “Zhège zì, nǐ xiě duì le!”",
         "Xiàkè le, wǒ hé tóngxué zài mén wài shuōhuà, yě zǒu yi zǒu.",
         "Fàngxué yǐqián, wǒmen zài jiàoshì lǐ chī wǔfàn. Chī le fàn, lǎoshī dài wǒmen chūqù zǒu zou.",
         "Xuéxiào de dàmén, zǎoshang bā diǎn bàn kāi, zhōngwǔ shí'èr diǎn bàn guān.",
         "Zhōngwǔ shí'èr diǎn fàngxué, wǒ cóng xuéxiào zǒu huí jiā.",
-        "Wǒ hěn ài wǒ de xuéxiào, yě hěn ài wǒ de lǎoshī hé tóngxué.",
+        "Wǒ hěn ài wǒ de xuéxiào, yě ài wǒ de lǎoshī hé tóngxué.",
         "Nǐ de xuéxiào dà bu dà? Nǐmen bān yǒu jǐ gè tóngxué? Shuō yi shuō."
        ],
        "after_tasks": [
@@ -4261,6 +4307,18 @@
          "pinyin": "hǎokàn",
          "meaning_en": "nice to look at, pretty",
          "tier": "core"
+        },
+        {
+         "word": "地",
+         "pinyin": "dì",
+         "meaning_en": "ground, earth",
+         "tier": "L"
+        },
+        {
+         "word": "月球",
+         "pinyin": "yuèqiú",
+         "meaning_en": "the moon (as a body)",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -4386,6 +4444,11 @@
          "zh": "地球",
          "pinyin": "dìqiú",
          "en": "the Earth"
+        },
+        {
+         "zh": "月",
+         "pinyin": "yuè",
+         "en": "the moon; month"
         }
        ]
       },
@@ -5893,6 +5956,18 @@
          "pinyin": "shū",
          "meaning_en": "to lose (a game)",
          "tier": "L"
+        },
+        {
+         "word": "活",
+         "pinyin": "huó",
+         "meaning_en": "to live; lively",
+         "tier": "L"
+        },
+        {
+         "word": "饭",
+         "pinyin": "fàn",
+         "meaning_en": "cooked rice; a meal",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -6018,7 +6093,7 @@
         },
         {
          "zh": "世界",
-         "pinyin": "tiānxià",
+         "pinyin": "shìjiè",
          "en": "the world"
         }
        ],
@@ -7594,6 +7669,12 @@
          "pinyin": "yíyàng",
          "meaning_en": "the same",
          "tier": "core"
+        },
+        {
+         "word": "靠",
+         "pinyin": "kào",
+         "meaning_en": "to lean on; to depend on",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -7745,6 +7826,16 @@
          "zh": "堪培拉",
          "pinyin": "Kānpéilā",
          "en": "Canberra"
+        },
+        {
+         "zh": "思",
+         "pinyin": "sī",
+         "en": "to think"
+        },
+        {
+         "zh": "意",
+         "pinyin": "yì",
+         "en": "meaning"
         }
        ]
       },
@@ -9290,6 +9381,18 @@
          "pinyin": "… de shíhou",
          "meaning_en": "when …, at the time of …",
          "tier": "core"
+        },
+        {
+         "word": "收",
+         "pinyin": "shōu",
+         "meaning_en": "to collect; to receive",
+         "tier": "L"
+        },
+        {
+         "word": "购物",
+         "pinyin": "gòuwù",
+         "meaning_en": "to shop; shopping",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -9308,32 +9411,32 @@
        "form": "prose",
        "title_zh": "去买东西",
        "paragraphs_zh": [
-        "我叫明明。星期六早上，妈妈要去买东西，我和小红跟她一起去。",
+        "星期六早上，妈妈去买东西，我和小红跟她一起去。",
         "我们先到了大街上的一个市场。市场不大，可是东西很多。",
         "妈妈买了米、菜和肉，一共三十五块五。",
         "我看到一件红色的衣服，很好看。我问：“这一件多少钱？”",
         "卖东西的人说：“三十块。”妈妈说：“太贵了，便宜一点好不好？”",
-        "他说：“好，二十五块，不能再少了。”妈妈就买了。",
+        "他说：“好，二十五块，不能再少了。”妈妈买了。",
         "妈妈给他五十块，他找了我们二十五块。",
         "小红要买一双鞋。鞋要四十块，她只有三十块。如果她有四十块，就可以买了。",
         "我说：“我有十块，给你。”小红说：“谢谢你！以后我还你。”",
         "妈妈和我一共买了四样东西，用了六十块五，收钱的纸上写着六十元五角。",
         "回家的时候，妈妈说：“买东西要看两样：一样是钱，一样是东西好不好。”",
-        "“便宜的东西不一定好，贵的东西也不一定好。”我把这两句话记住了。"
+        "“便宜的东西不一定好，贵的也不一定好。”我把这两句话记住了。"
        ],
        "paragraphs_pinyin": [
-        "Wǒ jiào Míngming. Xīngqīliù zǎoshang, māma yào qù mǎi dōngxi, wǒ hé Xiǎohóng gēn tā yìqǐ qù.",
+        "Xīngqīliù zǎoshang, māma qù mǎi dōngxi, wǒ hé Xiǎohóng gēn tā yìqǐ qù.",
         "Wǒmen xiān dào le dàjiē shang de yí gè shìchǎng. Shìchǎng bú dà, kěshì dōngxi hěn duō.",
         "Māma mǎi le mǐ, cài hé ròu, yígòng sānshíwǔ kuài wǔ.",
         "Wǒ kàn dào yí jiàn hóngsè de yīfu, hěn hǎokàn. Wǒ wèn: \"Zhè yí jiàn duōshao qián?\"",
         "Mài dōngxi de rén shuō: \"Sānshí kuài.\" Māma shuō: \"Tài guì le, piányi yìdiǎn hǎo bu hǎo?\"",
-        "Tā shuō: \"Hǎo, èrshíwǔ kuài, bù néng zài shǎo le.\" Māma jiù mǎi le.",
+        "Tā shuō: \"Hǎo, èrshíwǔ kuài, bù néng zài shǎo le.\" Māma mǎi le.",
         "Māma gěi tā wǔshí kuài, tā zhǎo le wǒmen èrshíwǔ kuài.",
         "Xiǎohóng yào mǎi yì shuāng xié. Xié yào sìshí kuài, tā zhǐ yǒu sānshí kuài. Rúguǒ tā yǒu sìshí kuài, jiù kěyǐ mǎi le.",
         "Wǒ shuō: “Wǒ yǒu shí kuài, gěi nǐ.” Xiǎohóng shuō: “Xièxie nǐ! Yǐhòu wǒ huán nǐ.”",
         "Māma hé wǒ yígòng mǎi le sì yàng dōngxi, yòng le liùshí kuài wǔ, zhǐ shàng xiězhe liùshí yuán wǔjiǎo.",
         "Huí jiā de shíhou, māma shuō: “Mǎi dōngxi yào kàn liǎng yàng: yí yàng shì qián, yí yàng shì dōngxi hǎo bu hǎo.”",
-        "\"Piányi de bù dōu hǎo, guì de yě bù dōu hǎo.\" Wǒ bǎ zhè liǎng jù huà jìzhù le."
+        "\"Piányi de bù yídìng hǎo, guì de yě bù yídìng hǎo.\" Wǒ bǎ zhè liǎng jù huà jìzhù le."
        ],
        "after_tasks": [
         {
@@ -11040,6 +11143,12 @@
          "pinyin": "shí jǐ gè",
          "meaning_en": "a dozen or so",
          "tier": "L"
+        },
+        {
+         "word": "与",
+         "pinyin": "yǔ",
+         "meaning_en": "and (literary); with",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -11156,6 +11265,16 @@
          "zh": "差不多",
          "pinyin": "chàbuduō",
          "en": "very nearly; more or less"
+        },
+        {
+         "zh": "友",
+         "pinyin": "yǒu",
+         "en": "friend"
+        },
+        {
+         "zh": "朋",
+         "pinyin": "péng",
+         "en": "friend, companion"
         }
        ]
       },
@@ -12772,6 +12891,12 @@
          "pinyin": "Zhōngwén",
          "meaning_en": "the Chinese language",
          "tier": "core"
+        },
+        {
+         "word": "英",
+         "pinyin": "yīng",
+         "meaning_en": "English; Britain",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -12876,6 +13001,13 @@
          "zh": "千",
          "pinyin": "qiān",
          "en": "a thousand"
+        }
+       ],
+       "glossed": [
+        {
+         "zh": "京",
+         "pinyin": "jīng",
+         "en": "capital city"
         }
        ]
       },
@@ -15622,6 +15754,16 @@
        "unit": 6
       },
       {
+       "word": "地",
+       "pinyin": "dì",
+       "meaning_en": "ground, earth",
+       "tier": "L",
+       "units": [
+        3
+       ],
+       "unit": 3
+      },
+      {
        "word": "点",
        "pinyin": "diǎn",
        "meaning_en": "o'clock; a dot",
@@ -15862,7 +16004,8 @@
        "tier": "core",
        "units": [
         1,
-        2
+        2,
+        4
        ],
        "unit": 1
       },
@@ -16081,6 +16224,16 @@
         8
        ],
        "unit": 8
+      },
+      {
+       "word": "购物",
+       "pinyin": "gòuwù",
+       "meaning_en": "to shop; shopping",
+       "tier": "L",
+       "units": [
+        6
+       ],
+       "unit": 6
       },
       {
        "word": "刮风",
@@ -16530,6 +16683,16 @@
        "unit": 8
       },
       {
+       "word": "活",
+       "pinyin": "huó",
+       "meaning_en": "to live; lively",
+       "tier": "L",
+       "units": [
+        4
+       ],
+       "unit": 4
+      },
+      {
        "word": "火车",
        "pinyin": "huǒchē",
        "meaning_en": "a train",
@@ -16685,6 +16848,16 @@
        "word": "看得到",
        "pinyin": "kàn de dào",
        "meaning_en": "can see it",
+       "tier": "L",
+       "units": [
+        5
+       ],
+       "unit": 5
+      },
+      {
+       "word": "靠",
+       "pinyin": "kào",
+       "meaning_en": "to lean on; to depend on",
        "tier": "L",
        "units": [
         5
@@ -17025,6 +17198,16 @@
         1
        ],
        "unit": 1
+      },
+      {
+       "word": "明",
+       "pinyin": "míng",
+       "meaning_en": "bright; Ming",
+       "tier": "L",
+       "units": [
+        2
+       ],
+       "unit": 2
       },
       {
        "word": "明白",
@@ -17634,7 +17817,7 @@
       {
        "word": "十分",
        "pinyin": "shí fēn",
-       "meaning_en": "ten past (the hour)",
+       "meaning_en": "quite; very (formal)",
        "tier": "core",
        "units": [
         1
@@ -17692,6 +17875,16 @@
         8
        ],
        "unit": 7
+      },
+      {
+       "word": "收",
+       "pinyin": "shōu",
+       "meaning_en": "to collect; to receive",
+       "tier": "L",
+       "units": [
+        6
+       ],
+       "unit": 6
       },
       {
        "word": "首都",
@@ -18771,6 +18964,16 @@
        "unit": 3
       },
       {
+       "word": "英",
+       "pinyin": "yīng",
+       "meaning_en": "English; Britain",
+       "tier": "L",
+       "units": [
+        8
+       ],
+       "unit": 8
+      },
+      {
        "word": "英文",
        "pinyin": "Yīngwén",
        "meaning_en": "the English language",
@@ -18971,6 +19174,16 @@
        "unit": 3
       },
       {
+       "word": "与",
+       "pinyin": "yǔ",
+       "meaning_en": "and (literary); with",
+       "tier": "L",
+       "units": [
+        7
+       ],
+       "unit": 7
+      },
+      {
        "word": "元",
        "pinyin": "yuán",
        "meaning_en": "a yuan (written)",
@@ -19039,6 +19252,16 @@
         7
        ],
        "unit": 7
+      },
+      {
+       "word": "月球",
+       "pinyin": "yuèqiú",
+       "meaning_en": "the moon (as a body)",
+       "tier": "L",
+       "units": [
+        3
+       ],
+       "unit": 3
       },
       {
        "word": "云",
@@ -19947,7 +20170,7 @@
       "extension_W": 32,
       "band_W_total": 104,
       "recognise_R": 64,
-      "vocabulary_rows": 542,
+      "vocabulary_rows": 552,
       "distinct_W_cumulative_end_of_band": 184,
       "s_support_declared": 276
      }
