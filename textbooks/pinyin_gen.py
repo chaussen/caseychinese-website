@@ -77,13 +77,12 @@ for _base, _tris in {'a': 'āáǎà', 'o': 'ōóǒò', 'e': 'ēéěè', 'i': 'ī
     for _t in _tris:
         _BACK[_t] = _base
 
-
 def strip_tone(py):
     return ''.join(_BACK.get(c, c) for c in py)
 
 
 def build_lexicon(book):
-    """word -> pinyin, from every pinyin-bearing field the book already has."""
+    """word -> pinyin, from the words the book actually teaches."""
     lex = {}
 
     def add(zh, py):
@@ -91,22 +90,38 @@ def build_lexicon(book):
             return
         w = ''.join(HAN.findall(zh))
         if 1 < len(w) <= 4 and w not in lex:
-            lex[w] = ' '.join(py.split()) if False else py.strip()
+            lex[w] = ' '.join(py.split())
 
-    def walk(o, keyhint=''):
+    def walk(o, keys):
         if isinstance(o, dict):
-            zh = o.get('word') or o.get('zh') or o.get('line_zh') or o.get('title_zh')
-            py = o.get('pinyin') or o.get('line_pinyin')
-            if zh and py and isinstance(py, str):
-                add(zh, py)
-            for k, v in o.items():
-                walk(v, k)
+            for k in keys:
+                if o.get(k) and isinstance(o.get(k), str):
+                    add(o.get(k), o.get('pinyin') or o.get('line_pinyin') or '')
+            for v in o.values():
+                walk(v, keys)
         elif isinstance(o, list):
             for v in o:
-                walk(v, keyhint)
-    walk(book)
-    return lex
+                walk(v, keys)
 
+    # Only the book's own taught units define words: vocabulary rows, the
+    # character cards (and their compounds), culture terms. Prompt prose is
+    # not a lexicon, or phrases get glued into one word.
+    band = book['bands'][0]
+    for u in band['units']:
+        for b in u['blocks']:
+            t = b.get('type')
+            if t == 'vocabulary':
+                for r in b.get('rows', []):
+                    add(r.get('word'), r.get('pinyin') or '')
+            elif t in ('characters_core', 'extension'):
+                for c in b.get('cards', []):
+                    add(c.get('character'), c.get('pinyin') or '')
+                    for cp in c.get('compounds') or []:
+                        add(cp.get('word'), cp.get('pinyin') or '')
+            elif t == 'culture':
+                for x in (b.get('terms') or []) + (b.get('glossed') or []):
+                    add(x.get('zh'), x.get('pinyin') or '')
+    return lex
 
 def segment(text, lex):
     """Greedy longest-match over the book's own words; singles otherwise."""
@@ -130,20 +145,18 @@ def segment(text, lex):
 
 
 def pinyin(text, lex):
+    """Word-level pinyin: a taught word keeps the spacing its row prints;
+    a character the book has no word for is its own token."""
     segs = segment(text, lex)
     syllables = []
-    pieces = []
     for kind, chunk in segs:
         if not HAN.search(chunk):
-            pieces.append(chunk)
             continue
         if chunk in lex:
-            syl = lex[chunk].split()
+            syllables.append(lex[chunk].split())
         else:
-            syl = [OVERRIDE.get(c) or lazy_pinyin(c, style=Style.TONE)[0]
-                   for c in chunk]
-        syllables.append(syl)
-        pieces.append(syl)
+            syllables.append([OVERRIDE.get(c) or lazy_pinyin(c, style=Style.TONE)[0]
+                              for c in chunk])
     flat = []
     for syl in syllables:
         flat.extend(syl)
@@ -164,7 +177,9 @@ def pinyin(text, lex):
             out.append(chunk)
             continue
         n = len(lex[chunk].split()) if chunk in lex else len(chunk)
-        out.append(''.join(changed[k:k + n]))
+        # a row that prints its pinyin with a space (你好 nǐ hǎo) keeps it
+        sep = ' ' if (chunk in lex and ' ' in lex[chunk]) else ''
+        out.append(sep.join(changed[k:k + n]))
         k += n
     return tidy(out)
 
@@ -204,9 +219,11 @@ def main(argv):
     lex.update(build_lexicon(book))
     band = book['bands'][0]
     added, samples = 0, []
+    force = '--force' in argv
+
     def fill(o, zhkey, pykey):
         nonlocal added
-        if isinstance(o, dict) and o.get(zhkey) and not o.get(pykey):
+        if isinstance(o, dict) and o.get(zhkey) and (force or not o.get(pykey)):
             o[pykey] = pinyin(o[zhkey], lex)
             added += 1
             if len(samples) < 6:

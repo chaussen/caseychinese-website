@@ -40,6 +40,9 @@ th { background: #f5f5f5; font-weight: 600; }
 .unit:first-of-type { page-break-before: auto; }
 .front { page-break-after: always; }
 .unitno { color: #666; font-size: .9rem; letter-spacing: .05em; }
+.chips { display: flex; flex-wrap: wrap; gap: .3rem; margin: .3rem 0 .8rem; }
+.chip { border: 1px solid #ddd; padding: .05rem .4rem; font-size: 1.02rem; }
+table.lexicon td { font-size: 1.05rem; }
 .toc a { color: #111; text-decoration: none; }
 .toc li { margin: .2rem 0; }
 @media print { body { max-width: none; padding: 0; font-size: 11.5pt; } .card, .ex, tr { break-inside: avoid; page-break-inside: avoid; } h1, h2, h3 { break-after: avoid; page-break-after: avoid; } a { color: #000; text-decoration: none; } .unit, .appendix, .backreview { page-break-before: always; } }
@@ -75,6 +78,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>写一写</td><td>xiě yi xiě</td><td>Write it. These are the characters you must be able to write from memory by the end of the unit. Everyone writes the whole core set.</td></tr>
+<tr><td>书上跟你说话的字</td><td>shū shàng gēn nǐ shuōhuà de zì</td><td>The characters the book uses to tell you what to do. They carry pinyin wherever they appear and you never have to write them; the whole set is printed on one page at the front of the book.</td></tr>
 <tr><td>认一认</td><td>rèn yi rèn</td><td>Know it by sight. You need to read these, not write them.</td></tr>
 <tr><td>诵读</td><td>sòngdú</td><td>Read aloud. Every unit has one. Pinyin is printed above every line, so you can always say it even before you can read it.</td></tr>
 <tr><td>＿＿</td><td>kòng</td><td>A blank to fill in. One blank, one answer.</td></tr>
@@ -84,6 +88,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>拼音</td><td>pīnyīn</td><td>Book 3 prints no pinyin under the 课文 or the 拓展阅读 — you read those from the characters. Pinyin is still printed above every line of the poem, and beside place names, festival names and the words the book uses to give you instructions. Read those off the pinyin and keep going; you are not expected to write them.</td></tr>
 <tr><td>部首</td><td>bùshǒu</td><td>The radical corner, inside 拓展. One component that turns up in character after character, and what it tells you about the meaning. Every unit has one.</td></tr>
 <tr><td>拼音的写法</td><td>pīnyīn de xiěfǎ</td><td>Pinyin in this series follows the national standard (GB/T 16159): a word is written as one unit — shàngkè, chīfàn, yìjiārén — not syllable by syllable. Proper names take a capital. 谁 is written shéi. The measure word 个 carries its full tone: yí gè. Neutral tones follow 《现代汉语词典》 (7th edition).</td></tr>
+<tr><td>核心与拓展</td><td>héxīn yǔ tuòzhǎn</td><td>Every exercise set has core items and extension (拓展) items. Stream S works the core items and may skip the 拓展 ones; Stream L does both. Nothing on the page is marked optional — your stream tells you what is required.</td></tr>
 </tbody></table>
 <h2>目录 / Contents</h2>
 <table class="">
@@ -104,14 +109,73 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>8</td><td>节日文化</td><td>Festivals in Depth</td><td>除夕饺拜俗联庆祝送礼物</td><td>宵庙舞狮压</td></tr>
 </tbody></table>
 <h2>支持字 / Supported characters</h2>
-<div class="boxes"><span class="box">久</span><span class="box">声</span><span class="box">始</span><span class="box">完</span><span class="box">展</span><span class="box">得</span><span class="box">慢</span><span class="box">拓</span><span class="box">拼</span><span class="box">故</span><span class="box">方</span><span class="box">系</span><span class="box">认</span><span class="box">诗</span><span class="box">诵</span><span class="box">错</span><span class="box">音</span><span class="box">首</span></div>
+<p class="small">这些字这本书要用，可是不要求你会写。读拼音就行。</p>
+<p class="en">These characters appear in this book, but you are not expected to write them. Read them off the pinyin and keep going.</p>
+<div class="boxes"><span class="box">与</span><span class="box">久</span><span class="box">古</span><span class="box">始</span><span class="box">完</span><span class="box">得</span><span class="box">慢</span><span class="box">故</span><span class="box">朗</span><span class="box">核</span><span class="box">系</span><span class="box">认</span><span class="box">诗</span><span class="box">诵</span><span class="box">部</span><span class="box">错</span><span class="box">首</span></div>
+<h2>书上跟你说话的字 / The characters this book uses to talk to you</h2>
+<p class="small">这些字只用来说清楚要你做什么。它们每次都带拼音，你不用会写。</p>
+<p class="en">These characters tell you what to do. They carry pinyin everywhere they appear, and you never have to write them.</p>
+<table class="lexicon">
+<thead><tr>
+<th>字</th>
+<th>拼音</th>
+<th>字</th>
+<th>拼音</th>
+</tr></thead><tbody>
+<tr><td>亚</td><td>yà</td><td>阅</td><td>yuè</td></tr>
+<tr><td>利</td><td>lì</td><td>音</td><td>yīn</td></tr>
+<tr><td>句</td><td>jù</td><td>题</td><td>tí</td></tr>
+<tr><td>各</td><td>gè</td><td>介</td><td>jiè</td></tr>
+<tr><td>圈</td><td>quān</td><td>绍</td><td>shào</td></tr>
+<tr><td>展</td><td>zhǎn</td><td>方</td><td>fāng</td></tr>
+<tr><td>录</td><td>lù</td><td>法</td><td>fǎ</td></tr>
+<tr><td>或</td><td>huò</td><td>找</td><td>zhǎo</td></tr>
+<tr><td>拓</td><td>tuò</td><td>选</td><td>xuǎn</td></tr>
+<tr><td>拼</td><td>pīn</td><td>词</td><td>cí</td></tr>
+<tr><td>数</td><td>shǔ</td><td>难</td><td>nán</td></tr>
+<tr><td>段</td><td>duàn</td><td>换</td><td>huàn</td></tr>
+<tr><td>着</td><td>zhe</td><td>案</td><td>àn</td></tr>
+<tr><td>组</td><td>zǔ</td><td>全</td><td>quán</td></tr>
+<tr><td>者</td><td>zhě</td><td>快</td><td>kuài</td></tr>
+<tr><td>背</td><td>bèi</td><td>成</td><td>chéng</td></tr>
+<tr><td>至</td><td>zhì</td><td>正</td><td>zhèng</td></tr>
+<tr><td>英</td><td>yīng</td><td>度</td><td>dù</td></tr>
+<tr><td>解</td><td>jiě</td><td>习</td><td>xí</td></tr>
+<tr><td>遍</td><td>biàn</td><td>字</td><td>zì</td></tr>
+<tr><td>释</td><td>shì</td><td>小</td><td>xiǎo</td></tr>
+<tr><td>钟</td><td>zhōng</td><td>指</td><td>zhǐ</td></tr>
+<tr><td>镜</td><td>jìng</td><td></td><td></td></tr>
+<tr><td>阅</td><td>yuè</td><td></td><td></td></tr>
+<tr><td>音</td><td>yīn</td><td></td><td></td></tr>
+<tr><td>题</td><td>tí</td><td></td><td></td></tr>
+<tr><td>介</td><td>jiè</td><td></td><td></td></tr>
+<tr><td>绍</td><td>shào</td><td></td><td></td></tr>
+<tr><td>方</td><td>fāng</td><td></td><td></td></tr>
+<tr><td>法</td><td>fǎ</td><td></td><td></td></tr>
+<tr><td>找</td><td>zhǎo</td><td></td><td></td></tr>
+<tr><td>选</td><td>xuǎn</td><td></td><td></td></tr>
+<tr><td>词</td><td>cí</td><td></td><td></td></tr>
+<tr><td>难</td><td>nán</td><td></td><td></td></tr>
+<tr><td>换</td><td>huàn</td><td></td><td></td></tr>
+<tr><td>案</td><td>àn</td><td></td><td></td></tr>
+<tr><td>全</td><td>quán</td><td></td><td></td></tr>
+<tr><td>快</td><td>kuài</td><td></td><td></td></tr>
+<tr><td>成</td><td>chéng</td><td></td><td></td></tr>
+<tr><td>正</td><td>zhèng</td><td></td><td></td></tr>
+<tr><td>度</td><td>dù</td><td></td><td></td></tr>
+<tr><td>习</td><td>xí</td><td></td><td></td></tr>
+<tr><td>字</td><td>zì</td><td></td><td></td></tr>
+<tr><td>小</td><td>xiǎo</td><td></td><td></td></tr>
+</tbody></table>
 </section>
 <section class="unit" id="u1">
 <div class="unitno">第 1 课 · Unit 1</div>
 <h1>我的社区 <span class="en">My Community</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">住</span><span class="box">在</span><span class="box">街</span><span class="box">公</span><span class="box">园</span><span class="box">城</span><span class="box">市</span><span class="box">店</span><span class="box">买</span><span class="box">朋</span><span class="box">友</span><span class="box">帮</span><span class="box">助</span><span class="box">老</span><span class="box">师</span><span class="box">打</span><span class="box">球</span></div>
+<div class="boxes"><span class="box">朋</span><span class="box">友</span><span class="box">高</span><span class="box">矮</span><span class="box">和</span><span class="box">很</span><span class="box">喜</span><span class="box">欢</span><span class="box">会</span><span class="box">帮</span><span class="box">助</span><span class="box">聪</span><span class="box">明</span></div>
+<h3>第二册学过的 · From Book 2</h3>
+<div class="boxes"><span class="box">住</span><span class="box">在</span><span class="box">街</span><span class="box">公</span><span class="box">园</span><span class="box">城</span><span class="box">市</span><span class="box">店</span><span class="box">朋</span><span class="box">友</span><span class="box">帮</span><span class="box">助</span><span class="box">老</span><span class="box">师</span><span class="box">打</span><span class="box">球</span></div>
 <p class="zh">你住在哪个城市？</p><p class="en">Which city do you live in?</p>
 <p class="zh">你家旁边有什么？</p><p class="en">What is next to your home?</p>
 <p class="zh">你常常和朋友去哪儿玩？</p><p class="en">Where do you often go to play with friends?</p>
@@ -266,7 +330,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>游客</td><td>yóukè</td><td>visitor</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>离</td><td>lí</td><td>away from (离…近 / 离…远: distance from)</td><td><span class="tier">核心</span></td></tr>
 </tbody></table>
-<p class="must">必会：社区、图书馆、银行、医院、超市、邮局、旁边、左边、右边、近、远、离</p></div>
+<p class="must">必会：社区、图书馆、银行、医院、超市、邮局、旁边、左边、右边、近、远、离、医生、商场、餐厅、社区中心</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>在社区里走一走</h3>
 <p class="zh">明明一家新住在这个社区。小红住在他家旁边。今天，小红带明明在社区里走一走。</p><p class="en">Mingming&#x27;s family has just moved into this community. Xiaohong lives next door. Today she is showing him around.</p>
@@ -296,8 +360,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">3. 去医院为什么要坐车？</p><p class="en">Why do they need to take a bus to the hospital?</p>
 <p class="zh">4. 星期六早上，社区中心有什么人？他们在做什么？</p><p class="en">Who is at the community centre on Saturday morning, and what are they doing?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">在中国的城市里，很多人住在“小区”里。小区有门，有院子，也常常有自己的小超市和小公园。早上和晚上，很多人在小区里走路、做运动。在澳大利亚，我们说“社区”，社区里有图书馆、社区中心和公园，大家在那儿唱歌、运动、学习。两个国家的人都很喜欢和邻居做朋友。</p>
-<p class="en">In Chinese cities many people live in a xiaoqu, a gated housing estate with its own courtyard, small shops and a little park. In the morning and evening people walk and exercise there. In Australia we talk about a &#x27;community&#x27;: the library, community centre and park where people sing, play sport and learn together. In both countries, people like making friends with their neighbours.</p>
+<p class="zh">在中国的城市里，很多人住在“小区”里。小区有门，有院子，也常常有自己的小超市和小公园。早上和晚上，很多人在小区里走路、做运动。在澳大利亚，我们说“社区”，社区里有图书馆、社区中心和公园，大家在那儿唱歌、运动、学习。两个国家的人都很喜欢和邻居做朋友。社区里常常有一个图书馆。图书馆里有中文书，也有英文书，小朋友可以看书，也可以借书带回家。图书馆旁边是公园。早上，老人在公园里走路、做运动；下午，小朋友在公园里踢球。星期天，很多一家人一起去公园玩。中国的“小区”有门，里面有院子。邻居的家很近，天天见面，见了面会说“你好”。有的小区外面有警察局，走几步路就到。澳大利亚的社区没有院门，可是也有图书馆、公园和社区中心。社区中心有中文班：星期六，小朋友在那儿学中文，老人一起唱歌、做运动。两个国家的人都喜欢住在社区里。</p>
+<p class="en">In Chinese cities many people live in a xiaoqu, a gated housing estate with its own courtyard, small shops and a little park. In the morning and evening people walk and exercise there. In Australia we talk about a &#x27;community&#x27;: the library, community centre and park where people sing, play sport and learn together. In both countries, people like making friends with their neighbours. Many communities have a library with Chinese and English books. Children can read there or borrow books to take home. Next to the library there is often a park. In the morning older people walk or exercise there; in the afternoon children play ball. On Sundays whole families go to the park. A Chinese xiaoqu has a gate and a courtyard. Neighbours live close by and greet each other each day. Some have a police station just a short walk away. An Australian community has no gate, but it has a library, a park and a community centre too. The centre often runs a Chinese class: on Saturdays children learn Chinese while older people sing and exercise together. People in both countries like living this way.</p>
 <h3>词语</h3>
 <table class="">
 <thead><tr>
@@ -308,13 +372,21 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>小区</td><td>xiǎoqū</td><td>housing estate</td></tr>
 <tr><td>邻居</td><td>línjū</td><td>neighbour</td></tr>
 <tr><td>社区中心</td><td>shèqū zhōngxīn</td><td>community centre</td></tr>
+<tr><td>借书</td><td>jiè shū</td><td>to borrow books</td></tr>
+<tr><td>公园</td><td>gōngyuán</td><td>park</td></tr>
+<tr><td>院子</td><td>yuànzi</td><td>courtyard</td></tr>
+<tr><td>警察局</td><td>jǐngchájú</td><td>police station</td></tr>
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，指一指 · 核心</div>
-<p class="zh">听一听，指一指。老师说一个地方，你指出它在哪儿。</p><p class="en">Listen and point. When you hear a place, point to it on the map.</p>
+<div class="exhead">1. 听一听，答一答 · 核心</div>
+<p class="zh">听一听，答一答。老师读一段话，你回答三个问题。</p><p class="en">Listen and answer. Your teacher reads a short passage; you answer three questions.</p>
+<p class="stem">? 小红家在哪儿？</p>
+<p class="stem">? 医院远不远？怎么去？</p>
+<p class="stem">? 星期六早上，小红和朋友去哪儿？</p>
 <div class="opts"><span class="opt">图书馆</span><span class="opt">银行</span><span class="opt">医院</span><span class="opt">超市</span><span class="opt">邮局</span><span class="opt">公园</span></div>
-<p class="ans">答案：图书馆 / 银行 / 医院 / 超市 / 邮局 / 公园</p>
+<p class="small">听力材料：小红家住在社区图书馆旁边。图书馆左边是邮局，右边是超市。医院在社区的北边，有一点儿远，要坐车去。星期六早上，小红和朋友去社区中心打球，走几步路就到。</p>
+<p class="ans">答案：在社区图书馆旁边。 / 有一点儿远，要坐车去。 / 去社区中心打球。</p>
 </div>
 <div class="ex">
 <div class="exhead">2. 连一连 · 核心</div>
@@ -389,7 +461,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="small">说明：参考答案。学生说出自己的真实情况，句子完整即可。</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 读一读，答一答 · 核心</div>
+<div class="exhead">9. 读一读，答一答 · 拓展</div>
 <p class="zh">读一读，回答问题。</p><p class="en">Read and answer.</p>
 <p class="stem">· 我爸爸是医生，在社区医院工作。医院离我们家有一点儿远，爸爸每天早上六点坐车去医院，晚上七点才回家。星期天爸爸不上班，他和我一起去公园走路。</p>
 <p class="stem">? 我爸爸做什么工作？</p>
@@ -398,7 +470,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="ans">答案：他是医生。 / 早上六点去，晚上七点回家。 / 他们一起去公园走路。</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 画一画，写一写 · 核心</div>
+<div class="exhead">10. 画一画，写一写 · 拓展</div>
 <p class="zh">画一画你的社区，写上五个地方的名字。</p><p class="en">Draw your community and label five places.</p>
 <p class="ans">答案：Any five place names from the unit vocabulary, e.g. 图书馆、银行、超市、公园、邮局。</p>
 </div>
@@ -428,7 +500,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">前边是图书馆。图书馆左边是邮局，右边是超市。医院有一点儿远，要坐车去。</p><p class="py">Qiánbian shì túshūguǎn. Túshūguǎn zuǒbian shì yóujú, yòubian shì chāoshì. Yīyuàn yǒu yìdiǎnr yuǎn, yào zuò chē qù.</p><p class="en">In front is the library. To its left is the post office, to its right the supermarket. The hospital is a bit far; you need to take a bus.</p>
 <p class="small">最低要求：每个人至少说三句话，用上“旁边、左边、右边”。</p></div>
 <div class="block speaking"><h2>口语 / Speaking</h2>
-<p class="zh">我住在一个很好的社区。我家旁边有一个公园，公园右边是图书馆。超市离我家很近，走路就到。医院有一点儿远，要坐车去。星期六我常常和朋友去社区中心打球。我很喜欢我的社区。</p><p class="py">Wǒ zhù zài yí gè hěn hǎo de shèqū. Wǒ jiā pángbiān yǒu yí gè gōngyuán, gōngyuán yòubian shì túshūguǎn. Chāoshì lí wǒ jiā hěn jìn, zǒulù jiù dào. Yīyuàn yǒu yìdiǎnr yuǎn, yào zuò chē qù. Xīngqīliù wǒ chángcháng hé péngyou qù shèqū zhōngxīn dǎ qiú. Wǒ hěn xǐhuan wǒ de shèqū.</p><p class="en">I live in a great community. Next to my home is a park, and to the right of the park is the library. The supermarket is very close, I can walk there. The hospital is a bit far, so we take a bus. On Saturdays I often play ball with friends at the community centre. I really like my community.</p></div>
+<p class="zh">我住在一个很好的社区。我家旁边有一个公园，公园右边是图书馆。超市离我家很近，走路就到。医院有一点儿远，要坐车去。星期六我常常和朋友去社区中心打球。我很喜欢我的社区。我家附近还有一个小公园。公园里有大树，还有一条小路。早上，很多老人在公园里做运动。下午，小朋友在公园里踢球。我和妈妈常常去图书馆借书，也去超市买东西。邮局的旁边有一家银行。我问妈妈：“我们家离社区中心远吗？”妈妈说：“不远，走路就到。”我喜欢我住的地方，邻居都很好，见面的时候都说“你好”。</p><p class="py">Wǒ zhù zài yí gè hěn hǎo de shèqū. Wǒ jiā pángbiān yǒu yí gè gōngyuán, gōngyuán yòubian shì túshūguǎn. Chāoshì lí wǒ jiā hěn jìn, zǒulù jiù dào. Yīyuàn yǒu yìdiǎnr yuǎn, yào zuò chē qù. Xīngqīliù wǒ chángcháng hé péngyou qù shèqū zhōngxīn dǎ qiú. Wǒ hěn xǐhuan wǒ de shèqū. Wǒ jiā fùjìn hái yǒu yí gè xiǎo gōngyuán. Gōngyuán lǐ yǒu dà shù, hái yǒu yì tiáo xiǎo lù. Zǎoshang, hěn duō lǎorén zài gōngyuán lǐ zuò yùndòng. Xiàwǔ, xiǎopéngyou zài gōngyuán lǐ tī qiú. Wǒ hé māma chángcháng qù túshūguǎn jiè shū, yě qù chāoshì mǎi dōngxi. Yóujú de pángbiān yǒu yì jiā yínháng. Wǒ wèn māma: “Wǒmen jiā lí shèqū zhōngxīn yuǎn ma?” Māma shuō: “Bù yuǎn, zǒulù jiù dào.” Wǒ xǐhuan wǒ zhù de dìfang, línjū dōu hěn hǎo, jiànmiàn de shíhou dōu shuō “nǐ hǎo”.</p><p class="en">I live in a great community. Next to my home is a park, and to the right of the park is the library. The supermarket is very close, I can walk there. The hospital is a bit far, so we take a bus. On Saturdays I often play ball with friends at the community centre. I really like my community. There is another small park near my place. It has big trees and a little path. In the morning older people exercise there; in the afternoon children play ball. Mum and I often borrow books at the library and shop at the supermarket. There is a bank beside the post office. I ask Mum, “Is our home far from the community centre?” She says, “No, it is just a walk.” I like where I live: the neighbours are friendly and say hello when we meet.</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说社区里十个地方的名字。<br><span class="en">I can name ten places in my community.</span></li><li>我会用“旁边、左边、右边、前边、后边”说一个地方在哪儿。<br><span class="en">I can say where a place is using next to, left, right, in front and behind.</span></li><li>我会问和回答“……远不远？怎么去？”<br><span class="en">I can ask and answer &#x27;Is ... far? How do we get there?&#x27;</span></li><li>我会写这一课的十一个字。<br><span class="en">I can write this unit&#x27;s eleven characters.</span></li><li>我会背《寻隐者不遇》。<br><span class="en">I can recite &#x27;Looking for a Hermit&#x27;.</span></li></ul>
 <p class="small">我最喜欢这一课的：</p></div>
@@ -489,7 +561,11 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>饮食和健康 <span class="en">Food &amp; Health</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
+<div class="boxes"><span class="box">区</span><span class="box">社</span><span class="box">近</span><span class="box">远</span><span class="box">边</span><span class="box">馆</span><span class="box">银</span><span class="box">行</span><span class="box">医</span><span class="box">院</span><span class="box">图</span><span class="box">邮</span><span class="box">局</span><span class="box">超</span><span class="box">旁</span><span class="box">路</span></div>
+<h3>第二册学过的 · From Book 2</h3>
 <div class="boxes"><span class="box">吃</span><span class="box">喝</span><span class="box">米</span><span class="box">水</span><span class="box">果</span><span class="box">菜</span><span class="box">肉</span><span class="box">面</span><span class="box">蛋</span><span class="box">早</span><span class="box">晚</span><span class="box">起</span><span class="box">睡</span><span class="box">跑</span><span class="box">运</span><span class="box">动</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">社区</span><span class="chip">图书馆</span><span class="chip">银行</span><span class="chip">医院</span><span class="chip">医生</span><span class="chip">超市</span><span class="chip">邮局</span><span class="chip">旁边</span><span class="chip">左边</span><span class="chip">右边</span><span class="chip">近</span><span class="chip">远</span><span class="chip">走路</span><span class="chip">离</span></div>
 <p class="zh">你早饭吃什么？喝什么？</p><p class="en">What do you eat and drink for breakfast?</p>
 <p class="zh">你几点起床？几点睡觉？</p><p class="en">What time do you get up and go to bed?</p>
 <p class="zh">你喜欢什么运动？一个星期做几次？</p><p class="en">What sport do you like? How many times a week?</p>
@@ -647,7 +723,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>发烧</td><td>fāshāo</td><td>to run a fever</td><td><span class="tier">核心</span></td></tr>
 <tr><td>胃口</td><td>wèikǒu</td><td>appetite</td><td><span class="tier">核心</span></td></tr>
 </tbody></table>
-<p class="must">必会：身体、健康、营养、蔬菜、水果、新鲜、早饭、午饭、晚饭、零食、常常、觉得</p></div>
+<p class="must">必会：身体、健康、营养、蔬菜、水果、新鲜、早饭、午饭、晚饭、零食、常常、觉得、饮食、牛奶、糖、油</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>今天吃什么</h3>
 <p class="zh">中午，明明和小红在学校吃午饭。</p><p class="en">Lunchtime. Mingming and Xiaohong are eating lunch at school.</p>
@@ -673,8 +749,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">3. 明明为什么常常觉得累？</p><p class="en">Why does Mingming often feel tired?</p>
 <p class="zh">4. 从明天起，明明要做哪三件事？</p><p class="en">From tomorrow, what three things will Mingming do?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">中国人很看重“吃”。见面的时候常常问：“你吃饭了吗？”中国人的早饭常常有包子、面条、米粥和豆浆；午饭和晚饭常常是米饭、热菜和汤，一家人一起吃，菜放在中间，大家一起夹。很多中国人喜欢喝热水和热茶，觉得对身体好。在澳大利亚，午饭常常只吃一个三明治和一个水果，晚饭才是一天里最大的一顿。两个国家的人都说：吃得好，身体才好。</p>
-<p class="en">Eating matters a lot in Chinese culture; a common greeting is &#x27;Have you eaten?&#x27; Breakfast might be steamed buns, noodles, rice porridge and soy milk; lunch and dinner are usually rice, hot dishes and soup, shared from the middle of the table. Many Chinese people prefer hot water or tea, believing it is good for the body. In Australia lunch is often a sandwich and fruit, with dinner the biggest meal. Both countries agree: eat well to be well.</p>
+<p class="zh">中国人很看重“吃”。见面的时候常常问：“你吃饭了吗？”中国人的早饭常常有包子、面条、米粥和豆浆；午饭和晚饭常常是米饭、热菜和汤，一家人一起吃，菜放在中间，大家一起夹。很多中国人喜欢喝热水和热茶，觉得对身体好。在澳大利亚，午饭常常只吃一个三明治和一个水果，晚饭才是一天里最大的一顿。两个国家的人都说：吃得好，身体才好。中国人说“早饭要吃好”。早饭有包子、面条、米粥和豆浆，有的人还吃一个蛋。小朋友上学以前，妈妈常常说：“多喝水。”中午，很多人带饭盒，里面有米饭、菜和肉。晚饭的时候，一家人坐在一起吃，也说说一天的事。在澳大利亚，学校里常常吃三明治和水果；回家以后，晚饭才是一家人说话的时候。</p>
+<p class="en">Eating matters a lot in Chinese culture; a common greeting is &#x27;Have you eaten?&#x27; Breakfast might be steamed buns, noodles, rice porridge and soy milk; lunch and dinner are usually rice, hot dishes and soup, shared from the middle of the table. Many Chinese people prefer hot water or tea, believing it is good for the body. In Australia lunch is often a sandwich and fruit, with dinner the biggest meal. Both countries agree: eat well to be well. There is a saying in Chinese: eat a good breakfast. Breakfast may be steamed buns, noodles, rice porridge and soy milk, and some people have an egg as well. When children leave for school, their mothers often say, “Drink plenty of water.” At noon many people bring a lunchbox of rice, dishes and meat. At dinner the family sits down together to eat and talk about the day. In Australia school lunches are often a sandwich and fruit; dinner is when the family talks.</p>
 <h3>词语</h3>
 <table class="">
 <thead><tr>
@@ -685,13 +761,20 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>你吃饭了吗？</td><td>Nǐ chīfàn le ma?</td><td>Have you eaten? (a greeting)</td></tr>
 <tr><td>豆浆</td><td>dòujiāng</td><td>soy milk</td></tr>
 <tr><td>热水</td><td>rèshuǐ</td><td>hot water</td></tr>
+<tr><td>包子</td><td>bāozi</td><td>steamed bun</td></tr>
+<tr><td>面条</td><td>miàntiáo</td><td>noodles</td></tr>
+<tr><td>米粥</td><td>mǐzhōu</td><td>rice porridge</td></tr>
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，指一指 · 核心</div>
-<p class="zh">听一听，指一指。老师说一个词，你指出图上的东西。</p><p class="en">Listen and point. When you hear a word, point to it in the picture.</p>
+<div class="exhead">1. 听一听，答一答 · 核心</div>
+<p class="zh">听一听，答一答。老师读一段话，你回答三个问题。</p><p class="en">Listen and answer. Your teacher reads a short passage; you answer three questions.</p>
+<p class="stem">? 明明的午饭有什么？</p>
+<p class="stem">? 小红的午饭为什么健康？</p>
+<p class="stem">? 从明天起，明明要做什么？</p>
 <div class="opts"><span class="opt">蔬菜</span><span class="opt">水果</span><span class="opt">牛奶</span><span class="opt">零食</span><span class="opt">糖</span><span class="opt">米饭</span></div>
-<p class="ans">答案：蔬菜 / 水果 / 牛奶 / 零食 / 糖 / 米饭</p>
+<p class="small">听力材料：明明今天午饭吃面包和零食，还喝甜的，不喝水。小红的午饭有米饭、鱼、蛋和很多蔬菜，都是妈妈早上做的。小红说，零食里油多、糖多，营养少。从明天起，明明要走路去学校，晚上跟爸爸跑步。</p>
+<p class="ans">答案：面包和零食。 / 有米饭、鱼、蛋和很多蔬菜，营养多。 / 走路去学校，晚上跟爸爸跑步。</p>
 </div>
 <div class="ex">
 <div class="exhead">2. 连一连 · 核心</div>
@@ -733,7 +816,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">填一填：得 · 觉得 · 常常 · 新鲜 · 营养</p><p class="en">Fill in the blanks with the words given.</p>
 <p class="stem">· 这些鱼很＿＿，是今天早上买的。</p>
 <p class="stem">· 我＿＿零食不好吃。</p>
-<p class="stem">· 他＿＿吃得很多。</p>
+<p class="stem">· 他吃＿＿很多。</p>
 <p class="stem">· 蔬菜有很多＿＿。</p>
 <p class="stem">· 爷爷＿＿去公园走路。</p>
 <p class="ans">答案：新鲜 / 觉得 / 得 / 营养 / 常常</p>
@@ -767,7 +850,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="small">说明：参考答案。学生说出自己的真实情况，句子完整即可。</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 读一读，答一答 · 核心</div>
+<div class="exhead">9. 读一读，答一答 · 拓展</div>
 <p class="zh">读一读，回答问题。</p><p class="en">Read and answer.</p>
 <p class="stem">· 我这几天生病了，发烧，没胃口。医生说我要多喝水，多睡觉，早上和晚上都要吃药。妈妈每天给我做菜和米饭，还买了很多新鲜的水果。三天后，我的身体好了，又可以和朋友去打球了。</p>
 <p class="stem">? “我”生病的时候，身体怎么了？</p>
@@ -776,7 +859,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="ans">答案：发烧，没胃口。 / 多喝水，多睡觉，早晚吃药。 / 菜、米饭和新鲜的水果。</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 画一画，写一写 · 核心</div>
+<div class="exhead">10. 画一画，写一写 · 拓展</div>
 <p class="zh">画一画你明天的健康午饭，写上四样东西的名字。</p><p class="en">Draw tomorrow&#x27;s healthy lunch and label four items.</p>
 <p class="ans">答案：Any four food words from the unit, e.g. 米饭、蔬菜、水果、牛奶。</p>
 </div>
@@ -806,7 +889,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">我的午饭有米饭、鱼、蔬菜和水果，很有营养。没有零食，因为零食油多、糖多，吃得多身体不好。</p><p class="py">Wǒ de wǔfàn yǒu mǐfàn, yú, shūcài hé shuǐguǒ, hěn yǒu yíngyǎng. Méiyǒu língshí, yīnwèi língshí yóu duō, táng duō, chī de duō shēntǐ bù hǎo.</p><p class="en">My lunch has rice, fish, vegetables and fruit; it is very nutritious. No snacks, because snacks are oily and sugary, and too many are bad for you.</p>
 <p class="small">最低要求：每个人至少说四句话，用上“营养、健康、觉得”。</p></div>
 <div class="block speaking"><h2>口语 / Speaking</h2>
-<p class="zh">我身体很好。我每天早上七点起床，先喝一大口水，再吃早饭。早饭常常是面包、蛋和牛奶；午饭吃米饭和蔬菜，很少吃零食。水果好吃，我天天都吃。晚上跟爸爸一起跑步，一个星期打两次球，九点半就睡了。</p><p class="py">Wǒ shēntǐ hěn hǎo. Wǒ měi tiān zǎoshang qī diǎn qǐchuáng, xiān hē yí dà kǒu shuǐ, zài chī zǎofàn. Zǎofàn chángcháng shì miànbāo, dàn hé niúnǎi; wǔfàn chī mǐfàn hé shūcài, hěn shǎo chī língshí. Shuǐguǒ hǎochī, wǒ tiāntiān dōu chī. Wǎnshang gēn bàba yìqǐ pǎobù, yí gè xīngqī dǎ liǎng cì qiú, jiǔ diǎn bàn jiù shuì le.</p><p class="en">I am very healthy. Every morning I get up at seven, drink a big mouthful of water, then have breakfast, usually bread, egg and milk. At lunch I eat rice and vegetables and rarely snack. I think fruit is delicious and eat it every day. In the evening I run with Dad, and I play ball twice a week. I go to bed at half past nine.</p></div>
+<p class="zh">我身体很好。我每天早上七点起床，先喝一大口水，再吃早饭。早饭常常是面包、蛋和牛奶；午饭吃米饭和蔬菜，很少吃零食。水果好吃，我天天都吃。晚上跟爸爸一起跑步，一个星期打两次球，九点半就睡了。我每天喝水，不喝甜的。医生说，水比甜的更好。水果里有很多营养，我天天吃。妈妈说，早饭很重要。我早饭吃包子，也吃面条和蛋。晚上，我跟爸爸一起走路，一个星期打两次球。九点半就睡。身体好了，上课也不累了。</p><p class="py">Wǒ shēntǐ hěn hǎo. Wǒ měi tiān zǎoshang qī diǎn qǐchuáng, xiān hē yí dà kǒu shuǐ, zài chī zǎofàn. Zǎofàn chángcháng shì miànbāo, dàn hé niúnǎi; wǔfàn chī mǐfàn hé shūcài, hěn shǎo chī língshí. Shuǐguǒ hǎochī, wǒ tiāntiān dōu chī. Wǎnshang gēn bàba yìqǐ pǎobù, yí gè xīngqī dǎ liǎng cì qiú, jiǔ diǎn bàn jiù shuì le. Wǒ měi tiān hē shuǐ, bù hē tián de. Yīshēng shuō, shuǐ bǐ tián de gèng hǎo. Shuǐguǒ lǐ yǒu hěn duō yíngyǎng, wǒ tiāntiān chī. Māma shuō, zǎofàn hěn zhòngyào. Wǒ zǎofàn chī bāozi, yě chī miàntiáo hé dàn. Wǎnshang, wǒ gēn bàba yìqǐ zǒulù, yí gè xīngqī dǎ liǎng cì qiú. Jiǔ diǎn bàn jiù shuì. Shēntǐ hǎo le, shàngkè yě bú lèi le.</p><p class="en">I am very healthy. Every morning I get up at seven, drink a big mouthful of water, then have breakfast, usually bread, egg and milk. At lunch I eat rice and vegetables and rarely snack. I think fruit is delicious and eat it every day. In the evening I run with Dad, and I play ball twice a week. I go to bed at half past nine. I drink water every day, not sweet drinks. The doctor says water is better. Fruit has a lot of nutrition and I eat it daily. Mum says breakfast matters. I have steamed buns, noodles and egg for breakfast. In the evening I walk with Dad and play ball twice a week. I am in bed by half past nine. When I am healthy, I am not tired in class.</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说十个吃的、喝的东西的名字。<br><span class="en">I can name ten foods and drinks.</span></li><li>我会说什么东西健康、什么东西不健康，和为什么。<br><span class="en">I can say what is healthy and unhealthy, and why.</span></li><li>我会用“觉得”和“常常”说我的想法和习惯。<br><span class="en">I can use 觉得 and 常常 to talk about my opinions and habits.</span></li><li>我会用“吃得多、跑得快”这样的话。<br><span class="en">I can use 得 phrases like 吃得多 and 跑得快.</span></li><li>我会写这一课的十一个字。<br><span class="en">I can write this unit&#x27;s eleven characters.</span></li><li>我会背《身体好》。<br><span class="en">I can recite the Health Chant.</span></li></ul>
 <p class="small">我最喜欢这一课的：</p></div>
@@ -851,7 +934,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="small">饭 fàn meal · 饿 è hungry · 馆 guǎn hall · 饼 bǐng flat cake</div>
 <h3>拓展阅读 · 爷爷的一天</h3>
 <p class="zh">我爷爷今年七十岁了，身体很健康，很少生病。他说，这是因为他每天都早睡早起，常常运动，吃得也很好。</p>
-<p class="zh">每天早上五点半，爷爷就起床了。他先喝很多水，然后去公园锻炼身体，走一个小时。走完了，爷爷很渴，先喝一大口水。公园里有很多老人，他们一起做运动，一起说话。</p>
+<p class="zh">每天早上五点半，爷爷就起床了。他先喝很多水，然后去公园锻炼身体，走一个小时。走完了，爷爷很渴，就喝了一大口水。公园里有很多老人，他们一起做运动，一起说话。</p>
 <p class="zh">七点，爷爷回家吃早饭。他的早饭有面条、牛奶和水果，有时候也吃一个包子。中午和晚上，爷爷都吃米饭，还有鱼、肉和很多新鲜的蔬菜。他不吃零食，也很少吃糖。他常常说：“饭要吃好，零食要少吃，身体才会健康。”</p>
 <p class="zh">晚上九点，爷爷就睡觉了。他对我说：“身体好，什么都好。你也要早睡早起，多运动，多吃蔬菜。”</p>
 <p class="zh">我想学爷爷，做一个健康的人。</p>
@@ -867,12 +950,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>旅行 <span class="en">Travel &amp; Transport</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">近</span><span class="box">远</span><span class="box">边</span><span class="box">路</span><span class="box">旁</span><span class="box">街</span><span class="box">城</span><span class="box">市</span><span class="box">公</span><span class="box">园</span><span class="box">店</span><span class="box">坐</span><span class="box">步</span><span class="box">动</span><span class="box">医</span><span class="box">院</span><span class="box">馆</span></div>
+<div class="boxes"><span class="box">饭</span><span class="box">身</span><span class="box">体</span><span class="box">健</span><span class="box">康</span><span class="box">常</span><span class="box">营</span><span class="box">养</span><span class="box">蔬</span><span class="box">鲜</span><span class="box">得</span><span class="box">炼</span><span class="box">渴</span><span class="box">饿</span><span class="box">瘦</span><span class="box">胖</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">旁边</span><span class="chip">近</span><span class="chip">远</span><span class="chip">走路</span><span class="chip">辆</span><span class="chip">离</span><span class="chip">身体</span><span class="chip">健康</span><span class="chip">营养</span><span class="chip">蔬菜</span><span class="chip">水果</span><span class="chip">新鲜</span><span class="chip">早饭</span><span class="chip">午饭</span><span class="chip">晚饭</span><span class="chip">零食</span><span class="chip">常常</span><span class="chip">觉得</span></div>
 <p class="zh">从你家到学校，你怎么去？</p><p class="en">How do you get from home to school?</p>
 <p class="zh">你家旁边有什么车？远不远？</p><p class="en">What vehicles are near your home? Is it far?</p>
 <p class="zh">你去过别的城市吗？是哪个城市？</p><p class="en">Have you been to another city? Which one?</p>
 <p class="zh">用下面“复习的词”说话。每个词都要用上，一句话可以用两三个。</p><p class="en">Use the “review words” below: use every one of them. One sentence can take two or three.</p>
-<p class="zh">在这一页找一找：哪些字里有“氵”？圈出来。</p><p class="en">Find on this page: which characters contain 氵? Circle them.</p></div>
+<p class="zh">找一找：哪些字里有“钅”？圈出来。</p><p class="en">Find on this page: which characters contain 钅? Circle them.</p></div>
 <div class="block recite"><h2>诵读 / Recite</h2>
 <h3>早发白帝城 · Leaving Baidi City at Dawn</h3>
 <p class="meta">李白 · 唐 · classical</p>
@@ -1025,7 +1110,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>电车</td><td>diànchē</td><td>a tram</td><td><span class="tier">核心</span></td></tr>
 <tr><td>件</td><td>jiàn</td><td>measure word for items, luggage, clothes</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：旅行、飞机、机场、火车、汽车、地铁、自行车、车站、机票、出发、到达、护照、行李</p></div>
+<p class="must">必会：旅行、飞机、机场、火车、汽车、地铁、自行车、车站、机票、出发、到达、护照、行李、火车站、公交车、骑车</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>去中国的旅行</h3>
 <p class="zh">去年十二月，我们一家人去中国旅行，也去看看爷爷奶奶，他们前年搬回中国住了。爸爸早就买好了机票。出发的那天早上五点，我们就起床了。妈妈问：“护照、机票、行李，都带上了吗？”我们坐汽车去机场，路上车不多，一会儿就到了。</p>
@@ -1038,8 +1123,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">3. 爷爷为什么说坐地铁比开车好？</p><p class="en">Why does Grandpa say the metro beats driving?</p>
 <p class="zh">4. 爷爷让“我”多做什么？你同意吗？</p><p class="en">What does Grandpa tell the writer to do more of? Do you agree?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">在中国的大城市里，很多人不开车。城里的地铁又多又快，有一张交通卡就能坐；出门前先看看手机，就知道下一班车什么时候到。城市和城市之间有“高铁”，从北京到上海一千多公里，坐高铁四五个小时就到了。在澳大利亚，很多家庭有两辆车，去哪儿都开车，因为车站离家常常比较远。所以中国来的客人常常说：“你们这儿的车真多！”澳大利亚去中国的客人也常常说：“你们这儿不用车也能到处走！”在墨尔本，城中心有很多电车，上车以前要用交通卡刷一下。</p>
-<p class="en">In big Chinese cities many people do not drive. The metro is dense and fast, one travel card gets you on, and a glance at your phone before leaving tells you when the next train arrives. Between cities there is the 高铁 high-speed rail: Beijing to Shanghai is over a thousand kilometres, covered in four or five hours. In Australia many families own two cars and drive everywhere, because stops are often a long way from home. So visitors from China say &#x27;You have so many cars here!&#x27;, and Australians in China say &#x27;You can get everywhere without one!&#x27; In Melbourne there are trams through the middle of the city — with a ticket you can ride them.</p>
+<p class="zh">在中国的大城市里，很多人不开车。城里的地铁又多又快，有一张交通卡就能坐；出门前先看看手机，就知道下一班车什么时候到。城市和城市之间有“高铁”，从北京到上海一千多公里，坐高铁四五个小时就到了。在澳大利亚，很多家庭有两辆车，去哪儿都开车，因为车站常常离家比较远。所以中国来的客人常常说：“你们这儿的车真多！”澳大利亚去中国的客人也常常说：“你们这儿不用车也能到处走！”在墨尔本，城中心有很多电车，上车以前要用交通卡刷一下。在中国，坐地铁要先看地图，知道自己在哪儿下车。车站里有工作人员，可以问他们。车上人很多的时候，要把座位给老人。澳大利亚很多地方要自己开车，可是城里也有公交车和火车，还有电车。</p>
+<p class="en">In big Chinese cities many people do not drive. The metro is dense and fast, one travel card gets you on, and a glance at your phone before leaving tells you when the next train arrives. Between cities there is the 高铁 high-speed rail: Beijing to Shanghai is over a thousand kilometres, covered in four or five hours. In Australia many families own two cars and drive everywhere, because stops are often a long way from home. So visitors from China say &#x27;You have so many cars here!&#x27;, and Australians in China say &#x27;You can get everywhere without one!&#x27; In Melbourne there are trams through the middle of the city — with a ticket you can ride them. On the metro in China you check the map first and know where to get off. There are staff at the station whom you can ask. When the train is crowded, you give your seat to an older person. In Australia many people drive themselves, but cities also have buses, trains and trams.</p>
 <h3>词语</h3>
 <table class="">
 <thead><tr>
@@ -1050,6 +1135,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>高铁</td><td>gāotiě</td><td>high-speed rail</td></tr>
 <tr><td>地铁</td><td>dìtiě</td><td>metro; underground</td></tr>
 <tr><td>交通卡</td><td>jiāotōngkǎ</td><td>travel card</td></tr>
+<tr><td>电车</td><td>diànchē</td><td>tram</td></tr>
+<tr><td>护照</td><td>hùzhào</td><td>passport</td></tr>
+<tr><td>乘客</td><td>chéngkè</td><td>passenger</td></tr>
 </tbody></table>
 <table class="">
 <thead><tr>
@@ -1064,10 +1152,14 @@ th { background: #f5f5f5; font-weight: 600; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，指一指 · 核心</div>
-<p class="zh">听一听，指一指。老师说一种车，你指出图上的那一个。</p><p class="en">Listen and point. When you hear a kind of transport, point to it in the picture.</p>
+<div class="exhead">1. 听一听，答一答 · 核心</div>
+<p class="zh">听一听，答一答。老师读一段话，你回答三个问题。</p><p class="en">Listen and answer. Your teacher reads a short passage; you answer three questions.</p>
+<p class="stem">? 他们什么时候去中国旅行？</p>
+<p class="stem">? 他们怎么去机场？</p>
+<p class="stem">? 在中国，爷爷天天做什么？</p>
 <div class="opts"><span class="opt">飞机</span><span class="opt">火车</span><span class="opt">汽车</span><span class="opt">公交车</span><span class="opt">地铁</span><span class="opt">自行车</span></div>
-<p class="ans">答案：飞机 / 火车 / 汽车 / 公交车 / 地铁 / 自行车</p>
+<p class="small">听力材料：去年十二月，我们一家人去中国旅行。爸爸买好了机票，出发那天早上五点就起床了。我们先坐汽车去机场，再坐十几个小时的飞机。到了中国，我们坐火车，也坐地铁。爷爷天天骑自行车去买菜。</p>
+<p class="ans">答案：去年十二月。 / 坐汽车去。 / 骑自行车去买菜。</p>
 </div>
 <div class="ex">
 <div class="exhead">2. 连一连 · 核心</div>
@@ -1088,9 +1180,9 @@ th { background: #f5f5f5; font-weight: 600; }
 </div>
 <div class="ex">
 <div class="exhead">3. 找部首 · 核心</div>
-<p class="zh">找一找：下面哪些字有“氵”？写出来。</p><p class="en">Find the characters containing 氵 and write them down.</p>
-<div class="opts"><span class="opt">汽</span><span class="opt">河</span><span class="opt">飞</span><span class="opt">海</span><span class="opt">票</span><span class="opt">渴</span><span class="opt">洲</span></div>
-<p class="ans">答案：汽 / 河 / 海 / 渴 / 洲</p>
+<p class="zh">找一找：下面哪些字有“钅”？写出来。</p><p class="en">Find the characters with 钅 and write them down.</p>
+<div class="opts"><span class="opt">铁</span><span class="opt">银</span><span class="opt">钟</span><span class="opt">钱</span><span class="opt">飞</span><span class="opt">票</span><span class="opt">汽</span></div>
+<p class="ans">答案：铁 / 银 / 钟 / 钱</p>
 </div>
 <div class="ex">
 <div class="exhead">4. 填一填 · 核心</div>
@@ -1142,7 +1234,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="small">说明：参考答案。学生说出自己的真实情况，句子完整即可。</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 读一读，答一答 · 核心</div>
+<div class="exhead">9. 读一读，答一答 · 拓展</div>
 <p class="zh">读一读，回答问题。</p><p class="en">Read and answer.</p>
 <p class="stem">· 我家住在城外。我每天早上七点出门，先走路到车站，再坐公交车到火车站，最后坐火车进城上学。下午回家的时候，妈妈开车到火车站，跟我一起回家。星期六不上学，我就在家旁边骑自行车。</p>
 <p class="stem">? 我上学要坐几次车？</p>
@@ -1152,7 +1244,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="ans">答案：两次：先坐公交车，再坐火车。 / 早上七点。 / 妈妈开车去。 / 在家旁边骑自行车。</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 画一画，写一写 · 核心</div>
+<div class="exhead">10. 画一画，写一写 · 拓展</div>
 <p class="zh">画一张从你家到学校的路线图，写上三个地方和你用的车。</p><p class="en">Draw your route from home to school; label three places and how you travel.</p>
 <p class="ans">答案：Any route with three labelled places and at least one means of transport, e.g. 家、车站、学校；公交车。</p>
 </div>
@@ -1182,9 +1274,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">你好，我去中国。护照在这儿，我有两件行李。请问飞机几点起飞？我的座位在哪儿？</p><p class="py">Nǐ hǎo, wǒ qù Zhōngguó. Hùzhào zài zhèr, wǒ yǒu liǎng jiàn xíngli. Qǐngwèn fēijī jǐ diǎn qǐfēi? Wǒ de zuòwèi zài nǎr?</p><p class="en">Hello, I&#x27;m going to China. Here is my passport; I have two bags. What time does the plane take off? Where is my seat?</p>
 <p class="small">最低要求：每个人至少说四句话，用上“护照、行李、起飞、座位”。</p></div>
 <div class="block speaking"><h2>口语 / Speaking</h2>
-<p class="zh">我天天坐公交车上学。车站离我家很近，走路一会儿就到。要是下雨，妈妈就开车送我。去年十二月，我们一家人坐飞机去中国旅行，坐了十几个小时。在中国，我们坐火车，也坐地铁，都很快。我最喜欢骑自行车，因为骑车又安全又好玩。</p><p class="py">Wǒ tiāntiān zuò gōngjiāochē shàngxué. Chēzhàn lí wǒ jiā hěn jìn, zǒulù yíhuìr jiù dào. Yàoshi xià yǔ, māma jiù kāi chē sòng wǒ. Qùnián shí’èr yuè, wǒmen yìjiārén zuò fēijī qù Zhōngguó lǚxíng, zuò le shí jǐ gè xiǎoshí. Zài Zhōngguó, wǒmen zuò huǒchē, yě zuò dìtiě, dōu hěn kuài. Wǒ zuì xǐhuan qí zìxíngchē, yīnwèi qí chē yòu ānquán yòu hǎowán.</p><p class="en">I take the bus to school every day. The stop is close to home, just a short walk. If it rains, Mum drives me. Last December our family flew to China — over ten hours in the air. In China we took trains and the metro, both fast. My favourite is cycling, because it is safe and fun.</p></div>
+<p class="zh">我天天坐公交车上学。车站离我家很近，走路一会儿就到。要是下雨，妈妈就开车送我。去年十二月，我们一家人坐飞机去中国旅行，坐了十几个小时。在中国，我们坐火车，也坐地铁，都很快。我最喜欢骑自行车，因为骑车又安全又好玩。我天天坐公交车上学，看见车站很多，有的人上车，有的人下车。去远方要坐飞机，机场很大，要先看机票，再找座位。出门的时候，妈妈都说：“护照带了吗？”我觉得旅行最有意思的是看不一样的地方。</p><p class="py">Wǒ tiāntiān zuò gōngjiāochē shàngxué. Chēzhàn lí wǒ jiā hěn jìn, zǒulù yíhuìr jiù dào. Yàoshi xià yǔ, māma jiù kāi chē sòng wǒ. Qùnián shí’èr yuè, wǒmen yìjiārén zuò fēijī qù Zhōngguó lǚxíng, zuò le shí jǐ gè xiǎoshí. Zài Zhōngguó, wǒmen zuò huǒchē, yě zuò dìtiě, dōu hěn kuài. Wǒ zuì xǐhuan qí zìxíngchē, yīnwèi qí chē yòu ānquán yòu hǎowán. Wǒ tiāntiān zuò gōngjiāochē shàngxué, kànjiàn chēzhàn hěn duō, yǒude rén shàng chē, yǒude rén xià chē. Qù yuǎnfāng yào zuò fēijī, jīchǎng hěn dà, yào xiān kàn jīpiào, zài zhǎo zuòwèi. Chūmén de shíhou, māma dōu shuō: “Hùzhào dài le ma?” Wǒ juéde lǚxíng zuì yǒu yìsi de shì kàn bù yíyàng de dìfang.</p><p class="en">I take the bus to school every day. The stop is close to home, just a short walk. If it rains, Mum drives me. Last December our family flew to China — over ten hours in the air. In China we took trains and the metro, both fast. My favourite is cycling, because it is safe and fun. I take the bus to school every day. I see many stops, with people getting on and off. For a long trip we fly; the airport is big, and you check your ticket before finding your seat. As we leave, Mum always asks, “Have you brought your passport?” What I like most about travelling is seeing different places.</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
-<ul class="ican"><li>我会说出行方式：坐车、骑车、开车、坐地铁、坐火车。<br><span class="en">I can name eight ways of travelling.</span></li><li>我会说我怎么上学、要多长时间。<br><span class="en">I can say how I get to school and how long it takes.</span></li><li>我会用“坐、骑、开、乘”说话，不会用错。<br><span class="en">I can use 坐, 骑, 开 and 乘 correctly.</span></li><li>我会在机场问和答：“护照带了吗？几点起飞？”<br><span class="en">I can ask and answer airport questions.</span></li><li>我会写这一课的十一个字。<br><span class="en">I can write this unit&#x27;s eleven characters.</span></li><li>我会背《早发白帝城》。<br><span class="en">I can recite &#x27;Leaving Baidi City at Dawn&#x27;.</span></li></ul>
+<ul class="ican"><li>我会说出行方式：坐车、骑车、开车、坐地铁、坐火车。<br><span class="en">I can name five ways of travelling.</span></li><li>我会说我怎么上学、要多长时间。<br><span class="en">I can say how I get to school and how long it takes.</span></li><li>我会用“坐、骑、开、乘”说话，不会用错。<br><span class="en">I can use 坐, 骑, 开 and 乘 correctly.</span></li><li>我会在机场问和答：“护照带了吗？几点起飞？”<br><span class="en">I can ask and answer airport questions.</span></li><li>我会写这一课的十一个字。<br><span class="en">I can write this unit&#x27;s eleven characters.</span></li><li>我会背《早发白帝城》。<br><span class="en">I can recite &#x27;Leaving Baidi City at Dawn&#x27;.</span></li></ul>
 <p class="small">我最喜欢这一课的：</p></div>
 <div class="block take_home"><h2>带回家 / Take home</h2>
 <h3>listen_speak</h3>
@@ -1208,7 +1300,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>写这一课的十六个字，每个写五遍，写上拼音。</td><td>Write this unit&#x27;s sixteen characters five times each, with pinyin.</td></tr>
-<tr><td>2</td><td>读课文一遍，把有“车”的字圈出来，再写一遍。</td><td>Read the text once, circle every character containing 车, then write them out.</td></tr>
+<tr><td>2</td><td>读课文一遍，把有“钅”的字圈出来。</td><td>Read the text once and circle every character with 钅.</td></tr>
 <tr><td>3</td><td>用“出发、到达、乘客、安全”各写一句话。</td><td>Write one sentence each with 出发, 到达, 乘客 and 安全.</td></tr>
 <tr><td>4</td><td>读拓展阅读《爷爷的火车》，回答后面的问题。</td><td>Read the extension text &#x27;Grandpa&#x27;s Trains&#x27; and answer its questions.</td></tr>
 <tr><td>5</td><td>写一段话，说一次你的旅行。下个星期六带来读给同学听。</td><td>Write a paragraph about a trip you took. Bring it next Saturday to read to the class.</td></tr>
@@ -1222,9 +1314,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="card small"><div class="char">途</div><div class="pinyin">tú</div><div>route; way</div></div>
 </div>
 <h3>部首 / Radical</h3>
-<div class="radical">氵</div>
-<p class="zh">“氵”叫“三点水”，和水有关。这一课的“汽”也带“氵”：水热了会变成气，最早的车就是用这种气开动的。你学过的“河、海、洲、渴”也都带“氵”。</p><p class="en">氵 is sāndiǎnshuǐ, the &#x27;three drops of water&#x27; radical. This unit&#x27;s 汽 carries it: water turned to steam, which drove the earliest vehicles. 河, 海, 洲 and 渴, which you already know, carry it too.</p>
-<div class="small">汽 qì steam · 河 hé river · 海 hǎi sea · 洲 zhōu continent · 渴 kě thirsty · 游 yóu to swim; to tour</div>
+<div class="radical">钅</div>
+<p class="zh">“钅”是“金”写在左边，叫金字旁，和金属做的东西有关。这一课的“铁”就有“钅”：铁可以做火车和锅。学过的“银”“钟”“钱”“错”也有“钅”。写的时候，左边窄一点，右边宽一点。</p><p class="en">钅 is 金 written on the left, the metal radical. This unit’s 铁 (iron) takes it, and so do 银, 钟, 钱 and 错 which you already know. Keep the left side narrow and the right side wide.</p>
+<div class="small">铁 tiě iron · 银 yín silver · 钟 zhōng clock · 钱 qián money · 错 cuò wrong</div>
 <h3>拓展阅读 · 爷爷的火车</h3>
 <p class="zh">我爷爷小的时候，中国还没有这么多火车。从他住的小城市到大城市，坐火车要走一天一晚上。</p>
 <p class="zh">那时候，车上的人很多，有的人没有座位，就坐在自己的行李上。大家一起说话、吃东西。爷爷说，他第一次坐火车，一晚上都没有睡，因为他要看外面：山、河、天上的云，都是他没有见过的。</p>
@@ -1242,14 +1334,16 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>中国和澳大利亚 <span class="en">Two Countries</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">旅</span><span class="box">行</span><span class="box">车</span><span class="box">飞</span><span class="box">机</span><span class="box">票</span><span class="box">乘</span><span class="box">开</span><span class="box">骑</span><span class="box">站</span><span class="box">到</span><span class="box">铁</span><span class="box">航</span><span class="box">照</span><span class="box">途</span><span class="box">城</span><span class="box">市</span><span class="box">洲</span><span class="box">海</span></div>
+<div class="boxes"><span class="box">旅</span><span class="box">车</span><span class="box">汽</span><span class="box">飞</span><span class="box">机</span><span class="box">票</span><span class="box">乘</span><span class="box">开</span><span class="box">骑</span><span class="box">站</span><span class="box">到</span><span class="box">铁</span><span class="box">航</span><span class="box">照</span><span class="box">签</span><span class="box">途</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">左边</span><span class="chip">地图</span><span class="chip">水果</span><span class="chip">常常</span><span class="chip">觉得</span><span class="chip">旅行</span><span class="chip">飞机</span><span class="chip">机场</span><span class="chip">火车</span><span class="chip">汽车</span><span class="chip">地铁</span><span class="chip">自行车</span><span class="chip">车站</span><span class="chip">机票</span><span class="chip">出发</span><span class="chip">到达</span><span class="chip">护照</span><span class="chip">行李</span><span class="chip">小时</span><span class="chip">张</span><span class="chip">别的</span></div>
 <p class="zh">你去过中国吗？去了哪个城市？</p><p class="en">Have you been to China? Which city?</p>
 <p class="zh">你家里的人住在哪几个地方？</p><p class="en">Where do the people in your family live?</p>
 <p class="zh">从澳洲坐飞机到中国，要多长时间？</p><p class="en">How long is the flight from Australia to China?</p>
 <p class="zh">用下面“复习的词”说话。每个词都要用上，一句话可以用两三个。</p><p class="en">Use the “review words” below: use every one of them. One sentence can take two or three.</p>
-<p class="zh">在这一页找一找：哪些字外面有“囗”？圈出来。</p><p class="en">Find on this page: which characters are enclosed by 囗? Circle them.</p></div>
+<p class="zh">找一找：哪些字左边有“木”？圈出来。</p><p class="en">Find on this page: which characters have 木 on the left? Circle them.</p></div>
 <div class="block recite"><h2>诵读 / Recite</h2>
-<h3>回乡偶书 · Coming Home</h3>
+<h3>回乡偶书 · Coming Home, Written on the Spot</h3>
 <p class="meta">贺知章 · 唐 · classical</p>
 <p class="zh">少小离家老大回</p><p class="py">shào xiǎo lí jiā lǎo dà huí</p>
 <p class="zh">乡音无改鬓毛衰</p><p class="py">xiāng yīn wú gǎi bìn máo shuāi</p>
@@ -1384,7 +1478,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>比较</td><td>bǐjiào</td><td>fairly; comparatively</td><td><span class="tier">核心</span></td></tr>
 <tr><td>最</td><td>zuì</td><td>most</td><td><span class="tier">核心</span></td></tr>
 <tr><td>跟…一样 / 和…一样</td><td>gēn…yíyàng / hé…yíyàng</td><td>the same as … (跟 and 和 both work here)</td><td><span class="tier">核心</span></td></tr>
-<tr><td>别的</td><td>biéde</td><td>other</td><td><span class="tier">核心</span></td></tr>
 <tr><td>差不多</td><td>chàbuduō</td><td>about the same</td><td><span class="tier">核心</span></td></tr>
 <tr><td>人口</td><td>rénkǒu</td><td>population</td><td><span class="tier">核心</span></td></tr>
 <tr><td>汉语</td><td>Hànyǔ</td><td>the Chinese language (another word for 中文)</td><td><span class="tier">核心</span></td></tr>
@@ -1394,13 +1487,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>一亿</td><td>yí yì</td><td>one hundred million</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>西方</td><td>xīfāng</td><td>the West</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>特别</td><td>tèbié</td><td>especially</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>重要</td><td>zhòngyào</td><td>important</td><td><span class="tier">核心</span></td></tr>
 <tr><td>其实</td><td>qíshí</td><td>actually; in fact</td><td><span class="tier">核心</span></td></tr>
 <tr><td>而且</td><td>érqiě</td><td>and what is more</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>达到</td><td>dádào</td><td>to reach; to achieve</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>通</td><td>tōng</td><td>to go through; to understand</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：国家、中国、澳洲、首都、北京、南方、北方、一样、不一样、比较、最、差不多、汉语、英语</p></div>
+<p class="must">必会：国家、中国、澳洲、首都、北京、南方、北方、一样、不一样、比较、最、差不多、汉语、英语、上海、东边</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>中国是什么样子</h3>
 <p class="zh">明明去年回过中国。今天下午没有课，小红问他中国是什么样子的。</p><p class="en">Mingming went back to China last year. With no class this afternoon, Xiaohong asks him what China is like.</p>
@@ -1421,12 +1513,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="turn"><span class="speaker">小红</span>：我妈妈说，人在哪儿都差不多，就是天气不一样。</p>
 <p class="turn"><span class="speaker">明明</span>：我妈妈也这么说！我的家在中国，也在澳洲：爷爷奶奶在中国，我们在澳洲。我很喜欢这样。</p>
 <p class="zh">1. 两个国家最大的不同是什么？</p><p class="en">What is the biggest difference between the two countries?</p>
-<p class="zh">2. 澳大利亚的首都是哪个城市？很多人为什么会说错？</p><p class="en">What is Australia&#x27;s capital, and why do many people get it wrong?</p>
+<p class="zh">2. 很多人以为澳大利亚的首都是哪个城市？</p><p class="en">Which city do many people wrongly think is Australia’s capital?</p>
 <p class="zh">3. 中国的南方和北方，天气和吃的东西有什么不一样？</p><p class="en">How do the weather and the food differ between north and south China?</p>
 <p class="zh">4. 明明说两个国家有哪些一样的地方？你还能说出一个吗？</p><p class="en">What does Mingming say is the same in both? Can you add one more?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">首都就是一个国家最重要的城市。中国的首都是北京，北京有长城，也有很多大学，人口两千多万。澳大利亚的首都不是最大的城市：最大的是悉尼，可是首都是堪培拉。一百多年前，悉尼和墨尔本都想做首都，谁也不让谁，最后大家就在两个城市中间建了一座新城——堪培拉。中国还有一个有意思的地方：北京在北边，南京在南边，两个城市的名字里都有方向。你还能想出别的这样的地名吗？</p>
-<p class="en">The most important city in a country is its capital. China&#x27;s capital is Beijing — home to the Great Wall and many universities, with a population of over twenty million. Australia&#x27;s capital is not its biggest city: Sydney is the biggest, but the capital is Canberra. More than a century ago Sydney and Melbourne both wanted the honour and neither would give way, so a new city was built between them. One more thing worth noticing: 北京 sits in the north and 南京 in the south — both names carry a direction. Can you think of others?</p>
+<p class="zh">首都就是一个国家政府所在的城市。中国的首都是北京，北京有长城，也有很多大学，人口两千多万。澳大利亚的首都不是最大的城市：最大的是悉尼，可是首都是堪培拉。一百多年前，悉尼和墨尔本都想做首都，谁也不让谁，最后大家就在两个城市中间建了一座新城——堪培拉。中国还有一个有意思的地方：北京在北边，南京在南边，两个城市的名字里都有方向。你还能想出别的这样的地名吗？中国的首都是北京。北京在北边，南京在南边，两个城市的名字里都有一个方向字。澳大利亚的首都是堪培拉，在悉尼和墨尔本中间。很多人以为悉尼是首都，因为悉尼最大。可是首都只是一个国家政府所在的城市，不一定是最大的城市。</p>
+<p class="en">A capital is the city where a country’s government sits. China&#x27;s capital is Beijing — home to the Great Wall and many universities, with a population of over twenty million. Australia&#x27;s capital is not its biggest city: Sydney is the biggest, but the capital is Canberra. More than a century ago Sydney and Melbourne both wanted the honour and neither would give way, so a new city was built between them. One more thing worth noticing: 北京 sits in the north and 南京 in the south — both names carry a direction. Can you think of others? China’s capital is Beijing. Beijing is in the north and Nanjing in the south; both names carry a direction word. Australia’s capital is Canberra, between Sydney and Melbourne. Many people think Sydney is the capital because it is the biggest city. But a capital is simply the city where a country’s government sits; it need not be the largest.</p>
 <h3>词语</h3>
 <table class="">
 <thead><tr>
@@ -1437,6 +1529,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>首都</td><td>shǒudū</td><td>capital city</td></tr>
 <tr><td>人口</td><td>rénkǒu</td><td>population</td></tr>
 <tr><td>长城</td><td>Chángchéng</td><td>the Great Wall</td></tr>
+<tr><td>方向</td><td>fāngxiàng</td><td>direction</td></tr>
+<tr><td>堪培拉</td><td>Kānpéilā</td><td>Canberra</td></tr>
+<tr><td>悉尼</td><td>Xīní</td><td>Sydney</td></tr>
 </tbody></table>
 <table class="">
 <thead><tr>
@@ -1445,13 +1540,20 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>墨尔本</td><td>Mò’ěrběn</td><td>Melbourne</td></tr>
+<tr><td>政府</td><td>zhèngfǔ</td><td>government</td></tr>
+<tr><td>所在</td><td>suǒzài</td><td>where something is located</td></tr>
+<tr><td>一定</td><td>yídìng</td><td>necessarily; certainly</td></tr>
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，指一指 · 核心</div>
-<p class="zh">听一听，指一指。老师说一个地方，你在地图上指出来。</p><p class="en">Listen and point. When you hear a place, point to it on the map.</p>
+<div class="exhead">1. 听一听，答一答 · 核心</div>
+<p class="zh">听一听，答一答。老师读一段话，你回答三个问题。</p><p class="en">Listen and answer. Your teacher reads a short passage; you answer three questions.</p>
+<p class="stem">? 中国的首都是哪个城市？</p>
+<p class="stem">? 澳大利亚的首都是哪个城市？</p>
+<p class="stem">? 中国北方冬天怎么样？</p>
 <div class="opts"><span class="opt">中国</span><span class="opt">澳洲</span><span class="opt">北京</span><span class="opt">上海</span><span class="opt">南京</span><span class="opt">东京</span></div>
-<p class="ans">答案：中国 / 澳洲 / 北京 / 上海 / 南京 / 东京</p>
+<p class="small">听力材料：中国有十四亿人，澳洲只有两千多万。中国的首都是北京，在北方；澳大利亚的首都是堪培拉，不是最大的城市。中国北方冬天很冷，常常下雪；南方冬天不太冷。两个国家的人都爱自己的家人。</p>
+<p class="ans">答案：北京。 / 堪培拉。 / 很冷，常常下雪。</p>
 </div>
 <div class="ex">
 <div class="exhead">2. 连一连 · 核心</div>
@@ -1472,9 +1574,9 @@ th { background: #f5f5f5; font-weight: 600; }
 </div>
 <div class="ex">
 <div class="exhead">3. 找部首 · 核心</div>
-<p class="zh">找一找：下面哪些字外面有“囗”？写出来。</p><p class="en">Find the characters enclosed by 囗 and write them down.</p>
-<div class="opts"><span class="opt">国</span><span class="opt">园</span><span class="opt">面</span><span class="opt">图</span><span class="opt">回</span><span class="opt">北</span><span class="opt">四</span><span class="opt">因</span></div>
-<p class="ans">答案：国 / 园 / 图 / 回 / 四 / 因</p>
+<p class="zh">找一找：下面哪些字左边有“木”？写出来。</p><p class="en">Find the characters with 木 on the left and write them down.</p>
+<div class="opts"><span class="opt">样</span><span class="opt">机</span><span class="opt">树</span><span class="opt">本</span><span class="opt">国</span><span class="opt">北</span><span class="opt">跟</span></div>
+<p class="ans">答案：样 / 机 / 树 / 本</p>
 </div>
 <div class="ex">
 <div class="exhead">4. 填一填 · 核心</div>
@@ -1526,7 +1628,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="small">说明：参考答案。学生说出自己的真实情况，句子完整即可。</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 读一读，答一答 · 核心</div>
+<div class="exhead">9. 读一读，答一答 · 拓展</div>
 <p class="zh">读一读，回答问题。</p><p class="en">Read and answer.</p>
 <p class="stem">· 我爸爸在澳洲工作，妈妈的家在中国的南方。每年冬天，我都跟妈妈回中国。我说：“在澳洲，冬天不太冷；在中国的南方，冬天也不太冷，可是房间里比外面还冷！”今年，我还去了北方的爷爷家。那儿的冬天下大雪，可是房间里很热。我说：“两个地方的冬天，一个外面冷，一个里面冷，真有意思。”</p>
 <p class="stem">? 我的妈妈家在中国的哪一方？</p>
@@ -1536,7 +1638,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="ans">答案：在南方。 / 房间里比外面还冷。 / 外面下大雪，可是房间里很热。 / （学生自己回答。）</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 画一画，写一写 · 核心</div>
+<div class="exhead">10. 画一画，写一写 · 拓展</div>
 <p class="zh">画一张世界地图，画上中国和澳洲，写上“东南西北”和两个首都的名字。</p><p class="en">Draw a world map showing China and Australia; label the four directions and the two capitals.</p>
 <p class="ans">答案：A map placing the two countries correctly, the four directions marked, and both capital cities labelled.</p>
 </div>
@@ -1566,9 +1668,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">中国的冬天比澳洲冷。中国最大的城市是上海。澳洲的学校跟中国的学校不一样。可是两个国家的人都很爱自己的家人。</p><p class="py">Zhōngguó de dōngtiān bǐ Àozhōu lěng. Zhōngguó zuì dà de chéngshì shì Shànghǎi. Àozhōu de xuéxiào gēn Zhōngguó de xuéxiào bù yíyàng. Kěshì liǎng gè guójiā de rén dōu hěn ài zìjǐ de jiārén.</p><p class="en">Winter in China is colder than in Australia. China&#x27;s biggest city is Shanghai. Schools in Australia are not like schools in China. But people in both countries love their families.</p>
 <p class="small">最低要求：每个人至少说四句话，“比”“最”“跟…一样”都要用上。</p></div>
 <div class="block speaking"><h2>口语 / Speaking</h2>
-<p class="zh">我有两个国家。我住在澳洲，我家里的人有的住在中国。中国的人口比澳洲多得多：中国有十四亿人，澳洲只有两千多万。中国的首都是北京，在北边；澳大利亚的首都是堪培拉，不是最大的城市。中国的北方冬天下雪，南方的冬天不太冷。澳洲正好反过来。可是我觉得，两个地方最一样的是人：大家都爱自己的家人，也都喜欢跟朋友一起吃饭。</p><p class="py">Wǒ yǒu liǎng gè guójiā. Wǒ zhù zài Àozhōu, wǒ jiā lǐ de rén yǒude zhù zài Zhōngguó. Zhōngguó de rénkǒu bǐ Àozhōu duō de duō: Zhōngguó yǒu shísì yì rén, Àozhōu zhǐ yǒu liǎng qiān duō wàn. Zhōngguó de shǒudū shì Běijīng, zài běibian; Àodàlìyà de shǒudū shì Kānpéilā, bú shì zuì dà de chéngshì. Zhōngguó de běifāng dōngtiān xià xuě, nánfāng de dōngtiān bú tài lěng. Àozhōu zhènghǎo fǎnguòlai. Kěshì wǒ juéde, liǎng gè dìfang zuì yíyàng de shì rén: dàjiā dōu ài zìjǐ de jiārén, yě dōu xǐhuan gēn péngyou yìqǐ chīfàn.</p><p class="en">I have two countries. I live in Australia and some of my family live in China. China&#x27;s population is far larger: 1.4 billion against Australia&#x27;s twenty-odd million. China&#x27;s capital is Beijing, in the north; Australia&#x27;s is Canberra, which is not its biggest city. Northern China gets snow in winter while the south never gets very cold — Australia is exactly the other way round. But I think what is most alike is the people: everyone loves their family, and everyone likes eating with friends.</p></div>
+<p class="zh">我有两个国家。我住在澳洲，我家里的人有的住在中国。中国的人口比澳洲多得多：中国有十四亿人，澳洲只有两千多万。中国的首都是北京，在北边；澳大利亚的首都是堪培拉，不是最大的城市。中国的北方冬天下雪，南方的冬天不太冷。澳洲正好反过来。可是我觉得，两个地方最一样的是人：大家都爱自己的家人，也都喜欢跟朋友一起吃饭。我还会说方向：北京在北边，上海在南边。中国的首都是北京，澳大利亚的首都是堪培拉。</p><p class="py">Wǒ yǒu liǎng gè guójiā. Wǒ zhù zài Àozhōu, wǒ jiā lǐ de rén yǒude zhù zài Zhōngguó. Zhōngguó de rénkǒu bǐ Àozhōu duō de duō: Zhōngguó yǒu shísì yì rén, Àozhōu zhǐ yǒu liǎng qiān duō wàn. Zhōngguó de shǒudū shì Běijīng, zài běibian; Àodàlìyà de shǒudū shì Kānpéilā, bú shì zuì dà de chéngshì. Zhōngguó de běifāng dōngtiān xià xuě, nánfāng de dōngtiān bú tài lěng. Àozhōu zhènghǎo fǎnguòlai. Kěshì wǒ juéde, liǎng gè dìfang zuì yíyàng de shì rén: dàjiā dōu ài zìjǐ de jiārén, yě dōu xǐhuan gēn péngyou yìqǐ chīfàn. Wǒ hái huì shuō fāngxiàng: Běijīng zài běibian, Shànghǎi zài nánbian. Zhōngguó de shǒudū shì Běijīng, Àodàlìyà de shǒudū shì Kānpéilā.</p><p class="en">I have two countries. I live in Australia and some of my family live in China. China&#x27;s population is far larger: 1.4 billion against Australia&#x27;s twenty-odd million. China&#x27;s capital is Beijing, in the north; Australia&#x27;s is Canberra, which is not its biggest city. Northern China gets snow in winter while the south never gets very cold — Australia is exactly the other way round. But I think what is most alike is the people: everyone loves their family, and everyone likes eating with friends. I can also say the directions: Beijing is in the north and Shanghai in the south. China’s capital is Beijing and Australia’s is Canberra.</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
-<ul class="ican"><li>我会说两个国家的名字、首都和大城市。<br><span class="en">I can name both countries, their capitals and their big cities.</span></li><li>我会用“比”说哪个多、哪个大、哪个冷。<br><span class="en">I can use 比 to say which is more, bigger or colder.</span></li><li>我会用“最”和“跟…一样”说话。<br><span class="en">I can use 最 and 跟…一样.</span></li><li>我会用“东、南、西、北”说一个地方在哪儿。<br><span class="en">I can use the four directions to locate a place.</span></li><li>我会说出两个国家三个一样的地方。<br><span class="en">I can name three things the two countries share.</span></li><li>我会写这一课的十一个字。<br><span class="en">I can write this unit&#x27;s eleven characters.</span></li><li>我会背《回乡偶书》。<br><span class="en">I can recite &#x27;Coming Home&#x27;.</span></li></ul>
+<ul class="ican"><li>我会说两个国家的名字、首都和大城市。<br><span class="en">I can name both countries, their capitals and their big cities.</span></li><li>我会用“比”说哪个多、哪个大、哪个冷。<br><span class="en">I can use 比 to say which is more, bigger or colder.</span></li><li>我会用“最”和“跟…一样”说话。<br><span class="en">I can use 最 and 跟…一样.</span></li><li>我会用“东、南、西、北”说一个地方在哪儿。<br><span class="en">I can use the four directions to locate a place.</span></li><li>我会说出两个国家三个一样的地方。<br><span class="en">I can name three things the two countries share.</span></li><li>我会写这一课的十一个字。<br><span class="en">I can write this unit&#x27;s eleven characters.</span></li><li>我会背《回乡偶书》。<br><span class="en">I can recite &#x27;Coming Home, Written on the Spot&#x27;.</span></li></ul>
 <p class="small">我最喜欢这一课的：</p></div>
 <div class="block take_home"><h2>带回家 / Take home</h2>
 <h3>listen_speak</h3>
@@ -1582,7 +1684,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>2</td><td>对着镜子说：中国跟澳洲有什么不一样？说四句，用上“比”。</td><td>In front of a mirror, give four differences between China and Australia, using 比.</td></tr>
 <tr><td>3</td><td>看一看天气：今天中国的北京几度？你住的地方几度？用中文说出来。</td><td>Check the weather: how many degrees in Beijing today, and where you live? Say it in Chinese.</td></tr>
 <tr><td>4</td><td>背《回乡偶书》，录下来听一听。</td><td>Recite the poem, record yourself and listen back.</td></tr>
-<tr><td>5</td><td>问家里人一个问题：“两个国家，你觉得最大的不同是什么？”把答案说给自己听一遍。家里人不会说中文，可以用英文问，再用中文说给自己听。</td><td>Ask someone at home what they think the biggest difference is, then say their answer back to yourself. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
+<tr><td>5</td><td>想一想这个问题：“两个国家，最大的不同是什么？”用中文说四句，说给自己听。</td><td>Think about this question: what is the biggest difference between the two countries? Say four sentences in Chinese to yourself.</td></tr>
 </tbody></table>
 <h3>read_write</h3>
 <table class="">
@@ -1592,7 +1694,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>写这一课的十六个字，每个写五遍，写上拼音。</td><td>Write this unit&#x27;s sixteen characters five times each, with pinyin.</td></tr>
-<tr><td>2</td><td>读课文一遍，把“比、最、跟、一样”都圈出来，数一数有几个。</td><td>Read the dialogue once, circle every 比, 最, 跟 and 一样, and count them.</td></tr>
+<tr><td>2</td><td>读课文一遍，把有“木”的字圈出来。</td><td>Read the text once and circle every character with 木.</td></tr>
 <tr><td>3</td><td>用“比、最、跟…一样、差不多”各写一句话。</td><td>Write one sentence each with 比, 最, 跟…一样 and 差不多.</td></tr>
 <tr><td>4</td><td>读拓展阅读《中国的南方和北方》，回答后面的问题。</td><td>Read the extension text &#x27;North and South China&#x27; and answer its questions.</td></tr>
 <tr><td>5</td><td>写一段话，比一比两个国家或者两个城市。下个星期六带来读给同学听。</td><td>Write a paragraph comparing two countries or two cities. Bring it next Saturday to read to the class.</td></tr>
@@ -1606,14 +1708,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="card small"><div class="char">亿</div><div class="pinyin">yì</div><div>a hundred million</div></div>
 </div>
 <h3>部首 / Radical</h3>
-<div class="radical">囗</div>
-<p class="zh">“囗”读 wéi，像一道围墙，把里面的东西围起来。这一课的“国”就是这样：外面一道墙，里面是“玉”。可以这样记：玉是国里最好的东西。你学过的“园、图、回、四、因”也都被“囗”围着。写的时候要先写左边和上面，写完里面，最后再关门。</p><p class="en">囗 (wéi) is a wall drawn round whatever it holds. This unit&#x27;s 国 works exactly so: a wall outside with 玉 within — a way to remember that jade is the country&#x27;s treasure. 园, 图, 回, 四 and 因, all known to you, are enclosed the same way. When writing, do the left and top first, then the inside, and close the gate last.</p>
-<div class="small">国 guó country · 园 yuán garden · 图 tú picture; map · 回 huí to return · 四 sì four · 因 yīn because; cause</div>
+<div class="radical">木</div>
+<p class="zh">“木”写在左边，叫木字旁，和树、木头做的东西有关。这一课的“样”就有“木”：最早的“样”是木头做的样子，后来就成了“样子”的“样”。学过的“机”“树”“本”也有“木”。写的时候，最后一笔变成一点，给右边让出地方。</p><p class="en">木 on the left is the tree radical. This unit’s 样 has it: a wooden pattern became a 样子, a way of doing something. 机, 树 and 本, which you know, take it too. The last stroke shortens to a dot to leave room on the right.</p>
+<div class="small">样 yàng way; shape · 机 jī machine · 树 shù tree · 本 běn book; root · 木 mù tree; wood</div>
 <h3>拓展阅读 · 中国的南方和北方</h3>
 <p class="zh">中国很大，有十四亿人。从南边到北边，坐飞机也要四五个小时。中国人说话的时候，常常说到“南方”和“北方”。</p>
 <p class="zh">北方的冬天很冷，常常下雪。北方人爱吃面：面条、包子，都是用面做的。北方的雨比较少，天常常是蓝的。北方最有名的城市是北京，人口有两千多万，它也是中国的首都。</p>
 <p class="zh">南方的冬天不太冷，雨比较多。南方有很多山，也有很多河。南方人早上、中午、晚上都爱吃米饭，水果也比北方多。中国最大的城市上海，就在南方。</p>
-<p class="zh">北方人说的话跟普通话差不多；南方有的地方，说的话很不一样。南方人说的也是汉语，可是南方很多地方说的话跟普通话很不一样。</p>
+<p class="zh">北方人说的话跟普通话差不多；南方很多地方说的话跟普通话很不一样。南方人说的也是汉语，可是很多地方说的话跟普通话很不一样。</p>
 <p class="zh">可是，南方人和北方人写的字是一样的。北方人写下来的，南方人也能读。这就是汉字最有意思的地方。</p>
 <p class="zh">1. 北方人和南方人爱吃的东西有什么不一样？</p><p class="en">How does the food differ between north and south?</p>
 <p class="zh">2. 北方和南方各有一个大城市，是哪两个？</p><p class="en">Name one big city in each of the two regions.</p>
@@ -1627,12 +1729,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>故事和传说 <span class="en">Stories &amp; Legends</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">国</span><span class="box">比</span><span class="box">较</span><span class="box">跟</span><span class="box">最</span><span class="box">南</span><span class="box">北</span><span class="box">东</span><span class="box">西</span><span class="box">样</span><span class="box">别</span><span class="box">首</span><span class="box">都</span><span class="box">京</span><span class="box">万</span><span class="box">亿</span><span class="box">世</span><span class="box">界</span><span class="box">化</span></div>
+<div class="boxes"><span class="box">国</span><span class="box">比</span><span class="box">较</span><span class="box">跟</span><span class="box">最</span><span class="box">南</span><span class="box">北</span><span class="box">东</span><span class="box">西</span><span class="box">样</span><span class="box">别</span><span class="box">首</span><span class="box">都</span><span class="box">京</span><span class="box">万</span><span class="box">亿</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">旁边</span><span class="chip">左边</span><span class="chip">觉得</span><span class="chip">小时</span><span class="chip">国家</span><span class="chip">中国</span><span class="chip">澳洲</span><span class="chip">首都</span><span class="chip">北京</span><span class="chip">南方</span><span class="chip">北方</span><span class="chip">一样</span><span class="chip">不一样</span><span class="chip">比</span><span class="chip">比较</span><span class="chip">最</span><span class="chip">差不多</span><span class="chip">汉语</span><span class="chip">英语</span><span class="chip">通</span></div>
 <p class="zh">你听过的中国故事，有哪一个？说一说。</p><p class="en">Which Chinese story have you heard? Tell us one.</p>
 <p class="zh">你最喜欢的故事里，最后是谁做到了？</p><p class="en">In your favourite story, who succeeds in the end?</p>
 <p class="zh">你家里谁最会说故事？他说的是什么样的故事？</p><p class="en">Who in your family tells stories best? What kind?</p>
 <p class="zh">用下面“复习的词”说话。每个词都要用上，一句话可以用两三个。</p><p class="en">Use the “review words” below: use every one of them. One sentence can take two or three.</p>
-<p class="zh">在这一页找一找：哪些字左边有“讠”？圈出来。</p><p class="en">Find on this page: which characters have 讠 on the left? Circle them.</p></div>
+<p class="zh">找一找：哪些字左边有“纟”？圈出来。</p><p class="en">Find on this page: which characters have 纟 on the left? Circle them.</p></div>
 <div class="block recite"><h2>诵读 / Recite</h2>
 <h3>乞巧 · Praying for Skill</h3>
 <p class="meta">林杰 · 唐 · classical</p>
@@ -1768,7 +1872,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>勇敢</td><td>yǒnggǎn</td><td>brave</td><td><span class="tier">核心</span></td></tr>
 <tr><td>见面</td><td>jiànmiàn</td><td>to meet</td><td><span class="tier">核心</span></td></tr>
 <tr><td>生气</td><td>shēngqì</td><td>angry</td><td><span class="tier">核心</span></td></tr>
-<tr><td>记住</td><td>jìzhu</td><td>to remember</td><td><span class="tier">核心</span></td></tr>
+<tr><td>记住</td><td>jìzhù</td><td>to remember</td><td><span class="tier">核心</span></td></tr>
 <tr><td>说完</td><td>shuōwán</td><td>to finish telling</td><td><span class="tier">核心</span></td></tr>
 <tr><td>怕</td><td>pà</td><td>to be afraid</td><td><span class="tier">核心</span></td></tr>
 <tr><td>怪</td><td>guài</td><td>strange; odd</td><td><span class="tier">核心</span></td></tr>
@@ -1782,7 +1886,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>叶公</td><td>Yègōng</td><td>Lord Ye (a character in an old story)</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>高兴</td><td>gāoxìng</td><td>glad; pleased</td><td><span class="tier">核心</span></td></tr>
 </tbody></table>
-<p class="must">必会：故事、传说、神话、神仙、从前、以前、后来、变成、王、勇敢、见面、生气、怕、一次</p></div>
+<p class="must">必会：故事、传说、神话、神仙、从前、以前、后来、变成、王、勇敢、见面、生气、怕、一次、仙女、很久很久以前</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>天上和人间</h3>
 <p class="zh">星期六下午，中文课上完了。小红坐在奶奶旁边，想听一个老故事。</p><p class="en">Saturday afternoon, Chinese class over. Xiaohong sits beside her grandmother and asks for an old story.</p>
@@ -1805,8 +1909,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">3. 牛郎和织女一年见几次面？是怎么见的？</p><p class="en">How often do the Cowherd and the Weaver Maid meet, and how?</p>
 <p class="zh">4. 奶奶说“故事说的是天上的事，想的还是地上的人”，你觉得这是什么意思？</p><p class="en">Grandma says the stories are set in heaven but are about people on earth. What do you think she means?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">每年农历七月七日是七夕。这个节日就是从牛郎织女的传说来的。那天晚上，天很高，星星很多，中间有一条又长又亮的星路。中国人从很久以前就叫它“天河”。西方人也看到了这条星路，可是他们说，那是“牛奶的路”。同一条星路，两个地方的人说出了两个不一样的故事。中国的成语，也有很多是从故事来的。很多四字成语的背后都有一个古老的故事，有的在两千年前就有了。你会说的成语里，有没有一个是从故事来的？</p>
-<p class="en">The seventh day of the seventh lunar month is Qixi, a festival that comes straight out of the Cowherd and Weaver Maid legend. On that night the sky is high and full of stars, with one long bright band of them across the middle. Chinese people have called it the &#x27;river of heaven&#x27; for a very long time; Western people looked at the same band and called it a road of milk. One set of stars, two stories. Many Chinese set phrases come from stories too: behind four short characters there is often an ancient tale, some of them two thousand years old. Do you know an idiom that came from a story?</p>
+<p class="zh">每年农历七月七日是七夕。这个节日就是从牛郎织女的传说来的。那天晚上，天很高，星星很多，中间有一条又长又亮的星路。中国人从很久以前就叫它“天河”。西方人也看到了这条星路，可是他们说，那是“牛奶的路”。同一条星路，两个地方的人说出了两个不一样的故事。中国的成语，也有很多是从故事来的。很多四字成语的背后都有一个古老的故事，有的在两千年前就有了。你会说的成语里，有没有一个是从故事来的？中国的小朋友都知道牛郎织女的故事。故事里，织女在天上织云彩，牛郎在地上放牛。他们见面很难，可是每年七月七日，天上的鸟飞来搭成一座桥。中国人把这一天叫七夕。还有一个故事叫《西游记》，里面有猴王，很勇敢，也很会变。</p>
+<p class="en">The seventh day of the seventh lunar month is Qixi, a festival that comes straight out of the Cowherd and Weaver Maid legend. On that night the sky is high and full of stars, with one long bright band of them across the middle. Chinese people have called it the &#x27;river of heaven&#x27; for a very long time; Western people looked at the same band and called it a road of milk. One set of stars, two stories. Many Chinese set phrases come from stories too: behind four short characters there is often an ancient tale, some of them two thousand years old. Do you know an idiom that came from a story? Chinese children all know the story of the Cowherd and the Weaver Maid. In the story she weaves clouds in heaven and he herds cattle on earth. They find it hard to meet, but on the seventh day of the seventh month birds fly up to make a bridge. Chinese people call that day Qixi. There is another story, Journey to the West, with a Monkey King who is brave and can change himself into many things.</p>
 <h3>词语</h3>
 <table class="">
 <thead><tr>
@@ -1817,6 +1921,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>七夕</td><td>Qīxī</td><td>the Qixi Festival</td></tr>
 <tr><td>天河</td><td>tiānhé</td><td>the Milky Way</td></tr>
 <tr><td>成语</td><td>chéngyǔ</td><td>set phrase; idiom</td></tr>
+<tr><td>牛郎</td><td>Niúláng</td><td>the Cowherd</td></tr>
+<tr><td>织女</td><td>Zhīnǚ</td><td>the Weaver Maid</td></tr>
+<tr><td>西游记</td><td>Xīyóujì</td><td>Journey to the West</td></tr>
 </tbody></table>
 <table class="">
 <thead><tr>
@@ -1832,10 +1939,14 @@ th { background: #f5f5f5; font-weight: 600; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，指一指 · 核心</div>
-<p class="zh">听一听，指一指。老师说一个词，你在书上指出来。</p><p class="en">Listen and point. When you hear a word, point to it in the book.</p>
+<div class="exhead">1. 听一听，答一答 · 核心</div>
+<p class="zh">听一听，答一答。老师读一段话，你回答三个问题。</p><p class="en">Listen and answer. Your teacher reads a short passage; you answer three questions.</p>
+<p class="stem">? 故事里，地上的人叫什么？</p>
+<p class="stem">? 天上的王为什么生气？</p>
+<p class="stem">? 他们一年见几次面？</p>
 <div class="opts"><span class="opt">故事</span><span class="opt">传说</span><span class="opt">神话</span><span class="opt">神仙</span><span class="opt">织女</span><span class="opt">牛郎</span><span class="opt">猴王</span><span class="opt">天河</span></div>
-<p class="ans">答案：故事 / 传说 / 神话 / 神仙 / 织女 / 牛郎 / 猴王 / 天河</p>
+<p class="small">听力材料：很久很久以前，天上有一位仙女，叫织女；地上有一个放牛的人，叫牛郎。后来织女下到人间，和牛郎成了一家人。天上的王知道了，很生气，就分出一条大河，把他们分开。每年七月七日，鸟飞过来，他们就能见一次面。</p>
+<p class="ans">答案：牛郎。 / 因为织女下到人间，和牛郎成了一家人。 / 一次。</p>
 </div>
 <div class="ex">
 <div class="exhead">2. 连一连 · 核心</div>
@@ -1856,9 +1967,9 @@ th { background: #f5f5f5; font-weight: 600; }
 </div>
 <div class="ex">
 <div class="exhead">3. 找部首 · 核心</div>
-<p class="zh">找一找：下面哪些字左边有“讠”？写出来。</p><p class="en">Which of these have 讠 on the left? Write them down.</p>
-<div class="opts"><span class="opt">说</span><span class="opt">话</span><span class="opt">语</span><span class="opt">请</span><span class="opt">谢</span><span class="opt">读</span><span class="opt">故</span><span class="opt">王</span><span class="opt">变</span><span class="opt">成</span></div>
-<p class="ans">答案：说 / 话 / 语 / 请 / 谢 / 读</p>
+<p class="zh">找一找：下面哪些字左边有“纟”？写出来。</p><p class="en">Find the characters with 纟 on the left and write them down.</p>
+<div class="opts"><span class="opt">织</span><span class="opt">线</span><span class="opt">红</span><span class="opt">纸</span><span class="opt">说</span><span class="opt">话</span><span class="opt">故</span><span class="opt">王</span></div>
+<p class="ans">答案：织 / 线 / 红 / 纸</p>
 </div>
 <div class="ex">
 <div class="exhead">4. 填一填 · 核心</div>
@@ -1910,7 +2021,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="small">说明：参考答案。学生说出自己的真实情况，句子完整即可。</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 读一读，答一答 · 核心</div>
+<div class="exhead">9. 读一读，答一答 · 拓展</div>
 <p class="zh">读一读，回答问题。</p><p class="en">Read and answer.</p>
 <p class="stem">· 我爷爷会说很多老故事。有一天，爷爷说：“从前，山上有一只很老的猫，天天坐在门口看月亮。有人说，那只猫是神仙变的。”我问：“是真的吗？”爷爷说：“我也不知道。传说就是这样：有的是真的，有的不是。可是听的人心里高兴，故事就从爷爷说到爸爸，从爸爸说到你们。”</p>
 <p class="stem">? 爷爷说的故事里，山上有什么？</p>
@@ -1920,7 +2031,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="ans">答案：有一只很老的猫。 / 是神仙变的。 / 不是，他说有的是真的，有的不是。 / （学生自己回答。）</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 画一画，写一写 · 核心</div>
+<div class="exhead">10. 画一画，写一写 · 拓展</div>
 <p class="zh">画一画七夕的晚上：画上天河、织女、牛郎和飞过来的鸟，写上他们的名字。</p><p class="en">Draw the night of Qixi: the river of heaven, the Weaver Maid, the Cowherd and the birds. Label them.</p>
 <p class="ans">答案：A night scene with the star river across the middle, a figure on each side, birds forming a road, all four labelled in characters.</p>
 </div>
@@ -1976,7 +2087,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>写这一课的十六个字，每个写五遍，写上拼音。</td><td>Write this unit&#x27;s sixteen characters five times each, with pinyin.</td></tr>
-<tr><td>2</td><td>读课文一遍，把“从前、后来、变成”都圈出来，数一数有几个。</td><td>Read the dialogue once, circle every 从前, 后来 and 变成, and count them.</td></tr>
+<tr><td>2</td><td>读课文一遍，圈出“织”“线”“红”“纸”，再找找还有没有这样的字。</td><td>Read the text once and circle any character built like 织, 线, 红 or 纸.</td></tr>
 <tr><td>3</td><td>用“很久很久以前、后来、变成、从…到…”各写一句话。</td><td>Write one sentence each with 很久很久以前, 后来, 变成 and 从…到….</td></tr>
 <tr><td>4</td><td>读拓展阅读《叶公好龙》，回答后面的问题。</td><td>Read the extension text &#x27;Lord Ye and the Dragon&#x27; and answer its questions.</td></tr>
 <tr><td>5</td><td>写一个故事（八到十句），要有“从前”“后来”和一次“变成”。下个星期六带来读给同学听。</td><td>Write a story (eight to ten sentences) with 从前, 后来 and one 变成. Bring it next Saturday to read to the class.</td></tr>
@@ -1990,9 +2101,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="card small"><div class="char">怕</div><div class="pinyin">pà</div><div>to fear; to be afraid</div></div>
 </div>
 <h3>部首 / Radical</h3>
-<div class="radical">讠</div>
-<p class="zh">“讠”读 yán，是“言”变小了放在左边，和嘴里说出来的话有关。这一课的“说”和“话”都写“讠”。你学过的“语、请、谢、读”，也都要用嘴。写的时候，先写上面那一点，再写下面的横折提，两笔就好。</p><p class="en">讠 (yán) is 言 compressed to sit on the left, and it marks what comes out of the mouth. This unit&#x27;s 说 and 话 both take it, as do 语, 请, 谢 and 读, which you already know. It is two strokes: the dot on top, then the turning stroke beneath.</p>
-<div class="small">说 shuō to say · 话 huà speech · 语 yǔ language · 请 qǐng please; to invite · 谢 xiè to thank · 读 dú to read aloud</div>
+<div class="radical">纟</div>
+<p class="zh">“纟”叫绞丝旁，是“丝”写在左边，和线、布有关。这一课的“织”就有“纟”：织女在天上织云彩，就像人用线织布。学过的“线”“红”“纸”也有“纟”。写的时候，三笔要写得细一点。</p><p class="en">纟 is the silk radical, 丝 written small on the left. This unit’s 织 (to weave) takes it: the Weaver Maid weaves clouds as people weave cloth with thread. 线, 红 and 纸, which you know, have it too. Write the three strokes slender.</p>
+<div class="small">织 zhī to weave · 线 xiàn thread · 红 hóng red · 纸 zhǐ paper · 纸 zhǐ paper</div>
 <h3>拓展阅读 · 叶公好龙</h3>
 <p class="zh">很久很久以前，有一个人，大家都叫他叶公。叶公最喜欢龙。</p>
 <p class="zh">他家门上画的是龙，纸上画的是龙，笔上、灯上，也都是龙。他一天到晚说龙：龙有多大，能飞多高，吃什么，从哪儿来，他都说得出来。听的人都说：“叶公真爱龙！”</p>
@@ -2013,12 +2124,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>科技和生活 <span class="en">Tech in Daily Life</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">故</span><span class="box">事</span><span class="box">传</span><span class="box">说</span><span class="box">王</span><span class="box">从</span><span class="box">前</span><span class="box">后</span><span class="box">变</span><span class="box">成</span><span class="box">久</span><span class="box">神</span><span class="box">话</span><span class="box">仙</span><span class="box">完</span><span class="box">怕</span><span class="box">国</span><span class="box">比</span><span class="box">最</span></div>
+<div class="boxes"><span class="box">故</span><span class="box">事</span><span class="box">传</span><span class="box">说</span><span class="box">王</span><span class="box">从</span><span class="box">前</span><span class="box">后</span><span class="box">变</span><span class="box">成</span><span class="box">久</span><span class="box">神</span><span class="box">话</span><span class="box">仙</span><span class="box">完</span><span class="box">怕</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">图书馆</span><span class="chip">邮局</span><span class="chip">旁边</span><span class="chip">左边</span><span class="chip">近</span><span class="chip">远</span><span class="chip">寄</span><span class="chip">身体</span><span class="chip">常常</span><span class="chip">觉得</span><span class="chip">一件事</span><span class="chip">小时</span><span class="chip">件</span><span class="chip">中国</span><span class="chip">一样</span><span class="chip">最</span><span class="chip">其实</span><span class="chip">通</span><span class="chip">故事</span><span class="chip">传说</span><span class="chip">神话</span><span class="chip">神仙</span><span class="chip">从前</span><span class="chip">以前</span><span class="chip">后来</span><span class="chip">变成</span><span class="chip">王</span><span class="chip">勇敢</span><span class="chip">见面</span><span class="chip">生气</span><span class="chip">记住</span><span class="chip">怕</span><span class="chip">一次</span></div>
 <p class="zh">上一课的故事，你还记得吗？用三句话说一说。</p><p class="en">Do you still remember last unit&#x27;s story? Retell it in three sentences.</p>
 <p class="zh">从前的人没有手机，他们想跟远的地方说话，会怎么做？</p><p class="en">People long ago had no phones. How did they talk to someone far away?</p>
 <p class="zh">你今天用了几次手机或者电脑？做了什么？</p><p class="en">How many times have you used a phone or computer today, and what for?</p>
 <p class="zh">用下面“复习的词”说话。每个词都要用上，一句话可以用两三个。</p><p class="en">Use the “review words” below: use every one of them. One sentence can take two or three.</p>
-<p class="zh">在这一页找一找：哪些字左边有“亻”？圈出来。</p><p class="en">Find on this page: which characters have 亻 on the left? Circle them.</p></div>
+<p class="zh">找一找：哪些字里有“目”？圈出来。</p><p class="en">Find on this page: which characters contain 目? Circle them.</p></div>
 <div class="block recite"><h2>诵读 / Recite</h2>
 <h3>电脑歌 · The Computer Chant</h3>
 <p class="meta">本书原创 · 当代 · original_rhyme</p>
@@ -2117,7 +2230,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="meta">10画 · 部首 厶</div>
 <p class="small">古字画的是一只大兽，力气很大，什么都做得了。后来大家就借这个字来说“做得到”。</p>
 <div class="small">不能 bù néng cannot<br>能不能 néng bu néng can or can&#x27;t<br>可能 kěnéng maybe; possible</div>
-<p class="example">一个手机，从前要用五样东西才能做的事，它都能做。</p><p class="py">Yí gè shǒujī, cóngqián yào yòng wǔ yàng dōngxi cái néng zuò de shì, tā dōu néng zuò.</p>
+<p class="example">从前要用五样东西才能做的事，现在一个手机都能做。</p><p class="py">Yí gè shǒujī, cóngqián yào yòng wǔ yàng dōngxi cái néng zuò de shì, tā dōu néng zuò.</p>
 </div>
 <div class="card">
 <div class="char">玩</div>
@@ -2168,16 +2281,15 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>生活</td><td>shēnghuó</td><td>daily life</td><td><span class="tier">核心</span></td></tr>
 <tr><td>乱</td><td>luàn</td><td>in disorder; any old way</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>其</td><td>qí</td><td>its; that</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>其实</td><td>qíshí</td><td>actually, in fact</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>寄</td><td>jì</td><td>to post, send by mail</td><td><span class="tier">拓展</span></td></tr>
+<tr><td>屏幕</td><td>píngmù</td><td>screen</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：科技、电脑、电视、手机、上网、网上、信息、视频、有用、能、玩、眼睛、充电、机器</p></div>
+<p class="must">必会：科技、电脑、电视、手机、上网、网上、信息、视频、有用、能、玩、眼睛、充电、机器、电话、发信息</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>我家的电和网</h3>
 <p class="zh">我家有一台电脑，一台电视，还有几个手机。东西不多，可是天天都在用。</p>
 <p class="zh">爸爸用电脑工作。他一天要用八九个小时，晚上还要看信息。妈妈用手机买东西，也用手机看天气。奶奶最喜欢用手机跟中国的家人聊天：看得到人，也听得到话。奶奶的手机号码，我记住了。</p>
 <p class="zh">我用电脑做什么呢？上网搜中文的故事，看视频学写字，有时候跟老师聊一聊。想知道一件事，我就上网搜一搜，很快就搜到了。</p>
-<p class="zh">我最喜欢的是玩游戏。可是妈妈说，每天只能玩半个小时。用得久了，眼睛会不好，人也坐得太久，动得太少。有时候我玩到手机没电了，才去充电。</p>
+<p class="zh">我最喜欢的是玩游戏。可是妈妈说，每天只能玩半个小时。用得久了，对眼睛不好，人也坐得太久，动得太少。有时候我玩到手机没电了，才去充电。</p>
 <p class="zh">网上的信息很多，什么都能搜得到。可是老师说，网上说的话不是每一句都是真的。看到一条信息，要想一想：这是谁说的？他为什么这样说？</p>
 <p class="zh">我觉得科技真的很有用。从前想问问一个人、问问一件事，要走很远的路；现在打开电脑，就能看到他。可是我也知道，机器不能给我一个真的朋友。真的朋友，还是要见面。</p>
 <p class="zh">我长大以后，想做一个能教小朋友写汉字的软件。</p>
@@ -2186,8 +2298,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">3. 看到网上的一条信息，老师说要想哪两个问题？</p><p class="en">What two questions does the teacher say to ask about a message online?</p>
 <p class="zh">4. “机器不能给我一个真的朋友”，你同意吗？为什么？</p><p class="en">&#x27;A machine can&#x27;t give me a real friend.&#x27; Do you agree? Why?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">汉字有几万个，可是键盘上没有那么多键。那么多的汉字，是怎么打进电脑里去的呢？我们打字的时候，打的是拼音。打出 zhōngguó，电脑就会给你几个词，你从里面选一个，字就出来了。所以在中国，学电脑的第一步，是学好拼音。你在学校学的拼音，不是只有小时候用得上：中国人天天都在用它。还有一个方法：用手在屏上写，电脑也能看出来你写的是哪一个字。可是你的字要写得清楚，电脑才看得出来。笔顺对了，字就好看，也写得快。</p>
-<p class="en">There are tens of thousands of Chinese characters, but a computer keyboard has nothing like that many keys. So how do the characters get in? When we type, we type pinyin. Type zhongguo and the computer offers you a short list of words to choose from. That is why in China the first step in learning to use a computer is learning pinyin properly — it is not something you leave behind after primary school; people use it every day. There is another way too: write with your finger on the screen and the computer reads the character. But your characters have to be written clearly for the computer to read them. With the right stroke order they look good, and you write them faster.</p>
+<p class="zh">汉字有几万个，可是键盘上没有那么多键。那么多的汉字，是怎么打进电脑里去的呢？我们打字的时候，打的是拼音。打出 zhōngguó，电脑就会给你几个词，你从里面选一个，字就出来了。所以在中国，学电脑的第一步，是学好拼音。你在学校学的拼音，不是只有小时候用得上：中国人天天都在用它。还有一个方法：用手在屏幕上写，电脑也能看出来你写的是哪一个字。可是你的字要写得清楚，电脑才看得出来。笔顺对了，字就好看，也写得快。在电脑上打字，要选一个输入法。输入法把拼音变成汉字。手机上也可以用手写：手在屏上写字，写得清楚，手机就看得出。所以拼音和写字都很重要。老师常说，字写得清楚，别人看得清楚，自己也看得清楚。</p>
+<p class="en">There are tens of thousands of Chinese characters, but a computer keyboard has nothing like that many keys. So how do the characters get in? When we type, we type pinyin. Type zhongguo and the computer offers you a short list of words to choose from. That is why in China the first step in learning to use a computer is learning pinyin properly — it is not something you leave behind after primary school; people use it every day. There is another way too: write with your finger on the screen and the computer reads the character. But your characters have to be written clearly for the computer to read them. With the right stroke order they look good, and you write them faster. To type on a computer you choose an input method, which turns pinyin into characters. On a phone you can also write by hand: you write on the screen, and if the characters are clear the phone can read them. So pinyin and handwriting both matter. Teachers often say that when a character is written clearly, other people can read it — and so can you.</p>
 <h3>词语</h3>
 <table class="">
 <thead><tr>
@@ -2198,13 +2310,20 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>打字</td><td>dǎzì</td><td>to type</td></tr>
 <tr><td>拼音</td><td>pīnyīn</td><td>pinyin</td></tr>
 <tr><td>汉字</td><td>Hànzì</td><td>Chinese characters</td></tr>
+<tr><td>输入法</td><td>shūrùfǎ</td><td>input method</td></tr>
+<tr><td>手写</td><td>shǒuxiě</td><td>writing by hand</td></tr>
+<tr><td>清楚</td><td>qīngchu</td><td>clear; clearly</td></tr>
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，指一指 · 核心</div>
-<p class="zh">听一听，指一指。老师说一个词，你在书上指出来。</p><p class="en">Listen and point. When you hear a word, point to it in the book.</p>
+<div class="exhead">1. 听一听，答一答 · 核心</div>
+<p class="zh">听一听，答一答。老师读一段话，你回答三个问题。</p><p class="en">Listen and answer. Your teacher reads a short passage; you answer three questions.</p>
+<p class="stem">? 奶奶用手机做什么？</p>
+<p class="stem">? “我”用电脑做什么？</p>
+<p class="stem">? 妈妈为什么说只能玩半个小时？</p>
 <div class="opts"><span class="opt">电脑</span><span class="opt">电视</span><span class="opt">手机</span><span class="opt">上网</span><span class="opt">信息</span><span class="opt">视频</span><span class="opt">游戏</span><span class="opt">机器人</span></div>
-<p class="ans">答案：电脑 / 电视 / 手机 / 上网 / 信息 / 视频 / 游戏 / 机器人</p>
+<p class="small">听力材料：我家有一台电脑，一台电视，还有几个手机。爸爸用电脑工作，妈妈用手机买东西，奶奶用手机跟中国的家人聊天。我用电脑上网找中文故事，也看视频学写字。妈妈说每天只能玩半个小时游戏，因为用得久了，对眼睛不好。</p>
+<p class="ans">答案：跟中国的家人聊天。 / 上网找中文故事，也看视频学写字。 / 因为用得久了，对眼睛不好。</p>
 </div>
 <div class="ex">
 <div class="exhead">2. 连一连 · 核心</div>
@@ -2225,9 +2344,9 @@ th { background: #f5f5f5; font-weight: 600; }
 </div>
 <div class="ex">
 <div class="exhead">3. 找部首 · 核心</div>
-<p class="zh">找一找：下面哪些字左边有“亻”？写出来。</p><p class="en">Which of these have 亻 on the left? Write them down.</p>
-<div class="opts"><span class="opt">信</span><span class="opt">件</span><span class="opt">住</span><span class="opt">他</span><span class="opt">们</span><span class="opt">作</span><span class="opt">电</span><span class="opt">网</span><span class="opt">玩</span><span class="opt">能</span></div>
-<p class="ans">答案：信 / 件 / 住 / 他 / 们 / 作</p>
+<p class="zh">找一找：下面哪些字里有“目”？写出来。</p><p class="en">Find the characters containing 目 and write them down.</p>
+<div class="opts"><span class="opt">眼</span><span class="opt">睛</span><span class="opt">看</span><span class="opt">睡</span><span class="opt">电</span><span class="opt">网</span><span class="opt">信</span><span class="opt">玩</span></div>
+<p class="ans">答案：眼 / 睛 / 看 / 睡</p>
 </div>
 <div class="ex">
 <div class="exhead">4. 填一填 · 核心</div>
@@ -2279,14 +2398,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="small">说明：参考答案。学生说出自己的真实情况，句子完整即可。</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 读一读，答一答 · 核心</div>
+<div class="exhead">9. 读一读，答一答 · 拓展</div>
 <p class="zh">读一读，回答问题。</p><p class="en">Read and answer.</p>
 <p class="stem">· 我每天回家先开电脑。我说是读课文，可是常常玩起游戏来。有一天，妈妈把电脑关了。我很生气。妈妈说：“你自己看一看，今天你用了多长时间？”我一看，四个小时。我不说话了。第二天，我在纸上写了两行字：“读课文，半个小时。玩游戏，半个小时。”我把纸放在电脑旁边。</p>
 <p class="stem">? 我回家先做什么？</p>
 <p class="stem">? 妈妈为什么把电脑关了？</p>
 <p class="stem">? 我在纸上写了什么？</p>
 <p class="stem">? 你每天用电脑多长时间？</p>
-<p class="ans">答案：先开电脑。 / 因为我花了四个小时，说是读课文，其实是在玩游戏。 / “读课文，半个小时。玩游戏，半个小时。” / （学生自己回答。）</p>
+<p class="ans">答案：先开电脑。 / 因为他说读课文，可是玩了四个小时游戏。 / “读课文，半个小时。玩游戏，半个小时。” / （学生自己回答。）</p>
 </div>
 <div class="ex">
 <div class="exhead">10. 画一画，写一写 · 拓展</div>
@@ -2300,7 +2419,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="stem">· 不能</p>
 <p class="stem">· 有用</p>
 <p class="stem">· 用得久了</p>
-<p class="ans">答案：一个手机能做很多事。 / 机器不能给我一个真的朋友。 / 这个软件很有用，能教小朋友写汉字。 / 用得久了，眼睛会不好。</p>
+<p class="ans">答案：一个手机能做很多事。 / 机器不能给我一个真的朋友。 / 这个软件很有用，能教小朋友写汉字。 / 用得久了，对眼睛不好。</p>
 <p class="small">说明：参考答案。每一句用上一个所给的说法，句子通顺就可以。</p>
 </div>
 <div class="ex">
@@ -2319,7 +2438,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">我一天用了六次手机：早上看天气，中午跟妈妈发信息，下午上网找中文故事，晚上看视频，玩游戏，睡以前还看了一次。一天不上网，我会去外面跑一跑，会看一本书，也会跟朋友玩。</p><p class="py">Wǒ yì tiān yòng le liù cì shǒujī: zǎoshang kàn tiānqì, zhōngwǔ gēn māma fā xìnxī, xiàwǔ shàngwǎng zhǎo Zhōngwén gùshi, wǎnshang kàn shìpín, wán yóuxì, shuì yǐqián hái kàn le yí cì. Yì tiān bú shàngwǎng, wǒ huì qù wàimiàn pǎo yi pǎo, huì kàn yì běn shū, yě huì gēn péngyou wán.</p><p class="en">I used my phone six times in one day: the weather in the morning, a message to Mum at midday, Chinese stories online in the afternoon, videos and a game in the evening, and one more look before bed. With a day off the net I&#x27;d go outside for a run, read a book, and play with friends.</p>
 <p class="small">最低要求：每个人至少说五句话，“用”“能”“不能”都要用上。</p></div>
 <div class="block speaking"><h2>口语 / Speaking</h2>
-<p class="zh">我家有一个电脑，一个电视，还有几个手机。爸爸用电脑工作，妈妈用手机买东西，奶奶用手机跟中国的家人聊天。我用电脑上网找中文故事，看视频学写字，也玩游戏。妈妈说每天只能玩半个小时，因为用得久了眼睛会不好。网上的信息很多，可是不是每一条都是真的，看到一条信息，我会想一想这是谁说的。我觉得科技很有用，可是机器不能给我一个真的朋友。真的朋友，还是要见面。</p><p class="py">Wǒ jiā yǒu yí gè diànnǎo, yí gè diànshì, hái yǒu jǐ gè shǒujī. Bàba yòng diànnǎo gōngzuò, māma yòng shǒujī mǎi dōngxi, nǎinai yòng shǒujī gēn Zhōngguó de jiārén liáotiān. Wǒ yòng diànnǎo shàngwǎng zhǎo Zhōngwén gùshi, kàn shìpín xué xiě zì, yě wán yóuxì. Māma shuō měi tiān zhǐ néng wán bàn gè xiǎoshí, yīnwèi yòng de jiǔ le yǎnjing huì bù hǎo. Wǎngshang de xìnxī hěn duō, kěshì bú shì měi yì tiáo dōu shì zhēn de, kàndào yì tiáo xìnxī, wǒ huì xiǎng yi xiǎng zhè shì shéi shuō de. Wǒ juéde kējì hěn yǒuyòng, kěshì jīqì bù néng gěi wǒ yí gè zhēn de péngyou. Zhēn de péngyou, háishi yào jiànmiàn.</p><p class="en">At our place there is one computer, one television and a few phones. Dad works on the computer, Mum shops on her phone, Grandma uses hers to chat with family in China. I go online for Chinese stories, watch videos to learn characters, and play games. Mum says only half an hour a day, because long stretches are bad for your eyes. There is a lot online but not all of it is true, so when I see something I ask myself who said it. I think technology is very useful — but a machine can&#x27;t give me a real friend. For real friends you still have to meet.</p></div>
+<p class="zh">我家有一台电脑，一台电视，还有几个手机。爸爸用电脑工作，妈妈用手机买东西，奶奶用手机跟中国的家人聊天。我用电脑上网找中文故事，看视频学写字，也玩游戏。妈妈说每天只能玩半个小时，因为用得久了眼睛不好。网上的信息很多，可是不是每一条都是真的，看到一条信息，我会想一想这是谁说的。我觉得科技很有用，可是机器不能给我一个真的朋友。真的朋友，还是要见面。</p><p class="py">Wǒ jiā yǒu yì tái diànnǎo, yì tái diànshì, hái yǒu jǐ gè shǒujī. Bàba yòng diànnǎo gōngzuò, māma yòng shǒujī mǎi dōngxi, nǎinai yòng shǒujī gēn Zhōngguó de jiārén liáotiān. Wǒ yòng diànnǎo shàngwǎng zhǎo Zhōngwén gùshi, kàn shìpín xué xiě zì, yě wán yóuxì. Māma shuō měi tiān zhǐ néng wán bàn gè xiǎoshí, yīnwèi yòng de jiǔ le yǎnjing bù hǎo. Wǎngshang de xìnxī hěn duō, kěshì bú shì měi yì tiáo dōu shì zhēn de, kàndào yì tiáo xìnxī, wǒ huì xiǎng yi xiǎng zhè shì shéi shuō de. Wǒ juéde kējì hěn yǒuyòng, kěshì jīqì bù néng gěi wǒ yí gè zhēn de péngyou. Zhēn de péngyou, háishi yào jiànmiàn.</p><p class="en">At our place there is one computer, one television and a few phones. Dad works on the computer, Mum shops on her phone, Grandma uses hers to chat with family in China. I go online for Chinese stories, watch videos to learn characters, and play games. Mum says only half an hour a day, because long stretches are bad for your eyes. There is a lot online but not all of it is true, so when I see something I ask myself who said it. I think technology is very useful — but a machine can&#x27;t give me a real friend. For real friends you still have to meet.</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说我家的人用电脑和手机做什么。<br><span class="en">I can say what my family uses computers and phones for.</span></li><li>我会用“能”和“不能”说一样东西做得到什么。<br><span class="en">I can use 能 and 不能 to say what something can and cannot do.</span></li><li>我会说我每天用多长时间，为什么不能太久。<br><span class="en">I can say how long I use a device for and why not longer.</span></li><li>我会问两个问题，看一条信息是不是真的。<br><span class="en">I can ask two questions to check whether a message is true.</span></li><li>我会说汉字是怎么打进电脑里去的。<br><span class="en">I can explain how characters are typed into a computer.</span></li><li>我会写这一课的十一个字。<br><span class="en">I can write this unit&#x27;s eleven characters.</span></li><li>我会背《电脑歌》。<br><span class="en">I can recite &#x27;The Computer Chant&#x27;.</span></li></ul>
 <p class="small">我最喜欢这一课的：</p></div>
@@ -2333,7 +2452,7 @@ th { background: #f5f5f5; font-weight: 600; }
 </tr></thead><tbody>
 <tr><td>1</td><td>听课文录音两遍，跟着读一遍。</td><td>Listen to the text recording twice, then read along once.</td></tr>
 <tr><td>2</td><td>数一数：今天你用了几次手机或者电脑？用中文说出来，一样一样地说。</td><td>Count how many times you used a phone or computer today, and list them out loud in Chinese.</td></tr>
-<tr><td>3</td><td>用中文问家里人：“你一天用多长时间的手机？”把他的答案说给自己听一遍。</td><td>Ask someone at home in Chinese how long they use their phone each day, then say their answer back to yourself. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
+<tr><td>3</td><td>想一想：你一天用多长时间手机？用中文说出来，再说三句你为什么用这么久。</td><td>Think about how long you use your phone in a day. Say it in Chinese, then say three sentences on why.</td></tr>
 <tr><td>4</td><td>背《电脑歌》，录下来，再听一遍。</td><td>Recite the chant, record yourself and listen back.</td></tr>
 <tr><td>5</td><td>今天玩游戏以前，先用中文说三句话：我要玩多长时间？玩完了我要做什么？</td><td>Before playing today, say three sentences in Chinese: how long you&#x27;ll play, and what you&#x27;ll do afterwards.</td></tr>
 </tbody></table>
@@ -2345,7 +2464,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>写这一课的十六个字，每个写五遍，写上拼音。</td><td>Write this unit&#x27;s sixteen characters five times each, with pinyin.</td></tr>
-<tr><td>2</td><td>读课文一遍，把“电、网、信息、能、用”都圈出来，数一数有几个。</td><td>Read the text once, circle every 电, 网, 信息, 能 and 用, and count them.</td></tr>
+<tr><td>2</td><td>读课文一遍，把有“目”的字圈出来。</td><td>Read the text once and circle every character with 目.</td></tr>
 <tr><td>3</td><td>在电脑或者手机上，用拼音打出这一课的十一个字。哪一个最难打？写下来。</td><td>Type this unit&#x27;s eleven characters using pinyin. Which was hardest to find? Write it down.</td></tr>
 <tr><td>4</td><td>读拓展阅读《从前没有电脑》，回答后面的问题。</td><td>Read the extension text &#x27;Before There Were Computers&#x27; and answer its questions.</td></tr>
 <tr><td>5</td><td>写一段话（八到十句）：科技有什么好，有什么不好？下个星期六带来读给同学听。</td><td>Write a paragraph (eight to ten sentences) on what is good and not good about technology. Bring it next Saturday to read to the class.</td></tr>
@@ -2359,12 +2478,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="card small"><div class="char">戏</div><div class="pinyin">xì</div><div>play; drama; game</div></div>
 </div>
 <h3>部首 / Radical</h3>
-<div class="radical">亻</div>
-<p class="zh">“亻”是“人”站到左边去，写成两笔。写“亻”的字，多半和人有关。这一课的“信”和“件”都写“亻”：“信”是人说出来的话，“件”是一个人在数东西。你学过的“你、他、住、们、作”，也都有人在里面。写的时候，先写上面的一撇，再写下面的一竖，竖要直。</p><p class="en">亻 is 人 standing on the left, written in two strokes, and it nearly always signals a person. This unit&#x27;s 信 and 件 both take it: 信 is what a person says, 件 is a person counting things out. So do 你, 他, 住, 们 and 作, all known to you. Write the sloping stroke first, then the vertical — and keep the vertical straight.</p>
-<div class="small">信 xìn letter; message · 件 jiàn item · 你 nǐ you · 他 tā he · 住 zhù to live · 作 zuò to do; work</div>
+<div class="radical">目</div>
+<p class="zh">“目”就是眼睛，写在左边叫目字旁，和看有关。这一课的“眼”“睛”都有“目”：眼睛用来看东西。学过的“看”“睡”里也有“目”。写的时候，里面两横不要碰到右边，最后一横再封口。</p><p class="en">目 is the eye; on the left it is the eye radical, for seeing. This unit’s 眼 and 睛 both take it — eyes are for looking. 看 and 睡, which you know, have 目 too. Keep the inner strokes off the right side, then close the box.</p>
+<div class="small">眼 yǎn eye · 睛 jīng eye; pupil · 看 kàn to look · 睡 shuì to sleep</div>
 <h3>拓展阅读 · 从前没有电脑</h3>
 <p class="zh">从前没有电脑，也没有手机。那时候，人做一件事，要走多少路？</p>
-<p class="zh">想跟远的地方的人说话，要写信。信写完了，走到邮局去，买邮票，把信寄走；信到了中国，还要走两三个星期。写信的人天天看门口，等一个月才等得到回信。</p>
+<p class="zh">想跟远的地方的人说话，要写信。信写完了，走到邮局去，买邮票，把信寄走；信寄到中国，要走两三个星期。写信的人天天看门口，等一个月才等得到回信。</p>
 <p class="zh">想知道一件事，要走到图书馆。馆里的书很多，一件小事，有时候要看一个下午才知道。</p>
 <p class="zh">想看一个故事，要开电视，一天只有一次，几点有就几点看，早了晚了都看不到。</p>
 <p class="zh">想跟朋友玩，就走到他家门口叫他。他不在，你就再走一次。</p>
@@ -2382,12 +2501,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>保护环境 <span class="en">Protect the Environment</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">科</span><span class="box">技</span><span class="box">电</span><span class="box">脑</span><span class="box">网</span><span class="box">视</span><span class="box">信</span><span class="box">息</span><span class="box">用</span><span class="box">能</span><span class="box">玩</span><span class="box">公</span><span class="box">园</span><span class="box">河</span><span class="box">海</span><span class="box">山</span><span class="box">地</span><span class="box">气</span><span class="box">车</span><span class="box">街</span><span class="box">路</span></div>
+<div class="boxes"><span class="box">科</span><span class="box">技</span><span class="box">电</span><span class="box">脑</span><span class="box">网</span><span class="box">视</span><span class="box">信</span><span class="box">息</span><span class="box">用</span><span class="box">能</span><span class="box">玩</span><span class="box">件</span><span class="box">软</span><span class="box">屏</span><span class="box">聊</span><span class="box">戏</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">旁边</span><span class="chip">左边</span><span class="chip">远</span><span class="chip">大树</span><span class="chip">常常</span><span class="chip">生病</span><span class="chip">一件事</span><span class="chip">汽车</span><span class="chip">小时</span><span class="chip">别的</span><span class="chip">件</span><span class="chip">中国</span><span class="chip">一样</span><span class="chip">不一样</span><span class="chip">比</span><span class="chip">最</span><span class="chip">通</span><span class="chip">从前</span><span class="chip">以前</span><span class="chip">后来</span><span class="chip">王</span><span class="chip">一次</span><span class="chip">科技</span><span class="chip">电脑</span><span class="chip">电视</span><span class="chip">手机</span><span class="chip">上网</span><span class="chip">网上</span><span class="chip">信息</span><span class="chip">视频</span><span class="chip">有用</span><span class="chip">能</span><span class="chip">玩</span><span class="chip">眼睛</span><span class="chip">充电</span><span class="chip">机器</span><span class="chip">屏</span></div>
 <p class="zh">上一课说的是科技。用三句话说一说：科技有什么好？</p><p class="en">Last unit was about technology. Say three sentences on what is good about it.</p>
 <p class="zh">你家门口有公园吗？公园里有什么？</p><p class="en">Is there a park near your place? What is in it?</p>
 <p class="zh">今天你在学校里扔了几样东西？扔进了哪里？</p><p class="en">How many things did you throw away at school today, and where did you put them?</p>
 <p class="zh">用下面“复习的词”说话。每个词都要用上，一句话可以用两三个。</p><p class="en">Use the “review words” below: use every one of them. One sentence can take two or three.</p>
-<p class="zh">在这一页找一找：哪些字上面有“艹”？圈出来。</p><p class="en">Find on this page: which characters have 艹 on top? Circle them.</p></div>
+<p class="zh">找一找：哪些字左边有“土”？圈出来。</p><p class="en">Find on this page: which characters have 土 on the left? Circle them.</p></div>
 <div class="block recite"><h2>诵读 / Recite</h2>
 <h3>春晓 · Spring Dawn</h3>
 <p class="meta">孟浩然 · 唐 · classical</p>
@@ -2529,7 +2650,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>关水</td><td>guān shuǐ</td><td>to turn the water off</td><td><span class="tier">核心</span></td></tr>
 <tr><td>关灯</td><td>guān dēng</td><td>to turn the light off</td><td><span class="tier">核心</span></td></tr>
 <tr><td>分类</td><td>fēnlèi</td><td>to sort into kinds</td><td><span class="tier">核心</span></td></tr>
-<tr><td>生病</td><td>shēngbìng</td><td>to fall ill</td><td><span class="tier">核心</span></td></tr>
 <tr><td>污染</td><td>wūrǎn</td><td>pollution; to pollute</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>空气污染</td><td>kōngqì wūrǎn</td><td>air pollution</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>废</td><td>fèi</td><td>disused; waste</td><td><span class="tier">拓展</span></td></tr>
@@ -2538,7 +2658,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>垃圾分类</td><td>lājī fēnlèi</td><td>rubbish sorting</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>装</td><td>zhuāng</td><td>to pack; to load</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：环境、保护、保护环境、地球、树、草地、空气、干净、垃圾、垃圾桶、扔、节约、塑料袋、分类</p></div>
+<p class="must">必会：环境、保护、保护环境、地球、树、草地、空气、干净、垃圾、垃圾桶、扔、节约、塑料袋、分类、环保、大自然</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>我们的地球</h3>
 <p class="zh">我家门口有一条街，旁边有一个小公园。公园里有树，有草地，还有一条小河。早上去学校，我常看见鸟在树上叫。</p>
@@ -2550,12 +2670,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">老师说：“地球只有一个。保护环境不是一件大事，是很多很多小事。你们今天做的，是给以后的人做的。”</p>
 <p class="zh">1. 草地上的塑料袋，最后会到哪里去？</p><p class="en">Where does a plastic bag on the lawn end up?</p>
 <p class="zh">2. 教室里的三个垃圾桶，各放什么？</p><p class="en">What goes into each of the three bins in the classroom?</p>
-<p class="zh">3. “我”在家里做了哪四样事？说出来。</p><p class="en">Name the four things the writer does at home.</p>
+<p class="zh">3. “我”在家里做了哪三样事？说出来。</p><p class="en">Name the three things the writer does at home.</p>
 <p class="zh">4. 爸爸说的星星，为什么少了？</p><p class="en">Why does Dad say there are fewer stars now?</p>
 <p class="zh">5. “地球只有一个”，你会怎么跟小朋友说这句话的意思？</p><p class="en">&#x27;There is only one Earth.&#x27; How would you explain that to a younger child?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">在中国的大城市，扔垃圾要分类。上海、北京这样的城市，楼下放的不是一个桶，是四个：厨余放一个桶，可以回收的放一个桶，有害垃圾放一个桶，别的放一个桶。扔以前，人要想一想。刚开始的时候大家都不会分，有人在桶边上帮着看；现在，连小学生都会了。中国人从前就说“节约”。爷爷奶奶那时候的人，纸的两面都写，一件东西用很多年，能用的都不扔。他们不叫这个“环保”，他们说：“东西还好好的，为什么要扔？”在澳洲，很多人家的门口有垃圾桶：可以回收的东西放一个桶，吃剩的东西、花园里的草和树枝放另一个桶，别的垃圾再放一个桶。每个星期，垃圾车来收一次。</p>
-<p class="en">In China&#x27;s big cities, rubbish has to be sorted. In places like Shanghai and Beijing there is not one bin downstairs but four: one for food waste, one for recyclables, one for hazardous waste, and one for everything else. You have to think before you throw. At first nobody could do it and there were people standing by the bins to help; now even primary school children manage. Thrift is an older idea than any of this. In the grandparents&#x27; generation people wrote on both sides of a sheet of paper and kept a thing going for years. They did not call it environmentalism. They said: it still works — why would you throw it out? In Australia there are usually four bins outside our house: one for paper and plastic, one for glass, one for grass, branches and food scraps from the garden, and one for everything else. The rubbish truck comes once a week. Some places put food waste in a bin of its own.</p>
+<p class="zh">在中国的大城市，扔垃圾要分类。上海、北京这样的城市，楼下放的不是一个桶，是四个：厨余放一个桶，可以回收的放一个桶，有害垃圾放一个桶，别的放一个桶。扔以前，人要想一想。刚开始的时候大家都不会分，有人在桶边上帮着看；现在，连小学生都会了。中国人从前就说“节约”。爷爷奶奶那时候的人，纸的两面都写，一件东西用很多年，能用的都不扔。他们不叫这个“环保”，他们说：“东西还好好的，为什么要扔？”在澳洲，很多人家的门口有垃圾桶：可以回收的东西放一个桶，吃剩的东西、花园里的草和树枝放另一个桶，别的垃圾再放一个桶。有些地方还有一个装玻璃的桶。每个星期，垃圾车来收一次。在澳洲，很多人家门外有三个桶，每个桶上写着放什么。垃圾桶要放在门口，等垃圾车来收。</p>
+<p class="en">In China&#x27;s big cities, rubbish has to be sorted. In places like Shanghai and Beijing there is not one bin downstairs but four: one for food waste, one for recyclables, one for hazardous waste, and one for everything else. You have to think before you throw. At first nobody could do it and there were people standing by the bins to help; now even primary school children manage. Thrift is an older idea than any of this. In the grandparents&#x27; generation people wrote on both sides of a sheet of paper and kept a thing going for years. They did not call it environmentalism. They said: it still works — why would you throw it out? In Australia many households have three bins outside: one for things that can be recycled, one for grass, branches and food scraps from the garden — in many areas this is called 厨余 — and one for everything else. The rubbish truck comes once a week. Some councils also have a separate bin for glass. Outside many Australian homes are three bins, each marked with what it takes. The bins go out at the front, ready for the rubbish truck.</p>
 <h3>词语</h3>
 <table class="">
 <thead><tr>
@@ -2566,6 +2686,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>垃圾分类</td><td>lājī fēnlèi</td><td>rubbish sorting</td></tr>
 <tr><td>节约</td><td>jiéyuē</td><td>thrift; using sparingly</td></tr>
 <tr><td>环保</td><td>huánbǎo</td><td>environmental protection</td></tr>
+<tr><td>厨余</td><td>chúyú</td><td>food waste</td></tr>
+<tr><td>花园</td><td>huāyuán</td><td>garden</td></tr>
+<tr><td>垃圾车</td><td>lājīchē</td><td>rubbish truck</td></tr>
 </tbody></table>
 <table class="">
 <thead><tr>
@@ -2584,10 +2707,14 @@ th { background: #f5f5f5; font-weight: 600; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，指一指 · 核心</div>
-<p class="zh">听一听，指一指。老师说一个词，你在书上指出来。</p><p class="en">Listen and point. When you hear a word, point to it in the book.</p>
+<div class="exhead">1. 听一听，答一答 · 核心</div>
+<p class="zh">听一听，答一答。老师读一段话，你回答三个问题。</p><p class="en">Listen and answer. Your teacher reads a short passage; you answer three questions.</p>
+<p class="stem">? 草地上的塑料袋会到哪里去？</p>
+<p class="stem">? 教室里有几个垃圾桶？</p>
+<p class="stem">? “我”在家怎么节约？</p>
 <div class="opts"><span class="opt">环境</span><span class="opt">保护</span><span class="opt">垃圾</span><span class="opt">垃圾桶</span><span class="opt">塑料袋</span><span class="opt">玻璃</span><span class="opt">空气</span><span class="opt">草地</span></div>
-<p class="ans">答案：环境 / 保护 / 垃圾 / 垃圾桶 / 塑料袋 / 玻璃 / 空气 / 草地</p>
+<p class="small">听力材料：我家门口有一个小公园，里面有树，有草地，还有一条小河。有的时候草地上有垃圾：塑料袋、纸、玻璃。风一大，塑料袋就飞到河里。我们班在教室里放了三个垃圾桶，扔以前要先分类。用完水就关水，出门以前把灯关了。</p>
+<p class="ans">答案：飞到河里。 / 三个。 / 用完水就关水，出门以前关灯。</p>
 </div>
 <div class="ex">
 <div class="exhead">2. 连一连 · 核心</div>
@@ -2609,9 +2736,9 @@ th { background: #f5f5f5; font-weight: 600; }
 </div>
 <div class="ex">
 <div class="exhead">3. 找部首 · 核心</div>
-<p class="zh">找一找：下面哪些字上面有“艹”？写出来。</p><p class="en">Which of these have 艹 on top? Write them down.</p>
-<div class="opts"><span class="opt">草</span><span class="opt">菜</span><span class="opt">蔬</span><span class="opt">药</span><span class="opt">节</span><span class="opt">树</span><span class="opt">环</span><span class="opt">扔</span><span class="opt">空</span><span class="opt">净</span></div>
-<p class="ans">答案：草 / 菜 / 蔬 / 药 / 节</p>
+<p class="zh">找一找：下面哪些字左边有“土”？写出来。</p><p class="en">Find the characters with 土 on the left and write them down.</p>
+<div class="opts"><span class="opt">垃</span><span class="opt">圾</span><span class="opt">地</span><span class="opt">城</span><span class="opt">草</span><span class="opt">树</span><span class="opt">净</span><span class="opt">扔</span></div>
+<p class="ans">答案：垃 / 圾 / 地 / 城</p>
 </div>
 <div class="ex">
 <div class="exhead">4. 填一填 · 核心</div>
@@ -2665,7 +2792,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="small">说明：参考答案。学生说出自己的真实情况，句子完整即可。</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 读一读，答一答 · 核心</div>
+<div class="exhead">9. 读一读，答一答 · 拓展</div>
 <p class="zh">读一读，回答问题。</p><p class="en">Read and answer.</p>
 <p class="stem">· 我的学校在山下面。从前山上很干净，后来来玩的人多了，草地上就有了垃圾。我跟三个同学做了一件事：每个星期六早上，我们上山走一次，带一个大袋子，把看见的垃圾都收起来。开头的时候，一个早上能收半袋子。做了半年以后，一个早上只能收几样东西了。别的人看见我们，也不好意思扔了。</p>
 <p class="stem">? 山上的垃圾是怎么多起来的？</p>
@@ -2733,7 +2860,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>写这一课的十六个字，每个写五遍，写上拼音。</td><td>Write this unit&#x27;s sixteen characters five times each, with pinyin.</td></tr>
-<tr><td>2</td><td>读课文一遍，把“环、境、保、护、垃圾”都圈出来，数一数有几个。</td><td>Read the text once, circle every 环, 境, 保, 护 and 垃圾, and count them.</td></tr>
+<tr><td>2</td><td>读课文一遍，把有“土”的字圈出来。</td><td>Read the text once and circle every character with 土.</td></tr>
 <tr><td>3</td><td>在家里找五样东西，写下来它们是哪一类的：纸、塑料、玻璃，还是别的？</td><td>Find five things at home and write down which kind each is: paper, plastic, glass or other.</td></tr>
 <tr><td>4</td><td>读拓展阅读《一个塑料袋走了多远》，回答后面的问题。</td><td>Read the extension text &#x27;How Far One Plastic Bag Travelled&#x27; and answer its questions.</td></tr>
 <tr><td>5</td><td>写一段话（八到十句）：为了保护环境，你家能做哪些事？下个星期六带来读给同学听。</td><td>Write a paragraph (eight to ten sentences) on what your household could do for the environment. Bring it next Saturday to read to the class.</td></tr>
@@ -2747,17 +2874,17 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="card small"><div class="char">收</div><div class="pinyin">shōu</div><div>to gather in; to collect</div></div>
 </div>
 <h3>部首 / Radical</h3>
-<div class="radical">艹</div>
-<p class="zh">“艹”是两根小草，写在字的上面，三笔。写“艹”的字，多半是地里长出来的东西。这一课的“草”写“艹”；你学过的“菜”“蔬”“药”“节”也都写“艹”。“药”为什么写草？因为从前的药，就是草和树上的东西做的。写的时候，先写上面的一横，再写两笔竖，两笔竖要一样长。</p><p class="en">艹 is two small shoots, written across the top of a character in three strokes, and it nearly always means something that grows out of the ground. This unit&#x27;s 草 takes it; so do 菜, 蔬, 药 and 节, all known to you. Why is medicine written with grass? Because medicine was once made from plants and trees. Write the horizontal stroke first, then the two verticals — and keep the two verticals the same length.</p>
-<div class="small">草 cǎo grass · 菜 cài vegetable · 蔬 shū vegetables (in 蔬菜) · 药 yào medicine · 节 jié festival; joint</div>
+<div class="radical">土</div>
+<p class="zh">“土”写在左边，叫土字旁，和泥土、地上的东西有关。这一课的“垃”“圾”都有“土”：垃圾本来就是地上不要的东西。学过的“地”“城”也有“土”。写的时候，最后一横短一点，给右边让出地方。</p><p class="en">土 on the left is the earth radical, for soil and things on the ground. This unit’s 垃 and 圾 both take it: rubbish is what is left on the ground. 地 and 城, which you know, take it too. Shorten the last horizontal stroke to leave room on the right.</p>
+<div class="small">垃 lā in 垃圾, rubbish · 圾 jī in 垃圾, rubbish · 地 dì ground · 城 chéng city</div>
 <h3>拓展阅读 · 一个塑料袋走了多远</h3>
 <p class="zh">一个塑料袋，从店里出来的时候是新的。它很小，一只手就能带走。</p>
 <p class="zh">那一天，妈妈用它带回来两样菜。到了家，菜都放好了，袋子放在门后面。第二天，家里的人没有分类，把它跟别的垃圾一起，扔进了楼下的大桶。</p>
 <p class="zh">车来了，把大桶里的东西都带走。可是那一天风很大，袋子从车上飞了出来，飞过街，飞到了河上面。</p>
 <p class="zh">河水带它走，一天，两天，走了很远很远，最后到了海里。</p>
-<p class="zh">海里有鱼，有大的，也有小的。一条鱼看见了它，在水里一上一下，以为是吃的东西。鱼开了口，一下就把它吃了进去。</p>
+<p class="zh">海里有鱼，有大的，也有小的。一条鱼看见了它。袋子在水里一上一下，鱼以为是吃的东西，开了口，一下就把它吃了进去。鱼开了口，一下就把它吃了进去。</p>
 <p class="zh">那一条鱼后来生了病。海边的人说，海里的污染一年比一年多，这样的事很多。</p>
-<p class="zh">老师问我们：“这一个袋子走了多远？”我们说：“从店里到海里。”老师说：“对。这个袋子本来可以回收，可是它还在。可是它还在。很多很多年以后，它也还在。”</p>
+<p class="zh">老师问我们：“这一个袋子走了多远？”我们说：“从店里到海里。”老师说：“对。这个袋子本来可以回收，可是它还在。很多很多年以后，它也还在。”</p>
 <p class="zh">1. 这个塑料袋出店的时候是做什么用的？用了多长时间？</p><p class="en">What was the bag first used for, and for how long?</p>
 <p class="zh">2. 它是怎么从垃圾桶到海里去的？一步一步说。</p><p class="en">How did it get from the bin to the sea? Tell it step by step.</p>
 <p class="zh">3. 鱼为什么会吃它？</p><p class="en">Why did the fish swallow it?</p>
@@ -2771,7 +2898,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>节日文化 <span class="en">Festivals in Depth</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">环</span><span class="box">境</span><span class="box">保</span><span class="box">护</span><span class="box">树</span><span class="box">草</span><span class="box">净</span><span class="box">垃</span><span class="box">圾</span><span class="box">扔</span><span class="box">空</span><span class="box">春</span><span class="box">节</span><span class="box">年</span><span class="box">红</span><span class="box">火</span><span class="box">龙</span><span class="box">灯</span><span class="box">月</span><span class="box">饼</span><span class="box">团</span><span class="box">圆</span><span class="box">端</span><span class="box">粽</span><span class="box">赛</span></div>
+<div class="boxes"><span class="box">环</span><span class="box">境</span><span class="box">保</span><span class="box">护</span><span class="box">树</span><span class="box">草</span><span class="box">净</span><span class="box">垃</span><span class="box">圾</span><span class="box">扔</span><span class="box">空</span><span class="box">染</span><span class="box">污</span><span class="box">废</span><span class="box">类</span><span class="box">收</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">邻居</span><span class="chip">左边</span><span class="chip">身体</span><span class="chip">健康</span><span class="chip">一件事</span><span class="chip">祝</span><span class="chip">别的</span><span class="chip">件</span><span class="chip">中国</span><span class="chip">澳洲</span><span class="chip">一样</span><span class="chip">不一样</span><span class="chip">比</span><span class="chip">最</span><span class="chip">差不多</span><span class="chip">世界</span><span class="chip">故事</span><span class="chip">从前</span><span class="chip">以前</span><span class="chip">说完</span><span class="chip">怕</span><span class="chip">怪</span><span class="chip">一次</span><span class="chip">七夕</span><span class="chip">电脑</span><span class="chip">电视</span><span class="chip">有用</span><span class="chip">能</span><span class="chip">环境</span><span class="chip">保护</span><span class="chip">保护环境</span><span class="chip">地球</span><span class="chip">树</span><span class="chip">草地</span><span class="chip">空气</span><span class="chip">干净</span><span class="chip">垃圾</span><span class="chip">垃圾桶</span><span class="chip">扔</span><span class="chip">节约</span><span class="chip">塑料</span><span class="chip">塑料袋</span><span class="chip">分类</span><span class="chip">废</span></div>
 <p class="zh">上一课说的是环境。用三句话说一说：你家能做哪三样事？</p><p class="en">Last unit was about the environment. Say three sentences: what three things could your household do?</p>
 <p class="zh">你知道几个中国的节日？说出来，说得多的好。</p><p class="en">How many Chinese festivals can you name? Name as many as you can.</p>
 <p class="zh">过节的时候，你家会吃什么？</p><p class="en">What does your family eat at festival time?</p>
@@ -2898,7 +3027,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>层级</th>
 </tr></thead><tbody>
 <tr><td>节日</td><td>jiérì</td><td>festival</td><td><span class="tier">核心</span></td></tr>
-<tr><td>除夕</td><td>chúxī</td><td>New Year&#x27;s Eve</td><td><span class="tier">核心</span></td></tr>
+<tr><td>除夕</td><td>Chúxī</td><td>New Year&#x27;s Eve</td><td><span class="tier">核心</span></td></tr>
 <tr><td>大扫除</td><td>dàsǎochú</td><td>the big clean-out</td><td><span class="tier">核心</span></td></tr>
 <tr><td>春联</td><td>chūnlián</td><td>Spring Festival couplets</td><td><span class="tier">核心</span></td></tr>
 <tr><td>贴春联</td><td>tiē chūnlián</td><td>to paste up couplets</td><td><span class="tier">核心</span></td></tr>
@@ -2914,7 +3043,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>大声</td><td>dàshēng</td><td>loud; loudly</td><td><span class="tier">核心</span></td></tr>
 <tr><td>拜年</td><td>bàinián</td><td>to pay New Year calls</td><td><span class="tier">核心</span></td></tr>
 <tr><td>庆祝</td><td>qìngzhù</td><td>to celebrate</td><td><span class="tier">核心</span></td></tr>
-<tr><td>祝</td><td>zhù</td><td>to wish someone well</td><td><span class="tier">核心</span></td></tr>
 <tr><td>送</td><td>sòng</td><td>to give; to see off</td><td><span class="tier">核心</span></td></tr>
 <tr><td>礼物</td><td>lǐwù</td><td>a present</td><td><span class="tier">核心</span></td></tr>
 <tr><td>送礼物</td><td>sòng lǐwù</td><td>to give a present</td><td><span class="tier">核心</span></td></tr>
@@ -2922,14 +3050,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>中秋节</td><td>Zhōngqiūjié</td><td>Mid-Autumn Festival</td><td><span class="tier">核心</span></td></tr>
 <tr><td>端午节</td><td>Duānwǔjié</td><td>Dragon Boat Festival</td><td><span class="tier">核心</span></td></tr>
 <tr><td>龙舟</td><td>lóngzhōu</td><td>dragon boat</td><td><span class="tier">核心</span></td></tr>
-<tr><td>元宵节</td><td>yuánxiāojié</td><td>the Lantern Festival — 正月十五, the 15th day of the first lunar month</td><td><span class="tier">拓展</span></td></tr>
+<tr><td>元宵节</td><td>Yuánxiāojié</td><td>the Lantern Festival — 正月十五, the 15th day of the first lunar month</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>灯谜</td><td>dēngmí</td><td>lantern riddles</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>庙会</td><td>miàohuì</td><td>temple fair</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>舞狮</td><td>wǔshī</td><td>lion dance</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>香</td><td>xiāng</td><td>incense; fragrant</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>烧香</td><td>shāoxiāng</td><td>to burn incense</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：节日、除夕、春联、饺子、包饺子、红包、压岁钱、鞭炮、拜年、庆祝、送礼物、礼物、风俗、团圆饭</p></div>
+<p class="must">必会：节日、除夕、春联、饺子、包饺子、红包、压岁钱、鞭炮、拜年、庆祝、送礼物、礼物、风俗、团圆饭、大扫除、贴春联</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>我家的除夕</h3>
 <p class="zh">在澳洲，春节在夏天，没有雪，可是我们家一样过。</p>
@@ -2945,8 +3073,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">4. 在澳洲过春节，哪一样跟在中国不一样？</p><p class="en">What is different about celebrating Spring Festival in Australia?</p>
 <p class="zh">5. 妈妈最后说的那句话，你同意吗？为什么？</p><p class="en">Do you agree with what Mum says at the end? Why?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">中国的节日，日子每年都不一样：春节有时候在一月，有时候在二月。这是因为中国的节日都按农历算，农历看月亮：月亮圆一次，是一个月。所以中秋节就是月亮最圆的那一天，端午节就是农历五月初五。农历第一个月的第十五天，是元宵节。那天晚上，人出门看灯，灯上写着一个一个的问题，叫“灯谜”，答对了有小东西送你。街上还有舞狮，两个人做一头狮子，一前一后。有的地方有庙会：一条街上有小吃，有玩的，也有人进庙里烧香。中国这么大，南边北边的风俗不一样：北边的人除夕包饺子，南边的人做别的吃的。可是有一样是一样的——那一天，人都要回家。</p>
-<p class="en">Chinese festival dates move from year to year: this year&#x27;s Spring Festival falls in January, next year&#x27;s in February. That is because the old Chinese calendar counted by the moon — one full moon to a month. So Mid-Autumn falls on the full moon of the eighth month, and Dragon Boat always on the fifth day of the fifth month. The fifteenth day of the first month of the lunar calendar is the Lantern Festival: people go out to look at lanterns with riddles written on them, and there are small prizes for a right answer. There are lion dances in the street too, two people to one lion, one in front and one behind. Some places hold a temple fair, with food, games, and people going into the temple to burn incense. China is large, and northern and southern customs differ: in the north people make dumplings on New Year&#x27;s Eve, in the south something else. One thing does not differ — on that day, everybody goes home.</p>
+<p class="zh">中国的节日，日子每年都不一样：春节有时候在一月，有时候在二月。这是因为中国的节日都按农历算，农历看月亮：月亮圆一次，是一个月。所以中秋节就是月亮最圆的那一天，端午节就是农历五月初五。农历第一个月的第十五天，是元宵节。那天晚上，人出门看灯，灯上写着一个一个的问题，叫“灯谜”，答对了有小东西送你。街上还有舞狮，两个人做一头狮子，一前一后。有的地方有庙会：一条街上有小吃，有玩的，也有人进庙里烧香。中国这么大，南边北边的风俗不一样：北边的人除夕包饺子，南边的人做别的吃的。可是有一样是一样的——那一天，人都要回家。北方人除夕包饺子，南方人做别的吃的。一家人在一起，才高兴。</p>
+<p class="en">Chinese festival dates move from year to year: this year&#x27;s Spring Festival falls in January, next year&#x27;s in February. That is because the old Chinese calendar counted by the moon — one full moon to a month. So Mid-Autumn falls on the full moon of the eighth month, and Dragon Boat always on the fifth day of the fifth month. The fifteenth day of the first month of the lunar calendar is the Lantern Festival: people go out to look at lanterns with riddles written on them, and there are small prizes for a right answer. There are lion dances in the street too, two people to one lion, one in front and one behind. Some places hold a temple fair, with food, games, and people going into the temple to burn incense. China is large, and northern and southern customs differ: in the north people make dumplings on New Year&#x27;s Eve, in the south something else. One thing does not differ — on that day, everybody goes home. Northerners make dumplings on New Year’s Eve and southerners make other food. Being together is what makes the festival.</p>
 <h3>词语</h3>
 <table class="">
 <thead><tr>
@@ -2954,10 +3082,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>拼音</th>
 <th>English</th>
 </tr></thead><tbody>
-<tr><td>元宵节</td><td>yuánxiāojié</td><td>the Lantern Festival — 正月十五, the 15th day of the first lunar month</td></tr>
+<tr><td>元宵节</td><td>Yuánxiāojié</td><td>the Lantern Festival — 正月十五, the 15th day of the first lunar month</td></tr>
 <tr><td>灯谜</td><td>dēngmí</td><td>lantern riddle</td></tr>
 <tr><td>庙会</td><td>miàohuì</td><td>temple fair</td></tr>
 <tr><td>舞狮</td><td>wǔshī</td><td>lion dance</td></tr>
+<tr><td>春节</td><td>Chūnjié</td><td>Spring Festival</td></tr>
+<tr><td>中秋节</td><td>Zhōngqiūjié</td><td>Mid-Autumn Festival</td></tr>
 </tbody></table>
 <table class="">
 <thead><tr>
@@ -2972,10 +3102,14 @@ th { background: #f5f5f5; font-weight: 600; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，指一指 · 核心</div>
-<p class="zh">听一听，指一指。老师说一个词，你在书上指出来。</p><p class="en">Listen and point. When you hear a word, point to it in the book.</p>
+<div class="exhead">1. 听一听，答一答 · 核心</div>
+<p class="zh">听一听，答一答。老师读一段话，你回答三个问题。</p><p class="en">Listen and answer. Your teacher reads a short passage; you answer three questions.</p>
+<p class="stem">? 除夕那一天，一家人晚上吃什么？</p>
+<p class="stem">? “福”字怎么贴？</p>
+<p class="stem">? 第二天他们去做什么？</p>
 <div class="opts"><span class="opt">除夕</span><span class="opt">饺子</span><span class="opt">春联</span><span class="opt">红包</span><span class="opt">鞭炮</span><span class="opt">拜年</span><span class="opt">礼物</span><span class="opt">庆祝</span></div>
-<p class="ans">答案：除夕 / 饺子 / 春联 / 红包 / 鞭炮 / 拜年 / 礼物 / 庆祝</p>
+<p class="small">听力材料：除夕那一天，我们先做大扫除，爸爸带我贴春联，“福”字要倒过来贴。晚上是团圆饭，一家人一起包饺子。吃完饭，爷爷给我们红包。第二天我们去拜年，说“新年好”“祝你身体健康”，大人就送礼物。妈妈说，过节就是让一家人每年都聚一聚。</p>
+<p class="ans">答案：饺子。 / 倒过来贴。 / 去拜年。</p>
 </div>
 <div class="ex">
 <div class="exhead">2. 连一连 · 核心</div>
@@ -3008,7 +3142,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="stem">· 过年以前，家里要做一次＿＿。</p>
 <p class="stem">· 门的两边一边贴一条，这两条纸叫＿＿。</p>
 <p class="stem">· 红包里的钱，我们叫它＿＿。</p>
-<p class="stem">· 大年第一天，我们去邻居家＿＿。</p>
+<p class="stem">· 大年初一，我们去邻居家＿＿。</p>
 <p class="stem">· 过年送红包，是中国人的＿＿。</p>
 <p class="stem">· 除夕晚上，一家人一起吃的饭叫＿＿。</p>
 <p class="ans">答案：除夕 / 大扫除 / 春联 / 压岁钱 / 拜年 / 风俗 / 团圆饭</p>
@@ -3053,7 +3187,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="small">说明：参考答案。学生说出自己的真实情况，句子完整即可。</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 读一读，答一答 · 核心</div>
+<div class="exhead">9. 读一读，答一答 · 拓展</div>
 <p class="zh">读一读，回答问题。</p><p class="en">Read and answer.</p>
 <p class="stem">· 我的爷爷奶奶在中国。每年除夕，我家的电脑是开的，放在吃饭的地方，让爷爷奶奶也看得见这一天的菜。中国那边是晚上八点，澳洲这边是晚上十一点。爷爷问：“饺子包好了没有？”我就拿出一个给他看。奶奶说：“再包大一点。”一家人在两个地方，可是那一个晚上，是在一起的。</p>
 <p class="stem">? 我家除夕晚上，电脑是做什么用的？</p>
@@ -3108,7 +3242,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>听课文录音两遍，跟着读一遍。</td><td>Listen to the text recording twice, then read along once.</td></tr>
-<tr><td>2</td><td>问家里人：我们家过哪几个节日？用中文一个一个地说出来。</td><td>Ask at home which festivals your household celebrates, and name them one by one in Chinese. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
+<tr><td>2</td><td>想一想：我们家过哪几个节日？用中文一个一个地说出来；想不起来，可以先看课文。</td><td>Think about which festivals your household celebrates and name them one by one in Chinese; look back at the text if you need help.</td></tr>
 <tr><td>3</td><td>用中文对家里的大人说三句好话：“新年好”“祝你身体健康”，再自己想一句。</td><td>Say three good wishes in Chinese to an adult at home: two from the book and one of your own.</td></tr>
 <tr><td>4</td><td>背《元日》，录下来，再听一遍。</td><td>Recite &#x27;New Year&#x27;s Day&#x27;, record yourself and listen back.</td></tr>
 <tr><td>5</td><td>跟家里人说一说：这一年过节的时候，你记得最久的是哪一件事？</td><td>Tell someone at home which moment from this year&#x27;s festivals you remember best. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
@@ -3143,9 +3277,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">“年”一来，山下面的人家就要出事。它吃地里的东西，也吃人家的牛和羊。所以那一天，人都上山去。</p>
 <p class="zh">有一年，山下来了一个老人。他不上山。别人说：“你不怕？”老人说：“我不怕。”</p>
 <p class="zh">那一天晚上，“年”来了。老人的门上贴了红的纸，家里的灯都开了，门口还有火，火里的竹子烧得一声一声地响。</p>
-<p class="zh">“年”看见红的，听见大声的，很怕，就走了，从那以后再也没有回来。</p>
-<p class="zh">老人跟大家说，“年”怕三样：红的、亮的、大声的。</p>
-<p class="zh">所以到了今天，过年的时候，门上还贴红的春联和“福”字，晚上还有灯，还有鞭炮，街上还有舞狮。到了元宵节的晚上，街上的灯最多。这三样，一年也没有少过。</p>
+<p class="zh">“年”看见红的，听见很响的声音，很怕，就走了，从那以后再也没有回来。</p>
+<p class="zh">老人跟大家说，“年”怕三样：红的、亮的、很响的。</p>
+<p class="zh">所以到了今天，过年的时候，门上还贴红的春联和“福”字，晚上还有灯，还有鞭炮，街上还有舞狮。到了元宵节的晚上，街上的灯最多。这三样，哪一年也没有少过。</p>
 <p class="zh">1. “年”是什么？它什么时候出来？</p><p class="en">What was Nian, and when did it come out?</p>
 <p class="zh">2. 老人做了哪三样事？</p><p class="en">What three things did the old man do?</p>
 <p class="zh">3. “年”怕的三样东西，今天过年还看得到吗？在哪里？</p><p class="en">The three things Nian feared — can you still see them at New Year? Where?</p>
@@ -3403,7 +3537,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>变成</td><td>biànchéng</td><td>to turn into</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>鞭炮</td><td>biānpào</td><td>firecrackers</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>别的</td><td>biéde</td><td>other; another</td><td><span class="tier">核心</span></td><td>3</td></tr>
-<tr><td>别的</td><td>biéde</td><td>other</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>比较</td><td>bǐjiào</td><td>fairly; comparatively</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>玻璃</td><td>bōli</td><td>glass</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>不一样</td><td>bù yíyàng</td><td>different</td><td><span class="tier">核心</span></td><td>4</td></tr>
@@ -3420,7 +3553,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>传说</td><td>chuánshuō</td><td>legend</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>出发</td><td>chūfā</td><td>to set off</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>春联</td><td>chūnlián</td><td>Spring Festival couplets</td><td><span class="tier">核心</span></td><td>8</td></tr>
-<tr><td>除夕</td><td>chúxī</td><td>New Year&#x27;s Eve</td><td><span class="tier">核心</span></td><td>8</td></tr>
+<tr><td>除夕</td><td>Chúxī</td><td>New Year&#x27;s Eve</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>从前</td><td>cóngqián</td><td>once upon a time</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>达到</td><td>dádào</td><td>to reach; to achieve</td><td><span class="tier">拓展</span></td><td>4</td></tr>
 <tr><td>袋子</td><td>dàizi</td><td>bag</td><td><span class="tier">核心</span></td><td>7</td></tr>
@@ -3481,7 +3614,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>火车站</td><td>huǒchēzhàn</td><td>railway station</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>护照</td><td>hùzhào</td><td>passport</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>寄</td><td>jì</td><td>to post; to send</td><td><span class="tier">核心</span></td><td>1</td></tr>
-<tr><td>寄</td><td>jì</td><td>to post, send by mail</td><td><span class="tier">拓展</span></td><td>6</td></tr>
 <tr><td>件</td><td>jiàn</td><td>measure word for items, luggage, clothes</td><td><span class="tier">拓展</span></td><td>3</td></tr>
 <tr><td>健康</td><td>jiànkāng</td><td>healthy; health</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>见面</td><td>jiànmiàn</td><td>to meet</td><td><span class="tier">核心</span></td><td>5</td></tr>
@@ -3495,7 +3627,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>机票</td><td>jīpiào</td><td>plane ticket</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>机器</td><td>jīqì</td><td>machine</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>机器人</td><td>jīqìrén</td><td>robot</td><td><span class="tier">拓展</span></td><td>6</td></tr>
-<tr><td>记住</td><td>jìzhu</td><td>to remember</td><td><span class="tier">核心</span></td><td>5</td></tr>
+<tr><td>记住</td><td>jìzhù</td><td>to remember</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>觉得</td><td>juéde</td><td>to feel; to think</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>开车</td><td>kāi chē</td><td>to drive</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>科技</td><td>kējì</td><td>technology</td><td><span class="tier">核心</span></td><td>6</td></tr>
@@ -3524,13 +3656,13 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>怕</td><td>pà</td><td>to be afraid</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>旁边</td><td>pángbiān</td><td>next to</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>屏</td><td>píng</td><td>screen</td><td><span class="tier">拓展</span></td><td>6</td></tr>
+<tr><td>屏幕</td><td>píngmù</td><td>screen</td><td><span class="tier">拓展</span></td><td>6</td></tr>
 <tr><td>其</td><td>qí</td><td>its; that</td><td><span class="tier">拓展</span></td><td>6</td></tr>
 <tr><td>签证</td><td>qiānzhèng</td><td>visa</td><td><span class="tier">拓展</span></td><td>3</td></tr>
 <tr><td>骑车</td><td>qí chē</td><td>to ride a bike</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>汽车</td><td>qìchē</td><td>car; bus</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>庆祝</td><td>qìngzhù</td><td>to celebrate</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>其实</td><td>qíshí</td><td>actually; in fact</td><td><span class="tier">核心</span></td><td>4</td></tr>
-<tr><td>其实</td><td>qíshí</td><td>actually, in fact</td><td><span class="tier">拓展</span></td><td>6</td></tr>
 <tr><td>七夕</td><td>Qīxī</td><td>the Qixi Festival (seventh night of the seventh month)</td><td><span class="tier">拓展</span></td><td>5</td></tr>
 <tr><td>取钱</td><td>qǔ qián</td><td>to withdraw money</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>扔</td><td>rēng</td><td>to throw away</td><td><span class="tier">核心</span></td><td>7</td></tr>
@@ -3542,7 +3674,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>上网</td><td>shàngwǎng</td><td>to go online</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>烧香</td><td>shāoxiāng</td><td>to burn incense</td><td><span class="tier">拓展</span></td><td>8</td></tr>
 <tr><td>生病</td><td>shēngbìng</td><td>to get sick</td><td><span class="tier">核心</span></td><td>2</td></tr>
-<tr><td>生病</td><td>shēngbìng</td><td>to fall ill</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>生活</td><td>shēnghuó</td><td>daily life</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>生气</td><td>shēngqì</td><td>angry</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>神话</td><td>shénhuà</td><td>myth</td><td><span class="tier">核心</span></td><td>5</td></tr>
@@ -3614,14 +3745,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>游戏</td><td>yóuxì</td><td>game</td><td><span class="tier">拓展</span></td><td>6</td></tr>
 <tr><td>有用</td><td>yǒuyòng</td><td>useful</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>远</td><td>yuǎn</td><td>far</td><td><span class="tier">核心</span></td><td>1</td></tr>
-<tr><td>元宵节</td><td>yuánxiāojié</td><td>the Lantern Festival — 正月十五, the 15th day of the first lunar month</td><td><span class="tier">拓展</span></td><td>8</td></tr>
+<tr><td>元宵节</td><td>Yuánxiāojié</td><td>the Lantern Festival — 正月十五, the 15th day of the first lunar month</td><td><span class="tier">拓展</span></td><td>8</td></tr>
 <tr><td>早饭</td><td>zǎofàn</td><td>breakfast</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>张</td><td>zhāng</td><td>(measure word for flat things)</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>织女</td><td>Zhīnǚ</td><td>the Weaver Maid</td><td><span class="tier">拓展</span></td><td>5</td></tr>
 <tr><td>中国</td><td>Zhōngguó</td><td>China</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>中秋节</td><td>Zhōngqiūjié</td><td>Mid-Autumn Festival</td><td><span class="tier">核心</span></td><td>8</td></tr>
-<tr><td>重要</td><td>zhòngyào</td><td>important</td><td><span class="tier">核心</span></td><td>2,4</td></tr>
-<tr><td>祝</td><td>zhù</td><td>to wish someone well</td><td><span class="tier">核心</span></td><td>2,8</td></tr>
+<tr><td>重要</td><td>zhòngyào</td><td>important</td><td><span class="tier">核心</span></td><td>2</td></tr>
+<tr><td>祝</td><td>zhù</td><td>to wish someone well</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>装</td><td>zhuāng</td><td>to pack; to load</td><td><span class="tier">拓展</span></td><td>7</td></tr>
 <tr><td>自行车</td><td>zìxíngchē</td><td>bicycle</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>走路</td><td>zǒulù</td><td>to walk (on foot)</td><td><span class="tier">核心</span></td><td>1</td></tr>
@@ -3641,7 +3772,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>1</td><td>寻隐者不遇</td><td>Looking for a Hermit and Not Finding Him</td><td>贾岛</td><td>唐</td></tr>
 <tr><td>2</td><td>身体好</td><td>A Healthy Body</td><td>本书原创</td><td>当代</td></tr>
 <tr><td>3</td><td>早发白帝城</td><td>Leaving Baidi City at Dawn</td><td>李白</td><td>唐</td></tr>
-<tr><td>4</td><td>回乡偶书</td><td>Coming Home</td><td>贺知章</td><td>唐</td></tr>
+<tr><td>4</td><td>回乡偶书</td><td>Coming Home, Written on the Spot</td><td>贺知章</td><td>唐</td></tr>
 <tr><td>5</td><td>乞巧</td><td>Praying for Skill</td><td>林杰</td><td>唐</td></tr>
 <tr><td>6</td><td>电脑歌</td><td>The Computer Chant</td><td>本书原创</td><td>当代</td></tr>
 <tr><td>7</td><td>春晓</td><td>Spring Dawn</td><td>孟浩然</td><td>唐</td></tr>
@@ -3656,11 +3787,11 @@ th { background: #f5f5f5; font-weight: 600; }
 </tr></thead><tbody>
 <tr><td>1</td><td>辶</td><td>近 远 边 过 运 进</td></tr>
 <tr><td>2</td><td>饣</td><td>饭 饿 馆 饼</td></tr>
-<tr><td>3</td><td>氵</td><td>汽 河 海 洲 渴 游</td></tr>
-<tr><td>4</td><td>囗</td><td>国 园 图 回 四 因</td></tr>
-<tr><td>5</td><td>讠</td><td>说 话 语 请 谢 读</td></tr>
-<tr><td>6</td><td>亻</td><td>信 件 你 他 住 作</td></tr>
-<tr><td>7</td><td>艹</td><td>草 菜 蔬 药 节</td></tr>
+<tr><td>3</td><td>钅</td><td>铁 银 钟 钱 错</td></tr>
+<tr><td>4</td><td>木</td><td>样 机 树 本 木</td></tr>
+<tr><td>5</td><td>纟</td><td>织 线 红 纸 纸</td></tr>
+<tr><td>6</td><td>目</td><td>眼 睛 看 睡</td></tr>
+<tr><td>7</td><td>土</td><td>垃 圾 地 城</td></tr>
 <tr><td>8</td><td>礻</td><td>礼 祝 神 社 福</td></tr>
 </tbody></table>
 <h2>支持字</h2>
@@ -3669,14 +3800,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>课</th>
 <th>字</th>
 </tr></thead><tbody>
-<tr><td>1</td><td>况 匚 即 参 囗 填 完 实 寻 尸 序 张 指 按 排 整 机 玩 确 礻 种 翻 考 译 辶 连 遇 钅 错 阝 隐 页 饣</td></tr>
-<tr><td>2</td><td>丷 亻 况 即 原 参 填 复 夹 完 实 巾 广 序 彳 待 拍 指 排 整 样 格 氵 汤 治 疒 确 粥 翻 考 艹 译 连 错 页 饣</td></tr>
-<tr><td>3</td><td>丿 之 京 况 刂 办 千 即 参 填 处 复 完 实 帝 序 庭 廾 式 指 按 排 搬 整 木 氵 灬 玩 白 短 确 种 立 竹 线 翻 考 舟 覀 译 语 较 辶 连 送 钅 错 页</td></tr>
-<tr><td>4</td><td>之 乡 亠 亻 偶 况 刂 匕 千 即 参 反 向 囗 培 堪 填 复 完 尼 序 建 往 悉 拉 指 排 整 普 曰 木 百 种 翻 考 蓝 覀 译 越 连 错 阝 阳 页</td></tr>
-<tr><td>5</td><td>丷 丿 乞 亻 况 划 初 即 参 台 吓 坏 填 复 宀 定 审 巧 序 异 彩 忄 念 戈 指 排 搭 攵 整 普 桥 添 湾 礻 种 算 纪 翻 考 表 讠 译 转 连 错 页 顺 颗</td></tr>
-<tr><td>6</td><td>亻 冂 况 即 厶 参 台 填 复 尸 序 戈 扌 指 排 整 楚 清 田 盘 礻 禾 种 等 翻 考 花 译 连 错 键 页 顺</td></tr>
-<tr><td>7</td><td>之 亻 冫 况 刚 剩 即 参 另 土 填 复 夜 始 容 广 序 应 扌 指 排 攵 整 易 晓 木 氵 瓶 穴 翻 考 艹 译 连 错 页 顺</td></tr>
-<tr><td>8</td><td>亻 兽 况 初 即 厂 参 响 填 复 宀 广 序 指 按 排 整 犭 礻 种 竹 算 翻 考 聚 舛 译 辈 辶 连 错 阝 页 顺 饣 鼓</td></tr>
+<tr><td>1</td><td>借 jiè · 册 cè · 况 kuàng · 匚 fāng · 即 jí · 参 cān · 取 qǔ · 囗 wéi · 填 tián · 安 ān · 完 wán · 实 shí · 客 kè · 寄 jì · 寻 xún · 导 dǎo · 尸 shī · 序 xù · 张 zhāng · 按 àn · 排 pái · 整 zhěng · 机 jī · 树 shù · 玩 wán · 确 què · 礻 shì · 种 zhǒng · 翻 fān · 考 kǎo · 译 yì · 辆 liàng · 辶 chuò · 连 lián · 遇 yù · 钅 jīn · 错 cuò · 阝 fù · 附 fù · 隐 yǐn · 静 jìng · 页 yè · 饣 shí</td></tr>
+<tr><td>2</td><td>丷 bā · 亻 rén · 件 jiàn · 原 yuán · 复 fù · 夹 jiā · 巾 jīn · 广 guǎng · 彳 chì · 待 dài · 惯 guàn · 拍 pāi · 样 yàng · 格 gé · 氵 shui · 汤 tāng · 治 zhì · 浆 jiāng · 烧 shāo · 疒 nè · 盒 hé · 祝 zhù · 粥 zhōu · 累 lèi · 胃 wèi · 艹 cǎo · 茶 chá · 豆 dòu · 重 zhòng · 顿 dùn · 饮 yǐn</td></tr>
+<tr><td>3</td><td>丿 piě · 之 zhī · 京 jīng · 刂 dāo · 别 bié · 办 bàn · 千 qiān · 卡 kǎ · 员 yuán · 墨 mò · 处 chù · 尔 ěr · 帝 dì · 庭 tíng · 廾 gǒng · 式 shì · 搬 bān · 木 mù · 灬 biāo · 电 diàn · 白 bái · 短 duǎn · 立 lì · 竹 zhú · 线 xiàn · 舟 zhōu · 覀 xī · 证 zhèng · 语 yǔ · 较 jiào · 达 dá · 送 sòng · 通 tōng</td></tr>
+<tr><td>4</td><td>且 qiě · 乡 xiāng · 亠 tóu · 偶 ǒu · 其 qí · 匕 bǐ · 反 fǎn · 向 xiàng · 培 péi · 堪 kān · 定 dìng · 尼 ní · 府 fǔ · 建 jiàn · 往 wǎng · 悉 xī · 拉 lā · 政 zhèng · 普 pǔ · 曰 yuē · 特 tè · 百 bǎi · 而 ér · 蓝 lán · 越 yuè · 阳 yáng</td></tr>
+<tr><td>5</td><td>乞 qǐ · 兴 xīng · 农 nóng · 划 huà · 初 chū · 历 lì · 古 gǔ · 台 tái · 叶 yè · 吓 xià · 坏 huài · 夕 xī · 宀 mián · 审 shěn · 巧 qiǎo · 异 yì · 彩 cǎi · 忄 xin · 念 niàn · 戈 gē · 搭 dā · 攵 pū · 桥 qiáo · 添 tiān · 湾 wān · 算 suàn · 纟 sī · 纪 jì · 表 biǎo · 讠 yán · 转 zhuǎn · 顺 shùn · 颗 kē</td></tr>
+<tr><td>6</td><td>乱 luàn · 入 rù · 冂 jiōng · 厶 sī · 幕 mù · 扌 shou · 楚 chǔ · 活 huó · 清 qīng · 田 tián · 盘 pán · 禾 hé · 等 děng · 输 shū · 键 jiàn</td></tr>
+<tr><td>7</td><td>余 yú · 冫 bīng · 刚 gāng · 剩 shèng · 厨 chú · 另 lìng · 土 tǔ · 夜 yè · 始 shǐ · 害 hài · 容 róng · 应 yīng / yìng · 易 yì · 晓 xiǎo · 枝 zhī · 瓶 píng · 穴 xué · 般 bān · 花 huā · 装 zhuāng</td></tr>
+<tr><td>8</td><td>倒 dào · 兽 shòu · 厂 chǎng · 响 xiǎng · 声 shēng · 犭 quǎn · 聚 jù · 舛 chuǎn · 辈 bèi · 鼓 gǔ</td></tr>
 </tbody></table>
 <h2>总计</h2>
 <table class="">
@@ -3688,9 +3819,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>extension_W</td><td>40</td></tr>
 <tr><td>band_W_total</td><td>128</td></tr>
 <tr><td>recognise_R</td><td>64</td></tr>
-<tr><td>vocabulary_rows</td><td>241</td></tr>
+<tr><td>vocabulary_rows</td><td>236</td></tr>
 <tr><td>distinct_W_cumulative_end_of_band</td><td>312</td></tr>
-<tr><td>s_support_declared</td><td>315</td></tr>
+<tr><td>s_support_declared</td><td>211</td></tr>
 </tbody></table>
 </section>
 <section class="backreview">
@@ -3714,7 +3845,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>1</td><td>寻隐者不遇</td><td>Looking for a Hermit and Not Finding Him</td><td>贾岛</td></tr>
 <tr><td>2</td><td>身体好</td><td>A Healthy Body</td><td>本书原创</td></tr>
 <tr><td>3</td><td>早发白帝城</td><td>Leaving Baidi City at Dawn</td><td>李白</td></tr>
-<tr><td>4</td><td>回乡偶书</td><td>Coming Home</td><td>贺知章</td></tr>
+<tr><td>4</td><td>回乡偶书</td><td>Coming Home, Written on the Spot</td><td>贺知章</td></tr>
 <tr><td>5</td><td>乞巧</td><td>Praying for Skill</td><td>林杰</td></tr>
 <tr><td>6</td><td>电脑歌</td><td>The Computer Chant</td><td>本书原创</td></tr>
 <tr><td>7</td><td>春晓</td><td>Spring Dawn</td><td>孟浩然</td></tr>
@@ -3757,6 +3888,10 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>近</td><td>jìn</td></tr>
 <tr><td>远</td><td>yuǎn</td></tr>
 <tr><td>离</td><td>lí</td></tr>
+<tr><td>医生</td><td>yīshēng</td></tr>
+<tr><td>商场</td><td>shāngchǎng</td></tr>
+<tr><td>餐厅</td><td>cāntīng</td></tr>
+<tr><td>社区中心</td><td>shèqū zhōngxīn</td></tr>
 </tbody></table>
 <h3>饮食和健康</h3>
 <table class="">
@@ -3776,6 +3911,10 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>零食</td><td>língshí</td></tr>
 <tr><td>常常</td><td>chángcháng</td></tr>
 <tr><td>觉得</td><td>juéde</td></tr>
+<tr><td>饮食</td><td>yǐnshí</td></tr>
+<tr><td>牛奶</td><td>niúnǎi</td></tr>
+<tr><td>糖</td><td>táng</td></tr>
+<tr><td>油</td><td>yóu</td></tr>
 </tbody></table>
 <h3>旅行</h3>
 <table class="">
@@ -3796,6 +3935,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>到达</td><td>dàodá</td></tr>
 <tr><td>护照</td><td>hùzhào</td></tr>
 <tr><td>行李</td><td>xíngli</td></tr>
+<tr><td>火车站</td><td>huǒchēzhàn</td></tr>
+<tr><td>公交车</td><td>gōngjiāochē</td></tr>
+<tr><td>骑车</td><td>qí chē</td></tr>
 </tbody></table>
 <h3>中国和澳大利亚</h3>
 <table class="">
@@ -3817,6 +3959,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>差不多</td><td>chàbuduō</td></tr>
 <tr><td>汉语</td><td>Hànyǔ</td></tr>
 <tr><td>英语</td><td>Yīngyǔ</td></tr>
+<tr><td>上海</td><td>Shànghǎi</td></tr>
+<tr><td>东边</td><td>dōngbian</td></tr>
 </tbody></table>
 <h3>故事和传说</h3>
 <table class="">
@@ -3838,6 +3982,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>生气</td><td>shēngqì</td></tr>
 <tr><td>怕</td><td>pà</td></tr>
 <tr><td>一次</td><td>yí cì</td></tr>
+<tr><td>仙女</td><td>xiānnǚ</td></tr>
+<tr><td>很久很久以前</td><td>hěn jiǔ hěn jiǔ yǐqián</td></tr>
 </tbody></table>
 <h3>科技和生活</h3>
 <table class="">
@@ -3859,6 +4005,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>眼睛</td><td>yǎnjing</td></tr>
 <tr><td>充电</td><td>chōngdiàn</td></tr>
 <tr><td>机器</td><td>jīqì</td></tr>
+<tr><td>电话</td><td>diànhuà</td></tr>
+<tr><td>发信息</td><td>fā xìnxī</td></tr>
 </tbody></table>
 <h3>保护环境</h3>
 <table class="">
@@ -3880,6 +4028,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>节约</td><td>jiéyuē</td></tr>
 <tr><td>塑料袋</td><td>sùliàodài</td></tr>
 <tr><td>分类</td><td>fēnlèi</td></tr>
+<tr><td>环保</td><td>huánbǎo</td></tr>
+<tr><td>大自然</td><td>dàzìrán</td></tr>
 </tbody></table>
 <h3>节日文化</h3>
 <table class="">
@@ -3888,7 +4038,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>拼音</th>
 </tr></thead><tbody>
 <tr><td>节日</td><td>jiérì</td></tr>
-<tr><td>除夕</td><td>chúxī</td></tr>
+<tr><td>除夕</td><td>Chúxī</td></tr>
 <tr><td>春联</td><td>chūnlián</td></tr>
 <tr><td>饺子</td><td>jiǎozi</td></tr>
 <tr><td>包饺子</td><td>bāo jiǎozi</td></tr>
@@ -3901,6 +4051,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>礼物</td><td>lǐwù</td></tr>
 <tr><td>风俗</td><td>fēngsú</td></tr>
 <tr><td>团圆饭</td><td>tuányuánfàn</td></tr>
+<tr><td>大扫除</td><td>dàsǎochú</td></tr>
+<tr><td>贴春联</td><td>tiē chūnlián</td></tr>
 </tbody></table>
 <h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说我住的社区里有什么。<br><span class="en">I can say what is in my community.</span></li><li>我会说什么东西对身体好，什么不好。<br><span class="en">I can say what is good and bad for the body.</span></li><li>我会说一次旅行：坐什么车，去哪里，用多长时间。<br><span class="en">I can describe a journey: what I travel by, where to, and how long it takes.</span></li><li>我会说中国和澳洲有哪些一样，哪些不一样。<br><span class="en">I can say how China and Australia are alike and unalike.</span></li><li>我会说一个中国的老故事。<br><span class="en">I can tell one old Chinese story.</span></li><li>我会说科技有什么好，有什么不好。<br><span class="en">I can say what is good and not good about technology.</span></li><li>我会说四样保护环境的小事。<br><span class="en">I can name four small things that protect the environment.</span></li><li>我会说我家过哪几个节日，各做什么。<br><span class="en">I can say which festivals my family keeps and what we do at each.</span></li><li>我会写这一册的八十八个字；做了拓展的，还会多四十个。<br><span class="en">I can write this book&#x27;s eighty-eight characters; with the extension work, forty more.</span></li></ul>

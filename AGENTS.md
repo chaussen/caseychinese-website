@@ -44,4 +44,4 @@ python3 render_r5.py                            # reader HTML
 
 - Round 1–3: build, audit, fix. Rulings in the ledger.
 - Round 4: harness plan only, no review.
-- Round 5: structure audit (22 findings), content review (94 findings), questionnaire, reader, answers, rule-library consolidation. Open items in `CFCS_R5_DECISIONS_OPEN.md`.
+- Round 5: structure audit (22 findings), content review (94 findings), questionnaire, reader, answers, rule-library consolidation. The questionnaire answers have all been applied to the four books; `CFCS_R5_DECISIONS_OPEN.md` records what landed and what John still needs to sign off. `validate_governance.py` and `r5_check.py` are both at zero for all four books.

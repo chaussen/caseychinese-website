@@ -40,6 +40,9 @@ th { background: #f5f5f5; font-weight: 600; }
 .unit:first-of-type { page-break-before: auto; }
 .front { page-break-after: always; }
 .unitno { color: #666; font-size: .9rem; letter-spacing: .05em; }
+.chips { display: flex; flex-wrap: wrap; gap: .3rem; margin: .3rem 0 .8rem; }
+.chip { border: 1px solid #ddd; padding: .05rem .4rem; font-size: 1.02rem; }
+table.lexicon td { font-size: 1.05rem; }
 .toc a { color: #111; text-decoration: none; }
 .toc li { margin: .2rem 0; }
 @media print { body { max-width: none; padding: 0; font-size: 11.5pt; } .card, .ex, tr { break-inside: avoid; page-break-inside: avoid; } h1, h2, h3 { break-after: avoid; page-break-after: avoid; } a { color: #000; text-decoration: none; } .unit, .appendix, .backreview { page-break-before: always; } }
@@ -86,6 +89,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>拼音</td><td>pīnyīn</td><td>Book 2 still prints pinyin under every paragraph of the 课文 and the 拓展阅读, and over every line of the poems. Names, place names and festival names always carry it. Try the characters first and use the pinyin to get yourself unstuck.</td></tr>
 <tr><td>书上跟你说话的字</td><td>shū shàng gēn nǐ shuōhuà de zì</td><td>The book&#x27;s instructions come from one small set, now 38 characters. It is twenty shorter than Book 1&#x27;s, because you can already read most of those, and the rest are taught in this book. Learn to recognise this set and you can work almost any page without asking anybody; any other instruction word carries pinyin.</td></tr>
 <tr><td>拼音的写法</td><td>pīnyīn de xiěfǎ</td><td>Pinyin in this series follows the national standard (GB/T 16159): a word is written as one unit — shàngkè, chīfàn, yìjiārén — not syllable by syllable. Proper names take a capital. 谁 is written shéi. The measure word 个 carries its full tone: yí gè. Neutral tones follow 《现代汉语词典》 (7th edition).</td></tr>
+<tr><td>核心与拓展</td><td>héxīn yǔ tuòzhǎn</td><td>Every exercise set has core items and extension (拓展) items. Stream S works the core items and may skip the 拓展 ones; Stream L does both. Nothing on the page is marked optional — your stream tells you what is required.</td></tr>
 </tbody></table>
 <h2>目录 / Contents</h2>
 <table class="">
@@ -104,6 +108,61 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>6</td><td>购物</td><td>Shopping &amp; Money</td><td>买卖钱多少块元贵要</td><td>店便宜角</td></tr>
 <tr><td>7</td><td>中秋与端午</td><td>Mid-Autumn &amp; Dragon Boat</td><td>月饼甜船圆团过亮吗</td><td>端粽赛思</td></tr>
 <tr><td>8</td><td>我的朋友</td><td>My Friends</td><td>朋友高矮和很喜欢会</td><td>帮助聪明</td></tr>
+</tbody></table>
+<h2>支持字 / Supported characters</h2>
+<p class="small">这些字这本书要用，可是不要求你会写。读拼音就行。</p>
+<p class="en">These characters appear in this book, but you are not expected to write them. Read them off the pinyin and keep going.</p>
+<div class="boxes"><span class="box">与</span><span class="box">东</span><span class="box">买</span><span class="box">事</span><span class="box">交</span><span class="box">亮</span><span class="box">候</span><span class="box">像</span><span class="box">先</span><span class="box">友</span><span class="box">古</span><span class="box">和</span><span class="box">多</span><span class="box">如</span><span class="box">始</span><span class="box">学</span><span class="box">完</span><span class="box">山</span><span class="box">差</span><span class="box">已</span><span class="box">得</span><span class="box">意</span><span class="box">愿</span><span class="box">懂</span><span class="box">拼</span><span class="box">教</span><span class="box">文</span><span class="box">时</span><span class="box">月</span><span class="box">朋</span><span class="box">核</span><span class="box">段</span><span class="box">比</span><span class="box">法</span><span class="box">点</span><span class="box">玩</span><span class="box">百</span><span class="box">系</span><span class="box">经</span><span class="box">西</span><span class="box">认</span><span class="box">诗</span><span class="box">话</span><span class="box">诵</span><span class="box">过</span><span class="box">部</span><span class="box">首</span></div>
+<h2>书上跟你说话的字 / The characters this book uses to talk to you</h2>
+<p class="small">这些字只用来说清楚要你做什么。它们每次都带拼音，你不用会写。</p>
+<p class="en">These characters tell you what to do. They carry pinyin everywhere they appear, and you never have to write them.</p>
+<table class="lexicon">
+<thead><tr>
+<th>字</th>
+<th>拼音</th>
+<th>字</th>
+<th>拼音</th>
+</tr></thead><tbody>
+<tr><td>说</td><td>shuō</td><td>课</td><td>kè</td></tr>
+<tr><td>读</td><td>dú</td><td>同</td><td>tóng</td></tr>
+<tr><td>听</td><td>tīng</td><td>老</td><td>lǎo</td></tr>
+<tr><td>画</td><td>huà</td><td>师</td><td>shī</td></tr>
+<tr><td>圈</td><td>quān</td><td>带</td><td>dài</td></tr>
+<tr><td>遍</td><td>biàn</td><td>在</td><td>zài</td></tr>
+<tr><td>音</td><td>yīn</td><td>走</td><td>zǒu</td></tr>
+<tr><td>次</td><td>cì</td><td>要</td><td>yào</td></tr>
+<tr><td>出</td><td>chū</td><td>会</td><td>huì</td></tr>
+<tr><td>张</td><td>zhāng</td><td>录</td><td>lù</td></tr>
+<tr><td>卡</td><td>kǎ</td><td>行</td><td>xíng</td></tr>
+<tr><td>片</td><td>piàn</td><td>拓</td><td>tuò</td></tr>
+<tr><td>声</td><td>shēng</td><td>展</td><td>zhǎn</td></tr>
+<tr><td>跟</td><td>gēn</td><td>阅</td><td>yuè</td></tr>
+<tr><td>着</td><td>zhe</td><td>自</td><td>zì</td></tr>
+<tr><td>回</td><td>huí</td><td>己</td><td>jǐ</td></tr>
+<tr><td>答</td><td>dá</td><td>校</td><td>xiào</td></tr>
+<tr><td>问</td><td>wèn</td><td>明</td><td>míng</td></tr>
+<tr><td>题</td><td>tí</td><td>指</td><td>zhǐ</td></tr>
+<tr><td>记</td><td>jì</td><td>字</td><td>zì</td></tr>
+<tr><td>住</td><td>zhù</td><td></td><td></td></tr>
+<tr><td>课</td><td>kè</td><td></td><td></td></tr>
+<tr><td>同</td><td>tóng</td><td></td><td></td></tr>
+<tr><td>老</td><td>lǎo</td><td></td><td></td></tr>
+<tr><td>师</td><td>shī</td><td></td><td></td></tr>
+<tr><td>带</td><td>dài</td><td></td><td></td></tr>
+<tr><td>在</td><td>zài</td><td></td><td></td></tr>
+<tr><td>走</td><td>zǒu</td><td></td><td></td></tr>
+<tr><td>要</td><td>yào</td><td></td><td></td></tr>
+<tr><td>会</td><td>huì</td><td></td><td></td></tr>
+<tr><td>录</td><td>lù</td><td></td><td></td></tr>
+<tr><td>行</td><td>xíng</td><td></td><td></td></tr>
+<tr><td>拓</td><td>tuò</td><td></td><td></td></tr>
+<tr><td>展</td><td>zhǎn</td><td></td><td></td></tr>
+<tr><td>阅</td><td>yuè</td><td></td><td></td></tr>
+<tr><td>自</td><td>zì</td><td></td><td></td></tr>
+<tr><td>己</td><td>jǐ</td><td></td><td></td></tr>
+<tr><td>校</td><td>xiào</td><td></td><td></td></tr>
+<tr><td>明</td><td>míng</td><td></td><td></td></tr>
+<tr><td>指</td><td>zhǐ</td><td></td><td></td></tr>
 </tbody></table>
 </section>
 <section class="unit" id="u1">
@@ -275,13 +334,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>字</td><td>zì</td><td>a written character</td><td><span class="tier">核心</span></td></tr>
 <tr><td>一样</td><td>yíyàng</td><td>the same</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>了</td><td>le</td><td>marks something completed: 吃了饭 &#x27;once the meal was eaten&#x27;</td><td><span class="tier">核心</span></td></tr>
+<tr><td>可能</td><td>kěnéng</td><td>perhaps; might</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：早上、中午、晚上、几点、起床、睡觉、今天、每天</p></div>
+<p class="must">必会：早上、中午、晚上、几点、起床、睡觉、今天、每天、天、明天、昨天、一天、早、早饭</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>我的一天</h3>
 <p class="zh">我叫明明，今年十岁。今天我来说一说我的一天。</p><p class="py">Wǒ jiào Míngming, jīnnián shí suì. Jīntiān wǒ lái shuō yi shuō wǒ de yì tiān.</p>
 <p class="zh">早上六点半，我就起床了。起床以后，我先刷牙，再洗脸。</p><p class="py">Zǎoshang liù diǎn bàn, wǒ jiù qǐchuáng le. Qǐchuáng yǐhòu, wǒ xiān shuāyá, zài xǐliǎn.</p>
-<p class="zh">六点四十五分，我吃早饭。我爱吃蛋，也爱吃面包。</p><p class="py">Liù diǎn sìshíwǔ fēn, wǒ chī zǎofàn. Wǒ ài chī dàn, yě ài chī miànbāo.</p>
+<p class="zh">六点四十五分，我吃早饭。我爱吃鸡蛋，也爱吃面包。</p><p class="py">Liù diǎn sìshíwǔ fēn, wǒ chī zǎofàn. Wǒ ài chī jīdàn, yě ài chī miànbāo.</p>
 <p class="zh">七点半，妈妈带我去学校。八点四十五分上课。</p><p class="py">Qī diǎn bàn, māma dài wǒ qù xuéxiào. Bā diǎn sìshíwǔ fēn shàngkè.</p>
 <p class="zh">上午上课的时候，老师说：“同学们，早上好！”</p><p class="py">Shàngwǔ shàngkè de shíhou, lǎoshī shuō: “Tóngxuémen, zǎoshang hǎo!”</p>
 <p class="zh">中午十二点，我们吃午饭。午饭以后，我和同学在外面走一走。</p><p class="py">Zhōngwǔ shí&#x27;èr diǎn, wǒmen chī wǔfàn. Wǔfàn yǐhòu, wǒ hé tóngxué zài wàimiàn zǒu yi zǒu.</p>
@@ -294,8 +354,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">2. 明明早上先做什么，然后做什么？</p><p class="en">What does Mingming do first in the morning, and what does he do after that?</p>
 <p class="zh">3. 说一说：明明的一天和你的，有什么不一样的地方？</p><p class="en">Say it out loud: is your day like Mingming&#x27;s or not?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">中国人说时间，是从大到小的：先说年，再说月，再说日，最后才说几点几分。英文里说 the fifth of May，中文说“五月五日”——大的在前面，小的在后面。一天里，中国人说“上午”“中午”“下午”“晚上”。中午是十二点，上午在中午以前，下午在中午以后。从前没有钟，人看太阳：太阳出来是早上，太阳在头上是中午，太阳下去是晚上。中国从前还有一种说时间的方法，叫“十二时辰”：一天分做十二个时辰，一个时辰是现在的两个小时。“午时”就是中午前后，太阳在最上面的那两个小时——“中午”里的“午”，就是从这里来的。中国比这里晚两三个小时。我们八点四十五分上课的时候，中国的爷爷奶奶也早就起来了。</p>
-<p class="en">Chinese states time from the largest unit down to the smallest: year, then month, then day, and only at the end the hour and minute. English says &#x27;the fifth of May&#x27;; Chinese says 五月五日, big before small. Within a day, Chinese divides things around noon — 上午 before it, 中午 at it, 下午 after it, 晚上 for the evening. Before clocks, people simply watched the sun: up for morning, overhead for midday, down for night. There is also an older system, the 十二时辰, which cut the day into twelve long hours of two modern hours each. The one called 午时 covered the two hours around the sun&#x27;s highest point — and that 午 is the same 午 you write in 中午 today. China is two or three hours behind us. When our class begins at a quarter to nine, the grandparents in China are still asleep.</p>
+<p class="zh">中国人说时间，是从大到小的：先说年，再说月，再说日，最后才说几点几分。英文里说 the fifth of May，中文说“五月五日”——大的在前面，小的在后面。一天里，中国人说“上午”“中午”“下午”“晚上”。中午是十二点，上午在中午以前，下午在中午以后。从前没有钟，人看太阳：太阳出来是早上，太阳在头上是中午，太阳下去是晚上。中国从前还有一种说时间的方法，叫“十二时辰”：一天分做十二个时辰，一个时辰是现在的两个小时。“午时”就是中午前后，太阳在最上面的那两个小时——“中午”里的“午”，就是从这里来的。中国比这里晚两三个小时。我们八点四十五分上课的时候，中国才早上五六点钟，爷爷奶奶可能还没起床呢。</p>
+<p class="en">Chinese states time from the largest unit down to the smallest: year, then month, then day, and only at the end the hour and minute. English says &#x27;the fifth of May&#x27;; Chinese says 五月五日, big before small. Within a day, Chinese divides things around noon — 上午 before it, 中午 at it, 下午 after it, 晚上 for the evening. Before clocks, people simply watched the sun: up for morning, overhead for midday, down for night. There is also an older system, the 十二时辰, which cut the day into twelve long hours of two modern hours each. The one called 午时 covered the two hours around the sun&#x27;s highest point — and that 午 is the same 午 you write in 中午 today. China is two or three hours behind us. When our class begins at a quarter to nine, it is only five or six in the morning in China, and the grandparents there may not be up yet.</p>
 <h3>词语</h3>
 <table class="">
 <thead><tr>
@@ -459,9 +519,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>听课文录音，跟着读一遍。</td><td>Listen to the recording of the text and read along once.</td></tr>
-<tr><td>2</td><td>读《长歌行》两遍，也读给家里人听。</td><td>Say &#x27;A Long Song&#x27; twice and read it to someone at home.</td></tr>
-<tr><td>3</td><td>问一问家里人：你每天几点起床？几点睡觉？</td><td>Ask people at home what time they get up and go to sleep. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
-<tr><td>4</td><td>说给家里人听：我早上先＿＿，然后＿＿。</td><td>Tell someone at home what you do first in the morning and what you do next.</td></tr>
+<tr><td>2</td><td>读《长歌行》两遍，也读给家里人听，或者自己录一遍。</td><td>Say &#x27;A Long Song&#x27; twice and read it to someone at home, or record yourself.</td></tr>
+<tr><td>3</td><td>读课文，找一找明明几点起床、几点睡觉，再自己说一遍。</td><td>Read the text and find what time Mingming gets up and goes to bed, then say it aloud on your own.</td></tr>
+<tr><td>4</td><td>说给家里人听：我早上先＿＿，然后＿＿。也可以自己录一遍。</td><td>Tell someone at home what you do first in the morning and what you do next, or record yourself.</td></tr>
 <tr><td>5</td><td>看一看家里的钟，说一说：现在几点几分？</td><td>Look at a clock at home and say what time it is.</td></tr>
 </tbody></table>
 <h3>read_write</h3>
@@ -489,7 +549,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">“日”本来画的就是太阳：外面一个圈，中间一点。写在字里，圈就写成了方的。带“日”的字，很多和太阳有关，也很多和时候有关——因为从前的人，看太阳就知道是什么时候。“早”是太阳刚出来，“晚”是太阳要下去，“时”是太阳一点一点走过去，“春”下面也是“日”。看到“日”，你可以先想一想：这个字，是不是说太阳，或者说时候？</p><p class="en">日 is a drawing of the sun: a ring with a mark at its centre, squared off once it goes inside another character. Characters carrying it tend to be about the sun or about time, because time was something you read off the sun. 早 is the sun just up, 晚 is the sun going down, 时 is the sun moving across by small steps, and 春 has 日 underneath it too. When you meet a 日, guess sun or guess time — you will usually be right.</p>
 <div class="small">早 zǎo early, morning · 晚 wǎn late, evening · 时 shí time, hour · 春 chūn spring</div>
 <h3>拓展阅读 · 王老师的星期六</h3>
-<p class="zh">王老师每个星期六都很早到中文学校。</p><p class="py">Wáng lǎoshī měi gè Xīngqīliù dōu hěn zǎo dào Zhōngwén xuéxiào.</p>
+<p class="zh">王老师每个星期六都很早就到中文学校了。</p><p class="py">Wáng lǎoshī měi gè Xīngqīliù dōu hěn zǎo jiù dào Zhōngwén xuéxiào le.</p>
 <p class="zh">早上七点半，她就到学校了。她先看一看我们的中文书，再写一写今天上课要用的中文字。</p><p class="py">Zǎoshang qī diǎn bàn, tā jiù dào xuéxiào le. Tā xiān kàn yi kàn wǒmen de Zhōngwén shū, zài xiě yi xiě jīntiān shàngkè yào yòng de Zhōngwén zì.</p>
 <p class="zh">八点四十五分，同学们来了。王老师说：“同学们早上好！”</p><p class="py">Bā diǎn sìshíwǔ fēn, tóngxuémen lái le. Wáng lǎoshī shuō: “Tóngxuémen zǎoshang hǎo!”</p>
 <p class="zh">上午，王老师和我们一起读中文。她读一遍，我们跟着读一遍。</p><p class="py">Shàngwǔ, Wáng lǎoshī hé wǒmen yìqǐ dú Zhōngwén. Tā dú yí biàn, wǒmen gēnzhe dú yí biàn.</p>
@@ -509,7 +569,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>我的学校 <span class="en">My School</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">天</span><span class="box">早</span><span class="box">晚</span><span class="box">时</span><span class="box">候</span><span class="box">点</span><span class="box">分</span><span class="box">起</span><span class="box">睡</span><span class="box">半</span></div>
+<div class="boxes"><span class="box">天</span><span class="box">早</span><span class="box">晚</span><span class="box">时</span><span class="box">候</span><span class="box">点</span><span class="box">分</span><span class="box">起</span><span class="box">睡</span><span class="box">半</span><span class="box">午</span><span class="box">床</span><span class="box">刷</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">天</span><span class="chip">今天</span><span class="chip">每天</span><span class="chip">早</span><span class="chip">早上</span><span class="chip">晚</span><span class="chip">时</span><span class="chip">时候</span><span class="chip">的时候</span><span class="chip">候</span><span class="chip">点</span><span class="chip">几点</span><span class="chip">八点</span><span class="chip">分</span><span class="chip">半</span><span class="chip">点半</span><span class="chip">起</span><span class="chip">起床</span><span class="chip">床</span><span class="chip">睡</span><span class="chip">睡觉</span><span class="chip">午</span><span class="chip">中午</span><span class="chip">下午</span><span class="chip">午饭</span><span class="chip">饭</span><span class="chip">刷</span><span class="chip">先</span><span class="chip">然后</span><span class="chip">从</span><span class="chip">放学</span><span class="chip">和</span><span class="chip">中文字</span><span class="chip">字</span><span class="chip">一样</span><span class="chip">了</span></div>
 <p class="zh">说一说：你每天几点起床？几点睡觉？</p><p class="en">Say it: what time do you get up each day, and what time do you go to sleep?</p>
 <p class="zh">说一说：你早上先做什么，然后做什么？</p><p class="en">Say it: what do you do first in the morning, and what next?</p>
 <p class="zh">问一问同学：中午你在学校吃什么？</p><p class="en">Ask a classmate: what do you eat at school at midday?</p>
@@ -620,7 +682,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>学生</td><td>xuésheng</td><td>a student</td><td><span class="tier">核心</span></td></tr>
 <tr><td>学校</td><td>xuéxiào</td><td>a school</td><td><span class="tier">核心</span></td></tr>
 <tr><td>上学</td><td>shàng xué</td><td>to go to school</td><td><span class="tier">核心</span></td></tr>
-<tr><td>放学</td><td>fàngxué</td><td>school ends for the day</td><td><span class="tier">核心</span></td></tr>
 <tr><td>同学</td><td>tóngxué</td><td>a classmate</td><td><span class="tier">核心</span></td></tr>
 <tr><td>学中文</td><td>xué Zhōngwén</td><td>to learn Chinese</td><td><span class="tier">核心</span></td></tr>
 <tr><td>校</td><td>xiào</td><td>school (as an element)</td><td><span class="tier">核心</span></td></tr>
@@ -640,8 +701,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>文</td><td>wén</td><td>writing, language, culture</td><td><span class="tier">核心</span></td></tr>
 <tr><td>中文</td><td>Zhōngwén</td><td>the Chinese language</td><td><span class="tier">核心</span></td></tr>
 <tr><td>英文</td><td>Yīngwén</td><td>the English language</td><td><span class="tier">核心</span></td></tr>
-<tr><td>字</td><td>zì</td><td>a written character</td><td><span class="tier">核心</span></td></tr>
-<tr><td>中文字</td><td>Zhōngwén zì</td><td>a Chinese character</td><td><span class="tier">核心</span></td></tr>
 <tr><td>写字</td><td>xiě zì</td><td>to write characters</td><td><span class="tier">核心</span></td></tr>
 <tr><td>名字</td><td>míngzi</td><td>a name</td><td><span class="tier">核心</span></td></tr>
 <tr><td>班</td><td>bān</td><td>a class</td><td><span class="tier">核心</span></td></tr>
@@ -658,18 +717,15 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>问题</td><td>wèntí</td><td>a question, a problem</td><td><span class="tier">核心</span></td></tr>
 <tr><td>请</td><td>qǐng</td><td>please; to ask someone to</td><td><span class="tier">核心</span></td></tr>
 <tr><td>很</td><td>hěn</td><td>very</td><td><span class="tier">核心</span></td></tr>
-<tr><td>和</td><td>hé</td><td>and; with</td><td><span class="tier">核心</span></td></tr>
 <tr><td>位子</td><td>wèizi</td><td>a seat</td><td><span class="tier">核心</span></td></tr>
-<tr><td>一样</td><td>yíyàng</td><td>the same</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>出去</td><td>chūqù</td><td>to go out</td><td><span class="tier">核心</span></td></tr>
 <tr><td>对了</td><td>duì le</td><td>that&#x27;s right</td><td><span class="tier">核心</span></td></tr>
 <tr><td>左边</td><td>zuǒbian</td><td>the left side</td><td><span class="tier">核心</span></td></tr>
 <tr><td>右边</td><td>yòubian</td><td>the right side</td><td><span class="tier">核心</span></td></tr>
-<tr><td>午饭</td><td>wǔfàn</td><td>lunch</td><td><span class="tier">核心</span></td></tr>
-<tr><td>饭</td><td>fàn</td><td>cooked rice; a meal</td><td><span class="tier">核心</span></td></tr>
 <tr><td>明</td><td>míng</td><td>bright; Ming</td><td><span class="tier">拓展</span></td></tr>
+<tr><td>书架</td><td>shūjià</td><td>a bookshelf</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：学校、老师、同学、教室、上课、下课、中文、写字</p></div>
+<p class="must">必会：学校、老师、同学、教室、上课、下课、中文、写字、学、学生、上学、学中文、校、同</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>我的学校</h3>
 <p class="zh">我叫明明。星期六早上，我去中文学校上课。我的学校不大，也不小，学校里有八个班。</p><p class="py">Wǒ jiào Míngming. Xīngqīliù zǎoshang, wǒ qù Zhōngwén xuéxiào shàngkè. Wǒ de xuéxiào bú dà, yě bù xiǎo, xuéxiào lǐ yǒu bā gè bān.</p>
@@ -811,7 +867,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="exhead">10. 选一选 · 拓展</div>
 <p class="zh">选一选：说 / 听 / 问 / 答 / 读（每个字用一次）</p><p class="en">Choose 说, 听, 问, 答 or 读. Use each character once.</p>
 <p class="stem">· 老师＿＿，我们听。</p>
-<p class="stem">· 上课的时候，我们＿＿，然后老师就开始讲了。</p>
+<p class="stem">· 上课的时候，老师开始讲了，我们就＿＿。</p>
 <p class="stem">· 老师＿＿，我们答。</p>
 <p class="stem">· 老师问，我们＿＿。</p>
 <p class="stem">· 老师让我＿＿课文。</p>
@@ -857,9 +913,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>听课文录音，跟着读一遍。</td><td>Listen to the recording of the text and read along once.</td></tr>
-<tr><td>2</td><td>读《观书有感》两遍，也读给家里人听。</td><td>Say &#x27;On Reading a Book&#x27; twice and read it to someone at home.</td></tr>
-<tr><td>3</td><td>说给家里人听：我在＿＿班，我们的老师是＿＿。</td><td>Tell someone at home which class you are in and who your teacher is.</td></tr>
-<tr><td>4</td><td>问一问家里人：你小的时候，你的学校是什么样的？</td><td>Ask someone at home what their school was like when they were small. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
+<tr><td>2</td><td>读《观书有感》两遍，也读给家里人听，或者自己录一遍。</td><td>Say &#x27;On Reading a Book&#x27; twice and read it to someone at home, or record yourself.</td></tr>
+<tr><td>3</td><td>说给家里人听：我在＿＿班，我们的老师是＿＿。也可以自己录一遍。</td><td>Tell someone at home which class you are in and who your teacher is, or record yourself.</td></tr>
+<tr><td>4</td><td>读课文，找一找明明在哪个班、老师是谁，再自己说一遍。</td><td>Read the text and find which class Mingming is in and who his teacher is, then say it aloud on your own.</td></tr>
 <tr><td>5</td><td>说一说：你最爱上什么课？为什么？</td><td>Say which lesson you like best, and why.</td></tr>
 </tbody></table>
 <h3>read_write</h3>
@@ -891,7 +947,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">门在左边。门口有一张纸，上面写着我们二十个人的名字。</p><p class="py">Mén zài zuǒbian. Ménkǒu yǒu yì zhāng zhǐ, shàngmiàn xiě zhe wǒmen èrshí gè rén de míngzi.</p>
 <p class="zh">教室里有二十个位子，一人一个。</p><p class="py">Jiàoshì lǐ yǒu èrshí gè wèizi, yì rén yí gè.</p>
 <p class="zh">我的位子在前面，小红的位子在我的后面。</p><p class="py">Wǒ de wèizi zài qiánmiàn, Xiǎohóng de wèizi zài wǒ de hòumiàn.</p>
-<p class="zh">前面是老师，后面是我们的中文书，一本一本，放好了。</p><p class="py">Qiánmiàn shì lǎoshī, hòumiàn shì wǒmen de Zhōngwén shū, yì běn yì běn, fàng hǎo le.</p>
+<p class="zh">前面是老师的桌子。后面有一个书架，我们的中文书一本一本放在上面，放得很好。</p><p class="py">Qiánmiàn shì lǎoshī de zhuōzi. Hòumiàn yǒu yí gè shūjià, wǒmen de Zhōngwén shū yì běn yì běn fàng zài shàngmiàn, fàng de hěn hǎo.</p>
 <p class="zh">上课的时候，教室里没有人说话，同学们都在听老师说。</p><p class="py">Shàngkè de shíhou, jiàoshì lǐ méiyǒu rén shuōhuà, tóngxuémen dōu zài tīng lǎoshī shuō.</p>
 <p class="zh">下课了，教室里就不一样了：人人都在说话。</p><p class="py">Xiàkè le, jiàoshì lǐ jiù bù yíyàng le: rénrén dōu zài shuōhuà.</p>
 <p class="zh">我们班写的字，也贴在教室里。最好的那一张，在门的左边。</p><p class="py">Wǒmen bān de Zhōngwén zì, yě zài jiàoshì lǐ. Zuì hǎo de nà yì zhāng, zài mén de zuǒbian.</p>
@@ -908,7 +964,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>天气和季节 <span class="en">Weather &amp; Seasons</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">学</span><span class="box">校</span><span class="box">同</span><span class="box">老</span><span class="box">师</span><span class="box">生</span><span class="box">课</span><span class="box">文</span><span class="box">字</span><span class="box">班</span></div>
+<div class="boxes"><span class="box">学</span><span class="box">校</span><span class="box">同</span><span class="box">老</span><span class="box">师</span><span class="box">生</span><span class="box">课</span><span class="box">文</span><span class="box">字</span><span class="box">班</span><span class="box">教</span><span class="box">室</span><span class="box">读</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">天</span><span class="chip">今天</span><span class="chip">昨天</span><span class="chip">每天</span><span class="chip">一天</span><span class="chip">时</span><span class="chip">时候</span><span class="chip">的时候</span><span class="chip">候</span><span class="chip">点</span><span class="chip">半</span><span class="chip">点半</span><span class="chip">一半</span><span class="chip">起</span><span class="chip">从</span><span class="chip">和</span><span class="chip">中文字</span><span class="chip">字</span><span class="chip">一样</span><span class="chip">了</span><span class="chip">学</span><span class="chip">学生</span><span class="chip">学校</span><span class="chip">同学</span><span class="chip">校</span><span class="chip">同</span><span class="chip">老</span><span class="chip">老师</span><span class="chip">师</span><span class="chip">生</span><span class="chip">课</span><span class="chip">上课</span><span class="chip">文</span><span class="chip">中文</span><span class="chip">班</span><span class="chip">教</span><span class="chip">教室</span><span class="chip">室</span><span class="chip">读</span><span class="chip">读一遍</span><span class="chip">回答</span><span class="chip">问题</span><span class="chip">很</span><span class="chip">出去</span><span class="chip">明</span></div>
 <p class="zh">说一说：你在哪个班？你们班有几个同学？</p><p class="en">Say it: what class are you in, and how many classmates are in it?</p>
 <p class="zh">说一说：上课的时候，老师说什么，你们做什么？</p><p class="en">Say it: when the lesson is on, what does the teacher say and what do you do?</p>
 <p class="zh">问一问同学：你会写几个中文字了？</p><p class="en">Ask a classmate how many Chinese characters they can write now.</p>
@@ -1063,7 +1121,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>多穿一点</td><td>duō chuān yì diǎn</td><td>put a bit more on</td><td><span class="tier">核心</span></td></tr>
 <tr><td>出</td><td>chū</td><td>to come out, to go out</td><td><span class="tier">核心</span></td></tr>
 <tr><td>出来</td><td>chūlai</td><td>to come out</td><td><span class="tier">核心</span></td></tr>
-<tr><td>出去</td><td>chūqù</td><td>to go out</td><td><span class="tier">核心</span></td></tr>
 <tr><td>因为</td><td>yīnwèi</td><td>because</td><td><span class="tier">核心</span></td></tr>
 <tr><td>所以</td><td>suǒyǐ</td><td>so, therefore</td><td><span class="tier">核心</span></td></tr>
 <tr><td>但是</td><td>dànshì</td><td>but</td><td><span class="tier">核心</span></td></tr>
@@ -1071,13 +1128,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>怎么样</td><td>zěnmeyàng</td><td>how is it?, what is it like?</td><td><span class="tier">核心</span></td></tr>
 <tr><td>非常</td><td>fēicháng</td><td>extremely</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>更</td><td>gèng</td><td>even more</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>和</td><td>hé</td><td>and; with</td><td><span class="tier">核心</span></td></tr>
 <tr><td>可是</td><td>kěshì</td><td>but</td><td><span class="tier">核心</span></td></tr>
 <tr><td>好看</td><td>hǎokàn</td><td>nice to look at, pretty</td><td><span class="tier">核心</span></td></tr>
 <tr><td>地</td><td>dì</td><td>ground, earth</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>月球</td><td>yuèqiú</td><td>the moon (as a body)</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：天气、冷、热、下雨、下雪、春天、夏天、怎么样</p></div>
+<p class="must">必会：天气、冷、热、下雨、下雪、春天、夏天、怎么样、气、很冷、太冷了、冷水、很热、太热了</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>这里的四季</h3>
 <p class="zh">我叫明明。今天我来说一说这里的天气。</p><p class="py">Wǒ jiào Míngming. Jīntiān wǒ lái shuō yi shuō zhèlǐ de tiānqì.</p>
@@ -1102,8 +1158,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>拼音</th>
 <th>English</th>
 </tr></thead><tbody>
-<tr><td>节气</td><td>jiéqi</td><td>one of the twenty-four small seasons</td></tr>
-<tr><td>二十四节气</td><td>èrshísì jiéqi</td><td>the twenty-four solar terms</td></tr>
+<tr><td>节气</td><td>jiéqì</td><td>one of the twenty-four small seasons</td></tr>
+<tr><td>二十四节气</td><td>èrshísì jiéqì</td><td>the twenty-four solar terms</td></tr>
 <tr><td>立春</td><td>Lìchūn</td><td>Start of Spring</td></tr>
 <tr><td>立冬</td><td>Lìdōng</td><td>Start of Winter</td></tr>
 <tr><td>大雪</td><td>Dàxuě</td><td>“Major Snow” — the time when snow starts to fall more heavily</td></tr>
@@ -1261,10 +1317,10 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>听课文录音，跟着读一遍。</td><td>Listen to the recording of the text and read along once.</td></tr>
-<tr><td>2</td><td>读《江雪》两遍，也读给家里人听。</td><td>Say &#x27;River Snow&#x27; twice and read it to someone at home.</td></tr>
+<tr><td>2</td><td>读《江雪》两遍，也读给家里人听，或者自己录一遍。</td><td>Say &#x27;River Snow&#x27; twice and read it to someone at home, or record yourself.</td></tr>
 <tr><td>3</td><td>看一看外面，说一说：今天天气怎么样？</td><td>Look outside and say what the weather is like today.</td></tr>
-<tr><td>4</td><td>问一问家里人：你最爱哪一个季节？为什么？</td><td>Ask someone at home which season they like best and why. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
-<tr><td>5</td><td>说给家里人听：因为＿＿，所以我＿＿。</td><td>Say a 因为 … 所以 … sentence out loud to someone at home.</td></tr>
+<tr><td>4</td><td>读课文，找一找明明最爱哪个季节、为什么，再自己说一遍。</td><td>Read the text and find Mingming’s favourite season and why, then say it aloud on your own.</td></tr>
+<tr><td>5</td><td>说给家里人听：因为＿＿，所以我＿＿。也可以自己录一遍。</td><td>Say a 因为 … 所以 … sentence out loud to someone at home, or record yourself.</td></tr>
 </tbody></table>
 <h3>read_write</h3>
 <table class="">
@@ -1311,7 +1367,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>活动和运动 <span class="en">Hobbies &amp; Sport</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">气</span><span class="box">冷</span><span class="box">热</span><span class="box">风</span><span class="box">雨</span><span class="box">雪</span><span class="box">夏</span><span class="box">秋</span><span class="box">冬</span><span class="box">云</span></div>
+<div class="boxes"><span class="box">气</span><span class="box">冷</span><span class="box">热</span><span class="box">风</span><span class="box">雨</span><span class="box">雪</span><span class="box">夏</span><span class="box">秋</span><span class="box">冬</span><span class="box">阴</span><span class="box">晴</span><span class="box">季</span><span class="box">云</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">天</span><span class="chip">今天</span><span class="chip">明天</span><span class="chip">每天</span><span class="chip">早</span><span class="chip">早上</span><span class="chip">早饭</span><span class="chip">时</span><span class="chip">时候</span><span class="chip">的时候</span><span class="chip">候</span><span class="chip">点</span><span class="chip">分</span><span class="chip">起</span><span class="chip">饭</span><span class="chip">放学</span><span class="chip">才</span><span class="chip">和</span><span class="chip">字</span><span class="chip">了</span><span class="chip">学</span><span class="chip">学生</span><span class="chip">学校</span><span class="chip">同学</span><span class="chip">校</span><span class="chip">同</span><span class="chip">老</span><span class="chip">老师</span><span class="chip">师</span><span class="chip">生</span><span class="chip">课</span><span class="chip">下课</span><span class="chip">文</span><span class="chip">中文</span><span class="chip">班</span><span class="chip">我们班</span><span class="chip">教</span><span class="chip">教室</span><span class="chip">室</span><span class="chip">读</span><span class="chip">读一遍</span><span class="chip">回答</span><span class="chip">问题</span><span class="chip">很</span><span class="chip">出去</span><span class="chip">明</span><span class="chip">天气</span><span class="chip">气</span><span class="chip">冷</span><span class="chip">热</span><span class="chip">很热</span><span class="chip">太热了</span><span class="chip">风</span><span class="chip">雨</span><span class="chip">下雨</span><span class="chip">雪</span><span class="chip">云</span><span class="chip">阴</span><span class="chip">阴天</span><span class="chip">晴</span><span class="chip">晴天</span><span class="chip">夏天</span><span class="chip">秋天</span><span class="chip">季</span><span class="chip">季节</span><span class="chip">出</span><span class="chip">出来</span><span class="chip">因为</span><span class="chip">怎么</span><span class="chip">怎么样</span><span class="chip">可是</span></div>
 <p class="zh">说一说：今天天气怎么样？是晴天还是阴天？</p><p class="en">Say it: what is the weather like today — clear or overcast?</p>
 <p class="zh">说一说：夏天很热的时候，你在家里做什么？</p><p class="en">Say it: what do you do at home when summer gets hot?</p>
 <p class="zh">问一问同学：你最爱哪一个季节？为什么？</p><p class="en">Ask a classmate which season they love best, and why.</p>
@@ -1387,7 +1445,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="meta">15画 · 部首 𧾷</div>
 <p class="small">“踢”左边还是“𧾷”，是脚；右边的“易”，是这个字的声音。“打”是用手，“踢”是用脚。所以打篮球用手，踢足球用脚。</p>
 <div class="small">踢球 tī qiú to kick a ball<br>踢足球 tī zúqiú to play soccer<br>踢一踢 tī yi tī give it a kick</div>
-<p class="example">星期六早上，我们在学校踢足球。</p><p class="py">Xīngqīliù zǎoshang, wǒmen zài xuéxiào tī zúqiú.</p>
+<p class="example">星期六早上，我跟爸爸一起跑步。</p><p class="py">Xīngqīliù zǎoshang, wǒ gēn bàba yìqǐ pǎobù.</p>
 </div>
 <div class="card">
 <div class="char">运</div>
@@ -1468,25 +1526,18 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>比一比</td><td>bǐ yi bǐ</td><td>let&#x27;s compare</td><td><span class="tier">核心</span></td></tr>
 <tr><td>一次</td><td>yí cì</td><td>once, one time</td><td><span class="tier">核心</span></td></tr>
 <tr><td>每次</td><td>měi cì</td><td>every time</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>才</td><td>cái</td><td>only then, not until</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>放学</td><td>fàngxué</td><td>school ends for the day</td><td><span class="tier">核心</span></td></tr>
 <tr><td>带</td><td>dài</td><td>to bring, to take along</td><td><span class="tier">核心</span></td></tr>
 <tr><td>喜欢</td><td>xǐhuan</td><td>to like</td><td><span class="tier">核心</span></td></tr>
-<tr><td>和</td><td>hé</td><td>and; with</td><td><span class="tier">核心</span></td></tr>
-<tr><td>很</td><td>hěn</td><td>very</td><td><span class="tier">核心</span></td></tr>
 <tr><td>朋友</td><td>péngyou</td><td>a friend</td><td><span class="tier">核心</span></td></tr>
 <tr><td>一起</td><td>yìqǐ</td><td>together</td><td><span class="tier">核心</span></td></tr>
-<tr><td>可是</td><td>kěshì</td><td>but</td><td><span class="tier">核心</span></td></tr>
 <tr><td>很多</td><td>hěn duō</td><td>a lot of, many</td><td><span class="tier">核心</span></td></tr>
 <tr><td>完</td><td>wán</td><td>to finish</td><td><span class="tier">核心</span></td></tr>
 <tr><td>跑完</td><td>pǎowán</td><td>to finish running</td><td><span class="tier">核心</span></td></tr>
 <tr><td>分成</td><td>fēn chéng</td><td>to divide into</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>怎么样</td><td>zěnmeyàng</td><td>how is it?, what is it like?</td><td><span class="tier">核心</span></td></tr>
 <tr><td>输</td><td>shū</td><td>to lose (a game)</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>活</td><td>huó</td><td>to live; lively</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>饭</td><td>fàn</td><td>cooked rice; a meal</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：运动、打球、踢足球、跑步、游泳、唱歌、画画、星期六</p></div>
+<p class="must">必会：运动、打球、踢足球、跑步、游泳、唱歌、画画、星期六、运动会、动、动一动、不动、打、球</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>我们都爱动</h3>
 <p class="zh">我叫明明。我很喜欢运动。</p><p class="py">Wǒ jiào Míngming. Wǒ hěn xǐhuan yùndòng.</p>
@@ -1504,8 +1555,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">2. 小红为什么说唱歌也是运动？</p><p class="en">Why does Xiaohong say singing is exercise too?</p>
 <p class="zh">3. 说一说：下雨的时候，你们在教室里做什么？</p><p class="en">Say it out loud: what do you do in the classroom when it rains?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">在中国，早上的公园里有很多人在活动。老人打太极拳：手很慢，脚也很慢，一下一下，像水在流。也有人跳广场舞，几十个人一起跳，跟着一个人动。学校里，同学们每天做广播体操：听着广播，一二三四，一起动动手、动动脚，一个班一起动。中国人最爱的球，是乒乓球。乒乓球的球很小，两个人一人在一头，你打一下，我打一下。中国的乒乓球队，是世界上最好的球队之一。“乒”和“乓”这两个字很有意思：写出来像两个人在打球，读出来就是球打在台上的声音。在澳洲，早上的公园里跑步的人多。学校里最多人玩的是澳式足球和板球。澳式足球用手也用脚，所以中文叫“澳式足球”，不叫“足球”。</p>
-<p class="en">In China the parks fill up early with people getting moving. Older people practise 太极拳: the hands move slowly, the feet move slowly, one position after another, like water finding its way. Others do 广场舞, dozens of people dancing together and following one leader at the front. In schools, students do 广播体操 every day — arms and legs together to a count of one-two-three-four over the loudspeaker. The ball game Chinese people love most is table tennis. The ball is tiny, the two players take one end each, and it goes back and forth across the net. China&#x27;s table tennis team is one of the strongest in the world. The two characters 乒 and 乓 are worth a look: written down they look like two players facing off, and said out loud they are the sound of the ball hitting the table. In Australia the parks in the morning are full of runners. At school, the games most people play are Australian Rules football and cricket. Australian Rules uses hands as well as feet, which is why Chinese calls it 澳式足球, &#x27;Australian-style football&#x27;, and not 足球.</p>
+<p class="zh">在中国，早上的公园里有很多人在活动。老人打太极拳：手很慢，脚也很慢，一下一下，像水在流。也有人跳广场舞，几十个人一起跳，跟着一个人动。学校里，同学们每天做广播体操：听着广播，一二三四，一起动动手、动动脚，一个班一起动。中国人最爱的球，是乒乓球。乒乓球的球很小，两个人一人在一头，你打一下，我打一下。中国的乒乓球队，是世界上最好的球队之一。“乒”和“乓”这两个字很有意思：写出来像两个人在打球，读出来就是球打在台上的声音。在澳洲，早上的公园里跑步的人多。学校里最多人玩的是澳式足球和板球。澳式足球是澳大利亚的一种球类运动，可以用手，也可以用脚，和足球不一样。</p>
+<p class="en">In China the parks fill up early with people getting moving. Older people practise 太极拳: the hands move slowly, the feet move slowly, one position after another, like water finding its way. Others do 广场舞, dozens of people dancing together and following one leader at the front. In schools, students do 广播体操 every day — arms and legs together to a count of one-two-three-four over the loudspeaker. The ball game Chinese people love most is table tennis. The ball is tiny, the two players take one end each, and it goes back and forth across the net. China&#x27;s table tennis team is one of the strongest in the world. The two characters 乒 and 乓 are worth a look: written down they look like two players facing off, and said out loud they are the sound of the ball hitting the table. In Australia the parks in the morning are full of runners. At school, the games most people play are Australian Rules football and cricket. Australian Rules football is a ball game played in Australia. You can use your hands as well as your feet; it is different from soccer.</p>
 <h3>词语</h3>
 <table class="">
 <thead><tr>
@@ -1546,8 +1597,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">听一听，答一答。老师读三句，你回答两个问题。</p><p class="en">Listen and answer. Your teacher reads three sentences; you answer two questions.</p>
 <p class="stem">? 他们星期六早上做什么？</p>
 <p class="stem">? 王老师说什么最好？</p>
-<p class="small">听力材料：下课的时候，我和同学打篮球。 / 星期六早上，我们在学校踢足球。 / 王老师说：“天天动一动，比什么都好。”</p>
-<p class="ans">答案：在学校踢足球。 / 天天动一动。</p>
+<p class="small">听力材料：下课的时候，我和同学打篮球。 / 星期六早上，我跟爸爸一起跑步。 / 王老师说：“天天动一动，比什么都好。”</p>
+<p class="ans">答案：跟爸爸一起跑步。 / 天天动一动。</p>
 </div>
 <div class="ex">
 <div class="exhead">2. 连一连 · 核心</div>
@@ -1596,8 +1647,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="ex">
 <div class="exhead">6. 排一排 · 核心</div>
 <p class="zh">排一排，说成一句话。</p><p class="en">Put these in order to make a sentence.</p>
-<div class="opts"><span class="opt">踢足球</span><span class="opt">在学校</span><span class="opt">星期六</span><span class="opt">早上</span></div>
-<p class="ans">答案：星期六 / 早上 / 在学校 / 踢足球</p>
+<div class="opts"><span class="opt">跑步</span><span class="opt">跟爸爸一起</span><span class="opt">星期六</span><span class="opt">早上</span></div>
+<p class="ans">答案：星期六 / 早上 / 跟爸爸一起 / 跑步</p>
 </div>
 <div class="ex">
 <div class="exhead">7. 对 / 不对 · 核心</div>
@@ -1616,7 +1667,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="stem">? 明明跳得高还是跑得快？</p>
 <p class="stem">? 星期天明明去做什么？</p>
 <p class="stem">? 王老师说什么？</p>
-<p class="ans">答案：他们打篮球，也踢足球。 / 他跳得高。 / 他去游泳。 / 他说：“天天动一动，比什么都好。”</p>
+<p class="ans">答案：他们打篮球，也踢足球。 / 他跳得高。 / 他去游泳。 / 她说：“天天动一动，比什么都好。”</p>
 </div>
 <div class="ex">
 <div class="exhead">9. 问一问，答一答 · 核心</div>
@@ -1655,13 +1706,13 @@ th { background: #f5f5f5; font-weight: 600; }
 </div></div>
 <div class="block activity"><h2>活动 / Activity</h2>
 <h3>我们班的运动会 · Our Class Sports Day</h3>
-<p class="zh">我们分成三个队，每个队三四个人。</p><p class="en">Split the class into three teams of three or four.</p>
+<p class="zh">我们分成四个队，每个队五个人。</p><p class="en">Split the class into four teams of five.</p>
 <p class="zh">每个队在一张纸上画一画：队里的人会什么？打球、跑步、跳高、游泳、唱歌、画画。</p><p class="en">Each team draws a sheet showing what its members can do: ball games, running, high jump, swimming, singing, drawing.</p>
 <p class="zh">一个队出去跑一次，一个队跳一次，一个队打球。回来说一说：谁跑得最快？谁跳得最高？</p><p class="en">One team runs, one jumps, one plays ball. Come back and report: who ran fastest and who jumped highest?</p>
 <p class="zh">不想跑的人，可以唱一首歌，也可以画一张运动的画。</p><p class="en">Anyone who does not want to run can sing a song instead, or draw a picture of the event.</p>
 <p class="zh">最后，每个队说一句话：“我们队＿＿得最＿＿。”</p><p class="en">At the end each team says one line: our team was best at …</p>
 <h3>说一说</h3>
-<p class="zh">我们队有四个人。我打篮球，小红唱歌，还有一个同学跑步，还有一个同学画画。我们队跑得不快，可是唱得最好。运动会很好玩，下一次我还要来。</p><p class="py">Wǒmen duì yǒu sì gè rén. Wǒ dǎ lánqiú, Xiǎohóng chànggē, wǒ dìdi pǎobù, hái yǒu yí gè tóngxué huàhuà. Wǒmen duì pǎo de bú kuài, kěshì chàng de zuì hǎo. Yùndònghuì hěn hǎowán, xià yí cì wǒ hái yào lái.</p><p class="en">There are four of us in our team. I play basketball, Xiaohong sings, my little brother runs, and one more classmate draws. Our team is not fast, but we sing the best. Sports day is great fun and I want to come again next time.</p>
+<p class="zh">我们队有五个人。我打篮球，小红唱歌，还有一个同学跑步，还有一个同学画画。我们队跑得不快，可是唱得最好。运动会很好玩，下一次我还要来。</p><p class="py">Wǒmen duì yǒu wǔ gè rén. Wǒ dǎ lánqiú, Xiǎohóng chànggē, hái yǒu yí gè tóngxué pǎobù, hái yǒu yí gè tóngxué huàhuà. Wǒmen duì pǎo de bú kuài, kěshì chàng de zuì hǎo. Yùndònghuì hěn hǎowán, xià yí cì wǒ hái yào lái.</p><p class="en">There are five of us in our team. I play basketball, Xiaohong sings, one more classmate runs, and one more classmate draws. Our team is not fast, but we sing the best. Sports day is great fun and I want to come again next time.</p>
 <p class="small">最低要求：每人都要说：“我会＿＿。”“我＿＿得很＿＿。”</p></div>
 <div class="block speaking"><h2>口语 / Speaking</h2>
 <p class="zh">你好！我叫明明。我很喜欢运动。下课的时候，我跟同学一起打篮球，也踢足球。我跑得不快，可是我跳得很高。星期六早上，我跟爸爸一起跑步，跑完了很累。星期天我去游泳，水有一点冷，可是很好玩。下雨的时候，我们不出去，就在教室里画画、唱歌。王老师说，天天动一动，比什么都好。你呢？你最喜欢什么运动？</p><p class="py">Nǐ hǎo! Wǒ jiào Míngming. Wǒ hěn xǐhuan yùndòng. Xiàkè de shíhou, wǒ gēn tóngxué yìqǐ dǎ lánqiú, yě tī zúqiú. Wǒ pǎo de bú kuài, kěshì wǒ tiào de hěn gāo. Xīngqīliù zǎoshang, wǒ gēn bàba yìqǐ pǎobù, pǎowán le hěn lèi. Xīngqītiān wǒ qù yóuyǒng, shuǐ yǒu yì diǎn lěng, kěshì hěn hǎowán. Xià yǔ de shíhou, wǒmen bù chūqù, jiù zài jiàoshì lǐ huàhuà, chànggē. Wáng lǎoshī shuō, tiāntiān dòng yi dòng, bǐ shénme dōu hǎo. Nǐ ne? Nǐ zuì xǐhuan shénme yùndòng?</p><p class="en">Hello! My name is Mingming and I like sport a lot. At break I play basketball with my classmates and soccer too. I am not a fast runner, but I jump high. On Saturday mornings I go running with my dad, and I am worn out by the end. On Sunday I go swimming; the water is a bit cold but it is great fun. When it rains we stay in and draw and sing in the classroom. Teacher Wang says getting moving every day beats anything. What about you — which sport do you like best?</p></div>
@@ -1677,10 +1728,10 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>听课文录音，跟着读一遍。</td><td>Listen to the recording of the text and read along once.</td></tr>
-<tr><td>2</td><td>读《登鹳雀楼》两遍，也读给家里人听。</td><td>Say &#x27;On the Stork Tower&#x27; twice and read it to someone at home.</td></tr>
+<tr><td>2</td><td>读《登鹳雀楼》两遍，也读给家里人听，或者自己录一遍。</td><td>Say &#x27;On the Stork Tower&#x27; twice and read it to someone at home, or record yourself.</td></tr>
 <tr><td>3</td><td>出去动一动：跑一跑，跳一跳。回来说一说：你做了什么？</td><td>Go out and get moving — a run, a few jumps. Come back and say what you did.</td></tr>
-<tr><td>4</td><td>问一问家里人：你小的时候，最喜欢什么运动？</td><td>Ask someone at home which sport they liked best when they were small. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
-<tr><td>5</td><td>说给家里人听：我跑得＿＿，我跳得＿＿。</td><td>Tell someone at home how fast you run and how high you jump.</td></tr>
+<tr><td>4</td><td>读课文，找一找明明最爱什么运动，再自己说一遍。</td><td>Read the text and find Mingming’s favourite sport, then say it aloud on your own.</td></tr>
+<tr><td>5</td><td>说给家里人听：我跑得＿＿，我跳得＿＿。也可以自己录一遍。</td><td>Tell someone at home how fast you run and how high you jump, or record yourself.</td></tr>
 </tbody></table>
 <h3>read_write</h3>
 <table class="">
@@ -1713,7 +1764,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">我跑了一次，跑得不快，可是我没有走。</p><p class="py">Wǒ pǎo le yí cì, pǎo de bú kuài, kěshì wǒ méiyǒu zǒu.</p>
 <p class="zh">小红不跑，也不跳。她说：“我不会。”</p><p class="py">Xiǎohóng bù pǎo, yě bú tiào. Tā shuō: &quot;Wǒ bú huì.&quot;</p>
 <p class="zh">王老师说：“会唱歌，也是会。”</p><p class="py">Wáng lǎoshī shuō: &quot;Huì chànggē, yě shì huì.&quot;</p>
-<p class="zh">小红就在我们队的前面唱歌。她一唱，我们跑得就快了一点。</p><p class="py">Xiǎohóng jiù zài wǒmen duì de qiánmiàn chànggē. Tā yí chàng, wǒmen pǎo de jiù kuài le yì diǎn.</p>
+<p class="zh">小红就在我们队的前面唱歌。她一唱，我们就跑得快了一点。</p><p class="py">Xiǎohóng jiù zài wǒmen duì de qiánmiàn chànggē. Tā yí chàng, wǒmen jiù pǎo de kuài le yì diǎn.</p>
 <p class="zh">最后，我们队不是第一，可是老师说：“你们队最有精神。”</p><p class="py">Zuìhòu, wǒmen duì bú shì dì-yī, kěshì lǎoshī shuō: “Nǐmen duì zuì yǒu jīngshen.”</p>
 <p class="zh">回家的时候，小红问我：“下一次运动会，我可以画一张大画，好不好？”</p><p class="py">Huí jiā de shíhou, Xiǎohóng wèn wǒ: &quot;Xià yí cì yùndònghuì, wǒ kěyǐ huà yì zhāng dà huà, hǎo bu hǎo?&quot;</p>
 <p class="zh">1. 运动会那天，天气怎么样？</p><p class="en">What was the weather like on sports day?</p>
@@ -1728,7 +1779,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>在澳大利亚 <span class="en">Life in Australia</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">打</span><span class="box">球</span><span class="box">跑</span><span class="box">跳</span><span class="box">游</span><span class="box">泳</span><span class="box">踢</span><span class="box">运</span><span class="box">动</span><span class="box">步</span></div>
+<div class="boxes"><span class="box">打</span><span class="box">球</span><span class="box">跑</span><span class="box">跳</span><span class="box">游</span><span class="box">泳</span><span class="box">踢</span><span class="box">运</span><span class="box">动</span><span class="box">步</span><span class="box">唱</span><span class="box">歌</span><span class="box">画</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">天</span><span class="chip">早</span><span class="chip">早上</span><span class="chip">时</span><span class="chip">时候</span><span class="chip">的时候</span><span class="chip">小时</span><span class="chip">候</span><span class="chip">点</span><span class="chip">分</span><span class="chip">十分</span><span class="chip">半</span><span class="chip">起</span><span class="chip">从</span><span class="chip">才</span><span class="chip">和</span><span class="chip">字</span><span class="chip">了</span><span class="chip">学</span><span class="chip">学生</span><span class="chip">学校</span><span class="chip">上学</span><span class="chip">同学</span><span class="chip">校</span><span class="chip">同</span><span class="chip">老</span><span class="chip">老师</span><span class="chip">师</span><span class="chip">生</span><span class="chip">课</span><span class="chip">下课</span><span class="chip">文</span><span class="chip">中文</span><span class="chip">班</span><span class="chip">读</span><span class="chip">读一遍</span><span class="chip">回答</span><span class="chip">问题</span><span class="chip">很</span><span class="chip">明</span><span class="chip">冷</span><span class="chip">很冷</span><span class="chip">热</span><span class="chip">冬天</span><span class="chip">出</span><span class="chip">出来</span><span class="chip">因为</span><span class="chip">可是</span><span class="chip">好看</span><span class="chip">地</span><span class="chip">运动</span><span class="chip">动</span><span class="chip">打</span><span class="chip">打球</span><span class="chip">球</span><span class="chip">踢</span><span class="chip">跑</span><span class="chip">跑步</span><span class="chip">步</span><span class="chip">跳</span><span class="chip">游</span><span class="chip">游泳</span><span class="chip">唱</span><span class="chip">唱歌</span><span class="chip">歌</span><span class="chip">画</span><span class="chip">玩</span><span class="chip">得</span><span class="chip">跑得快</span><span class="chip">跳得高</span><span class="chip">快</span><span class="chip">高</span><span class="chip">星期</span><span class="chip">星期六</span><span class="chip">星期天</span><span class="chip">跟</span><span class="chip">一次</span><span class="chip">喜欢</span><span class="chip">一起</span><span class="chip">很多</span><span class="chip">完</span></div>
 <p class="zh">说一说：你最喜欢什么运动？跟谁一起做？</p><p class="en">Say it: which sport do you like best, and who do you do it with?</p>
 <p class="zh">说一说：星期六早上，你在家里还是在外面？</p><p class="en">Say it: on Saturday morning, are you at home or out?</p>
 <p class="zh">问一问同学：你跑得快还是跳得高？</p><p class="en">Ask a classmate: are you a fast runner or a high jumper?</p>
@@ -1888,28 +1941,18 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>远</td><td>yuǎn</td><td>far</td><td><span class="tier">核心</span></td></tr>
 <tr><td>近</td><td>jìn</td><td>near</td><td><span class="tier">核心</span></td></tr>
 <tr><td>分钟</td><td>fēnzhōng</td><td>a minute</td><td><span class="tier">核心</span></td></tr>
-<tr><td>小时</td><td>xiǎoshí</td><td>an hour</td><td><span class="tier">核心</span></td></tr>
 <tr><td>树</td><td>shù</td><td>a tree</td><td><span class="tier">核心</span></td></tr>
 <tr><td>花</td><td>huā</td><td>a flower</td><td><span class="tier">核心</span></td></tr>
 <tr><td>草</td><td>cǎo</td><td>grass</td><td><span class="tier">核心</span></td></tr>
 <tr><td>沙</td><td>shā</td><td>sand</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>袋鼠</td><td>dàishǔ</td><td>a kangaroo</td><td><span class="tier">核心</span></td></tr>
-<tr><td>玩</td><td>wán</td><td>to play</td><td><span class="tier">核心</span></td></tr>
-<tr><td>高</td><td>gāo</td><td>tall, high</td><td><span class="tier">核心</span></td></tr>
-<tr><td>好看</td><td>hǎokàn</td><td>nice to look at, pretty</td><td><span class="tier">核心</span></td></tr>
-<tr><td>喜欢</td><td>xǐhuan</td><td>to like</td><td><span class="tier">核心</span></td></tr>
 <tr><td>上班</td><td>shàngbān</td><td>to go to work</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>以后</td><td>yǐhòu</td><td>after …; later, in the future</td><td><span class="tier">核心</span></td></tr>
 <tr><td>中间</td><td>zhōngjiān</td><td>the middle</td><td><span class="tier">核心</span></td></tr>
-<tr><td>很多</td><td>hěn duō</td><td>a lot of, many</td><td><span class="tier">核心</span></td></tr>
-<tr><td>得</td><td>de</td><td>(links a verb to how it is done)</td><td><span class="tier">核心</span></td></tr>
 <tr><td>看得到</td><td>kàn de dào</td><td>can see it</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>和</td><td>hé</td><td>and; with</td><td><span class="tier">核心</span></td></tr>
-<tr><td>快</td><td>kuài</td><td>fast</td><td><span class="tier">核心</span></td></tr>
-<tr><td>一样</td><td>yíyàng</td><td>the same</td><td><span class="tier">核心</span></td></tr>
 <tr><td>靠</td><td>kào</td><td>to lean on; to depend on</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：住在、城市、东边、公园、海边、离、走路、地图</p></div>
+<p class="must">必会：住在、城市、东边、公园、海边、离、走路、地图、澳大利亚、澳洲、中国、墨尔本、悉尼、大城市</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>我住在澳大利亚</h3>
 <p class="zh">我叫明明，我住在澳大利亚。</p><p class="py">Wǒ jiào Míngming, wǒ zhù zài Àodàlìyà.</p>
@@ -1925,7 +1968,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">王老师说，中国也有大城市，也有大山大河。</p><p class="py">Wáng lǎoshī shuō, Zhōngguó yě yǒu dà chéngshì, yě yǒu dà shān dà hé.</p>
 <p class="zh">我很喜欢我住的地方。你住在哪儿？东边有什么？</p><p class="py">Wǒ hěn xǐhuan wǒ zhù de dìfang. Nǐ zhù zài nǎr? Dōngbian yǒu shénme?</p>
 <p class="zh">1. 明明住在哪一个城市？这个城市在澳大利亚的哪一边？</p><p class="en">Which city does Mingming live in, and where is it in Australia?</p>
-<p class="zh">2. 从明明家到学校，走路要几分钟？开车到海边要几分钟？</p><p class="en">How many minutes is the walk from Mingming&#x27;s house to school, and how long is the drive to the sea?</p>
+<p class="zh">2. 从明明家到学校，走路要几分钟？开车到海边要多长时间？</p><p class="en">How many minutes is the walk from Mingming&#x27;s house to school, and how long is the drive to the sea?</p>
 <p class="zh">3. 说一说：你家的北边有什么？南边有什么？</p><p class="en">Say it: what is north of your house, and what is south of it?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
 <p class="zh">中国的地名，很多一看就知道这个地方在哪儿。北京在北边，是中国的首都；南京在南边，名字里也有一个“京”字，意思是这里从前也是首都。上海在中国的东边，靠着大海。黄河从西边流到东边，河的南边叫河南，北边叫河北；山也是一样：太行山的东边叫山东，西边叫山西。中国还有一个大地方叫东北，就在中国的东北边，冬天很冷，雪很大。看中国的地图，上面是北，下面是南，左面是西，右面是东。记住这一点，很多地名你自己就会读了。澳大利亚的首都不是悉尼，也不是墨尔本，是堪培拉，在两个大城市的中间。</p>
@@ -2025,7 +2068,7 @@ th { background: #f5f5f5; font-weight: 600; }
 </div>
 <div class="ex">
 <div class="exhead">7. 对 / 不对 · 核心</div>
-<p class="zh">按课文排一排，连成一句话。</p><p class="en">Read the text, then choose 对 (true) or 不对 (false).</p>
+<p class="zh">读课文，选一选：对 / 不对。</p><p class="en">Read the text, then choose 对 (true) or 不对 (false).</p>
 <p class="stem">· 明明住在悉尼。</p>
 <p class="stem">· 公园里有一条小河。</p>
 <p class="stem">· 从明明家到学校，走路要十分钟。</p>
@@ -2101,10 +2144,10 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>听课文录音，跟着读一遍。</td><td>Listen to the recording of the text and read along once.</td></tr>
-<tr><td>2</td><td>读《望天门山》两遍，也读给家里人听。</td><td>Say &#x27;Looking at Heaven&#x27;s Gate Mountain&#x27; twice and read it to someone at home.</td></tr>
+<tr><td>2</td><td>读《望天门山》两遍，也读给家里人听，或者自己录一遍。</td><td>Say &#x27;Looking at Heaven&#x27;s Gate Mountain&#x27; twice and read it to someone at home, or record yourself.</td></tr>
 <tr><td>3</td><td>出门走一走。回来说一说：你家的东边有什么？西边有什么？</td><td>Go for a walk, then come back and say what is east and west of your home.</td></tr>
-<tr><td>4</td><td>问一问家里人：你小的时候住在哪儿？那个地方大不大？</td><td>Ask someone at home where they lived as a child and whether it was a big place. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
-<tr><td>5</td><td>说给家里人听：我住在＿＿，我家离学校＿＿。</td><td>Tell someone at home where you live and how far it is to school.</td></tr>
+<tr><td>4</td><td>读课文，找一找明明住在哪儿、从家到学校要多久，再自己说一遍。</td><td>Read the text and find where Mingming lives and how long it takes him to get to school, then say it aloud on your own.</td></tr>
+<tr><td>5</td><td>说给家里人听：我住在＿＿，我家离学校＿＿。也可以自己录一遍。</td><td>Tell someone at home where you live and how far it is to school, or record yourself.</td></tr>
 </tbody></table>
 <h3>read_write</h3>
 <table class="">
@@ -2132,16 +2175,16 @@ th { background: #f5f5f5; font-weight: 600; }
 <div class="small">海 hǎi the sea · 河 hé a river · 洲 zhōu a continent · 游 yóu to swim</div>
 <h3>拓展阅读 · 小红的地图</h3>
 <p class="zh">小红也住在墨尔本，她家离我家不远。</p><p class="py">Xiǎohóng yě zhù zài Mò&#x27;ěrběn, tā jiā lí wǒ jiā bù yuǎn.</p>
-<p class="zh">上一个星期，王老师要我们画一张地图：画一画你家在哪儿。</p><p class="py">Shàng yí gè xīngqī, Wáng lǎoshī yào wǒmen huà yì zhāng dìtú: huà yi huà nǐ jiā zài nǎr.</p>
+<p class="zh">上个星期，王老师让我们画一张地图：画一画你家在哪儿。</p><p class="py">Shàng gè xīngqī, Wáng lǎoshī ràng wǒmen huà yì zhāng dìtú: huà yi huà nǐ jiā zài nǎr.</p>
 <p class="zh">小红的地图很好看。她家在中间，是一个小房子。</p><p class="py">Xiǎohóng de dìtú hěn hǎokàn. Tā jiā zài zhōngjiān, shì yí gè xiǎo fángzi.</p>
 <p class="zh">学校在她家的北边，走路十分钟就到了。</p><p class="py">Xuéxiào zài tā jiā de běibian, zǒulù shí fēnzhōng jiù dào le.</p>
 <p class="zh">公园在南边，公园里有草，也有一条小河。</p><p class="py">Gōngyuán zài nánbian, gōngyuán lǐ yǒu cǎo, yě yǒu yì tiáo xiǎo hé.</p>
 <p class="zh">东边是一条大街，大街上人很多，车也很多。</p><p class="py">Dōngbian shì yì tiáo dàjiē, dàjiē shang rén hěn duō, chē yě hěn duō.</p>
 <p class="zh">西边有山，山上有很多树。</p><p class="py">Xībian yǒu shān, shān shàng yǒu hěn duō shù.</p>
 <p class="zh">小红说：“我家看不到海，可是开车半个小时就到海边了。”</p><p class="py">Xiǎohóng shuō: &quot;Wǒ jiā kàn bu dào hǎi, kěshì kāi chē bàn gè xiǎoshí jiù dào hǎibiān le.&quot;</p>
-<p class="zh">王老师说：“地图上，上面是北，下面是南，记住这一个。”</p><p class="py">Wáng lǎoshī shuō: &quot;Dìtú shàng, shàngmiàn shì běi, xiàmiàn shì nán, jìzhù zhè yí gè.&quot;</p>
+<p class="zh">王老师说：“地图上，上面是北，下面是南，记住这一点。”</p><p class="py">Wáng lǎoshī shuō: &quot;Dìtú shàng, shàngmiàn shì běi, xiàmiàn shì nán, jìzhù zhè yì diǎn.&quot;</p>
 <p class="zh">1. 小红家的北边是什么？南边呢？</p><p class="en">What is north of Xiaohong&#x27;s house, and what is south?</p>
-<p class="zh">2. 小红家看得到海看不到？开车到海边要几分钟？</p><p class="en">Can Xiaohong see the sea from home, and how long does it take to get there?</p>
+<p class="zh">2. 小红家看得到海看不到？开车到海边要多长时间？</p><p class="en">Can Xiaohong see the sea from home, and how long does it take to get there?</p>
 <p class="zh">3. 说一说：地图上，上面是什么？左面是什么？</p><p class="en">Say it: on a map, what is at the top and what is on the left?</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">写一写你住的地方：你住在哪一个城市？你家在什么街上？家的四边有什么？写五行。</p><p class="en">Write about where you live: which city, which street, and what lies on each side of your home. Five lines.</p>
@@ -2152,7 +2195,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>购物 <span class="en">Shopping &amp; Money</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">在</span><span class="box">住</span><span class="box">澳</span><span class="box">洲</span><span class="box">海</span><span class="box">山</span><span class="box">城</span><span class="box">市</span><span class="box">地</span><span class="box">街</span></div>
+<div class="boxes"><span class="box">在</span><span class="box">住</span><span class="box">澳</span><span class="box">洲</span><span class="box">海</span><span class="box">山</span><span class="box">城</span><span class="box">市</span><span class="box">地</span><span class="box">街</span><span class="box">公</span><span class="box">园</span><span class="box">河</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">天</span><span class="chip">今天</span><span class="chip">早</span><span class="chip">早上</span><span class="chip">时</span><span class="chip">时候</span><span class="chip">的时候</span><span class="chip">候</span><span class="chip">点</span><span class="chip">分</span><span class="chip">十分</span><span class="chip">半</span><span class="chip">一半</span><span class="chip">起</span><span class="chip">先</span><span class="chip">和</span><span class="chip">字</span><span class="chip">一样</span><span class="chip">了</span><span class="chip">学</span><span class="chip">学生</span><span class="chip">同学</span><span class="chip">同</span><span class="chip">老</span><span class="chip">老师</span><span class="chip">师</span><span class="chip">生</span><span class="chip">课</span><span class="chip">下课</span><span class="chip">文</span><span class="chip">中文</span><span class="chip">班</span><span class="chip">我们班</span><span class="chip">读</span><span class="chip">读一遍</span><span class="chip">回答</span><span class="chip">问题</span><span class="chip">很</span><span class="chip">明</span><span class="chip">出</span><span class="chip">出来</span><span class="chip">因为</span><span class="chip">怎么</span><span class="chip">可是</span><span class="chip">好看</span><span class="chip">地</span><span class="chip">打</span><span class="chip">打球</span><span class="chip">球</span><span class="chip">画</span><span class="chip">玩</span><span class="chip">星期</span><span class="chip">星期六</span><span class="chip">跟</span><span class="chip">一次</span><span class="chip">带</span><span class="chip">喜欢</span><span class="chip">一起</span><span class="chip">很多</span><span class="chip">完</span><span class="chip">澳洲</span><span class="chip">中国</span><span class="chip">城市</span><span class="chip">住</span><span class="chip">住在</span><span class="chip">在</span><span class="chip">哪儿</span><span class="chip">东</span><span class="chip">西</span><span class="chip">上面</span><span class="chip">海</span><span class="chip">山</span><span class="chip">河</span><span class="chip">街</span><span class="chip">街上</span><span class="chip">大街</span><span class="chip">公园</span><span class="chip">走路</span><span class="chip">分钟</span><span class="chip">花</span><span class="chip">以后</span></div>
 <p class="zh">说一说：你住在哪一个城市？你家在什么街上？</p><p class="en">Say it: which city do you live in, and which street is your house on?</p>
 <p class="zh">说一说：你家的东面有什么？走路要几分钟？</p><p class="en">Say it: what is east of your home, and how many minutes is it on foot?</p>
 <p class="zh">问一问同学：大街上有什么？公园里有什么？</p><p class="en">Ask a classmate what is on the main street and what is in the park.</p>
@@ -2267,14 +2312,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>多少钱</td><td>duōshao qián</td><td>how much is it</td><td><span class="tier">核心</span></td></tr>
 <tr><td>多少</td><td>duōshao</td><td>how many, how much</td><td><span class="tier">核心</span></td></tr>
 <tr><td>多</td><td>duō</td><td>many, much</td><td><span class="tier">核心</span></td></tr>
-<tr><td>很多</td><td>hěn duō</td><td>a lot of, many</td><td><span class="tier">核心</span></td></tr>
 <tr><td>少</td><td>shǎo</td><td>few, little</td><td><span class="tier">核心</span></td></tr>
 <tr><td>很少</td><td>hěn shǎo</td><td>very few; rarely</td><td><span class="tier">核心</span></td></tr>
 <tr><td>块</td><td>kuài</td><td>a yuan (in speech); a piece</td><td><span class="tier">核心</span></td></tr>
 <tr><td>元</td><td>yuán</td><td>a yuan (written)</td><td><span class="tier">核心</span></td></tr>
 <tr><td>角</td><td>jiǎo</td><td>ten cents</td><td><span class="tier">核心</span></td></tr>
 <tr><td>毛</td><td>máo</td><td>ten cents (in speech)</td><td><span class="tier">核心</span></td></tr>
-<tr><td>分</td><td>fēn</td><td>a cent</td><td><span class="tier">核心</span></td></tr>
 <tr><td>贵</td><td>guì</td><td>expensive</td><td><span class="tier">核心</span></td></tr>
 <tr><td>太贵了</td><td>tài guì le</td><td>too expensive</td><td><span class="tier">核心</span></td></tr>
 <tr><td>便宜</td><td>piányi</td><td>cheap</td><td><span class="tier">核心</span></td></tr>
@@ -2293,7 +2336,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>衣服</td><td>yīfu</td><td>clothes</td><td><span class="tier">核心</span></td></tr>
 <tr><td>鞋</td><td>xié</td><td>shoes</td><td><span class="tier">核心</span></td></tr>
 <tr><td>样</td><td>yàng</td><td>a kind, a sort</td><td><span class="tier">核心</span></td></tr>
-<tr><td>一样</td><td>yíyàng</td><td>the same</td><td><span class="tier">核心</span></td></tr>
 <tr><td>不一样</td><td>bù yíyàng</td><td>different</td><td><span class="tier">核心</span></td></tr>
 <tr><td>这样</td><td>zhèyàng</td><td>like this</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>把</td><td>bǎ</td><td>(brings the object in front of the verb)</td><td><span class="tier">拓展</span></td></tr>
@@ -2311,31 +2353,17 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>红包</td><td>hóngbāo</td><td>a red packet</td><td><span class="tier">核心</span></td></tr>
 <tr><td>红色</td><td>hóngsè</td><td>red</td><td><span class="tier">核心</span></td></tr>
 <tr><td>好吃</td><td>hǎochī</td><td>tasty</td><td><span class="tier">核心</span></td></tr>
-<tr><td>好看</td><td>hǎokàn</td><td>nice to look at, pretty</td><td><span class="tier">核心</span></td></tr>
-<tr><td>和</td><td>hé</td><td>and; with</td><td><span class="tier">核心</span></td></tr>
-<tr><td>以后</td><td>yǐhòu</td><td>after …; later, in the future</td><td><span class="tier">核心</span></td></tr>
-<tr><td>时候</td><td>shíhou</td><td>a time, a moment</td><td><span class="tier">核心</span></td></tr>
 <tr><td>记住</td><td>jìzhu</td><td>to remember</td><td><span class="tier">核心</span></td></tr>
-<tr><td>喜欢</td><td>xǐhuan</td><td>to like</td><td><span class="tier">核心</span></td></tr>
 <tr><td>谢谢</td><td>xièxie</td><td>thank you</td><td><span class="tier">核心</span></td></tr>
 <tr><td>春节</td><td>Chūnjié</td><td>Spring Festival</td><td><span class="tier">核心</span></td></tr>
-<tr><td>得</td><td>de</td><td>(links a verb to how it is done)</td><td><span class="tier">核心</span></td></tr>
-<tr><td>快</td><td>kuài</td><td>fast</td><td><span class="tier">核心</span></td></tr>
-<tr><td>高</td><td>gāo</td><td>tall, high</td><td><span class="tier">核心</span></td></tr>
-<tr><td>走路</td><td>zǒulù</td><td>to walk, to go on foot</td><td><span class="tier">核心</span></td></tr>
-<tr><td>分钟</td><td>fēnzhōng</td><td>a minute</td><td><span class="tier">核心</span></td></tr>
-<tr><td>公园</td><td>gōngyuán</td><td>a park</td><td><span class="tier">核心</span></td></tr>
 <tr><td>卖东西的人</td><td>mài dōngxi de rén</td><td>the person selling</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>方便</td><td>fāngbiàn</td><td>convenient</td><td><span class="tier">核心</span></td></tr>
-<tr><td>玩</td><td>wán</td><td>to play</td><td><span class="tier">核心</span></td></tr>
-<tr><td>完</td><td>wán</td><td>to finish</td><td><span class="tier">核心</span></td></tr>
 <tr><td>用完</td><td>yòng wán</td><td>to use up</td><td><span class="tier">核心</span></td></tr>
-<tr><td>东边</td><td>dōngbian</td><td>the east side</td><td><span class="tier">核心</span></td></tr>
 <tr><td>……的时候</td><td>… de shíhou</td><td>when …, at the time of …</td><td><span class="tier">核心</span></td></tr>
 <tr><td>收</td><td>shōu</td><td>to collect; to receive</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>购物</td><td>gòuwù</td><td>to shop; shopping</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：买、卖、多少钱、块、太贵了、便宜、一共、找钱</p></div>
+<p class="must">必会：买、卖、多少钱、块、太贵了、便宜、一共、找钱、买东西、东西、钱、多少、多、少</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>去买东西</h3>
 <p class="zh">星期六早上，妈妈去买东西，我和小红跟她一起去。</p><p class="py">Xīngqīliù zǎoshang, māma qù mǎi dōngxi, wǒ hé Xiǎohóng gēn tā yìqǐ qù.</p>
@@ -2350,7 +2378,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">妈妈和我一共买了四样东西，用了六十块五，收钱的纸上写着六十元五角。</p><p class="py">Māma hé wǒ yígòng mǎi le sì yàng dōngxi, yòng le liùshí kuài wǔ, zhǐ shàng xiězhe liùshí yuán wǔjiǎo.</p>
 <p class="zh">回家的时候，妈妈说：“买东西要看两样：一样是钱，一样是东西好不好。”</p><p class="py">Huí jiā de shíhou, māma shuō: “Mǎi dōngxi yào kàn liǎng yàng: yí yàng shì qián, yí yàng shì dōngxi hǎo bu hǎo.”</p>
 <p class="zh">“便宜的东西不一定好，贵的也不一定好。”我把这两句话记住了。</p><p class="py">&quot;Piányi de bù yídìng hǎo, guì de yě bù yídìng hǎo.&quot; Wǒ bǎ zhè liǎng jù huà jìzhù le.</p>
-<p class="zh">1. 妈妈在市场买了什么？一共多少钱？</p><p class="en">What did Mum buy in the little shop, and how much did it come to?</p>
+<p class="zh">1. 妈妈在市场买了什么？一共多少钱？</p><p class="en">What did Mum buy at the market, and how much did it come to?</p>
 <p class="zh">2. 那一件红色的衣服，先要多少钱？后来多少钱？</p><p class="en">How much was the red top at first, and how much in the end?</p>
 <p class="zh">3. 说一说：妈妈说买东西要看两样，是哪两样？</p><p class="en">Say it: Mum says there are two things to look at when you buy something — which two?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
@@ -2523,10 +2551,10 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>听课文录音，跟着读一遍。</td><td>Listen to the recording of the text and read along once.</td></tr>
-<tr><td>2</td><td>读《金缕衣》两遍，也读给家里人听。</td><td>Say &#x27;The Robe Sewn with Gold Thread&#x27; twice and read it to someone at home.</td></tr>
-<tr><td>3</td><td>和家里人一起玩买东西：一个人买，一个人卖。要说“多少钱”。</td><td>Play shop with someone at home, one buying and one selling. You must use 多少钱.</td></tr>
-<tr><td>4</td><td>问一问家里人：你小的时候，一块钱可以买什么？</td><td>Ask someone at home what one yuan or one dollar could buy when they were small. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
-<tr><td>5</td><td>说给家里人听：我今天要买＿＿，要＿＿块。</td><td>Tell someone at home what you would buy and what it would cost.</td></tr>
+<tr><td>2</td><td>读《金缕衣》两遍，也读给家里人听，或者自己录一遍。</td><td>Say &#x27;The Robe Sewn with Gold Thread&#x27; twice and read it to someone at home, or record yourself.</td></tr>
+<tr><td>3</td><td>自己玩买东西：看着课文里的东西，先说“我要买＿＿”，再说“多少钱”，最后说价钱。</td><td>Play shop on your own: look at the things in the text, say 我要买…, ask 多少钱 and say the price.</td></tr>
+<tr><td>4</td><td>读课文，找一找小红想买什么、她有多少钱，再自己说一遍。</td><td>Read the text and find what Xiaohong wants to buy and how much money she has, then say it aloud on your own.</td></tr>
+<tr><td>5</td><td>说给家里人听：我今天要买＿＿，要＿＿块。也可以自己录一遍。</td><td>Tell someone at home what you would buy and what it would cost, or record yourself.</td></tr>
 </tbody></table>
 <h3>read_write</h3>
 <table class="">
@@ -2567,14 +2595,16 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">3. 说一说：你有钱的时候，先买什么？</p><p class="en">Say it: when you have some money, what do you buy first?</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">写一写你买东西：你要买什么？多少钱？你有多少钱？你怎么用你的钱？写五行。</p><p class="en">Write about your own spending: what you want to buy, what it costs, what you have and how you use it. Five lines.</p>
-<ul class="scaffold"><li>我要买一＿＿＿＿。</li><li>这个要＿＿块。</li><li>我有＿＿块，还要＿＿块。</li><li>我不买＿＿了，因为我最要的是＿＿。</li><li>买东西的时候，我记住＿＿。</li></ul></div>
+<ul class="scaffold"><li>我要买一＿＿＿＿。</li><li>这个要＿＿块。</li><li>我有＿＿块，还要＿＿块。</li><li>我不买＿＿了，因为我最想要的是＿＿。</li><li>买东西的时候，我记住＿＿。</li></ul></div>
 </section>
 <section class="unit" id="u7">
 <div class="unitno">第 7 课 · Unit 7</div>
 <h1>中秋与端午 <span class="en">Mid-Autumn &amp; Dragon Boat</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">买</span><span class="box">卖</span><span class="box">钱</span><span class="box">多</span><span class="box">少</span><span class="box">块</span><span class="box">元</span><span class="box">贵</span><span class="box">要</span><span class="box">店</span></div>
+<div class="boxes"><span class="box">买</span><span class="box">卖</span><span class="box">钱</span><span class="box">多</span><span class="box">少</span><span class="box">块</span><span class="box">元</span><span class="box">贵</span><span class="box">要</span><span class="box">店</span><span class="box">便</span><span class="box">宜</span><span class="box">角</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">天</span><span class="chip">今天</span><span class="chip">一天</span><span class="chip">晚</span><span class="chip">晚上</span><span class="chip">时</span><span class="chip">时候</span><span class="chip">的时候</span><span class="chip">候</span><span class="chip">点</span><span class="chip">半</span><span class="chip">点半</span><span class="chip">起</span><span class="chip">午</span><span class="chip">从</span><span class="chip">和</span><span class="chip">字</span><span class="chip">一样</span><span class="chip">了</span><span class="chip">学</span><span class="chip">学生</span><span class="chip">同学</span><span class="chip">同</span><span class="chip">老</span><span class="chip">老师</span><span class="chip">师</span><span class="chip">生</span><span class="chip">课</span><span class="chip">文</span><span class="chip">中文</span><span class="chip">班</span><span class="chip">读</span><span class="chip">读一遍</span><span class="chip">说话</span><span class="chip">回答</span><span class="chip">问题</span><span class="chip">很</span><span class="chip">出去</span><span class="chip">天气</span><span class="chip">气</span><span class="chip">春天</span><span class="chip">秋天</span><span class="chip">出</span><span class="chip">出来</span><span class="chip">因为</span><span class="chip">可是</span><span class="chip">跑</span><span class="chip">跳</span><span class="chip">画</span><span class="chip">得</span><span class="chip">快</span><span class="chip">跟</span><span class="chip">比</span><span class="chip">一次</span><span class="chip">带</span><span class="chip">喜欢</span><span class="chip">一起</span><span class="chip">很多</span><span class="chip">完</span><span class="chip">澳洲</span><span class="chip">中国</span><span class="chip">住</span><span class="chip">住在</span><span class="chip">在</span><span class="chip">那里</span><span class="chip">东</span><span class="chip">西</span><span class="chip">边</span><span class="chip">西边</span><span class="chip">上面</span><span class="chip">河</span><span class="chip">买</span><span class="chip">卖</span><span class="chip">东西</span><span class="chip">钱</span><span class="chip">多少钱</span><span class="chip">多少</span><span class="chip">多</span><span class="chip">少</span><span class="chip">块</span><span class="chip">元</span><span class="chip">角</span><span class="chip">贵</span><span class="chip">太贵了</span><span class="chip">便宜</span><span class="chip">便宜一点</span><span class="chip">要</span><span class="chip">不要</span><span class="chip">店</span><span class="chip">一共</span><span class="chip">一件</span><span class="chip">样</span><span class="chip">不一样</span><span class="chip">把</span><span class="chip">意思</span><span class="chip">有意思</span><span class="chip">一点</span><span class="chip">给</span><span class="chip">用</span><span class="chip">红色</span><span class="chip">好吃</span><span class="chip">记住</span></div>
 <p class="zh">说一说：上一课你买了什么？一共多少钱？</p><p class="en">Say it: what did you buy in the last unit, and what did it come to?</p>
 <p class="zh">问一问同学：这一件多少钱？太贵了，便宜一点好不好？</p><p class="en">Ask a classmate the price of something and try for a little off.</p>
 <p class="zh">说一说：过节的时候，你家用不用钱？做什么用？</p><p class="en">Say it: does your family spend money at festival time, and what on?</p>
@@ -2691,7 +2721,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>端午节</td><td>Duānwǔjié</td><td>the Dragon Boat Festival</td><td><span class="tier">核心</span></td></tr>
 <tr><td>节</td><td>jié</td><td>a festival</td><td><span class="tier">核心</span></td></tr>
 <tr><td>节日</td><td>jiérì</td><td>a festival day</td><td><span class="tier">核心</span></td></tr>
-<tr><td>过</td><td>guò</td><td>to pass; to have done before</td><td><span class="tier">核心</span></td></tr>
+<tr><td>过</td><td>guò / guo</td><td>to pass; to spend (a festival); (after a verb) have done something before</td><td><span class="tier">核心</span></td></tr>
 <tr><td>过节</td><td>guò jié</td><td>to keep a festival</td><td><span class="tier">核心</span></td></tr>
 <tr><td>过年</td><td>guònián</td><td>to celebrate the New Year</td><td><span class="tier">核心</span></td></tr>
 <tr><td>团圆</td><td>tuányuán</td><td>the family all together</td><td><span class="tier">核心</span></td></tr>
@@ -2731,41 +2761,20 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>发</td><td>fā</td><td>to send out, to give out</td><td><span class="tier">核心</span></td></tr>
 <tr><td>出发</td><td>chūfā</td><td>to set off</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>思</td><td>sī</td><td>to think of, to miss</td><td><span class="tier">核心</span></td></tr>
-<tr><td>意思</td><td>yìsi</td><td>a meaning</td><td><span class="tier">核心</span></td></tr>
-<tr><td>有意思</td><td>yǒu yìsi</td><td>interesting</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>和</td><td>hé</td><td>and; with</td><td><span class="tier">核心</span></td></tr>
-<tr><td>很</td><td>hěn</td><td>very</td><td><span class="tier">核心</span></td></tr>
-<tr><td>很多</td><td>hěn duō</td><td>a lot of</td><td><span class="tier">核心</span></td></tr>
-<tr><td>得</td><td>de</td><td>(links a verb to how it is done)</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>快</td><td>kuài</td><td>fast</td><td><span class="tier">核心</span></td></tr>
 <tr><td>很快</td><td>hěn kuài</td><td>very fast</td><td><span class="tier">核心</span></td></tr>
-<tr><td>一样</td><td>yíyàng</td><td>the same</td><td><span class="tier">核心</span></td></tr>
 <tr><td>什么样</td><td>shénme yàng</td><td>what sort of</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>红色</td><td>hóngsè</td><td>red</td><td><span class="tier">核心</span></td></tr>
-<tr><td>边</td><td>biān</td><td>a side, an edge</td><td><span class="tier">核心</span></td></tr>
 <tr><td>河边</td><td>hébiān</td><td>the riverside</td><td><span class="tier">核心</span></td></tr>
-<tr><td>中间</td><td>zhōngjiān</td><td>the middle</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>地方</td><td>dìfang</td><td>a place</td><td><span class="tier">核心</span></td></tr>
 <tr><td>拿</td><td>ná</td><td>to hold, to take</td><td><span class="tier">核心</span></td></tr>
-<tr><td>喜欢</td><td>xǐhuan</td><td>to like</td><td><span class="tier">核心</span></td></tr>
 <tr><td>一家人</td><td>yìjiārén</td><td>the whole family</td><td><span class="tier">核心</span></td></tr>
 <tr><td>大家</td><td>dàjiā</td><td>everyone</td><td><span class="tier">核心</span></td></tr>
-<tr><td>一起</td><td>yìqǐ</td><td>together</td><td><span class="tier">核心</span></td></tr>
-<tr><td>晚上</td><td>wǎnshang</td><td>the evening</td><td><span class="tier">核心</span></td></tr>
 <tr><td>从前</td><td>cóngqián</td><td>once upon a time</td><td><span class="tier">核心</span></td></tr>
 <tr><td>后来</td><td>hòulái</td><td>later, after that (looking back in a story)</td><td><span class="tier">核心</span></td></tr>
 <tr><td>半天</td><td>bàntiān</td><td>a good long while</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>澳洲</td><td>Àozhōu</td><td>Australia</td><td><span class="tier">核心</span></td></tr>
-<tr><td>秋天</td><td>qiūtiān</td><td>autumn</td><td><span class="tier">核心</span></td></tr>
-<tr><td>春天</td><td>chūntiān</td><td>spring</td><td><span class="tier">核心</span></td></tr>
-<tr><td>夏天</td><td>xiàtiān</td><td>summer</td><td><span class="tier">核心</span></td></tr>
-<tr><td>冬天</td><td>dōngtiān</td><td>winter</td><td><span class="tier">核心</span></td></tr>
-<tr><td>记住</td><td>jìzhu</td><td>to remember</td><td><span class="tier">核心</span></td></tr>
-<tr><td>上面</td><td>shàngmiàn</td><td>on top, above</td><td><span class="tier">核心</span></td></tr>
 <tr><td>十几个</td><td>shí jǐ gè</td><td>a dozen or so</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>与</td><td>yǔ</td><td>and (literary); with</td><td><span class="tier">拓展</span></td></tr>
+<tr><td>吃过</td><td>chī guo</td><td>have eaten before</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：中秋节、端午节、月饼、粽子、团圆、赛龙舟、月亮、过节</p></div>
+<p class="must">必会：中秋节、端午节、月饼、粽子、团圆、赛龙舟、月亮、过节、月、饼、中秋、端午、节、节日</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>月饼和粽子</h3>
 <p class="zh">八月十五是中秋节。这一天的月亮最圆，也最亮。</p><p class="py">Bāyuè shíwǔ shì Zhōngqiūjié. Zhè yì tiān de yuèliang zuì yuán, yě zuì liàng.</p>
@@ -2838,7 +2847,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>赛龙舟</td><td>dragon boat racing</td></tr>
 <tr><td>月亮</td><td>the moon</td></tr>
 <tr><td>灯笼</td><td>a lantern</td></tr>
-<tr><td>农历</td><td>the moon calendar</td></tr>
+<tr><td>农历</td><td>the lunar calendar</td></tr>
 </tbody></table>
 <p class="ans">答案：as listed</p>
 </div>
@@ -2950,10 +2959,10 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>听课文录音，跟着读一遍。</td><td>Listen to the recording of the text and read along once.</td></tr>
-<tr><td>2</td><td>读《十五夜望月》两遍，也读给家里人听。</td><td>Read &#x27;Looking at the Moon on the Fifteenth Night&#x27; twice and read it to someone at home.</td></tr>
+<tr><td>2</td><td>读《十五夜望月》两遍，也读给家里人听，或者自己录一遍。</td><td>Read &#x27;Looking at the Moon on the Fifteenth Night&#x27; twice and read it to someone at home, or record yourself.</td></tr>
 <tr><td>3</td><td>晚上出去看一次月亮。回来说一说：今天的月亮圆不圆？亮不亮？</td><td>Go outside one evening and look at the moon. Come back and say whether it is round and whether it is bright.</td></tr>
-<tr><td>4</td><td>问一问家里人：你小的时候，中秋节做什么？端午节做什么？</td><td>Ask someone at home what they did at Mid-Autumn and at the Dragon Boat Festival when they were small. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
-<tr><td>5</td><td>说给家里人听：中秋节在＿＿，我们吃＿＿；端午节在＿＿，我们吃＿＿。</td><td>Tell someone at home when each festival falls and what is eaten at each.</td></tr>
+<tr><td>4</td><td>读课文，找一找中秋节和端午节各吃什么，再自己说一遍。</td><td>Read the text and find what people eat at Mid-Autumn and at the Dragon Boat Festival, then say it aloud on your own.</td></tr>
+<tr><td>5</td><td>说给家里人听：中秋节在＿＿，我们吃＿＿；端午节在＿＿，我们吃＿＿。也可以自己录一遍。</td><td>Tell someone at home when each festival falls and what is eaten at each, or record yourself.</td></tr>
 </tbody></table>
 <h3>read_write</h3>
 <table class="">
@@ -3001,7 +3010,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <h1>我的朋友 <span class="en">My Friends</span></h1>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
-<div class="boxes"><span class="box">月</span><span class="box">饼</span><span class="box">甜</span><span class="box">船</span><span class="box">圆</span><span class="box">团</span><span class="box">过</span><span class="box">亮</span><span class="box">吗</span><span class="box">端</span></div>
+<div class="boxes"><span class="box">月</span><span class="box">饼</span><span class="box">甜</span><span class="box">船</span><span class="box">圆</span><span class="box">团</span><span class="box">过</span><span class="box">亮</span><span class="box">吗</span><span class="box">端</span><span class="box">粽</span><span class="box">赛</span><span class="box">思</span></div>
+<h3>再认一认 / Words seen again</h3>
+<div class="chips"><span class="chip">天</span><span class="chip">一天</span><span class="chip">白天</span><span class="chip">时</span><span class="chip">时候</span><span class="chip">的时候</span><span class="chip">候</span><span class="chip">点</span><span class="chip">起</span><span class="chip">午</span><span class="chip">现在</span><span class="chip">从</span><span class="chip">和</span><span class="chip">中文字</span><span class="chip">字</span><span class="chip">一样</span><span class="chip">了</span><span class="chip">学</span><span class="chip">学生</span><span class="chip">同学</span><span class="chip">同</span><span class="chip">老</span><span class="chip">老师</span><span class="chip">师</span><span class="chip">生</span><span class="chip">课</span><span class="chip">上课</span><span class="chip">下课</span><span class="chip">文</span><span class="chip">中文</span><span class="chip">英文</span><span class="chip">写字</span><span class="chip">名字</span><span class="chip">班</span><span class="chip">我们班</span><span class="chip">教</span><span class="chip">教室</span><span class="chip">室</span><span class="chip">读</span><span class="chip">读书</span><span class="chip">读一遍</span><span class="chip">说话</span><span class="chip">回答</span><span class="chip">问题</span><span class="chip">很</span><span class="chip">左边</span><span class="chip">明</span><span class="chip">雨</span><span class="chip">下雨</span><span class="chip">出</span><span class="chip">出来</span><span class="chip">怎么</span><span class="chip">怎么样</span><span class="chip">可是</span><span class="chip">地</span><span class="chip">打</span><span class="chip">打球</span><span class="chip">球</span><span class="chip">跑</span><span class="chip">跑步</span><span class="chip">步</span><span class="chip">画</span><span class="chip">画画</span><span class="chip">玩</span><span class="chip">得</span><span class="chip">高</span><span class="chip">星期</span><span class="chip">跟</span><span class="chip">比</span><span class="chip">喜欢</span><span class="chip">朋友</span><span class="chip">一起</span><span class="chip">很多</span><span class="chip">完</span><span class="chip">中国</span><span class="chip">在</span><span class="chip">地方</span><span class="chip">这里</span><span class="chip">边</span><span class="chip">上面</span><span class="chip">外面</span><span class="chip">多</span><span class="chip">要</span><span class="chip">样</span><span class="chip">不一样</span><span class="chip">这样</span><span class="chip">把</span><span class="chip">意思</span><span class="chip">一点</span><span class="chip">给</span><span class="chip">用</span><span class="chip">月</span><span class="chip">月饼</span><span class="chip">饼</span><span class="chip">中秋</span><span class="chip">中秋节</span><span class="chip">端午</span><span class="chip">端午节</span><span class="chip">节</span><span class="chip">节日</span><span class="chip">过</span><span class="chip">团圆</span><span class="chip">圆</span><span class="chip">亮</span><span class="chip">甜</span><span class="chip">甜的</span><span class="chip">咸</span><span class="chip">咸的</span><span class="chip">船</span><span class="chip">赛</span><span class="chip">吗</span><span class="chip">好吗</span><span class="chip">日</span><span class="chip">事</span><span class="chip">事情</span><span class="chip">情</span><span class="chip">发</span><span class="chip">思</span><span class="chip">什么样</span><span class="chip">拿</span><span class="chip">大家</span><span class="chip">后来</span></div>
 <p class="zh">说一说：中秋节是哪一天？端午节是哪一天？两个节日吃什么？</p><p class="en">Say it: which day is Mid-Autumn and which day is the Dragon Boat Festival, and what is eaten at each?</p>
 <p class="zh">问一问同学：你家过中秋节吗？你喜欢甜的月饼，还是咸的？</p><p class="en">Ask a classmate whether their family keeps Mid-Autumn, and which mooncakes they like.</p>
 <p class="zh">说一说：“团圆”是什么意思？说给同学听。</p><p class="en">Say it: what does 团圆 mean? Explain it to a classmate.</p>
@@ -3108,34 +3119,25 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 <th>层级</th>
 </tr></thead><tbody>
-<tr><td>朋友</td><td>péngyou</td><td>a friend</td><td><span class="tier">核心</span></td></tr>
 <tr><td>好朋友</td><td>hǎo péngyou</td><td>a good friend</td><td><span class="tier">核心</span></td></tr>
 <tr><td>老朋友</td><td>lǎo péngyou</td><td>an old friend</td><td><span class="tier">核心</span></td></tr>
 <tr><td>小朋友</td><td>xiǎopéngyou</td><td>a child; children</td><td><span class="tier">核心</span></td></tr>
 <tr><td>友好</td><td>yǒuhǎo</td><td>friendly</td><td><span class="tier">核心</span></td></tr>
-<tr><td>同学</td><td>tóngxué</td><td>a classmate</td><td><span class="tier">核心</span></td></tr>
 <tr><td>同事</td><td>tóngshì</td><td>a workmate</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>发小</td><td>fàxiǎo</td><td>(Beijing word) a friend from early childhood</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>高</td><td>gāo</td><td>tall, high</td><td><span class="tier">核心</span></td></tr>
 <tr><td>很高</td><td>hěn gāo</td><td>very tall</td><td><span class="tier">核心</span></td></tr>
 <tr><td>长高</td><td>zhǎng gāo</td><td>to grow taller</td><td><span class="tier">核心</span></td></tr>
 <tr><td>矮</td><td>ǎi</td><td>short (in height)</td><td><span class="tier">核心</span></td></tr>
 <tr><td>很矮</td><td>hěn ǎi</td><td>very short</td><td><span class="tier">核心</span></td></tr>
 <tr><td>高矮</td><td>gāo&#x27;ǎi</td><td>height</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>比</td><td>bǐ</td><td>than; compared with</td><td><span class="tier">核心</span></td></tr>
-<tr><td>一点</td><td>yìdiǎn</td><td>a little</td><td><span class="tier">核心</span></td></tr>
 <tr><td>高一点</td><td>gāo yìdiǎn</td><td>a little taller</td><td><span class="tier">核心</span></td></tr>
-<tr><td>和</td><td>hé</td><td>and; with</td><td><span class="tier">核心</span></td></tr>
 <tr><td>我和你</td><td>wǒ hé nǐ</td><td>you and I</td><td><span class="tier">核心</span></td></tr>
 <tr><td>和好</td><td>héhǎo</td><td>to make up after a quarrel</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>很</td><td>hěn</td><td>very</td><td><span class="tier">核心</span></td></tr>
-<tr><td>很多</td><td>hěn duō</td><td>a lot of</td><td><span class="tier">核心</span></td></tr>
 <tr><td>很好</td><td>hěn hǎo</td><td>very good</td><td><span class="tier">核心</span></td></tr>
 <tr><td>会</td><td>huì</td><td>can, to know how to</td><td><span class="tier">核心</span></td></tr>
 <tr><td>不会</td><td>bú huì</td><td>cannot, not know how to</td><td><span class="tier">核心</span></td></tr>
 <tr><td>很会</td><td>hěn huì</td><td>to be very good at</td><td><span class="tier">核心</span></td></tr>
 <tr><td>会说</td><td>huì shuō</td><td>to be able to say</td><td><span class="tier">核心</span></td></tr>
-<tr><td>喜欢</td><td>xǐhuan</td><td>to like</td><td><span class="tier">核心</span></td></tr>
 <tr><td>不喜欢</td><td>bù xǐhuan</td><td>to dislike</td><td><span class="tier">核心</span></td></tr>
 <tr><td>喜事</td><td>xǐshì</td><td>a happy occasion</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>欢喜</td><td>huānxǐ</td><td>delighted</td><td><span class="tier">拓展</span></td></tr>
@@ -3150,59 +3152,35 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>我自己</td><td>wǒ zìjǐ</td><td>myself</td><td><span class="tier">核心</span></td></tr>
 <tr><td>工作</td><td>gōngzuò</td><td>work; to work</td><td><span class="tier">核心</span></td></tr>
 <tr><td>作业</td><td>zuòyè</td><td>homework</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>中间</td><td>zhōngjiān</td><td>the middle</td><td><span class="tier">核心</span></td></tr>
 <tr><td>之间</td><td>zhījiān</td><td>between</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>时间</td><td>shíjiān</td><td>time</td><td><span class="tier">核心</span></td></tr>
-<tr><td>玩</td><td>wán</td><td>to play</td><td><span class="tier">核心</span></td></tr>
 <tr><td>一起玩</td><td>yìqǐ wán</td><td>to play together</td><td><span class="tier">核心</span></td></tr>
-<tr><td>好玩</td><td>hǎowán</td><td>fun</td><td><span class="tier">核心</span></td></tr>
 <tr><td>笑</td><td>xiào</td><td>to laugh, to smile</td><td><span class="tier">核心</span></td></tr>
 <tr><td>爱笑</td><td>ài xiào</td><td>to laugh a lot</td><td><span class="tier">核心</span></td></tr>
-<tr><td>样</td><td>yàng</td><td>a kind, a sort</td><td><span class="tier">核心</span></td></tr>
-<tr><td>一样</td><td>yíyàng</td><td>the same</td><td><span class="tier">核心</span></td></tr>
-<tr><td>不一样</td><td>bù yíyàng</td><td>different</td><td><span class="tier">核心</span></td></tr>
-<tr><td>这样</td><td>zhèyàng</td><td>like this</td><td><span class="tier">核心</span></td></tr>
-<tr><td>什么样</td><td>shénme yàng</td><td>what sort of</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>怎么样</td><td>zěnmeyàng</td><td>how about it; what is it like</td><td><span class="tier">核心</span></td></tr>
-<tr><td>得</td><td>de</td><td>(links a verb to how it is done)</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>打得好</td><td>dǎ de hǎo</td><td>to play well</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>教</td><td>jiāo</td><td>to teach</td><td><span class="tier">核心</span></td></tr>
-<tr><td>左边</td><td>zuǒbian</td><td>the left side</td><td><span class="tier">核心</span></td></tr>
-<tr><td>外面</td><td>wàimiàn</td><td>outside</td><td><span class="tier">核心</span></td></tr>
 <tr><td>里面</td><td>lǐmiàn</td><td>inside</td><td><span class="tier">核心</span></td></tr>
 <tr><td>有的</td><td>yǒude</td><td>some (of them)</td><td><span class="tier">核心</span></td></tr>
-<tr><td>大家</td><td>dàjiā</td><td>everyone</td><td><span class="tier">核心</span></td></tr>
-<tr><td>一起</td><td>yìqǐ</td><td>together</td><td><span class="tier">核心</span></td></tr>
-<tr><td>名字</td><td>míngzi</td><td>a name</td><td><span class="tier">核心</span></td></tr>
 <tr><td>新</td><td>xīn</td><td>new</td><td><span class="tier">核心</span></td></tr>
 <tr><td>新同学</td><td>xīn tóngxué</td><td>a new classmate</td><td><span class="tier">核心</span></td></tr>
-<tr><td>地方</td><td>dìfang</td><td>a place</td><td><span class="tier">核心</span></td></tr>
 <tr><td>说法</td><td>shuōfa</td><td>a way of putting it, a saying</td><td><span class="tier">拓展</span></td></tr>
 <tr><td>送</td><td>sòng</td><td>to give (a present); to see someone off</td><td><span class="tier">核心</span></td></tr>
 <tr><td>深</td><td>shēn</td><td>deep</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>拿</td><td>ná</td><td>to hold, to take</td><td><span class="tier">核心</span></td></tr>
 <tr><td>墙</td><td>qiáng</td><td>a wall</td><td><span class="tier">核心</span></td></tr>
 <tr><td>一步</td><td>yí bù</td><td>one step</td><td><span class="tier">核心</span></td></tr>
 <tr><td>走一步</td><td>zǒu yí bù</td><td>to take a step</td><td><span class="tier">拓展</span></td></tr>
-<tr><td>时候</td><td>shíhou</td><td>when, at the time of</td><td><span class="tier">核心</span></td></tr>
-<tr><td>现在</td><td>xiànzài</td><td>now</td><td><span class="tier">核心</span></td></tr>
-<tr><td>事情</td><td>shìqing</td><td>a matter, an affair</td><td><span class="tier">核心</span></td></tr>
-<tr><td>意思</td><td>yìsi</td><td>a meaning</td><td><span class="tier">核心</span></td></tr>
-<tr><td>班</td><td>bān</td><td>a class</td><td><span class="tier">核心</span></td></tr>
-<tr><td>老师</td><td>lǎoshī</td><td>a teacher</td><td><span class="tier">核心</span></td></tr>
-<tr><td>中文</td><td>Zhōngwén</td><td>the Chinese language</td><td><span class="tier">核心</span></td></tr>
 <tr><td>英</td><td>yīng</td><td>English; Britain</td><td><span class="tier">拓展</span></td></tr>
+<tr><td>好办</td><td>hǎobàn</td><td>easy to manage; all right</td><td><span class="tier">拓展</span></td></tr>
 </tbody></table>
-<p class="must">必会：朋友、好朋友、同学、高、矮、喜欢、帮助、聪明</p></div>
+<p class="must">必会：好朋友、矮、帮助、聪明、老朋友、小朋友、友好、很高、长高、很矮、高一点、我和你、很好、会</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>我最好的朋友</h3>
 <p class="zh">我叫明明。小红是我最好的朋友。我们是同学，也是好朋友。</p><p class="py">Wǒ jiào Míngming. Xiǎohóng shì wǒ zuì hǎo de péngyou. Wǒmen shì tóngxué, yě shì hǎo péngyou.</p>
 <p class="zh">小红比我高一点。我不矮，可是她比我高。她说：“你会长高的。”</p><p class="py">Xiǎohóng bǐ wǒ gāo yìdiǎn. Wǒ bù ǎi, kěshì tā bǐ wǒ gāo. Tā shuō: &quot;Nǐ huì zhǎng gāo de.&quot;</p>
 <p class="zh">我们两个人不一样。我很会打球，她很会画画。</p><p class="py">Wǒmen liǎng gè rén bù yíyàng. Wǒ hěn huì dǎqiú, tā hěn huì huàhuà.</p>
 <p class="zh">我喜欢在外面跑，她喜欢在教室里读书。</p><p class="py">Wǒ xǐhuan zài wàimiàn pǎo, tā xǐhuan zài jiàoshì lǐ dúshū.</p>
-<p class="zh">可是我们也有一样的地方：都喜欢吃甜的，都不喜欢下雨天。</p><p class="py">Kěshì wǒmen yě yǒu yíyàng de: dōu xǐhuan chī tián de, dōu bù xǐhuan xià yǔ tiān.</p>
+<p class="zh">可是我们也有一样的地方：都喜欢吃甜的，都不喜欢下雨天。</p><p class="py">Kěshì wǒmen yě yǒu yíyàng de dìfang: dōu xǐhuan chī tián de, dōu bù xǐhuan xià yǔ tiān.</p>
 <p class="zh">上课的时候，她坐在我的左边。我不会写的字，她教我。</p><p class="py">Shàngkè de shíhou, tā zuò zài wǒ de zuǒbian. Wǒ bú huì xiě de zì, tā jiāo wǒ.</p>
-<p class="zh">我的中文不太好，小红帮我读课文，还教我写字。</p><p class="py">Wǒ de Zhōngwén bú tài hǎo, Xiǎohóng bāng wǒ dú kèwén, yě bāng wǒ xiě zì.</p>
+<p class="zh">我的中文不太好，小红帮我读课文，还教我写字。</p><p class="py">Wǒ de Zhōngwén bú tài hǎo, Xiǎohóng bāng wǒ dú kèwén, hái jiāo wǒ xiě zì.</p>
 <p class="zh">她打球打得不好，我就帮她。我们一起打，一天比一天好。</p><p class="py">Tā dǎqiú dǎ de bù hǎo, wǒ jiù bāng tā. Wǒmen yìqǐ dǎ, yì tiān bǐ yì tiān hǎo.</p>
 <p class="zh">王老师说：“好朋友就是这样：你会的，你帮他；他会的，他帮你。”</p><p class="py">Wáng lǎoshī shuō: &quot;Hǎo péngyou jiù shì zhèyàng: nǐ huì de, nǐ bāng tā; tā huì de, tā bāng nǐ.&quot;</p>
 <p class="zh">我们班还有很多同学。有的高，有的矮；有的爱说话，有的爱笑。</p><p class="py">Wǒmen bān hái yǒu hěn duō tóngxué. Yǒude gāo, yǒude ǎi; yǒude ài shuōhuà, yǒude ài xiào.</p>
@@ -3269,7 +3247,7 @@ th { background: #f5f5f5; font-weight: 600; }
 </div>
 <div class="ex">
 <div class="exhead">3. 填一填 · 核心</div>
-<p class="zh">填一填：矮 · 很 · 比（每个字可以用两次）</p><p class="en">Fill each blank with 高, 矮, 很 or 比. A character may be used twice.</p>
+<p class="zh">填一填：矮 · 很 · 比（每个字可以用两次）</p><p class="en">Fill each blank with 矮, 很 or 比. Each may be used twice.</p>
 <p class="stem">· 小红＿＿我高一点。</p>
 <p class="stem">· 我不＿＿，可是小红＿＿我高。</p>
 <p class="stem">· 他＿＿聪明，中文也＿＿好。</p>
@@ -3362,7 +3340,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <p class="zh">我叫明明。我很会打球，也很会跑。我喜欢和朋友一起在外面玩。我不太会画画，也不会写很多中文字。我们班的小红很会画画，中文也很好，她比我高一点。上课的时候她坐在我的左边，我不会写的字，她教我。她打球打得不好，我就帮她。王老师说：好朋友就是这样，你会的你帮他，他会的他帮你。我想：朋友不是一天就有的。</p><p class="py">Wǒ jiào Míngming. Wǒ hěn huì dǎqiú, yě hěn huì pǎo. Wǒ xǐhuan hé péngyou yìqǐ zài wàimiàn wán. Wǒ bú tài huì huàhuà, yě bú huì xiě hěn duō Zhōngwén zì. Wǒmen bān de Xiǎohóng hěn huì huàhuà, Zhōngwén yě hěn hǎo, tā bǐ wǒ gāo yìdiǎn. Shàngkè de shíhou tā zuò zài wǒ de zuǒbian, wǒ bú huì xiě de zì, tā jiāo wǒ. Tā dǎqiú dǎ de bù hǎo, wǒ jiù bāng tā. Wáng lǎoshī shuō: hǎo péngyou jiù shì zhèyàng, nǐ huì de nǐ bāng tā, tā huì de tā bāng nǐ. Wǒ xiǎng: péngyou bú shì yì tiān jiù yǒu de.</p><p class="en">My name is Mingming. I am good at ball games and good at running, and I like being outside with my friends. I am not much good at drawing and I cannot write very many Chinese characters yet. Xiaohong in our class draws well and her Chinese is good, and she is a little taller than me. She sits on my left in class and teaches me the characters I cannot write. She is not much good at ball, so I help her with that. Teacher Wang says that is what a good friend is: you help them with what you can do, and they help you with what they can do. I think friends are not made in a day.</p>
 <p class="small">最低要求：每人都要说：“我很会＿＿。”“我不会＿＿。”</p></div>
 <div class="block speaking"><h2>口语 / Speaking</h2>
-<p class="zh">小红是我最好的朋友。我们是同学，也是好朋友。小红比我高一点，我不矮，可是她比我高。我们两个人不一样：我很会打球，她很会画画。我喜欢在外面跑，她喜欢在教室里读书。可是我们也有一样的地方：都喜欢吃甜的，都不喜欢下雨天。上课的时候她坐在我的左边，我不会写的字，她教我。她打球打得不好，我就帮她。王老师说：好朋友就是这样，你会的你帮他，他会的他帮你。我自己想：有朋友，什么事情都好过一点。</p><p class="py">Xiǎohóng shì wǒ zuì hǎo de péngyou. Wǒmen shì tóngxué, yě shì hǎo péngyou. Xiǎohóng bǐ wǒ gāo yìdiǎn, wǒ bù ǎi, kěshì tā bǐ wǒ gāo. Wǒmen liǎng gè rén bù yíyàng: wǒ hěn huì dǎqiú, tā hěn huì huàhuà. Wǒ xǐhuan zài wàimiàn pǎo, tā xǐhuan zài jiàoshì lǐ dúshū. Kěshì wǒmen yě yǒu yíyàng de: dōu xǐhuan chī tián de, dōu bù xǐhuan xià yǔ tiān. Shàngkè de shíhou tā zuò zài wǒ de zuǒbian, wǒ bú huì xiě de zì, tā jiāo wǒ. Tā dǎqiú dǎ de bù hǎo, wǒ jiù bāng tā. Wáng lǎoshī shuō: hǎo péngyou jiù shì zhèyàng, nǐ huì de nǐ bāng tā, tā huì de tā bāng nǐ. Wǒ zìjǐ xiǎng: yǒu péngyou, shénme shìqing dōu hǎo guò yìdiǎn.</p><p class="en">Xiaohong is my best friend. We are classmates and good friends too. She is a little taller than me — I am not short, but she is taller. The two of us are not alike: I am good at ball games and she is good at drawing. I like running about outside and she likes reading in the classroom. But we are alike in some things too: we both like sweet food and neither of us likes rainy days. She sits on my left in class and teaches me the characters I cannot write. She is not much good at ball, so I help her with that. Teacher Wang says that is what a good friend is: you help them with what you can do, and they help you with what they can do. I think to myself: with a friend, everything goes a little better.</p></div>
+<p class="zh">小红是我最好的朋友。我们是同学，也是好朋友。小红比我高一点，我不矮，可是她比我高。我们两个人不一样：我很会打球，她很会画画。我喜欢在外面跑，她喜欢在教室里读书。可是我们也有一样的地方：都喜欢吃甜的，都不喜欢下雨天。上课的时候她坐在我的左边，我不会写的字，她教我。她打球打得不好，我就帮她。王老师说：好朋友就是这样，你会的你帮他，他会的他帮你。我自己想：有朋友，什么事情都好办。</p><p class="py">Xiǎohóng shì wǒ zuì hǎo de péngyou. Wǒmen shì tóngxué, yě shì hǎo péngyou. Xiǎohóng bǐ wǒ gāo yìdiǎn, wǒ bù ǎi, kěshì tā bǐ wǒ gāo. Wǒmen liǎng gè rén bù yíyàng: wǒ hěn huì dǎqiú, tā hěn huì huàhuà. Wǒ xǐhuan zài wàimiàn pǎo, tā xǐhuan zài jiàoshì lǐ dúshū. Kěshì wǒmen yě yǒu yíyàng de dìfang: dōu xǐhuan chī tián de, dōu bù xǐhuan xià yǔ tiān. Shàngkè de shíhou tā zuò zài wǒ de zuǒbian, wǒ bú huì xiě de zì, tā jiāo wǒ. Tā dǎqiú dǎ de bù hǎo, wǒ jiù bāng tā. Wáng lǎoshī shuō: hǎo péngyou jiù shì zhèyàng, nǐ huì de nǐ bāng tā, tā huì de tā bāng nǐ. Wǒ zìjǐ xiǎng: yǒu péngyou, shénme shìqing dōu hǎobàn.</p><p class="en">Xiaohong is my best friend. We are classmates and good friends too. She is a little taller than me — I am not short, but she is taller. The two of us are not alike: I am good at ball games and she is good at drawing. I like running about outside and she likes reading in the classroom. But we are alike in some things too: we both like sweet food and neither of us likes rainy days. She sits on my left in class and teaches me the characters I cannot write. She is not much good at ball, so I help her with that. Teacher Wang says that is what a good friend is: you help them with what you can do, and they help you with what they can do. I think to myself: with a friend, everything is easy to manage.</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说我的朋友叫什么，是不是我的同学。<br><span class="en">I can say who my friend is and whether they are a classmate.</span></li><li>我会用“比”说高矮：他比我高，我比他矮。<br><span class="en">I can compare heights with 比.</span></li><li>我会说“我很会＿＿”，也会说“我不会＿＿”。<br><span class="en">I can say what I am good at and what I cannot do.</span></li><li>我会用“和”把两个人放在一句话里。<br><span class="en">I can join two people in one sentence with 和.</span></li><li>我会说“我喜欢＿＿”和“我不喜欢＿＿”。<br><span class="en">I can say what I like and dislike.</span></li><li>我会说朋友怎么帮我，我怎么帮朋友。<br><span class="en">I can say how a friend helps me and how I help them.</span></li><li>我会说一个人很聪明。<br><span class="en">I can say that someone is clever.</span></li><li>我会写“朋、友、高、矮、和、很、喜、欢、会”。<br><span class="en">I can write this unit&#x27;s nine characters.</span></li><li>我会读《赠汪伦》。<br><span class="en">I can read &#x27;For Wang Lun&#x27;.</span></li></ul>
 <p class="small">我最喜欢这一课：</p></div>
@@ -3375,10 +3353,10 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>听课文录音，跟着读一遍。</td><td>Listen to the recording of the text and read along once.</td></tr>
-<tr><td>2</td><td>读《赠汪伦》两遍，也读给家里人听。</td><td>Read &#x27;For Wang Lun&#x27; twice and read it to someone at home.</td></tr>
-<tr><td>3</td><td>和家里人说一说你的好朋友：他叫什么？比你高还是比你矮？</td><td>Tell someone at home about your good friend: their name, and whether they are taller or shorter than you.</td></tr>
-<tr><td>4</td><td>问一问家里人：你小的时候，最好的朋友是谁？你们一起做什么？</td><td>Ask someone at home who their best friend was when they were small, and what the two of them did together. If no one at home speaks Chinese, do it in English and bring the answer back in Chinese.</td></tr>
-<tr><td>5</td><td>说给家里人听：我很会＿＿，我的朋友很会＿＿。</td><td>Tell someone at home what you are good at and what your friend is good at.</td></tr>
+<tr><td>2</td><td>读《赠汪伦》两遍，也读给家里人听，或者自己录一遍。</td><td>Read &#x27;For Wang Lun&#x27; twice and read it to someone at home, or record yourself.</td></tr>
+<tr><td>3</td><td>和家里人说一说你的好朋友：他叫什么？比你高还是比你矮？也可以自己录一遍。</td><td>Tell someone at home about your good friend: their name, and whether they are taller or shorter than you, or record yourself.</td></tr>
+<tr><td>4</td><td>读课文，找一找明明的好朋友是谁、他们一起做什么，再自己说一遍。</td><td>Read the text and find who Mingming’s best friend is and what they do together, then say it aloud on your own.</td></tr>
+<tr><td>5</td><td>说给家里人听：我很会＿＿，我的朋友很会＿＿。也可以自己录一遍。</td><td>Tell someone at home what you are good at and what your friend is good at, or record yourself.</td></tr>
 </tbody></table>
 <h3>read_write</h3>
 <table class="">
@@ -3637,12 +3615,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>矮</td><td>ǎi</td><td>short (in height)</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>爱笑</td><td>ài xiào</td><td>to laugh a lot</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>澳大利亚</td><td>Àodàlìyà</td><td>Australia</td><td><span class="tier">核心</span></td><td>5</td></tr>
-<tr><td>澳洲</td><td>Àozhōu</td><td>Australia</td><td><span class="tier">核心</span></td><td>5,7</td></tr>
+<tr><td>澳洲</td><td>Àozhōu</td><td>Australia</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>把</td><td>bǎ</td><td>(brings the object in front of the verb)</td><td><span class="tier">拓展</span></td><td>6</td></tr>
 <tr><td>八点</td><td>bā diǎn</td><td>eight o&#x27;clock</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>白天</td><td>báitiān</td><td>daytime</td><td><span class="tier">拓展</span></td><td>1</td></tr>
 <tr><td>白云</td><td>báiyún</td><td>white cloud</td><td><span class="tier">核心</span></td><td>3</td></tr>
-<tr><td>班</td><td>bān</td><td>a class</td><td><span class="tier">核心</span></td><td>2,8</td></tr>
+<tr><td>班</td><td>bān</td><td>a class</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>半</td><td>bàn</td><td>half</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>帮</td><td>bāng</td><td>to help</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>帮忙</td><td>bāng máng</td><td>to lend a hand</td><td><span class="tier">核心</span></td><td>8</td></tr>
@@ -3654,8 +3632,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>北</td><td>běi</td><td>north</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>北边</td><td>běibian</td><td>the north side</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>比</td><td>bǐ</td><td>to compare; than</td><td><span class="tier">核心</span></td><td>4</td></tr>
-<tr><td>比</td><td>bǐ</td><td>than; compared with</td><td><span class="tier">核心</span></td><td>8</td></tr>
-<tr><td>边</td><td>biān</td><td>a side, an edge</td><td><span class="tier">核心</span></td><td>5,7</td></tr>
+<tr><td>边</td><td>biān</td><td>a side, an edge</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>冰</td><td>bīng</td><td>ice</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>饼</td><td>bǐng</td><td>a round flat cake</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>比赛</td><td>bǐsài</td><td>a match, a contest</td><td><span class="tier">拓展</span></td><td>7</td></tr>
@@ -3668,14 +3645,15 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>不同</td><td>bù tóng</td><td>different, not the same</td><td><span class="tier">拓展</span></td><td>2</td></tr>
 <tr><td>不喜欢</td><td>bù xǐhuan</td><td>to dislike</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>不要</td><td>bú yào</td><td>do not want; don&#x27;t</td><td><span class="tier">核心</span></td><td>6</td></tr>
-<tr><td>不一样</td><td>bù yíyàng</td><td>different</td><td><span class="tier">核心</span></td><td>6,8</td></tr>
-<tr><td>才</td><td>cái</td><td>only then, not until</td><td><span class="tier">拓展</span></td><td>1,4</td></tr>
+<tr><td>不一样</td><td>bù yíyàng</td><td>different</td><td><span class="tier">核心</span></td><td>6</td></tr>
+<tr><td>才</td><td>cái</td><td>only then, not until</td><td><span class="tier">拓展</span></td><td>1</td></tr>
 <tr><td>草</td><td>cǎo</td><td>grass</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>唱</td><td>chàng</td><td>to sing</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>唱歌</td><td>chànggē</td><td>to sing a song</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>超市</td><td>chāoshì</td><td>a supermarket</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>车</td><td>chē</td><td>a car, a vehicle</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>城市</td><td>chéngshì</td><td>a city</td><td><span class="tier">核心</span></td><td>5</td></tr>
+<tr><td>吃过</td><td>chī guo</td><td>have eaten before</td><td><span class="tier">拓展</span></td><td>7</td></tr>
 <tr><td>出</td><td>chū</td><td>to come out, to go out</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>穿</td><td>chuān</td><td>to wear, to put on</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>船</td><td>chuán</td><td>a boat</td><td><span class="tier">核心</span></td><td>7</td></tr>
@@ -3683,8 +3661,8 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>出发</td><td>chūfā</td><td>to set off</td><td><span class="tier">拓展</span></td><td>7</td></tr>
 <tr><td>出来</td><td>chūlai</td><td>to come out</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>春节</td><td>Chūnjié</td><td>Spring Festival</td><td><span class="tier">核心</span></td><td>6</td></tr>
-<tr><td>春天</td><td>chūntiān</td><td>spring</td><td><span class="tier">核心</span></td><td>3,7</td></tr>
-<tr><td>出去</td><td>chūqù</td><td>to go out</td><td><span class="tier">核心</span></td><td>2,3</td></tr>
+<tr><td>春天</td><td>chūntiān</td><td>spring</td><td><span class="tier">核心</span></td><td>3</td></tr>
+<tr><td>出去</td><td>chūqù</td><td>to go out</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>从</td><td>cóng</td><td>from</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>聪明</td><td>cōngming</td><td>clever, bright</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>从前</td><td>cóngqián</td><td>once upon a time</td><td><span class="tier">核心</span></td><td>7</td></tr>
@@ -3695,7 +3673,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>大海</td><td>dàhǎi</td><td>the open sea</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>带</td><td>dài</td><td>to bring, to take along</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>袋鼠</td><td>dàishǔ</td><td>a kangaroo</td><td><span class="tier">核心</span></td><td>5</td></tr>
-<tr><td>大家</td><td>dàjiā</td><td>everyone</td><td><span class="tier">核心</span></td><td>7,8</td></tr>
+<tr><td>大家</td><td>dàjiā</td><td>everyone</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>大街</td><td>dàjiē</td><td>the main street</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>打篮球</td><td>dǎ lánqiú</td><td>to play basketball</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>大楼</td><td>dàlóu</td><td>a tall building</td><td><span class="tier">核心</span></td><td>5</td></tr>
@@ -3704,7 +3682,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>大雾</td><td>dà wù</td><td>thick fog</td><td><span class="tier">拓展</span></td><td>3</td></tr>
 <tr><td>大雪</td><td>dà xuě</td><td>heavy snow</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>大雨</td><td>dà yǔ</td><td>heavy rain</td><td><span class="tier">核心</span></td><td>3</td></tr>
-<tr><td>得</td><td>de</td><td>(links a verb to how it is done)</td><td><span class="tier">核心</span></td><td>4,5,6,7,8</td></tr>
+<tr><td>得</td><td>de</td><td>(links a verb to how it is done)</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>灯</td><td>dēng</td><td>a lamp, a light</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>灯笼</td><td>dēnglong</td><td>a lantern</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>的时候</td><td>de shíhou</td><td>when …, at the time of …</td><td><span class="tier">核心</span></td><td>1</td></tr>
@@ -3713,12 +3691,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>点</td><td>diǎn</td><td>o&#x27;clock; a dot</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>店</td><td>diàn</td><td>a shop</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>点半</td><td>diǎn bàn</td><td>half past (the hour)</td><td><span class="tier">核心</span></td><td>1</td></tr>
-<tr><td>地方</td><td>dìfang</td><td>a place</td><td><span class="tier">核心</span></td><td>5,7,8</td></tr>
+<tr><td>地方</td><td>dìfang</td><td>a place</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>地图</td><td>dìtú</td><td>a map</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>东</td><td>dōng</td><td>east</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>动</td><td>dòng</td><td>to move</td><td><span class="tier">核心</span></td><td>4</td></tr>
-<tr><td>东边</td><td>dōngbian</td><td>the east side</td><td><span class="tier">核心</span></td><td>5,6</td></tr>
-<tr><td>冬天</td><td>dōngtiān</td><td>winter</td><td><span class="tier">核心</span></td><td>3,7</td></tr>
+<tr><td>东边</td><td>dōngbian</td><td>the east side</td><td><span class="tier">核心</span></td><td>5</td></tr>
+<tr><td>冬天</td><td>dōngtiān</td><td>winter</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>东西</td><td>dōngxi</td><td>a thing, things</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>动一动</td><td>dòng yi dòng</td><td>get moving a bit</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>读</td><td>dú</td><td>to read aloud</td><td><span class="tier">核心</span></td><td>2</td></tr>
@@ -3733,19 +3711,17 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>读书</td><td>dúshū</td><td>to read; to study</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>读一遍</td><td>dú yí biàn</td><td>to read it through once</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>发</td><td>fā</td><td>to send out, to give out</td><td><span class="tier">核心</span></td><td>7</td></tr>
-<tr><td>饭</td><td>fàn</td><td>cooked rice; a meal</td><td><span class="tier">核心</span></td><td>1,2,4</td></tr>
+<tr><td>饭</td><td>fàn</td><td>cooked rice; a meal</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>方便</td><td>fāngbiàn</td><td>convenient</td><td><span class="tier">核心</span></td><td>6</td></tr>
-<tr><td>放学</td><td>fàngxué</td><td>school ends for the day</td><td><span class="tier">核心</span></td><td>1,2,4</td></tr>
+<tr><td>放学</td><td>fàngxué</td><td>school ends for the day</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>房子</td><td>fángzi</td><td>a house</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>发小</td><td>fàxiǎo</td><td>(Beijing word) a friend from early childhood</td><td><span class="tier">拓展</span></td><td>8</td></tr>
 <tr><td>非常</td><td>fēicháng</td><td>extremely</td><td><span class="tier">拓展</span></td><td>3</td></tr>
 <tr><td>分</td><td>fēn</td><td>minute; to divide</td><td><span class="tier">核心</span></td><td>1</td></tr>
-<tr><td>分</td><td>fēn</td><td>a cent</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>分成</td><td>fēn chéng</td><td>to divide into</td><td><span class="tier">拓展</span></td><td>4</td></tr>
 <tr><td>风</td><td>fēng</td><td>wind</td><td><span class="tier">核心</span></td><td>3</td></tr>
-<tr><td>分钟</td><td>fēnzhōng</td><td>a minute</td><td><span class="tier">核心</span></td><td>5,6</td></tr>
+<tr><td>分钟</td><td>fēnzhōng</td><td>a minute</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>高</td><td>gāo</td><td>high, tall</td><td><span class="tier">核心</span></td><td>4</td></tr>
-<tr><td>高</td><td>gāo</td><td>tall, high</td><td><span class="tier">核心</span></td><td>5,6,8</td></tr>
 <tr><td>高矮</td><td>gāo&#x27;ǎi</td><td>height</td><td><span class="tier">拓展</span></td><td>8</td></tr>
 <tr><td>高一点</td><td>gāo yìdiǎn</td><td>a little taller</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>歌</td><td>gē</td><td>a song</td><td><span class="tier">核心</span></td><td>4</td></tr>
@@ -3753,31 +3729,31 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>跟</td><td>gēn</td><td>with; to follow</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>更</td><td>gèng</td><td>even more</td><td><span class="tier">拓展</span></td><td>3</td></tr>
 <tr><td>跟我来</td><td>gēn wǒ lái</td><td>follow me</td><td><span class="tier">核心</span></td><td>4</td></tr>
-<tr><td>公园</td><td>gōngyuán</td><td>a park</td><td><span class="tier">核心</span></td><td>5,6</td></tr>
+<tr><td>公园</td><td>gōngyuán</td><td>a park</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>工作</td><td>gōngzuò</td><td>work; to work</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>购物</td><td>gòuwù</td><td>to shop; shopping</td><td><span class="tier">拓展</span></td><td>6</td></tr>
 <tr><td>刮风</td><td>guā fēng</td><td>the wind is blowing</td><td><span class="tier">拓展</span></td><td>3</td></tr>
 <tr><td>贵</td><td>guì</td><td>expensive</td><td><span class="tier">核心</span></td><td>6</td></tr>
-<tr><td>过</td><td>guò</td><td>to pass; to have done before</td><td><span class="tier">核心</span></td><td>7</td></tr>
+<tr><td>过</td><td>guò / guo</td><td>to pass; to spend (a festival); (after a verb) have done something before</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>过节</td><td>guò jié</td><td>to keep a festival</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>过年</td><td>guònián</td><td>to celebrate the New Year</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>海</td><td>hǎi</td><td>the sea</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>海边</td><td>hǎibiān</td><td>the seaside</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>海水</td><td>hǎishuǐ</td><td>seawater</td><td><span class="tier">核心</span></td><td>5</td></tr>
+<tr><td>好办</td><td>hǎobàn</td><td>easy to manage; all right</td><td><span class="tier">拓展</span></td><td>8</td></tr>
 <tr><td>好吃</td><td>hǎochī</td><td>tasty</td><td><span class="tier">核心</span></td><td>6</td></tr>
-<tr><td>好看</td><td>hǎokàn</td><td>nice to look at, pretty</td><td><span class="tier">核心</span></td><td>3,5,6</td></tr>
+<tr><td>好看</td><td>hǎokàn</td><td>nice to look at, pretty</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>好吗</td><td>hǎo ma</td><td>all right?</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>好朋友</td><td>hǎo péngyou</td><td>a good friend</td><td><span class="tier">核心</span></td><td>8</td></tr>
-<tr><td>好玩</td><td>hǎowán</td><td>fun</td><td><span class="tier">核心</span></td><td>4,8</td></tr>
-<tr><td>和</td><td>hé</td><td>and; with</td><td><span class="tier">核心</span></td><td>1,2,3,4,5,6,7,8</td></tr>
+<tr><td>好玩</td><td>hǎowán</td><td>fun</td><td><span class="tier">核心</span></td><td>4</td></tr>
+<tr><td>和</td><td>hé</td><td>and; with</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>河</td><td>hé</td><td>a river</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>河边</td><td>hébiān</td><td>the riverside</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>和好</td><td>héhǎo</td><td>to make up after a quarrel</td><td><span class="tier">拓展</span></td><td>8</td></tr>
-<tr><td>很</td><td>hěn</td><td>very</td><td><span class="tier">核心</span></td><td>2,4,7,8</td></tr>
+<tr><td>很</td><td>hěn</td><td>very</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>很矮</td><td>hěn ǎi</td><td>very short</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>很聪明</td><td>hěn cōngming</td><td>very clever</td><td><span class="tier">核心</span></td><td>8</td></tr>
-<tr><td>很多</td><td>hěn duō</td><td>a lot of, many</td><td><span class="tier">核心</span></td><td>4,5,6</td></tr>
-<tr><td>很多</td><td>hěn duō</td><td>a lot of</td><td><span class="tier">核心</span></td><td>7,8</td></tr>
+<tr><td>很多</td><td>hěn duō</td><td>a lot of, many</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>很高</td><td>hěn gāo</td><td>very tall</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>很好</td><td>hěn hǎo</td><td>very good</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>很会</td><td>hěn huì</td><td>to be very good at</td><td><span class="tier">核心</span></td><td>8</td></tr>
@@ -3788,7 +3764,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>很晚</td><td>hěn wǎn</td><td>very late</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>很早</td><td>hěn zǎo</td><td>very early</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>红包</td><td>hóngbāo</td><td>a red packet</td><td><span class="tier">核心</span></td><td>6</td></tr>
-<tr><td>红色</td><td>hóngsè</td><td>red</td><td><span class="tier">核心</span></td><td>6,7</td></tr>
+<tr><td>红色</td><td>hóngsè</td><td>red</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>候</td><td>hòu</td><td>to wait; a time</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>后来</td><td>hòulái</td><td>later, after that (looking back in a story)</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>花</td><td>huā</td><td>a flower</td><td><span class="tier">核心</span></td><td>5</td></tr>
@@ -3802,7 +3778,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>活</td><td>huó</td><td>to live; lively</td><td><span class="tier">拓展</span></td><td>4</td></tr>
 <tr><td>火车</td><td>huǒchē</td><td>a train</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>季</td><td>jì</td><td>a season</td><td><span class="tier">核心</span></td><td>3</td></tr>
-<tr><td>教</td><td>jiāo</td><td>to teach</td><td><span class="tier">核心</span></td><td>2,8</td></tr>
+<tr><td>教</td><td>jiāo</td><td>to teach</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>角</td><td>jiǎo</td><td>ten cents</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>教室</td><td>jiàoshì</td><td>a classroom</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>几点</td><td>jǐ diǎn</td><td>what time</td><td><span class="tier">核心</span></td><td>1</td></tr>
@@ -3813,19 +3789,20 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>季节</td><td>jìjié</td><td>a season</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>近</td><td>jìn</td><td>near</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>今天</td><td>jīntiān</td><td>today</td><td><span class="tier">核心</span></td><td>1</td></tr>
-<tr><td>记住</td><td>jìzhu</td><td>to remember</td><td><span class="tier">核心</span></td><td>6,7</td></tr>
+<tr><td>记住</td><td>jìzhu</td><td>to remember</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>开车</td><td>kāi chē</td><td>to drive</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>看得到</td><td>kàn de dào</td><td>can see it</td><td><span class="tier">拓展</span></td><td>5</td></tr>
 <tr><td>靠</td><td>kào</td><td>to lean on; to depend on</td><td><span class="tier">拓展</span></td><td>5</td></tr>
 <tr><td>课</td><td>kè</td><td>a lesson, a class</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>课本</td><td>kèběn</td><td>a textbook</td><td><span class="tier">核心</span></td><td>2</td></tr>
-<tr><td>可是</td><td>kěshì</td><td>but</td><td><span class="tier">核心</span></td><td>3,4</td></tr>
-<tr><td>快</td><td>kuài</td><td>fast</td><td><span class="tier">核心</span></td><td>4,5,6,7</td></tr>
+<tr><td>可能</td><td>kěnéng</td><td>perhaps; might</td><td><span class="tier">拓展</span></td><td>1</td></tr>
+<tr><td>可是</td><td>kěshì</td><td>but</td><td><span class="tier">核心</span></td><td>3</td></tr>
+<tr><td>快</td><td>kuài</td><td>fast</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>块</td><td>kuài</td><td>a yuan (in speech); a piece</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>篮球</td><td>lánqiú</td><td>basketball</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>老</td><td>lǎo</td><td>old</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>老朋友</td><td>lǎo péngyou</td><td>an old friend</td><td><span class="tier">核心</span></td><td>8</td></tr>
-<tr><td>老师</td><td>lǎoshī</td><td>a teacher</td><td><span class="tier">核心</span></td><td>2,8</td></tr>
+<tr><td>老师</td><td>lǎoshī</td><td>a teacher</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>了</td><td>le</td><td>marks something completed: 吃了饭 &#x27;once the meal was eaten&#x27;</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>雷</td><td>léi</td><td>thunder</td><td><span class="tier">拓展</span></td><td>3</td></tr>
 <tr><td>累</td><td>lèi</td><td>tired</td><td><span class="tier">拓展</span></td><td>4</td></tr>
@@ -3853,9 +3830,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>明</td><td>míng</td><td>bright; Ming</td><td><span class="tier">拓展</span></td><td>2</td></tr>
 <tr><td>明白</td><td>míngbai</td><td>to understand; clear</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>明天</td><td>míngtiān</td><td>tomorrow</td><td><span class="tier">核心</span></td><td>1</td></tr>
-<tr><td>名字</td><td>míngzi</td><td>a name</td><td><span class="tier">核心</span></td><td>2,8</td></tr>
+<tr><td>名字</td><td>míngzi</td><td>a name</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>墨尔本</td><td>Mò&#x27;ěrběn</td><td>Melbourne</td><td><span class="tier">核心</span></td><td>5</td></tr>
-<tr><td>拿</td><td>ná</td><td>to hold, to take</td><td><span class="tier">核心</span></td><td>7,8</td></tr>
+<tr><td>拿</td><td>ná</td><td>to hold, to take</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>那里</td><td>nàlǐ</td><td>there</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>南</td><td>nán</td><td>south</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>南边</td><td>nánbian</td><td>the south side</td><td><span class="tier">核心</span></td><td>5</td></tr>
@@ -3866,7 +3843,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>跑步</td><td>pǎobù</td><td>to run, to go for a run</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>跑得快</td><td>pǎo de kuài</td><td>to run fast</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>跑完</td><td>pǎowán</td><td>to finish running</td><td><span class="tier">核心</span></td><td>4</td></tr>
-<tr><td>朋友</td><td>péngyou</td><td>a friend</td><td><span class="tier">核心</span></td><td>4,8</td></tr>
+<tr><td>朋友</td><td>péngyou</td><td>a friend</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>便宜</td><td>piányi</td><td>cheap</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>便宜一点</td><td>piányi yìdiǎn</td><td>a bit cheaper</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>起</td><td>qǐ</td><td>to rise, to get up</td><td><span class="tier">核心</span></td><td>1</td></tr>
@@ -3881,7 +3858,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>晴天</td><td>qíngtiān</td><td>a clear, sunny day</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>球</td><td>qiú</td><td>a ball</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>球队</td><td>qiúduì</td><td>a team</td><td><span class="tier">拓展</span></td><td>4</td></tr>
-<tr><td>秋天</td><td>qiūtiān</td><td>autumn</td><td><span class="tier">核心</span></td><td>3,7</td></tr>
+<tr><td>秋天</td><td>qiūtiān</td><td>autumn</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>然后</td><td>ránhòu</td><td>and then, after that</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>热</td><td>rè</td><td>hot</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>热水</td><td>rèshuǐ</td><td>hot water</td><td><span class="tier">核心</span></td><td>3</td></tr>
@@ -3897,7 +3874,6 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>上床</td><td>shàng chuáng</td><td>to go to bed</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>上课</td><td>shàngkè</td><td>the lesson begins; to have a lesson</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>上面</td><td>shàngmiàn</td><td>above, on top</td><td><span class="tier">核心</span></td><td>5</td></tr>
-<tr><td>上面</td><td>shàngmiàn</td><td>on top, above</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>上午</td><td>shàngwǔ</td><td>the morning, a.m.</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>上学</td><td>shàng xué</td><td>to go to school</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>山上</td><td>shān shàng</td><td>up the mountain</td><td><span class="tier">核心</span></td><td>5</td></tr>
@@ -3905,18 +3881,17 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>深</td><td>shēn</td><td>deep</td><td><span class="tier">拓展</span></td><td>8</td></tr>
 <tr><td>生</td><td>shēng</td><td>to be born; life</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>生日</td><td>shēngrì</td><td>a birthday</td><td><span class="tier">核心</span></td><td>2</td></tr>
-<tr><td>什么样</td><td>shénme yàng</td><td>what sort of</td><td><span class="tier">拓展</span></td><td>7,8</td></tr>
+<tr><td>什么样</td><td>shénme yàng</td><td>what sort of</td><td><span class="tier">拓展</span></td><td>7</td></tr>
 <tr><td>师</td><td>shī</td><td>teacher, master</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>时</td><td>shí</td><td>time; hour</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>室</td><td>shì</td><td>a room</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>事</td><td>shì</td><td>a matter, something that happens</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>市场</td><td>shìchǎng</td><td>a market</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>十分</td><td>shí fēn</td><td>quite; very (formal)</td><td><span class="tier">核心</span></td><td>1</td></tr>
-<tr><td>时候</td><td>shíhou</td><td>a time, a moment</td><td><span class="tier">核心</span></td><td>1,6</td></tr>
-<tr><td>时候</td><td>shíhou</td><td>when, at the time of</td><td><span class="tier">核心</span></td><td>8</td></tr>
+<tr><td>时候</td><td>shíhou</td><td>a time, a moment</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>时间</td><td>shíjiān</td><td>time</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>十几个</td><td>shí jǐ gè</td><td>a dozen or so</td><td><span class="tier">拓展</span></td><td>7</td></tr>
-<tr><td>事情</td><td>shìqing</td><td>a matter, an affair</td><td><span class="tier">核心</span></td><td>7,8</td></tr>
+<tr><td>事情</td><td>shìqing</td><td>a matter, an affair</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>收</td><td>shōu</td><td>to collect; to receive</td><td><span class="tier">拓展</span></td><td>6</td></tr>
 <tr><td>首都</td><td>shǒudū</td><td>the capital</td><td><span class="tier">拓展</span></td><td>5</td></tr>
 <tr><td>输</td><td>shū</td><td>to lose (a game)</td><td><span class="tier">拓展</span></td><td>4</td></tr>
@@ -3927,6 +3902,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>书店</td><td>shūdiàn</td><td>a bookshop</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>睡</td><td>shuì</td><td>to sleep</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>睡觉</td><td>shuìjiào</td><td>to sleep, to go to sleep</td><td><span class="tier">核心</span></td><td>1</td></tr>
+<tr><td>书架</td><td>shūjià</td><td>a bookshelf</td><td><span class="tier">拓展</span></td><td>2</td></tr>
 <tr><td>说法</td><td>shuōfa</td><td>a way of putting it, a saying</td><td><span class="tier">拓展</span></td><td>8</td></tr>
 <tr><td>说话</td><td>shuōhuà</td><td>to speak, to talk</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>思</td><td>sī</td><td>to think of, to miss</td><td><span class="tier">核心</span></td><td>7</td></tr>
@@ -3952,16 +3928,15 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>踢足球</td><td>tī zúqiú</td><td>to play soccer</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>同</td><td>tóng</td><td>same; together</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>同事</td><td>tóngshì</td><td>a workmate</td><td><span class="tier">拓展</span></td><td>8</td></tr>
-<tr><td>同学</td><td>tóngxué</td><td>a classmate</td><td><span class="tier">核心</span></td><td>2,8</td></tr>
+<tr><td>同学</td><td>tóngxué</td><td>a classmate</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>团圆</td><td>tuányuán</td><td>the family all together</td><td><span class="tier">核心</span></td><td>7</td></tr>
-<tr><td>外面</td><td>wàimiàn</td><td>outside</td><td><span class="tier">核心</span></td><td>5,8</td></tr>
-<tr><td>玩</td><td>wán</td><td>to play</td><td><span class="tier">核心</span></td><td>4,5,6,8</td></tr>
-<tr><td>完</td><td>wán</td><td>to finish</td><td><span class="tier">核心</span></td><td>4,6</td></tr>
+<tr><td>外面</td><td>wàimiàn</td><td>outside</td><td><span class="tier">核心</span></td><td>5</td></tr>
+<tr><td>玩</td><td>wán</td><td>to play</td><td><span class="tier">核心</span></td><td>4</td></tr>
+<tr><td>完</td><td>wán</td><td>to finish</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>晚</td><td>wǎn</td><td>late</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>晚饭</td><td>wǎnfàn</td><td>dinner, the evening meal</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>网球</td><td>wǎngqiú</td><td>tennis</td><td><span class="tier">拓展</span></td><td>4</td></tr>
 <tr><td>晚上</td><td>wǎnshang</td><td>in the evening, at night</td><td><span class="tier">核心</span></td><td>1</td></tr>
-<tr><td>晚上</td><td>wǎnshang</td><td>the evening</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>位子</td><td>wèizi</td><td>a seat</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>文</td><td>wén</td><td>writing, language, culture</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>问题</td><td>wèntí</td><td>a question, a problem</td><td><span class="tier">核心</span></td><td>2</td></tr>
@@ -3970,7 +3945,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>我自己</td><td>wǒ zìjǐ</td><td>myself</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>午</td><td>wǔ</td><td>noon</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>雾</td><td>wù</td><td>fog, mist</td><td><span class="tier">拓展</span></td><td>3</td></tr>
-<tr><td>午饭</td><td>wǔfàn</td><td>lunch</td><td><span class="tier">核心</span></td><td>1,2</td></tr>
+<tr><td>午饭</td><td>wǔfàn</td><td>lunch</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>五月五日</td><td>wǔyuè wǔ rì</td><td>the fifth of the fifth month</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>西</td><td>xī</td><td>west</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>洗</td><td>xǐ</td><td>to wash</td><td><span class="tier">核心</span></td><td>1</td></tr>
@@ -3978,15 +3953,15 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>先</td><td>xiān</td><td>first, before anything else</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>咸</td><td>xián</td><td>salty, savoury</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>咸的</td><td>xián de</td><td>the savoury one</td><td><span class="tier">核心</span></td><td>7</td></tr>
-<tr><td>现在</td><td>xiànzài</td><td>now</td><td><span class="tier">核心</span></td><td>1,8</td></tr>
+<tr><td>现在</td><td>xiànzài</td><td>now</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>校</td><td>xiào</td><td>school (as an element)</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>笑</td><td>xiào</td><td>to laugh, to smile</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>小店</td><td>xiǎo diàn</td><td>a little shop</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>小河</td><td>xiǎo hé</td><td>a creek</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>小朋友</td><td>xiǎopéngyou</td><td>a child; children</td><td><span class="tier">核心</span></td><td>8</td></tr>
-<tr><td>小时</td><td>xiǎoshí</td><td>an hour</td><td><span class="tier">核心</span></td><td>1,5</td></tr>
+<tr><td>小时</td><td>xiǎoshí</td><td>an hour</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>小雨</td><td>xiǎo yǔ</td><td>light rain</td><td><span class="tier">核心</span></td><td>3</td></tr>
-<tr><td>夏天</td><td>xiàtiān</td><td>summer</td><td><span class="tier">核心</span></td><td>3,7</td></tr>
+<tr><td>夏天</td><td>xiàtiān</td><td>summer</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>下午</td><td>xiàwǔ</td><td>the afternoon, p.m.</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>下雪</td><td>xià xuě</td><td>to snow</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>下雨</td><td>xià yǔ</td><td>to rain</td><td><span class="tier">核心</span></td><td>3</td></tr>
@@ -3994,7 +3969,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>鞋</td><td>xié</td><td>shoes</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>谢谢</td><td>xièxie</td><td>thank you</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>写字</td><td>xiě zì</td><td>to write characters</td><td><span class="tier">核心</span></td><td>2</td></tr>
-<tr><td>喜欢</td><td>xǐhuan</td><td>to like</td><td><span class="tier">核心</span></td><td>4,5,6,7,8</td></tr>
+<tr><td>喜欢</td><td>xǐhuan</td><td>to like</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>洗脸</td><td>xǐliǎn</td><td>to wash your face</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>新</td><td>xīn</td><td>new</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>星期</td><td>xīngqī</td><td>a week</td><td><span class="tier">核心</span></td><td>4</td></tr>
@@ -4010,15 +3985,15 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>学生</td><td>xuésheng</td><td>a student</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>学校</td><td>xuéxiào</td><td>a school</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>学中文</td><td>xué Zhōngwén</td><td>to learn Chinese</td><td><span class="tier">核心</span></td><td>2</td></tr>
-<tr><td>样</td><td>yàng</td><td>a kind, a sort</td><td><span class="tier">核心</span></td><td>6,8</td></tr>
+<tr><td>样</td><td>yàng</td><td>a kind, a sort</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>要</td><td>yào</td><td>to want; to cost</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>一半</td><td>yíbàn</td><td>a half</td><td><span class="tier">拓展</span></td><td>1</td></tr>
 <tr><td>一步</td><td>yí bù</td><td>one step</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>一次</td><td>yí cì</td><td>once, one time</td><td><span class="tier">核心</span></td><td>4</td></tr>
-<tr><td>一点</td><td>yìdiǎn</td><td>a little</td><td><span class="tier">核心</span></td><td>6,8</td></tr>
+<tr><td>一点</td><td>yìdiǎn</td><td>a little</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>衣服</td><td>yīfu</td><td>clothes</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>一共</td><td>yígòng</td><td>altogether</td><td><span class="tier">核心</span></td><td>6</td></tr>
-<tr><td>以后</td><td>yǐhòu</td><td>after …; later, in the future</td><td><span class="tier">核心</span></td><td>5,6</td></tr>
+<tr><td>以后</td><td>yǐhòu</td><td>after …; later, in the future</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>一件</td><td>yí jiàn</td><td>one (item of clothing)</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>一件事</td><td>yí jiàn shì</td><td>one thing; something (to do, ask or find out)</td><td><span class="tier">拓展</span></td><td>7</td></tr>
 <tr><td>一家人</td><td>yìjiārén</td><td>the whole family</td><td><span class="tier">核心</span></td><td>7</td></tr>
@@ -4028,12 +4003,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>英文</td><td>Yīngwén</td><td>the English language</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>阴天</td><td>yīntiān</td><td>an overcast day</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>因为</td><td>yīnwèi</td><td>because</td><td><span class="tier">核心</span></td><td>3</td></tr>
-<tr><td>一起</td><td>yìqǐ</td><td>together</td><td><span class="tier">核心</span></td><td>4,7,8</td></tr>
+<tr><td>一起</td><td>yìqǐ</td><td>together</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>一起玩</td><td>yìqǐ wán</td><td>to play together</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>一双</td><td>yì shuāng</td><td>a pair</td><td><span class="tier">核心</span></td><td>6</td></tr>
-<tr><td>意思</td><td>yìsi</td><td>a meaning</td><td><span class="tier">核心</span></td><td>6,7,8</td></tr>
+<tr><td>意思</td><td>yìsi</td><td>a meaning</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>一天</td><td>yì tiān</td><td>one day, a whole day</td><td><span class="tier">核心</span></td><td>1</td></tr>
-<tr><td>一样</td><td>yíyàng</td><td>the same</td><td><span class="tier">拓展</span></td><td>1,2,5,6,7,8</td></tr>
+<tr><td>一样</td><td>yíyàng</td><td>the same</td><td><span class="tier">拓展</span></td><td>1</td></tr>
 <tr><td>用</td><td>yòng</td><td>to use; to spend</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>用完</td><td>yòng wán</td><td>to use up</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>泳衣</td><td>yǒngyī</td><td>swimwear</td><td><span class="tier">拓展</span></td><td>4</td></tr>
@@ -4041,7 +4016,7 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>右边</td><td>yòubian</td><td>the right side</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>有的</td><td>yǒude</td><td>some (of them)</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>友好</td><td>yǒuhǎo</td><td>friendly</td><td><span class="tier">核心</span></td><td>8</td></tr>
-<tr><td>有意思</td><td>yǒu yìsi</td><td>interesting</td><td><span class="tier">核心</span></td><td>6,7</td></tr>
+<tr><td>有意思</td><td>yǒu yìsi</td><td>interesting</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>游泳</td><td>yóuyǒng</td><td>to swim</td><td><span class="tier">核心</span></td><td>4</td></tr>
 <tr><td>雨</td><td>yǔ</td><td>rain</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>与</td><td>yǔ</td><td>and (literary); with</td><td><span class="tier">拓展</span></td><td>7</td></tr>
@@ -4063,33 +4038,32 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>早饭</td><td>zǎofàn</td><td>breakfast</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>早上</td><td>zǎoshang</td><td>in the morning</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>怎么</td><td>zěnme</td><td>how</td><td><span class="tier">核心</span></td><td>3</td></tr>
-<tr><td>怎么样</td><td>zěnmeyàng</td><td>how is it?, what is it like?</td><td><span class="tier">核心</span></td><td>3,4</td></tr>
-<tr><td>怎么样</td><td>zěnmeyàng</td><td>how about it; what is it like</td><td><span class="tier">核心</span></td><td>8</td></tr>
+<tr><td>怎么样</td><td>zěnmeyàng</td><td>how is it?, what is it like?</td><td><span class="tier">核心</span></td><td>3</td></tr>
 <tr><td>长高</td><td>zhǎng gāo</td><td>to grow taller</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>找钱</td><td>zhǎo qián</td><td>to give change</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>这里</td><td>zhèlǐ</td><td>here</td><td><span class="tier">核心</span></td><td>5</td></tr>
-<tr><td>这样</td><td>zhèyàng</td><td>like this</td><td><span class="tier">拓展</span></td><td>6,8</td></tr>
+<tr><td>这样</td><td>zhèyàng</td><td>like this</td><td><span class="tier">拓展</span></td><td>6</td></tr>
 <tr><td>之间</td><td>zhījiān</td><td>between</td><td><span class="tier">拓展</span></td><td>8</td></tr>
 <tr><td>只有</td><td>zhǐ yǒu</td><td>to have only</td><td><span class="tier">核心</span></td><td>6</td></tr>
 <tr><td>中国</td><td>Zhōngguó</td><td>China</td><td><span class="tier">核心</span></td><td>5</td></tr>
-<tr><td>中间</td><td>zhōngjiān</td><td>the middle</td><td><span class="tier">核心</span></td><td>5,7,8</td></tr>
+<tr><td>中间</td><td>zhōngjiān</td><td>the middle</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>中秋</td><td>Zhōngqiū</td><td>Mid-Autumn</td><td><span class="tier">核心</span></td><td>7</td></tr>
 <tr><td>中秋节</td><td>Zhōngqiūjié</td><td>the Mid-Autumn Festival</td><td><span class="tier">核心</span></td><td>7</td></tr>
-<tr><td>中文</td><td>Zhōngwén</td><td>the Chinese language</td><td><span class="tier">核心</span></td><td>2,8</td></tr>
+<tr><td>中文</td><td>Zhōngwén</td><td>the Chinese language</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>中文课</td><td>Zhōngwén kè</td><td>the Chinese lesson</td><td><span class="tier">核心</span></td><td>2</td></tr>
-<tr><td>中文字</td><td>Zhōngwén zì</td><td>a Chinese character</td><td><span class="tier">核心</span></td><td>1,2</td></tr>
+<tr><td>中文字</td><td>Zhōngwén zì</td><td>a Chinese character</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>中午</td><td>zhōngwǔ</td><td>midday</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>舟</td><td>zhōu</td><td>a boat (the older word)</td><td><span class="tier">拓展</span></td><td>7</td></tr>
 <tr><td>住</td><td>zhù</td><td>to live, to stay</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>助人</td><td>zhù rén</td><td>to help others</td><td><span class="tier">拓展</span></td><td>8</td></tr>
 <tr><td>住在</td><td>zhù zài</td><td>to live in</td><td><span class="tier">核心</span></td><td>5</td></tr>
-<tr><td>字</td><td>zì</td><td>a written character</td><td><span class="tier">核心</span></td><td>1,2</td></tr>
+<tr><td>字</td><td>zì</td><td>a written character</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>自己</td><td>zìjǐ</td><td>oneself</td><td><span class="tier">核心</span></td><td>8</td></tr>
 <tr><td>粽子</td><td>zòngzi</td><td>a rice dumpling wrapped in leaves</td><td><span class="tier">核心</span></td><td>7</td></tr>
-<tr><td>走路</td><td>zǒulù</td><td>to walk, to go on foot</td><td><span class="tier">核心</span></td><td>5,6</td></tr>
+<tr><td>走路</td><td>zǒulù</td><td>to walk, to go on foot</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>走一步</td><td>zǒu yí bù</td><td>to take a step</td><td><span class="tier">拓展</span></td><td>8</td></tr>
 <tr><td>座</td><td>zuò</td><td>(measure word for buildings and hills)</td><td><span class="tier">拓展</span></td><td>6</td></tr>
-<tr><td>左边</td><td>zuǒbian</td><td>the left side</td><td><span class="tier">核心</span></td><td>2,8</td></tr>
+<tr><td>左边</td><td>zuǒbian</td><td>the left side</td><td><span class="tier">核心</span></td><td>2</td></tr>
 <tr><td>坐车</td><td>zuò chē</td><td>to go by car or bus</td><td><span class="tier">核心</span></td><td>5</td></tr>
 <tr><td>昨天</td><td>zuótiān</td><td>yesterday</td><td><span class="tier">核心</span></td><td>1</td></tr>
 <tr><td>作业</td><td>zuòyè</td><td>homework</td><td><span class="tier">拓展</span></td><td>8</td></tr>
@@ -4135,14 +4109,14 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>课</th>
 <th>字</th>
 </tr></thead><tbody>
-<tr><td>1</td><td>丷 事 亻 况 刂 加 即 参 句 喜 地 填 完 广 忙 情 成 找 排 整 方 星 期 案 欢 歌 正 法 灬 王 生 确 种 考 词 话 连 选</td></tr>
-<tr><td>2</td><td>况 即 参 句 喜 填 始 宀 完 实 巾 情 感 成 找 把 排 攵 整 木 案 欢 正 王 眼 确 考 观 讠 讲 词 贴 连 选</td></tr>
-<tr><td>3</td><td>京 全 冫 况 列 北 南 即 参 句 各 合 喜 堆 填 墨 夂 始 完 实 少 尔 庄 得 情 找 把 按 整 方 暖 案 欢 江 灬 王 相 禾 稼 考 至 蓝 讠 贴 过 连 选 通 阝 顺</td></tr>
-<tr><td>4</td><td>况 列 力 即 参 句 合 填 实 少 情 扌 找 排 整 案 楼 欠 氵 流 王 田 登 神 精 考 至 辶 远 连 选 通 雀 顺 首 鹳</td></tr>
-<tr><td>5</td><td>交 亻 况 即 参 句 囗 土 填 实 巾 情 找 按 排 整 望 案 氵 流 王 确 考 词 连 选</td></tr>
-<tr><td>6</td><td>乛 亻 况 即 参 句 土 填 夕 孩 宀 定 实 情 换 排 整 案 氵 王 确 示 缕 考 表 覀 词 贝 过 连 选 金 钅</td></tr>
-<tr><td>7</td><td>久 亠 况 划 即 原 参 句 号 囗 围 填 夜 实 屈 排 整 望 案 王 确 考 舌 词 贝 辶 连 选 饣</td></tr>
-<tr><td>8</td><td>伦 况 刚 力 办 即 参 句 囗 围 填 实 巾 当 彳 排 整 李 案 欠 汪 王 矢 确 考 词 贴 赠 连 选</td></tr>
+<tr><td>1</td><td>丷 bā · 事 shì · 亻 rén · 况 kuàng · 刂 dāo · 加 jiā · 即 jí · 参 cān · 句 jù · 和 hé · 喜 xǐ · 地 dì · 填 tián · 学 xué · 完 wán · 广 guǎng · 很 hěn · 忙 máng · 情 qíng · 成 chéng · 或 huò · 才 cái · 找 zhǎo · 排 pái · 放 fàng · 整 zhěng · 文 wén · 方 fāng · 日 rì · 星 xīng · 月 yuè · 期 qī · 样 yàng · 案 àn · 欢 huān · 歌 gē · 正 zhèng · 比 bǐ · 法 fǎ · 洗 xǐ · 灬 biāo · 王 wáng · 生 shēng · 白 bái · 确 què · 种 zhǒng · 考 kǎo · 者 zhě · 脸 liǎn · 英 yīng · 词 cí · 话 huà · 辰 chén · 连 lián · 选 xuǎn · 钟 zhōng · 间 jiān · 阳 yáng · 饭 fàn · 鸡 jī</td></tr>
+<tr><td>2</td><td>为 wèi · 千 qiān · 古 gǔ · 塾 shú · 女 nǚ · 始 shǐ · 宀 mián · 实 shí · 巾 jīn · 得 de · 感 gǎn · 把 bǎ · 攵 pū · 木 mù · 架 jià · 桌 zhuō · 止 zhǐ · 父 fù · 眼 yǎn · 私 sī · 终 zhōng · 观 guān · 讠 yán · 讲 jiǎng · 贴 tiē · 身 shēn · 边 biān · 重 zhòng</td></tr>
+<tr><td>3</td><td>京 jīng · 伞 sǎn · 全 quán · 农 nóng · 冫 bīng · 冰 bīng · 列 liè · 刮 guā · 北 běi · 南 nán · 各 gè · 合 hé · 堆 duī · 墨 mò · 夂 zhǐ · 多 duō · 少 shǎo · 尔 ěr · 差 chà · 庄 zhuāng · 按 àn · 收 shōu · 暖 nuǎn · 江 jiāng · 球 qiú · 相 xiāng · 禾 hé · 稼 jià · 穿 chuān · 立 lì · 至 zhì · 蓝 lán · 衣 yī · 过 guò · 通 tōng · 阝 fù · 雷 léi · 雾 wù · 霜 shuāng · 顺 shùn</td></tr>
+<tr><td>4</td><td>世 shì · 之 zhī · 乒 pīng · 乓 pāng · 亚 yà · 体 tǐ · 像 xiàng · 公 gōng · 利 lì · 力 lì · 友 yǒu · 台 tái · 园 yuán · 场 chǎng · 式 shì · 快 kuài · 思 sī · 意 yì · 慢 màn · 扌 shou · 拳 quán · 播 bō · 操 cāo · 朋 péng · 板 bǎn · 极 jí · 楼 lóu · 欠 qiàn · 氵 shui · 洲 zhōu · 活 huó · 流 liú · 澳 ào · 玩 wán · 田 tián · 界 jiè · 登 dēng · 神 shén · 篮 lán · 类 lèi · 精 jīng · 累 lèi · 绳 shéng · 网 wǎng · 脚 jiǎo · 舞 wǔ · 输 shū · 辶 chuò · 远 yuǎn · 队 duì · 雀 què · 首 shǒu · 高 gāo · 鹳 guàn</td></tr>
+<tr><td>5</td><td>久 jiǔ · 交 jiāo · 囗 wéi · 图 tú · 土 tǔ · 培 péi · 堪 kān · 尼 ní · 悉 xī · 拉 lā · 望 wàng · 树 shù · 沙 shā · 花 huā · 草 cǎo · 袋 dài · 路 lù · 近 jìn · 靠 kào · 黄 huáng · 鼠 shǔ</td></tr>
+<tr><td>6</td><td>乛 ya · 价 jià · 吉 jí · 夕 xī · 孩 hái · 定 dìng · 币 bì · 换 huàn · 服 fú · 机 jī · 民 mín · 物 wù · 百 bǎi · 示 shì · 缕 lǚ · 色 sè · 表 biǎo · 覀 xī · 讨 tǎo · 贝 bèi · 购 gòu · 超 chāo · 金 jīn · 钅 jīn · 鞋 xié</td></tr>
+<tr><td>7</td><td>与 yǔ · 亠 tóu · 划 huà · 历 lì · 原 yuán · 号 hào · 围 wéi · 夜 yè · 娥 é · 嫦 cháng · 屈 qū · 拿 ná · 舌 shé · 饣 shí</td></tr>
+<tr><td>8</td><td>业 yè · 伦 lún · 刚 gāng · 办 bàn · 墙 qiáng · 当 dāng · 彳 chì · 往 wǎng · 李 lǐ · 汪 wāng · 深 shēn · 矢 shǐ · 赠 zèng · 送 sòng</td></tr>
 </tbody></table>
 <h2>总计</h2>
 <table class="">
@@ -4154,9 +4128,9 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>extension_W</td><td>32</td></tr>
 <tr><td>band_W_total</td><td>104</td></tr>
 <tr><td>recognise_R</td><td>64</td></tr>
-<tr><td>vocabulary_rows</td><td>552</td></tr>
+<tr><td>vocabulary_rows</td><td>457</td></tr>
 <tr><td>distinct_W_cumulative_end_of_band</td><td>184</td></tr>
-<tr><td>s_support_declared</td><td>276</td></tr>
+<tr><td>s_support_declared</td><td>256</td></tr>
 </tbody></table>
 </section>
 <section class="backreview">
@@ -4219,6 +4193,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>睡觉</td><td>shuìjiào</td></tr>
 <tr><td>今天</td><td>jīntiān</td></tr>
 <tr><td>每天</td><td>měi tiān</td></tr>
+<tr><td>天</td><td>tiān</td></tr>
+<tr><td>明天</td><td>míngtiān</td></tr>
+<tr><td>昨天</td><td>zuótiān</td></tr>
+<tr><td>一天</td><td>yì tiān</td></tr>
+<tr><td>早</td><td>zǎo</td></tr>
+<tr><td>早饭</td><td>zǎofàn</td></tr>
 </tbody></table>
 <h3>我的学校</h3>
 <table class="">
@@ -4234,6 +4214,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>下课</td><td>xiàkè</td></tr>
 <tr><td>中文</td><td>Zhōngwén</td></tr>
 <tr><td>写字</td><td>xiě zì</td></tr>
+<tr><td>学</td><td>xué</td></tr>
+<tr><td>学生</td><td>xuésheng</td></tr>
+<tr><td>上学</td><td>shàng xué</td></tr>
+<tr><td>学中文</td><td>xué Zhōngwén</td></tr>
+<tr><td>校</td><td>xiào</td></tr>
+<tr><td>同</td><td>tóng</td></tr>
 </tbody></table>
 <h3>天气和季节</h3>
 <table class="">
@@ -4249,6 +4235,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>春天</td><td>chūntiān</td></tr>
 <tr><td>夏天</td><td>xiàtiān</td></tr>
 <tr><td>怎么样</td><td>zěnmeyàng</td></tr>
+<tr><td>气</td><td>qì</td></tr>
+<tr><td>很冷</td><td>hěn lěng</td></tr>
+<tr><td>太冷了</td><td>tài lěng le</td></tr>
+<tr><td>冷水</td><td>lěngshuǐ</td></tr>
+<tr><td>很热</td><td>hěn rè</td></tr>
+<tr><td>太热了</td><td>tài rè le</td></tr>
 </tbody></table>
 <h3>活动和运动</h3>
 <table class="">
@@ -4264,6 +4256,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>唱歌</td><td>chànggē</td></tr>
 <tr><td>画画</td><td>huàhuà</td></tr>
 <tr><td>星期六</td><td>xīngqīliù</td></tr>
+<tr><td>运动会</td><td>yùndònghuì</td></tr>
+<tr><td>动</td><td>dòng</td></tr>
+<tr><td>动一动</td><td>dòng yi dòng</td></tr>
+<tr><td>不动</td><td>bú dòng</td></tr>
+<tr><td>打</td><td>dǎ</td></tr>
+<tr><td>球</td><td>qiú</td></tr>
 </tbody></table>
 <h3>在澳大利亚</h3>
 <table class="">
@@ -4279,6 +4277,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>离</td><td>lí</td></tr>
 <tr><td>走路</td><td>zǒulù</td></tr>
 <tr><td>地图</td><td>dìtú</td></tr>
+<tr><td>澳大利亚</td><td>Àodàlìyà</td></tr>
+<tr><td>澳洲</td><td>Àozhōu</td></tr>
+<tr><td>中国</td><td>Zhōngguó</td></tr>
+<tr><td>墨尔本</td><td>Mò&#x27;ěrběn</td></tr>
+<tr><td>悉尼</td><td>Xīní</td></tr>
+<tr><td>大城市</td><td>dà chéngshì</td></tr>
 </tbody></table>
 <h3>购物</h3>
 <table class="">
@@ -4294,6 +4298,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>便宜</td><td>piányi</td></tr>
 <tr><td>一共</td><td>yígòng</td></tr>
 <tr><td>找钱</td><td>zhǎo qián</td></tr>
+<tr><td>买东西</td><td>mǎi dōngxi</td></tr>
+<tr><td>东西</td><td>dōngxi</td></tr>
+<tr><td>钱</td><td>qián</td></tr>
+<tr><td>多少</td><td>duōshao</td></tr>
+<tr><td>多</td><td>duō</td></tr>
+<tr><td>少</td><td>shǎo</td></tr>
 </tbody></table>
 <h3>中秋与端午</h3>
 <table class="">
@@ -4309,6 +4319,12 @@ th { background: #f5f5f5; font-weight: 600; }
 <tr><td>赛龙舟</td><td>sài lóngzhōu</td></tr>
 <tr><td>月亮</td><td>yuèliang</td></tr>
 <tr><td>过节</td><td>guò jié</td></tr>
+<tr><td>月</td><td>yuè</td></tr>
+<tr><td>饼</td><td>bǐng</td></tr>
+<tr><td>中秋</td><td>Zhōngqiū</td></tr>
+<tr><td>端午</td><td>Duānwǔ</td></tr>
+<tr><td>节</td><td>jié</td></tr>
+<tr><td>节日</td><td>jiérì</td></tr>
 </tbody></table>
 <h3>我的朋友</h3>
 <table class="">
@@ -4316,14 +4332,20 @@ th { background: #f5f5f5; font-weight: 600; }
 <th>词</th>
 <th>拼音</th>
 </tr></thead><tbody>
-<tr><td>朋友</td><td>péngyou</td></tr>
 <tr><td>好朋友</td><td>hǎo péngyou</td></tr>
-<tr><td>同学</td><td>tóngxué</td></tr>
-<tr><td>高</td><td>gāo</td></tr>
 <tr><td>矮</td><td>ǎi</td></tr>
-<tr><td>喜欢</td><td>xǐhuan</td></tr>
 <tr><td>帮助</td><td>bāngzhù</td></tr>
 <tr><td>聪明</td><td>cōngming</td></tr>
+<tr><td>老朋友</td><td>lǎo péngyou</td></tr>
+<tr><td>小朋友</td><td>xiǎopéngyou</td></tr>
+<tr><td>友好</td><td>yǒuhǎo</td></tr>
+<tr><td>很高</td><td>hěn gāo</td></tr>
+<tr><td>长高</td><td>zhǎng gāo</td></tr>
+<tr><td>很矮</td><td>hěn ǎi</td></tr>
+<tr><td>高一点</td><td>gāo yìdiǎn</td></tr>
+<tr><td>我和你</td><td>wǒ hé nǐ</td></tr>
+<tr><td>很好</td><td>hěn hǎo</td></tr>
+<tr><td>会</td><td>huì</td></tr>
 </tbody></table>
 <h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说我的一天：几点起床，几点上学，几点睡觉。<br><span class="en">I can describe my day: when I get up, when I go to school and when I go to bed.</span></li><li>我会说我的学校里有什么，我们上什么课。<br><span class="en">I can say what is in my school and what lessons we have.</span></li><li>我会说今天的天气，也会说四个季节。<br><span class="en">I can describe today&#x27;s weather and name the four seasons.</span></li><li>我会说我最喜欢的运动，也会说我会做什么。<br><span class="en">I can say which sport I like best and what I can do.</span></li><li>我会说我住在哪里，那个地方有什么。<br><span class="en">I can say where I live and what is there.</span></li><li>我会问“多少钱”，也会说“太贵了”。<br><span class="en">I can ask a price and say that something is too dear.</span></li><li>我会说中秋节和端午节：哪一天，吃什么，做什么。<br><span class="en">I can talk about Mid-Autumn and the Dragon Boat Festival: the day, the food and what people do.</span></li><li>我会说我的朋友：他多高，他会什么，我们一起做什么。<br><span class="en">I can describe a friend: how tall they are, what they can do and what we do together.</span></li><li>我会写这一册的七十二个字；做了拓展的，还会多三十二个。<br><span class="en">I can write this book&#x27;s seventy-two characters; with the extension work, thirty-two more.</span></li></ul>

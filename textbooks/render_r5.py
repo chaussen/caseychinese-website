@@ -91,6 +91,8 @@ def render_front(fm):
     ss = fm.get('s_support')
     if ss:
         out.append(h('h2', '支持字 / Supported characters'))
+        out.append(p('这些字这本书要用，可是不要求你会写。读拼音就行。', 'small'))
+        out.append(p('These characters appear in this book, but you are not expected to write them. Read them off the pinyin and keep going.', 'en'))
         if isinstance(ss, list):
             out.append(charboxes(ss))
         elif isinstance(ss, dict):
