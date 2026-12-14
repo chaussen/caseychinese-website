@@ -95,6 +95,17 @@ def render_front(fm):
             out.append(charboxes(ss))
         elif isinstance(ss, dict):
             out.append(p(ss.get('zh') or ss.get('en') or '', 'en'))
+    ip = fm.get('instruction_page')
+    if ip:
+        out.append(h('h2', esc(ip.get('title_zh','')) + ' / ' + esc(ip.get('title_en',''))))
+        if ip.get('note_zh'):
+            out.append(p(esc(ip['note_zh']), 'small'))
+        if ip.get('note_en'):
+            out.append(p(esc(ip['note_en']), 'en'))
+        rows = [[esc(x.get('zh','')), esc(x.get('pinyin',''))] for x in ip.get('rows', [])]
+        half = (len(rows) + 1) // 2
+        grid = [a + b for a, b in zip(rows, rows[half:] + [['', '']] * (len(rows) - half))]
+        out.append(table(['字', '拼音', '字', '拼音'], grid, 'lexicon'))
     pp = fm.get('pinyin_page')
     if pp:
         out.append(h('h2', esc(pp.get('title_zh', '拼音')) + ' / ' + esc(pp.get('title_en', ''))))
@@ -112,11 +123,18 @@ def render_review(b):
     if b.get('read_chars'):
         out.append(h('h3', '读一读'))
         out.append(charboxes(b['read_chars']))
+    if b.get('recap_chars'):
+        out.append(h('h3', esc(b.get('recap_label_zh', '以前学过的')) + ' · ' + esc(b.get('recap_label_en', 'From earlier'))))
+        out.append(charboxes(b['recap_chars']))
+    rw = b.get('recycle_words') or []
+    if rw:
+        out.append(h('h3', '再认一认 / Words seen again'))
+        out.append('<div class="chips">' + ''.join(f'<span class="chip">{esc(w)}</span>' for w in rw) + '</div>')
     for s in b.get('say_prompts', []):
-        out.append(zh_block(s.get('zh',''), None) + p(s.get('en',''), 'en'))
+        out.append(zh_block(s.get('zh',''), s.get('pinyin')) + p(s.get('en',''), 'en'))
     ft = b.get('find_task')
     if ft:
-        out.append(zh_block(ft.get('zh',''), None) + p(ft.get('en',''), 'en'))
+        out.append(zh_block(ft.get('zh',''), ft.get('pinyin')) + p(ft.get('en',''), 'en'))
     return '\n'.join(out)
 
 def render_recite(b):
@@ -187,7 +205,7 @@ def render_text(b):
 
 def render_culture(b):
     out = [h('h2', '文化 / Culture')]
-    out.append(zh_block(b.get('body_zh',''), None))
+    out.append(zh_block(b.get('body_zh',''), b.get('body_pinyin')))
     if b.get('body_en'):
         out.append(p(b['body_en'], 'en'))
     terms = b.get('terms', [])
@@ -204,6 +222,8 @@ KIND_ZH = {
     'find_radical': '找部首', 'fill_blank': '填一填', 'choose': '选一选', 'reorder': '排一排',
     'true_false': '对 / 不对', 'read_answer': '读一读，答一答', 'ask_answer': '问一问，答一答',
     'write_sentence': '写一写', 'translate': '翻译', 'draw_label': '画一画，写一写',
+    'listen_answer': '听一听，答一答', 'write_paragraph': '写一段话',
+    'choose_word': '选词填空', 'choose_sentence': '选句子', 'fill_word': '填词',
 }
 STREAM_ZH = {'core': '核心', 'L': '拓展'}
 TIER_ZH = {'core': '核心', 'L': '拓展'}
@@ -213,7 +233,7 @@ def render_exercises(b):
     for i in b.get('items', []):
         out.append('<div class="ex">')
         out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(KIND_ZH.get(i.get("kind",""), i.get("kind","")))} · {esc(STREAM_ZH.get(i.get("stream",""), i.get("stream","")))}</div>')
-        out.append(zh_block(i.get('prompt_zh',''), None) + p(i.get('prompt_en',''), 'en'))
+        out.append(zh_block(i.get('prompt_zh',''), i.get('prompt_pinyin')) + p(i.get('prompt_en',''), 'en'))
         if i.get('stem_zh'):
             stems = i['stem_zh'] if isinstance(i['stem_zh'], list) else [i['stem_zh']]
             for s in stems:
@@ -227,7 +247,10 @@ def render_exercises(b):
         if i.get('pairs'):
             out.append(table(['', ''], [[esc(x.get('left','')), esc(x.get('right',''))] for x in i['pairs']]))
         if i.get('script_zh'):
-            out.append(p('听力材料：' + ' / '.join(i['script_zh']), 'small'))
+            sc = i['script_zh'] if isinstance(i['script_zh'], list) else [i['script_zh']]
+            out.append(p('听力材料：' + ' / '.join(esc(x) for x in sc), 'small'))
+        if i.get('script_en'):
+            out.append(p(esc(i['script_en']), 'small'))
         if i.get('answer') is not None:
             out.append(p('答案：' + fmt_answer(i.get('answer')), 'ans'))
         if i.get('answer_note'):
@@ -259,7 +282,11 @@ def render_speaking(b):
 
 def render_ican(b):
     out = [h('h2', '这一课我会 / I can')]
-    out.append('<ul class="ican">' + ''.join(f'<li>{esc(s.get("zh",""))}<br><span class="en">{esc(s.get("en",""))}</span></li>' for s in b.get('statements', [])) + '</ul>')
+    out.append('<ul class="ican">' + ''.join(
+        f'<li>{esc(s.get("zh",""))}'
+        + (f'<div class="py">{esc(s["pinyin"])}</div>' if s.get('pinyin') else '')
+        + f'<br><span class="en">{esc(s.get("en",""))}</span></li>'
+        for s in b.get('statements', [])) + '</ul>')
     if b.get('closing_line_zh'):
         out.append(p(b['closing_line_zh'], 'small'))
     return '\n'.join(out)
@@ -270,7 +297,10 @@ def render_home(b):
         out.append(h('h3', esc(tr.get('stream',''))))
         rows = []
         for d in tr.get('days', []):
-            rows.append([esc(d.get('day','')), esc(d.get('task_zh','')), esc(d.get('task_en',''))])
+            zh = esc(d.get('task_zh',''))
+            if d.get('task_pinyin'):
+                zh += f'<div class="py">{esc(d["task_pinyin"])}</div>'
+            rows.append([esc(d.get('day','')), zh, esc(d.get('task_en',''))])
         out.append(table(['Day', '任务', 'English'], rows))
     return '\n'.join(out)
 
@@ -352,7 +382,9 @@ def render_appendix(ap):
     ss = ap.get('s_support_index', [])
     if ss:
         out.append(h('h2', '支持字'))
-        out.append(table(['课', '字'], [[esc(x.get('unit','')), esc(' '.join(x.get('characters', [])))] for x in ss]))
+        out.append(table(['课', '字'], [[esc(x.get('unit','')),
+            ' · '.join(f'{esc(c)} {esc(x["pinyin"][i])}' if x.get('pinyin') and i < len(x['pinyin']) else esc(c)
+                       for i, c in enumerate(x.get('characters', [])))] for x in ss]))
     tot = ap.get('totals')
     if tot:
         out.append(h('h2', '总计'))
@@ -427,6 +459,9 @@ th { background: #f5f5f5; font-weight: 600; }
 .unit:first-of-type { page-break-before: auto; }
 .front { page-break-after: always; }
 .unitno { color: #666; font-size: .9rem; letter-spacing: .05em; }
+.chips { display: flex; flex-wrap: wrap; gap: .3rem; margin: .3rem 0 .8rem; }
+.chip { border: 1px solid #ddd; padding: .05rem .4rem; font-size: 1.02rem; }
+table.lexicon td { font-size: 1.05rem; }
 .toc a { color: #111; text-decoration: none; }
 .toc li { margin: .2rem 0; }
 @media print { body { max-width: none; padding: 0; font-size: 11.5pt; } .card, .ex, tr { break-inside: avoid; page-break-inside: avoid; } h1, h2, h3 { break-after: avoid; page-break-after: avoid; } a { color: #000; text-decoration: none; } .unit, .appendix, .backreview { page-break-before: always; } }

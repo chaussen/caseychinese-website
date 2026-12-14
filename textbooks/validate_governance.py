@@ -207,7 +207,8 @@ def backmatter_currency(path):
     with tempfile.TemporaryDirectory() as td:
         tmp = os.path.join(td, os.path.basename(path))
         shutil.copy(path, tmp)
-        for aux in ('character_progression_v2.json', 'validate.py', 'build_backmatter.py'):
+        for aux in ('character_progression_v2.json', 'validate.py', 'build_backmatter.py',
+                    'instruction_pinyin.json', 'support_pinyin.json'):
             src = os.path.join(os.path.dirname(os.path.abspath(path)) or '.', aux)
             if os.path.exists(src):
                 shutil.copy(src, os.path.join(td, aux))
@@ -254,8 +255,13 @@ def main():
             if c['band'] == bn:
                 progW.setdefault((c['unit'], c['tier']), []).append(c['character'])
 
+        # Round 5 P7: S is cumulative within a band. A character an earlier
+        # unit declared supported stays supported for the rest of the band; it
+        # is not redeclared in every later unit's s_support.
+        _sacc = set()
         for u in units:
             n = u['unit_number']
+            _sacc |= set(u.get('s_support') or [])
             if only and n not in only:
                 continue
             tag = f"B{bn}U{n}"
@@ -304,15 +310,21 @@ def main():
                 pass  # backbone membership checked band-wide below
 
             # 4 budgets
-            nv = len(b['vocabulary']['rows'])
+            # Round 5 P2: a word is taught once. A unit whose rows no longer
+            # repeat an earlier unit's word still carries that word in
+            # review.recycle_words, and the vocab density floor counts both.
+            rv = b['review']
+            recy = rv.get('recycle_words') or []
+            nv = len(b['vocabulary']['rows']) + len(recy)
             if nv < E['vocab']:
                 errs.append(f"{tag}: vocabulary {nv} < {E['vocab']}")
             words = [r['word'] for r in b['vocabulary']['rows']]
             if len(set(words)) != len(words):
                 errs.append(f"{tag}: duplicate vocabulary word")
+            known = set(words) | set(recy)
             for w in b['vocabulary']['must_know']:
-                if w not in words:
-                    errs.append(f"{tag}: must_know '{w}' not a vocabulary row")
+                if w not in known:
+                    errs.append(f"{tag}: must_know '{w}' not a vocabulary or review word")
             ne = len(b['exercises']['items'])
             if ne < E['ex']:
                 errs.append(f"{tag}: exercises {ne} < {E['ex']}")
@@ -357,7 +369,7 @@ def main():
 
             # 7 closed vocabulary + S density
             W, R = cum_WR(prog, prior, units, n, bn)
-            S = s_set(u, instr)
+            S = s_set(u, instr) | _sacc
             strict = strict_strings(u)
             allch = [c for s in strict for c in hlist(s)]
             breach = sorted({c for c in allch if c not in W | R | S})

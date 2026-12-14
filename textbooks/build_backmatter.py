@@ -46,17 +46,12 @@ def cum_WR(prog, prior, units, n, bn):
             for b in u['blocks']:
                 if b['type'] == 'characters_core':
                     R |= set(b['recognise_row'])
-    extra = set()
-    for u in units:
-        if u['unit_number'] <= n:
-            for b in u['blocks']:
-                if b['type'] == 'vocabulary':
-                    for r in b['rows']:
-                        extra |= set(hlist(r['word']))
-                if b['type'] == 'culture':
-                    for x in (b.get('terms') or []) + (b.get('glossed') or []):
-                        extra |= set(hlist(x['zh']))
-    return W, R | set(prior) | extra
+    # Round 5: a word taught in an EARLIER unit is not part of W or R — the
+    # governance engine admits only W, R and declared support in a strict
+    # context. Declaring it in s_support is what makes it legal, so the
+    # generator must not quietly treat earlier vocabulary as known, or the
+    # declaration never happens and the engine reports a breach.
+    return W, R | set(prior)
 
 
 def s_set(u, instr):
@@ -122,6 +117,7 @@ _prior = list((d.get('assumed_prior_recognise') or {}).get('characters', []))
 _instr = list(d['s_tier_policy']['instruction_lexicon'])
 for _u in units:
     _u.pop('s_support', None)
+_acc = set()          # S characters already supported in an earlier unit of this band
 for _u in units:
     _W, _R = cum_WR(prog, _prior, units, _u['unit_number'], bn)
     _S = s_set(_u, _instr)
@@ -131,8 +127,74 @@ for _u in units:
     _cb = next(x for x in _u['blocks'] if x['type'] == 'culture')['body_zh']
     _CG = culture_glossed(_u)
     _need |= {c for c in hlist(_cb) if c not in _W | _R | _S | _CG}
+    _need -= _acc      # cumulative: do not re-declare what an earlier unit declared
     if _need:
         _u['s_support'] = sorted(_need)
+        _acc |= _need
+
+# ---------- front matter: the supported-characters page (generated) ----------
+# Round 5 P11: the four books carry identical front-matter structure and this
+# page is generated, never typed. The list is the set of characters the book
+# itself uses to speak to the student (the letter to the student and the
+# conventions table) that are not yet W or R at the start of the band.
+_fm = band['front_matter']
+_W0, _R0 = cum_WR(prog, _prior, units, 0, bn)
+_fmtxt = ''.join((_fm.get('dear_student') or {}).get('paragraphs') or [])
+_fmtxt += ''.join(c.get('zh', '') for c in (_fm.get('conventions') or []))
+_fm['s_support'] = sorted({c for c in hlist(_fmtxt)
+                           if c not in _W0 | _R0 | set(_instr)})
+
+# ---------- the one-page instruction lexicon (generated) ----------
+# Round 5 P11/P14: every book prints the same page, built from its own
+# s_tier_policy.instruction_lexicon, with the reading each character carries
+# in the book's own instruction words (instruction_pinyin.json).
+import os as _os
+_ipy = json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(path)),
+                                    'instruction_pinyin.json')))
+_lex = d['s_tier_policy']['instruction_lexicon']
+if isinstance(_lex, list):
+    _lex = ''.join(_lex)
+_fm['instruction_page'] = {
+    "generated": True,
+    "title_zh": "书上跟你说话的字",
+    "title_en": "The characters this book uses to talk to you",
+    "note_zh": "这些字只用来说清楚要你做什么。它们每次都带拼音，你不用会写。",
+    "note_en": "These characters tell you what to do. They carry pinyin everywhere they appear, and you never have to write them.",
+    "rows": [{"zh": c, "pinyin": _ipy.get(c, "")} for c in _lex],
+}
+
+# ---------- unit review rows (generated, R5 P5 + P2) ----------
+# read_chars: every character the previous unit taught (core + extension).
+# Book boundaries carry over (B2U1 reviews B1U8); B1U1 keeps what was signed.
+# recycle_words: every word an earlier unit of this book taught and this unit
+# prints again, in the order it was first taught. These are the words a unit
+# recycles; they no longer get a second row in vocabulary.rows.
+
+
+def _cx(u):
+    return ([c['character'] for c in blk(u, 'characters_core')['cards']]
+            + [c['character'] for c in blk(u, 'extension')['cards']])
+
+
+_prev = None
+if bn > 1:
+    import os
+    _pp = os.path.join(os.path.dirname(os.path.abspath(path)),
+                       'content_b%d.json' % (bn - 1))
+    if os.path.exists(_pp):
+        _prev = _cx(json.load(open(_pp))['bands'][0]['units'][-1])
+
+_taught = {}
+for _u in units:
+    _rv = blk(_u, 'review')
+    if _prev is not None:
+        _rv['read_chars'] = list(_prev)
+    _prev = _cx(_u)
+    _str = ''.join(strict_strings(_u))
+    _rv['recycle_words'] = sorted((w for w in _taught if w in _str),
+                                  key=lambda w: _taught[w])
+    for _r in blk(_u, 'vocabulary')['rows']:
+        _taught.setdefault(_r['word'], _u['unit_number'])
 
 # ---------- contents (generated) ----------
 band['front_matter']['contents'] = {
@@ -220,7 +282,18 @@ radicals = [{"unit": u['unit_number'], "radical": blk(u, 'extension')['radical_c
 # below the cohort's level at Band 4 — see qa-protocol / Oracle v1.3 D3 register note).
 # radicals is therefore [] for band 4; appendix['radical_corners'] is an honest empty list.
 
-s_support = [{"unit": u['unit_number'], "characters": u.get('s_support', [])} for u in units]
+# Round 5 P12/P7: every support character is printed with its reading, so a
+# word the book has to use but does not teach is readable on the page. The
+# readings live in support_pinyin.json (written by pinyin_gen.py); a character
+# with no entry prints bare rather than with a guessed reading.
+try:
+    _spy = json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(path)),
+                                        'support_pinyin.json')))
+except Exception:
+    _spy = {}
+s_support = [{"unit": u['unit_number'], "characters": u.get('s_support', []),
+              "pinyin": [_spy.get(c, '') for c in u.get('s_support', [])]}
+             for u in units]
 
 band['back_matter'] = band.get('back_matter', {})
 band['back_matter']['appendix'] = {

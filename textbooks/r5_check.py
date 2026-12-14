@@ -111,10 +111,22 @@ def check_book(b, only=None):
 
 def check_currency(b):
     """Regenerate the back matter in a temp copy and diff it (R1-B11-D9-001)."""
-    names = (f'content_b{b}.json', 'character_progression_v2.json', 'build_backmatter.py')
+    # The generator now reads instruction_pinyin.json (the printed instruction
+    # lexicon, R5 P14) and the previous band's content file (review.read_chars
+    # carries across a book boundary, R5 P5), so the temp copy must carry both.
+    names = (f'content_b{b}.json', 'character_progression_v2.json',
+             'build_backmatter.py', 'instruction_pinyin.json',
+             'support_pinyin.json')
+    aux = [f'content_b{n}.json' for n in range(1, b)]
     with tempfile.TemporaryDirectory() as td:
         for f in names:
-            shutil.copy(os.path.join(BASE, f), os.path.join(td, f))
+            src = os.path.join(BASE, f)
+            if os.path.exists(src):
+                shutil.copy(src, os.path.join(td, f))
+        for f in aux:
+            src = os.path.join(BASE, f)
+            if os.path.exists(src):
+                shutil.copy(src, os.path.join(td, f))
         r = subprocess.run([sys.executable, 'build_backmatter.py', names[0]],
                            cwd=td, capture_output=True, text=True)
         if r.returncode != 0:
