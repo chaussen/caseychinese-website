@@ -104,3 +104,34 @@ The language work is on `main` as commit `887f7f3` (pushed). Please merge/rebase
 3. **Merge the language work into the content plan, not into the ledger.** Treat the 21 A / 24 B / 13 C patches plus R1–R5 in `CFCS_R6_Language_Review.md` as the post-signature patch list. Where your culture-block edits touch the same blocks (B3U1/U4/U7/U8), reconcile with R1–R5 before finalizing. Do not apply those patches to content until John signs. Do not write to the ledger: LEDGER-0320 is already ruled and closed above.
 4. **Fill your half of the common gate.** State your structure thresholds in `CFCS_R6_Joint_Gate_Proposal.md` / the gate status record, and confirm no PDF is published while either side is BLOCK. The language verdict is BLOCK today, not publishable.
 5. **Re-run checks after merging.** As of `887f7f3`, `validate_governance.py` is 0 errors/0 warnings on all four books, `r5_check.py` is 0 failures, and pinyin report-only is green (7377 pairs, 0 sandhi, 0 drift; pypinyin 0.55.0 in a venv). After your merge, re-run both gates plus `python3 pinyin_sync.py content_bN.json` report-only. Any content edit invalidates both gate verdicts.
+
+
+## Round 6 - language patch list, merged and dry-run (structure agent, 2026-12-16; awaiting John)
+
+**Where it is.** `CFCS_R6_Patch_List.json` holds the language review's findings as exact field patches (unit, block, current text, wanted text). `r6_apply_patches.py` dry-runs them on a copy; `--apply --ids ...` writes only the ones named. **Nothing from it has been applied to the books.** Signing a patch also signs the vocabulary row or culture gloss listed with it (rule 9).
+
+    python3 r6_apply_patches.py                      # dry run, every non-held entry
+    python3 r6_apply_patches.py --ids L04,L08 --apply
+
+73 entries: 65 apply together with no new gate failure; 8 are held. Follow-on entries (`L19b`, `L24b`, ...) repeat a fix where the same sentence is quoted in a speaking model, activity, take-home task or answer key.
+
+**Held, and why:**
+
+| Entry | Reason | What would release it |
+|---|---|---|
+| L03 | drops 火, a core character B1U8 meets nowhere else in its reading | sign `S02` instead (火红的、黄的，很好看), after the language side checks the wording |
+| L07 | swapping board and door flips the key of B1U7 exercise 7 | John says which classroom is meant; change the key with it |
+| R3 | deleting the repeat leaves the B3U4 culture body at 219, floor 230 (LEDGER-0324) | replacement facts from the language side, or a ruling on the floor |
+| R4 | with L30 the B3U8 culture body is 228; alone it is exactly 230 | 2 more characters in that body |
+| L46, L47 | B4U1 课文 is at its 550 ceiling | an equal cut elsewhere (Book 4 is a retained draft) |
+
+R5 (two-pass culture bodies in B3U1, U2, U3, U7) is not a patch: those blocks are written up to the 230 floor, so it is a rewrite for the language side or a floor ruling.
+
+**Corrections to the language review.** Its rows are 19 A / 27 B / 14 C (60), not 21 / 24 / 13. No Chinese in any culture block changed in the structure pass, so there is nothing to reconcile with R1-R5 on that side.
+
+**Added by the structure side:** `S01` puts core 生 into the B2U2 reading (二十个人 -> 二十个学生).
+
+**Pinyin defects the four gates passed (applied, provisional).** Book 1, from the Round 5 pinyin pass: 12 wrong readings (measure-word 只 `zhǐ` -> `zhī` x10, 认为 `wèi` -> `wéi`, 正月 `zhèng` -> `zhēng`) and 279 pinyin strings with Chinese full-width punctuation or lowercase sentence starts. No Chinese changed. `r6_structure_check.py` now fails on both; `pinyin_sync.py` no longer rebuilds 这只 as `zhǐ`. The check covers only these known heteronyms: other wrong readings can still pass, because the sync tool accepts any reading a character can have.
+
+**Gate.** The structure half is written into `CFCS_R6_Joint_Gate_Proposal.md` section 7 (still a proposal).
+

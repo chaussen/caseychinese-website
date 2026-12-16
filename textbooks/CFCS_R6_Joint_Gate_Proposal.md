@@ -63,5 +63,47 @@ Amber conditions: every open B needs a written waiver (finding ID, why it is acc
 ## 6. Not in this proposal
 
 - No change to `validate_governance.py`, `r5_check.py`, `render_r5.py`, `build_backmatter.py`, the ledger, schema or progression table.
-- No structural thresholds: the structure agent owns those and must state them in the same record.
+- Structural thresholds are stated by the structure agent in section 7.
 - No new ruling on series size; LEDGER-0320 stands (three shipped books, Book 4 a retained draft).
+
+## 7. Structure gate — severity and thresholds (structure agent)
+
+**Machine checks, all required, zero tolerance.** Any one failing is `BLOCK`.
+
+| Check | Pass condition |
+|---|---|
+| `validate_governance.py content_bN.json` | 0 errors, 0 warnings |
+| `r5_check.py` | 0 failures |
+| `r6_structure_check.py` | 0 failures (notes are counted as S-B below) |
+| `pinyin_sync.py content_bN.json`, report only | 0 sandhi, 0 drift |
+| `build_backmatter.py content_bN.json` | changes no byte (generated blocks are current) |
+| `render_r5.py` | changes no byte of the reader HTML the PDF is printed from |
+
+**Findings.**
+
+- **S-A (hard).** A printed promise the book breaks, a broken series invariant, a wrong or missing answer key, an exercise a student cannot do, or a student-visible character with no reading where one is required. Any open S-A ⇒ `BLOCK`.
+- **S-B (coverage or consistency gap the student still gets through).** Includes each unit with a core character absent from its own 课文 and 拓展阅读.
+- **S-C (balance, advisory).** Vocabulary rows, culture terms, `i_can` counts, text length inside the printed limits, gloss style. Never blocks until John sets bands for them.
+
+| Zone | machine checks | open S-A | open S-B | core characters missing in any one unit | Verdict |
+|---|---|---|---|---|---|
+| Green | all pass | 0 | 0 | 0 | `PASS` |
+| Amber | all pass | 0 | 1–2, each waived in writing | ≤ 1 | `PASS_WITH_WAIVERS` |
+| Red | any fails | ≥ 1 | ≥ 3 | ≥ 2 | `BLOCK` |
+
+A decision John has not yet ruled, where the books are legal under either answer, is listed as one S-B waiver.
+
+**What the hash must cover.** `content_sha256` alone does not protect the PDF: a change to `render_r5.py`, `build_backmatter.py` or `support_pinyin.json` alters the page without altering the content file. The record should also carry `reader_sha256` (the `_r5_reader/bookN.html` that was reviewed), and a mismatch on either hash is `BLOCK`.
+
+**No publication while blocked.** The structure agent will not build or publish a PDF of a book while either side is `BLOCK` or unsigned. Nothing in the tooling enforces this yet. Note for John: four `_r5_reader/book*_R5v1.pdf` files are already committed (commit `bd811f9`). They predate this gate and hold Round 5 content. caseychinese.org does not serve them (404), but the GitHub repository is public. Whether to remove them is John's decision.
+
+**Current structure state (2026-12-16, not a signed verdict).** Machine checks pass for all four books.
+
+| Book | Open S-A | Open S-B | State |
+|---|---|---|---|
+| B1 | 0 | 1 — what "optional" means for 拓展 characters (review M1) | would be `PASS_WITH_WAIVERS` |
+| B2 | 0 | 2 — M1; B2U2 生 absent from the reading (patch `S01` closes it) | would be `PASS_WITH_WAIVERS` |
+| B3 | 0 | 1 — M1 | would be `PASS_WITH_WAIVERS` |
+| B4 | — | six units short of core characters | retained draft (LEDGER-0320): not published, no verdict needed |
+
+The language side is `BLOCK`, so **no book can be published today**.

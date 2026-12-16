@@ -1,0 +1,1151 @@
+{
+ "_about": "Round 6 language patches as exact field patches. Source: CFCS_R6_Language_Review.md. Nothing here is applied until John signs. Apply with r6_apply_patches.py.",
+ "patches": [
+  {
+   "id": "L01",
+   "severity": "A",
+   "book": 1,
+   "unit": 4,
+   "block": "culture",
+   "current": "不是用“头”想的",
+   "wanted": "不是用“脑”想的",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "glossed",
+     "zh": "脑",
+     "pinyin": "nǎo",
+     "en": "brain, mind"
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "severity": "B",
+   "book": 1,
+   "unit": 5,
+   "block": "text",
+   "current": "它们的毛是黑白的",
+   "wanted": "它们的羽毛是黑白的",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "羽毛",
+     "pinyin": "yǔmáo",
+     "meaning_en": "feathers",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "severity": "B",
+   "book": 1,
+   "unit": 8,
+   "block": "text",
+   "current": "火红火红的，很好看",
+   "wanted": "红的、黄的、蓝的，很好看",
+   "expect": 1,
+   "status": "hold",
+   "note": "drops 火, a core character of B1U8 found nowhere else in the unit reading; S02 is an alternative that keeps it"
+  },
+  {
+   "id": "L03b",
+   "severity": "B",
+   "book": 1,
+   "unit": 8,
+   "block": "speaking",
+   "current": "火红火红的，很好看",
+   "wanted": "红的、黄的、蓝的，很好看",
+   "expect": 1,
+   "status": "hold",
+   "follows": "L03",
+   "note": "drops 火, a core character of B1U8 found nowhere else in the unit reading; S02 is an alternative that keeps it"
+  },
+  {
+   "id": "L04",
+   "severity": "C",
+   "book": 1,
+   "unit": 6,
+   "block": "culture",
+   "current": "一只手就可以吃",
+   "wanted": "一只手就能吃",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L05",
+   "severity": "A",
+   "book": 1,
+   "unit": 7,
+   "block": "culture",
+   "current": "学写中文字",
+   "wanted": "学写汉字",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "glossed",
+     "zh": "汉字",
+     "pinyin": "Hànzì",
+     "en": "Chinese characters"
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "severity": "C",
+   "book": 1,
+   "unit": 3,
+   "block": "culture",
+   "current": "不用白花，也不用白色的信封",
+   "wanted": "不用白色的花，也不用白色的信封",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L07",
+   "severity": "C",
+   "book": 1,
+   "unit": 7,
+   "block": "text",
+   "current": "前面是门，后面是黑板。",
+   "wanted": "前面是黑板，后面是门。",
+   "expect": 1,
+   "status": "hold",
+   "note": "swapping board and door flips the key of B1U7 exercise 7 (教室的门在前面 = 对); needs John to say which classroom is meant"
+  },
+  {
+   "id": "L07b",
+   "severity": "C",
+   "book": 1,
+   "unit": 7,
+   "block": "activity",
+   "current": "前面是门，后面是黑板。",
+   "wanted": "前面是黑板，后面是门。",
+   "expect": 1,
+   "status": "hold",
+   "follows": "L07",
+   "note": "swapping board and door flips the key of B1U7 exercise 7 (教室的门在前面 = 对); needs John to say which classroom is meant"
+  },
+  {
+   "id": "L08",
+   "severity": "A",
+   "book": 2,
+   "unit": 2,
+   "block": "culture",
+   "current": "有一个老话",
+   "wanted": "有一句老话",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "glossed",
+     "zh": "一句",
+     "pinyin": "yí jù",
+     "en": "one (saying, sentence)"
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "severity": "A",
+   "book": 2,
+   "unit": 3,
+   "block": "culture",
+   "current": "看太阳走出来的",
+   "wanted": "根据太阳的位置定出来的",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "glossed",
+     "zh": "根据",
+     "pinyin": "gēnjù",
+     "en": "according to"
+    },
+    {
+     "to": "glossed",
+     "zh": "位置",
+     "pinyin": "wèizhì",
+     "en": "position"
+    },
+    {
+     "to": "glossed",
+     "zh": "定",
+     "pinyin": "dìng",
+     "en": "to fix, to decide"
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "severity": "B",
+   "book": 2,
+   "unit": 4,
+   "block": "culture",
+   "current": "两个人一人在一头",
+   "wanted": "两个人一人站一头",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "glossed",
+     "zh": "站",
+     "pinyin": "zhàn",
+     "en": "to stand"
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "severity": "B",
+   "book": 2,
+   "unit": 7,
+   "block": "culture",
+   "current": "不是我们上学用的那一个",
+   "wanted": "不是我们平时用的那一种日历",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "glossed",
+     "zh": "平时",
+     "pinyin": "píngshí",
+     "en": "usually, ordinarily"
+    },
+    {
+     "to": "glossed",
+     "zh": "一种",
+     "pinyin": "yì zhǒng",
+     "en": "a kind of"
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "severity": "B",
+   "book": 2,
+   "unit": 8,
+   "block": "culture",
+   "current": "一起做工作的",
+   "wanted": "一起工作的",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L13",
+   "severity": "A",
+   "book": 2,
+   "unit": 6,
+   "block": "text",
+   "current": "收钱的纸上写着六十元五角",
+   "wanted": "小票上写着六十元五角",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "小票",
+     "pinyin": "xiǎopiào",
+     "meaning_en": "receipt",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "severity": "A",
+   "book": 2,
+   "unit": 4,
+   "block": "extension",
+   "current": "会唱歌，也是会。",
+   "wanted": "会唱歌，也是一种本事。",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "一种",
+     "pinyin": "yì zhǒng",
+     "meaning_en": "a kind of",
+     "tier": "L"
+    },
+    {
+     "to": "vocabulary",
+     "word": "本事",
+     "pinyin": "běnshi",
+     "meaning_en": "a skill, an ability",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "severity": "B",
+   "book": 2,
+   "unit": 4,
+   "block": "extension",
+   "current": "可是我没有走。",
+   "wanted": "可是我没有停下来走。",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "停",
+     "pinyin": "tíng",
+     "meaning_en": "to stop",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L16",
+   "severity": "B",
+   "book": 2,
+   "unit": 3,
+   "block": "text",
+   "current": "天气怎么样，谁也不知道。",
+   "wanted": "天气会怎么样，谁也说不准。",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "说不准",
+     "pinyin": "shuō bu zhǔn",
+     "meaning_en": "hard to say",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L17",
+   "severity": "B",
+   "book": 2,
+   "unit": 2,
+   "block": "extension",
+   "current": "门口有一张纸，上面写着",
+   "wanted": "门上贴着一张纸，上面写着",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L18",
+   "severity": "A",
+   "book": 2,
+   "unit": 1,
+   "block": "text",
+   "current": "我先写老师给的中文字",
+   "wanted": "我先写老师留的汉字",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "留",
+     "pinyin": "liú",
+     "meaning_en": "to set (homework)",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L19",
+   "severity": "C",
+   "book": 2,
+   "unit": 7,
+   "block": "text",
+   "current": "坐在门外",
+   "wanted": "坐在院子里",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "院子",
+     "pinyin": "yuànzi",
+     "meaning_en": "yard, courtyard",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L19b",
+   "severity": "C",
+   "book": 2,
+   "unit": 7,
+   "block": "activity",
+   "current": "坐在门外",
+   "wanted": "坐在院子里",
+   "expect": 1,
+   "status": "awaiting signature",
+   "follows": "L19",
+   "note": "same sentence repeated in this block; follows L19"
+  },
+  {
+   "id": "L19c",
+   "severity": "C",
+   "book": 2,
+   "unit": 7,
+   "block": "speaking",
+   "current": "坐在门外",
+   "wanted": "坐在院子里",
+   "expect": 1,
+   "status": "awaiting signature",
+   "follows": "L19",
+   "note": "same sentence repeated in this block; follows L19"
+  },
+  {
+   "id": "L20",
+   "severity": "C",
+   "book": 2,
+   "unit": 6,
+   "block": "extension",
+   "current": "要的东西多，钱少，就要想一想",
+   "wanted": "想要的东西多，钱又少，就要想一想",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L21",
+   "severity": "C",
+   "book": 2,
+   "unit": 7,
+   "block": "extension",
+   "current": "就是记住这一个人",
+   "wanted": "就是为了记住这个人",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L22",
+   "severity": "C",
+   "book": 2,
+   "unit": 8,
+   "block": "extension",
+   "current": "来了两个星期。",
+   "wanted": "来了才两个星期。",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L23",
+   "severity": "C",
+   "book": 2,
+   "unit": 3,
+   "block": "extension",
+   "current": "堆雪人：两只手，一个大头。",
+   "wanted": "堆雪人。先堆一个大雪球当身子，再堆一个小雪球当头，还要两只手。",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "当",
+     "pinyin": "dāng",
+     "meaning_en": "to serve as",
+     "tier": "L"
+    },
+    {
+     "to": "vocabulary",
+     "word": "身子",
+     "pinyin": "shēnzi",
+     "meaning_en": "body",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L24",
+   "severity": "A",
+   "book": 3,
+   "unit": 7,
+   "block": "text",
+   "current": "很久很久才会不见",
+   "wanted": "很久很久才会消失",
+   "expect": 1,
+   "status": "awaiting signature",
+   "note": "second of the two suggestions: it matches the English stem \"disappear\" in exercise 12",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "消失",
+     "pinyin": "xiāoshī",
+     "meaning_en": "to disappear",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L24b",
+   "severity": "A",
+   "book": 3,
+   "unit": 7,
+   "block": "exercises",
+   "current": "很久很久才会不见",
+   "wanted": "很久很久才会消失",
+   "expect": 1,
+   "status": "awaiting signature",
+   "follows": "L24",
+   "note": "answer key of the translation item quotes the sentence; second of the two suggestions: it matches the English stem \"disappear\" in exercise 12"
+  },
+  {
+   "id": "L25",
+   "severity": "B",
+   "book": 3,
+   "unit": 2,
+   "block": "text",
+   "current": "身体不会好",
+   "wanted": "对身体不好",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L26",
+   "severity": "B",
+   "book": 3,
+   "unit": 6,
+   "block": "text",
+   "current": "晚上还要看信息",
+   "wanted": "晚上还要看邮件",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L27",
+   "severity": "B",
+   "book": 3,
+   "unit": 6,
+   "block": "extension",
+   "current": "远的地方的人",
+   "wanted": "远方的人",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L28",
+   "severity": "B",
+   "book": 3,
+   "unit": 6,
+   "block": "extension",
+   "current": "写信的人天天看门口",
+   "wanted": "写信的人天天看信箱",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "信箱",
+     "pinyin": "xìnxiāng",
+     "meaning_en": "letterbox",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L29",
+   "severity": "B",
+   "book": 3,
+   "unit": 7,
+   "block": "text",
+   "current": "对应的垃圾桶",
+   "wanted": "相应的桶里",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "相应",
+     "pinyin": "xiāngyìng",
+     "meaning_en": "matching, corresponding",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L30",
+   "severity": "B",
+   "book": 3,
+   "unit": 8,
+   "block": "culture",
+   "current": "答对了有小东西送你",
+   "wanted": "答对了有小奖品",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "glossed",
+     "zh": "奖品",
+     "pinyin": "jiǎngpǐn",
+     "en": "a prize"
+    }
+   ]
+  },
+  {
+   "id": "L31",
+   "severity": "A",
+   "book": 3,
+   "unit": 1,
+   "block": "extension",
+   "current": "有一楼和二楼",
+   "wanted": "只有两层",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "层",
+     "pinyin": "céng",
+     "meaning_en": "storey, floor",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L32",
+   "severity": "B",
+   "book": 3,
+   "unit": 5,
+   "block": "text",
+   "current": "心里想的，都放到故事里",
+   "wanted": "心里想的东西，都放到故事里",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L33",
+   "severity": "B",
+   "book": 3,
+   "unit": 5,
+   "block": "extension",
+   "current": "门口一下子就不亮了",
+   "wanted": "门口一下子就黑了",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "黑",
+     "pinyin": "hēi",
+     "meaning_en": "dark, black",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L34",
+   "severity": "C",
+   "book": 3,
+   "unit": 2,
+   "block": "extension",
+   "current": "我想学爷爷，做一个健康的人",
+   "wanted": "我想像爷爷那样，做一个健康的人",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "像",
+     "pinyin": "xiàng",
+     "meaning_en": "like, to be like",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L35",
+   "severity": "A",
+   "book": 4,
+   "unit": 7,
+   "block": "text",
+   "current": "他很晚了还没有睡",
+   "wanted": "已经很晚了，他还没有睡",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L35b",
+   "severity": "A",
+   "book": 4,
+   "unit": 7,
+   "block": "take_home",
+   "current": "他很晚了还没有睡",
+   "wanted": "已经很晚了，他还没有睡",
+   "expect": 1,
+   "status": "awaiting signature",
+   "follows": "L35",
+   "note": "take-home task quotes the sentence"
+  },
+  {
+   "id": "L36",
+   "severity": "A",
+   "book": 4,
+   "unit": 3,
+   "block": "extension",
+   "current": "我反问妈妈",
+   "wanted": "我问妈妈",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L37",
+   "severity": "A",
+   "book": 4,
+   "unit": 4,
+   "block": "extension",
+   "current": "最有用的一件东西",
+   "wanted": "最珍贵的一件东西",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "珍贵",
+     "pinyin": "zhēnguì",
+     "meaning_en": "precious",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L38",
+   "severity": "A",
+   "book": 4,
+   "unit": 1,
+   "block": "extension",
+   "current": "最想做的是画家",
+   "wanted": "最想当的是画家",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L39",
+   "severity": "A",
+   "book": 4,
+   "unit": 1,
+   "block": "extension",
+   "current": "一大本纸",
+   "wanted": "一大沓画纸",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "沓",
+     "pinyin": "dá",
+     "meaning_en": "a stack (of paper)",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L40",
+   "severity": "A",
+   "book": 4,
+   "unit": 1,
+   "block": "extension",
+   "current": "两条路都走得到",
+   "wanted": "两条路都走得通",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L41",
+   "severity": "B",
+   "book": 4,
+   "unit": 1,
+   "block": "extension",
+   "current": "最喜欢的不是画，是我愿意",
+   "wanted": "最喜欢的不是画画，而是",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "而是",
+     "pinyin": "érshì",
+     "meaning_en": "but rather",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L42",
+   "severity": "B",
+   "book": 4,
+   "unit": 1,
+   "block": "extension",
+   "current": "这句话，现在她对我们说了很多次",
+   "wanted": "这句话，她常常对我们说",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L43",
+   "severity": "B",
+   "book": 4,
+   "unit": 1,
+   "block": "extension",
+   "current": "一大本画。",
+   "wanted": "一大本画册。",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "画册",
+     "pinyin": "huàcè",
+     "meaning_en": "a picture album",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L44",
+   "severity": "A",
+   "book": 4,
+   "unit": 1,
+   "block": "extension",
+   "current": "会不会还在你的将来里",
+   "wanted": "会不会还是你将来想做的一件事",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L45",
+   "severity": "B",
+   "book": 4,
+   "unit": 1,
+   "block": "text",
+   "current": "先看见自己的兴趣",
+   "wanted": "先看清自己的兴趣",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "看清",
+     "pinyin": "kànqīng",
+     "meaning_en": "to see clearly",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L46",
+   "severity": "C",
+   "book": 4,
+   "unit": 1,
+   "block": "text",
+   "current": "哪一个是我的将来",
+   "wanted": "哪一个会是我的将来",
+   "expect": 1,
+   "status": "hold",
+   "note": "B4U1 课文 is at its 550 ceiling and this makes it 551; needs an equal cut elsewhere (Book 4 is a retained draft)"
+  },
+  {
+   "id": "L47",
+   "severity": "B",
+   "book": 4,
+   "unit": 1,
+   "block": "text",
+   "current": "这对你们是一个挑战",
+   "wanted": "这对你们来说是一个挑战",
+   "expect": 1,
+   "status": "hold",
+   "note": "B4U1 课文 is at its 550 ceiling and this makes it 552; needs an equal cut elsewhere (Book 4 is a retained draft)"
+  },
+  {
+   "id": "L48",
+   "severity": "B",
+   "book": 4,
+   "unit": 2,
+   "block": "text",
+   "current": "画了一个图",
+   "wanted": "画了一幅图",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "幅",
+     "pinyin": "fú",
+     "meaning_en": "measure word for pictures",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L49",
+   "severity": "C",
+   "book": 4,
+   "unit": 2,
+   "block": "text",
+   "current": "一条一条地查",
+   "wanted": "逐条核对",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "逐条",
+     "pinyin": "zhútiáo",
+     "meaning_en": "item by item",
+     "tier": "L"
+    },
+    {
+     "to": "vocabulary",
+     "word": "核对",
+     "pinyin": "héduì",
+     "meaning_en": "to check against",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "id": "L50",
+   "severity": "B",
+   "book": 4,
+   "unit": 3,
+   "block": "extension",
+   "current": "把米和饼放到袋子里",
+   "wanted": "把米和面放到袋子里",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L51",
+   "severity": "B",
+   "book": 4,
+   "unit": 4,
+   "block": "text",
+   "current": "两千多年以前的人，用手一个一个做出来的",
+   "wanted": "是两千多年以前的人用手一个一个做出来的",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L52",
+   "severity": "B",
+   "book": 4,
+   "unit": 4,
+   "block": "extension",
+   "current": "让它再走一个世纪",
+   "wanted": "让它再传一个世纪",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L53",
+   "severity": "C",
+   "book": 4,
+   "unit": 4,
+   "block": "text",
+   "current": "读史书的道理",
+   "wanted": "读史书的意义",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L54",
+   "severity": "A",
+   "book": 4,
+   "unit": 5,
+   "block": "culture",
+   "current": "我们考的不是高考",
+   "wanted": "我们没有高考",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L55",
+   "severity": "B",
+   "book": 4,
+   "unit": 5,
+   "block": "culture",
+   "current": "但是不允许女性应考。一千三百年里，没有出一个女状元。",
+   "wanted": "但是那个时候，女性不允许应考。一千三百年里，没有出过一个女状元。",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L56",
+   "severity": "C",
+   "book": 4,
+   "unit": 5,
+   "block": "culture",
+   "current": "很多还是那句老话",
+   "wanted": "很多还是那句话",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L57",
+   "severity": "A",
+   "book": 4,
+   "unit": 6,
+   "block": "culture",
+   "current": "维多利亚立法向上岸的中国人",
+   "wanted": "维多利亚通过法律，向上岸的中国人",
+   "expect": 1,
+   "status": "awaiting signature",
+   "adds": [
+    {
+     "to": "glossed",
+     "zh": "通过",
+     "pinyin": "tōngguò",
+     "en": "to pass (a law)"
+    },
+    {
+     "to": "glossed",
+     "zh": "法律",
+     "pinyin": "fǎlǜ",
+     "en": "law"
+    }
+   ]
+  },
+  {
+   "id": "L58",
+   "severity": "A",
+   "book": 4,
+   "unit": 8,
+   "block": "culture",
+   "current": "不是外国来的事",
+   "wanted": "不是外国才有的事",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "L59",
+   "severity": "B",
+   "book": 4,
+   "unit": 8,
+   "block": "extension",
+   "current": "台下的几十个人都被吸引住了，我先说了一句：“我弟弟四岁，他每天晚上要听三个故事，一个也不能少。”",
+   "wanted": "我先说了一句：“我弟弟四岁，他每天晚上要听三个故事，一个也不能少。”台下的几十个人都被吸引住了。",
+   "expect": 1,
+   "status": "awaiting signature",
+   "note": "review quoted this with an ellipsis; exact text filled in"
+  },
+  {
+   "id": "L60",
+   "severity": "C",
+   "book": 4,
+   "unit": 5,
+   "block": "text",
+   "current": "工作是两个人的事",
+   "wanted": "工作是两方的事",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "R1",
+   "severity": "A",
+   "book": 3,
+   "unit": 7,
+   "block": "extension",
+   "current": "鱼开了口，一下就把它吃了进去。",
+   "wanted": "",
+   "expect": 1,
+   "status": "awaiting signature",
+   "note": "the first telling reads 鱼以为…开了口, so this string occurs once"
+  },
+  {
+   "id": "R2",
+   "severity": "A",
+   "book": 3,
+   "unit": 4,
+   "block": "extension",
+   "current": "南方人说的也是汉语，可是很多地方说的话跟普通话很不一样。",
+   "wanted": "",
+   "expect": 1,
+   "status": "awaiting signature"
+  },
+  {
+   "id": "R3",
+   "severity": "A",
+   "book": 3,
+   "unit": 4,
+   "block": "culture",
+   "current": "中国的首都是北京。北京在北边，南京在南边，两个城市的名字里都有一个方向字。",
+   "wanted": "",
+   "expect": 1,
+   "status": "hold",
+   "note": "deleting the repeat takes the culture body under the signed 230-character floor (LEDGER-0324 P4); needs replacement facts or a ruling"
+  },
+  {
+   "id": "R4",
+   "severity": "A",
+   "book": 3,
+   "unit": 8,
+   "block": "culture",
+   "current": "北方人除夕包饺子，南方人做别的吃的。",
+   "wanted": "",
+   "expect": 1,
+   "status": "hold",
+   "note": "passes alone (body lands exactly on the 230 floor) but not together with L30 in the same block, which gives 228; needs 2 more characters or a ruling"
+  },
+  {
+   "id": "S01",
+   "severity": "structure",
+   "book": 2,
+   "unit": 2,
+   "block": "extension",
+   "current": "二十个人的名字",
+   "wanted": "二十个学生的名字",
+   "expect": 1,
+   "status": "awaiting signature",
+   "note": "structure side: core character 生 is otherwise absent from the B2U2 reading; independent of L17 in the same sentence"
+  },
+  {
+   "severity": "structure",
+   "book": 1,
+   "unit": 8,
+   "current": "火红火红的，很好看",
+   "wanted": "火红的、黄的，很好看",
+   "expect": 1,
+   "status": "awaiting signature",
+   "id": "S02",
+   "block": "text",
+   "note": "alternative to L03: same length as today (B1U8 课文 is one character under its ceiling) and keeps core 火; wording needs the language side to agree",
+   "adds": [
+    {
+     "to": "vocabulary",
+     "word": "黄",
+     "pinyin": "huáng",
+     "meaning_en": "yellow",
+     "tier": "L"
+    }
+   ]
+  },
+  {
+   "severity": "structure",
+   "book": 1,
+   "unit": 8,
+   "current": "火红火红的，很好看",
+   "wanted": "火红的、黄的，很好看",
+   "expect": 1,
+   "status": "awaiting signature",
+   "id": "S02b",
+   "block": "speaking",
+   "follows": "S02",
+   "note": "same sentence in the speaking model"
+  }
+ ],
+ "review_counts": {
+  "field_patches": 60,
+  "A": 19,
+  "B": 27,
+  "C": 14,
+  "same_block_duplicates": 5,
+  "note": "the review summary says A 21 / B 24 / C 13; these are the counts of its rows"
+ },
+ "not_a_patch": {
+  "R5": "two-pass culture bodies in B3U1, U2, U3, U7: a rewrite, not a deletion, for the same 230 floor reason"
+ }
+}
