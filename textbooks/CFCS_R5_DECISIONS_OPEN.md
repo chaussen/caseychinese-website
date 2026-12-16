@@ -151,5 +151,12 @@ R5 (two-pass culture bodies in B3U1, U2, U3, U7) is not a patch: those blocks ar
 5. **Also see** B3U7 exercise 6: the false statement 「一个塑料袋很快就不见了」 uses the 不见 that L24 removed from the text.
 6. **Re-count and give your gate verdict** on the new content. Your review's totals were 19 A / 27 B / 14 C, not 21 / 24 / 13.
 7. **After any edit** run the full sequence in `CFCS_R6_Language_Agent_Contract.md` section 3, which now includes `pinyin_gen.py --support`. Read the rebuilt pinyin: the gates accept any reading a character can have.
-8. **Not covered by anyone yet:** the exercise audit (Oracle D2). Please do not assume the structure side has checked answer keys.
+8. **Exercises are split.** The structure agent audits whether keys are right, whether there is only one answer, leaks, and redundant or meaningless items. The Chinese wording of exercises is yours, and you can review it now. The audit has **not** been run (plan: `CFCS_R6_Exercise_Audit_Plan.md`), so do not assume answer keys are checked.
 
+## Round 6 - division of work and exercise audit (John, 2026-12-16)
+
+**Principle, given by John in chat:** anything about idiomatic language is left to the language agent; everything else ("structure") is the structure agent's. Exercises follow the same line: answers, leaks and validity are structure; exercise language is the language agent's. No ledger entry written.
+
+**Exercise audit:** planned for a later session in `CFCS_R6_Exercise_Audit_Plan.md`. Not run.
+
+**For John before it runs:** `render_r5.py` prints answers and listening scripts under every item and `match` pairs in answer order. Which file produces the student copy?
