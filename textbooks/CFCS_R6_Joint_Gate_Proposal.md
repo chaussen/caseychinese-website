@@ -51,9 +51,7 @@ Counts are **unresolved findings after signed patches have been applied**, per b
 
 Amber conditions: every open B needs a written waiver (finding ID, why it is acceptable, owner, next-review date no later than the next content revision). Two amber verdicts may publish if both reviewers sign — perfection is not required, but a hard error is. C findings are advisory only and do not consume the B allowance.
 
-**Current language state (2026-12-16).** `CFCS_R6_Language_Review.md` records 21 A field patches plus 5 same-block duplications (R1–R5, severity A under this rubric). None is applied: content edits are provisional until John signs (`AGENTS.md` rule 3). Every book is therefore language-`BLOCK` for PDF **today**. The gate can open only after those patches are signed, applied and re-counted.
-
-*(Later on 2026-12-16: John signed and 73 entries were applied; 8 are held. The re-count is still owed. See section 7.)*
+**Current language state (2026-12-16).** `CFCS_R6_Language_Review.md` records **19 A / 27 B / 14 C** findings (not 21 / 24 / 13), plus 5 same-block duplications (R1–R5, severity A under this rubric). John signed the non-held set and 73 patch entries were applied; 8 wording entries remain held (R3, R4, R5, L07, L46, L47 and their follow-ons). **The language re-count and verdict are still owed**, so no book is language-`PASS` today. Content edits after a verdict reset it (`AGENTS.md` rule 3).
 
 ## 5. What the language reviewer runs for a verdict
 
@@ -97,17 +95,15 @@ A decision John has not yet ruled, where the books are legal under either answer
 
 **What the hash must cover.** `content_sha256` alone does not protect the PDF: a change to `render_r5.py`, `build_backmatter.py` or `support_pinyin.json` alters the page without altering the content file. The record should also carry `reader_sha256` (the `_r5_reader/bookN.html` that was reviewed), and a mismatch on either hash is `BLOCK`.
 
-**No publication while blocked.** The structure agent will not build or publish a PDF of a book while either side is `BLOCK` or unsigned. Nothing in the tooling enforces this yet. Note for John: four `_r5_reader/book*_R5v1.pdf` files are already committed (commit `bd811f9`). They predate this gate and hold Round 5 content. caseychinese.org does not serve them (404), but the GitHub repository is public. Whether to remove them is John's decision.
+**No publication while blocked.** The structure agent will not build or publish a PDF of a book while either side is `BLOCK` or unsigned. Nothing in the tooling enforces this yet. The four stale `_r5_reader/book*_R5v1.pdf` files (commit `bd811f9`) have been **removed** in Round 6 under the delegated decision recorded in `CFCS_R5_DECISIONS_OPEN.md`; PDFs are now ignored build artifacts, and the reader index no longer links them.
 
-**Current structure state (2026-12-16, after the signed patches; not a signed verdict).** Machine checks pass for all four books.
-
-**Correction.** An earlier version of this table showed 0 open S-A for B1-B3. That was not established: S-A includes wrong or unanswerable exercises, and Round 6 has not run the exercise audit (Oracle D2, two-phase cold read of all 384 items). The mechanical checks cover counts, keys being present and the `reorder` payload only. **The structure side cannot sign a verdict until D2 has been run.**
+**Current structure state (2026-12-16, after the exercise audit; not a signed verdict).** Machine checks pass for all four books. The D2 exercise audit has now been run on all 384 items: `CFCS_R6_Exercise_Findings.md`. All raw S-A findings were fixed or recoded as OPEN with a marking guide; zero open S-A remain after the patches.
 
 | Book | Open S-A | Open S-B | State |
 |---|---|---|---|
-| B1 | not audited | 1 — what "optional" means for 拓展 characters (review M1) | pending D2 |
-| B2 | not audited | 1 — M1 | pending D2 |
-| B3 | not audited | 1 — M1 | pending D2 |
-| B4 | — | six units short of core characters | retained draft (LEDGER-0320): not published, no verdict needed |
+| B1 | 0 | 0 — M1 resolved (optional to **write**, all students read the 拓展 card and reading) | `PASS` on the structure side |
+| B2 | 0 | 2 waived — must-know words 过节 (U7), 老朋友/小朋友/友好/很高/长高/很矮/我和你 (U8) unexercised; 2 advisory S-C prompt-honesty notes | `PASS_WITH_WAIVERS` on the structure side, both waivers written in `CFCS_R6_Exercise_Findings.md` |
+| B3 | 0 | 0 — M1 resolved; B3U8#3 key corrected and three listening word banks made script-faithful | `PASS` on the structure side |
+| B4 | 0 | six units short of core characters; several must-know words unexercised | retained draft (LEDGER-0320): not published, no verdict needed |
 
-The language side has not re-counted since the patches. **No book can be published today.**
+The reader now separates student and teacher editions; hashes for both sides of the gate are in `CFCS_R6_Exercise_Findings.md`. The language side has not re-counted since the patches. **No book can be published today** until the language verdict exists on the same `content_sha256` and `reader_sha256`.

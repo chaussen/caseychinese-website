@@ -1,21 +1,32 @@
 # CFCS R5 reader
 
-Minimal reading edition generated from content_b1.json .. content_b4.json.
+Minimal reading edition generated from `content_b1.json` .. `content_b4.json`.
 
 | File | What it is |
 |---|---|
-| index.html | Entry page with links to all four books (HTML and PDF). |
-| book1_R5v1.pdf .. book4_R5v1.pdf | Committed, version-stamped reading PDFs for this fix pass. |
-| book1.html .. book4.html | Full book: front matter, 8 units, appendix, back review. |
+| `index.html` | Entry page with links to the four student books. |
+| `book1.html` .. `book4.html` | **Student edition**: front matter, 8 units, appendix, back review, exercises with prompts only. No answers, answer notes, English marking notes or listening scripts are printed. |
+| `bookN_teacher.html` | **Teacher edition** (generated on request), identical pages plus a clearly marked answer key with all keys, scripts and correct `match` pairs. |
 
-The PDFs are build output and are not tracked here. To get them (about 20 MB total, 155-191 pages per book):
+Build:
 
-    chromium --headless --no-pdf-header-footer --print-to-pdf=book1_R5v1.pdf book1.html
+    cd textbooks
+    python3 render_r5.py            # student HTML + index
+    python3 render_r5.py --teacher  # additionally writes bookN_teacher.html
 
-Regenerate the HTML from the JSON in the parent folder:
+Print a PDF locally from the HTML you need:
 
-    python3 ../render_r5.py
+    chromium --headless --no-pdf-header-footer --print-to-pdf=book1.pdf book1.html
 
-The edition is deliberately plain: serif body, pinyin under Chinese lines, tables for vocabulary and appendix, no JavaScript, no images. It is for reading, not for classroom projection.
+PDFs are ignored build artifacts and are not committed. Round 6 removed the
+committed R5v1 PDFs: they predated the student/teacher split and printed every
+answer under its item.
 
-This build includes the whole Round 5 fix pass: the six blockers, all 88 proposed findings, the signed P2–P15 decisions, generated review scope, the instruction-lexicon page and the B1 pinyin pass. The four `../_r5_bookN_report.md` tables list every change for sign-off. Bands 1–2 print pinyin over the 课文 and 拓展阅读; Bands 3–4 keep the text character-only, but the poem, names, new words and support characters still carry readings.
+The edition is deliberately plain: serif body, pinyin under Chinese lines,
+tables for vocabulary and appendix, no JavaScript, no images. It is for
+reading, not for classroom projection.
+
+The build includes the Round 5 decisions and the signed Round 6 patches.
+Bands 1–2 print pinyin over the 课文 and 拓展阅读; Bands 3–4 keep the text
+character-only, but the poem, names, new words and support characters still
+carry readings.

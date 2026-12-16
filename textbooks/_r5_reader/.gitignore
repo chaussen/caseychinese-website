@@ -1,7 +1,7 @@
-# R5 reader build output (HTML/PDF generated from content_b1..b4.json)
-# HTML: python3 render_r5.py
-# PDF: chromium --headless --no-pdf-header-footer --print-to-pdf=bookN.pdf bookN.html
+# Reader build output. HTML is generated and tracked; PDFs are local artifacts
+# and are never committed (Round 6: stale answer-bearing PDFs were removed).
+# Student: python3 render_r5.py
+# Teacher: python3 render_r5.py --teacher
 __pycache__/
 _r5_digest/
 *.pdf
-!book*_R5v*.pdf

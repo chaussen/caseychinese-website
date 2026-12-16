@@ -1,0 +1,58 @@
+{
+  "U1": {
+    "1": {"v": "SA_UNANSWERABLE", "s": "item 1 listen_point 听一听，指一指 has no script_zh and no audio; stored answer merely restates all eight options 你好/再见/谢谢/老师/同学/学生/请/我们, so no target word is determined on the page (D2 review focus 5)."},
+    "2": {"v": "OK", "s": "stored pairs in answer order 你好→hello, 再见→goodbye, 谢谢→thank you, 老师→teacher, 同学→classmate, 学生→student, 名字→name, 什么→what; all match the vocabulary block and the cold mapping; renderer-side leak is reported once globally, not per item."},
+    "3": {"v": "OK", "s": "stem 找一找：下面哪些字有亻 options 你/他/们/好/叫/人/什; the extension radical_corner lists the 亻 family as 你/他/们/什, and 好/叫/人 lack 亻; key equals cold."},
+    "4": {"v": "OK", "s": "five blanks resolve uniquely: 王老师→她, 明明→他, 小红→我, 老师，＿好→您, ＿叫什么名字→你; prompt states 每个字用一次 and all five words are used once; agrees with 课文 genders."},
+    "5": {"v": "OK", "s": "明明澳大利亚人→是, 明明中国人→不是, 小红学生→是, 王老师学生→不是, all stated in 课文; four blanks with a binary bank is Oracle calibration B, explicitly not a finding."},
+    "6": {"v": "OK", "s": "reorder pieces 名字/什么/你/叫 → 你叫什么名字？; identical to key and to the question in 课文 paragraphs_zh[3]."},
+    "7": {"v": "OK", "s": "明明中国人→不对 (我是澳大利亚人), 小红是明明同学→对, 王老师中文老师→对, 明明不是学生→不对 (我是学生); all four anchored in 课文."},
+    "8": {"v": "OK", "s": "他叫明明 / 她是明明的同学，她也是学生 / 是，她是中文老师; cold added 小红是中国人, also taught in 课文 paragraphs_zh[1], so no key error."},
+    "9": {"v": "OPEN", "s": "ask_answer frames 我叫……, 我是学生。, ……是我同学。 with answer_note 参考答案。答出自己的名字，用完整句子即可 — intentionally open with a sample-answer note; names vary by student."},
+    "10": {"v": "OPEN", "s": "write_sentence samples 我叫明明。/我是澳大利亚人。/这是我同学，她叫小红。 with answer_note 参考答案…accept the student's own names and any complete sentence."},
+    "11": {"v": "OK", "s": "translate 你好→Hello!, 你叫什么名字？→What is your name?, 我是学生。→I am a student., 他不是中国人。→He is not Chinese.; cold answer identical to key."},
+    "12": {"v": "OK", "s": "draw_label key 画出你自己和你的同学，写上名字。 restates the open drawing task; no wrong key. Observation only: no marking-guide note, weaker than the guides on items 9-10."}
+  },
+  "U2": {
+    "1": {"v": "SA_UNANSWERABLE", "s": "item 1 listen_point 老师说一个词，你指出图上的人 has no script_zh; stored answer repeats all eight options 爸爸/妈妈/哥哥/姐姐/弟弟/妹妹/爷爷/奶奶, leaving the spoken target undetermined."},
+    "2": {"v": "OK", "s": "stored pairs 爸爸→dad, 妈妈→mum, 哥哥→older brother, 姐姐→older sister, 弟弟→younger brother, 妹妹→younger sister, 爷爷→grandfather (dad's side), 奶奶→grandmother (dad's side); all match the vocabulary block and cold mapping."},
+    "3": {"v": "OK", "s": "你家几口人→几/口; 我＿一个哥哥→有; 我＿姐姐→没有; 爷爷奶奶＿是中国人→都; prompt states 每个词用一次 and the five words fill five slots exactly."},
+    "4": {"v": "OK", "s": "哥哥是中国人→也 (adds a second subject), 爷爷奶奶→都 (sums two), 弟弟是学生→也, 爸妈说中文→都; each choice fixed by the subject structure and the 课文."},
+    "5": {"v": "OK", "s": "女 radical options 妈/姐/她/好/奶/爸/哥/口; radical_corner family is 妈/姐/她/奶 and 好 is 女+子; 爸/哥/口 have no 女; key equals cold."},
+    "6": {"v": "OK", "s": "明明家五口人→对, 有一个姐姐→不对 (课文 我没有姐姐), 爸爸中国人→对, 爷奶都是中国人→对 (他们都/也是中国人)."},
+    "7": {"v": "OK", "s": "明明家有五口人 / 没有，他有一个弟弟 / 是，他们都是中国人; all three match 课文 paragraphs_zh[1]-[4] and the cold answers."},
+    "8": {"v": "OPEN", "s": "ask_answer frames 我家有＿＿口人。, 我有……／我没有……, 我爷爷、奶奶在…… with answer_note 参考答案…accept any complete sentence that is true for the student — intentionally open."},
+    "9": {"v": "OK", "s": "reorder pieces 几口人/你家/有 → 你家有几口人？; matches key and the sentence in 课文 paragraphs_zh[7]."},
+    "10": {"v": "OPEN", "s": "write_sentence has genuine sample sentences and answer_note 参考答案…accept any complete sentence — open with a marking note. Observation: the note text says 写自己的名字、同学的名字 (names), which does not match these family stems."},
+    "11": {"v": "OK", "s": "My family has/is Dad, Mum and me and grandpa/grandfather are equally acceptable English renderings; stored key is defensible for all four stems."},
+    "12": {"v": "OK", "s": "draw_label stem asks to label only 爸爸/妈妈/哥哥/姐姐/弟弟/妹妹 but the key also lists 爷爷、奶奶; both are taught family words so the key is not wrong. Observation: prompt/key label mismatch and no marking-guide note."}
+  },
+  "U3": {
+    "1": {"v": "SA_UNANSWERABLE", "s": "item 1 listen_point 听一听，指一指 has no script_zh; stored answer repeats all eight options 一/三/五/七/十/红色/蓝色/绿色, so the item determines no answer on the page."},
+    "2": {"v": "OK", "s": "stored pairs 一→one, 三→three, 五→five, 七→seven, 十→ten, 红色→red, 黄色→yellow, 蓝色→blue; all match the vocabulary block and the cold mapping."},
+    "3": {"v": "OK", "s": "missing numbers 一、二、三、四、五; 五、六、七、八、九; 十、二十、三十; 二、四、六、八、十; each sequence is determinate and equals the key."},
+    "4": {"v": "OK", "s": "三加二是五→对, 一加一是三→不对, 五加五是十→对, 九加一是十→对; arithmetic is determinate and matches cold."},
+    "5": {"v": "OK", "s": "一横 options 一/二/三/七/人/八; radical_corner lists 一/二/三/七 as the tally family and 七's first stroke is horizontal; 人/八 have none; key equals cold."},
+    "6": {"v": "OK", "s": "reorder 十/张/有/我/卡片 → 我有十张卡片。; matches key and 课文 paragraphs_zh[2]."},
+    "7": {"v": "OK", "s": "明明家五口人→对, 小红家六口人→不对 (她家有七口人), 明明十张卡片→对, 第一个是黑色的→不对 (第一张白、第二张黑); all from 课文."},
+    "8": {"v": "OK", "s": "content of keys 他有十个 / 有三个红色的 / 她家有七口人 agrees with 课文; observation for the language agent: 课文 uses 张 for cards (十张/三张) while the key uses 个, a measure-word slip — no structure verdict."},
+    "9": {"v": "OPEN", "s": "ask_answer samples 我家有五口人。/我有十个同学。/我喜欢红色。 with answer_note 参考答案…accept any complete sentence true for the student — intentionally open."},
+    "10": {"v": "OPEN", "s": "write_sentence samples 我家有五口人。/我有十张卡片。/我喜欢红色。 with answer_note 参考答案…accept the student's own answers."},
+    "11": {"v": "OK", "s": "我有三个哥哥 / 那个是蓝色的 / 你家有几口人 are identical to key; 第一个是红色的 is a correct rendering of The first one is red. Observation: 第一张是红色的 is equally natural in this card-centred unit."},
+    "12": {"v": "OK", "s": "draw_label key 画十张，一张一张写上颜色。 restates the open task; no wrong key. Observation only: no marking-guide note and the six taught colours are not named in the key."}
+  },
+  "U4": {
+    "1": {"v": "SA_UNANSWERABLE", "s": "item 1 listen_point 老师说一个，你在自己身上找出来 has no script_zh; stored answer repeats all eight options 头/手/脚/眼睛/耳朵/鼻子/嘴/牙; the spoken target is undetermined."},
+    "2": {"v": "OK", "s": "stored pairs 头→head, 手→hand, 脚→foot, 眼睛→eyes, 耳朵→ears, 牙→tooth, 心→heart, 头发→hair; all match the vocabulary block and the cold mapping."},
+    "3": {"v": "SA_AMBIG", "s": "stem 我的手＿＿，弟弟的手＿＿ has no taught basis: 课文 teaches 我的手大 and 小红的手小, and 弟弟 never appears in this unit's text; 小、大 is equally defensible but the key forces 大、小 with no note saying why."},
+    "4": {"v": "OK", "s": "人有两只手/一个头/两只眼睛/一个鼻子; 一个 vs 两只 is fixed by the singular/plural body parts stated in the 身体歌 and 课文."},
+    "5": {"v": "OK", "s": "心 radical options 想/意/忘/头/手/目; culture body_zh states 你看想、意、忘，下面都有一个心; key equals cold."},
+    "6": {"v": "OK", "s": "reorder 手/有/我/两只 → 我有两只手。; matches key and 课文 paragraphs_zh[1]."},
+    "7": {"v": "OK", "s": "明明两只手→对, 小红头发不长→不对 (又长又黑), 明明天天刷牙→对, 明明脚很大→不对 (不大也不小); all from 课文."},
+    "8": {"v": "OK", "s": "他有两只眼睛 / 小红的头发长 / 他用右手 — all three are stated in 课文, including 我能用右手刷牙，也能用左手画画."},
+    "9": {"v": "OPEN", "s": "ask_answer samples 我的头发很长。/我的手不大。/我用右手画画。 with answer_note 参考答案…accept any complete sentence true for the student — intentionally open."},
+    "10": {"v": "OPEN", "s": "write_sentence samples 我有两只手。/我的头发很长。/我天天刷牙。 with answer_note — open with a guide. Observation: note text again says 写自己的名字、同学的名字, mismatched to these body/habit stems."},
+    "11": {"v": "OK", "s": "all four English renderings identical to key, including 我的脚不大也不小 → My feet are neither big nor small."},
+    "12": {"v": "OPEN", "s": "draw_label has answer_note 参考答案。第二句只要用上大或小，句子完整即可, a genuine marking guide for the open sentence; key restates the five labels 头/手/足/目/耳."}
+  }
+}

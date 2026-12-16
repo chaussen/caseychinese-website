@@ -1,0 +1,202 @@
+{
+  "U5": {
+    "1": {
+      "v": "SA_UNANSWERABLE",
+      "s": "prompt '老师说一个动物，你在书上找出来' but script_zh is null and stored_answer is the full option bank (马、鸟、鱼、虫子、猫、狗、兔子、牛、羊) — no script settles which item to point at; page prints what should be heard; D2 answerability/Review focus 5."
+    },
+    "2": {
+      "v": "OK",
+      "s": "'连一连' 马/鸟/鱼/虫子/猫/狗/兔子/牛/羊/朋友; cold mapping = vocabulary rows + characters_core (马=horse/鸟=bird/鱼=fish...); stored 'as listed' is the correct pair order."
+    },
+    "3": {
+      "v": "OK",
+      "s": "'我家有一__猫/水里有一__鱼/水里有两__小鱼/王老师有两__小鸟' -> 只,条,条,只; i_can '会用只、条说动物' and text '一条鱼','两只小鸟'."
+    },
+    "4": {
+      "v": "OK",
+      "s": "'鸟__/马__，也会走/人会__，也会跑' with '每个词用一次' -> 会飞,会跑,会走; text 鸟儿会叫也会飞 and 马会走也会跑; bank honest (3 entries/3 blanks)."
+    },
+    "5": {
+      "v": "OK",
+      "s": "'哪些字里有犭' over 猫狗马鸟猴鱼 -> 猫、狗、猴; radical_corner 犭 family 猫/狗/猪/猴; 马/鸟/鱼 carry no 犭."
+    },
+    "6": {
+      "v": "OK",
+      "s": "'鱼爱猫吃' -> 猫爱吃鱼; text 它爱吃鱼——一条鱼它一口就吃了; characters_core 鱼 example."
+    },
+    "7": {
+      "v": "OK",
+      "s": "stem1 明明家猫狗/2 猫很大/3 王老师两只小鸟/4 虫子不是动物 -> 对,不对,对,不对; text 我家有一只猫也一只狗, 我的猫很小, 王老师家有两只小鸟, 虫子也是动物."
+    },
+    "8": {
+      "v": "OK",
+      "s": "'猫爱吃什么/谁家两只小鸟/狗尾巴长不长' -> 它爱吃鱼/王老师家/尾巴很长; text paragraphs 2,4,3."
+    },
+    "9": {
+      "v": "OPEN",
+      "s": "'你家有没有动物/你爱猫还是爱狗/你属什么'; stored samples + answer_note 'accept any complete sentence true for the student'; cold personal sample; open by design, guide acceptable."
+    },
+    "10": {
+      "v": "OPEN",
+      "s": "'我家有一__/我爱__/它会__/我的__很可爱'; stored samples + answer_note accept any complete true sentence; cold personal sample."
+    },
+    "11": {
+      "v": "OK",
+      "s": "'它们是我的动物朋友/小鸟会叫也会飞/我的狗常常跟着我走/一条鱼它一口就吃了'; stored English matches taught glosses; cold wording variants equivalent, not a second Chinese answer."
+    },
+    "12": {
+      "v": "OK",
+      "s": "'画马鸟鱼虫猫狗，六个字都写上'; stored '六个都画出来六个字都写上' = cold list; six characters_core anchors."
+    }
+  },
+  "U6": {
+    "1": {
+      "v": "SA_UNANSWERABLE",
+      "s": "prompt '老师说一个吃的，你在书上找出来' but script_zh is null and stored_answer is the full option bank (米饭、面、水果、苹果、菜、肉、蛋、包子、牛奶) — no script settles which item to point at; page prints what should be heard; D2 answerability/Review focus 5."
+    },
+    "2": {
+      "v": "OK",
+      "s": "'连一连' 米饭/面/水果/苹果/青菜/牛肉/鸡蛋/包子/牛奶; cold mapping = vocabulary rows; stored 'as listed' correct."
+    },
+    "3": {
+      "v": "OK",
+      "s": "'我__米饭也__水/小红爱__肉/牛奶很好__/多__青菜/我说__' -> 吃,喝,吃,喝,吃,谢谢; prompt states '有的词可以用两次以上' (honest), text 我喝水/多吃一点 + culture 谢谢."
+    },
+    "4": {
+      "v": "OK",
+      "s": "'米饭很__/牛奶很__/苹果很__/茶很__' -> 好吃,好喝,好吃,好喝; vocabulary 好吃/好喝, i_can 会用吃和喝."
+    },
+    "5": {
+      "v": "OK",
+      "s": "'哪些字里有艹' over 菜茶苹米肉花 -> 菜、茶、苹、花; radical_corner 艹 family 菜/茶/苹/花; 米/肉 lack it."
+    },
+    "6": {
+      "v": "OK",
+      "s": "'吃最我爱鱼' -> 我最爱吃鱼; text 我最爱吃鱼; vocabulary 最."
+    },
+    "7": {
+      "v": "OK",
+      "s": "'三个菜/小红最爱鱼/先饭后水果/小红喝水明明喝牛奶' -> 对,不对,对,不对; text 三个菜, 最爱吃肉, 吃了饭给水果, 我喝水小红喝牛奶."
+    },
+    "8": {
+      "v": "OK",
+      "s": "'做什么菜/什么水果/明明喝什么' -> 鱼牛肉青菜/苹果/水; text paragraphs 2,5."
+    },
+    "9": {
+      "v": "OPEN",
+      "s": "'你最爱吃什么/你早饭吃什么/你爱喝水还是牛奶'; stored samples + answer_note accept any complete true sentence; cold personal sample."
+    },
+    "10": {
+      "v": "OPEN",
+      "s": "'我最爱吃__/我喝__/妈妈做了__/我可以__'; stored samples + answer_note accept any complete true sentence; cold personal sample."
+    },
+    "11": {
+      "v": "OK",
+      "s": "'米饭很香也很好吃/你可以都吃一点/妈妈让我们多吃青菜/南方人爱米饭北方人爱面'; stored English matches culture block and text; cold variants equivalent."
+    },
+    "12": {
+      "v": "OK",
+      "s": "'画晚饭，写上吃喝米水果菜肉'; stored '七个字都写上' = cold list; seven core characters."
+    }
+  },
+  "U7": {
+    "1": {
+      "v": "SA_UNANSWERABLE",
+      "s": "prompt '老师说一个教室里的东西，你在书上找出来' but script_zh is null and stored_answer is the full option bank (书、笔、纸、门、书包、笔记本、桌子、椅子、黑板) — no script settles which item to point at; page prints what should be heard; D2 answerability/Review focus 5."
+    },
+    "2": {
+      "v": "OK",
+      "s": "'连一连' 教室/老师/同学/书包/笔记本/纸/黑板/桌子/椅子; cold mapping = vocabulary rows; stored 'as listed' correct."
+    },
+    "3": {
+      "v": "OK",
+      "s": "'我们__课/笔在书__面/纸在书__面/请__' -> 上,上,下,坐下; text 笔在书上面纸在书下面, characters_core 上/下/坐下."
+    },
+    "4": {
+      "v": "OK",
+      "s": "'老师在教室__/书在书包__/去教室__/明明坐我__' -> 前面,里面,外面,后面; text 老师在前面/到外面去/明明坐我后面; 里面 taught in vocabulary and extension."
+    },
+    "5": {
+      "v": "OK",
+      "s": "'哪些字里有⺮' over 笔第答笑书门 -> 笔、第、答、笑; radical_corner ⺮ family 笔/第/答/笑/筷; 书/门 lack it."
+    },
+    "6": {
+      "v": "OK",
+      "s": "'写笔字我用' -> 我用笔写字; extension 他写字用笔; characters_core 笔 example."
+    },
+    "7": {
+      "v": "OK",
+      "s": "'门在前面/老师坐后面/三本中文书/下课坐教室里面' -> 对,不对,对,不对; text 前面是门后面是黑板, 老师在前面, 下课到外面去. Planned swap to 前面是黑板后面是门 flips ONLY stem1 to 不对; stems2-4 and items 3/4/8/9/10/12 stay (teacher still 前面, seating/书包/外面 unchanged)."
+    },
+    "8": {
+      "v": "OK",
+      "s": "'我坐谁前面/书包里有什么/老师问我们做什么' -> 小红/三本中文书笔记本笔纸/我们回答; text paragraphs 2,4."
+    },
+    "9": {
+      "v": "OPEN",
+      "s": "'你的书包里有什么/你坐在谁后面/用笔还是毛笔'; stored samples + answer_note accept usable real answers; one stored line '我坐在__的后面' is a blank frame (weaker than a guide) but the note compensates; cold personal sample."
+    },
+    "10": {
+      "v": "OPEN",
+      "s": "'我的书包里有__/我坐在__的前面/上课了我们__'; stored samples + answer_note accept any complete true sentence; cold personal sample."
+    },
+    "11": {
+      "v": "OK",
+      "s": "'请坐好把书打开/我坐小红前面/老师问我们回答/下课去外面'; stored English matches text gloss; cold variants equivalent."
+    },
+    "12": {
+      "v": "OK",
+      "s": "'画教室写书笔门，再写一句'; stored '三个字都写上再写一句' = cold 书笔门+我用笔写字; core characters."
+    }
+  },
+  "U8": {
+    "1": {
+      "v": "SA_UNANSWERABLE",
+      "s": "prompt '老师说一个过年的东西，你在书上找出来' but script_zh is null and stored_answer is the full option bank (春联、红包、灯笼、饺子、烟花、鞭炮、龙、年夜饭、压岁钱) — no script settles which item to point at; page prints what should be heard; D2 answerability/Review focus 5."
+    },
+    "2": {
+      "v": "OK",
+      "s": "'连一连' 春节/红包/灯笼/春联/年夜饭/饺子/烟花/舞龙/压岁钱; cold mapping = vocabulary rows + culture; stored 'as listed' correct."
+    },
+    "3": {
+      "v": "OK",
+      "s": "'__节最大节日/新__快乐/__包/最大的__/老师__好' -> 春,年,红,节,您; vocabulary 春节/新年/红包/节日/您 and text 爷爷新年好."
+    },
+    "4": {
+      "v": "OK",
+      "s": "'门上贴/门口挂/爷爷给/年夜饭吃' -> 春联,灯笼,红包,饺子; culture 贴春联/挂红灯笼/给红包, text 北方人吃饺子."
+    },
+    "5": {
+      "v": "OK",
+      "s": "'哪些字里有火' over 灯火烟炮龙春 -> 灯、火、烟、炮; radical_corner 火 family 灯/烟/炮/热; 龙/春 lack it."
+    },
+    "6": {
+      "v": "OK",
+      "s": "'红包给我爷爷一个' -> 爷爷给我一个红包; text 爷爷给我一个红包."
+    },
+    "7": {
+      "v": "OK",
+      "s": "'两个大红灯笼/爸妈做年夜饭/我包九个/没有烟花' -> 对,不对,对,不对; text 门口两个大红灯笼, 奶奶和妈妈做年夜饭, 我包九个, 外面有烟花."
+    },
+    "8": {
+      "v": "OK",
+      "s": "'谁做年夜饭/小红几个饺子/我几岁' -> 奶奶和妈妈/十个/九岁; text paragraphs 3,5."
+    },
+    "9": {
+      "v": "OPEN",
+      "s": "'你今年几岁/过不过春节/爱饺子还是年糕'; stored samples + answer_note accept any complete true sentence; cold personal sample."
+    },
+    "10": {
+      "v": "OPEN",
+      "s": "'新年__/今年是__年/爷爷给我一个__包'; stored key 新年快乐, note accepts any complete true sentence and this year's zodiac. 新年好 is also taught (text 爷爷新年好; culture 拜年 greeting) and is a valid completion — covered by the note, so no S-A ambiguity, but the key names only 快乐."
+    },
+    "11": {
+      "v": "OK",
+      "s": "'春节最大的节日/一起包饺子/爷爷给红包/外面烟花火红黄'; stored English matches text gloss; cold variants equivalent."
+    },
+    "12": {
+      "v": "OK",
+      "s": "'画过年家写春节年红火乐龙'; stored '七个字都写上' = cold list; seven core characters."
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "U1": {
+    "1": {"v": "OK", "s": "stems 明明喜欢做什么/今年目标; script_zh 我喜欢画画，也喜欢用电脑做动画 + 画二十个动物，选出最好的十个; cold matches key."},
+    "2": {"v": "OK", "s": "stem 连一连; shuffled pairs 未来/努力/梦想/毕业/计划/实现; vocab rows+character cards give the same meanings; cold correct."},
+    "3": {"v": "OK", "s": "stems 我__想做医生/定一个__/只有__/能__梦想; text 先看清兴趣 + 小目标 + 一步一步; key 将来/目标/努力/实现 unique."},
+    "4": {"v": "OK", "s": "stems 我__来的路/__力/目__/__现; text 未来的路很长 + 只要努力; key 未/努/标/实; answer_note allows 将 in item1."},
+    "5": {"v": "OK", "s": "stems 我__明年去中国/读书__/大__/自己的__; text 希望/半年的计划/挑战/自己的选择; key 希望/计划/挑战/选择."},
+    "6": {"v": "OK", "s": "stems 一下子说出将来/一步一步/小红梦想/三样兴趣/半年目标; text 明明想了很久才说不知道 + 王老师原话; key ✗✓✓✗✓."},
+    "7": {"v": "OK", "s": "stems 将来我想做画家/只要努力就有希望/一步一步地实现梦想; key matches cold; answer_note covers 将来我想做画家 variant."},
+    "8": {"v": "OPEN", "s": "stems 将来做什么工作为什么/兴趣/目标/最难处; answer_note marking guide; cold names a job and a self-related reason, acceptable."},
+    "9": {"v": "OK", "s": "stems 哥哥专业/毕业计划/为何先打工; passage 专业是电脑 + 先给别人打工两年，学一些真本事; cold matches key."},
+    "10": {"v": "OPEN", "s": "stem 用希望/努力/选择/实现各写一句; answer_note 参考答案; cold sentences use each word correctly."},
+    "11": {"v": "OPEN", "s": "stem translate 4句; answer_note 意思对、语序对就可以; cold 只要努力，你就会成功 accepted variant."},
+    "12": {"v": "OPEN", "s": "stem 十到十二句《十年以后的我》; answer_note 开放题; cold 11 sentences cover where/work/why."}
+  },
+  "U2": {
+    "1": {"v": "OK", "s": "stems 班上做了什么/最后新闻谁写; script_zh 做了一次小小的电视台，四个人一组 + 最后一条是我们自己写的; cold matches key."},
+    "2": {"v": "OK", "s": "stem 连一连; shuffled pairs 媒体/新闻/直播/影响/粉丝/娱乐; unit vocab rows give same meanings; cold correct."},
+    "3": {"v": "OK", "s": "stems 电视报纸网络都是__/有的是__/很__/很大的__; text 媒体+假新闻+流行+影响; key unique."},
+    "4": {"v": "OK", "s": "stems __体/__行/__的/直__; vocab 媒体/流行/假/直播; key 媒/流/假/播."},
+    "5": {"v": "OK", "s": "stems 广告半分钟/会唱歌做菜的__/看一部__/老__; vocab 广告/明星/电影/球迷; key matches cold."},
+    "6": {"v": "OK", "s": "stems 电视台播/谁写的/快的一定真/三句话/卖电脑的人; text 网上新闻+快的不一定是真的+三句话+卖电脑的人; key ✗✓✗✓✓."},
+    "7": {"v": "OK", "s": "stems 这新闻是假的/歌流行/媒体影响; key matches cold; answer_note covers 今年这首歌很流行 variant."},
+    "8": {"v": "OPEN", "s": "stems 在哪看新闻/最喜欢的明星/手机时间/怎么辨真假; answer_note 参考答案; cold gives concrete example and source."},
+    "9": {"v": "OK", "s": "stems 姐姐在哪做事/三个人/为什么慢; passage 电视台+一人写一人问从哪儿来一人看别的媒体+三人同意才能播; cold matches."},
+    "10": {"v": "OPEN", "s": "stem 用流行/影响/直播/真假各写一句; answer_note 参考答案; cold uses each word."},
+    "11": {"v": "OPEN", "s": "stem translate 4句; answer_note 意思对、语序对就可以; cold matches key wording."},
+    "12": {"v": "OPEN", "s": "stem 十到十二句《网上的东西，我怎么看》; answer_note 开放题; cold 11 sentences give where/what/verification method."}
+  },
+  "U3": {
+    "1": {"v": "OK", "s": "stems 这个月议题/怎么教弟弟; script 社区里的垃圾 + 每个桶前贴纸写里面放什么; cold matches key."},
+    "2": {"v": "OK", "s": "stem 连一连; shuffled pairs 议题/解决/平等/权利/义务/政府; vocab rows give same meanings; cold correct."},
+    "3": {"v": "OK", "s": "stems 议题__很久/想办法__/__对待/我__政策; text 讨论规则+权利义务+支持; key 讨论/解决/平等/支持."},
+    "4": {"v": "OK", "s": "stems 人__是/解__/支__/权__; key 平/决/持/利."},
+    "5": {"v": "OK", "s": "stems 义务/责任/政府/公平/应该; text 明明说政府责任+小红说人人有义务+讨论规则; key matches cold."},
+    "6": {"v": "OK", "s": "stems 上新课文/政府责任/带走东西/反对人也说人不好/校门口十分钟; text 讨论议题+两规则+最后决定; key ✗✓✓✗✓."},
+    "7": {"v": "SA_AMBIG", "s": "stem ['这','个','议题','我们','要','讨论','一下'] key 这个议题我们要讨论一下, cold 我们要讨论一下这个议题 equally valid; stem ['垃圾','是','扔','被','的','在地上','人'] key 垃圾是被人扔在地上的, cold 垃圾是被人在地上扔的 also grammatical; no answer_note, unlike U1#7/U2#7."},
+    "8": {"v": "OPEN", "s": "stems 社区问题/谁责任/办法/支持反对; answer_note 参考答案; cold names the owner and a concrete action."},
+    "9": {"v": "OK", "s": "stems 妈妈在哪做事/政府送饭/还要什么/责任义务; passage 政府一星期送两次饭 + 说话听以前的事 + 饭是政府的责任，说话是大家义务; cold matches."},
+    "10": {"v": "OPEN", "s": "stem 用解决/平等/支持/责任各写一句; answer_note 参考答案; cold uses each word."},
+    "11": {"v": "OPEN", "s": "stem translate 4句; answer_note 意思对、语序对就可以; cold matches key."},
+    "12": {"v": "OPEN", "s": "stem 十二到十四句《我关心的一个社会议题》; answer_note 开放题; cold 14 sentences cover problem/view/opponent/measure."}
+  },
+  "U4": {
+    "1": {"v": "OK", "s": "stems 我和爸爸看了什么/兵怎么做; script 去博物馆看了兵马俑 + 照着身边的人一个一个做出来的; cold matches key."},
+    "2": {"v": "OK", "s": "stem 连一连; shuffled pairs 历史/传统/朝代/皇帝/遗产/博物馆; vocab rows + cards give same meanings; cold correct."},
+    "3": {"v": "OK", "s": "stems 五千多年__/世界文化__/__里看文物/从__到现在; text 五千多年的历史+世界文化遗产; key 历史/遗产/博物馆/古代."},
+    "4": {"v": "OK", "s": "stems 历__/第一个皇__/丝__/遗__; card 秦朝的第一个皇帝叫秦始皇 + vocab 丝绸/世界遗产; key 史/帝/绸/产."},
+    "5": {"v": "OK", "s": "stems 秦汉唐明都是__/城市__得快/过年__/__城市; text 四朝代 + 过年传统 + 文化走来走去; key 朝代/发展/传统/现代."},
+    "6": {"v": "SA_AMBIG", "s": "stem 丝绸之路是从长安开始的, key ✓; text paragraphs_zh[2] says 有人带着丝绸，从西安走出去 and 唐朝的长安，街上有很多外国人, no answer_note equating 西安/长安; a literal reader may choose ✗. Key historically defensible, add note not key change."},
+    "7": {"v": "OK", "s": "stems 中国历史长/长城世界文化遗产/古代中国生产丝绸; key matches cold, all tokens used."},
+    "8": {"v": "OPEN", "s": "stems 家里老东西/从哪儿来/传统/想去的古迹/维多利亚华人金矿痕迹; answer_note 参考答案; culture block gives 墨尔本小柏克街唐人街+巴拉瑞特本迪戈庙墓地; cold concrete."},
+    "9": {"v": "OK", "s": "stems 故宫在哪多少年/从前谁能进/现在谁能进/最大变化; passage 在北京六百年+皇帝一家+买票+门关着变开着; cold matches key."},
+    "10": {"v": "OPEN", "s": "stem 用历史/传统/遗产/变化各写一句; answer_note 参考答案; cold uses each word."},
+    "11": {"v": "OPEN", "s": "stem translate 4句; answer_note 意思对、语序对就可以; cold matches key."},
+    "12": {"v": "OPEN", "s": "stem 十二到十四句《我家的一件老东西》; answer_note 开放题; cold 14 sentences give object/origin/age/reason."}
+  }
+}

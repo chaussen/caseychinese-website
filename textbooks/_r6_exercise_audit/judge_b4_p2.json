@@ -1,0 +1,202 @@
+{
+  "U5": {
+    "1": {
+      "v": "OK",
+      "s": "Stems '面试几个人/选什么样的人'; script '一共面试了三个人…选了一个不太会说话、可是很会听的人' settles both; key agrees."
+    },
+    "2": {
+      "v": "OK",
+      "s": "Pairs 招聘→to recruit / 面试→an interview / 简历→a CV / 薪水→salary / 兼职→a part-time job / 退休→to retire; all unique and correct."
+    },
+    "3": {
+      "v": "OK",
+      "s": "5 blanks vs 5-bank, '每个词用一次'; 写一份__→简历, 在__周末店员→招聘, 去__→面试, 很__我→适合, 开始__中文→学习; all from text [0-3]."
+    },
+    "4": {
+      "v": "OK",
+      "s": "工__→作, 招__→聘, 经__→验, 适__→合; text [0] 招聘, [3] 经验, [4] 适合; one character each."
+    },
+    "5": {
+      "v": "OK",
+      "s": "5 blanks/5 words; '很有__'→经验 (text [3]), '每小时二十五块'→薪水 (text [0]), '__了三份'→申请, '很__爱和人说话的人'→适合, '小__上班'→公司; unique."
+    },
+    "6": {
+      "v": "OK",
+      "s": "✓✗✓✓✗ verified against text [0] 周六周日, [1] 中文和英文, [2] 简历三样, [3] 小红图书馆, [4] 工作是两方的事."
+    },
+    "7": {
+      "v": "SA_AMBIG",
+      "s": "Reorder stem tokens 适合/工作/这份/你/很 permit BOTH '这份工作很适合你' (key) and '你很适合这份工作'; stored_note says '两种语序都对'. D2 determinacy fails."
+    },
+    "8": {
+      "v": "OPEN",
+      "s": "Personal '你做过什么工作/最会做什么/想找什么样的兼职'; answer holds 我做过…… frames with answer_note marking guide — acceptable open item."
+    },
+    "9": {
+      "v": "OK",
+      "s": "Four read_answer questions; first three fixed by passage (十八岁/周六三小时, 三条要求, 最后问题), fourth opinion but 'answer[3]' is a full guide, not a frame; no answer_note needed."
+    },
+    "10": {
+      "v": "OPEN",
+      "s": "'用下面的词各写一句话：经验·适合·申请·合作'; many correct sentences; answer_note '意思对、句子通顺就可以'."
+    },
+    "11": {
+      "v": "OPEN",
+      "s": "Four English→Chinese stems; answer_note accepts any correct meaning and word order; key lines trace to text [3] 经验不是别人给你的 and [4] 你适合它，它也要适合你."
+    },
+    "12": {
+      "v": "OPEN",
+      "s": "12–14句求职信; answer '开放题，答案不唯一' + answer_note (count sentences); prompts 你是谁/会什么/做过什么/为何适合 answerable from U5 text."
+    }
+  },
+  "U6": {
+    "1": {
+      "v": "OK",
+      "s": "Stems '三个词/为什么是华裔'; script '华人、华侨、华裔' and '我是在这里出生的，父母从广东来' settle both; key's 他/他的 is a third-person restatement of 我, same referent."
+    },
+    "2": {
+      "v": "OK",
+      "s": "Pairs 身份→identity, 国籍→nationality, 移民→a migrant, 华裔→of Chinese descent, 融合→to blend, 彼此→each other; all correct."
+    },
+    "3": {
+      "v": "OK",
+      "s": "4 blanks/4 words; '从中国__来的'→移民, '文化__在一起'→融合, '互相__'→尊重, '外国出生…叫__'→华裔; text [2] defines 华裔/移民, [4] 融合."
+    },
+    "4": {
+      "v": "OK",
+      "s": "移__→民, 国__→籍 (text [2] 国籍), __在广东→根 (text [4]), __过小河→跨; unique."
+    },
+    "5": {
+      "v": "OK",
+      "s": "4 blanks/4 words; '国籍还是中国'→华侨, '这里出生父母来自中国'→华裔, '爷爷那代来'→移民, '文化上是中国人'→华人; all taught verbatim in text [2]."
+    },
+    "6": {
+      "v": "OK",
+      "s": "✓✗✓✗✓✓✓ verified against text [0] 运动会, [1] 北京出生七岁来, [2] 华侨定义, [3] 身份不是证书, [4] 融合与家; statement 6 '我家从广东来'≈'我们一家从广东来'."
+    },
+    "7": {
+      "v": "SA_AMBIG",
+      "s": "Reorder stem tokens 融合/两种/在这里/文化/了 permit BOTH '两种文化在这里融合了' (key) and '在这里两种文化融合了'; stored_note says '两种语序都对'. D2 determinacy fails."
+    },
+    "8": {
+      "v": "OPEN",
+      "s": "Personal '你在哪里出生/家里说几种话/带过来的习惯/你是哪里人'; frames in answer + answer_note marking guide — acceptable open item."
+    },
+    "9": {
+      "v": "OK",
+      "s": "爷爷饭馆 passage; 六十年前十九岁, '用做饭和人说话', 儿女/三十年饭馆 two reasons; last '有没有差别' is opinion but answer[3] is a full guide."
+    },
+    "10": {
+      "v": "OPEN",
+      "s": "'用下面的词各写一句话：身份·移民·融合·家乡·属于·自己·认识'; answer_note accepts any correct smooth sentence."
+    },
+    "11": {
+      "v": "OPEN",
+      "s": "Four English→Chinese stems; answer_note accepts any correct meaning/order; key '身份不是一张证书…' and '你既在这里长大，也从那边来' both taught in text [3]."
+    },
+    "12": {
+      "v": "OPEN",
+      "s": "14–16句《我是哪里人》; answer '开放题，答案不唯一' + answer_note; 既……也…… explicitly taught in text [3]."
+    }
+  },
+  "U7": {
+    "1": {
+      "v": "OK",
+      "s": "Stems '这一课说什么/好的描写'; script '文学和艺术' and '不是把话说完，是让读的人自己看见' — key matches verbatim."
+    },
+    "2": {
+      "v": "OK",
+      "s": "Pairs 描写→to describe in writing, 比喻→a metaphor, 韵律→rhyme and rhythm, 散文→prose, 情景→a scene, 仿写→to write in imitation; all correct."
+    },
+    "3": {
+      "v": "OK",
+      "s": "4 blanks/4 words; '__得很清楚'→描写 (text [1]), '很__差点哭'→感动, '__书里的情景'→想象, '很__的散文'→优秀; unique."
+    },
+    "4": {
+      "v": "OK",
+      "s": "押__→韵 and '散文没有韵，可是也有__'→律 both from text [3]; 一__话→段, 写得很__→美; one character each."
+    },
+    "5": {
+      "v": "OK",
+      "s": "4 blanks/4 words; '把一样东西说成别的'→比喻 (text [2]), '古诗好听'→韵律 (text [3]), '只写那一地的白'→描写 (text [1]), '不押韵…'→散文 (text [3]); unique."
+    },
+    "6": {
+      "v": "OK",
+      "s": "✗✓✓✗✓ verified against text [0] 说不出好在哪儿, [1] 好的描写, [2] 小红歌词比喻, [3] 散文有节奏, [4] 小红写的一行字."
+    },
+    "7": {
+      "v": "OK",
+      "s": "Token sets are uniquely recoverable: 好的描写是让读的人自己看见 / 这两句押韵，所以读起来很好听 / 散文没有韵，可是也有律. No answer_note and no second defensible order."
+    },
+    "8": {
+      "v": "OPEN",
+      "s": "Personal '最喜欢的歌/最美的古诗/感动的一段话/写作方式'; frames + answer_note guide (point at a word, comparison or rhyme) — acceptable open item."
+    },
+    "9": {
+      "v": "OK",
+      "s": "书法爷爷 passage; 六十年每天一点钟, '不是一天的事', '不是为了好才写'; last '道理是不是一样' has a full guide in answer[3], not a frame."
+    },
+    "10": {
+      "v": "OPEN",
+      "s": "'用下面的词各写一句话：描写·比喻·想象·感动·表达'; answer_note accepts any correct smooth sentence."
+    },
+    "11": {
+      "v": "OPEN",
+      "s": "Four English→Chinese stems; answer_note accepts any correct meaning/order; key line 1 mirrors text [1], line 3 text [3]."
+    },
+    "12": {
+      "v": "OPEN",
+      "s": "14–16句《好在哪儿》; answer '开放题，答案不唯一' + answer_note; requirement to name a visible detail taught in text [1-2]."
+    }
+  },
+  "U8": {
+    "1": {
+      "v": "OK",
+      "s": "Stems '什么比赛/谁去' and '第一次读出了什么问题'; script '演讲比赛，王老师让我去' + '太快了…一句也没记住' settles both; key '让明明去' is the third-person form of script 我, same fact."
+    },
+    "2": {
+      "v": "OK",
+      "s": "Pairs 演讲稿→the script of a speech, 根据→grounds, 停顿→a pause, 总结→to sum up, 听众→the audience, 吸引→to draw people in; all correct."
+    },
+    "3": {
+      "v": "OK",
+      "s": "PRIORITY: '第二个例子'/'第三个例子' force 中间 for stems 2 and 4 — the only label that can repeat under '每个词可以用两次'; '所以我说' forces 最后; unmarked concrete incident (stem 1) is the sole possible 开始, matching text [1] '第一句…说一件真的事' and 活动 say_model '我先说一件事'. No second defensible placement."
+    },
+    "4": {
+      "v": "OK",
+      "s": "根__→据 (text [2] 根据), 总__→结 (text [1] 这就是总结), __序→顺, 最__→终; unique."
+    },
+    "5": {
+      "v": "OK",
+      "s": "4 blanks/4 words; '__你紧张'→如果, '很清楚__一点也不快'→而且, '很多东西都可以说__'→例如, '__他的手是冷的'→其实; unique by fit and '每个词用一次'."
+    },
+    "6": {
+      "v": "OK",
+      "s": "✗✓✓✗✓ verified against text [0] 一样的（演讲就是把话说给更多人听）, [1] 三行, [2] 根据, [3] 太快, [4] 清楚比好听更重要."
+    },
+    "7": {
+      "v": "OK",
+      "s": "Token sets are uniquely recoverable: 你说的话要有根据 / 说完一个例子要停一下 / 清楚比好听更重要. No competing order, no note needed."
+    },
+    "8": {
+      "v": "OPEN",
+      "s": "Personal '在很多人面前说过话吗/哪儿先知道/最想讲哪件/什么开头想听'; frames + answer_note guide — acceptable open item."
+    },
+    "9": {
+      "v": "OK",
+      "s": "Debate passage; 题目与所在一方, '准备了很多话…一分钟', 反方根据, last 想法vs根据 has a full guide in answer[3], not a frame."
+    },
+    "10": {
+      "v": "OPEN",
+      "s": "'用下面的词各写一句话：根据·例如·停顿·总结'; answer_note accepts any correct smooth sentence."
+    },
+    "11": {
+      "v": "OPEN",
+      "s": "Four English→Chinese stems; answer_note accepts any correct meaning/order; key lines trace to text [2] 你说的话要有根据 and [4] 清楚比好听更重要."
+    },
+    "12": {
+      "v": "OPEN",
+      "s": "14–16句演讲稿; three structural rules taught in text [1] and 活动 say_model; answer is 开放题 + answer_note."
+    }
+  }
+}

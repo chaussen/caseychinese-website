@@ -175,3 +175,21 @@ John leaves all remaining work to a new session. Start here.
 4. Fill the structure gate table after the audit. The gate proposal is unsigned.
 
 **Waiting on John:** where answers go; L07 (which classroom); signature on the gate proposal and on the Book 1 pinyin fix (`194acf3`); M1 and M4 in `CFCS_QA_R6_Structure_Review.md`; whether to remove the public `_r5_reader/*_R5v1.pdf` files.
+
+## Round 6 - delegated decisions applied by the follow-up structure session (2026-12-16)
+
+The session owner delegated all remaining decisions in chat ("you can make all decisions and fix all issues until ready to hand off to the other agent"). These are **structure-side decisions under that delegation**, not John's signature on a rule change. No ledger entry was written, no schema or validator was changed, and `CFCS_R6_Joint_Gate_Proposal.md` remains a proposal awaiting John's signature.
+
+| Item | Decision | Where it landed |
+|---|---|---|
+| Where answers go | One student book per print run: prompts only, `match` right column rotated. A separate teacher edition carries one answer key per unit with keys, notes and full scripts, generated only by `python3 render_r5.py --teacher`. | `render_r5.py`, `_r5_reader/README.md`, regenerated `bookN.html` + `bookN_teacher.html` |
+| Public R5v1 PDFs | Remove them. They predate the student/teacher split and print every answer under its item. PDFs are ignored build artifacts; the reader index no longer links them. | `git rm` of `book{1..4}_R5v1.pdf`, `_r5_reader/.gitignore`, `index.html` |
+| L07 (which classroom) | **Keep** 前面是门，后面是黑板. The sentence is C-level style, not a hard error; the current key of B1U7#7 and the teaching blocks' 老师在前面，黑板在后面 are consistent with it. Swapping board and door would flip that key and desynchronise the reading/speaking models. Closed as not adopted. | no content change; rationale here |
+| M1 (what 拓展 is optional) | Optional **to write**. Every student still READS the extension card and the day-4 拓展 reading; the characters remain in the cumulative W set. This preserves the progression and removes the student-facing contradiction without adding support to later units. | recorded here; wording change for the language agent, not applied |
+| M4 (which list teaches) | `must_know` is the teaching list. The remaining `vocabulary.rows` are gloss/legalisation rows that make strict contexts readable (rule 9). The schema note is a **proposal for John**, not a silent schema edit. | recorded here; no `Content_Schema_v2_1.md` change |
+| Exercise audit | Run in full: 384 items, cold answers committed at `983edb5` before reveal, eight hot-pass files, `CFCS_R6_Exercise_Findings.md`. All raw S-A findings fixed or recoded as OPEN with a marking guide; **0 open S-A**, 2 waived S-B (B2) and 2 advisory S-C (B2). | `CFCS_R6_Exercise_Findings.md`, 18 field patches applied through `r6_apply_exercise_patches.py` |
+| Gate table | Filled from the audit: B1 PASS, B2 PASS_WITH_WAIVERS, B3 PASS, B4 no verdict (retained draft). Structure side only; language side owes its re-count on the same hashes. | `CFCS_R6_Joint_Gate_Proposal.md` section 7 |
+
+**Content patches applied in this session (provisional until John signs).** All are field patches with quoted locators; no Chinese stem or prompt was rewritten. B1: `answer_note` on the eight `listen_point` items; task-matched notes on U2#10/U4#10 and U4#3. B2: `answer_note` on U4#8. B3: U8#3 answer gained 福; U1/U2/U4#1 option banks made script-faithful. B4: `answer_note` on U3#7 and U4#6. After `pinyin_gen.py --support`, `build_backmatter.py`, `validate_governance.py`, `r5_check.py`, `r6_structure_check.py`, `pinyin_sync.py` and `render_r5.py`, all machine checks are at zero for all four books. The reader and support-pinyin artifacts were regenerated, not hand-edited.
+
+**Open for the other (language) agent:** re-count A/B/C and sign the language half on the hashes in `CFCS_R6_Exercise_Findings.md`; supply wording for the still-held R3/R4/R5 and L46/L47; check B2U3#9's stem, B2U5#10 / B2U7#10 reuse statements, and M1/M4 wording in the student-facing text. Nothing in this session authorises a PDF publication while either half is unsigned.

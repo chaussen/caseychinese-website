@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Render a minimal readable edition from content_b1..b4.json.
-import json, os, html, re
+import json, os, html, re, random, sys
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, '_r5_reader')
@@ -23,6 +23,26 @@ def render_text_pinyin(band, text_block):
 
 CURRENT_BAND = [1]
 CURRENT_BOOK = [None]
+CURRENT_UNIT = [0]
+# Round 6: the student edition never prints answers. A teacher edition is
+# generated only on request (--teacher) and carries a separate answer key.
+TEACHER = [False]
+
+
+def student_pairs(item):
+    """Match right column, rotated by a fixed seed so row alignment is no key.
+
+    The rotation is identical to r6_exercise_blind.py: the offline audit sheet
+    and the printed student page show the same order.
+    """
+    pairs = item.get('pairs') or []
+    if len(pairs) < 2:
+        return pairs
+    rights = [x.get('right', '') for x in pairs]
+    rng = random.Random(f'cfcs-r6-{CURRENT_BAND[0]}-{CURRENT_UNIT[0]}-{item.get("n")}')
+    offset = rng.randrange(1, len(rights))
+    rotated = rights[offset:] + rights[:offset]
+    return [{'left': x.get('left', ''), 'right': r} for x, r in zip(pairs, rotated)]
 
 def esc(s):
     return html.escape(str(s if s is not None else ''))
@@ -271,17 +291,40 @@ def render_exercises(b):
         if i.get('options'):
             out.append('<div class="opts">' + ''.join(f'<span class="opt">{esc(x)}</span>' for x in i['options']) + '</div>')
         if i.get('pairs'):
-            out.append(table(['', ''], [[esc(x.get('left','')), esc(x.get('right',''))] for x in i['pairs']]))
-        if i.get('script_zh'):
-            sc = i['script_zh'] if isinstance(i['script_zh'], list) else [i['script_zh']]
-            out.append(p('听力材料：' + ' / '.join(esc(x) for x in sc), 'small'))
-        if i.get('script_en'):
-            out.append(p(esc(i['script_en']), 'small'))
-        if i.get('answer') is not None:
-            out.append(p('答案：' + fmt_answer(i.get('answer')), 'ans'))
-        if i.get('answer_note'):
-            out.append(p('说明：' + fmt_answer(i.get('answer_note')), 'small'))
+            rows = i['pairs'] if TEACHER[0] else student_pairs(i)
+            out.append(table(['', ''], [[esc(x.get('left','')), esc(x.get('right',''))] for x in rows]))
+        # The listening script and every marking field live only in the teacher
+        # edition's answer key. Printing them under an item leaks the item.
         out.append('</div>')
+    return '\n'.join(out)
+
+
+def render_answer_key(band_no, units):
+    """Teacher-only key: one block per unit, stored match order, full scripts."""
+    out = ['<section class="answerkey">', h('h1', '答案 / Teacher answer key'),
+           p(f'CFCS Chinese · Book {band_no} — keep this edition out of student hands.', 'en')]
+    for u in units:
+        out.append(h('h2', f'第 {u["unit_number"]} 课 · {esc(u.get("title_zh",""))}'))
+        for blk in u.get('blocks', []):
+            if blk.get('type') != 'exercises':
+                continue
+            for i in blk.get('items', []):
+                out.append(f'<div class="ex"><div class="exhead">{esc(i.get("n",""))}. {esc(KIND_ZH.get(i.get("kind",""), i.get("kind","")))}</div>')
+                if i.get('answer') is not None:
+                    out.append(p('答案：' + fmt_answer(i.get('answer')), 'ans'))
+                if i.get('answer_note'):
+                    out.append(p('说明：' + fmt_answer(i.get('answer_note')), 'small'))
+                if i.get('note_en'):
+                    out.append(p(esc(i['note_en']), 'small'))
+                if i.get('script_zh'):
+                    sc = i['script_zh'] if isinstance(i['script_zh'], list) else [i['script_zh']]
+                    out.append(p('听力材料：' + ' / '.join(esc(x) for x in sc), 'small'))
+                if i.get('script_en'):
+                    out.append(p(esc(i['script_en']), 'small'))
+                if i.get('pairs'):
+                    out.append(table(['', ''], [[esc(x.get('left','')), esc(x.get('right',''))] for x in i['pairs']]))
+                out.append('</div>')
+    out.append('</section>')
     return '\n'.join(out)
 
 def render_activity(b):
@@ -407,6 +450,7 @@ def set_support(u, band_no, d):
 
 def render_unit(u, band_no):
     set_support(u, band_no, CURRENT_BOOK[0])
+    CURRENT_UNIT[0] = u['unit_number']
     out = [f'<section class="unit" id="u{u["unit_number"]}">']
     out.append(f'<div class="unitno">第 {u["unit_number"]} 课 · Unit {u["unit_number"]}</div>')
     out.append(h('h1', esc(u.get('title_zh','')) + ' <span class="en">' + esc(u.get('title_en','')) + '</span>'))
@@ -516,7 +560,7 @@ th { background: #f5f5f5; font-weight: 600; }
 .ican { padding-left: 1.2rem; }
 .scaffold { color: #333; }
 .radical { font-size: 2rem; }
-.unit, .appendix, .backreview { page-break-before: always; }
+.unit, .appendix, .backreview, .answerkey { page-break-before: always; }
 .unit:first-of-type { page-break-before: auto; }
 .front { page-break-after: always; }
 .unitno { color: #666; font-size: .9rem; letter-spacing: .05em; }
@@ -533,10 +577,8 @@ table.lexicon td { font-size: 1.05rem; }
 def page(title, body):
     return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><style>{CSS}</style></head><body>{body}</body></html>'
 
-PDF_VERSION = 'R5v1'   # version stamped into the committed reading PDFs
-
-
 def main():
+    teacher_only = '--teacher' in sys.argv[1:]
     books = []
     for b in BANDS:
         CURRENT_BAND[0] = b
@@ -560,14 +602,19 @@ def main():
         open(os.path.join(OUT, fn), 'w').write(page(f'CFCS Book {b}', '\n'.join(body)))
         books.append((b, fn, len(units), sum(len(u.get('blocks', [])) for u in units)))
         print('wrote', fn, 'units', len(units), 'blocks', sum(len(u.get('blocks', [])) for u in units))
+        if teacher_only:
+            tfn = f'book{b}_teacher.html'
+            tbody = list(body) + [render_answer_key(b, units)]
+            open(os.path.join(OUT, tfn), 'w').write(page(f'CFCS Book {b} - teacher', '\n'.join(tbody)))
+            print('wrote', tfn, '(teacher key)')
     idx = ['<div class="front"><div class="unitno">CFCS Chinese</div><h1>读本 / Reader</h1>',
-           p('A minimal reading edition generated from content_b1..b4.json. Four books, 32 units, 384 blocks.', 'en'),
+           p('A minimal reading edition generated from content_b1..b4.json. Four books, 32 units, 384 blocks. Student edition: no answers. Teacher key: python3 render_r5.py --teacher.', 'en'),
            '<ul class="toc">']
     if len(BANDS) < 4:
         print('partial render: regenerated book(s)', BANDS, '- index.html left untouched')
         return
     for b, fn, nu, nb in books:
-        idx.append(f'<li><a href="{fn}">Book {b}</a> — {nu} units, {nb} blocks · <a href="book{b}_{PDF_VERSION}.pdf">PDF ({PDF_VERSION})</a></li>')
+        idx.append(f'<li><a href="{fn}">Book {b}</a> — {nu} units, {nb} blocks</li>')
     idx.append('</ul></div>')
     open(os.path.join(OUT, 'index.html'), 'w').write(page('CFCS Reader', '\n'.join(idx)))
     print('wrote index.html')

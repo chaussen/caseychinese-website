@@ -1442,12 +1442,11 @@
          "prompt_zh": "听一听，答一答。老师读一段话，你回答三个问题。",
          "prompt_en": "Listen and answer. Your teacher reads a short passage; you answer three questions.",
          "options": [
-          "图书馆",
-          "银行",
-          "医院",
-          "超市",
+          "社区图书馆",
           "邮局",
-          "公园"
+          "超市",
+          "医院",
+          "社区中心"
          ],
          "answer": [
           "在社区图书馆旁边。",
@@ -3063,12 +3062,13 @@
          "prompt_zh": "听一听，答一答。老师读一段话，你回答三个问题。",
          "prompt_en": "Listen and answer. Your teacher reads a short passage; you answer three questions.",
          "options": [
-          "蔬菜",
-          "水果",
-          "牛奶",
+          "面包",
           "零食",
           "糖",
-          "米饭"
+          "米饭",
+          "鱼",
+          "蛋",
+          "蔬菜"
          ],
          "answer": [
           "面包和零食。",
@@ -6182,9 +6182,9 @@
           "中国",
           "澳洲",
           "北京",
-          "上海",
-          "南京",
-          "东京"
+          "堪培拉",
+          "北方",
+          "南方"
          ],
          "answer": [
           "北京。",
@@ -12544,7 +12544,8 @@
           "礼",
           "祝",
           "神",
-          "社"
+          "社",
+          "福"
          ],
          "stream": "core"
         },
