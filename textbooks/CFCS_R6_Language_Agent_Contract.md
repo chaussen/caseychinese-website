@@ -70,6 +70,8 @@ owner will list the touch points.
 
     cd textbooks
     python3 pinyin_sync.py content_bN.json --fix      # sandhi + rebuild drifted pinyin (needs pypinyin)
+    python3 pinyin_gen.py --support content_b1.json content_b2.json content_b3.json content_b4.json
+                                                     # readings for newly supported characters
     python3 build_backmatter.py content_bN.json       # run twice; second run changes nothing
     python3 validate_governance.py content_bN.json
     python3 r5_check.py

@@ -192,7 +192,7 @@ def build(zh, H, old=''):
                     j += 1
                 run = zh[i:j]
                 for k2, (ch, r) in enumerate(zip(run, _readings(run, H, zh[j:j + 1]))):
-                    if ch == '一' and r == 'yī' and zh[max(0, i + k2 - 1)] not in '第初星期十二三四五六七八九百千万统唯同':
+                    if ch == '一' and r == 'yī' and HANRE.match(zh[i + k2 + 1:i + k2 + 2]) and zh[max(0, i + k2 - 1)] not in '第初星期十二三四五六七八九百千万统唯同':
                         r = 'yi'
                     toks.append(('w', r))
                 i = j
@@ -248,6 +248,7 @@ def build(zh, H, old=''):
             s += (' ' if s else '') + t
         else:
             s += ('' if s.endswith(('“', '"', '‘')) and out and False else (' ' if s and not s.endswith(('“', '‘')) and not (s.endswith('"') and s.count('"') % 2 == 1) else '')) + t
+    s = re.sub(r'（\s*', '(', re.sub(r'\s*）', ')', s))
     return re.sub(r'\s+', ' ', s).strip()
 
 

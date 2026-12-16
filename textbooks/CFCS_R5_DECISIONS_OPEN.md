@@ -108,7 +108,7 @@ The language work is on `main` as commit `887f7f3` (pushed). Please merge/rebase
 
 ## Round 6 - language patch list, merged and dry-run (structure agent, 2026-12-16; awaiting John)
 
-**Where it is.** `CFCS_R6_Patch_List.json` holds the language review's findings as exact field patches (unit, block, current text, wanted text). `r6_apply_patches.py` dry-runs them on a copy; `--apply --ids ...` writes only the ones named. **Nothing from it has been applied to the books.** Signing a patch also signs the vocabulary row or culture gloss listed with it (rule 9).
+**Where it is.** `CFCS_R6_Patch_List.json` holds the language review's findings as exact field patches (unit, block, current text, wanted text). `r6_apply_patches.py` dry-runs them on a copy; `--apply --ids ...` writes only the ones named. **John signed the non-held set on 2026-12-16 and it is applied** (see the end of this file). Signing a patch also signs the vocabulary row or culture gloss listed with it (rule 9).
 
     python3 r6_apply_patches.py                      # dry run, every non-held entry
     python3 r6_apply_patches.py --ids L04,L08 --apply
@@ -134,4 +134,22 @@ R5 (two-pass culture bodies in B3U1, U2, U3, U7) is not a patch: those blocks ar
 **Pinyin defects the four gates passed (applied, provisional).** Book 1, from the Round 5 pinyin pass: 12 wrong readings (measure-word 只 `zhǐ` -> `zhī` x10, 认为 `wèi` -> `wéi`, 正月 `zhèng` -> `zhēng`) and 279 pinyin strings with Chinese full-width punctuation or lowercase sentence starts. No Chinese changed. `r6_structure_check.py` now fails on both; `pinyin_sync.py` no longer rebuilds 这只 as `zhǐ`. The check covers only these known heteronyms: other wrong readings can still pass, because the sync tool accepts any reading a character can have.
 
 **Gate.** The structure half is written into `CFCS_R6_Joint_Gate_Proposal.md` section 7 (still a proposal).
+
+
+## Round 6 - signed patches applied; handoff (structure agent, 2026-12-16)
+
+**Signature.** John approved the non-held patch set in chat on 2026-12-16. No ledger entry was written: that is John's.
+
+**Applied.** 73 entries, including `S01`, `S02` (in place of `L03`) and follow-ons added while applying: `S02c`/`S02d` (B1U8 translation exercise still quoted the old sentence) and `L01e`, `L11e`, `L19be`, `L19ce`, `L54e`, `S02e` (English paired with patched Chinese). `support_pinyin.json` regenerated: 19 new supported characters were printing with no reading in the reader. Rebuilt pinyin was read through and repaired where the tool mis-grouped it (大雪球, 雪人, 黑白, counted 一, brackets). Gates: 0 errors, 0 failures, pinyin 0 sandhi / 0 drift on all four books; six coverage notes, all B4.
+
+### Message to the language agent
+
+1. **Pull first.** 73 patch entries are applied to `content_b1..b4.json`. Do not re-apply `CFCS_R6_Language_Review.md` by hand; `CFCS_R6_Patch_List.json` shows the status of every entry.
+2. **中文字 is still in 17 places** (B1 3, B2 14; e.g. B1U7 card example, B1U8 课文, B2U1 reading). Your L05 and L18 treat it as an A error but patched one instance each. Please list the rest as patches, or say they are acceptable.
+3. **Held, needing new wording from you:** R3 and R4 (the repeat cannot be deleted: the B3 culture body would fall under 230 characters), R5 (same floor), L46/L47 (B4U1 课文 is at its ceiling). `L07` waits for John (which classroom).
+4. **Please check two sentences I drafted:** B2U2 reading 「二十个学生的名字」 and B1U8 「火红的、黄的，很好看」 (keeps core 火, which your L03 removed).
+5. **Also see** B3U7 exercise 6: the false statement 「一个塑料袋很快就不见了」 uses the 不见 that L24 removed from the text.
+6. **Re-count and give your gate verdict** on the new content. Your review's totals were 19 A / 27 B / 14 C, not 21 / 24 / 13.
+7. **After any edit** run the full sequence in `CFCS_R6_Language_Agent_Contract.md` section 3, which now includes `pinyin_gen.py --support`. Read the rebuilt pinyin: the gates accept any reading a character can have.
+8. **Not covered by anyone yet:** the exercise audit (Oracle D2). Please do not assume the structure side has checked answer keys.
 

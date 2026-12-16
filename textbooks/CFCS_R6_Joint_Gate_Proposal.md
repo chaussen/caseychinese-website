@@ -53,6 +53,8 @@ Amber conditions: every open B needs a written waiver (finding ID, why it is acc
 
 **Current language state (2026-12-16).** `CFCS_R6_Language_Review.md` records 21 A field patches plus 5 same-block duplications (R1–R5, severity A under this rubric). None is applied: content edits are provisional until John signs (`AGENTS.md` rule 3). Every book is therefore language-`BLOCK` for PDF **today**. The gate can open only after those patches are signed, applied and re-counted.
 
+*(Later on 2026-12-16: John signed and 73 entries were applied; 8 are held. The re-count is still owed. See section 7.)*
+
 ## 5. What the language reviewer runs for a verdict
 
 1. `pypinyin` available; `python3 pinyin_sync.py content_bN.json` (report-only) exits 0 with 0 sandhi and 0 drift.
@@ -97,13 +99,15 @@ A decision John has not yet ruled, where the books are legal under either answer
 
 **No publication while blocked.** The structure agent will not build or publish a PDF of a book while either side is `BLOCK` or unsigned. Nothing in the tooling enforces this yet. Note for John: four `_r5_reader/book*_R5v1.pdf` files are already committed (commit `bd811f9`). They predate this gate and hold Round 5 content. caseychinese.org does not serve them (404), but the GitHub repository is public. Whether to remove them is John's decision.
 
-**Current structure state (2026-12-16, not a signed verdict).** Machine checks pass for all four books.
+**Current structure state (2026-12-16, after the signed patches; not a signed verdict).** Machine checks pass for all four books.
+
+**Correction.** An earlier version of this table showed 0 open S-A for B1-B3. That was not established: S-A includes wrong or unanswerable exercises, and Round 6 has not run the exercise audit (Oracle D2, two-phase cold read of all 384 items). The mechanical checks cover counts, keys being present and the `reorder` payload only. **The structure side cannot sign a verdict until D2 has been run.**
 
 | Book | Open S-A | Open S-B | State |
 |---|---|---|---|
-| B1 | 0 | 1 — what "optional" means for 拓展 characters (review M1) | would be `PASS_WITH_WAIVERS` |
-| B2 | 0 | 2 — M1; B2U2 生 absent from the reading (patch `S01` closes it) | would be `PASS_WITH_WAIVERS` |
-| B3 | 0 | 1 — M1 | would be `PASS_WITH_WAIVERS` |
+| B1 | not audited | 1 — what "optional" means for 拓展 characters (review M1) | pending D2 |
+| B2 | not audited | 1 — M1 | pending D2 |
+| B3 | not audited | 1 — M1 | pending D2 |
 | B4 | — | six units short of core characters | retained draft (LEDGER-0320): not published, no verdict needed |
 
-The language side is `BLOCK`, so **no book can be published today**.
+The language side has not re-counted since the patches. **No book can be published today.**

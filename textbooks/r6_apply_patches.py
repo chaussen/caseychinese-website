@@ -146,21 +146,22 @@ def main():
     elif a.apply:
         sys.exit('--apply needs --ids: name the patches John signed')
     else:
-        chosen = [p for p in allp if p['status'] != 'hold']
+        chosen = [p for p in allp if p['status'] == 'awaiting signature']
 
     if a.apply:
+        baseline = gates(BASE)
         problems = apply(BASE, chosen)
         repair(BASE, sorted({p['book'] for p in chosen}))
         run(BASE, 'render_r5.py')
-        problems += sorted(gates(BASE))
-        print('\n'.join(problems) or 'applied, all gates clean')
+        problems += sorted(gates(BASE) - baseline)
+        print('\n'.join(problems) or 'applied; no new gate failure')
         return 1 if problems else 0
 
     baseline = gates(BASE)
     bad = 0
     if a.each:
-        for p in [x for x in allp if not x.get('follows') and (not a.ids or x in chosen)]:
-            group = [x for x in allp if x['id'] == p['id'] or x.get('follows') == p['id']]
+        for p in [x for x in allp if not x.get('follows') and not x['status'].startswith('applied') and (not a.ids or x in chosen)]:
+            group = [x for x in allp if (x['id'] == p['id'] or x.get('follows') == p['id']) and not x['status'].startswith('applied')]
             res = dry_run(group, baseline)
             bad += bool(res)
             if res:

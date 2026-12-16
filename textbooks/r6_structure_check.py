@@ -13,6 +13,7 @@
 #
 # Repair path after a language edit (all idempotent):
 #     python3 pinyin_sync.py content_bN.json --fix     # sandhi + drifted pinyin
+#     python3 pinyin_gen.py --support content_b?.json  # readings for supported characters
 #     python3 build_backmatter.py content_bN.json      # generated blocks
 #     python3 validate_governance.py content_bN.json && python3 r5_check.py
 #     python3 r6_structure_check.py --table
@@ -143,6 +144,13 @@ def main():
                                   f'(课文 + 拓展阅读): {"".join(c for c in cards if c not in used)}')
             if b < 4 and len(used) < len(cards):
                 note(f'B{b}U{n}', f'core characters missing from the unit reading: {"".join(c for c in cards if c not in used)}')
+    # 9 -- every supported character has a reading to print (the reader's ruby and the
+    #      appendix index both come from support_pinyin.json)
+    support = json.load(open(os.path.join(BASE, 'support_pinyin.json')))
+    for b, d in books.items():
+        missing = sorted({c for u in d['bands'][0]['units'] for c in u.get('s_support', []) if not support.get(c)})
+        if missing:
+            fail(f'B{b}', f'{len(missing)} supported characters have no reading ({"".join(missing)}) - run pinyin_gen.py --support content_b*.json')
     # 7 -- pinyin in step with the Chinese (needs pypinyin; skipped if absent)
     try:
         import pypinyin  # noqa: F401
@@ -158,7 +166,7 @@ def main():
         for b, d in books.items():
             for _, _, zh, py, path in pairs(d):
                 where = f'B{b} ' + '.'.join(map(str, path[2:]))
-                if re.search(r'[，。：；？！、]', py):
+                if re.search(r'[，。：；？！、（）]', py):
                     fail(where, 'full-width Chinese punctuation inside pinyin')
                 for i, s, e in align(zh, py) or []:
                     ch, got = zh[i], py[s:e].lower()
