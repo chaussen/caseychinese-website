@@ -141,7 +141,7 @@ def _readings(run, H=None, after=''):
     res = []
     for k, (ch, r) in enumerate(zip(run, out)):
         nxt = run[k + 1] if k + 1 < len(run) else after
-        if ch == '只' and k > 0 and run[k - 1] in '一两二三四五六七八九十几':
+        if ch == '只' and k > 0 and run[k - 1] in '一两二三四五六七八九十几那这' and nxt not in tuple('是有要能好想会'):
             res.append('zhī')
             continue
         if (ch, nxt) in HET_FIX:

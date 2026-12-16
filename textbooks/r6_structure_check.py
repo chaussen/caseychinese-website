@@ -152,6 +152,22 @@ def main():
             m = re.match(r'(content_b\d)\.json: \d+ pairs, (\d+) sandhi change\(s\), (\d+) drifted', line)
             if m and (m.group(2) != '0' or m.group(3) != '0'):
                 fail(m.group(1), f'pinyin out of step with the Chinese ({m.group(2)} sandhi, {m.group(3)} drifted) - run pinyin_sync.py --fix')
+        # 8 -- what the sync tool cannot see: it accepts any reading a character can have
+        from pinyin_sync import pairs
+        from pinyin_align import align
+        for b, d in books.items():
+            for _, _, zh, py, path in pairs(d):
+                where = f'B{b} ' + '.'.join(map(str, path[2:]))
+                if re.search(r'[，。：；？！、]', py):
+                    fail(where, 'full-width Chinese punctuation inside pinyin')
+                for i, s, e in align(zh, py) or []:
+                    ch, got = zh[i], py[s:e].lower()
+                    before, after = zh[max(0, i - 1):i], zh[i + 1:i + 2]
+                    if ((ch == '只' and got == 'zhǐ' and before and before in '一两二三四五六七八九十几那这'
+                            and after not in tuple('是有要能好想会'))
+                            or (ch == '为' and before == '认' and got == 'wèi')
+                            or (ch == '正' and after == '月' and got == 'zhèng')):
+                        fail(where, f'wrong reading {got} for {ch} in {zh[max(0, i - 3):i + 4]}')
     except ImportError:
         note('pinyin', 'pypinyin not installed - pinyin sync not checked (pip install pypinyin in a venv)')
 
