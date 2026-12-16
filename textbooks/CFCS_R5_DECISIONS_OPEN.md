@@ -69,3 +69,28 @@ When several options exist, prefer enlarging the vocabulary over simplifying or 
 - B4U5 stem `这家书店在招＿＿周末的店员。` keyed 聘.
 
 Applying the vocabulary rule cleared every closed-vocabulary and culture-gloss breach and brought every text and reading within the printed +10% ceiling. The later structural pass removed the vocabulary duplicates that rule temporarily created; both validators now report zero on all four books.
+
+
+## Round 6 - structure pass (provisional, awaiting John)
+
+Scope: architecture, progression, consistency; Chinese idiom was **not** reviewed.
+Report: `CFCS_QA_R6_Structure_Review.md`. Handoff to the language agent: `CFCS_R6_Language_Agent_Contract.md`.
+
+Language pass (separate scope, do not merge): `CFCS_R6_Language_Review.md` — idiom only, 21 A / 24 B / 13 C field patches plus 5 same-block duplications R1–R5. Its findings are provisional until signed like everything else; it deliberately changes no `W`/`R` character, no generated block, and no structure.
+
+**Applied (field patches and generator changes; all provisional):**
+- `pinyin_gen.py`: the old code had 一 sandhi inverted (yì before 4th tone). Fixed; shared logic in new `pinyin_align.py`.
+- `pinyin_sync.py` (new, re-runnable): sandhi applied to every `*pinyin` field (B1 185 changes, B2 5, B4 2); 27 strings whose Chinese was edited in R5 but whose pinyin was not were rebuilt (B1 6, B2 14, B3 5, B4 2). `jìzhu` -> `jìzhù` in B3.
+- `build_backmatter.py`: `assumed_prior_recognise` for B2-B4 is now **derived** from the earlier books' delivered recognise rows (B3 118 -> 128, B4 190 -> 192); new generated `review.recycle_pinyin` parallel to `recycle_words`; convention text and `s_tier_policy` note quote the real lexicon size (B2 38 -> 41, B4 38 -> 40, B1 note 63 -> 61).
+- `render_r5.py`: recycled words print with readings (B1/B2 always, B3/B4 where a character is not yet W/R); S characters print ruby readings in B3/B4 课文 and 拓展阅读.
+- Content: `reorder` payload of B1/B2 unified to the B3/B4 shape (stem list of word lists, whole-sentence answers; punctuation derived, B2U3 answer gained a comma); B3U6 #7 word list had one 是 too few (`真的` -> `是真的`); dear_student: false "first book of the series" claim removed from B2-B4, B1 English now states the 24 optional 拓展 characters the Chinese already states; B4 English unit titles `and` -> `&`.
+- `S_Tier_Policy.md`: removed stale measured figures (Band 1 "62", Band 3 "43", "Bands 2 and 4 still to trim"); numbers now live in the content files.
+- New `r6_structure_check.py`: invariants and balance table.
+
+**For John to sign or rule:**
+1. **Series size — CLOSED 2026-12-16, already ruled; no new entry needed.** ~~LEDGER-0320 and `Content_Schema_v2_1.md` line 12 say the series is three books with Book 4 a retained draft. The work here treats it as four. The ledger was not edited; please confirm four books and write the entry.~~ `CFCS_QA_Decisions_Ledger.json` → `LEDGER-0320`: `status: ruled`, `disposition: fixed`, `content_changed: true`, `decided_by: John, R5 D3 (14 December 2026)`. The ruling reads: the series is **THREE** textbooks — Foundation, Elementary, Intermediate; **Book 4 (Senior) is a retained draft**, validated and rendered so it can be reopened later but not part of the shipped series; **no shipped book may promise a fourth**. It landed in commit `b79e733` ("Close D3, rule the series at three textbooks, finalize the ledger"), which also wrote the same rule into `Content_Schema_v2_1.md` (top level, "Series length (ruled R5, 14 Dec 2026)"). The book content already reads correctly under it (B3 「这是你的第三本中文书」, B4 「你已经有三个书在你后面」), so **no content edit follows**. AGENTS.md rule 5 and the ledger `_about.authority` both say a reviewer never writes this file: only John does, and he did. So this item is a **stale checklist line, not a missing ledger entry**. Round 6 may treat four *files* as in scope for validation, rendering and balance, but the shipped series is three *books* and nothing in B1–B3 may promise a fourth. Action taken: closed here, not reopened, no new ruling filed.
+2. Chinese/pinyin changes above (sandhi, rebuilt strings, reorder answers, B3U6 token, dear_student deletion) are provisional until signed (Oracle D3).
+3. Proposed schema amendments (not applied; need a signed diff): define `must_know` as the teaching list; define "拓展 optional" as optional to write, read by everyone; record the true_false shape by band (对/不对 options in B1-B2, ✓/✗ in B3-B4); record `recycle_pinyin`.
+4. Observation (not changed): B3 narrators/grandparents are not one family across units.
+5. Not touched: English gloss article style across vocabulary rows (7/30/11/22% leading article by book), vocabulary row growth (31-42 / 46-63 / 28-31 / 44-61 new rows per unit) and the culture-term peak at B2. These are balance decisions; the table is in `r6_structure_check.py --table`.
+6. **PROPOSAL — needs John's signature: `CFCS_R6_Joint_Gate_Proposal.md`.** A book reaches PDF only when BOTH the language gate and the structure gate are PASS / PASS_WITH_WAIVERS on the same content hash; either BLOCK stops publication. Language side: A = hard error (zero tolerance), B = idiom defect with a tolerance zone (1-3 per book with written waivers; ≥4 or any A = BLOCK), C = style, never blocks. Pinyin report-only must exit 0. No validator, build script, ledger or content file is changed by this proposal. Current state is language-BLOCK until the A-level patches are signed and applied.
