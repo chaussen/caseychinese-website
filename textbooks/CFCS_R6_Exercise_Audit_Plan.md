@@ -38,7 +38,7 @@ If the audit notices wording, pass it on as a note with no verdict.
 
 ## Known before starting
 
-`render_r5.py` (`render_exercises`, lines 257–285) prints the answer and the listening script under every item, and prints `match` pairs side by side in stored order, which the schema defines as answer order. It has no student mode and is the only exercise renderer in this folder. **John to say which file produces the student copy.** If it is this one, every item is leaked at the page level (S-A), whatever the content says.
+`render_r5.py` (`render_exercises`, lines 257–285) prints the answer and the listening script under every item, and prints `match` pairs side by side in stored order, which the schema defines as answer order. It has no student mode and is the only exercise renderer in this folder. The student has one book, text and questions together (John, 2026-12-16; do not ask about a separate student copy). The PDF is to be printed from this reader, so as it stands every item would be leaked on the page (S-A). John has not said whether or where answers appear. Report this once as a renderer finding and judge items on their content.
 
 ## Tasks
 

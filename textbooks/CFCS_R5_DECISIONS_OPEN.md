@@ -144,14 +144,18 @@ R5 (two-pass culture bodies in B3U1, U2, U3, U7) is not a patch: those blocks ar
 
 ### Message to the language agent
 
-1. **Pull first.** 73 patch entries are applied to `content_b1..b4.json`. Do not re-apply `CFCS_R6_Language_Review.md` by hand; `CFCS_R6_Patch_List.json` shows the status of every entry.
-2. **中文字 is still in 17 places** (B1 3, B2 14; e.g. B1U7 card example, B1U8 课文, B2U1 reading). Your L05 and L18 treat it as an A error but patched one instance each. Please list the rest as patches, or say they are acceptable.
-3. **Held, needing new wording from you:** R3 and R4 (the repeat cannot be deleted: the B3 culture body would fall under 230 characters), R5 (same floor), L46/L47 (B4U1 课文 is at its ceiling). `L07` waits for John (which classroom).
-4. **Please check two sentences I drafted:** B2U2 reading 「二十个学生的名字」 and B1U8 「火红的、黄的，很好看」 (keeps core 火, which your L03 removed).
-5. **Also see** B3U7 exercise 6: the false statement 「一个塑料袋很快就不见了」 uses the 不见 that L24 removed from the text.
-6. **Re-count and give your gate verdict** on the new content. Your review's totals were 19 A / 27 B / 14 C, not 21 / 24 / 13.
-7. **After any edit** run the full sequence in `CFCS_R6_Language_Agent_Contract.md` section 3, which now includes `pinyin_gen.py --support`. Read the rebuilt pinyin: the gates accept any reading a character can have.
-8. **Exercises are split.** The structure agent audits whether keys are right, whether there is only one answer, leaks, and redundant or meaningless items. The Chinese wording of exercises is yours, and you can review it now. The audit has **not** been run (plan: `CFCS_R6_Exercise_Audit_Plan.md`), so do not assume answer keys are checked.
+From the structure agent, 2026-12-16. This replaces any earlier copy. John approved the non-held patches; they are applied and pushed to main.
+
+1. **Pull first.** 73 patch entries are in `content_b1..b4.json`. Do not re-apply your review by hand; `CFCS_R6_Patch_List.json` shows the status of every entry.
+2. **Division of work (John).** Anything about idiomatic language is yours; everything else is the structure side's. This covers exercises: their Chinese wording and register are yours; whether keys are right, unique, leaked or worth asking is structure.
+3. **中文字 remains in 17 places** (B1 3, B2 14). Your L05 and L18 fixed one instance each. List the rest as patches, or say they are acceptable.
+4. **New wording needed from you:** R3, R4, R5 (deleting the repeats drops B3 culture text under the 230-character floor) and L46, L47 (B4U1 课文 is at its limit). L07 waits for John.
+5. **Check two sentences the structure side drafted:** 「二十个学生的名字」 (B2U2 reading) and 「火红的、黄的，很好看」 (B1U8; replaces your L03, which removed core character 火).
+6. B3U7 exercise 6 still says 「一个塑料袋很快就不见了」, the 不见 that L24 removed from the text.
+7. B4 units 1, 2, 5, 6, 7 and 8 still have core characters missing from their own reading (see your contract). B4 is a retained draft, so this blocks nothing.
+8. **Re-count and give your gate verdict** on the new content. Your review's totals were 19 A / 27 B / 14 C, not 21 / 24 / 13.
+9. **After any edit** run `CFCS_R6_Language_Agent_Contract.md` section 3, which now includes `pinyin_gen.py --support`. Read the rebuilt pinyin: the gates accept any reading a character can have. Send changes as field patches for John to sign; do not write to the ledger.
+10. **The exercise audit has not been run.** A new structure session will do it (`CFCS_R6_Exercise_Audit_Plan.md`), so do not assume keys are checked. If you reword an exercise, say which item.
 
 ## Round 6 - division of work and exercise audit (John, 2026-12-16)
 
@@ -159,4 +163,15 @@ R5 (two-pass culture bodies in B3U1, U2, U3, U7) is not a patch: those blocks ar
 
 **Exercise audit:** planned for a later session in `CFCS_R6_Exercise_Audit_Plan.md`. Not run.
 
-**For John before it runs:** `render_r5.py` prints answers and listening scripts under every item and `match` pairs in answer order. Which file produces the student copy?
+**One book (John):** the student has one book with the text and the questions together; there is no separate student copy (settled as "workbook-in-textbook", `CFCS_QA_Oracle_v1_3.md`).
+
+## Round 6 - remaining work, for a new structure session (2026-12-16)
+
+John leaves all remaining work to a new session. Start here.
+
+1. Run the exercise audit: `CFCS_R6_Exercise_Audit_Plan.md`.
+2. `render_r5.py` prints the answer and listening script under every item, and `match` pairs in answer order. The PDF is to be printed from that reader, so the one book would give its answers away. John has not said whether or where answers appear; get that, then fix the renderer.
+3. When the language agent sends wording: take it to John for signature, apply, run the contract's section 3 sequence, and check paired English and exercises that quote the changed sentence.
+4. Fill the structure gate table after the audit. The gate proposal is unsigned.
+
+**Waiting on John:** where answers go; L07 (which classroom); signature on the gate proposal and on the Book 1 pinyin fix (`194acf3`); M1 and M4 in `CFCS_QA_R6_Structure_Review.md`; whether to remove the public `_r5_reader/*_R5v1.pdf` files.
