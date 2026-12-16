@@ -160,28 +160,44 @@ def pinyin(text, lex):
     flat = []
     for syl in syllables:
         flat.extend(syl)
-    # sandhi for 一 and 不 only, exactly as the authored data does
-    changed = []
-    for i, s in enumerate(flat):
-        plain = strip_tone(s)
-        nxt = tone_of(flat[i + 1]) if i + 1 < len(flat) else 0
-        if plain == 'yi' and tone_of(s) == 1 and nxt:
-            s = with_tone('yi', 4 if nxt == 4 else 2)
-        elif plain == 'bu' and tone_of(s) == 4 and nxt == 4:
-            s = with_tone('bu', 2)
-        changed.append(s)
+    # Tone sandhi for 一 and 不 is applied once, after the string is built, by
+    # pinyin_align.fix_sandhi (Round 6: the rule used to live here and was
+    # inverted - yi before a 4th tone came out yi4, before 1-3 came out yi2).
+    changed = list(flat)
+    # 一 that is not part of an ordinal/number/date keeps no fixed tone here;
+    # fix_sandhi below decides it from the next syllable (yi4 -> yí / yì).
+    hans = [c for c in text if HAN.match(c)]
+    if len(hans) == len(changed):
+        for idx, c in enumerate(hans):
+            if c == '一' and changed[idx] == 'yī':
+                prev = hans[idx - 1] if idx else ''
+                if prev not in '第初星期十二三四五六七八九百千万统唯同':
+                    changed[idx] = 'yi'
     k = 0
     out = []
+    latin = ''          # Round 6: Latin words/numbers stay whole ("Mr Smith"), never b-r-o-t-h-e-r
     for kind, chunk in segs:
         if not HAN.search(chunk):
+            if all(ord(c) < 128 and (c.isalnum() or c == ' ') for c in chunk):
+                latin += chunk
+                continue
+            if latin.strip():
+                out.append(latin.strip())
+            latin = ''
             out.append(chunk)
             continue
+        if latin.strip():
+            out.append(latin.strip())
+        latin = ''
         n = len(lex[chunk].split()) if chunk in lex else len(chunk)
         # a row that prints its pinyin with a space (你好 nǐ hǎo) keeps it
         sep = ' ' if (chunk in lex and ' ' in lex[chunk]) else ''
         out.append(sep.join(changed[k:k + n]))
         k += n
-    return tidy(out)
+    if latin.strip():
+        out.append(latin.strip())
+    from pinyin_align import fix_sandhi
+    return fix_sandhi(text, tidy(out))[0]
 
 
 OPEN_Q = '“「（《【〈'

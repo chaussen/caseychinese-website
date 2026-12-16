@@ -22,6 +22,7 @@ def render_text_pinyin(band, text_block):
     return any(t.get('line_pinyin') for t in text_block.get('turns') or [])
 
 CURRENT_BAND = [1]
+CURRENT_BOOK = [None]
 
 def esc(s):
     return html.escape(str(s if s is not None else ''))
@@ -38,8 +39,25 @@ def pyline(text):
         return ''
     return f'<p class="py">{esc(text)}</p>'
 
-def zh_block(zh, py=None):
-    out = p(zh, 'zh')
+# Round 6 (M2): from Band 3 the 课文 prints no pinyin line, so a supported (S)
+# character - one the book uses but has not taught as W or R - carries its own
+# reading as ruby at the point of use. The sets are rebuilt per unit in render_unit.
+SUP = {'chars': set(), 'py': {}}
+HANCH = re.compile(r'[\u4e00-\u9fff]')
+
+
+def ruby_html(text):
+    out = []
+    for ch in text:
+        if ch in SUP['chars'] and SUP['py'].get(ch):
+            out.append(f'<ruby>{esc(ch)}<rt>{esc(SUP["py"][ch])}</rt></ruby>')
+        else:
+            out.append(esc(ch))
+    return ''.join(out)
+
+
+def zh_block(zh, py=None, ruby=False):
+    out = f'<p class="zh">{ruby_html(zh)}</p>' if (ruby and SUP['chars']) else p(zh, 'zh')
     if py:
         out += pyline(py)
     return out
@@ -131,7 +149,12 @@ def render_review(b):
     rw = b.get('recycle_words') or []
     if rw:
         out.append(h('h3', '再认一认 / Words seen again'))
-        out.append('<div class="chips">' + ''.join(f'<span class="chip">{esc(w)}</span>' for w in rw) + '</div>')
+        rp = b.get('recycle_pinyin') or []
+        chips = []
+        for k, w in enumerate(rw):
+            py = rp[k] if k < len(rp) else ''
+            chips.append(f'<span class="chip">{esc(w)}' + (f'<span class="cpy">{esc(py)}</span>' if py else '') + '</span>')
+        out.append('<div class="chips">' + ''.join(chips) + '</div>')
     for s in b.get('say_prompts', []):
         out.append(zh_block(s.get('zh',''), s.get('pinyin')) + p(s.get('en',''), 'en'))
     ft = b.get('find_task')
@@ -196,9 +219,10 @@ def render_text(b):
     if b.get('paragraphs_zh'):
         pys = b.get('paragraphs_pinyin') or []
         for i, z in enumerate(b['paragraphs_zh']):
-            out.append(zh_block(z, pys[i] if i < len(pys) and show_py else None))
+            out.append(zh_block(z, pys[i] if i < len(pys) and show_py else None, ruby=not show_py))
     for t in b.get('turns', []) or []:
-        out.append(f'<p class="turn"><span class="speaker">{esc(t.get("speaker_zh",""))}</span>：{esc(t.get("line_zh",""))}</p>')
+        line = ruby_html(t.get("line_zh","")) if (not show_py and SUP['chars']) else esc(t.get("line_zh",""))
+        out.append(f'<p class="turn"><span class="speaker">{esc(t.get("speaker_zh",""))}</span>：{line}</p>')
         if t.get('line_pinyin') and show_py:
             out.append(pyline(t['line_pinyin']))
     for i, q in enumerate(b.get('after_tasks', []), 1):
@@ -327,7 +351,7 @@ def render_extension(b):
         out.append(h('h3', '拓展阅读 · ' + esc(rd.get('title_zh',''))))
         pys = rd.get('paragraphs_pinyin') or []
         for i, z in enumerate(rd.get('paragraphs_zh', [])):
-            out.append(zh_block(z, pys[i] if i < len(pys) else None))
+            out.append(zh_block(z, pys[i] if i < len(pys) else None, ruby=not pys))
         for i, q in enumerate(rd.get('after_tasks', []), 1):
             out.append(zh_block(f'{i}. {q.get("zh","")}', None) + p(q.get('en',''), 'en'))
         if rd.get('notes'):
@@ -347,7 +371,42 @@ RENDERERS = {
     'i_can': render_ican, 'take_home': render_home, 'extension': render_extension,
 }
 
+_PROG = None
+
+
+def set_support(u, band_no, d):
+    """Characters of this unit that are neither W nor R (nor outside the strict reading)."""
+    global _PROG
+    if _PROG is None:
+        _PROG = json.load(open(os.path.join(BASE, 'character_progression_v2.json')))['characters']
+    n = u['unit_number']
+    W = {c['character'] for c in _PROG if (c['band'], c['unit']) <= (band_no, n)}
+    R = set((d.get('assumed_prior_recognise') or {}).get('characters', ''))
+    for uu in d['bands'][0]['units']:
+        if uu['unit_number'] <= n:
+            for b in uu['blocks']:
+                if b['type'] == 'characters_core':
+                    R |= set(b['recognise_row'])
+    py = {}
+    try:
+        py.update(json.load(open(os.path.join(BASE, 'support_pinyin.json'))))
+        py.update(json.load(open(os.path.join(BASE, 'instruction_pinyin.json'))))
+    except Exception:
+        pass
+    # a word the unit itself teaches carries its own row reading
+    for b in u['blocks']:
+        if b['type'] == 'vocabulary':
+            for r in b['rows']:
+                chs = HANCH.findall(r['word']); syl = (r.get('pinyin') or '').split()
+                if len(chs) == len(syl):
+                    for c, sy in zip(chs, syl):
+                        py.setdefault(c, sy)
+    SUP['py'] = py
+    SUP['chars'] = set() if band_no < 3 else {c for c in py if c not in W | R}
+
+
 def render_unit(u, band_no):
+    set_support(u, band_no, CURRENT_BOOK[0])
     out = [f'<section class="unit" id="u{u["unit_number"]}">']
     out.append(f'<div class="unitno">第 {u["unit_number"]} 课 · Unit {u["unit_number"]}</div>')
     out.append(h('h1', esc(u.get('title_zh','')) + ' <span class="en">' + esc(u.get('title_en','')) + '</span>'))
@@ -463,6 +522,8 @@ th { background: #f5f5f5; font-weight: 600; }
 .unitno { color: #666; font-size: .9rem; letter-spacing: .05em; }
 .chips { display: flex; flex-wrap: wrap; gap: .3rem; margin: .3rem 0 .8rem; }
 .chip { border: 1px solid #ddd; padding: .05rem .4rem; font-size: 1.02rem; }
+.cpy { display: block; font-size: .7rem; color: #555; text-align: center; }
+ruby rt { font-size: .55em; color: #555; }
 table.lexicon td { font-size: 1.05rem; }
 .toc a { color: #111; text-decoration: none; }
 .toc li { margin: .2rem 0; }
@@ -481,6 +542,7 @@ def main():
         CURRENT_BAND[0] = b
         d = json.load(open(os.path.join(BASE, f'content_b{b}.json')))
         bd = d['bands'][0]
+        CURRENT_BOOK[0] = d
         body = [f'<div class="front"><div class="unitno">CFCS Chinese · Book {b}</div>',
                 f'<h1>{esc(bd.get("band_name_zh",""))} <span class="en">{esc(bd.get("band_name_en",""))}</span></h1>',
                 p(esc(d.get('series_title_zh','CFCS Chinese')), 'en')]
