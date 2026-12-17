@@ -138,15 +138,11 @@ No `CFCS_R6_Gate_Status.json` was created: the joint gate proposal is still a
 proposal, and the language side has not re-counted after the signed patches.
 Neither side may publish a PDF until both verdicts exist on the same hashes.
 
-## Hand-off to the language agent
+## Hand-off to the language agent — completed 2026-12-17
 
-The structure side has finished its half. Still language-owned:
-
-1. Re-count open A/B/C on the new content and give the language verdict on the
-   hashes above (`CFCS_R6_Language_Agent_Contract.md` section 3 sequence).
-2. Wording held from the signed patch list: R3, R4, R5 (B3 culture bodies at the
-   230-character floor) and L46, L47 (B4U1 课文 at the 550 ceiling).
-3. Wording observations from this audit: B2U3#9 stem, B2U5#10 / B2U7#10 reuse
-   statements, and B3U4#1's option bank (now replaced with script words).
-4. M1 and M4 decisions are recorded in `CFCS_R5_DECISIONS_OPEN.md` (Round 6
-   decisions section). No schema or ledger file was changed by this session.
+The language agent applied the held wording (R3, R4, R5, L46, L47), the B4 core-character
+insertions, the B2U6 radical change, the audit wording (B2U3#10, B2U5#10, B2U7#10), and the
+M1 student wording; the re-count and language verdict are in `CFCS_R6_Language_Review.md`
+(**PASS B1–B4, 0 A / 0 B / 1 C**). The new hashes are recorded there. The structure side must
+now re-verify and re-sign its verdicts on those hashes — see
+`CFCS_R6_STRUCTURE_AGENT_PROMPT.md`. No schema or ledger file was changed.

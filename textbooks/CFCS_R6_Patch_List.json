@@ -49,8 +49,8 @@
    "current": "火红火红的，很好看",
    "wanted": "红的、黄的、蓝的，很好看",
    "expect": 1,
-   "status": "hold",
-   "note": "drops 火, a core character of B1U8 found nowhere else in the unit reading; S02 is an alternative that keeps it"
+   "status": "superseded by S02/S02d (applied)",
+   "note": "drops 火, a core character of B1U8 found nowhere else in the unit reading; S02 is an alternative that keeps it | Superseded: S02 keeps core character 火."
   },
   {
    "id": "L03b",
@@ -61,9 +61,9 @@
    "current": "火红火红的，很好看",
    "wanted": "红的、黄的、蓝的，很好看",
    "expect": 1,
-   "status": "hold",
+   "status": "superseded by S02/S02d (applied)",
    "follows": "L03",
-   "note": "drops 火, a core character of B1U8 found nowhere else in the unit reading; S02 is an alternative that keeps it"
+   "note": "drops 火, a core character of B1U8 found nowhere else in the unit reading; S02 is an alternative that keeps it | Superseded: S02 keeps core character 火."
   },
   {
    "id": "L04",
@@ -115,8 +115,8 @@
    "current": "前面是门，后面是黑板。",
    "wanted": "前面是黑板，后面是门。",
    "expect": 1,
-   "status": "hold",
-   "note": "swapping board and door flips the key of B1U7 exercise 7 (教室的门在前面 = 对); needs John to say which classroom is meant"
+   "status": "closed - not adopted (structure decision, 2026-12-16)",
+   "note": "swapping board and door flips the key of B1U7 exercise 7 (教室的门在前面 = 对); needs John to say which classroom is meant | Closed: keep 前面是门，后面是黑板; keys and teaching models are consistent, C-level only."
   },
   {
    "id": "L07b",
@@ -127,9 +127,9 @@
    "current": "前面是门，后面是黑板。",
    "wanted": "前面是黑板，后面是门。",
    "expect": 1,
-   "status": "hold",
+   "status": "closed - not adopted (structure decision, 2026-12-16)",
    "follows": "L07",
-   "note": "swapping board and door flips the key of B1U7 exercise 7 (教室的门在前面 = 对); needs John to say which classroom is meant"
+   "note": "swapping board and door flips the key of B1U7 exercise 7 (教室的门在前面 = 对); needs John to say which classroom is meant | Closed: keep 前面是门，后面是黑板; keys and teaching models are consistent, C-level only."
   },
   {
    "id": "L08",
@@ -845,8 +845,8 @@
    "current": "哪一个是我的将来",
    "wanted": "哪一个会是我的将来",
    "expect": 1,
-   "status": "hold",
-   "note": "B4U1 课文 is at its 550 ceiling and this makes it 551; needs an equal cut elsewhere (Book 4 is a retained draft)"
+   "status": "applied (language session, 2026-12-17; provisional, needs John)",
+   "note": "B4U1 课文 is at its 550 ceiling and this makes it 551; needs an equal cut elsewhere (Book 4 is a retained draft) | Applied by the language session with replacement wording/equal cut so the floor/ceiling holds."
   },
   {
    "id": "L47",
@@ -857,8 +857,8 @@
    "current": "这对你们是一个挑战",
    "wanted": "这对你们来说是一个挑战",
    "expect": 1,
-   "status": "hold",
-   "note": "B4U1 课文 is at its 550 ceiling and this makes it 552; needs an equal cut elsewhere (Book 4 is a retained draft)"
+   "status": "applied (language session, 2026-12-17; provisional, needs John)",
+   "note": "B4U1 课文 is at its 550 ceiling and this makes it 552; needs an equal cut elsewhere (Book 4 is a retained draft) | Applied by the language session with replacement wording/equal cut so the floor/ceiling holds."
   },
   {
    "id": "L48",
@@ -1075,8 +1075,8 @@
    "current": "中国的首都是北京。北京在北边，南京在南边，两个城市的名字里都有一个方向字。",
    "wanted": "",
    "expect": 1,
-   "status": "hold",
-   "note": "deleting the repeat takes the culture body under the signed 230-character floor (LEDGER-0324 P4); needs replacement facts or a ruling"
+   "status": "applied (language session, 2026-12-17; provisional, needs John)",
+   "note": "deleting the repeat takes the culture body under the signed 230-character floor (LEDGER-0324 P4); needs replacement facts or a ruling | Applied by the language session with replacement wording/equal cut so the floor/ceiling holds."
   },
   {
    "id": "R4",
@@ -1087,8 +1087,8 @@
    "current": "北方人除夕包饺子，南方人做别的吃的。",
    "wanted": "",
    "expect": 1,
-   "status": "hold",
-   "note": "passes alone (body lands exactly on the 230 floor) but not together with L30 in the same block, which gives 228; needs 2 more characters or a ruling"
+   "status": "applied (language session, 2026-12-17; provisional, needs John)",
+   "note": "passes alone (body lands exactly on the 230 floor) but not together with L30 in the same block, which gives 228; needs 2 more characters or a ruling | Applied by the language session with replacement wording/equal cut so the floor/ceiling holds."
   },
   {
    "id": "S01",
@@ -1250,6 +1250,6 @@
   "note": "the review summary says A 21 / B 24 / C 13; these are the counts of its rows"
  },
  "not_a_patch": {
-  "R5": "two-pass culture bodies in B3U1, U2, U3, U7: a rewrite, not a deletion, for the same 230 floor reason"
+  "R5": "DONE by the language session 2026-12-17: B3U1/U2/U3/U7 culture bodies rewritten single-pass, still >=230 Han."
  }
 }

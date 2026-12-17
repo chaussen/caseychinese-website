@@ -51,7 +51,7 @@ Counts are **unresolved findings after signed patches have been applied**, per b
 
 Amber conditions: every open B needs a written waiver (finding ID, why it is acceptable, owner, next-review date no later than the next content revision). Two amber verdicts may publish if both reviewers sign — perfection is not required, but a hard error is. C findings are advisory only and do not consume the B allowance.
 
-**Current language state (2026-12-16).** `CFCS_R6_Language_Review.md` records **19 A / 27 B / 14 C** findings (not 21 / 24 / 13), plus 5 same-block duplications (R1–R5, severity A under this rubric). John signed the non-held set and 73 patch entries were applied; 8 wording entries remain held (R3, R4, R5, L07, L46, L47 and their follow-ons). **The language re-count and verdict are still owed**, so no book is language-`PASS` today. Content edits after a verdict reset it (`AGENTS.md` rule 3).
+**Current language state (2026-12-17).** The language agent applied the held wording (R3, R4, R5, L46, L47), the contract's B4 reading insertions, the B2 radical/wording fixes and the M1 wording. Re-count: **0 open A, 0 open B, 1 open C** (L07, accepted, never blocks), pinyin 0 sandhi / 0 drift, all student-visible blocks reviewed. **Language gate: PASS for B1–B4** on the hashes recorded in `CFCS_R6_Language_Review.md`; the language-side edits remain provisional until John signs them. The structure verdicts in section 7 predate these edits and must be re-signed on the same hashes before publication.
 
 ## 5. What the language reviewer runs for a verdict
 

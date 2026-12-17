@@ -160,3 +160,47 @@ python3 r6_structure_check.py --table
 ```
 
 改文后按 `Rebuild_Workflow_v4.md` 的顺序跑：`pinyin_sync.py --fix` → `build_backmatter.py` → 两个 gate → `render_r5.py`。
+
+## Round 6 — re-count and language verdict (language agent, 2026-12-17)
+
+**What changed since the signed pass.** The language agent applied the held wording and the
+audit's language observations (provisional until John signs, AGENTS.md rule 3):
+
+- R3, R4, R5: B3U1/U2/U3/U4/U7/U8 culture bodies rewritten single-pass, still >=230 Han
+  and with the same terms (R5 was not a patch entry).
+- L46, L47: applied in B4U1 with an equal cut (王老师看了看，说 -> 王老师说) so the 课文 stays
+  at 550 Han.
+- Contract section 2: the missing core characters were written into the B4 readings
+  (U1/U6 in 拓展阅读, U2/U5/U7/U8 in 课文); `r6_structure_check.py` now reports 0 notes.
+- B2U6 radical corner changed from the repeated 亻 to 宀 (家/室/字/宜).
+- Audit wording: B2U3#10 秋天风大 -> 秋天风不大; B2U5#10 and B2U7#10 now state that an
+  option may be used twice.
+- M1 wording: B1/B2 `dear_student` and the 拓展 / 核心与拓展 conventions now say everyone
+  reads the 拓展 card and reading; writing the extra characters is optional.
+- L07/L07b closed as not adopted (structure decision 2026-12-16): keep 前面是门，后面是黑板.
+- L03/L03b superseded by the applied S02/S02d.
+
+**Re-count on the current content.**
+
+| Book | Open A | Open B | Open C | Pinyin report | Coverage | Verdict |
+|---|---:|---:|---:|---|---|---|
+| B1 | 0 | 0 | 0 | 0 sandhi / 0 drift | all student-visible blocks reviewed | PASS |
+| B2 | 0 | 0 | 0 | 0 sandhi / 0 drift | all reviewed | PASS |
+| B3 | 0 | 0 | 0 | 0 sandhi / 0 drift | all reviewed | PASS |
+| B4 | 0 | 0 | 1 (L07, accepted C) | 0 sandhi / 0 drift | all reviewed | PASS |
+
+All 73 applied patch entries verify present in the content. The only remaining C is L07,
+which never blocks. `validate_governance.py` 0 errors/0 warnings, `r5_check.py` 0 failures,
+`r6_structure_check.py` 0 failures / 0 notes (pypinyin 0.55.0 in `/home/zni/.venv`).
+
+**Language gate: PASS for B1–B4** on these hashes (B4 is a retained draft, LEDGER-0320):
+
+| Book | content_sha256 | reader_sha256 |
+|---|---|---|
+| B1 | `40b7e9bb3c5d43eb819e18fb6dd380aaccc482554c011c9166dedb98321668ed` | `158d34c90c504c6d49ffd010c895290b14cc847d2eb860b3b5b89f91544ba005` |
+| B2 | `f6f0b8d55ecd23d8cf633dddc2d72d47aff644a12cab278692b2f8bdacc0a433` | `5810388de8bb1155f4cda4c15a2e1a6b3fee7d8e1831179f16fe097dde507f15` |
+| B3 | `63e1afc65598569639732bf007ec219a89e1c5687f7d3f636e1ee1ea63d177d9` | `aa2ff35c126dbb99c767ed5db9033119bf16b6bc07b524c9cf0e1d06857a9ff4` |
+| B4 | `521fff935bc9d44c0c9d3fd96e456e700d9e245d84c7b7e8e443fc3821724dd2` | `3470c293327fbfcc6879f4cd2eec9fe0e61cd86cfd3b7ed5afd71e704618369b` |
+
+The language-side edits are provisional until John signs them; any further content edit
+invalidates this verdict and both hashes.

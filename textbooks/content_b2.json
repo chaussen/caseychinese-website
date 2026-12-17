@@ -21,7 +21,7 @@
     "dear_student": {
      "paragraphs": [
       "你好，又见面了。这是你的第二本中文书。",
-      "第一本书，你学会了写五十六个字。这一本，你要再写七十二个，一课九个；“拓展”里还有四个，愿意写的可以再写。",
+      "第一本书，你学会了写五十六个字。这一本，你要再写七十二个，一课九个；“拓展”里还有四个，每个人都读，愿意写的可以再写。",
       "这一本比第一本长一点。第一本的课文是一百多个字，这一本是两百多个。你读得完的——你已经比一年以前懂得多了。",
       "书上还是有拼音，可是不像第一本那么多。你先自己读，读不出来的字，再看拼音。",
       "这一本书里，明明和小红长大了一点。他们上学，出去玩，买东西，过节，也交朋友。他们做的事，你差不多都做过。",
@@ -30,7 +30,7 @@
       "好，我们再开始一次。"
      ],
      "paragraphs_pinyin": null,
-     "en": "Hello again — this is your second Chinese book. In Book 1 you learned to write 56 characters; in this one you will write 72 more, nine in each unit, with four more in each 拓展 section if you go further. The texts are longer here: Book 1's ran to a hundred-odd characters, these run to two hundred and more. You will get through them. There is still pinyin, but less of it — read the characters first and use the pinyin to get unstuck. Mingming and Xiaohong are a year older in this book: they go to school, go out, buy things, keep festivals and make friends. The eight poems are all old ones. Read them aloud, twice over, and they will stay with you."
+     "en": "Hello again — this is your second Chinese book. In Book 1 you learned to write 56 characters; in this one you will write 72 more, nine in each unit, with four more in each 拓展 section: everyone reads them, and those who go further write them. The texts are longer here: Book 1's ran to a hundred-odd characters, these run to two hundred and more. You will get through them. There is still pinyin, but less of it — read the characters first and use the pinyin to get unstuck. Mingming and Xiaohong are a year older in this book: they go to school, go out, buy things, keep festivals and make friends. The eight poems are all old ones. Read them aloud, twice over, and they will stay with you."
     },
     "conventions": [
      {
@@ -56,7 +56,7 @@
      {
       "zh": "拓展",
       "pinyin": "tuòzhǎn",
-      "en": "Going further. Four extra characters, another reading that uses them, and a writing task. Everyone may read them; some of you will do all of them."
+      "en": "Going further. Extra characters, another reading that uses them, and a writing task. Everyone reads them; writing the extra characters and doing the writing task is optional."
      },
      {
       "zh": "部首",
@@ -91,7 +91,7 @@
      {
       "zh": "核心与拓展",
       "pinyin": "héxīn yǔ tuòzhǎn",
-      "en": "Every exercise set has core items and extension (拓展) items. Stream S works the core items and may skip the 拓展 ones; Stream L does both. Nothing on the page is marked optional — your stream tells you what is required."
+      "en": "Every exercise set has core items and extension (拓展) items. Everyone does the core items; the 拓展 items are extra practice. Everyone also reads the 拓展 card and its reading."
      }
     ],
     "contents": {
@@ -4980,7 +4980,7 @@
          "stem_zh": [
           "＿＿今天下大雨，我们不出去。",
           "夏天太热了，＿＿我们在家里看书。",
-          "秋天风大，＿＿不太冷。",
+          "秋天风不大，＿＿不太冷。",
           "冬天的风＿＿冷。"
          ],
          "options": [
@@ -8610,8 +8610,8 @@
         {
          "n": 10,
          "kind": "choose",
-         "prompt_zh": "选一选：条 · 个",
-         "prompt_en": "Choose the right measure word for each.",
+         "prompt_zh": "选一选：条 · 个（有的词可以用两次）",
+         "prompt_en": "Choose the right measure word for each. Some options may be used twice.",
          "stem_zh": [
           "一＿＿小河",
           "一＿＿大城市",
@@ -9138,6 +9138,7 @@
         "中文",
         "班",
         "我们班",
+        "室",
         "读",
         "读一遍",
         "回答",
@@ -9221,6 +9222,7 @@
         "Zhōngwén",
         "bān",
         "wǒmen bān",
+        "shì",
         "dú",
         "dú yí biàn",
         "huídá",
@@ -10720,29 +10722,29 @@
         }
        ],
        "radical_corner": {
-        "radical": "亻",
-        "explain_zh": "“人”写在字的左边的时候，两画站着，就成了“单人旁”。带单人旁的字，说的差不多都是人，或者人做的事：“你”“他”是人，“住”是人不走了，在一个地方停下来，“便”是人把不好用的地方改一改。看到单人旁，你可以先想一想：这个字，是不是跟人有关？",
-        "explain_en": "When 人 is written down the left side of a character it stands up in two strokes and becomes the person radical. Characters built with it are nearly always about people, or about what people do: 你 and 他 are people, 住 is a person who has stopped walking and settled somewhere, and 便 is a person adjusting what does not work until it does. When you meet the person radical, ask yourself: does this one have a person in it?",
+        "radical": "宀",
+        "explain_zh": "“宝盖头”像一座房子的屋顶。带宝盖头的字，常常和房子、家里有关：“家”是屋顶下面住着一家人；“室”是屋子里的房间；“字”是屋顶下面有一个孩子，孩子在学写字；“宜”是屋顶下面放着东西，放得正好，就是合适。看到宝盖头，你可以先想一想：这个字，是不是跟房子或者家有关？",
+        "explain_en": "The 宀 roof radical looks like the roof of a house. Characters with it usually have something to do with a house or a home: 家 is a family under one roof, 室 is a room inside a house, 字 is a child under a roof learning to write, and 宜 is things placed just right under a roof — fitting, suitable. When you meet 宀, ask yourself: is this character about a house or a home?",
         "family": [
          {
-          "character": "你",
-          "pinyin": "nǐ",
-          "meaning_en": "you"
+          "character": "家",
+          "pinyin": "jiā",
+          "meaning_en": "home; family"
          },
          {
-          "character": "他",
-          "pinyin": "tā",
-          "meaning_en": "he, him"
+          "character": "室",
+          "pinyin": "shì",
+          "meaning_en": "room"
          },
          {
-          "character": "住",
-          "pinyin": "zhù",
-          "meaning_en": "to live, to stay"
+          "character": "字",
+          "pinyin": "zì",
+          "meaning_en": "written character"
          },
          {
-          "character": "便",
-          "pinyin": "biàn / pián",
-          "meaning_en": "convenient; (in 便宜) cheap"
+          "character": "宜",
+          "pinyin": "yí",
+          "meaning_en": "fitting, suitable"
          }
         ]
        },
@@ -12194,8 +12196,8 @@
         {
          "n": 10,
          "kind": "choose",
-         "prompt_zh": "选一选：月 · 日 · 节 · 天",
-         "prompt_en": "Choose 月, 日, 节 or 天.",
+         "prompt_zh": "选一选：月 · 日 · 节 · 天（有的字可以用两次）",
+         "prompt_en": "Choose 月, 日, 节 or 天. Some options may be used twice.",
          "stem_zh": [
           "八＿＿十五是中秋节。",
           "五月五＿＿是端午节。",
@@ -20480,12 +20482,12 @@
       },
       {
        "unit": 6,
-       "radical": "亻",
+       "radical": "宀",
        "family": [
-        "你",
-        "他",
-        "住",
-        "便"
+        "家",
+        "室",
+        "字",
+        "宜"
        ]
       },
       {

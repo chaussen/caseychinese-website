@@ -193,3 +193,22 @@ The session owner delegated all remaining decisions in chat ("you can make all d
 **Content patches applied in this session (provisional until John signs).** All are field patches with quoted locators; no Chinese stem or prompt was rewritten. B1: `answer_note` on the eight `listen_point` items; task-matched notes on U2#10/U4#10 and U4#3. B2: `answer_note` on U4#8. B3: U8#3 answer gained 福; U1/U2/U4#1 option banks made script-faithful. B4: `answer_note` on U3#7 and U4#6. After `pinyin_gen.py --support`, `build_backmatter.py`, `validate_governance.py`, `r5_check.py`, `r6_structure_check.py`, `pinyin_sync.py` and `render_r5.py`, all machine checks are at zero for all four books. The reader and support-pinyin artifacts were regenerated, not hand-edited.
 
 **Open for the other (language) agent:** re-count A/B/C and sign the language half on the hashes in `CFCS_R6_Exercise_Findings.md`; supply wording for the still-held R3/R4/R5 and L46/L47; check B2U3#9's stem, B2U5#10 / B2U7#10 reuse statements, and M1/M4 wording in the student-facing text. Nothing in this session authorises a PDF publication while either half is unsigned.
+
+## Round 6 — language-session wording applied (language agent, 2026-12-17)
+
+The language agent completed the held wording and the language observations from the exercise audit. These edits are **provisional until John signs them** (AGENTS.md rule 3); no ledger entry was written and no governing rule file was changed.
+
+| Item | Resolution | Where |
+|---|---|---|
+| R3, R4, R5 | B3U1/U2/U3/U4/U7/U8 culture bodies rewritten single-pass, removing the two-pass duplication while keeping >=230 Han and the same terms. | `content_b3.json`, `r6_language_patches.py` |
+| L46, L47 | Applied in B4U1 with an equal cut (`王老师看了看，说` -> `王老师说`) so the 课文 stays at 550 Han. | `content_b4.json` |
+| B4 core-character gaps | Missing core characters written into the readings: U1/U6 in 拓展阅读; U2/U5/U7/U8 in 课文. `r6_structure_check.py` now reports 0 notes. | `content_b4.json` |
+| B2U6 radical corner | Repeated 亻 replaced by 宀 (家 / 室 / 字 / 宜). | `content_b2.json` |
+| Audit wording | B2U3#10 `秋天风大` -> `秋天风不大`; B2U5#10 and B2U7#10 now say an option may be used twice. | `content_b2.json` |
+| M1 wording | B1/B2 `dear_student` and the 拓展 / 核心与拓展 conventions in all four books say everyone reads the 拓展 card and reading; writing the extra characters is optional. | `content_b1..b4.json` |
+| L07 / L07b | Closed as not adopted (structure decision 2026-12-16): keep 前面是门，后面是黑板. | patch list |
+| L03 / L03b | Marked superseded by the applied S02/S02d. | patch list |
+
+**Language gate re-count on the current content:** B1–B4 each 0 open A, 0 open B; B4 has one accepted C (L07). Pinyin report 0 sandhi / 0 drift; all student-visible blocks reviewed. **Language verdict: PASS** on the hashes in `CFCS_R6_Language_Review.md`.
+
+**Hand-off to the structural agent:** `CFCS_R6_STRUCTURE_AGENT_PROMPT.md`. The structure verdicts in `CFCS_R6_Joint_Gate_Proposal.md` predate these edits and must be re-verified and re-signed on the same hashes before any PDF publication.
