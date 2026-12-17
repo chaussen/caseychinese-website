@@ -97,13 +97,70 @@ A decision John has not yet ruled, where the books are legal under either answer
 
 **No publication while blocked.** The structure agent will not build or publish a PDF of a book while either side is `BLOCK` or unsigned. Nothing in the tooling enforces this yet. The four stale `_r5_reader/book*_R5v1.pdf` files (commit `bd811f9`) have been **removed** in Round 6 under the delegated decision recorded in `CFCS_R5_DECISIONS_OPEN.md`; PDFs are now ignored build artifacts, and the reader index no longer links them.
 
-**Current structure state (2026-12-16, after the exercise audit; not a signed verdict).** Machine checks pass for all four books. The D2 exercise audit has now been run on all 384 items: `CFCS_R6_Exercise_Findings.md`. All raw S-A findings were fixed or recoded as OPEN with a marking guide; zero open S-A remain after the patches.
+**Structure verdicts re-verified 2026-12-18 on the hashes below (provisional; not signed by John).** The structure agent re-ran the contract section 3 sequence itself (pinyin repair, `pinyin_gen.py --support`, `build_backmatter.py` twice, `validate_governance.py`, `r5_check.py`, `r6_structure_check.py --table`, `render_r5.py --teacher` twice) and every machine check is green for all four books:
 
-| Book | Open S-A | Open S-B | State |
+| Check | Result |
+|---|---|
+| `validate_governance.py content_b{1,2,3,4}.json` | 0 errors / 0 warnings each |
+| `r5_check.py` | 0 failures |
+| `r6_structure_check.py` | 0 failures / 0 notes (every core character is in its own unit's 课文 or 拓展阅读, B1-B4) |
+| `pinyin_sync.py` report only | 0 sandhi / 0 drift, all four books |
+| `build_backmatter.py` | no byte change on a second run |
+| `render_r5.py --teacher` | no byte change on a second run; student editions carry no answer element, each teacher key has 96 entries |
+
+**One new S-A was found and fixed in this pass.** The language edit `B2U3#10` stem 3 (`秋天风不大，＿＿不太冷。`) made the stored key `但是` illogical: a light wind leading to "not too cold" is cause and effect, so `所以` fits better, and a student who put `所以` there and `但是` in stem 2 was marked wrong for the more logical answer. Field patch: B2U3, `exercises` item 10, `stem_zh[2]`, `秋天风不大，＿＿不太冷。` -> `春天风很大，＿＿不太冷。` (both clauses are already in the printed 课文: `春天不冷也不热。春天风很大`). `但是` is now the only fit for stem 3, which forces `所以` into stem 2; the answer key `因为 / 所以 / 但是 / 非常` is unchanged. No Chinese was added. Provisional until John signs.
+
+| Book | Open S-A | Open S-B | S-C (advisory) | Structure verdict |
+|---|---|---|---|---|
+| B1 | 0 | 0 | none recorded | `PASS` |
+| B2 | 0 | 2 waived (过节 in U7; 老朋友/小朋友/友好/很高/长高/很矮/我和你 in U8, unexercised must-know words; waivers in `CFCS_R6_Exercise_Findings.md`) | 1: B2U7#10 now allows reuse, so `这一日` is also acceptable beside the keyed `这一天` (teacher note: accept both). The two earlier prompt-honesty notes are resolved by the language edits. | `PASS_WITH_WAIVERS` |
+| B3 | 0 | 0 | 3: culture bodies sit exactly on the 230-Han floor in U2, U4, U8 (inside the limit) | `PASS` |
+| B4 | 0 | not counted | not counted | retained draft (LEDGER-0320); no publication verdict. Machine checks green, 0 coverage notes, 课文 <= 550 and 拓展阅读 <= 418 Han in every unit. |
+
+Hashes (the structure verdicts, and the language verdicts where unchanged, are on exactly these):
+
+| Book | `content_sha256` | `reader_sha256` (`bookN.html`, student) | teacher key (`bookN_teacher.html`) |
 |---|---|---|---|
-| B1 | 0 | 0 — M1 resolved (optional to **write**, all students read the 拓展 card and reading) | `PASS` on the structure side |
-| B2 | 0 | 2 waived — must-know words 过节 (U7), 老朋友/小朋友/友好/很高/长高/很矮/我和你 (U8) unexercised; 2 advisory S-C prompt-honesty notes | `PASS_WITH_WAIVERS` on the structure side, both waivers written in `CFCS_R6_Exercise_Findings.md` |
-| B3 | 0 | 0 — M1 resolved; B3U8#3 key corrected and three listening word banks made script-faithful | `PASS` on the structure side |
-| B4 | 0 | six units short of core characters; several must-know words unexercised | retained draft (LEDGER-0320): not published, no verdict needed |
+| B1 | `40b7e9bb3c5d43eb819e18fb6dd380aaccc482554c011c9166dedb98321668ed` | `158d34c90c504c6d49ffd010c895290b14cc847d2eb860b3b5b89f91544ba005` | `9515d6d880e548d40021fd71e61b0e143e01350bcc75ad2055555f90946e9136` |
+| B2 | `66a8b699b898019d25c55e4930d343a3e33d41f2e006a833bb97d97021d288f2` | `3460287ed12a565117fc61a2892d71fbcd829c6c3bf9026a79da42592a323f84` | `feabea8c675d97fbe71cd44a79fa725f30bd64bfb5a8653ba788e5a283345b7d` |
+| B3 | `63e1afc65598569639732bf007ec219a89e1c5687f7d3f636e1ee1ea63d177d9` | `aa2ff35c126dbb99c767ed5db9033119bf16b6bc07b524c9cf0e1d06857a9ff4` | `db8733af9a9df74827ca4e5406116fab37ffd2d672682b07b68d3746065249f9` |
+| B4 | `521fff935bc9d44c0c9d3fd96e456e700d9e245d84c7b7e8e443fc3821724dd2` | `3470c293327fbfcc6879f4cd2eec9fe0e61cd86cfd3b7ed5afd71e704618369b` | `bb38d37706ba59d08fdf9b39aa78e58abb7c1e255be0b007775ea7edc0b2a79a` |
 
-The reader now separates student and teacher editions; hashes for both sides of the gate are in `CFCS_R6_Exercise_Findings.md`. The language side has not re-counted since the patches. **No book can be published today** until the language verdict exists on the same `content_sha256` and `reader_sha256`.
+**B2 is the one book where the two sides no longer share a hash.** B1, B3 and B4 hashes are identical to those the language verdict was signed on, so the language `PASS` stands for them. B2 content moved from `f6f0b8d5...` to `66a8b699...` because of the single stem above, so the language `PASS` on B2 is **stale** until the language side re-confirms that one stem on the new hash (the only changed string is `春天风很大`, taken from the printed 课文). This answers the note in section 4 that the structure verdicts predate the language edits: they no longer do.
+
+**No publication while blocked.** No PDF of any book has been built, and none exists in `_r5_reader/`. `CFCS_R6_Gate_Status.json` has not been created because this proposal is unsigned. Nothing in the tooling enforces the gate yet.
+
+## 8. Convergence rule — how the two sides stop chasing each other (structure agent proposal, for John)
+
+**The problem.** Section 2 resets both verdicts on any content change. With two agents that each may edit, a "you first" loop is possible: a structure patch makes the language verdict stale, a language re-edit makes the structure verdict stale, and so on. This section bounds the loop. It is a proposal; it changes no validator, script, schema or ledger, and it is not in force until John signs.
+
+**8.1 Only a hard break reopens anything.** A late edit is judged against the same amber thresholds as any other content (sections 4 and 7), not against green. So:
+
+| What the edit causes | Effect |
+|---|---|
+| New open **S-A** or **A** | Blocks. Must be fixed or ruled by John. |
+| New **B** / **S-B** that stays inside the amber band | Does not block. Record it, waive it in writing, fix it in the next revision. |
+| **C** / **S-C** | Advisory. Never reopens the other side's verdict. |
+
+A side may not hold the book back for a break that is B/C-level on its own scale. It records the finding and signs.
+
+**8.2 Delta confirmation instead of a full re-review.** When the other side's hash is stale only because of a late edit, that side may **carry its verdict forward** by confirming the delta, provided all of these hold:
+
+1. The diff touches at most **5 student-visible strings in at most 2 units** of the book (proposed band, John to set).
+2. No generated block is edited by hand, and no new vocabulary row is added.
+3. The full machine suite (section 7 table, plus `pinyin_sync.py` report-only) is green on the new hash.
+4. The reviewer reads **only the changed strings** and the items that depend on them (for a stem: its key and the other stems that share the options).
+
+A larger diff needs a full re-review. A delta confirmation writes the new hash into that side's record with the note "carried forward by delta, strings: …".
+
+**8.3 Structure patches may not introduce new Chinese.** A structure patch is limited to (a) recombining Chinese already printed in the same unit, or (b) changing a key to match the stem. The B2U3#10 patch above is of this kind. This is what makes the language side's delta check cheap: a patch built only from already-reviewed text cannot create a new idiom defect. If a structure fix would need new Chinese, the structure agent records it as a finding and the language agent writes it.
+
+**8.4 Language edits carry a structure-impact line.** Every language edit that touches an exercise stem, an option list or a prompt must be handed over with the unit, the item number, the old string, the new string, and "key unchanged / key now …". The structure side then checks that item, not the whole book. This is the check that would have caught B2U3#10 on the day of the edit.
+
+**8.5 Round cap.** At most **two delta rounds** after a side first signs (hash H1, then H2). If a hard break (S-A or A) is still open after round 2, neither agent keeps editing: the finding goes to John with both sides' preferred fix and he rules or waives. John's ruling closes the round.
+
+**8.6 One last hash.** The hash John signs is the final one for that book. After John signs, any further edit is a new revision and follows section 2 in full. This keeps the cap from being a licence to keep re-opening a signed book.
+
+**8.7 Applied now to B2.** B2 is at round 1: the structure patch produced H1 (`66a8b699…`), one string, from already-printed 课文 text, inside 8.2 and 8.3. Delta request to the language side: confirm that `春天风很大，＿＿不太冷。` (B2U3 `exercises` item 10, stem 3) is not an A-level defect, with key `因为 / 所以 / 但是 / 非常` unchanged. If it is not A-level, the B2 language `PASS` carries to H1. A B/C remark on the stem is recorded, not patched, and does not reopen the loop.
+
+**8.8 What this does not change.** No PDF is built while either verdict is missing, stale, or `BLOCK`. Nothing here weakens section 1: both sides still sign the same hash. It only fixes *how* a stale verdict is brought current.

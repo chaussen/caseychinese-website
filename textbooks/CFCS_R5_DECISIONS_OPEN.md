@@ -212,3 +212,33 @@ The language agent completed the held wording and the language observations from
 **Language gate re-count on the current content:** B1–B4 each 0 open A, 0 open B; B4 has one accepted C (L07). Pinyin report 0 sandhi / 0 drift; all student-visible blocks reviewed. **Language verdict: PASS** on the hashes in `CFCS_R6_Language_Review.md`.
 
 **Hand-off to the structural agent:** `CFCS_R6_STRUCTURE_AGENT_PROMPT.md`. The structure verdicts in `CFCS_R6_Joint_Gate_Proposal.md` predate these edits and must be re-verified and re-signed on the same hashes before any PDF publication.
+
+## Round 6 — structure re-verification and hand-off (structure agent, 2026-12-18)
+
+The structure agent re-ran the whole contract sequence on the language session's content (not trusting its run), re-checked the three exercise items the language edits touched, and re-checked the new text against the structure limits. All verdicts below are **provisional until John signs**; no ledger entry was written, and no schema, validator, progression or reader-generator file was changed.
+
+| Item | Result |
+|---|---|
+| Machine checks, B1-B4 | all green: validator 0/0, `r5_check` 0, `r6_structure_check` 0 failures / 0 notes, `pinyin_sync` 0 sandhi / 0 drift, back matter and reader idempotent |
+| Limits on the new text | B4 课文 <= 550 Han (max 550, B4U1); B4 拓展阅读 363-418 Han; B3/B4 culture bodies >= 230 Han (230-344); culture terms 6-7; every B4 core character is in its unit's 课文 or 拓展阅读 |
+| B2U6 radical | 宀; all 16 radical corners in B1-B2 are distinct |
+| M1 / M4 | M1 wording present in all four books (everyone reads the 拓展 card and reading; writing is optional). M4 stays a recorded decision; `Content_Schema_v2_1.md` is unchanged |
+| Exercise keys | none changed by the language edits; **one new S-A** in B2U3#10 stem 3 found and fixed by a one-field patch (`秋天风不大` -> `春天风很大`); see `CFCS_R6_Exercise_Findings.md` |
+| Structure verdicts | B1 `PASS`; B2 `PASS_WITH_WAIVERS` (the two written S-B waivers, 1 advisory S-C); B3 `PASS`; B4 retained draft, no verdict (LEDGER-0320) |
+
+**What John must sign before anything is published**
+
+1. `CFCS_R6_Joint_Gate_Proposal.md` (a proposal until signed). Until then `CFCS_R6_Gate_Status.json` stays absent.
+2. The provisional language edits (`r6_language_patches.py`; listed in the language-session section above).
+3. The provisional structure patches: the 18 exercise field patches from the audit and this session's single B2U3#10 stem patch.
+4. The two B2 S-B waivers (B2U7 `过节`; B2U8 `老朋友/小朋友/友好/很高/长高/很矮/我和你`).
+5. Still open from earlier: the Book 1 pinyin fix `194acf3`; the M4 schema note (a proposal, not an edit).
+
+**Stale on one book.** B2 content changed after the language `PASS` was signed (`f6f0b8d5...` -> `66a8b699...`). The language side owes a re-confirmation of the single stem on the new hash; B1, B3 and B4 hashes are unchanged, so their language `PASS` stands. Hashes for both sides are in `CFCS_R6_Joint_Gate_Proposal.md` section 7.
+
+**No PDF is built or published** while either side is unsigned or stale. None exists in `_r5_reader/`.
+
+
+**Convergence rule (structure agent proposal, 2026-12-18).** `CFCS_R6_Joint_Gate_Proposal.md` section 8 now bounds the "who signs last" loop: only a hard break (S-A / A) reopens a verdict; a stale verdict can be carried forward by a delta confirmation of the changed strings (small diffs only); structure patches may recombine already-printed Chinese but write no new Chinese; language edits to exercise items carry a structure-impact line; at most two delta rounds, then John rules. It is part of item 1 above (the gate proposal) and needs the same signature. The proposed delta band (at most 5 strings in at most 2 units) is John's to set.
+
+**Delta request to the language side (B2, round 1).** B2U3 `exercises` item 10, stem 3: `春天风很大，＿＿不太冷。` (was `秋天风不大，＿＿不太冷。`; both clauses are in the printed B2U3 课文). Key `因为 / 所以 / 但是 / 非常` unchanged. Please confirm it is not an A-level defect. If it is not, the B2 language `PASS` carries to `66a8b699…`; B/C remarks are recorded, not patched. Do not edit the stem further without the structure-impact line.

@@ -146,3 +146,27 @@ M1 student wording; the re-count and language verdict are in `CFCS_R6_Language_R
 (**PASS B1–B4, 0 A / 0 B / 1 C**). The new hashes are recorded there. The structure side must
 now re-verify and re-sign its verdicts on those hashes — see
 `CFCS_R6_STRUCTURE_AGENT_PROMPT.md`. No schema or ledger file was changed.
+
+## Structure re-verification after the language edits — 2026-12-18
+
+Supersedes the machine-check table (the "7 notes" line) and the hash table in "Gate consequences" above; those describe the content before the language session. Current hashes and verdicts are in `CFCS_R6_Joint_Gate_Proposal.md` section 7.
+
+**Did any exercise key change?** No. The language edits touched three items; each was re-checked against its stored key:
+
+| Item | Language edit | Key vs edited stem | Result |
+|---|---|---|---|
+| B2U5#10 | prompt says an option may be used twice | `条, 个, 条, 个` fits 一条小河 / 一个大城市 / 一条大街 / 一个公园 | key unchanged, correct |
+| B2U7#10 | prompt says an option may be used twice | `月, 日, 节, 节, 天` fits 八月十五 / 五月五日 / 中秋节和端午节 / 这一天 (5 blanks, 5 answers) | key unchanged, correct; S-C: reuse now also admits `这一日`, teacher key should accept it |
+| B2U3#10 | stem 3 `秋天风大` -> `秋天风不大` | keyed `但是` no longer fits: `风不大，不太冷` is cause and effect, so `所以` fits and the key was ambiguous | **S-A, fixed** (below) |
+
+The B3 culture rewrites and the B4 reading insertions touch no exercise item; confirmed by an item-by-item comparison against `e31df9b`: exactly B2U3/U5/U7 #10 differ, and no `answer` field differs in any book.
+
+**S-A found and fixed: B2U3#10, stem 3.**
+
+- Locator: `content_b2.json`, unit 3, `exercises` block, item `n=10`, `stem_zh[2]`.
+- Current: `秋天风不大，＿＿不太冷。` Wanted: `春天风很大，＿＿不太冷。`
+- Why: with the language edit, either assignment of `所以`/`但是` to stems 2 and 3 was grammatical, and the logical one (stem 3 `所以`) was the one the key marked wrong. The wanted stem uses only clauses already in the unit's 课文 (`春天不冷也不热。春天风很大`), so `但是` is the only fit for stem 3 and `所以` is forced into stem 2. Key `因为 / 所以 / 但是 / 非常` unchanged.
+- Provisional until John signs. It changes the B2 content hash, so B2's language `PASS` needs a re-confirmation on the new hash.
+
+**Locator correction.** The earlier note in this file ("`B2U3#9` — stem 秋天风大, ＿＿不太冷 …"), and the line in `CFCS_R5_DECISIONS_OPEN.md` that repeats it, name item 9. The stem is in item **10**; item 9 is the `ask_answer` pair task. The language patch script already used #10. The earlier text is left as written; this is the correction.
+
