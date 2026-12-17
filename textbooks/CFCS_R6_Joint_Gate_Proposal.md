@@ -1,6 +1,6 @@
-# CFCS Round 6 — Joint PDF-publish gate (PROPOSAL, needs John's signature)
+# CFCS Round 6 — Joint PDF-publish gate (SIGNED by John, 2026-12-18)
 
-Status: **PROPOSAL, not yet a governing rule.** Per `AGENTS.md` rule 7 it is listed in `CFCS_R5_DECISIONS_OPEN.md` (Round 6, item 6) and changes no validator, build script, ledger, schema or content file.
+Status: **SIGNED by John on 2026-12-18 (in session, all five hand-off items); governing from that date.** Sections 1-8 stand as written, including the section 8 convergence rule and its proposed diff band (at most 5 strings in at most 2 units). The text below was written as a proposal; where it says "proposal" or "unsigned" it is historical. Originally: **PROPOSAL, not yet a governing rule.** Per `AGENTS.md` rule 7 it is listed in `CFCS_R5_DECISIONS_OPEN.md` (Round 6, item 6) and changes no validator, build script, ledger, schema or content file.
 
 ## 1. The rule
 
@@ -128,7 +128,7 @@ Hashes (the structure verdicts, and the language verdicts where unchanged, are o
 
 **B2 is the one book where the two sides no longer share a hash.** B1, B3 and B4 hashes are identical to those the language verdict was signed on, so the language `PASS` stands for them. B2 content moved from `f6f0b8d5...` to `66a8b699...` because of the single stem above, so the language `PASS` on B2 is **stale** until the language side re-confirms that one stem on the new hash (the only changed string is `春天风很大`, taken from the printed 课文). This answers the note in section 4 that the structure verdicts predate the language edits: they no longer do.
 
-**No publication while blocked.** No PDF of any book has been built, and none exists in `_r5_reader/`. `CFCS_R6_Gate_Status.json` has not been created because this proposal is unsigned. Nothing in the tooling enforces the gate yet.
+**No publication while blocked.** No PDF of any book has been built, and none exists in `_r5_reader/`. `CFCS_R6_Gate_Status.json` was created on 2026-12-18 after John signed (B2's language side is recorded as stale there). Nothing in the tooling enforces the gate yet.
 
 ## 8. Convergence rule — how the two sides stop chasing each other (structure agent proposal, for John)
 

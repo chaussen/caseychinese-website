@@ -1,0 +1,115 @@
+{
+  "_about": "Created 2026-12-18 after John signed the joint gate proposal. A book may go to PDF only when language.verdict and structure.verdict are both PASS or PASS_WITH_WAIVERS on the same content_sha256 and reader_sha256. Null or mismatched hash = not publishable. B4 is a retained draft (LEDGER-0320) and is never published as part of the series. Any edit to content_bN.json invalidates both verdicts (proposal section 2); a stale verdict may be carried forward only by delta confirmation (section 8).",
+  "signed_by_john": "2026-12-18",
+  "books": [
+    {
+      "book": "b1",
+      "content_sha256": "40b7e9bb3c5d43eb819e18fb6dd380aaccc482554c011c9166dedb98321668ed",
+      "language": {
+        "content_sha256": "40b7e9bb3c5d43eb819e18fb6dd380aaccc482554c011c9166dedb98321668ed",
+        "open_A": 0,
+        "open_B": 0,
+        "open_C": 0,
+        "reviewer": "language agent",
+        "date": "2026-12-17",
+        "verdict": "PASS"
+      },
+      "structure": {
+        "verdict": "PASS",
+        "content_sha256": "40b7e9bb3c5d43eb819e18fb6dd380aaccc482554c011c9166dedb98321668ed",
+        "reader_sha256": "158d34c90c504c6d49ffd010c895290b14cc847d2eb860b3b5b89f91544ba005",
+        "teacher_key_sha256": "9515d6d880e548d40021fd71e61b0e143e01350bcc75ad2055555f90946e9136",
+        "open_S_A": 0,
+        "waivers": [],
+        "advisory_S_C": [],
+        "reviewer": "structure agent",
+        "date": "2026-12-18"
+      },
+      "publishable": true
+    },
+    {
+      "book": "b2",
+      "content_sha256": "66a8b699b898019d25c55e4930d343a3e33d41f2e006a833bb97d97021d288f2",
+      "language": {
+        "content_sha256": "66a8b699b898019d25c55e4930d343a3e33d41f2e006a833bb97d97021d288f2",
+        "open_A": 0,
+        "open_B": 0,
+        "open_C": 0,
+        "reviewer": "language agent",
+        "date": "2026-12-18",
+        "verdict": "PASS",
+        "note": "carried forward by delta, strings: B2U3#10 stem 3"
+      },
+      "structure": {
+        "verdict": "PASS_WITH_WAIVERS",
+        "content_sha256": "66a8b699b898019d25c55e4930d343a3e33d41f2e006a833bb97d97021d288f2",
+        "reader_sha256": "3460287ed12a565117fc61a2892d71fbcd829c6c3bf9026a79da42592a323f84",
+        "teacher_key_sha256": "feabea8c675d97fbe71cd44a79fa725f30bd64bfb5a8653ba788e5a283345b7d",
+        "open_S_A": 0,
+        "waivers": [
+          "B2U7 过节 (unexercised)",
+          "B2U8 老朋友/小朋友/友好/很高/长高/很矮/我和你 (unexercised must-know)"
+        ],
+        "advisory_S_C": [
+          "B2U7#10 reuse also admits 这一日"
+        ],
+        "reviewer": "structure agent",
+        "date": "2026-12-18"
+      },
+      "publishable": true
+    },
+    {
+      "book": "b3",
+      "content_sha256": "63e1afc65598569639732bf007ec219a89e1c5687f7d3f636e1ee1ea63d177d9",
+      "language": {
+        "content_sha256": "63e1afc65598569639732bf007ec219a89e1c5687f7d3f636e1ee1ea63d177d9",
+        "open_A": 0,
+        "open_B": 0,
+        "open_C": 0,
+        "reviewer": "language agent",
+        "date": "2026-12-17",
+        "verdict": "PASS"
+      },
+      "structure": {
+        "verdict": "PASS",
+        "content_sha256": "63e1afc65598569639732bf007ec219a89e1c5687f7d3f636e1ee1ea63d177d9",
+        "reader_sha256": "aa2ff35c126dbb99c767ed5db9033119bf16b6bc07b524c9cf0e1d06857a9ff4",
+        "teacher_key_sha256": "db8733af9a9df74827ca4e5406116fab37ffd2d672682b07b68d3746065249f9",
+        "open_S_A": 0,
+        "waivers": [],
+        "advisory_S_C": [
+          "culture bodies on the 230-Han floor: U2, U4, U8"
+        ],
+        "reviewer": "structure agent",
+        "date": "2026-12-18"
+      },
+      "publishable": true
+    },
+    {
+      "book": "b4",
+      "content_sha256": "521fff935bc9d44c0c9d3fd96e456e700d9e245d84c7b7e8e443fc3821724dd2",
+      "language": {
+        "content_sha256": "521fff935bc9d44c0c9d3fd96e456e700d9e245d84c7b7e8e443fc3821724dd2",
+        "open_A": 0,
+        "open_B": 0,
+        "open_C": 1,
+        "reviewer": "language agent",
+        "date": "2026-12-17",
+        "verdict": "PASS"
+      },
+      "structure": {
+        "verdict": null,
+        "content_sha256": "521fff935bc9d44c0c9d3fd96e456e700d9e245d84c7b7e8e443fc3821724dd2",
+        "reader_sha256": "3470c293327fbfcc6879f4cd2eec9fe0e61cd86cfd3b7ed5afd71e704618369b",
+        "teacher_key_sha256": "bb38d37706ba59d08fdf9b39aa78e58abb7c1e255be0b007775ea7edc0b2a79a",
+        "open_S_A": 0,
+        "waivers": [],
+        "advisory_S_C": [],
+        "reviewer": "structure agent",
+        "date": "2026-12-18",
+        "note": "Retained draft (LEDGER-0320): machine checks green, no publication verdict."
+      },
+      "publishable": false
+    }
+  ]
+}

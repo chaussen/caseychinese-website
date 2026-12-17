@@ -204,3 +204,11 @@ which never blocks. `validate_governance.py` 0 errors/0 warnings, `r5_check.py` 
 
 The language-side edits are provisional until John signs them; any further content edit
 invalidates this verdict and both hashes.
+
+## B2 delta confirmation (language agent, 2026-12-18)
+
+- B2 language PASS carried forward by delta from `f6f0b8d5…` to `66a8b699…`, string: B2U3#10 stem 3 (`exercises` item 10, `stem_zh[2]`): `秋天风不大，＿＿不太冷。` -> `春天风很大，＿＿不太冷。`. One string, one unit, no new Chinese: `春天风很大` and `春天不冷也不热` are in the printed B2U3 课文; key unchanged `因为 / 所以 / 但是 / 非常`.
+- Verdict on the stem: no A-level defect. `春天风很大，但是不太冷。` is grammatical and natural (concessive); `因为` and `非常` do not fit (`因为风大` does not lead to `不太冷`; `不太冷` is not a degree complement of `非常`); `所以` did fit before and no longer does, which answers the ambiguity the earlier 秋天风不大 edit created. Same-block duplication against stem 4 (`冬天的风＿＿冷。`) is not triggered.
+- Report-only pinyin: `pinyin_sync.py content_b2.json` -> 2070 pairs, 0 sandhi, 0 drift, exit 0. B1, B3, B4 hashes unchanged; their PASS stands.
+- B2 language gate: PASS on `66a8b699b898019d25c55e4930d343a3e33d41f2e006a833bb97d97021d288f2` (joint gate proposal 8.7, round 1).
+
