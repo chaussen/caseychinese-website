@@ -1266,23 +1266,80 @@
       },
       {
        "type": "text",
-       "form": "prose",
+       "form": "dialogue",
        "title_zh": "你好，我叫明明",
-       "paragraphs_zh": [
-        "你好！我叫明明。我是学生。我不是中国人，我是澳大利亚人。我也学中文。",
-        "这是小红。她也是学生，她是我同学。小红是中国人。她说中文，我也说中文。",
-        "这是王老师。她是中文老师。我们叫她王老师。",
-        "王老师问我：“你叫什么名字？”我说：“我叫明明。”王老师说：“你好，明明！”",
-        "上课了，我们说：“老师好！”下课了，我们说：“老师再见！同学再见！”",
-        "你叫什么名字？你是不是学生？请你也说一说：“你好！我叫……”"
-       ],
-       "paragraphs_pinyin": [
-        "Nǐ hǎo! Wǒ jiào Míngming. Wǒ shì xuésheng. Wǒ bú shì Zhōngguórén, wǒ shì Àodàlìyàrén. Wǒ yě xué Zhōngwén.",
-        "Zhè shì Xiǎohóng. Tā yě shì xuésheng, tā shì wǒ tóngxué. Xiǎohóng shì Zhōngguórén. Tā shuō Zhōngwén, wǒ yě shuō Zhōngwén.",
-        "Zhè shì Wáng lǎoshī. Tā shì Zhōngwén lǎoshī. Wǒmen jiào tā Wáng lǎoshī.",
-        "Wáng lǎoshī wèn wǒ: “Nǐ jiào shénme míngzi?” Wǒ shuō: “Wǒ jiào Míngming.” Wáng lǎoshī shuō: “Nǐ hǎo, Míngming!”",
-        "Shàngkè le, wǒmen shuō: “Lǎoshī hǎo!” Xiàkè le, wǒmen shuō: “Lǎoshī zàijiàn! Tóngxué zàijiàn!”",
-        "Nǐ jiào shénme míngzi? Nǐ shì bu shì xuésheng? Qǐng nǐ yě shuō yi shuō: “Nǐ hǎo! Wǒ jiào……”"
+       "text_type": "dialogue",
+       "setting": {
+        "zh": "中文课上，明明、小红和王老师见面。",
+        "en": "In Chinese class, Mingming meets his classmate Xiaohong and his teacher Ms Wang."
+       },
+       "turns": [
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "你好！我叫明明。我是学生。我不是中国人，我是澳大利亚人。我也学中文。",
+         "line_pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Wǒ shì xuésheng. Wǒ bú shì Zhōngguórén, wǒ shì Àodàlìyà rén. Wǒ yě xué Zhōngwén."
+        },
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "这是小红。她也是学生，她是我同学。",
+         "line_pinyin": "Zhè shì Xiǎohóng. Tā yě shì xuésheng, tā shì wǒ tóngxué."
+        },
+        {
+         "speaker_zh": "小红",
+         "speaker_pinyin": "Xiǎohóng",
+         "line_zh": "你好！我叫小红。我是中国人。我说中文，明明也说中文。",
+         "line_pinyin": "Nǐ hǎo! Wǒ jiào Xiǎohóng. Wǒ shì Zhōngguórén. Wǒ shuō Zhōngwén, Míngming yě shuō Zhōngwén."
+        },
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "这是王老师。她是中文老师。我们叫她王老师。",
+         "line_pinyin": "Zhè shì Wáng lǎoshī. Tā shì Zhōngwén lǎoshī. Wǒmen jiào tā Wáng lǎoshī."
+        },
+        {
+         "speaker_zh": "王老师",
+         "speaker_pinyin": "Wáng lǎoshī",
+         "line_zh": "你叫什么名字？",
+         "line_pinyin": "Nǐ jiào shénme míngzi?"
+        },
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "我叫明明。",
+         "line_pinyin": "Wǒ jiào Míngming."
+        },
+        {
+         "speaker_zh": "王老师",
+         "speaker_pinyin": "Wáng lǎoshī",
+         "line_zh": "你好，明明！",
+         "line_pinyin": "Nǐ hǎo, Míngming!"
+        },
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "老师好！",
+         "line_pinyin": "Lǎoshī hǎo!"
+        },
+        {
+         "speaker_zh": "小红",
+         "speaker_pinyin": "Xiǎohóng",
+         "line_zh": "老师再见！",
+         "line_pinyin": "Lǎoshī zàijiàn!"
+        },
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "同学再见！",
+         "line_pinyin": "Tóngxué zàijiàn!"
+        },
+        {
+         "speaker_zh": "小红",
+         "speaker_pinyin": "Xiǎohóng",
+         "line_zh": "你叫什么名字？你是不是学生？请你也说一说：“你好！我叫……”",
+         "line_pinyin": "Nǐ jiào shénme míngzi? Nǐ shì bu shì xuésheng? Qǐng nǐ yě shuō yī shuō:\"Nǐ hǎo! Wǒ jiào......\""
+        }
        ],
        "after_tasks": [
         {
@@ -1533,7 +1590,7 @@
          "prompt_zh": "读课文，回答问题。",
          "prompt_en": "Read the text and answer.",
          "questions_zh": [
-          "课文里的“我”叫什么名字？",
+          "第一个说话的人叫什么名字？",
           "小红是谁？",
           "王老师是不是中文老师？"
          ],
@@ -2163,6 +2220,7 @@
       "看",
       "称",
       "空",
+      "第",
       "系",
       "红",
       "练",
@@ -2782,6 +2840,11 @@
        "type": "text",
        "form": "prose",
        "title_zh": "我的家",
+       "text_type": "description",
+       "setting": {
+        "zh": "明明指着家人的照片，介绍自己的家。",
+        "en": "Mingming points at photos and introduces his family."
+       },
        "paragraphs_zh": [
         "你好！我叫明明。这是我的家。",
         "我家有几口人？我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。",
@@ -3611,6 +3674,7 @@
       "七",
       "丷",
       "五",
+      "介",
       "儿",
       "全",
       "公",
@@ -3636,6 +3700,7 @@
       "真",
       "确",
       "福",
+      "绍",
       "语",
       "阿",
       "静"
@@ -4351,6 +4416,11 @@
        "type": "text",
        "form": "prose",
        "title_zh": "数一数",
+       "text_type": "narrative",
+       "setting": {
+        "zh": "明明和小红在数卡片、说颜色。",
+        "en": "Mingming and Xiaohong count cards and name colours."
+       },
        "paragraphs_zh": [
         "你好！我叫明明。我会说一、二、三、四、五、六、七、八、九、十。你会不会说？",
         "这是小红，她是我同学。小红说：“我家有七口人。”我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。",
@@ -4384,8 +4454,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "中国人数数，一只手就能数到十：一、二、三、四、五，手指一个一个出来；六、七、八、九、十，还是这只手。中国人很喜欢八，因为“八”和“发”的音很像（广东话里更像），让人想到发财。中国人不太喜欢四，因为“四”和“死”说出来很像；有的楼没有四楼，也没有十四楼。红色是最吉利的颜色。过年的时候，家里都是红的，还有红包。白色是办丧事用的颜色，所以办喜事的时候不用白色的花，也不用白色的信封。",
-       "body_en": "Chinese counts to ten on one hand: one to five, finger by finger, and six to ten on the same hand. Eight is a favourite number because the sound of 八 (bā) is close to 发 (fā) — closer still in Cantonese — and it makes people think of 发财, getting rich. Four is avoided because 四 (sì) sounds like 死 (sǐ), “to die” — some buildings have no fourth or fourteenth floor. Red is the luckiest colour: at New Year everything is red, and red packets are given. White is the colour of funerals, so it is not used for weddings — no white flowers, no white envelopes.",
+       "body_zh": "中国人数数，一只手就能数到十：一、二、三、四、五，手指一个一个出来；六、七、八、九、十，还是这只手。中国人很喜欢八，因为“八”和“发”的音很像（广东话里更像），让人想到发财。中国人不太喜欢四，因为“四”和“死”说出来很像；有的楼没有四楼，也没有十四楼。红色是最吉利的颜色。过年的时候，家里都是红的，还有红包。白色是办丧事用的颜色，所以办喜事的时候不用白色的花，也不用白色的信封。在澳大利亚，办喜事常常用白色；在中国，办喜事用红色，不用白色。",
+       "body_en": "Chinese counts to ten on one hand: one to five, finger by finger, and six to ten on the same hand. Eight is a favourite number because the sound of 八 (bā) is close to 发 (fā) — closer still in Cantonese — and it makes people think of 发财, getting rich. Four is avoided because 四 (sì) sounds like 死 (sǐ), “to die” — some buildings have no fourth or fourteenth floor. Red is the luckiest colour: at New Year everything is red, and red packets are given. White is the colour of funerals, so it is not used for weddings — no white flowers, no white envelopes. In Australia a wedding is often white; in China a celebration is red, and white is avoided.",
        "terms": [
         {
          "zh": "发",
@@ -4478,9 +4548,14 @@
          "zh": "让",
          "pinyin": "ràng",
          "en": "to make (someone do something); to let"
+        },
+        {
+         "zh": "常常",
+         "pinyin": "chángcháng",
+         "en": "often"
         }
        ],
-       "body_pinyin": "Zhōngguórén shǔ shǔ, yì zhī shǒu jiù néng shǔ dào shí: Yī, èr, sān, sì, wǔ, shǒuzhǐ yí gè yí gè chūlai; liù, qī, bā, jiǔ, shí, háishi zhè zhī shǒu. Zhōngguórén hěn xǐhuan bā, yīnwèi “bā” hé “fā” de yīn hěn xiàng (Guǎngdōnghuà lǐ gèng xiàng), ràng rén xiǎngdào fācái. Zhōngguórén bú tài xǐhuan sì, yīnwèi “sì” hé “sǐ” shuō chūlai hěn xiàng; yǒude lóu méiyǒu sì lóu, yě méiyǒu shísì lóu. Hóngsè shì zuì jílì de yánsè. Guònián de shíhou, jiā lǐ dōu shì hóng de, hái yǒu hóngbāo. Báisè shì bàn sāngshì yòng de yánsè, suǒyǐ bàn xǐshì de shíhou búyòng báisè de huā, yě búyòng báisè de xìnfēng."
+       "body_pinyin": "Zhōngguórén shǔ shǔ, yì zhī shǒu jiù néng shǔ dào shí: Yī, èr, sān, sì, wǔ, shǒuzhǐ yí gè yí gè chūlai; liù, qī, bā, jiǔ, shí, háishi zhè zhī shǒu. Zhōngguórén hěn xǐhuan bā, yīnwèi “bā” hé “fā” de yīn hěn xiàng (Guǎngdōnghuà lǐ gèng xiàng), ràng rén xiǎngdào fācái. Zhōngguórén bú tài xǐhuan sì, yīnwèi “sì” hé “sǐ” shuō chūlai hěn xiàng; yǒude lóu méiyǒu sì lóu, yě méiyǒu shísì lóu. Hóngsè shì zuì jílì de yánsè. Guònián de shíhou, jiā lǐ dōu shì hóng de, hái yǒu hóngbāo. Báisè shì bàn sāngshì yòng de yánsè, suǒyǐ bàn xǐshì de shíhou búyòng báisè de huā, yě búyòng báisè de xìnfēng. Zài Àodàlìyà, bàn xǐshì chángcháng yòng báisè; zài Zhōngguó, bàn xǐshì yòng hóngsè, búyòng báisè."
       },
       {
        "type": "exercises",
@@ -5267,6 +5342,7 @@
       "少",
       "就",
       "山",
+      "常",
       "年",
       "广",
       "怀",
@@ -6019,6 +6095,11 @@
        "type": "text",
        "form": "prose",
        "title_zh": "这是我",
+       "text_type": "description",
+       "setting": {
+        "zh": "明明指着自己的身体，说身体的名字。",
+        "en": "Mingming points to parts of his body and names them."
+       },
        "paragraphs_zh": [
         "你好！我叫明明。这是我的头，这是我的手。",
         "我有两只手：左手和右手。我也有两只耳朵、两只眼睛，还有一个鼻子。",
@@ -6052,8 +6133,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "中文里，“手足”不是手和足：手足是哥哥、弟弟，是一家人。中国人认为，人是用“心”想的，不是用“脑”想的。你看“想”“意”“忘”，下面都有一个“心”。中国人也说，耳朵大的人有福气。在家里，爸爸妈妈天天都说：手要常洗，牙要天天刷。",
-       "body_en": "In Chinese, 手足 (“hand and foot”) does not mean hands and feet: it means brothers — one family. Chinese people hold that we think with the heart (心), not the brain (脑): look at 想, 意 and 忘 — each has 心 underneath. People also say that big ears bring good fortune. And at home, parents say it every day: wash your hands often, brush your teeth every day.",
+       "body_zh": "中文里，“手足”不是手和足：手足是哥哥、弟弟，是一家人。中国人认为，人是用“心”想的，不是用“脑”想的。你看“想”“意”“忘”，下面都有一个“心”。中国人也说，耳朵大的人有福气。在家里，爸爸妈妈天天都说：手要常洗，牙要天天刷。在英文里，人们说用“脑”想；在中文里，人们说“心里想”。",
+       "body_en": "In Chinese, 手足 (“hand and foot”) does not mean hands and feet: it means brothers — one family. Chinese people hold that we think with the heart (心), not the brain (脑): look at 想, 意 and 忘 — each has 心 underneath. People also say that big ears bring good fortune. And at home, parents say it every day: wash your hands often, brush your teeth every day. In English people say they think with the head; in Chinese they say 心里想, thinking in the heart.",
        "terms": [
         {
          "zh": "手足",
@@ -6108,7 +6189,7 @@
          "en": "brain, mind"
         }
        ],
-       "body_pinyin": "Zhōngwén lǐ, “shǒuzú” bú shì shǒu hé zú: Shǒuzú shì gēge, dìdi, shì yìjiārén. Zhōngguórén rèn wéi, rén shì yòng “xīn” xiǎng de, bú shì yòng “nǎo” xiǎng de. Nǐ kàn “xiǎng” “yì” “wàng”, xiàmiàn dōu yǒu yí gè “xīn”. Zhōngguórén yě shuō, ěrduo dà de rén yǒufú qì. Zài jiā lǐ, bàba māma tiāntiān dōu shuō: Shǒu yào cháng xǐ, yá yào tiāntiān shuā."
+       "body_pinyin": "Zhōngwén lǐ, “shǒuzú” bú shì shǒu hé zú: Shǒuzú shì gēge, dìdi, shì yìjiārén. Zhōngguórén rèn wéi, rén shì yòng “xīn” xiǎng de, bú shì yòng “nǎo” xiǎng de. Nǐ kàn “xiǎng” “yì” “wàng”, xiàmiàn dōu yǒu yí gè “xīn”. Zhōngguórén yě shuō, ěrduo dà de rén yǒufú qì. Zài jiā lǐ, bàba māma tiāntiān dōu shuō: Shǒu yào cháng xǐ, yá yào tiāntiān shuā. Zài Yīngwén lǐ, rénmen shuō yòng\" nǎo\" xiǎng; zài Zhōngwén lǐ, rénmen shuō\" xīnli xiǎng\"."
       },
       {
        "type": "exercises",
@@ -6893,7 +6974,6 @@
       "刷",
       "嘴",
       "天",
-      "常",
       "康",
       "忘",
       "或",
@@ -7682,6 +7762,11 @@
        "type": "text",
        "form": "prose",
        "title_zh": "我的动物朋友",
+       "text_type": "description",
+       "setting": {
+        "zh": "明明介绍他家和朋友家的动物。",
+        "en": "Mingming introduces the animals at his home and at his friends' homes."
+       },
        "paragraphs_zh": [
         "我叫明明。我家有一只猫，也有一只狗。它们是我的动物朋友。",
         "我的猫很小，是一只白猫。它爱吃鱼——一条鱼，它一口就吃了。",
@@ -9370,25 +9455,80 @@
       },
       {
        "type": "text",
-       "form": "prose",
+       "form": "dialogue",
        "title_zh": "今天在小红家",
-       "paragraphs_zh": [
-        "我叫明明。今天我去小红家。小红的妈妈在做菜，菜很香。",
-        "她做了三个菜：一个是鱼，一个是牛肉，还有一个是青菜。",
-        "我们吃米饭。米饭很香，也很好吃，我吃了两碗。",
-        "小红最爱吃肉，我最爱吃鱼。她说：“鱼好吃，肉也好吃，你可以都吃一点。”",
-        "吃了饭，妈妈给我们水果：一人一个大苹果。我喝水，小红喝牛奶。",
-        "我说：“谢谢！”妈妈说：“不客气，你们多吃一点！”",
-        "你最爱吃什么？是米饭，是面，还是水果？说一说吧，也画一画。"
-       ],
-       "paragraphs_pinyin": [
-        "Wǒ jiào Míngming. Jīntiān wǒ qù Xiǎohóng jiā. Xiǎohóng de māma zài zuò cài, cài hěn xiāng.",
-        "Tā zuò le sān gè cài: yí gè shì yú, yí gè shì niúròu, hái yǒu yí gè shì qīngcài.",
-        "Wǒmen chī mǐfàn. Mǐfàn hěn xiāng, yě hěn hǎochī, wǒ chī le liǎng wǎn.",
-        "Xiǎohóng zuì ài chī ròu, wǒ zuì ài chī yú. Tā shuō: “Yú hǎochī, ròu yě hǎochī, nǐ kěyǐ dōu chī yìdiǎn.”",
-        "Chī le fàn, māma gěi wǒmen shuǐguǒ: yì rén yí gè dà píngguǒ. Wǒ hē shuǐ, Xiǎohóng hē niúnǎi.",
-        "Wǒ shuō: “Xièxie!” Māma shuō: “Bú kèqi, nǐmen duō chī yìdiǎn!”",
-        "Nǐ zuì ài chī shénme? Shì mǐfàn, shì miàn, háishi shuǐguǒ? Shuō yi shuō ba, yě huà yi huà."
+       "text_type": "dialogue",
+       "setting": {
+        "zh": "明明今天在小红家吃饭。小红的妈妈做了三个菜。",
+        "en": "Mingming is eating at Xiaohong's house today. Xiaohong's mother has cooked three dishes."
+       },
+       "turns": [
+        {
+         "speaker_zh": "小红妈妈",
+         "speaker_pinyin": "Xiǎohóng māma",
+         "line_zh": "菜做好了。我做了三个菜：一个是鱼，一个是牛肉，还有一个是青菜。我们吃米饭。",
+         "line_pinyin": "Cài zuò hǎo le. Wǒ zuò le sān gè cài: yí gè shì yú, yí gè shì niúròu, hái yǒu yí gè shì qīngcài. Wǒmen chī mǐfàn."
+        },
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "米饭很香，也很好吃。我吃了两碗。",
+         "line_pinyin": "Mǐfàn hěn xiāng, yě hěn hǎo chī. Wǒ chī le liǎng wǎn."
+        },
+        {
+         "speaker_zh": "小红",
+         "speaker_pinyin": "Xiǎohóng",
+         "line_zh": "我最爱吃肉，明明，你最爱吃什么？",
+         "line_pinyin": "Wǒ zuì ài chī ròu, Míngming, nǐ zuì ài chī shénme?"
+        },
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "我最爱吃鱼。",
+         "line_pinyin": "Wǒ zuì ài chī yú."
+        },
+        {
+         "speaker_zh": "小红",
+         "speaker_pinyin": "Xiǎohóng",
+         "line_zh": "鱼好吃，肉也好吃，你可以都吃一点。",
+         "line_pinyin": "Yú hǎochī, ròu yě hǎochī, nǐ kěyǐ dōu chī yìdiǎn."
+        },
+        {
+         "speaker_zh": "小红妈妈",
+         "speaker_pinyin": "Xiǎohóng māma",
+         "line_zh": "吃了饭，我们吃水果：一人一个大苹果。你们喝什么？",
+         "line_pinyin": "Chī le fàn, wǒmen chī shuǐguǒ: yī rén yí gè dà píngguǒ. Nǐmen hē shénme?"
+        },
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "我喝水。",
+         "line_pinyin": "Wǒ hē shuǐ."
+        },
+        {
+         "speaker_zh": "小红",
+         "speaker_pinyin": "Xiǎohóng",
+         "line_zh": "我喝牛奶。",
+         "line_pinyin": "Wǒ hē niúnǎi."
+        },
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "谢谢！",
+         "line_pinyin": "Xièxie!"
+        },
+        {
+         "speaker_zh": "小红妈妈",
+         "speaker_pinyin": "Xiǎohóng māma",
+         "line_zh": "不客气，你们多吃一点！",
+         "line_pinyin": "Bú kèqi, nǐmen duō chī yìdiǎn!"
+        },
+        {
+         "speaker_zh": "小红",
+         "speaker_pinyin": "Xiǎohóng",
+         "line_zh": "明明，你最爱吃什么？是米饭，是面，还是水果？说一说吧，也画一画。",
+         "line_pinyin": "Míngming, nǐ zuì ài chī shénme? Shì mǐfàn, shì miàn, hái shì shuǐguǒ? Shuō yī shuō ba, yě huà yi huà."
+        }
        ],
        "after_tasks": [
         {
@@ -11037,22 +11177,27 @@
        "type": "text",
        "form": "prose",
        "title_zh": "我们的教室",
+       "text_type": "narrative",
+       "setting": {
+        "zh": "明明在中文课上，说一说他的教室。",
+        "en": "Mingming describes his classroom and a lesson in it."
+       },
        "paragraphs_zh": [
-        "这是我们的教室。教室不大，也不小，前面是门，后面是黑板。",
-        "老师在前面，我们坐在后面。我坐在小红的前面，明明坐在我的后面。",
+        "这是我们的教室。教室不大，也不小，前面是黑板，后面是门。",
+        "老师在前面，我们坐在后面。我坐在小红的前面，小红坐在我的后面。",
         "我的书包里有三本中文书，一个笔记本，还有笔和纸。",
         "上课了，老师说：“同学们好，请坐好，把书打开。”",
         "我们看书，也写字。老师问，我们回答。我回答对了，老师笑了，说：“很好！”",
-        "下课了，我们到外面去。明明说：“下个星期见！”我说：“好，下个星期见！”",
+        "下课了，我们到外面去。小红说：“下个星期见！”我说：“好，下个星期见！”",
         "你的教室里有什么？说一说，也画一画。"
        ],
        "paragraphs_pinyin": [
-        "Zhè shì wǒmen de jiàoshì. Jiàoshì bú dà, yě bù xiǎo, qiánmiàn shì mén, hòumiàn shì hēibǎn.",
-        "Lǎoshī zài qiánmiàn, wǒmen zuò zài hòumiàn. Wǒ zuò zài Xiǎohóng de qiánmiàn, Míngming zuò zài wǒ de hòumiàn.",
+        "Zhè shì wǒmen de jiàoshì. Jiàoshì bú dà, yě bù xiǎo, qiánmiàn shì hēibǎn, hòumiàn shì mén.",
+        "Lǎoshī zài qiánmiàn, wǒmen zuò zài hòumiàn. Wǒ zuò zài Xiǎohóng de qiánmiàn, Xiǎohóng zuò zài wǒ de hòumiàn.",
         "Wǒ de shūbāo lǐ yǒu sān běn Zhōngwén shū, yí gè bǐjìběn, hái yǒu bǐ hé zhǐ.",
         "Shàngkè le, lǎoshī shuō: “Tóngxuémen hǎo, qǐng zuò hǎo, bǎ shū dǎkāi.”",
         "Wǒmen kàn shū, yě xiě zì. Lǎoshī wèn, wǒmen huídá. Wǒ huídá duì le, lǎoshī xiào le, shuō: “Hěn hǎo!”",
-        "Xiàkè le, wǒmen dào wàimiàn qù. Míngming shuō: “Xià ge xīngqī jiàn!” Wǒ shuō: “Hǎo, xià ge xīngqī jiàn!”",
+        "Xiàkè le, wǒmen dào wàimiàn qù. Xiǎohóng shuō: “Xià ge xīngqī jiàn!” Wǒ shuō: “Hǎo, xià ge xīngqī jiàn!”",
         "Nǐ de jiàoshì lǐ yǒu shénme? Shuō yi shuō, yě huà yi huà."
        ],
        "after_tasks": [
@@ -11314,7 +11459,7 @@
          "prompt_zh": "读课文，选一选：对 / 不对。",
          "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
          "stem_zh": [
-          "教室的门在前面。",
+          "教室的门在后面。",
           "老师坐在后面。",
           "书包里有三本中文书。",
           "下课了，他们坐在教室里面。"
@@ -11445,11 +11590,11 @@
          "prompt_zh": "抄写：把课文里的两句话，抄在本子上。",
          "prompt_en": "Copy these two sentences from the text into your notebook, neatly.",
          "stem_zh": [
-          "我坐在小红的前面，明明坐在我的后面。",
+          "我坐在小红的前面，小红坐在我的后面。",
           "我的书包里有三本中文书，一个笔记本，还有笔和纸。"
          ],
          "answer": [
-          "我坐在小红的前面，明明坐在我的后面。",
+          "我坐在小红的前面，小红坐在我的后面。",
           "我的书包里有三本中文书，一个笔记本，还有笔和纸。"
          ],
          "stream": "core",
@@ -11470,7 +11615,7 @@
           "我的＿＿里有书和笔。",
           "老师在＿＿上写字。",
           "老师问，我们＿＿。",
-          "明明坐在我的后面，我坐在明明的＿＿。"
+          "小红坐在我的后面，我坐在小红的＿＿。"
          ],
          "answer": [
           "教室",
@@ -11579,8 +11724,8 @@
        "title_en": "Who Sits Where",
        "steps": [
         {
-         "zh": "老师在黑板上画教室：前面是门，后面是黑板。",
-         "en": "The teacher draws the room on the board: door at the front, blackboard at the back."
+         "zh": "老师在黑板上画教室：前面是黑板，后面是门。",
+         "en": "The teacher draws the room on the board: blackboard at the front, door at the back."
         },
         {
          "zh": "每人在一张纸上，画出自己坐的桌子，写上自己的名字。",
@@ -11596,9 +11741,9 @@
         }
        ],
        "say_model": {
-        "zh": "我坐在小红的前面，明明坐在我的后面。老师在教室的前面，黑板在后面。",
-        "pinyin": "Wǒ zuò zài Xiǎohóng de qiánmiàn, Míngming zuò zài wǒ de hòumiàn. Lǎoshī zài jiàoshì de qiánmiàn, hēibǎn zài hòumiàn.",
-        "en": "I sit in front of Xiaohong and Mingming sits behind me. The teacher is at the front of the room and the blackboard is at the back."
+        "zh": "我坐在小红的前面，小红坐在我的后面。老师在教室的前面，黑板也在前面。",
+        "pinyin": "Wǒ zuò zài Xiǎohóng de qiánmiàn, Xiǎohóng zuò zài wǒ de hòumiàn. Lǎoshī zài jiàoshì de qiánmiàn, hēibǎn yě zài qiánmiàn.",
+        "en": "I sit in front of Xiaohong and Xiaohong sits behind me. The teacher is at the front of the room, and so is the blackboard."
        },
        "minimum": {
         "zh": "每人都要说：“我坐在＿＿的前面。”“＿＿坐在我的后面。”",
@@ -11608,9 +11753,9 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "你好！我叫明明。这是我们的教室。教室不大，门在前面。老师在前面，我们坐在后面。我的书包里有三本中文书、一本笔记本，还有笔和纸。上课了，老师说：“请坐好，把书打开。”我们看书，也写字。老师问，我们回答。下课了，我们去外面。你的教室里有什么？",
-        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Zhè shì wǒmen de jiàoshì. Jiàoshì bú dà, mén zài qiánmiàn. Lǎoshī zài qiánmiàn, wǒmen zuò zài hòumiàn. Wǒ de shūbāo lǐ yǒu sān běn Zhōngwén shū, yì běn bǐjìběn, hái yǒu bǐ hé zhǐ. Shàngkè le, lǎoshī shuō: “Qǐng zuò hǎo, bǎ shū dǎkāi.” Wǒmen kàn shū, yě xiě zì. Lǎoshī wèn, wǒmen huídá. Xiàkè le, wǒmen qù wàimiàn. Nǐ de jiàoshì lǐ yǒu shénme?",
-        "en": "Hello! My name is Mingming. This is our classroom. It isn't big, and the door is at the front. The teacher is at the front and we sit behind. In my schoolbag there are three Chinese books, a notebook, and pens and paper. When the lesson starts the teacher says: sit up straight, open your books. We read and we write. The teacher asks and we answer. When the lesson ends we go outside. What is in your classroom?"
+        "zh": "你好！我叫明明。这是我们的教室。教室不大，黑板在前面。老师在前面，我们坐在后面。我的书包里有三本中文书、一本笔记本，还有笔和纸。上课了，老师说：“请坐好，把书打开。”我们看书，也写字。老师问，我们回答。下课了，我们去外面。你的教室里有什么？",
+        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Zhè shì wǒmen de jiàoshì. Jiàoshì bú dà, hēibǎn zài qiánmiàn. Lǎoshī zài qiánmiàn, wǒmen zuò zài hòumiàn. Wǒ de shūbāo lǐ yǒu sān běn Zhōngwén shū, yì běn bǐjìběn, hái yǒu bǐ hé zhǐ. Shàngkè le, lǎoshī shuō: “Qǐng zuò hǎo, bǎ shū dǎkāi.” Wǒmen kàn shū, yě xiě zì. Lǎoshī wèn, wǒmen huídá. Xiàkè le, wǒmen qù wàimiàn. Nǐ de jiàoshì lǐ yǒu shénme?",
+        "en": "Hello! My name is Mingming. This is our classroom. It isn't big, and the blackboard is at the front. The teacher is at the front and we sit behind. In my schoolbag there are three Chinese books, a notebook, and pens and paper. When the lesson starts the teacher says: sit up straight, open your books. We read and we write. The teacher asks and we answer. When the lesson ends we go outside. What is in your classroom?"
        }
       },
       {
@@ -12785,6 +12930,11 @@
        "type": "text",
        "form": "prose",
        "title_zh": "我家的春节",
+       "text_type": "diary",
+       "setting": {
+        "zh": "除夕那天，明明写的日记。",
+        "en": "Mingming's diary entry on New Year's Eve."
+       },
        "paragraphs_zh": [
         "你好！我叫明明。今天是除夕。明天就是春节。我们一家人都到爷爷奶奶家过年。",
         "门上有红春联，门口有两个大红灯笼，家里很热闹。",
@@ -18226,6 +18376,7 @@
         "看",
         "称",
         "空",
+        "第",
         "系",
         "红",
         "练",
@@ -18329,6 +18480,7 @@
         "kàn",
         "chēng",
         "kōng / kòng",
+        "",
         "xì",
         "hóng",
         "liàn",
@@ -18358,6 +18510,7 @@
         "七",
         "丷",
         "五",
+        "介",
         "儿",
         "全",
         "公",
@@ -18383,6 +18536,7 @@
         "真",
         "确",
         "福",
+        "绍",
         "语",
         "阿",
         "静"
@@ -18391,6 +18545,7 @@
         "qī",
         "bā",
         "wǔ",
+        "jiè",
         "ér",
         "quán",
         "gōng",
@@ -18416,6 +18571,7 @@
         "zhēn",
         "què",
         "fú",
+        "shào",
         "yǔ",
         "ā",
         "jìng"
@@ -18445,6 +18601,7 @@
         "少",
         "就",
         "山",
+        "常",
         "年",
         "广",
         "怀",
@@ -18490,6 +18647,7 @@
         "shǎo",
         "jiù",
         "shān",
+        "cháng",
         "nián",
         "guǎng",
         "huái",
@@ -18524,7 +18682,6 @@
         "刷",
         "嘴",
         "天",
-        "常",
         "康",
         "忘",
         "或",
@@ -18556,7 +18713,6 @@
         "shuā",
         "zuǐ",
         "tiān",
-        "cháng",
         "kāng",
         "wàng",
         "huò",
@@ -18839,7 +18995,7 @@
       "recognise_R": 64,
       "vocabulary_rows": 313,
       "distinct_W_cumulative_end_of_band": 80,
-      "s_support_declared": 316
+      "s_support_declared": 319
      }
     },
     "review": {

@@ -1389,7 +1389,8 @@
          "en": "Who is at the community centre on Saturday morning, and what are they doing?"
         }
        ],
-       "title_zh": "在社区里走一走"
+       "title_zh": "在社区里走一走",
+       "text_type": "dialogue"
       },
       {
        "type": "culture",
@@ -1715,6 +1716,70 @@
          "answer_note": {
           "zh": "参考答案。意思对、词序对就可以。",
           "en": "Sample answers. Accept any rendering that means the same and is in the right word order."
+         }
+        },
+        {
+         "n": 13,
+         "kind": "write_sentence",
+         "label_zh": "说一说我的社区",
+         "prompt_zh": "写一写。每一句要完整。",
+         "prompt_en": "Write answers in complete sentences.",
+         "stem_zh": [
+          "你家旁边有什么？",
+          "从你家到超市远不远？你怎么去？",
+          "你们社区里，大家常常去哪儿？为什么？"
+         ],
+         "answer": [
+          "我家旁边有一个图书馆。",
+          "从我家到超市不远，走路五分钟就到。",
+          "大家常常去公园，因为公园里可以运动，也可以和朋友玩。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。每一句要回答问题，意思对、句子完整就可以。",
+          "en": "Sample answers. Each sentence must answer its question and be complete."
+         }
+        },
+        {
+         "n": 14,
+         "kind": "ask_answer",
+         "label_zh": "问同学，再告诉大家",
+         "prompt_zh": "问一问同学，再告诉大家。",
+         "prompt_en": "Ask a classmate, then report to the class.",
+         "stem_zh": [
+          "你们社区里，你最喜欢什么地方？为什么？",
+          "那个地方离你家远不远？",
+          "你常常跟谁一起去？",
+          "你想在社区里再有一个什么地方？为什么？"
+         ],
+         "answer": [
+          "他最喜欢社区的公园，因为那儿可以踢球。公园离他家很近，走路几分钟就到。他常常跟朋友一起去。他想再有一个游泳的地方，因为夏天很热。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。回答里要有原因。先问，再用“他”或者“她”说给大家听。",
+          "en": "Sample answer. Answers should give a reason. Ask first, then report with 他 or 她."
+         }
+        },
+        {
+         "n": 15,
+         "kind": "write_paragraph",
+         "label_zh": "给新邻居的邮件",
+         "prompt_zh": "写一封邮件（六到八句）：给新邻居写，介绍我们的社区，请他星期六一起去看看。",
+         "prompt_en": "Write an email of 6 to 8 sentences to a new neighbour, introducing the community and inviting them to look around on Saturday.",
+         "stem_zh": [
+          "你好！……",
+          "我们的社区里有……",
+          "离你家最近的是……",
+          "星期六……，你来吗？"
+         ],
+         "answer": [
+          "你好！我是你的新邻居明明。我们的社区不大，可是很好。社区里有图书馆、超市和一个大公园。离你家最近的是超市，走路几分钟就到。星期六早上我带你去看一看，你来吗？"
+         ],
+         "stream": "L",
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有问好、介绍社区、有一个邀请，最后有没有一个问题。",
+          "en": "Open task. Check for a greeting, a description of the community, an invitation, and a closing question."
          }
         }
        ]
@@ -2117,8 +2182,11 @@
       "况",
       "匚",
       "即",
+      "原",
       "参",
       "取",
+      "告",
+      "唯",
       "囗",
       "填",
       "安",
@@ -2128,6 +2196,7 @@
       "寄",
       "寻",
       "导",
+      "封",
       "尸",
       "层",
       "序",
@@ -2142,11 +2211,13 @@
       "种",
       "翻",
       "考",
+      "诉",
       "译",
       "辆",
       "辶",
       "连",
       "遇",
+      "邀",
       "钅",
       "错",
       "阝",
@@ -3014,7 +3085,8 @@
          "en": "From tomorrow, what three things will Mingming do?"
         }
        ],
-       "title_zh": "今天吃什么"
+       "title_zh": "今天吃什么",
+       "text_type": "dialogue"
       },
       {
        "type": "culture",
@@ -3333,6 +3405,72 @@
          "answer_note": {
           "zh": "参考答案。意思对、词序对就可以。",
           "en": "Sample answers. Accept any rendering that means the same and is in the right word order."
+         }
+        },
+        {
+         "n": 13,
+         "kind": "write_sentence",
+         "label_zh": "说一说什么好、什么不好",
+         "prompt_zh": "用“对……好”或者“对……不好”写一句话。",
+         "prompt_en": "Write a sentence with 对……好 or 对……不好.",
+         "stem_zh": [
+          "蔬菜和水果",
+          "太多的糖",
+          "每天运动",
+          "晚上睡得太晚"
+         ],
+         "answer": [
+          "蔬菜和水果对身体好。",
+          "吃太多的糖对身体不好。",
+          "每天运动对身体好。",
+          "晚上睡得太晚对身体不好。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。每一句要用上“对……好”或者“对……不好”，意思要对。",
+          "en": "Sample answers. Each sentence uses 对……好 or 对……不好 and must be sensible."
+         }
+        },
+        {
+         "n": 14,
+         "kind": "ask_answer",
+         "label_zh": "问同学，再告诉大家",
+         "prompt_zh": "问一问同学，再告诉大家。",
+         "prompt_en": "Ask a classmate, then report to the class.",
+         "stem_zh": [
+          "你今天吃了什么？",
+          "你觉得今天吃得健康吗？为什么？",
+          "你一个星期运动几次？",
+          "你想怎么让自己更健康？"
+         ],
+         "answer": [
+          "他今天吃了米饭、鱼和蔬菜。他觉得吃得很健康，因为蔬菜很新鲜。他一个星期运动三次。他想多喝水，少吃糖。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。回答里要有原因。先问，再用“他”或者“她”说给大家听。",
+          "en": "Sample answer. Answers should give a reason. Ask first, then report with 他 or 她."
+         }
+        },
+        {
+         "n": 15,
+         "kind": "write_paragraph",
+         "label_zh": "一周的健康计划",
+         "prompt_zh": "写一段话（六到八句）：给自己写一个健康计划，说一说吃什么、做什么运动、几点睡觉。",
+         "prompt_en": "Write 6 to 8 sentences: a healthy plan for yourself covering food, exercise and bedtime.",
+         "stem_zh": [
+          "从明天起，我要……",
+          "早饭和午饭，我……",
+          "我一个星期……",
+          "这样做，我的身体……"
+         ],
+         "answer": [
+          "从明天起，我要吃得更健康。早饭我吃面包和蛋，午饭多吃蔬菜。我要少吃零食，也少喝甜的。我一个星期运动三次，每次半个小时。晚上九点半我就上床睡觉。这样做，我的身体会好起来。"
+         ],
+         "stream": "L",
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有吃、运动、睡觉三方面，每一方面有没有一个具体的做法。",
+          "en": "Open task. Check for food, exercise and sleep, each with a specific action."
          }
         }
        ]
@@ -3702,7 +3840,9 @@
       "丷",
       "亻",
       "像",
-      "原",
+      "具",
+      "划",
+      "周",
       "复",
       "夹",
       "巾",
@@ -3725,6 +3865,7 @@
       "胃",
       "艹",
       "茶",
+      "计",
       "豆",
       "重",
       "顿",
@@ -3779,6 +3920,7 @@
         "en": "Find on this page: which characters contain 钅? Circle them."
        },
        "recycle_words": [
+        "超市",
         "旁边",
         "近",
         "远",
@@ -3799,6 +3941,7 @@
         "觉得"
        ],
        "recycle_pinyin": [
+        "",
         "",
         "",
         "",
@@ -4465,6 +4608,11 @@
        "type": "text",
        "form": "prose",
        "title_zh": "去中国的旅行",
+       "text_type": "narrative",
+       "setting": {
+        "zh": "明明讲去年去中国旅行的事。",
+        "en": "Mingming tells about last year's trip to China."
+       },
        "paragraphs_zh": [
         "去年十二月，我们一家人去中国旅行，也去看看爷爷奶奶，他们前年搬回中国住了。爸爸早就买好了机票。出发的那天早上五点，我们就起床了。妈妈问：“护照、机票、行李，都带上了吗？”我们坐汽车去机场，路上车不多，一会儿就到了。",
         "从澳洲到中国，要坐十几个小时的飞机。飞机上，我看书，也睡了一会儿。妈妈说，飞机飞得很高，外面很冷。到中国的时候是早上。澳洲是夏天，中国是冬天，天气很冷，可是我一点儿也不想睡。",
@@ -4839,6 +4987,72 @@
          "answer_note": {
           "zh": "参考答案。意思对、词序对就可以。第一句“汽车”“公交车”都可以。",
           "en": "Sample answers. Accept any rendering that means the same and is in the right word order. In the first sentence both 汽车 and 公交车 are fine."
+         }
+        },
+        {
+         "n": 13,
+         "kind": "write_sentence",
+         "label_zh": "从……到……，要……",
+         "prompt_zh": "照样子写，说一说从一个地方到另一个地方。",
+         "prompt_en": "Follow the pattern: how to get from one place to another.",
+         "stem_zh": [
+          "从澳洲到中国，要坐十几个小时的飞机。",
+          "从你家到学校，要……",
+          "从你家到机场，要……",
+          "从你家到超市，要……"
+         ],
+         "answer": [
+          "从我家到学校，要坐车二十分钟。",
+          "从我家到机场，要开车一个小时。",
+          "从我家到超市，要走路五分钟。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。用上“从……到……，要……”，时间和车要对。",
+          "en": "Sample answers. Use 从……到……，要……, with a sensible time and vehicle."
+         }
+        },
+        {
+         "n": 14,
+         "kind": "ask_answer",
+         "label_zh": "问同学，再告诉大家",
+         "prompt_zh": "问一问同学，再告诉大家。",
+         "prompt_en": "Ask a classmate, then report to the class.",
+         "stem_zh": [
+          "你去过哪儿旅行？",
+          "你们怎么去的？路上要多长时间？",
+          "你在那儿看到了什么？",
+          "你下一次想去哪儿？为什么？"
+         ],
+         "answer": [
+          "他去过中国。他们坐飞机去的，要坐十几个小时。他在那儿看到了很大的城市，也坐了火车。他下一次想去上海，因为他想看看中国的大城市。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。回答里要有地方、怎么去、看到什么。先问，再用“他”或者“她”说给大家听。",
+          "en": "Sample answer. It should include the place, how they got there and what they saw. Ask first, then report."
+         }
+        },
+        {
+         "n": 15,
+         "kind": "write_paragraph",
+         "label_zh": "旅行的邮件",
+         "prompt_zh": "写一封邮件（六到八句）：你在旅行，给朋友写一封邮件，说一说你在哪儿、看到了什么。",
+         "prompt_en": "Write an email of 6 to 8 sentences to a friend from a trip: where you are and what you have seen.",
+         "stem_zh": [
+          "你好！我现在在……",
+          "我们是坐……来的。",
+          "这里的天气……",
+          "我看到了……",
+          "下一次……"
+         ],
+         "answer": [
+          "你好！我现在在中国的一个大城市。我们是坐飞机来的，路上要十几个小时。这里是冬天，天气很冷。我看到了很多高楼，也坐了地铁，又快又安全。我很喜欢这里。下一次，我想请你和我一起来。"
+         ],
+         "stream": "L",
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有说在哪儿、怎么去的、天气、看到了什么，最后有没有一句话回到朋友身上。",
+          "en": "Open task. Check for location, travel, weather, what was seen, and a closing line to the friend."
          }
         }
        ]
@@ -5237,6 +5451,7 @@
       "办",
       "千",
       "卡",
+      "另",
       "员",
       "墨",
       "处",
@@ -5255,6 +5470,7 @@
       "竹",
       "线",
       "覀",
+      "讲",
       "证",
       "语",
       "较",
@@ -5331,7 +5547,8 @@
         "行李",
         "小时",
         "张",
-        "别的"
+        "别的",
+        "件"
        ],
        "recycle_pinyin": [
         "",
@@ -5354,6 +5571,7 @@
         "",
         "",
         "zhāng",
+        "",
         ""
        ]
       },
@@ -6109,7 +6327,8 @@
          "en": "What does Mingming say is the same in both? Can you add one more?"
         }
        ],
-       "title_zh": "中国是什么样子"
+       "title_zh": "中国是什么样子",
+       "text_type": "dialogue"
       },
       {
        "type": "culture",
@@ -6462,6 +6681,70 @@
          "answer_note": {
           "zh": "参考答案。意思对、词序对就可以。",
           "en": "Sample answers. Accept any rendering that means the same and is in the right word order."
+         }
+        },
+        {
+         "n": 13,
+         "kind": "write_sentence",
+         "label_zh": "不一样，也有一样的",
+         "prompt_zh": "照样子写，说一说两个地方。",
+         "prompt_en": "Follow the pattern: compare two places.",
+         "stem_zh": [
+          "中国的冬天常常下雪，澳洲的冬天不下雪。",
+          "你住的城市和你朋友住的城市，哪儿不一样？",
+          "你住的城市和你朋友住的城市，哪儿一样？"
+         ],
+         "answer": [
+          "我的城市很大，可是那个城市比我的城市小。",
+          "这两个城市的人都喜欢跟朋友一起吃饭。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。一句说不一样，一句说一样。",
+          "en": "Sample answers. One sentence on a difference, one on a likeness."
+         }
+        },
+        {
+         "n": 14,
+         "kind": "ask_answer",
+         "label_zh": "问同学，再告诉大家",
+         "prompt_zh": "问一问同学，再告诉大家。",
+         "prompt_en": "Ask a classmate, then report to the class.",
+         "stem_zh": [
+          "你觉得澳洲和中国最不一样的地方是什么？",
+          "你觉得有什么一样的地方？",
+          "你家里的人，谁在中国？谁在澳洲？",
+          "你最想让中国的朋友看看澳洲的什么？为什么？"
+         ],
+         "answer": [
+          "他觉得最不一样的是人多人少。一样的是两个国家的人都爱自己的家人。他的爷爷奶奶在中国，他们一家人在澳洲。他最想让中国的朋友看看大海，因为中国的朋友没有见过这里的大海。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。回答里要有不一样，也要有一样。先问，再用“他”或者“她”说给大家听。",
+          "en": "Sample answer. Include a difference and a likeness. Ask first, then report."
+         }
+        },
+        {
+         "n": 15,
+         "kind": "write_paragraph",
+         "label_zh": "给中国朋友的邮件",
+         "prompt_zh": "写一封邮件（六到八句）：给中国的朋友写，说一说你住的地方，跟他住的地方有什么一样、有什么不一样。",
+         "prompt_en": "Write an email of 6 to 8 sentences to a friend in China comparing where you live with where they live.",
+         "stem_zh": [
+          "你好！",
+          "我住在……",
+          "我们这儿……，你们那儿……",
+          "我们也有一样的地方：……",
+          "请你……"
+         ],
+         "answer": [
+          "你好！我住在澳洲的墨尔本。我们这儿人不多，你们那儿人很多。我们这儿的冬天不下雪，你们那儿常常下雪。我们也有一样的地方：我们都喜欢跟朋友一起吃饭。你明年来澳洲看看，好吗？"
+         ],
+         "stream": "L",
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有“我们这儿”和“你们那儿”的比较，有没有一样的地方，最后有没有一个希望。",
+          "en": "Open task. Check for a comparison of 'here' and 'there', a likeness, and a closing hope."
          }
         }
        ]
@@ -6869,6 +7152,7 @@
       "堪",
       "定",
       "尼",
+      "希",
       "府",
       "建",
       "往",
@@ -6877,6 +7161,7 @@
       "政",
       "普",
       "曰",
+      "望",
       "特",
       "百",
       "而",
@@ -6935,8 +7220,11 @@
        "recycle_words": [
         "旁边",
         "左边",
+        "远",
         "觉得",
+        "一件事",
         "小时",
+        "件",
         "国家",
         "中国",
         "澳洲",
@@ -6955,6 +7243,9 @@
         "通"
        ],
        "recycle_pinyin": [
+        "",
+        "",
+        "",
         "",
         "",
         "",
@@ -7728,7 +8019,8 @@
          "en": "Grandma says the stories are set in heaven but are about people on earth. What do you think she means?"
         }
        ],
-       "title_zh": "天上和人间"
+       "title_zh": "天上和人间",
+       "text_type": "dialogue"
       },
       {
        "type": "culture",
@@ -8089,6 +8381,70 @@
          "answer_note": {
           "zh": "参考答案。意思对、词序对就可以。",
           "en": "Sample answers. Accept any rendering that means the same and is in the right word order."
+         }
+        },
+        {
+         "n": 13,
+         "kind": "write_sentence",
+         "label_zh": "从前……后来……",
+         "prompt_zh": "照样子写。",
+         "prompt_en": "Follow the pattern.",
+         "stem_zh": [
+          "从前，有一个放牛的人。后来，他成了一个国王。",
+          "写一写：从前，……。后来，……。",
+          "写一写：从前，……。可是……。"
+         ],
+         "answer": [
+          "从前，有一只小鸟。后来，它飞到了很远的地方。",
+          "从前，有一个人很爱唱歌。可是他的歌没有人听。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。用“从前”开头，再说后来发生的事。",
+          "en": "Sample answers. Open with 从前 and tell what happened later."
+         }
+        },
+        {
+         "n": 14,
+         "kind": "ask_answer",
+         "label_zh": "问同学，再告诉大家",
+         "prompt_zh": "问一问同学，再告诉大家。",
+         "prompt_en": "Ask a classmate, then report to the class.",
+         "stem_zh": [
+          "你听过什么老故事？是谁说给你听的？",
+          "故事里有谁？他们做了什么？",
+          "最后怎么样了？",
+          "你为什么喜欢这个故事？"
+         ],
+         "answer": [
+          "他听过牛郎和织女的故事，是奶奶说给他听的。故事里有一个放牛的人和一个仙女。他们成了一家人，可是后来大河把他们分开了。最后他们每年七月初七见一次面。他喜欢这个故事，因为他觉得很有意思。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。回答里要有人、事、最后怎么样。先问，再用“他”或者“她”说给大家听。",
+          "en": "Sample answer. Include who, what happened and the ending. Ask first, then report."
+         }
+        },
+        {
+         "n": 15,
+         "kind": "write_paragraph",
+         "label_zh": "我说的故事",
+         "prompt_zh": "写一个小故事（六到八句）：用“从前”开头，写一个人、一件事、一个结果。",
+         "prompt_en": "Write a short story of 6 to 8 sentences. Begin with 从前 and give a character, an event and an outcome.",
+         "stem_zh": [
+          "从前，……",
+          "他每天……",
+          "有一天，……",
+          "后来，……",
+          "最后，……"
+         ],
+         "answer": [
+          "从前，有一个小朋友，他住在海边。他每天都去海边看大海。有一天，他看到海里有一条很大的鱼。后来，他把鱼送回了大海。最后，大鱼给他带来了很多好朋友。"
+         ],
+         "stream": "L",
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有人、一件事、一个结果，句子的顺序是不是对。",
+          "en": "Open task. Check for a character, an event and an outcome, in a sensible order."
          }
         }
        ]
@@ -8495,7 +8851,6 @@
       "乞",
       "兴",
       "农",
-      "划",
       "初",
       "历",
       "古",
@@ -8520,6 +8875,7 @@
       "算",
       "纟",
       "纪",
+      "结",
       "表",
       "讠",
       "转",
@@ -8586,6 +8942,7 @@
         "身体",
         "常常",
         "觉得",
+        "累",
         "一件事",
         "小时",
         "件",
@@ -8621,6 +8978,7 @@
         "",
         "",
         "",
+        "lèi",
         "",
         "",
         "",
@@ -8761,9 +9119,9 @@
           }
          ],
          "example_sentence": {
-          "zh": "现在的科技，能让奶奶看到中国的家人。",
-          "pinyin": "Xiànzài de kējì, néng ràng nǎinai kàndào Zhōngguó de jiārén.",
-          "en": "Technology today lets Grandma see our family in China."
+          "zh": "现在的科技，能让爷爷奶奶看到我们。",
+          "pinyin": "Xiànzài de kējì, néng ràng yéye nǎinai kàndào wǒmen.",
+          "en": "Technology today lets Grandpa and Grandma in China see us."
          },
          "status": "W"
         },
@@ -9292,9 +9650,14 @@
        "type": "text",
        "form": "prose",
        "title_zh": "我家的电和网",
+       "text_type": "essay",
+       "setting": {
+        "zh": "明明写的一篇短文：科技和我们的生活。",
+        "en": "A short essay by Mingming on technology and everyday life."
+       },
        "paragraphs_zh": [
         "我家有一台电脑，一台电视，还有几个手机。东西不多，可是天天都在用。",
-        "爸爸用电脑工作。他一天要用八九个小时，晚上还要看邮件。妈妈用手机买东西，也用手机看天气。奶奶最喜欢用手机跟中国的家人聊天：看得到人，也听得到话。奶奶的手机号码，我记住了。",
+        "爸爸用电脑工作。他一天要用八九个小时，晚上还要看邮件。妈妈用手机买东西，也用手机看天气。我在中国的爷爷奶奶最喜欢用手机跟我们聊天：看得到人，也听得到话。他们的手机号码，我记住了。",
         "我用电脑做什么呢？上网搜中文的故事，看视频学写字，有时候跟老师聊一聊。想知道一件事，我就上网搜一搜，很快就搜到了。",
         "我最喜欢的是玩游戏。可是妈妈说，每天只能玩半个小时。用得久了，对眼睛不好，人也坐得太久，动得太少。有时候我玩到手机没电了，才去充电。",
         "网上的信息很多，什么都能搜得到。可是老师说，网上说的话不是每一句都是真的。看到一条信息，要想一想：这是谁说的？他为什么这样说？",
@@ -9377,16 +9740,16 @@
           "机器人"
          ],
          "answer": [
-          "跟中国的家人聊天。",
+          "跟我们聊天。",
           "上网找中文故事，也看视频学写字。",
           "因为用得久了，对眼睛不好。"
          ],
          "stream": "core",
          "script_zh": [
-          "我家有一台电脑，一台电视，还有几个手机。爸爸用电脑工作，妈妈用手机买东西，奶奶用手机跟中国的家人聊天。我用电脑上网找中文故事，也看视频学写字。妈妈说每天只能玩半个小时游戏，因为用得久了，对眼睛不好。"
+          "我家有一台电脑，一台电视，还有几个手机。爸爸用电脑工作，妈妈用手机买东西，中国的爷爷奶奶用手机跟我们聊天。我用电脑上网找中文故事，也看视频学写字。妈妈说每天只能玩半个小时游戏，因为用得久了，对眼睛不好。"
          ],
          "questions_zh": [
-          "奶奶用手机做什么？",
+          "中国的爷爷奶奶用手机做什么？",
           "“我”用电脑做什么？",
           "妈妈为什么说只能玩半个小时？"
          ]
@@ -9456,7 +9819,7 @@
          "stem_zh": [
           "爸爸用＿＿工作，一天八九个小时。",
           "晚上我们一家人坐在一起看＿＿。",
-          "奶奶用＿＿跟中国的家人聊天。",
+          "中国的爷爷奶奶用＿＿跟我们聊天。",
           "想知道一件事，我就＿＿搜一搜。",
           "网上的＿＿很多，可是不是每一条都是真的。"
          ],
@@ -9499,7 +9862,7 @@
          "prompt_en": "Read the text. Tick if true, cross if false.",
          "stem_zh": [
           "爸爸一天用电脑八九个小时。",
-          "奶奶不会用手机。",
+          "中国的爷爷奶奶不会用手机。",
           "“我”每天能玩两个小时的游戏。",
           "老师说网上的话都是真的。",
           "“我”长大以后想做一个软件。"
@@ -9640,19 +10003,83 @@
          "stem_en": [
           "I use the computer for half an hour a day.",
           "There is a lot of information online, but not all of it is true.",
-          "Grandma chats with our family in China on her phone.",
+          "Grandpa and Grandma in China chat with us on their phone.",
           "A machine can't give me a real friend."
          ],
          "answer": [
           "我每天用电脑半个小时。",
           "网上的信息很多，可是不都是真的。",
-          "奶奶用手机跟中国的家人聊天。",
+          "中国的爷爷奶奶用手机跟我们聊天。",
           "机器不能给我一个真的朋友。"
          ],
          "stream": "L",
          "answer_note": {
           "zh": "参考答案。意思对、词序对就可以。",
           "en": "Sample answers. Accept any rendering that means the same and is in the right word order."
+         }
+        },
+        {
+         "n": 13,
+         "kind": "write_sentence",
+         "label_zh": "有用，也有不好的地方",
+         "prompt_zh": "照样子写：先说有用的地方，再说不好的地方。",
+         "prompt_en": "Follow the pattern: first the useful side, then the downside.",
+         "stem_zh": [
+          "手机很有用，可是用得久了对眼睛不好。",
+          "写一写：电脑……，可是……",
+          "写一写：上网……，可是……"
+         ],
+         "answer": [
+          "电脑很有用，可是坐得太久对身体不好。",
+          "上网能搜到很多信息，可是有的信息不是真的。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。用“可是”连起两部分，意思要对。",
+          "en": "Sample answers. Join the two parts with 可是, and make sense."
+         }
+        },
+        {
+         "n": 14,
+         "kind": "ask_answer",
+         "label_zh": "问同学，再告诉大家",
+         "prompt_zh": "问一问同学，再告诉大家。",
+         "prompt_en": "Ask a classmate, then report to the class.",
+         "stem_zh": [
+          "你每天用多长时间的手机或者电脑？",
+          "你最常用它做什么？",
+          "你觉得它对你有什么好处？",
+          "你觉得它有什么不好的地方？"
+         ],
+         "answer": [
+          "他每天用两个小时。他最常用手机看视频，也跟朋友聊天。他觉得手机能让他很快知道很多事。可是他觉得用得久了，眼睛会累。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。回答里要有好处，也要有不好的地方。先问，再用“他”或者“她”说给大家听。",
+          "en": "Sample answer. Include a benefit and a downside. Ask first, then report."
+         }
+        },
+        {
+         "n": 15,
+         "kind": "write_paragraph",
+         "label_zh": "手机和电脑，这样用",
+         "prompt_zh": "写一段话（六到八句）：给你家写几句话：用手机和电脑的时候，要怎么样，为什么。",
+         "prompt_en": "Write 6 to 8 sentences: rules for your family's phone and computer use, with reasons.",
+         "stem_zh": [
+          "我家用手机和电脑，要这样：",
+          "第一，……",
+          "第二，……",
+          "因为……",
+          "如果……，就……"
+         ],
+         "answer": [
+          "我家用手机和电脑，要这样：第一，每天用手机最多一个小时。因为用得久了，对眼睛不好。第二，吃饭的时候不用手机。因为吃饭的时候，一家人要说一说话。第三，晚上九点以后，手机放在客厅里。如果大家都这样做，我们就会睡得更好。"
+         ],
+         "stream": "L",
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有两三条规则，每一条有没有原因。",
+          "en": "Open task. Check for two or three rules, each with a reason."
          }
         }
        ]
@@ -9692,9 +10119,9 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "我家有一台电脑，一台电视，还有几个手机。爸爸用电脑工作，妈妈用手机买东西，奶奶用手机跟中国的家人聊天。我用电脑上网找中文故事，看视频学写字，也玩游戏。妈妈说每天只能玩半个小时，因为用得久了眼睛不好。网上的信息很多，可是不是每一条都是真的，看到一条信息，我会想一想这是谁说的。我觉得科技很有用，可是机器不能给我一个真的朋友。真的朋友，还是要见面。",
-        "pinyin": "Wǒ jiā yǒu yì tái diànnǎo, yì tái diànshì, hái yǒu jǐ gè shǒujī. Bàba yòng diànnǎo gōngzuò, māma yòng shǒujī mǎi dōngxi, nǎinai yòng shǒujī gēn Zhōngguó de jiārén liáotiān. Wǒ yòng diànnǎo shàngwǎng zhǎo Zhōngwén gùshi, kàn shìpín xué xiě zì, yě wán yóuxì. Māma shuō měi tiān zhǐ néng wán bàn gè xiǎoshí, yīnwèi yòng de jiǔ le yǎnjing bù hǎo. Wǎngshang de xìnxī hěn duō, kěshì bú shì měi yì tiáo dōu shì zhēn de, kàndào yì tiáo xìnxī, wǒ huì xiǎng yi xiǎng zhè shì shéi shuō de. Wǒ juéde kējì hěn yǒuyòng, kěshì jīqì bù néng gěi wǒ yí gè zhēn de péngyou. Zhēn de péngyou, háishi yào jiànmiàn.",
-        "en": "At our place there is one computer, one television and a few phones. Dad works on the computer, Mum shops on her phone, Grandma uses hers to chat with family in China. I go online for Chinese stories, watch videos to learn characters, and play games. Mum says only half an hour a day, because long stretches are bad for your eyes. There is a lot online but not all of it is true, so when I see something I ask myself who said it. I think technology is very useful — but a machine can't give me a real friend. For real friends you still have to meet."
+        "zh": "我家有一台电脑，一台电视，还有几个手机。爸爸用电脑工作，妈妈用手机买东西，中国的爷爷奶奶用手机跟我们聊天。我用电脑上网找中文故事，看视频学写字，也玩游戏。妈妈说每天只能玩半个小时，因为用得久了眼睛不好。网上的信息很多，可是不是每一条都是真的，看到一条信息，我会想一想这是谁说的。我觉得科技很有用，可是机器不能给我一个真的朋友。真的朋友，还是要见面。",
+        "pinyin": "Wǒ jiā yǒu yì tái diànnǎo, yì tái diànshì, hái yǒu jǐ gè shǒujī. Bàba yòng diànnǎo gōngzuò, māma yòng shǒujī mǎi dōngxi, Zhōngguó de yéye nǎinai yòng shǒujī gēn wǒmen liáotiān. Wǒ yòng diànnǎo shàngwǎng zhǎo Zhōngwén gùshi, kàn shìpín xué xiě zì, yě wán yóuxì. Māma shuō měi tiān zhǐ néng wán bàn gè xiǎoshí, yīnwèi yòng de jiǔ le yǎnjing bù hǎo. Wǎngshang de xìnxī hěn duō, kěshì bú shì měi yì tiáo dōu shì zhēn de, kàndào yì tiáo xìnxī, wǒ huì xiǎng yi xiǎng zhè shì shéi shuō de. Wǒ juéde kējì hěn yǒuyòng, kěshì jīqì bù néng gěi wǒ yí gè zhēn de péngyou. Zhēn de péngyou, háishi yào jiànmiàn.",
+        "en": "At our place there is one computer, one television and a few phones. Dad works on the computer, Mum shops on her phone, Grandpa and Grandma in China use theirs to chat with us. I go online for Chinese stories, watch videos to learn characters, and play games. Mum says only half an hour a day, because long stretches are bad for your eyes. There is a lot online but not all of it is true, so when I see something I ask myself who said it. I think technology is very useful — but a machine can't give me a real friend. For real friends you still have to meet."
        }
       },
       {
@@ -9913,9 +10340,9 @@
           }
          ],
          "example_sentence": {
-          "zh": "奶奶常常在网上跟中国的家人聊天。",
+          "zh": "爷爷奶奶常常在网上跟我们聊天。",
           "pinyin": "Nǎinai chángcháng zài wǎngshang gēn Zhōngguó de jiārén liáotiān.",
-          "en": "Grandma often chats online with our family in China."
+          "en": "Grandpa and Grandma often chat with us online."
          },
          "status": "W"
         },
@@ -10028,6 +10455,7 @@
       "乱",
       "入",
       "冂",
+      "则",
       "厶",
       "幕",
       "扌",
@@ -10039,7 +10467,10 @@
       "禾",
       "等",
       "箱",
+      "篇",
+      "规",
       "输",
+      "部",
       "键"
      ]
     },
@@ -10093,9 +10524,12 @@
        "recycle_words": [
         "旁边",
         "左边",
+        "近",
         "远",
         "大树",
+        "附近",
         "常常",
+        "觉得",
         "生病",
         "一件事",
         "汽车",
@@ -10133,6 +10567,9 @@
         "",
         "",
         "",
+        "",
+        "",
+        "fùjìn",
         "",
         "",
         "",
@@ -10784,6 +11221,11 @@
        "type": "text",
        "form": "prose",
        "title_zh": "我们的地球",
+       "text_type": "report",
+       "setting": {
+        "zh": "明明写的小报告：我们班怎么保护环境。",
+        "en": "A short report by Mingming on how his class looks after the environment."
+       },
        "paragraphs_zh": [
         "我家门口有一条街，旁边有一个小公园。公园里有树，有草地，还有一条小河。早上去学校，我常看见鸟在树上叫。",
         "可是草地上常常有垃圾：塑料袋、纸、玻璃瓶。风一大，塑料袋就飞到河里。一个塑料袋要很久很久才会消失，鱼和鸟会把它吃进去，吃了就生病。",
@@ -11197,6 +11639,73 @@
           "en": "Sample answers. Accept any rendering that means the same and is in the right word order."
          },
          "stream": "L"
+        },
+        {
+         "n": 13,
+         "kind": "write_sentence",
+         "label_zh": "我们可以怎么做",
+         "prompt_zh": "写一写：为了保护环境，我们可以做什么？",
+         "prompt_en": "Write what we can do to protect the environment.",
+         "stem_zh": [
+          "在学校",
+          "在家里",
+          "去买东西的时候",
+          "在公园里"
+         ],
+         "answer": [
+          "在学校，我们可以把垃圾分类。",
+          "在家里，我们用完水就关水。",
+          "去买东西的时候，我们带自己的袋子。",
+          "在公园里，我们不扔垃圾。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。每一句说出一件可以做的事，意思对、句子完整就可以。",
+          "en": "Sample answers. Each sentence names one thing to do and is complete."
+         }
+        },
+        {
+         "n": 14,
+         "kind": "ask_answer",
+         "label_zh": "问同学，再告诉大家",
+         "prompt_zh": "问一问同学，再告诉大家。",
+         "prompt_en": "Ask a classmate, then report to the class.",
+         "stem_zh": [
+          "你觉得你家附近的环境怎么样？",
+          "你们家为了保护环境做了什么？",
+          "你觉得学校还可以做什么？",
+          "你想跟同学一起去收垃圾吗？为什么？"
+         ],
+         "answer": [
+          "他觉得他家附近的环境很好，有树，也有河。他们家用完水就关水。他觉得学校可以多放几个垃圾桶。他想跟同学一起去收垃圾，因为这是很有用的事。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。回答里要有一个原因。先问，再用“他”或者“她”说给大家听。",
+          "en": "Sample answer. Include a reason. Ask first, then report."
+         }
+        },
+        {
+         "n": 15,
+         "kind": "write_paragraph",
+         "label_zh": "给校长的信",
+         "prompt_zh": "写一封信（六到八句）：给学校的老师写，说一说学校里有什么环境问题，你想怎么做。",
+         "prompt_en": "Write a letter of 6 to 8 sentences to a teacher about an environmental problem at school and your idea for solving it.",
+         "stem_zh": [
+          "老师，您好！",
+          "我们学校……",
+          "这是因为……",
+          "我想……",
+          "谢谢您！"
+         ],
+         "answer": [
+          "老师，您好！我们学校的草地上常常有垃圾。这是因为大家吃完东西，不把垃圾扔进桶里。我想多放几个垃圾桶，也请每个班来收一次垃圾。我想去帮一帮。谢谢您！"
+         ],
+         "stream": "L",
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有一个问题、一个原因、一个想法，格式有没有问好和谢谢。",
+          "en": "Open task. Check for a problem, a cause, a solution, and the greeting and thanks of a letter."
+         }
         }
        ]
       },
@@ -11586,7 +12095,6 @@
       "刚",
       "剩",
       "厨",
-      "另",
       "土",
       "夜",
       "失",
@@ -11594,6 +12102,7 @@
       "害",
       "容",
       "应",
+      "报",
       "易",
       "晓",
       "枝",
@@ -11673,6 +12182,7 @@
         "故事",
         "从前",
         "以前",
+        "见面",
         "说完",
         "怕",
         "怪",
@@ -11700,6 +12210,7 @@
         "废"
        ],
        "recycle_pinyin": [
+        "",
         "",
         "",
         "",
@@ -12355,8 +12866,13 @@
        "type": "text",
        "form": "prose",
        "title_zh": "我家的除夕",
+       "text_type": "description",
+       "setting": {
+        "zh": "明明说一说他家怎么过春节。",
+        "en": "Mingming describes how his family celebrates Spring Festival."
+       },
        "paragraphs_zh": [
-        "在澳洲，春节在夏天，没有雪，可是我们家一样过。",
+        "在澳洲，春节在夏天，没有雪，可是我们家一样过，今年爷爷奶奶也来了。",
         "除夕那一天，我们先做大扫除。妈妈说，一年里不要的东西，都要在这一天扫出去。扫完了，爸爸带我贴春联：门的两边一边贴一条，门上面还贴一个“福”字。“福”字要倒过来贴。“倒”跟“到”的读音一样，人看见了就说：“福到了！”",
         "晚上是团圆饭。奶奶从早上就在做，一样一样放好。我们一家人一起包饺子。奶奶包得好看，我包的一个大一个小。奶奶说，饺子的样子跟从前的钱差不多，吃了饺子，来年会好。",
         "吃完饭，爷爷给我们红包，里面的钱叫压岁钱。爷爷说：“有了这个，一年里都好好的。”我跟弟弟一人一个，都说：“谢谢爷爷！”",
@@ -12390,8 +12906,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "中国的节日，日子每年都不一样：春节有时候在一月，有时候在二月。这是因为中国的节日都按农历算，农历看月亮：月亮圆一次，是一个月。所以中秋节就是月亮最圆的那一天，端午节就是农历五月初五。农历第一个月的第十五天，是元宵节。那天晚上，人出门看灯，灯上写着一个一个的问题，叫“灯谜”，答对了有小奖品。街上还有舞狮，两个人做一头狮子，一前一后。有的地方有庙会：一条街上有小吃，有玩的，也有人进庙里烧香。中国这么大，南边北边的风俗不一样：北边的人除夕包饺子，南边的人做别的吃的。可是有一样是一样的——那一天，人都要回家，一家人在一起，团圆才高兴。",
-       "body_en": "Chinese festival dates move from year to year: Spring Festival sometimes falls in January and sometimes in February. That is because Chinese festivals are counted by the lunar calendar, which follows the moon: one full moon is one month. So Mid-Autumn is the day the moon is fullest, and Dragon Boat is the fifth day of the fifth lunar month. The fifteenth day of the first lunar month is the Lantern Festival. That evening people go out to look at lanterns with riddles written on them — lantern riddles — and there are small prizes for a right answer. There are lion dances in the street too, two people to one lion, one in front and one behind. Some places hold a temple fair: a street of snacks and games, and people going into the temple to burn incense. China is large, and northern and southern customs differ: northerners make dumplings on New Year's Eve, southerners make other food. But one thing is the same — on that day everyone goes home, and the family is together, which is what makes it a happy festival.",
+       "body_zh": "中国的节日，日子每年都不一样：春节有时候在一月，有时候在二月。这是因为中国的节日都按农历算，农历看月亮：月亮圆一次，是一个月。所以中秋节就是月亮最圆的那一天，端午节就是农历五月初五。农历第一个月的第十五天，是元宵节。那天晚上，人出门看灯，灯上写着一个一个的问题，叫“灯谜”，答对了有小奖品。街上还有舞狮，两个人做一头狮子，一前一后。有的地方有庙会：一条街上有小吃，有玩的，也有人进庙里烧香。中国这么大，南边北边的风俗不一样：北边的人除夕包饺子，南边的人做别的吃的。可是有一样是一样的——那一天，人都要回家，一家人在一起，团圆才高兴。在澳大利亚，春节在夏天，很多城市也有舞狮和年货市场；住得远、回不了家的人，就用手机跟家人一起过年。",
+       "body_en": "Chinese festival dates move from year to year: Spring Festival sometimes falls in January and sometimes in February. That is because Chinese festivals are counted by the lunar calendar, which follows the moon: one full moon is one month. So Mid-Autumn is the day the moon is fullest, and Dragon Boat is the fifth day of the fifth lunar month. The fifteenth day of the first lunar month is the Lantern Festival. That evening people go out to look at lanterns with riddles written on them — lantern riddles — and there are small prizes for a right answer. There are lion dances in the street too, two people to one lion, one in front and one behind. Some places hold a temple fair: a street of snacks and games, and people going into the temple to burn incense. China is large, and northern and southern customs differ: northerners make dumplings on New Year's Eve, southerners make other food. But one thing is the same — on that day everyone goes home, and the family is together, which is what makes it a happy festival. In Australia Spring Festival falls in summer, and many cities have lion dances and festival markets; people who live far away and cannot get home celebrate with family over the phone.",
        "terms": [
         {
          "zh": "元宵节",
@@ -12449,6 +12965,11 @@
          "zh": "奖品",
          "pinyin": "jiǎngpǐn",
          "en": "a prize"
+        },
+        {
+         "zh": "年货",
+         "pinyin": "niánhuò",
+         "en": "goods bought for the New Year"
         }
        ]
       },
@@ -12477,7 +12998,7 @@
          ],
          "stream": "core",
          "script_zh": [
-          "除夕那一天，我们先做大扫除，爸爸带我贴春联，“福”字要倒过来贴。晚上是团圆饭，一家人一起包饺子。吃完饭，爷爷给我们红包。第二天我们去拜年，说“新年好”“祝你身体健康”，大人就送礼物。妈妈说，过节就是让一家人每年都聚一聚。"
+          "除夕那一天，我们先做大扫除，爸爸带我贴春联，“福”字要倒过来贴。晚上是团圆饭，一家人一起包饺子。吃完饭，大人给我们红包。第二天我们去拜年，说“新年好”“祝你身体健康”，大人就送礼物。妈妈说，过节就是让一家人每年都聚一聚。"
          ],
          "questions_zh": [
           "除夕那一天，一家人晚上吃什么？",
@@ -12762,6 +13283,73 @@
           "en": "Sample answers. Accept any rendering that means the same and is in the right word order."
          },
          "stream": "L"
+        },
+        {
+         "n": 13,
+         "kind": "write_sentence",
+         "label_zh": "说一说我们家的风俗",
+         "prompt_zh": "写一写：一个节日，你家怎么过。",
+         "prompt_en": "Write how your family celebrates a festival.",
+         "stem_zh": [
+          "这个节日在哪一天？",
+          "节日前一天，你们做什么？",
+          "节日那一天，你们吃什么？",
+          "大家说什么好话？"
+         ],
+         "answer": [
+          "春节在冬天，是中国的新年。",
+          "节日前一天，我们先做大扫除。",
+          "节日那一天，我们一家人一起包饺子。",
+          "大家见面说“新年好”。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。回答自己家的情况，句子完整就可以。",
+          "en": "Sample answers. Describe your own family; complete sentences are enough."
+         }
+        },
+        {
+         "n": 14,
+         "kind": "ask_answer",
+         "label_zh": "问同学，再告诉大家",
+         "prompt_zh": "问一问同学，再告诉大家。",
+         "prompt_en": "Ask a classmate, then report to the class.",
+         "stem_zh": [
+          "你家过什么节日？",
+          "你们家在这一天做什么？",
+          "你们家吃什么？",
+          "你最喜欢这个节日的什么？为什么？"
+         ],
+         "answer": [
+          "他家过春节。这一天他们先做大扫除，再贴春联。他们吃饺子。他最喜欢和一家人聚在一起，因为一年里，大家很少在一起。"
+         ],
+         "stream": "core",
+         "answer_note": {
+          "zh": "参考答案。回答里要有一个原因。先问，再用“他”或者“她”说给大家听。",
+          "en": "Sample answer. Include a reason. Ask first, then report."
+         }
+        },
+        {
+         "n": 15,
+         "kind": "write_paragraph",
+         "label_zh": "过节的邮件",
+         "prompt_zh": "写一封邮件（六到八句）：给中国的朋友写，说一说你家怎么过节，问问他家怎么过。",
+         "prompt_en": "Write an email of 6 to 8 sentences to a friend in China about how your family celebrates, and ask how theirs does.",
+         "stem_zh": [
+          "你好！",
+          "春节快到了，……",
+          "我们家……",
+          "在澳洲……",
+          "你们家……？"
+         ],
+         "answer": [
+          "你好！春节快到了，你们家怎么过春节？我们家在澳洲，春节是夏天。我们先做大扫除，再贴春联。晚上我们一家人包饺子，也看电视。你们家有鞭炮吗？请你回信说一说。"
+         ],
+         "stream": "L",
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有说自己家的过法、有没有问对方，格式有没有问好。",
+          "en": "Open task. Check for a description of your own family's way, a question to the friend, and a greeting."
+         }
         }
        ]
       },
@@ -12792,9 +13380,9 @@
         }
        ],
        "say_model": {
-        "zh": "我家一年过四个节日：春节、元宵节、端午节和中秋节。春节最大，我们要做大扫除，贴春联，包饺子，爷爷给我们红包。端午节吃粽子，看赛龙舟。中秋节晚上，我们出去看月亮，吃月饼。跟同学一比，我家跟他家有一样是一样的：那几天，一家人都要在一起。不一样的是，他家除夕不包饺子，他家做别的吃的。",
-        "pinyin": "Wǒ jiā yì nián guò sì gè jiérì: Chūnjié, Yuánxiāojié, Duānwǔjié hé Zhōngqiūjié. Chūnjié zuì dà, wǒmen yào zuò dàsǎochú, tiē chūnlián, bāo jiǎozi, yéye gěi wǒmen hóngbāo. Duānwǔjié chī zòngzi, kàn sài lóngzhōu. Zhōngqiūjié wǎnshang, wǒmen chūqu kàn yuèliang, chī yuèbǐng. Gēn tóngxué yì bǐ, wǒ jiā gēn tā jiā yǒu yí yàng shì yíyàng de: nà jǐ tiān, yìjiārén dōu yào zài yìqǐ. Bù yíyàng de shì, tā jiā chúxī bù bāo jiǎozi, tā jiā zuò bié de chī de.",
-        "en": "Our household celebrates four festivals a year: Spring Festival, Lantern Festival, Dragon Boat and Mid-Autumn. Spring Festival is the big one — the clean-out, the couplets, the dumplings, and red packets from Grandpa. At Dragon Boat we eat zongzi and watch the boat races. On Mid-Autumn evening we go out to look at the moon and eat mooncakes. Comparing with my classmate, one thing is the same at both our places: on those days the family has to be together. What is different is that his family doesn't make dumplings on New Year's Eve — they make something else."
+        "zh": "我家一年过四个节日：春节、元宵节、端午节和中秋节。春节最大，我们要做大扫除，贴春联，包饺子，爸爸妈妈给我们红包。端午节吃粽子，看赛龙舟。中秋节晚上，我们出去看月亮，吃月饼。跟同学一比，我家跟他家有一样是一样的：那几天，一家人都要在一起。不一样的是，他家除夕不包饺子，他家做别的吃的。",
+        "pinyin": "Wǒ jiā yì nián guò sì gè jiérì: Chūnjié, Yuánxiāojié, Duānwǔjié hé Zhōngqiūjié. Chūnjié zuì dà, wǒmen yào zuò dàsǎochú, tiē chūnlián, bāo jiǎozi, bàba māma gěi wǒmen hóngbāo. Duānwǔjié chī zòngzi, kàn sài lóngzhōu. Zhōngqiūjié wǎnshang, wǒmen chūqu kàn yuèliang, chī yuèbǐng. Gēn tóngxué yì bǐ, wǒ jiā gēn tā jiā yǒu yí yàng shì yíyàng de: nà jǐ tiān, yìjiārén dōu yào zài yìqǐ. Bù yíyàng de shì, tā jiā chúxī bù bāo jiǎozi, tā jiā zuò bié de chī de.",
+        "en": "Our household celebrates four festivals a year: Spring Festival, Lantern Festival, Dragon Boat and Mid-Autumn. Spring Festival is the big one — the clean-out, the couplets, the dumplings, and red packets from Mum and Dad. At Dragon Boat we eat zongzi and watch the boat races. On Mid-Autumn evening we go out to look at the moon and eat mooncakes. Comparing with my classmate, one thing is the same at both our places: on those days the family has to be together. What is different is that his family doesn't make dumplings on New Year's Eve — they make something else."
        },
        "minimum": {
         "zh": "每个人至少说六句话，“节日”“风俗”“庆祝”都要用上。",
@@ -12804,9 +13392,9 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "我最喜欢的节日是春节。在澳洲，春节在夏天，没有雪，可是我家还是一样过。除夕那一天，我们先做大扫除，把一年里不要的东西都扫出去。爸爸带我贴春联，“福”字要反过来贴。晚上是团圆饭，一家人一起包饺子。吃完饭，爷爷给我们红包，里面的钱叫压岁钱。第二天我们去拜年，见到人先说“新年好”“祝你身体健康”，大人就会给小朋友送礼物。这是我们的风俗。全世界的中国人，都在这一天庆祝。妈妈说，过节就是让一家人每一年都好好聚一聚。",
-        "pinyin": "Wǒ zuì xǐhuan de jiérì shì Chūnjié. Zài Àozhōu, Chūnjié zài xiàtiān, méiyǒu xuě, kěshì wǒ jiā háishi yíyàng guò. Chúxī nà yì tiān, wǒmen xiān zuò dàsǎochú, bǎ yì nián lǐ búyào de dōngxi dōu sǎo chūqù. Bàba dài wǒ tiē chūnlián, “fú” zì yào fǎnguòlai tiē. Wǎnshang shì tuányuánfàn, yìjiārén yìqǐ bāo jiǎozi. Chī wán fàn, yéye gěi wǒmen hóngbāo, lǐmiàn de qián jiào yāsuìqián. Dì'èr tiān wǒmen qù bàinián, jiàndào rén xiān shuō “xīnnián hǎo” “zhù nǐ shēntǐ jiànkāng”, dàrén jiù huì gěi xiǎopéngyou sònglǐ wù. Zhè shì wǒmen de fēngsú. Quán shìjiè de Zhōngguórén, dōu zài zhè yì tiān qìngzhù. Māma shuō, guò jié jiùshì ràng yìjiārén měi yì nián dōu hǎo hǎo jù yi jù.",
-        "en": "My favourite festival is Spring Festival. In Australia it falls in summer and there is no snow, but we have always celebrated it the same way. On New Year's Eve we do the big clean first, sweeping out everything the year no longer needs. Dad takes me to paste up the couplets, and the 福 character goes on the other way up. In the evening there is the reunion dinner and the whole family makes dumplings together. After the meal Grandpa hands out red packets, and the money inside is called New Year money. The next day we go visiting: you say happy new year and wish people health, and the adults give the children presents. That is our custom. Chinese people all over the world celebrate on this day. Mum says a festival is the day that gets a family properly together once a year."
+        "zh": "我最喜欢的节日是春节。在澳洲，春节在夏天，没有雪，可是我家还是一样过。除夕那一天，我们先做大扫除，把一年里不要的东西都扫出去。爸爸带我贴春联，“福”字要反过来贴。晚上是团圆饭，一家人一起包饺子。吃完饭，爸爸妈妈给我们红包，里面的钱叫压岁钱。第二天我们去拜年，见到人先说“新年好”“祝你身体健康”，大人就会给小朋友送礼物。这是我们的风俗。全世界的中国人，都在这一天庆祝。妈妈说，过节就是让一家人每一年都好好聚一聚。",
+        "pinyin": "Wǒ zuì xǐhuan de jiérì shì Chūnjié. Zài Àozhōu, Chūnjié zài xiàtiān, méiyǒu xuě, kěshì wǒ jiā háishi yíyàng guò. Chúxī nà yì tiān, wǒmen xiān zuò dàsǎochú, bǎ yì nián lǐ búyào de dōngxi dōu sǎo chūqù. Bàba dài wǒ tiē chūnlián, “fú” zì yào fǎnguòlai tiē. Wǎnshang shì tuányuánfàn, yìjiārén yìqǐ bāo jiǎozi. Chī wán fàn, bàba māma gěi wǒmen hóngbāo, lǐmiàn de qián jiào yāsuìqián. Dì'èr tiān wǒmen qù bàinián, jiàndào rén xiān shuō “xīnnián hǎo” “zhù nǐ shēntǐ jiànkāng”, dàrén jiù huì gěi xiǎopéngyou sònglǐ wù. Zhè shì wǒmen de fēngsú. Quán shìjiè de Zhōngguórén, dōu zài zhè yì tiān qìngzhù. Māma shuō, guò jié jiùshì ràng yìjiārén měi yì nián dōu hǎo hǎo jù yi jù.",
+        "en": "My favourite festival is Spring Festival. In Australia it falls in summer and there is no snow, but we have always celebrated it the same way. On New Year's Eve we do the big clean first, sweeping out everything the year no longer needs. Dad takes me to paste up the couplets, and the 福 character goes on the other way up. In the evening there is the reunion dinner and the whole family makes dumplings together. After the meal Mum and Dad hand out red packets, and the money inside is called New Year money. The next day we go visiting: you say happy new year and wish people health, and the adults give the children presents. That is our custom. Chinese people all over the world celebrate on this day. Mum says a festival is the day that gets a family properly together once a year."
        }
       },
       {
@@ -13152,6 +13740,7 @@
       "犭",
       "聚",
       "舛",
+      "货",
       "辈",
       "鼓"
      ]
@@ -18232,8 +18821,11 @@
         "况",
         "匚",
         "即",
+        "原",
         "参",
         "取",
+        "告",
+        "唯",
         "囗",
         "填",
         "安",
@@ -18243,6 +18835,7 @@
         "寄",
         "寻",
         "导",
+        "封",
         "尸",
         "层",
         "序",
@@ -18257,11 +18850,13 @@
         "种",
         "翻",
         "考",
+        "诉",
         "译",
         "辆",
         "辶",
         "连",
         "遇",
+        "邀",
         "钅",
         "错",
         "阝",
@@ -18277,8 +18872,11 @@
         "kuàng",
         "fāng",
         "jí",
+        "yuán",
         "cān",
         "qǔ",
+        "",
+        "wéi",
         "wéi",
         "tián",
         "ān",
@@ -18288,6 +18886,7 @@
         "jì",
         "xún",
         "dǎo",
+        "fēng",
         "shī",
         "céng",
         "xù",
@@ -18302,11 +18901,13 @@
         "zhǒng",
         "fān",
         "kǎo",
+        "",
         "yì",
         "liàng",
         "chuò",
         "lián",
         "yù",
+        "",
         "jīn",
         "cuò",
         "fù",
@@ -18323,7 +18924,9 @@
         "丷",
         "亻",
         "像",
-        "原",
+        "具",
+        "划",
+        "周",
         "复",
         "夹",
         "巾",
@@ -18346,6 +18949,7 @@
         "胃",
         "艹",
         "茶",
+        "计",
         "豆",
         "重",
         "顿",
@@ -18355,7 +18959,9 @@
         "bā",
         "rén",
         "xiàng",
-        "yuán",
+        "jù",
+        "huà",
+        "zhōu",
         "fù",
         "jiā",
         "jīn",
@@ -18378,6 +18984,7 @@
         "wèi",
         "cǎo",
         "chá",
+        "",
         "dòu",
         "zhòng",
         "dùn",
@@ -18395,6 +19002,7 @@
         "办",
         "千",
         "卡",
+        "另",
         "员",
         "墨",
         "处",
@@ -18413,6 +19021,7 @@
         "竹",
         "线",
         "覀",
+        "讲",
         "证",
         "语",
         "较",
@@ -18429,6 +19038,7 @@
         "bàn",
         "qiān",
         "kǎ",
+        "lìng",
         "yuán",
         "mò",
         "chù",
@@ -18447,6 +19057,7 @@
         "zhú",
         "xiàn",
         "xī",
+        "jiǎng",
         "zhèng",
         "yǔ",
         "jiào",
@@ -18470,6 +19081,7 @@
         "堪",
         "定",
         "尼",
+        "希",
         "府",
         "建",
         "往",
@@ -18478,6 +19090,7 @@
         "政",
         "普",
         "曰",
+        "望",
         "特",
         "百",
         "而",
@@ -18498,6 +19111,7 @@
         "kān",
         "dìng",
         "ní",
+        "",
         "fǔ",
         "jiàn",
         "wǎng",
@@ -18506,6 +19120,7 @@
         "zhèng",
         "pǔ",
         "yuē",
+        "wàng",
         "tè",
         "bǎi",
         "ér",
@@ -18520,7 +19135,6 @@
         "乞",
         "兴",
         "农",
-        "划",
         "初",
         "历",
         "古",
@@ -18545,6 +19159,7 @@
         "算",
         "纟",
         "纪",
+        "结",
         "表",
         "讠",
         "转",
@@ -18556,7 +19171,6 @@
         "qǐ",
         "xīng",
         "nóng",
-        "huà",
         "chū",
         "lì",
         "gǔ",
@@ -18581,6 +19195,7 @@
         "suàn",
         "sī",
         "jì",
+        "jié",
         "biǎo",
         "yán",
         "zhuǎn",
@@ -18595,6 +19210,7 @@
         "乱",
         "入",
         "冂",
+        "则",
         "厶",
         "幕",
         "扌",
@@ -18606,13 +19222,17 @@
         "禾",
         "等",
         "箱",
+        "篇",
+        "规",
         "输",
+        "部",
         "键"
        ],
        "pinyin": [
         "luàn",
         "rù",
         "jiōng",
+        "zé",
         "sī",
         "mù",
         "shou",
@@ -18624,7 +19244,10 @@
         "hé",
         "děng",
         "xiāng",
+        "",
+        "guī",
         "shū",
+        "bù",
         "jiàn"
        ]
       },
@@ -18636,7 +19259,6 @@
         "刚",
         "剩",
         "厨",
-        "另",
         "土",
         "夜",
         "失",
@@ -18644,6 +19266,7 @@
         "害",
         "容",
         "应",
+        "报",
         "易",
         "晓",
         "枝",
@@ -18661,7 +19284,6 @@
         "gāng",
         "shèng",
         "chú",
-        "lìng",
         "tǔ",
         "yè",
         "shī",
@@ -18669,6 +19291,7 @@
         "hài",
         "róng",
         "yīng / yìng",
+        "bào",
         "yì",
         "xiǎo",
         "zhī",
@@ -18694,6 +19317,7 @@
         "犭",
         "聚",
         "舛",
+        "货",
         "辈",
         "鼓"
        ],
@@ -18708,6 +19332,7 @@
         "quǎn",
         "jù",
         "chuǎn",
+        "",
         "bèi",
         "gǔ"
        ]
@@ -18720,7 +19345,7 @@
       "recognise_R": 64,
       "vocabulary_rows": 242,
       "distinct_W_cumulative_end_of_band": 312,
-      "s_support_declared": 216
+      "s_support_declared": 234
      }
     }
    }
