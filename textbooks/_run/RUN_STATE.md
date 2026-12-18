@@ -1,0 +1,11 @@
+# RUN_STATE (updated by hand after each step)
+- Baseline: _run/baseline/ (content hashes, validator zero on all four, profile, ladder-check baseline = 24 FAIL).
+- Done: ladder v1; cfcs_ladder_check.py + grammar_sequence.json (Gate A reproduces diagnostic); B2 +3 open items/unit (15/unit), back matter rebuilt twice identical, validate_governance 0/0, r5_check 0.
+- Next: B3 +3, B4 +4 open items; pattern-before-teach fixes; culture comparison lines; setting/text_type fields; interaction texts B1/B2/B4; B4 ramp + stray sentences; B3 grandparents; integration; packet.
+- Done (2): B3 +3 and B4 +4 open items per unit; B4U2 vocab row 虽然 (L); all four validators 0, r5_check 0; ladder-check FAIL 24 -> 17 (items, open share all PASS).
+- Next: pattern-before-teach fixes (B1U4#12 把, B2U2#1/U5#1 一边…一边, B2U3#10/#12, B4U1 #4/#7/#11, B4U5#6); culture comparison; setting/text_type; interaction texts; B4 ramp + authentic types; B3 grandparents; B4 strays; B1 T07.
+- Done (3): B4 texts: U1,U3 dialogue; U2 article; U5 letter; U6 essay; U8 speech; U4 +不但…而且; B4 validators 0; ladder-check FAIL 13.
+- Next: B3 grandparents (U6, U8); B1/B2 interaction texts (2 each); setting/text_type on all; culture comparison; B1 T07, 这是 referents; B3U5 label 讲; B4U7 after_tasks check; Gate/integration; render; packet.
+- Done (4): B3 grandparents canon (China; B1 keeps Australia as the earlier timeline, B3U3 says they moved back); B1U1/U6, B2U6/U8 -> dialogue; B1U7 layout; text_type/setting on all 32 texts; 5 culture comparison lines; B4 comprehension items and pointers restated for rewritten texts; validators 0; ladder-check FAIL 1 (B2 ramp).
+- Next: scan exercises/after_tasks of every changed text for mismatches (B1U1/U6, B2U6/U8, B4U1/U2/U3/U6); reader render; final idempotence; ladder-check report; decision log; packet.
+- DONE: packet written (CFCS_Upgrade_Review_Packet.md). All validators 0; ladder-check FAIL 1 (B2 ramp, UNRESOLVED). Uncommitted.

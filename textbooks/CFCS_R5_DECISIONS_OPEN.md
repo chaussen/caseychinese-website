@@ -257,3 +257,13 @@ The structure agent re-ran the whole contract sequence on the language session's
 **Delta request to the language side (B2, round 1).** B2U3 `exercises` item 10, stem 3: `春天风很大，＿＿不太冷。` (was `秋天风不大，＿＿不太冷。`; both clauses are in the printed B2U3 课文). Key `因为 / 所以 / 但是 / 非常` unchanged. Please confirm it is not an A-level defect. If it is not, the B2 language `PASS` carries to `66a8b699…`; B/C remarks are recorded, not patched. Do not edit the stem further without the structure-impact line.
 
 **Signed by John, 2026-12-18 (in session).** John signed all five hand-off items: (1) the joint gate proposal including the section 8 convergence rule and its diff band; (2) the provisional language edits; (3) the structure patches, including B2U3#10; (4) the two B2 S-B waivers; (5) the Book 1 pinyin fix `194acf3` and the M4 note. `CFCS_R6_Gate_Status.json` was created the same day. B1 and B3 are publishable on matching hashes (language PASS, structure PASS). B2 was not publishable until the language side recorded the delta confirmation; **that delta was confirmed the same day (language PASS on `66a8b699…`, B2U3#10 stem 3, no A-level defect), so B1, B2 and B3 are all publishable** (joint gate proposal 8.7). B4 stays a retained draft (LEDGER-0320). The ledger was not touched (entries there are John's to write).
+
+## Ladder v1 run — proposals and unsigned content (2026-12-19, UNSIGNED)
+
+Read `CFCS_Upgrade_Review_Packet.md` first. In short:
+- `CFCS_Can_Do_Ladder_v1.md` — the can-do ladder (John's rulings J1–J8 applied). Operative for the run only.
+- `CFCS_Rule_Proposals_Ladder_v1.md` — P1–P8, rule-file diffs, none applied. Needs John's signature.
+- `cfcs_ladder_check.py`, `grammar_sequence.json` — count-only checks and the pattern registry (new files, not governing).
+- Content changes in `content_b1`–`b4.json`: every changed or new Chinese string is in `_run/changed_strings.jsonl`, status `unsigned`, `language-unreviewed`. No agent reviewed any of it.
+- `CFCS_R6_Gate_Status.json` is stale for all four books (hashes changed). The ledger was not touched.
+

@@ -1,0 +1,23 @@
+# DECISION LOG — ladder upgrade run, 2026-12-19
+
+Each entry: point · default taken · alternative · why · cost to reverse. John's rulings J1–J8 are in `CFCS_Can_Do_Ladder_v1.md` §7 and were followed; they are not repeated here.
+
+| # | Point | Taken | Alternative | Why | Cost to reverse |
+|---|---|---|---|---|---|
+| D1 | J3 "amount of exercises needed" | B2 15, B3 15, B4 16 per unit; B1 stays 18 | all books 18; or only add open items to reach shares | Smallest amounts that reach the ladder's open-share targets by adding items, not replacing them | Delete the appended items (they are the last 3 or 4 of each unit) |
+| D2 | New exercise kinds (schema v2.2 idea) | Not used. Built with existing kinds (`ask_answer`, `write_sentence`, `write_paragraph`) | add `role_play`, `summarise`, etc. | Renderer, `r5_check.py` and validator untouched; no rule file changed | none |
+| D3 | Open-share counting | `ask_answer` open (J5) | not open | John's ruling | script constant |
+| D4 | Band overlap (J4) | Overlap by up to one VCAA level, no gap; F–10 document leads | strict pairs | John's ruling | ladder text only |
+| D5 | How to get interaction texts | Reuse the books' own sentences: B1U1, B1U6, B2U6, B2U8, B4U1, B4U3 converted from monologue or scene to dialogue | write new dialogues from scratch | Keeps the Chinese John and the language agent already reviewed wherever possible | `git revert`-style: restore from `_run/baseline/content_bN.json` per unit |
+| D6 | Authentic types in B4 | U2 magazine article, U5 application letter, U6 personal essay, U8 speech; U4 and U7 stay classroom scene | more or fewer | Ladder needs ≥3 authentic types and a rising sentence ramp; these four reuse existing material | as D5 |
+| D7 | Stray vocabulary-carrier sentences | Removed by the rewrite: B4U2 影迷/粉丝 line, B4U5 公司 sentence, B4U8 如果再说一次 line | flag only | Rewrites made them disappear | as D5 |
+| D8 | Grandparents canon (Oracle D5 reserves this to John) | Series timeline: grandparents lived in Australia in B1 (age 9), moved back to China ("前年搬回中国", B3U3), and visit. B3U6 and B3U8 edited to match; B1 left alone; B4U8 grandmother visits from China | grandparents in Australia throughout, or China throughout | The only edits were the two B3 units that contradicted three others, plus the B4U8 speech | revert B3U6/U8 fields listed in `changed_strings.jsonl` |
+| D9 | B1U7 layout | Blackboard in front, door behind; narrator is 明明, sits in front of 小红 | original (door in front, blackboard behind, teacher in front) | The original put the teacher at the front and the blackboard at the back, and used 明明 in the third person | fields listed in `changed_strings.jsonl` (13) |
+| D10 | Culture comparison locator | Widened (这里, 西方, 你们 …), then 5 real comparison sentences added where a block had none (B1U3, B1U4, B2U2, B2U8, B3U8) | add a sentence everywhere | The first locator was too narrow; adding text to blocks that already compared would have been padding | delete the appended sentence and its gloss row |
+| D11 | Characters outside the palette | Avoided by rewording in most items (listed in `changed_strings.jsonl`). One L-tier row added: B4U2 虽然 (AGENTS.md rule 9) | add rows for more words | 虽然…但是 is a ladder grammar target; the rest were not | remove the row, re-run `build_backmatter.py` |
+| D12 | Blind review | Not run. One reader (this session), no replication, no language agent | two or more agents per pass | John: subagents only when asked, never opus; so every new or changed Chinese string is `language-unreviewed` | n/a |
+| D13 | Where the work lives | `main`, uncommitted, no branch, no worktree. Ledger untouched. Gate status file untouched | worktree branch as in the external handoff | John's standing rule; AGENTS.md rule 5 | n/a |
+| D14 | Validator | `validate_governance.py` and `r5_check.py` (AGENTS.md rule 2), not `validate.py` | `validate.py` | `validate.py` already fails on baseline | n/a |
+| D15 | Pinyin | Generated for new dialogue turns and one culture block with `pinyin_gen.py` in an isolated venv under the scratchpad (`pypinyin`), then name spacing fixed by `_run/pyfix.py`. `pinyin_sync.py` was not run | hand-written | Series convention; unreviewed | re-run generation |
+| D16 | B2 sentence ramp | Left UNRESOLVED at +0.3 (needs +1.0) | merge short sentences with commas; lengthen B2U7 | Dialogue lines are short by nature (B2U6, U8 are now dialogues); raising the number would mean rewriting prose registers without a language reviewer | edit B2U6–U8 |
+| D17 | Ladder checker | Counts and locates only; never judges. Thresholds are the ladder's proposals | tighter or looser targets | Oracle Part II | edit `cfcs_ladder_check.py` constants |
