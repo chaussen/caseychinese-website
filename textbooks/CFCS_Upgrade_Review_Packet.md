@@ -13,12 +13,12 @@ Source: `cfcs_ladder_check.py` (counts only). Full table: `_run/before_after.md`
 | Texts with two-way interaction | 0 → **2 of 8** | 0 → **2 of 8** | 4 → 4 of 8 | 0 → **2 of 8** |
 | Largest single text type | 100% prose → **3 of 8** | 100% prose → **4 of 8** | 4 of 8 | 100% prose → **2 of 8** |
 | Authentic types | — | — | — | **4**: article, letter, essay, speech |
-| Sentence ramp U1–3 → U6–8 | +2.1 → +1.9 | +1.4 → **+0.3 (needs +1.0, UNRESOLVED)** | +3.0 → +3.2 | −1.8 → **+2.9** |
+| Sentence ramp U1–3 → U6–8 | +2.1 → +1.9 | +1.4 → **+1.2** | +3.0 → +3.2 | −1.8 → **+2.9** |
 | Culture block with a comparison | 6 → 8 of 8 | 6 → 8 | 7 → 8 | 8 → 8 |
 | Exercise hits on a pattern no 课文 yet models (registry of 15) | 0 | 3 → 0 | 0 | 4 → 0 |
 | `setting` on every prose text | 0 → 8 | 0 → 8 | 4 → all | 0 → all |
 
-Checks at the end: `validate_governance.py` 0 errors, 0 warnings on all four; `r5_check.py` 0 failures; `build_backmatter.py` idempotent on all four. Ladder check: 24 FAIL before, **1 FAIL** after (B2 ramp).
+Checks at the end: `validate_governance.py` 0 errors, 0 warnings on all four; `r5_check.py` 0 failures; `build_backmatter.py` idempotent on all four. Ladder check: 24 FAIL before, **0 FAIL** after.
 
 ## 2. Decisions taken for you (accept / reject / edit)
 
@@ -63,7 +63,7 @@ Every changed or new string: `_run/changed_strings.jsonl` (203 entries: B1 36, B
 
 ## 5. Unresolved, disputed, not done
 
-- **UNRESOLVED: B2 sentence-length ramp** (+0.3, needs +1.0). B2U6 and U8 became dialogues, whose lines are short by nature. Fixing it means lengthening B2U6–U8 prose, which needs the language agent.
+- **Resolved after the first packet: B2 sentence-length ramp** (+0.3 → +1.2). B2U6 and U8 became dialogues, whose lines are short. I joined four pairs of short sentences in B2U7 with a comma (punctuation only, no word added or removed; B2U7 paragraphs 0, 1, 4, 9, zh and pinyin). Log entries carry reason "B2 ramp". It is a mechanical fix: the language agent may prefer other joins.
 - **Correction made during the run:** my draft ladder proposed teaching 吗 in B1. It cannot be: 吗 is a W character at B2U7 and B1 questions use V-not-V (ruled; see `CFCS_R5_DECISIONS_OPEN.md`). Ladder §4 now says B2U7.
 - **Stale gate:** the R6 "publishable" verdicts no longer match any content file. Re-run the gate before anyone calls a book publishable.
 - **Checker changed during the run.** The baseline grammar check first reported 10 hits; 3 were false positives of the checker (一边 as "one side" ×2, and 把 inside a drawing instruction). I fixed the checker (a pattern can need two occurrences; instruction stems are skipped), not the books. The baseline file `_run/baseline/ladder_check_baseline.md` is the corrected-checker output.

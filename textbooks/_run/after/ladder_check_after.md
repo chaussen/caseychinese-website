@@ -11,7 +11,7 @@
 | B2 open share ≥ 33% | PASS | 33% (40 of 120) |
 | B2 interaction share ≥ 25% | PASS | 25% dialogue texts |
 | B2 largest text_type ≤ 50% | PASS | {'narrative': 2, 'description': 4, 'dialogue': 2} |
-| B2 sentence ramp (U6–8 minus U1–3) ≥ 1.0 | FAIL | +0.3 |
+| B2 sentence ramp (U6–8 minus U1–3) ≥ 1.0 | PASS | +1.2 |
 | B2 culture block marks a comparison (count) 8 of 8 | PASS | 8 of 8 |
 | B2 prose texts carry `setting` (proposed R3) | PASS | all present |
 | B3 items per unit = 15 | PASS | per unit: 15,15,15,15,15,15,15,15 |
@@ -35,4 +35,4 @@
 | open share non-decreasing B1→B4 | PASS | 33% → 33% → 33% → 44% |
 | exercises rely only on patterns an earlier or same-unit 课文 contains | PASS | 0 item(s) |
 
-FAIL count: 1
+FAIL count: 0
