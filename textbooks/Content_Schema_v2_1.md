@@ -195,3 +195,17 @@ to the heavier end. Recorded as a ruling in the ledger under the VERDICT knowled
 | `extension.reading.title_pinyin` | extension reading | Where a title carries a non-obvious reading |
 | `vocabulary.rows[].note_en` | vocabulary | One-line notes such as the two readings of 发 |
 | `exercises[].note_en` | exercises | One-line teaching notes beside an item (time–place–action) |
+
+## 8. Exercise pinyin and labels (approved by John in chat, 2026-12-18)
+
+Speaking-track items must be answerable from pinyin, not from characters alone. All optional, parallel to the Chinese field they annotate:
+
+| Field | Where | Purpose |
+|---|---|---|
+| `options_pinyin` | `listen_point` | word-level reading under each option tile |
+| `questions_pinyin` | `ask_answer` | reading under each question |
+| `stem_pinyin` | `translate` with Chinese stems | reading under each stem (omit when the stems are English) |
+| `label_zh` | any exercise | printed heading when `kind` alone is not specific (抄写, 选词填空, 造句) |
+| `skill` | any exercise | optional override of the printed 听说 / 读写 tag; otherwise derived from `kind` (`listen_point`, `listen_answer`, `ask_answer`, `translate` → 听说; everything else → 读写) |
+
+The renderer prints the skill tag on every item and ruled writing lines under `write_sentence`, `write_paragraph` and `draw_label`. `take_home` Day 1 must not depend on a recording (no audio is published).

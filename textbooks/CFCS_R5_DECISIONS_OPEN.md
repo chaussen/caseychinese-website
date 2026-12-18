@@ -31,6 +31,19 @@ The decisions are applied, but newly authored Chinese is provisional until signe
 - `textbooks/_r5_book3_report.md` — 215 changes; check the five radical replacements (钅, 木, 纟, 目, 土), eight new listening scripts, extended culture/speaking prose and the two recap lists.
 - `textbooks/_r5_book4_report.md` — check the eight listening scripts, the B4U6 poem gloss and appreciation prompt, the P12 皇＿＿帝 frame, and the 16 new culture terms under Rule 9.
 
+## Round 7 preview — B1 practice expansion (branch `b1-practice-preview`, 2026-12-18, UNSIGNED)
+
+Prompted by John's manual read of the Book 1 PDF (`manual_audit.txt`). Everything below is provisional until John signs it; **any edit to `content_b1.json` invalidates the B1 verdicts in `CFCS_R6_Gate_Status.json`, so B1 is not publishable from this branch.**
+
+| Item | State |
+|---|---|
+| Audit 7 — listening/speaking vs reading/writing | **Approved by John (chat).** Applied: skill tag on every item; `options_pinyin`, `questions_pinyin`, `stem_pinyin` on speaking items (Schema §8). |
+| Audit 8 — "听课文录音" | **Approved by John (chat).** Applied: `take_home` Day 1 (all 8 units) no longer depends on a recording; "Your teacher will share the recordings" removed from the 带回家 convention. |
+| Audit 3, 4 — text boundary, `[&#x27;…` | Renderer fixes in `render_r5.py` (end-of-text marker, labelled question block, reorder tiles). No content change. |
+| Audit 6, 9, 10 — practice volume | **Preview only.** B1 exercises 12 → 18 per unit (core 10 → 14, L 2 → 4): 抄写, 选词填空, 看拼音写汉字, a second ask_answer, 用中文怎么说, 造句. Uses only canonical kinds. The Rebuild_Workflow floor ("12 (actual)") is **not** changed; raising it to 18 needs John's signature, and B2–B4 are untouched. New Chinese is provisional. |
+| Pinyin defect | B1U1 culture `body_pinyin` printed `M r S m i t h`; corrected to `Mr Smith, Ms Wang`. B2–B4 checked: none. |
+| Audit 1, 2, 5 | **Held for the language agent.** 5 conflicts with Schema §`i_can` ("unlabelled by design") and needs John's ruling. |
+
 ## Known rule gaps (schema/validator work, not content)
 
 1. **Names.** `validate_governance.py` has no cast-name exemption: 明 (明明) is W only at B2U8. The books now declare such characters as S so the pages are legal, but the rule itself is still missing from the engine.

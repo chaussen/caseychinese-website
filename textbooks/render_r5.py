@@ -245,6 +245,9 @@ def render_text(b):
         out.append(f'<p class="turn"><span class="speaker">{esc(t.get("speaker_zh",""))}</span>：{line}</p>')
         if t.get('line_pinyin') and show_py:
             out.append(pyline(t['line_pinyin']))
+    out.append('<p class="endtext">课文完 · End of text</p>')
+    if b.get('after_tasks'):
+        out.append(h('h3', '课文问题 / Questions about the text'))
     for i, q in enumerate(b.get('after_tasks', []), 1):
         out.append(zh_block(f'{i}. {q.get("zh","")}', None) + p(q.get('en',''), 'en'))
     return '\n'.join(out)
@@ -272,24 +275,51 @@ KIND_ZH = {
     'choose_word': '选词填空', 'choose_sentence': '选句子', 'fill_word': '填词',
 }
 STREAM_ZH = {'core': '核心', 'L': '拓展'}
+# Item 7 (John, 2026-12-18): every exercise says whether it is a listening-and-
+# speaking task (read the pinyin, say it) or a reading-and-writing task.
+SKILL_BY_KIND = {'listen_point': '听说', 'listen_answer': '听说', 'ask_answer': '听说', 'translate': '听说'}
+
+
+def skill_of(item):
+    return item.get('skill') or SKILL_BY_KIND.get(item.get('kind'), '读写')
 TIER_ZH = {'core': '核心', 'L': '拓展'}
 
 def render_exercises(b):
     out = [h('h2', '练习 / Exercises')]
     for i in b.get('items', []):
         out.append('<div class="ex">')
-        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(KIND_ZH.get(i.get("kind",""), i.get("kind","")))} · {esc(STREAM_ZH.get(i.get("stream",""), i.get("stream","")))}</div>')
+        label = i.get('label_zh') or KIND_ZH.get(i.get('kind', ''), i.get('kind', ''))
+        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)} · {esc(STREAM_ZH.get(i.get("stream",""), i.get("stream","")))} · <span class="skill">{esc(skill_of(i))}</span></div>')
         out.append(zh_block(i.get('prompt_zh',''), i.get('prompt_pinyin')) + p(i.get('prompt_en',''), 'en'))
         if i.get('stem_zh'):
             stems = i['stem_zh'] if isinstance(i['stem_zh'], list) else [i['stem_zh']]
-            for s in stems:
-                out.append(p('· ' + esc(s), 'stem'))
+            spy = i.get('stem_pinyin') or []
+            for k, s in enumerate(stems):
+                if isinstance(s, list):
+                    # reorder: a list of word tokens, shown as separate tiles
+                    out.append('<div class="opts">' + ''.join(f'<span class="opt">{esc(w)}</span>' for w in s) + '</div>')
+                else:
+                    out.append(f'<p class="stem">· {esc(s)}</p>')
+                if k < len(spy) and spy[k]:
+                    out.append(f'<p class="py stem">{esc(spy[k])}</p>')
+                if i.get('kind') in ('write_sentence', 'write_paragraph'):
+                    out.append('<div class="wline"></div>')
         if i.get('questions_zh'):
             qs = i['questions_zh'] if isinstance(i['questions_zh'], list) else [i['questions_zh']]
-            for q in qs:
+            qpy = i.get('questions_pinyin') or []
+            for k, q in enumerate(qs):
                 out.append(p('? ' + esc(q), 'stem'))
+                if k < len(qpy) and qpy[k]:
+                    out.append(f'<p class="py stem">{esc(qpy[k])}</p>')
         if i.get('options'):
-            out.append('<div class="opts">' + ''.join(f'<span class="opt">{esc(x)}</span>' for x in i['options']) + '</div>')
+            opy = i.get('options_pinyin') or []
+            tiles = []
+            for k, x in enumerate(i['options']):
+                sub = f'<span class="cpy">{esc(opy[k])}</span>' if k < len(opy) and opy[k] else ''
+                tiles.append(f'<span class="opt">{esc(x)}{sub}</span>')
+            out.append('<div class="opts">' + ''.join(tiles) + '</div>')
+        if i.get('kind') == 'draw_label':
+            out.append('<div class="drawbox"></div><div class="wline"></div>')
         if i.get('pairs'):
             rows = i['pairs'] if TEACHER[0] else student_pairs(i)
             out.append(table(['', ''], [[esc(x.get('left','')), esc(x.get('right',''))] for x in rows]))
@@ -395,6 +425,9 @@ def render_extension(b):
         pys = rd.get('paragraphs_pinyin') or []
         for i, z in enumerate(rd.get('paragraphs_zh', [])):
             out.append(zh_block(z, pys[i] if i < len(pys) else None, ruby=not pys))
+        if rd.get('after_tasks'):
+            out.append('<p class="endtext">阅读完 · End of reading</p>')
+            out.append(h('h3', '阅读问题 / Questions about the reading'))
         for i, q in enumerate(rd.get('after_tasks', []), 1):
             out.append(zh_block(f'{i}. {q.get("zh","")}', None) + p(q.get('en',''), 'en'))
         if rd.get('notes'):
@@ -558,6 +591,12 @@ th { background: #f5f5f5; font-weight: 600; }
 .must { font-weight: 600; }
 .tier { white-space: nowrap; }
 .ican { padding-left: 1.2rem; }
+.endtext { text-align: center; color: #666; font-size: .85rem; letter-spacing: .08em; margin: 1rem 0 .6rem; border-top: 1px solid #bbb; padding-top: .4rem; }
+.skill { font-weight: 400; color: #555; border: 1px solid #ccc; border-radius: 3px; padding: 0 .3rem; font-size: .8rem; }
+.wline { border-bottom: 1px solid #999; height: 2.1rem; margin: .1rem 0 .3rem .6rem; }
+.drawbox { border: 1px solid #999; height: 6rem; margin: .4rem 0 .3rem .6rem; }
+.opt .cpy { display: block; font-size: .7rem; color: #555; text-align: center; }
+.draftbanner { border: 2px solid #b00; color: #b00; padding: .5rem .8rem; margin: 0 0 1rem; font-size: .9rem; }
 .scaffold { color: #333; }
 .radical { font-size: 2rem; }
 .unit, .appendix, .backreview, .answerkey { page-break-before: always; }
@@ -585,7 +624,8 @@ def main():
         d = json.load(open(os.path.join(BASE, f'content_b{b}.json')))
         bd = d['bands'][0]
         CURRENT_BOOK[0] = d
-        body = [f'<div class="front"><div class="unitno">CFCS Chinese · Book {b}</div>',
+        body = ([f'<div class="draftbanner">{esc(os.environ["R5_DRAFT_BANNER"])}</div>'] if os.environ.get('R5_DRAFT_BANNER') else [])
+        body += [f'<div class="front"><div class="unitno">CFCS Chinese · Book {b}</div>',
                 f'<h1>{esc(bd.get("band_name_zh",""))} <span class="en">{esc(bd.get("band_name_en",""))}</span></h1>',
                 p(esc(d.get('series_title_zh','CFCS Chinese')), 'en')]
         units = bd.get('units', [])
