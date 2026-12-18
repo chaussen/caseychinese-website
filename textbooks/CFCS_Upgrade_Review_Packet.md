@@ -22,7 +22,7 @@ Checks at the end: `validate_governance.py` 0 errors, 0 warnings on all four; `r
 
 ## 2. Decisions taken for you (accept / reject / edit)
 
-The full table, with alternative and cost to reverse, is `_run/DECISION_LOG.md` (D1–D17). The ones that change what a reader sees:
+The full table, with alternative and cost to reverse, is `_run/DECISION_LOG.md` (D1–D22). The ones that change what a reader sees:
 
 | # | Decision | Accept / Reject / Edit |
 |---|---|---|
@@ -59,7 +59,7 @@ Every changed or new string: `_run/changed_strings.jsonl` (203 entries: B1 36, B
 
 ## 4. Rule-file proposals
 
-`CFCS_Rule_Proposals_Ladder_v1.md` (P1–P8), listed in `CFCS_R5_DECISIONS_OPEN.md`. None applied. P1 removes the VCE register note (J1); P3 records the per-band amounts; P5 adds `text_type` and prose `setting` to the schema; P6 adds D11–D13; P8 says the gate file is stale.
+`CFCS_Rule_Proposals_Ladder_v1.md` (P1–P8), listed in `CFCS_R5_DECISIONS_OPEN.md`. P1–P4 are applied (they record your own rulings J1, J3, J5, J8); P5–P8 are not. P1 removes the VCE register note (J1); P3 records the per-band amounts; P5 adds `text_type` and prose `setting` to the schema; P6 adds D11–D13; P8 says the gate file is stale.
 
 ## 5. Unresolved, disputed, not done
 
