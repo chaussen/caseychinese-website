@@ -41,7 +41,9 @@ Doc figures for B1 were 16 词语 and 10 练习; delivered units run 41–52 and
 - `paragraphs_pinyin` is **populated in Bands 1–2** (in both `text` and `extension.reading`), `null` in Bands 3–4.
 - 诵读 pinyin mandatory Bands 1–3, and on all classical poems in Band 4.
 - Bands 1–2 **chant only** — no `appreciation_prompt`. Band 4 adds one per poem.
-- Band 4 Stream L adds VCE-style tasks. Band 3 does not.
+- Band 4 Stream L adds extended-response tasks pitched at Years 9–10 (letter, report, speech, review). Band 3 does not.
+- Items per unit (floor 12 unchanged): B1 18, B2 15, B3 15, B4 16. Open items (`ask_answer`, `write_sentence`, `write_paragraph`) are at least 33% of a unit's items in B1–B3 and 44% in B4; the open share does not fall from one band to the next. (John, J3 and J5, 2026-12-19.)
+- Pacing: 36 teaching weeks a year is a guideline, not a rule. Units may be paced across more or fewer weeks and a book may continue across school years. (John, J8, 2026-12-19.)
 - **B1U1 has no prior W.** The recycling quota clamps to what exists, so U1 needs 0 and U2 needs all ten of U1's characters. The `review` block at B1U1 is likewise authored as a *warm-up* on the unit's own R row — there is nothing earlier to review. It reverts to true retrospective review from U2.
 - **Band 1 has no 吗.** It is W at B2U7 and absent from the B3 backbone, so B1 questions run on 是不是 / 有没有 / 呢 / 谁 / 什么 / 几 / V-not-V. B1U8 uses 你家过不过春节？ for exactly this reason.
 - **B1U2 cannot count.** Numbers are B1U3. U2 therefore teaches 几/口 as the *question* frame and lists family members instead of totalling them; U3 supplies the answers.

@@ -220,8 +220,8 @@ patterns, and sentences that exist only to use a target character.
 Report; do not rewrite silently.*
 
 **Register (new in v1.3).** Correctness is not the whole of D3. A line can parse, mean what it
-should, and still be pitched below the people reading it. Band 4 runs to Year 12 and includes
-students preparing for VCE; prose written at Band 2's level there is a defect, not a style
+should, and still be pitched below the people reading it. Band 4 covers Years 9–10 (VCAA
+Levels 9–10, reaching back into Level 8); prose written at Band 2's level there is a defect, not a style
 preference. Two specific patterns to look for, both raised in Round 1:
 
 - *Palette-driven simplification.* A concept is expressed in a roundabout child's paraphrase because
