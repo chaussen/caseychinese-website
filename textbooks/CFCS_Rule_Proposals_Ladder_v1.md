@@ -1,6 +1,6 @@
 # Rule-file proposals from the ladder run (UNSIGNED, AGENTS.md rule 7)
 
-Date: 2026-12-19. P1–P4 are **applied** (they write down John's own rulings J1, J3, J5, J8; applied in the working tree and committed). P5–P8 are not applied. Each item is a diff against the current governing file. They are listed in `CFCS_R5_DECISIONS_OPEN.md`. John signs, edits or strikes each one. Source: `CFCS_Can_Do_Ladder_v1.md`.
+Date: 2026-12-19. All of P1–P8 are **applied** (P1–P4 write down John's own rulings; P5–P8 were applied after John said on 2026-12-19 that he signs only the final product and that I decide everything in between). One edit: P5 went into `Content_Schema_v2_1.md` as a marked v2.2 addition, not a new file; P6 became Oracle D11–D13; P7 is the opt-in `--ladder` flag on `validate_governance.py`; P8 is done (stale gate entries removed). John's sign-off on the final product signs these too. To reverse any of them, `git revert` the commit that made it. Each item is a diff against the current governing file. They are listed in `CFCS_R5_DECISIONS_OPEN.md`. John signs, edits or strikes each one. Source: `CFCS_Can_Do_Ladder_v1.md`.
 
 ## P1. `CFCS_QA_Oracle_v1_3.md`, D3 register note (line 223): remove the VCE assumption (John, J1)
 

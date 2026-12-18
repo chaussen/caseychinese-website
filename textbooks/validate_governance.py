@@ -232,8 +232,9 @@ def backmatter_currency(path):
 
 
 def main():
-    path = sys.argv[1] if len(sys.argv) > 1 else 'content_b1.json'
-    only = {int(x) for x in sys.argv[2:]} if len(sys.argv) > 2 else None
+    argv = [a for a in sys.argv if a != '--ladder']
+    path = argv[1] if len(argv) > 1 else 'content_b1.json'
+    only = {int(x) for x in argv[2:]} if len(argv) > 2 else None
     d = json.load(open(path))
     prog = json.load(open(os.path.join(os.path.dirname(os.path.abspath(path)) or '.', 'character_progression_v2.json')))
     prior = list(d.get('assumed_prior_recognise', {}).get('characters', []))
@@ -466,4 +467,10 @@ def main():
 
 
 if __name__ == '__main__':
-    sys.exit(main())
+    rc = main()
+    if '--ladder' in sys.argv:
+        # Opt-in count-only ladder checks (CFCS_Can_Do_Ladder_v1.md); off by default.
+        import subprocess
+        here = os.path.dirname(os.path.abspath(__file__))
+        rc = (subprocess.call([sys.executable, os.path.join(here, 'cfcs_ladder_check.py')]) != 0) or rc
+    sys.exit(1 if rc else 0)

@@ -267,3 +267,6 @@ Read `CFCS_Upgrade_Review_Packet.md` first. In short:
 - Content changes in `content_b1`–`b4.json`: every changed or new Chinese string is in `_run/changed_strings.jsonl`, status `unsigned`, `language-unreviewed`. No agent reviewed any of it.
 - `CFCS_R6_Gate_Status.json` is stale for all four books (hashes changed). The ledger was not touched.
 
+### Update 2026-12-19: delegation and applied proposals
+
+John's instruction: he reads and signs only the final product; every decision in between is made by the structure side. Under that, `CFCS_Rule_Proposals_Ladder_v1.md` P1–P8 are applied (Oracle D3 note and D11–D13, Workflow amounts and pacing, Schema v2.2 `text_type`/`setting`, `validate_governance.py --ladder`). The stale entries in `CFCS_R6_Gate_Status.json` were removed at John's instruction (`books` is now empty: nothing publishable until fresh verdicts exist). The ledger is untouched; the ledger holds only John's own rulings.

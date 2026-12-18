@@ -296,6 +296,15 @@ A glossed term is neither. Do not report it.
 appendix rows consistent with the units as delivered? Is the student-facing framing honest about
 what the book asks?
 
+### D11 · Text as communication · added 2026-12-19
+*Count by script, judge by reader.* Does each text's declared `form` and `text_type` match what a blind reader perceives? Are speaker, situation and function clear from the text and its `setting`? Does every sentence have a point in its situation (no stray sentence that exists only to carry a vocabulary word)?
+
+### D12 · Vertical progression · added 2026-12-19
+*Counted by `cfcs_ladder_check.py`.* Open-item share does not fall from one band to the next; no `text_type` exceeds 50% of a band; interaction (dialogue) share per band meets `CFCS_Can_Do_Ladder_v1.md` §3; B4 has at least three authentic text types; mean sentence length rises from U1–3 to U6–8 within a band and does not fall by more than 1.0 from a band's U8 to the next band's U1.
+
+### D13 · Grammar and function load · added 2026-12-19
+*Counted against `grammar_sequence.json`.* An exercise item may rely on a pattern only if an earlier or same-unit 课文 contains it. Reader judges whether the function (greet, ask, compare, persuade…) is actually modelled, not merely the pattern.
+
 ---
 
 ## Part IV — Findings format

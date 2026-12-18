@@ -74,6 +74,8 @@ Stroke-order diagrams are derived from the glyph by Design (confirmed assumption
   "paragraphs_pinyin": null | [ … ],      // Bands 1–2 only
   "after_tasks":[ … ] }
 ```
+**v2.2 additions (ladder run, 2026-12-19; applied under John's delegation):** every `text`, both shapes, carries `text_type` (string: `dialogue | description | narrative | diary | article | essay | letter | speech | report | interview | notice`) and `setting` (`{zh, en}`: who speaks or writes, where, why; one or two sentences). Prose texts previously had no `setting`. The reader ignores both fields for prose; `cfcs_ladder_check.py` reads them.
+
 Speaker, pinyin and speech are never concatenated. `line_pinyin` is authored (resolves heteronyms); Design renders ruby from it. **Bands 1–2 only.** In Bands 3–4 `line_pinyin` is still authored and still checked, but Design does not render it: from Band 3 every 课文, dialogue or prose, is read from characters (LEDGER-0318).
 
 **`culture`** — `{ body_zh, body_en, terms: {zh, pinyin, en}[] }`.
