@@ -128,7 +128,7 @@ def render_front(fm):
         out.append(table(['课', '题目', 'English', '会写', '拓展'], rows))
     ss = fm.get('s_support')
     if ss:
-        out.append(h('h2', '支持字 / Supported characters'))
+        out.append(h('h2', '带拼音的字 / Characters with pinyin'))
         out.append(p('这些字这本书要用，可是不要求你会写。读拼音就行。', 'small'))
         out.append(p('These characters appear in this book, but you are not expected to write them. Read them off the pinyin and keep going.', 'en'))
         if isinstance(ss, list):
@@ -280,6 +280,12 @@ STREAM_ZH = {'core': '核心', 'L': '拓展'}
 SKILL_BY_KIND = {'listen_point': '听说', 'listen_answer': '听说', 'ask_answer': '听说', 'translate': '听说'}
 
 
+# The take-home tracks carry the same two labels as the exercise skill tags, so a
+# child (or parent) sees one vocabulary: 听说 days are oral, 读写 days are on paper.
+TRACK_LABEL = {'listen_speak': '听说 · Listening and speaking',
+               'read_write': '读写 · Reading and writing'}
+
+
 def skill_of(item):
     return item.get('skill') or SKILL_BY_KIND.get(item.get('kind'), '读写')
 TIER_ZH = {'core': '核心', 'L': '拓展'}
@@ -393,7 +399,8 @@ def render_ican(b):
 def render_home(b):
     out = [h('h2', '带回家 / Take home')]
     for tr in b.get('tracks', []):
-        out.append(h('h3', esc(tr.get('stream',''))))
+        st = tr.get('stream', '')
+        out.append(h('h3', esc(TRACK_LABEL.get(st, st))))
         rows = []
         for d in tr.get('days', []):
             zh = esc(d.get('task_zh',''))
@@ -519,7 +526,7 @@ def render_appendix(ap):
         out.append(table(['课', '部首', '同族字'], [[esc(x.get('unit','')), esc(x.get('radical','')), esc(' '.join(x.get('family', [])))] for x in rc]))
     ss = ap.get('s_support_index', [])
     if ss:
-        out.append(h('h2', '支持字'))
+        out.append(h('h2', '带拼音的字'))
         out.append(table(['课', '字'], [[esc(x.get('unit','')),
             ' · '.join(f'{esc(c)} {esc(x["pinyin"][i])}' if x.get('pinyin') and i < len(x['pinyin']) else esc(c)
                        for i, c in enumerate(x.get('characters', [])))] for x in ss]))

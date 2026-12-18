@@ -79,8 +79,8 @@
       "en": "In Book 1 almost everything carries pinyin, including whole paragraphs. Names, place names and the words the book uses to give you instructions always do. Read them off the pinyin and keep going — you are not expected to write those."
      },
      {
-      "zh": "书上跟你说话的字",
-      "pinyin": "shū shàng gēn nǐ shuōhuà de zì",
+      "zh": "书上叫你做什么的字",
+      "pinyin": "shūshang jiào nǐ zuò shénme de zì",
       "en": "Most of the book's instructions come from one small set of characters — 说, 读, 写, 听, 画, 圈, 找, 跟着, 回答, 问题, 拓展阅读, 老师, 同学 and the rest, 61 in all. Every one carries pinyin every time it appears in Book 1. Learn to recognise these and you can work almost any page on your own; any other instruction word carries pinyin too."
      },
      {
@@ -296,6 +296,7 @@
      "不",
      "与",
      "个",
+     "么",
      "乐",
      "也",
      "书",
@@ -304,9 +305,11 @@
      "二",
      "五",
      "人",
+     "什",
      "以",
      "们",
      "你",
+     "做",
      "儿",
      "八",
      "六",
@@ -315,6 +318,7 @@
      "十",
      "古",
      "只",
+     "叫",
      "可",
      "和",
      "四",
@@ -408,8 +412,8 @@
     },
     "instruction_page": {
      "generated": true,
-     "title_zh": "书上跟你说话的字",
-     "title_en": "The characters this book uses to talk to you",
+     "title_zh": "书上叫你做什么的字",
+     "title_en": "The characters that tell you what to do",
      "note_zh": "这些字只用来说清楚要你做什么。它们每次都带拼音，你不用会写。",
      "note_en": "These characters tell you what to do. They carry pinyin everywhere they appear, and you never have to write them.",
      "rows": [
@@ -694,8 +698,8 @@
         }
        ],
        "find_task": {
-        "zh": "在这一页找一找：哪些字里有“人”？圈出来。",
-        "en": "Look at this page: which characters have 人 inside them? Circle them.",
+        "zh": "在这一页找一找：哪些字里有“亻”？圈出来。",
+        "en": "Look at this page: which characters have 亻, the standing person, in them? Circle them.",
         "pinyin": "Zài zhè yí yè zhǎo yi zhǎo: nǎ xiē zì lǐ yǒu “rén”? Quān chūlai."
        },
        "recycle_words": [],
@@ -1593,8 +1597,8 @@
         {
          "n": 11,
          "kind": "translate",
-         "prompt_zh": "说一说：下面的话，用英文怎么说？",
-         "prompt_en": "How would you say each of these in English?",
+         "prompt_zh": "读一读下面的话，用英文说一说。",
+         "prompt_en": "Read each sentence, then say it in English.",
          "stem_zh": [
           "你好！",
           "你叫什么名字？",
@@ -1608,7 +1612,7 @@
           "He is not Chinese."
          ],
          "stream": "L",
-         "prompt_pinyin": "Shuō yi shuō: xiàmiàn de huà, yòng Yīngwén zěnme shuō?",
+         "prompt_pinyin": "Dú yi dú xiàmiàn de huà, yòng Yīngwén shuō yi shuō.",
          "stem_pinyin": [
           "Nǐ hǎo!",
           "Nǐ jiào shénme míngzi?",
@@ -1837,8 +1841,8 @@
          "pinyin": "Wǒ huì dú 《wèn hǎo gē》."
         }
        ],
-       "closing_line_zh": "我最喜欢这一课：",
-       "closing_line_pinyin": "Wǒ zuì xǐhuan zhè yí kè:"
+       "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
+       "closing_line_pinyin": "Zhè yí kè lǐ, wǒ zuì xǐhuan de yí gè zì shì ＿＿."
       },
       {
        "type": "take_home",
@@ -2219,9 +2223,9 @@
         }
        ],
        "find_task": {
-        "zh": "在这一课的字里找一找：哪些字有“女”？圈出来。",
-        "en": "Look through this unit's characters: which ones contain 女? Circle them.",
-        "pinyin": "Zài zhè yí kè de zì lǐ zhǎo yi zhǎo: nǎ xiē zì yǒu “nǚ”? Quān chūlai."
+        "zh": "在上一课的字里找一找：哪两个字里有“女”？圈出来。",
+        "en": "Which two characters from the last unit have 女 in them? Circle them.",
+        "pinyin": "Zài shàng yí kè de zì lǐ zhǎo yi zhǎo: nǎ liǎng gè zì lǐ yǒu “nǚ”? Quān chūlai."
        },
        "recycle_words": [
         "你好",
@@ -3118,8 +3122,8 @@
         {
          "n": 11,
          "kind": "translate",
-         "prompt_zh": "说一说：下面的话，用英文怎么说？",
-         "prompt_en": "How would you say each of these in English?",
+         "prompt_zh": "读一读下面的话，用英文说一说。",
+         "prompt_en": "Read each sentence, then say it in English.",
          "stem_zh": [
           "我家有爸爸、妈妈，还有我。",
           "我没有姐姐。",
@@ -3133,7 +3137,7 @@
           "How many people are in your family?"
          ],
          "stream": "L",
-         "prompt_pinyin": "Shuō yi shuō: xiàmiàn de huà, yòng Yīngwén zěnme shuō?",
+         "prompt_pinyin": "Dú yi dú xiàmiàn de huà, yòng Yīngwén shuō yi shuō.",
          "stem_pinyin": [
           "Wǒ jiā yǒu bàba, māma, hái yǒu wǒ.",
           "Wǒ méiyǒu jiějie.",
@@ -3362,8 +3366,8 @@
          "pinyin": "Wǒ huì dú 《jìng yè sī》."
         }
        ],
-       "closing_line_zh": "我最喜欢这一课：",
-       "closing_line_pinyin": "Wǒ zuì xǐhuan zhè yí kè:"
+       "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
+       "closing_line_pinyin": "Zhè yí kè lǐ, wǒ zuì xǐhuan de yí gè zì shì ＿＿."
       },
       {
        "type": "take_home",
@@ -4989,8 +4993,8 @@
          "pinyin": "Wǒ huì dú 《shān cūn yǒng huái》."
         }
        ],
-       "closing_line_zh": "我最喜欢这一课：",
-       "closing_line_pinyin": "Wǒ zuì xǐhuan zhè yí kè:"
+       "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
+       "closing_line_pinyin": "Zhè yí kè lǐ, wǒ zuì xǐhuan de yí gè zì shì ＿＿."
       },
       {
        "type": "take_home",
@@ -5324,9 +5328,9 @@
         }
        ],
        "find_task": {
-        "zh": "在这一页找一找：哪些字里有“口”？圈出来。",
-        "en": "Look at this page: which characters have 口 inside them? Circle them.",
-        "pinyin": "Zài zhè yí yè zhǎo yi zhǎo: nǎ xiē zì lǐ yǒu “kǒu”? Quān chūlai."
+        "zh": "在上面的词里找一找：哪些字里有“口”？圈出来。",
+        "en": "Look in the words above: which characters have 口 in them? Circle them.",
+        "pinyin": "Zài shàngmiàn de cí lǐ zhǎo yi zhǎo: nǎ xiē zì lǐ yǒu “kǒu”? Quān chūlai."
        },
        "recycle_words": [
         "你好",
@@ -6376,8 +6380,8 @@
         {
          "n": 11,
          "kind": "translate",
-         "prompt_zh": "说一说：下面的话，用英文怎么说？",
-         "prompt_en": "How would you say each of these in English?",
+         "prompt_zh": "读一读下面的话，用英文说一说。",
+         "prompt_en": "Read each sentence, then say it in English.",
          "stem_zh": [
           "我有两只手。",
           "小红的头发很长。",
@@ -6391,7 +6395,7 @@
           "My feet are neither big nor small."
          ],
          "stream": "L",
-         "prompt_pinyin": "Shuō yi shuō: xiàmiàn de huà, yòng Yīngwén zěnme shuō?",
+         "prompt_pinyin": "Dú yi dú xiàmiàn de huà, yòng Yīngwén shuō yi shuō.",
          "stem_pinyin": [
           "Wǒ yǒu liǎng zhī shǒu.",
           "Xiǎohóng de tóufa hěn cháng.",
@@ -6630,8 +6634,8 @@
          "pinyin": "Wǒ huì dú 《shēntǐ gē》."
         }
        ],
-       "closing_line_zh": "我最喜欢这一课：",
-       "closing_line_pinyin": "Wǒ zuì xǐhuan zhè yí kè:"
+       "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
+       "closing_line_pinyin": "Zhè yí kè lǐ, wǒ zuì xǐhuan de yí gè zì shì ＿＿."
       },
       {
        "type": "take_home",
@@ -8069,8 +8073,8 @@
         {
          "n": 11,
          "kind": "translate",
-         "prompt_zh": "说一说：下面的话，用英文怎么说？",
-         "prompt_en": "How would you say each of these in English?",
+         "prompt_zh": "读一读下面的话，用英文说一说。",
+         "prompt_en": "Read each sentence, then say it in English.",
          "stem_zh": [
           "它们是我的动物朋友。",
           "小鸟会叫，也会飞。",
@@ -8084,7 +8088,7 @@
           "One fish — and it was gone in a single mouthful."
          ],
          "stream": "L",
-         "prompt_pinyin": "Shuō yi shuō: xiàmiàn de huà, yòng Yīngwén zěnme shuō?",
+         "prompt_pinyin": "Dú yi dú xiàmiàn de huà, yòng Yīngwén shuō yi shuō.",
          "stem_pinyin": [
           "Tāmen shì wǒ de dòngwù péngyou.",
           "Xiǎoniǎo huì jiào, yě huì fēi.",
@@ -8318,8 +8322,8 @@
          "pinyin": "Wǒ huì dú 《yǒng é》."
         }
        ],
-       "closing_line_zh": "我最喜欢这一课：",
-       "closing_line_pinyin": "Wǒ zuì xǐhuan zhè yí kè:"
+       "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
+       "closing_line_pinyin": "Zhè yí kè lǐ, wǒ zuì xǐhuan de yí gè zì shì ＿＿."
       },
       {
        "type": "take_home",
@@ -9736,8 +9740,8 @@
         {
          "n": 11,
          "kind": "translate",
-         "prompt_zh": "说一说：下面的话，用英文怎么说？",
-         "prompt_en": "How would you say each of these in English?",
+         "prompt_zh": "读一读下面的话，用英文说一说。",
+         "prompt_en": "Read each sentence, then say it in English.",
          "stem_zh": [
           "米饭很香，也很好吃。",
           "你可以都吃一点。",
@@ -9751,7 +9755,7 @@
           "People in the south love rice; people in the north love noodles."
          ],
          "stream": "L",
-         "prompt_pinyin": "Shuō yi shuō: xiàmiàn de huà, yòng Yīngwén zěnme shuō?",
+         "prompt_pinyin": "Dú yi dú xiàmiàn de huà, yòng Yīngwén shuō yi shuō.",
          "stem_pinyin": [
           "Mǐfàn hěn xiāng, yě hěn hǎochī.",
           "Nǐ kěyǐ dōu chī yìdiǎn.",
@@ -9985,8 +9989,8 @@
          "pinyin": "Wǒ huì dú 《mǐn nóng (qí èr)》."
         }
        ],
-       "closing_line_zh": "我最喜欢这一课：",
-       "closing_line_pinyin": "Wǒ zuì xǐhuan zhè yí kè:"
+       "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
+       "closing_line_pinyin": "Zhè yí kè lǐ, wǒ zuì xǐhuan de yí gè zì shì ＿＿."
       },
       {
        "type": "take_home",
@@ -10014,9 +10018,9 @@
           },
           {
            "day": 4,
-           "task_zh": "写三张卡片：我爱吃＿＿，我爱喝＿＿，我不爱吃＿＿。写好了，说一遍。",
-           "task_en": "Make three cards — 我爱吃..., 我爱喝..., 我不爱吃... — then say them out loud.",
-           "task_pinyin": "Xiě sān zhāng kǎ piàn: wǒ ài chī＿＿, wǒ ài hē＿＿, wǒ bú ài chī＿＿. Xiě hǎo le, shuō yí biàn."
+           "task_zh": "说三遍：我爱吃＿＿，我爱喝＿＿，我不爱吃＿＿。",
+           "task_en": "Say these three sentences out loud, filling in your own foods and drinks: 我爱吃..., 我爱喝..., 我不爱吃... Say them three times.",
+           "task_pinyin": "Shuō sān biàn: wǒ ài chī＿＿, wǒ ài hē＿＿, wǒ bú ài chī＿＿."
           },
           {
            "day": 5,
@@ -11398,8 +11402,8 @@
         {
          "n": 11,
          "kind": "translate",
-         "prompt_zh": "说一说：下面的话，用英文怎么说？",
-         "prompt_en": "How would you say each of these in English?",
+         "prompt_zh": "读一读下面的话，用英文说一说。",
+         "prompt_en": "Read each sentence, then say it in English.",
          "stem_zh": [
           "请坐好，把书打开。",
           "我坐在小红的前面。",
@@ -11413,7 +11417,7 @@
           "Class is over — we are going outside."
          ],
          "stream": "L",
-         "prompt_pinyin": "Shuō yi shuō: xiàmiàn de huà, yòng Yīngwén zěnme shuō?",
+         "prompt_pinyin": "Dú yi dú xiàmiàn de huà, yòng Yīngwén shuō yi shuō.",
          "stem_pinyin": [
           "Qǐng zuò hǎo, bǎ shū dǎkāi.",
           "Wǒ zuò zài Xiǎohóng de qiánmiàn.",
@@ -11648,8 +11652,8 @@
          "pinyin": "Wǒ huì dú 《shàngkè gē》."
         }
        ],
-       "closing_line_zh": "我最喜欢这一课：",
-       "closing_line_pinyin": "Wǒ zuì xǐhuan zhè yí kè:"
+       "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
+       "closing_line_pinyin": "Zhè yí kè lǐ, wǒ zuì xǐhuan de yí gè zì shì ＿＿."
       },
       {
        "type": "take_home",
@@ -13243,8 +13247,8 @@
         {
          "n": 11,
          "kind": "translate",
-         "prompt_zh": "说一说：下面的话，用英文怎么说？",
-         "prompt_en": "How would you say each of these in English?",
+         "prompt_zh": "读一读下面的话，用英文说一说。",
+         "prompt_en": "Read each sentence, then say it in English.",
          "stem_zh": [
           "春节是中国人最大的节日。",
           "我们一起包饺子。",
@@ -13258,7 +13262,7 @@
           "There are fireworks outside, red and yellow."
          ],
          "stream": "L",
-         "prompt_pinyin": "Shuō yi shuō: xiàmiàn de huà, yòng Yīngwén zěnme shuō?",
+         "prompt_pinyin": "Dú yi dú xiàmiàn de huà, yòng Yīngwén shuō yi shuō.",
          "stem_pinyin": [
           "Chūnjié shì Zhōngguórén zuì dà de jiérì.",
           "Wǒmen yìqǐ bāo jiǎozi.",
@@ -13497,8 +13501,8 @@
          "pinyin": "Wǒ huì xiě zhè yì běn shū de wǔshí liù gè zì; zuò le tuò zhǎn de, hái huì duō èrshí sì gè."
         }
        ],
-       "closing_line_zh": "我最喜欢这一课：",
-       "closing_line_pinyin": "Wǒ zuì xǐhuan zhè yí kè:"
+       "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
+       "closing_line_pinyin": "Zhè yí kè lǐ, wǒ zuì xǐhuan de yí gè zì shì ＿＿."
       },
       {
        "type": "take_home",

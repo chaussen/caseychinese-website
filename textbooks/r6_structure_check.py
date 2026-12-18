@@ -81,7 +81,7 @@ def main():
         # 3 -- conventions quote the real lexicon size
         n_lex = len(d['s_tier_policy']['instruction_lexicon'])
         for c in bd['front_matter']['conventions']:
-            if c.get('zh') == '书上跟你说话的字':
+            if c.get('zh') == '书上叫你做什么的字':
                 m = re.search(r'\b(\d+)\s+(?:characters|in all)', c['en'])
                 if m and int(m.group(1)) != n_lex:
                     fail(tag, f'conventions print {m.group(1)} instruction characters, lexicon has {n_lex}')

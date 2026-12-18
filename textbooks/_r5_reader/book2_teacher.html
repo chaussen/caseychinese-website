@@ -34,6 +34,12 @@ th { background: #f5f5f5; font-weight: 600; }
 .must { font-weight: 600; }
 .tier { white-space: nowrap; }
 .ican { padding-left: 1.2rem; }
+.endtext { text-align: center; color: #666; font-size: .85rem; letter-spacing: .08em; margin: 1rem 0 .6rem; border-top: 1px solid #bbb; padding-top: .4rem; }
+.skill { font-weight: 400; color: #555; border: 1px solid #ccc; border-radius: 3px; padding: 0 .3rem; font-size: .8rem; }
+.wline { border-bottom: 1px solid #999; height: 2.1rem; margin: .1rem 0 .3rem .6rem; }
+.drawbox { border: 1px solid #999; height: 6rem; margin: .4rem 0 .3rem .6rem; }
+.opt .cpy { display: block; font-size: .7rem; color: #555; text-align: center; }
+.draftbanner { border: 2px solid #b00; color: #b00; padding: .5rem .8rem; margin: 0 0 1rem; font-size: .9rem; }
 .scaffold { color: #333; }
 .radical { font-size: 2rem; }
 .unit, .appendix, .backreview, .answerkey { page-break-before: always; }
@@ -88,7 +94,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>带回家</td><td>dài huí jiā</td><td>Take home. Five days, two short tasks a day. The listen-and-speak track is for everyone. The read-and-write track is for Stream L and for anyone who wants more. Day 4 is always the extension reading. Your teacher will share the recordings. Stream S is the speaking and culture pathway; Stream L is the literacy pathway, which adds the extension characters and the written homework. Everyone is in the same classroom, and you can move between them.</td></tr>
 <tr><td>这一课我会</td><td>zhè yí kè wǒ huì</td><td>What I can do now. Read it at the end of the unit and tick honestly — it is for you, not for marking.</td></tr>
 <tr><td>拼音</td><td>pīnyīn</td><td>Book 2 still prints pinyin under every paragraph of the 课文 and the 拓展阅读, and over every line of the poems. Names, place names and festival names always carry it. Try the characters first and use the pinyin to get yourself unstuck.</td></tr>
-<tr><td>书上跟你说话的字</td><td>shū shàng gēn nǐ shuōhuà de zì</td><td>The book&#x27;s instructions come from one small set, now 41 characters. It is twenty shorter than Book 1&#x27;s, because you can already read most of those, and the rest are taught in this book. Learn to recognise this set and you can work almost any page without asking anybody; any other instruction word carries pinyin.</td></tr>
+<tr><td>书上叫你做什么的字</td><td>shūshang jiào nǐ zuò shénme de zì</td><td>The book&#x27;s instructions come from one small set, now 41 characters. It is twenty shorter than Book 1&#x27;s, because you can already read most of those, and the rest are taught in this book. Learn to recognise this set and you can work almost any page without asking anybody; any other instruction word carries pinyin.</td></tr>
 <tr><td>拼音的写法</td><td>pīnyīn de xiěfǎ</td><td>Pinyin in this series follows the national standard (GB/T 16159): a word is written as one unit — shàngkè, chīfàn, yìjiārén — not syllable by syllable. Proper names take a capital. 谁 is written shéi. The measure word 个 carries its full tone: yí gè. Neutral tones follow 《现代汉语词典》 (7th edition).</td></tr>
 <tr><td>核心与拓展</td><td>héxīn yǔ tuòzhǎn</td><td>Every exercise set has core items and extension (拓展) items. Everyone does the core items; the 拓展 items are extra practice. Everyone also reads the 拓展 card and its reading.</td></tr>
 </tbody></table>
@@ -110,11 +116,11 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>7</td><td>中秋与端午</td><td>Mid-Autumn &amp; Dragon Boat</td><td>月饼甜船圆团过亮吗</td><td>端粽赛思</td></tr>
 <tr><td>8</td><td>我的朋友</td><td>My Friends</td><td>朋友高矮和很喜欢会</td><td>帮助聪明</td></tr>
 </tbody></table>
-<h2>支持字 / Supported characters</h2>
+<h2>带拼音的字 / Characters with pinyin</h2>
 <p class="small">这些字这本书要用，可是不要求你会写。读拼音就行。</p>
 <p class="en">These characters appear in this book, but you are not expected to write them. Read them off the pinyin and keep going.</p>
-<div class="boxes"><span class="box">与</span><span class="box">东</span><span class="box">买</span><span class="box">事</span><span class="box">交</span><span class="box">亮</span><span class="box">候</span><span class="box">像</span><span class="box">先</span><span class="box">友</span><span class="box">古</span><span class="box">和</span><span class="box">多</span><span class="box">始</span><span class="box">学</span><span class="box">完</span><span class="box">山</span><span class="box">差</span><span class="box">已</span><span class="box">得</span><span class="box">意</span><span class="box">愿</span><span class="box">懂</span><span class="box">拼</span><span class="box">文</span><span class="box">时</span><span class="box">月</span><span class="box">朋</span><span class="box">核</span><span class="box">段</span><span class="box">比</span><span class="box">法</span><span class="box">点</span><span class="box">玩</span><span class="box">百</span><span class="box">经</span><span class="box">西</span><span class="box">认</span><span class="box">诗</span><span class="box">话</span><span class="box">诵</span><span class="box">过</span><span class="box">部</span><span class="box">首</span></div>
-<h2>书上跟你说话的字 / The characters this book uses to talk to you</h2>
+<div class="boxes"><span class="box">与</span><span class="box">东</span><span class="box">买</span><span class="box">事</span><span class="box">交</span><span class="box">亮</span><span class="box">候</span><span class="box">像</span><span class="box">先</span><span class="box">友</span><span class="box">古</span><span class="box">和</span><span class="box">多</span><span class="box">始</span><span class="box">学</span><span class="box">完</span><span class="box">山</span><span class="box">差</span><span class="box">已</span><span class="box">得</span><span class="box">意</span><span class="box">愿</span><span class="box">懂</span><span class="box">拼</span><span class="box">文</span><span class="box">时</span><span class="box">月</span><span class="box">朋</span><span class="box">核</span><span class="box">段</span><span class="box">比</span><span class="box">法</span><span class="box">点</span><span class="box">玩</span><span class="box">百</span><span class="box">经</span><span class="box">西</span><span class="box">认</span><span class="box">诗</span><span class="box">诵</span><span class="box">过</span><span class="box">部</span><span class="box">首</span></div>
+<h2>书上叫你做什么的字 / The characters that tell you what to do</h2>
 <p class="small">这些字只用来说清楚要你做什么。它们每次都带拼音，你不用会写。</p>
 <p class="en">These characters tell you what to do. They carry pinyin everywhere they appear, and you never have to write them.</p>
 <table class="lexicon">
@@ -352,6 +358,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">六点半，我们一家人一起吃晚饭。爸爸问我：“今天在学校做什么了？”</p><p class="py">Liù diǎn bàn, wǒmen yìjiārén yìqǐ chī wǎnfàn. Bàba wèn wǒ: &quot;Jīntiān zài xuéxiào zuò shénme le?&quot;</p>
 <p class="zh">晚上八点半，我已经上床睡觉了。</p><p class="py">Wǎnshang bā diǎn bàn, wǒ yǐjīng shàng chuáng shuìjiào le.</p>
 <p class="zh">我每天都是六点半起床，八点半睡觉。明天是星期六，早上我去中文学校。你呢？你几点起床，几点睡觉？</p><p class="py">Wǒ měi tiān dōu shì liù diǎn bàn qǐchuáng, bā diǎn bàn shuìjiào. Míngtiān shì xīngqīliù, zǎoshang wǒ qù Zhōngwén xuéxiào. Nǐ ne? Nǐ jǐ diǎn qǐchuáng, jǐ diǎn shuìjiào?</p>
+<p class="endtext">课文完 · End of text</p>
+<h3>课文问题 / Questions about the text</h3>
 <p class="zh">1. 明明几点起床？几点睡觉？</p><p class="en">What time does Mingming get up, and what time does he go to sleep?</p>
 <p class="zh">2. 明明早上先做什么，然后做什么？</p><p class="en">What does Mingming do first in the morning, and what does he do after that?</p>
 <p class="zh">3. 说一说：明明的一天和你的，有什么不一样的地方？</p><p class="en">Say it out loud: is your day like Mingming&#x27;s or not?</p></div>
@@ -385,13 +393,13 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，答一答 · 核心</div>
+<div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">听一听，答一答。老师读三句，你回答两个问题。</p><p class="en">Listen and answer. Your teacher reads three sentences; you answer two questions.</p>
 <p class="stem">? 明明几点起床？</p>
 <p class="stem">? 明明星期六早上去哪里？</p>
 </div>
 <div class="ex">
-<div class="exhead">2. 连一连 · 核心</div>
+<div class="exhead">2. 连一连 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">连一连。</p><p class="en">Match each word to its meaning.</p>
 <table class="">
 <thead><tr>
@@ -410,7 +418,7 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table>
 </div>
 <div class="ex">
-<div class="exhead">3. 填一填 · 核心</div>
+<div class="exhead">3. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：天 · 早 · 晚 · 时</p><p class="en">Fill each blank with 天, 早, 晚 or 时.</p>
 <p class="stem">· 今＿＿我们在外面吃午饭。</p>
 <p class="stem">· ＿＿上六点半，我就起床了。</p>
@@ -418,7 +426,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 上课的＿＿候，我们都在听。</p>
 </div>
 <div class="ex">
-<div class="exhead">4. 填一填 · 核心</div>
+<div class="exhead">4. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：点 · 分 · 半 · 午</p><p class="en">Fill each blank with 点, 分, 半 or 午.</p>
 <p class="stem">· 我六＿＿起床。</p>
 <p class="stem">· 八点四十五＿＿上课。</p>
@@ -426,17 +434,17 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 中＿＿十二点，我们吃午饭。</p>
 </div>
 <div class="ex">
-<div class="exhead">5. 找部首 · 核心</div>
+<div class="exhead">5. 找部首 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">找一找：下面哪些字里有“日”？写出来。</p><p class="en">Which of these characters carry 日? Write them down.</p>
 <div class="opts"><span class="opt">早</span><span class="opt">晚</span><span class="opt">时</span><span class="opt">春</span><span class="opt">床</span><span class="opt">刷</span></div>
 </div>
 <div class="ex">
-<div class="exhead">6. 排一排 · 核心</div>
+<div class="exhead">6. 排一排 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">排一排，说成一句话。</p><p class="en">Put these in order to make a sentence.</p>
-<p class="stem">· [&amp;#x27;起床&amp;#x27;, &amp;#x27;六点半&amp;#x27;, &amp;#x27;早上&amp;#x27;, &amp;#x27;每天&amp;#x27;]</p>
+<div class="opts"><span class="opt">起床</span><span class="opt">六点半</span><span class="opt">早上</span><span class="opt">每天</span></div>
 </div>
 <div class="ex">
-<div class="exhead">7. 对 / 不对 · 核心</div>
+<div class="exhead">7. 对 / 不对 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读课文，选一选：对 / 不对。</p><p class="en">Read the text, then choose 对 (true) or 不对 (false).</p>
 <p class="stem">· 明明六点半起床。</p>
 <p class="stem">· 明明先吃早饭，再刷牙。</p>
@@ -445,7 +453,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">对</span><span class="opt">不对</span></div>
 </div>
 <div class="ex">
-<div class="exhead">8. 读一读，答一答 · 核心</div>
+<div class="exhead">8. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读一读，写出来。</p><p class="en">Read each question and write the answer.</p>
 <p class="stem">? 明明几点上课？</p>
 <p class="stem">? 午饭以后，明明做什么？</p>
@@ -453,7 +461,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 明明几点上床睡觉？</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 问一问，答一答 · 核心</div>
+<div class="exhead">9. 问一问，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">问一问，答一答。两个人一起做。</p><p class="en">Ask and answer in pairs.</p>
 <p class="stem">? 你几点起床？</p>
 <p class="stem">? 你几点上课？</p>
@@ -461,7 +469,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 你晚上几点睡觉？</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 选一选 · 拓展</div>
+<div class="exhead">10. 选一选 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">选一选：先 / 然后 / 现在 / 已经（每个词用一次）</p><p class="en">Choose 先, 然后, 现在 or 已经.</p>
 <p class="stem">· 起床以后，我＿＿刷牙。</p>
 <p class="stem">· 刷了牙，＿＿吃早饭。</p>
@@ -470,11 +478,11 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">先</span><span class="opt">然后</span><span class="opt">现在</span><span class="opt">已经</span></div>
 </div>
 <div class="ex">
-<div class="exhead">11. 写一写 · 拓展</div>
+<div class="exhead">11. 写一写 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">用下面的字，写三行：早 · 晚 · 时 · 点 · 半 · 起 · 睡</p><p class="en">Write three lines of your own using 早, 晚, 时, 点, 半, 起 and 睡.</p>
 </div>
 <div class="ex">
-<div class="exhead">12. 翻译 · 拓展</div>
+<div class="exhead">12. 翻译 · 拓展 · <span class="skill">听说</span></div>
 <p class="zh">用中文说一说。</p><p class="en">Say each of these in Chinese.</p>
 <p class="stem">? I get up at seven o&amp;#x27;clock.</p>
 <p class="stem">? It is half past eight now.</p>
@@ -495,9 +503,9 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">你好！我叫明明，今年十岁。我来说一说我的一天。早上六点半，我就起床了。起床以后，我先刷牙，再洗脸，然后吃早饭。七点半，妈妈带我去学校。上午我们上课。中午十二点，我们吃午饭。下午三点半放学，我从学校回家。回到家里，我先写中文字，然后看书。六点半，我们一家人一起吃晚饭。晚上八点半，我就上床睡觉了。你呢？你几点起床，几点睡觉？</p><p class="py">Nǐ hǎo! Wǒ jiào Míngming, jīnnián shí suì. Wǒ lái shuō yi shuō wǒ de yì tiān. Zǎoshang liù diǎn bàn, wǒ jiù qǐchuáng le. Qǐchuáng yǐhòu, wǒ xiān shuāyá, zài xǐliǎn, ránhòu chī zǎofàn. Qī diǎn bàn, māma dài wǒ qù xuéxiào. Shàngwǔ wǒmen shàngkè. Zhōngwǔ shí&#x27;èr diǎn, wǒmen chī wǔfàn. Xiàwǔ sān diǎn bàn fàngxué, wǒ cóng xuéxiào huí jiā. Huídào jiā lǐ, wǒ xiān xiě Zhōngwén zì, ránhòu kàn shū. Liù diǎn bàn, wǒmen yìjiārén yìqǐ chī wǎnfàn. Wǎnshang bā diǎn bàn, wǒ jiù shàng chuáng shuìjiào le. Nǐ ne? Nǐ jǐ diǎn qǐchuáng, jǐ diǎn shuìjiào?</p><p class="en">Hello! My name is Mingming and I am ten this year. Let me tell you about my day. At half past six in the morning I get up. After getting up I brush my teeth, wash my face and then have breakfast. At half past seven Mum takes me to school. In the morning we have lessons. At twelve midday we have lunch. School ends at half past three and I come home from school. Once I am home I write my Chinese characters first and then read. At half past six the whole family has dinner together. At half past eight in the evening I go to bed. What about you — what time do you get up, and what time do you go to sleep?</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说：早上、上午、中午、下午、晚上。<br><span class="en">I can name the parts of the day.</span></li><li>我会问“你几点起床”，也会答“我六点半起床”。<br><span class="en">I can ask what time someone gets up and answer for myself.</span></li><li>我会说几点几分：八点、八点半、八点四十五分。<br><span class="en">I can say the time in hours, half hours and minutes.</span></li><li>我会用“先……然后……”说我早上做什么。<br><span class="en">I can use 先 … 然后 … to say what I do in the morning.</span></li><li>我会说“今天”“明天”“昨天”“每天”。<br><span class="en">I can say today, tomorrow, yesterday and every day.</span></li><li>我会写“天、早、晚、时、候、点、分、起、睡”。<br><span class="en">I can write this unit&#x27;s nine characters.</span></li><li>我会读《长歌行》。<br><span class="en">I can recite &#x27;A Long Song&#x27;.</span></li></ul>
-<p class="small">我最喜欢这一课：</p></div>
+<p class="small">这一课里，我最喜欢的一个字是＿＿。</p></div>
 <div class="block take_home"><h2>带回家 / Take home</h2>
-<h3>listen_speak</h3>
+<h3>听说 · Listening and speaking</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -510,7 +518,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>4</td><td>说给家里人听：我早上先＿＿，然后＿＿。也可以自己录一遍。</td><td>Tell someone at home what you do first in the morning and what you do next, or record yourself.</td></tr>
 <tr><td>5</td><td>看一看家里的钟，说一说：现在几点几分？</td><td>Look at a clock at home and say what time it is.</td></tr>
 </tbody></table>
-<h3>read_write</h3>
+<h3>读写 · Reading and writing</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -543,6 +551,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">中午十二点，同学们回家了。王老师还在学校里，她要看我们写的中文字。</p><p class="py">Zhōngwǔ shí&#x27;èr diǎn, tóngxuémen huí jiā le. Wáng lǎoshī hái zài xuéxiào lǐ, tā yào kàn wǒmen xiě de Zhōngwén zì.</p>
 <p class="zh">下午一点，王老师才回家。</p><p class="py">Xiàwǔ yì diǎn, Wáng lǎoshī cái huí jiā.</p>
 <p class="zh">王老师的星期六，从早忙到晚。</p><p class="py">Wáng lǎoshī de Xīngqīliù, cóng zǎo máng dào wǎn.</p>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 王老师几点到中文学校？</p><p class="en">What time does Teacher Wang get to the Chinese school?</p>
 <p class="zh">2. 同学们回家了，王老师还在学校做什么？</p><p class="en">The class has gone home. What is Teacher Wang still doing at school?</p>
 <p class="zh">3. 说一说：你的老师，一天做什么？</p><p class="en">Say it: what does your own teacher do in a day?</p>
@@ -727,6 +737,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">中午十二点放学，我从学校走回家。</p><p class="py">Zhōngwǔ shí&#x27;èr diǎn fàngxué, wǒ cóng xuéxiào zǒu huí jiā.</p>
 <p class="zh">我很爱我的学校，也爱我的老师和同学。</p><p class="py">Wǒ hěn ài wǒ de xuéxiào, yě ài wǒ de lǎoshī hé tóngxué.</p>
 <p class="zh">你的学校大不大？你们班有几个同学？说一说。</p><p class="py">Nǐ de xuéxiào dà bu dà? Nǐmen bān yǒu jǐ gè tóngxué? Shuō yi shuō.</p>
+<p class="endtext">课文完 · End of text</p>
+<h3>课文问题 / Questions about the text</h3>
 <p class="zh">1. 学校里有几个班？</p><p class="en">How many classes are there in the school?</p>
 <p class="zh">2. 上课的时候，王老师问，同学们做什么？</p><p class="en">When the lesson is on and Teacher Wang asks a question, what do the students do?</p>
 <p class="zh">3. 说一说：你们的教室在哪里？</p><p class="en">Say it out loud: where is your classroom?</p></div>
@@ -762,13 +774,13 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，答一答 · 核心</div>
+<div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">听一听，答一答。老师读三句，你回答两个问题。</p><p class="en">Listen and answer. Your teacher reads three sentences; you answer two questions.</p>
 <p class="stem">? “我”在哪个班？</p>
 <p class="stem">? 教室在大门的哪一边？</p>
 </div>
 <div class="ex">
-<div class="exhead">2. 连一连 · 核心</div>
+<div class="exhead">2. 连一连 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">连一连。</p><p class="en">Match each word to its meaning.</p>
 <table class="">
 <thead><tr>
@@ -788,7 +800,7 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table>
 </div>
 <div class="ex">
-<div class="exhead">3. 填一填 · 核心</div>
+<div class="exhead">3. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：学 · 校 · 老 · 师</p><p class="en">Fill each blank with 学, 校, 老 or 师.</p>
 <p class="stem">· 我每天八点到＿＿校。</p>
 <p class="stem">· 我们学＿＿不大，也不小。</p>
@@ -796,7 +808,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 老＿＿说：“读一遍。”</p>
 </div>
 <div class="ex">
-<div class="exhead">4. 填一填 · 核心</div>
+<div class="exhead">4. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：同 · 生 · 课 · 文 · 字</p><p class="en">Fill each blank with 同, 生, 课, 文 or 字.</p>
 <p class="stem">· 我和小红是＿＿学。</p>
 <p class="stem">· 我们班有二十个学＿＿。</p>
@@ -805,17 +817,17 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 这个＿＿我不会写。</p>
 </div>
 <div class="ex">
-<div class="exhead">5. 找部首 · 核心</div>
+<div class="exhead">5. 找部首 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">找一找：下面哪些字里有“讠”？写出来。</p><p class="en">Which of these characters carry 讠? Write them down.</p>
 <div class="opts"><span class="opt">说</span><span class="opt">读</span><span class="opt">课</span><span class="opt">请</span><span class="opt">班</span><span class="opt">室</span></div>
 </div>
 <div class="ex">
-<div class="exhead">6. 排一排 · 核心</div>
+<div class="exhead">6. 排一排 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">排一排，说成一句话。</p><p class="en">Put these in order to make a sentence.</p>
-<p class="stem">· [&amp;#x27;中文&amp;#x27;, &amp;#x27;教&amp;#x27;, &amp;#x27;王老师&amp;#x27;, &amp;#x27;我们&amp;#x27;]</p>
+<div class="opts"><span class="opt">中文</span><span class="opt">教</span><span class="opt">王老师</span><span class="opt">我们</span></div>
 </div>
 <div class="ex">
-<div class="exhead">7. 对 / 不对 · 核心</div>
+<div class="exhead">7. 对 / 不对 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读课文，选一选：对 / 不对。</p><p class="en">Read the text, then choose 对 (true) or 不对 (false).</p>
 <p class="stem">· 学校里有八个班。</p>
 <p class="stem">· 我们班有三十个同学。</p>
@@ -824,7 +836,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">对</span><span class="opt">不对</span></div>
 </div>
 <div class="ex">
-<div class="exhead">8. 读一读，答一答 · 核心</div>
+<div class="exhead">8. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读一读，写出来。</p><p class="en">Read each question and write the answer.</p>
 <p class="stem">? 明明在哪个班？</p>
 <p class="stem">? 谁教明明中文？</p>
@@ -832,7 +844,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 学校几点开门？</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 问一问，答一答 · 核心</div>
+<div class="exhead">9. 问一问，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">问一问，答一答。两个人一起做。</p><p class="en">Ask and answer in pairs.</p>
 <p class="stem">? 你在哪个班？</p>
 <p class="stem">? 你们班有几个同学？</p>
@@ -840,7 +852,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 你们几点上课？</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 选一选 · 拓展</div>
+<div class="exhead">10. 选一选 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">选一选：说 / 听 / 问 / 答 / 读（每个字用一次）</p><p class="en">Choose 说, 听, 问, 答 or 读. Use each character once.</p>
 <p class="stem">· 老师＿＿，我们听。</p>
 <p class="stem">· 上课的时候，老师开始讲了，我们就＿＿。</p>
@@ -850,11 +862,11 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">说</span><span class="opt">听</span><span class="opt">问</span><span class="opt">答</span><span class="opt">读</span></div>
 </div>
 <div class="ex">
-<div class="exhead">11. 写一写 · 拓展</div>
+<div class="exhead">11. 写一写 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">用下面的字，写三行：学 · 校 · 老 · 师 · 同 · 课 · 字</p><p class="en">Write three lines of your own using 学, 校, 老, 师, 同, 课 and 字.</p>
 </div>
 <div class="ex">
-<div class="exhead">12. 翻译 · 拓展</div>
+<div class="exhead">12. 翻译 · 拓展 · <span class="skill">听说</span></div>
 <p class="zh">用中文说一说。</p><p class="en">Say each of these in Chinese.</p>
 <p class="stem">? I am in Class Three.</p>
 <p class="stem">? There are twenty students in our class.</p>
@@ -875,9 +887,9 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">你好！我叫明明。我在三班。我的学校不大，也不小，学校里有八个班。我们班有二十个同学，一个老师。我们的老师是王老师，她教我们中文。我们的教室在大门的左边，教室里有书，有纸，也有笔。上课的时候，王老师说，我们就听；王老师问，我们就答。我不会写的字，我就请老师教我。下课了，我和同学在门外说话。我很爱我的学校，也很爱我的老师和同学。你的学校大不大？</p><p class="py">Nǐ hǎo! Wǒ jiào Míngming. Wǒ zài sān bān. Wǒ de xuéxiào bú dà, yě bù xiǎo, xuéxiào lǐ yǒu bā gè bān. Wǒmen bān yǒu èrshí gè tóngxué, yí gè lǎoshī. Wǒmen de lǎoshī shì Wáng lǎoshī, tā jiāo wǒmen Zhōngwén. Wǒmen de jiàoshì zài dàmén de zuǒbian, jiàoshì lǐ yǒu shū, yǒu zhǐ, yě yǒu bǐ. Shàngkè de shíhou, Wáng lǎoshī shuō, wǒmen jiù tīng; Wáng lǎoshī wèn, wǒmen jiù dá. Wǒ bú huì xiě de zì, wǒ jiù qǐng lǎoshī jiāo wǒ. Xiàkè le, wǒ hé tóngxué zài mén wài shuōhuà. Wǒ hěn ài wǒ de xuéxiào, yě hěn ài wǒ de lǎoshī hé tóngxué. Nǐ de xuéxiào dà bú dà?</p><p class="en">Hello! My name is Mingming and I am in Class Three. My school is not big and not small; there are eight classes in it. There are twenty of us in my class and one teacher. Our teacher is Teacher Wang and she teaches us Chinese. Our classroom is on the left of the main gate, and there are books, paper and pens in it. In the lesson Teacher Wang speaks and we listen; she asks and we answer. When there is a character I cannot write, I ask the teacher to teach me. After the lesson I talk with my classmates outside the door. I love my school, and I love my teacher and my classmates. Is your school big?</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说学校里有什么：学校、教室、班、老师、同学、学生。<br><span class="en">I can name the things and people at school.</span></li><li>我会说“我在＿＿班”“我们班有＿＿个同学”。<br><span class="en">I can say which class I am in and how many classmates I have.</span></li><li>我会说上课的时候做什么：老师说，我们听；老师问，我们答。<br><span class="en">I can say what happens in a lesson.</span></li><li>我会说“请老师教我”“这个字我不会写”。<br><span class="en">I can ask the teacher for help with a character.</span></li><li>我会说“中文”“英文”，也会说“我的名字”。<br><span class="en">I can name the languages I speak and give my name.</span></li><li>我会写“学、校、同、老、师、生、课、文、字”。<br><span class="en">I can write this unit&#x27;s nine characters.</span></li><li>我会读《观书有感》。<br><span class="en">I can recite &#x27;On Reading a Book&#x27;.</span></li></ul>
-<p class="small">我最喜欢这一课：</p></div>
+<p class="small">这一课里，我最喜欢的一个字是＿＿。</p></div>
 <div class="block take_home"><h2>带回家 / Take home</h2>
-<h3>listen_speak</h3>
+<h3>听说 · Listening and speaking</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -890,7 +902,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>4</td><td>读课文，找一找明明在哪个班、老师是谁，再自己说一遍。</td><td>Read the text and find which class Mingming is in and who his teacher is, then say it aloud on your own.</td></tr>
 <tr><td>5</td><td>说一说：你最爱上什么课？为什么？</td><td>Say which lesson you like best, and why.</td></tr>
 </tbody></table>
-<h3>read_write</h3>
+<h3>读写 · Reading and writing</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -924,6 +936,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">下课了，教室里就不一样了：人人都在说话。</p><p class="py">Xiàkè le, jiàoshì lǐ jiù bù yíyàng le: rénrén dōu zài shuōhuà.</p>
 <p class="zh">我们班写的字，也贴在教室里。最好的那一张，在门的左边。</p><p class="py">Wǒmen bān xiě de zì, yě tiē zài jiàoshì lǐ. Zuì hǎo de nà yì zhāng, zài mén de zuǒbian.</p>
 <p class="zh">我很爱我们的教室。</p><p class="py">Wǒ hěn ài wǒmen de jiàoshì.</p>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 教室里有几个位子？</p><p class="en">How many seats are there in the classroom?</p>
 <p class="zh">2. 小红的位子在哪里？</p><p class="en">Where is Xiaohong&#x27;s seat?</p>
 <p class="zh">3. 说一说：下课以后，你的教室是什么样的？</p><p class="en">Say it: what is your classroom like after the lesson ends?</p>
@@ -1120,6 +1134,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">今天是晴天。王老师说：“今天天气很好，我们出去上课。”</p><p class="py">Jīntiān shì qíngtiān. Wáng lǎoshī shuō: &quot;Jīntiān tiānqì hěn hǎo, wǒmen chūqù shàngkè.&quot;</p>
 <p class="zh">小红说：“昨天下大雨，今天出太阳了。天气会怎么样，谁也说不准。”</p><p class="py">Xiǎohóng shuō: &quot;Zuótiān xià dà yǔ, jīntiān chū tàiyáng le. Tiānqì huì zěnmeyàng, shéi yě shuō bu zhǔn.&quot;</p>
 <p class="zh">我最爱秋天。因为秋天不太热，也不太冷。你呢？你最爱哪一个季节？</p><p class="py">Wǒ zuì ài qiūtiān. Yīnwèi qiūtiān bú tài rè, yě bú tài lěng. Nǐ ne? Nǐ zuì ài nǎ yí gè jìjié?</p>
+<p class="endtext">课文完 · End of text</p>
+<h3>课文问题 / Questions about the text</h3>
 <p class="zh">1. 这里的冬天下不下雪？下什么？</p><p class="en">Does it snow here in winter? What falls instead?</p>
 <p class="zh">2. 明明最爱哪一个季节？为什么？</p><p class="en">Which season does Mingming love best, and why?</p>
 <p class="zh">3. 说一说：今天的天气怎么样？</p><p class="en">Say it out loud: what is the weather like today?</p></div>
@@ -1160,13 +1176,13 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，答一答 · 核心</div>
+<div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">听一听，答一答。老师读三句，再读两个问题。</p><p class="en">Listen and answer. Your teacher reads three sentences; you answer two questions.</p>
 <p class="stem">? 这里的春天是哪三个月？</p>
 <p class="stem">? 中国的夏天，这里是什么季节？</p>
 </div>
 <div class="ex">
-<div class="exhead">2. 连一连 · 核心</div>
+<div class="exhead">2. 连一连 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">连一连。</p><p class="en">Match each word to its meaning.</p>
 <table class="">
 <thead><tr>
@@ -1185,7 +1201,7 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table>
 </div>
 <div class="ex">
-<div class="exhead">3. 填一填 · 核心</div>
+<div class="exhead">3. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：气 · 冷 · 热 · 风</p><p class="en">Fill each blank with 气, 冷, 热 or 风.</p>
 <p class="stem">· 今天天＿＿很好。</p>
 <p class="stem">· 冬天很＿＿，出去要多穿一点。</p>
@@ -1193,7 +1209,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 今天＿＿很大，天上没有云。</p>
 </div>
 <div class="ex">
-<div class="exhead">4. 填一填 · 核心</div>
+<div class="exhead">4. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：雨 · 雪 · 云 · 晴</p><p class="en">Fill each blank with 雨, 雪, 云 or 晴.</p>
 <p class="stem">· 下＿＿的时候，我带雨伞去学校。</p>
 <p class="stem">· 中国的冬天下大＿＿。</p>
@@ -1201,17 +1217,17 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 今天是＿＿天，我们出去上课。</p>
 </div>
 <div class="ex">
-<div class="exhead">5. 找部首 · 核心</div>
+<div class="exhead">5. 找部首 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">找一找：下面哪些字里有“雨”？写出来。</p><p class="en">Which of these characters carry 雨? Write them down.</p>
 <div class="opts"><span class="opt">雪</span><span class="opt">雷</span><span class="opt">云</span><span class="opt">雾</span><span class="opt">风</span><span class="opt">气</span></div>
 </div>
 <div class="ex">
-<div class="exhead">6. 排一排 · 核心</div>
+<div class="exhead">6. 排一排 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">连一连，按课文说出这两句。</p><p class="en">Join the tiles to make the two sentences from the text, then read them aloud.</p>
-<p class="stem">· [&amp;#x27;下大雨&amp;#x27;, &amp;#x27;昨天&amp;#x27;, &amp;#x27;出太阳&amp;#x27;, &amp;#x27;今天&amp;#x27;, &amp;#x27;了&amp;#x27;]</p>
+<div class="opts"><span class="opt">下大雨</span><span class="opt">昨天</span><span class="opt">出太阳</span><span class="opt">今天</span><span class="opt">了</span></div>
 </div>
 <div class="ex">
-<div class="exhead">7. 对 / 不对 · 核心</div>
+<div class="exhead">7. 对 / 不对 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读课文，选一选：对 / 不对。</p><p class="en">Read the text, then choose 对 (true) or 不对 (false).</p>
 <p class="stem">· 一年有四个季节。</p>
 <p class="stem">· 这里的冬天下大雪。</p>
@@ -1220,7 +1236,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">对</span><span class="opt">不对</span></div>
 </div>
 <div class="ex">
-<div class="exhead">8. 读一读，答一答 · 核心</div>
+<div class="exhead">8. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读一读，写出来。</p><p class="en">Read each question and write the answer.</p>
 <p class="stem">? 春天的天气怎么样？</p>
 <p class="stem">? 夏天热的时候，明明在家里做什么？</p>
@@ -1228,7 +1244,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 明明为什么最爱秋天？</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 问一问，答一答 · 核心</div>
+<div class="exhead">9. 问一问，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">问一问，答一答。两个人一起做。</p><p class="en">Ask and answer in pairs.</p>
 <p class="stem">? 今天天气怎么样？</p>
 <p class="stem">? 你最爱哪一个季节？</p>
@@ -1236,7 +1252,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 这里的冬天冷不冷？</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 选一选 · 拓展</div>
+<div class="exhead">10. 选一选 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">选一选：因为 / 所以 / 但是 / 非常</p><p class="en">Choose 因为, 所以, 但是 or 非常.</p>
 <p class="stem">· ＿＿今天下大雨，我们不出去。</p>
 <p class="stem">· 夏天太热了，＿＿我们在家里看书。</p>
@@ -1245,11 +1261,11 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">因为</span><span class="opt">所以</span><span class="opt">但是</span><span class="opt">非常</span></div>
 </div>
 <div class="ex">
-<div class="exhead">11. 写一写 · 拓展</div>
+<div class="exhead">11. 写一写 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">用下面的字，写四行：气 · 冷 · 热 · 风 · 雨 · 雪 · 夏 · 秋 · 冬</p><p class="en">Write four lines of your own using this unit&#x27;s characters.</p>
 </div>
 <div class="ex">
-<div class="exhead">12. 翻译 · 拓展</div>
+<div class="exhead">12. 翻译 · 拓展 · <span class="skill">听说</span></div>
 <p class="zh">用中文说一说。</p><p class="en">Say each of these in Chinese.</p>
 <p class="stem">? What is the weather like today?</p>
 <p class="stem">? It is raining, so I am not going out.</p>
@@ -1270,9 +1286,9 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">你好！我叫明明。我来说一说这里的天气。一年有四个季节：春天、夏天、秋天、冬天。春天不冷也不热，天上有白云。夏天最热，太热的时候我们不出去，就在家里看书。秋天风不大，天很蓝，可是不太冷，我最爱秋天。冬天这里不下雪，但是常常下雨，我要带雨伞去学校。今天是晴天，天气非常好。你那里的天气怎么样？</p><p class="py">Nǐ hǎo! Wǒ jiào Míngming. Wǒ lái shuō yi shuō zhèlǐ de tiānqì. Yì nián yǒu sì gè jìjié: chūntiān, xiàtiān, qiūtiān, dōngtiān. Chūntiān bù lěng yě bú rè, tiān shàng yǒu báiyún. Xiàtiān zuì rè, tài rè de shíhou wǒmen bù chūqù, jiù zài jiā lǐ kàn shū. Qiūtiān fēng bú dà, tiān hěn lán, kěshì bú tài lěng, wǒ zuì ài qiūtiān. Dōngtiān zhèlǐ bú xià xuě, dànshì chángcháng xià yǔ, wǒ yào dài yǔsǎn qù xuéxiào. Jīntiān shì qíngtiān, tiānqì fēicháng hǎo. Nǐ nàlǐ de tiānqì zěnmeyàng?</p><p class="en">Hello! My name is Mingming. Let me tell you about the weather here. The year has four seasons: spring, summer, autumn and winter. Spring is neither cold nor hot, and there are white clouds in the sky. Summer is hottest; when it is too hot we stay in and read. The autumn wind is strong but it is not too cold, and autumn is my favourite. Winter here brings no snow, but it rains often and I take an umbrella to school. Today is clear and the weather is excellent. What is the weather like where you are?</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会问“今天天气怎么样”，也会答“今天是晴天”。<br><span class="en">I can ask what the weather is like and answer for today.</span></li><li>我会说四个季节：春天、夏天、秋天、冬天。<br><span class="en">I can name the four seasons.</span></li><li>我会说天气：冷、热、风大、下雨、下雪、多云。<br><span class="en">I can describe the weather in six ways.</span></li><li>我会用“因为……所以……”说：“因为下雨，所以我们不出去。”<br><span class="en">I can use 因为 … 所以 … in a sentence.</span></li><li>我会用“但是”说：“这里的冬天很冷，但是不下雪。”<br><span class="en">I can join two ideas with 但是.</span></li><li>我会写“气、冷、热、风、雨、雪、夏、秋、冬”。<br><span class="en">I can write this unit&#x27;s nine characters.</span></li><li>我会读《江雪》。<br><span class="en">I can recite &#x27;River Snow&#x27;.</span></li></ul>
-<p class="small">我最喜欢这一课：</p></div>
+<p class="small">这一课里，我最喜欢的一个字是＿＿。</p></div>
 <div class="block take_home"><h2>带回家 / Take home</h2>
-<h3>listen_speak</h3>
+<h3>听说 · Listening and speaking</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -1285,7 +1301,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>4</td><td>读课文，找一找明明最爱哪个季节、为什么，再自己说一遍。</td><td>Read the text and find Mingming’s favourite season and why, then say it aloud on your own.</td></tr>
 <tr><td>5</td><td>说给家里人听：因为＿＿，所以我＿＿。也可以自己录一遍。</td><td>Say a 因为 … 所以 … sentence out loud to someone at home, or record yourself.</td></tr>
 </tbody></table>
-<h3>read_write</h3>
+<h3>读写 · Reading and writing</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -1318,6 +1334,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">王老师画了一个大圈：“这是地球。中国在上面，我们在下面。”</p><p class="py">Wáng lǎoshī huà le yí gè dà quān: &quot;Zhè shì dìqiú. Zhōngguó zài shàngmiàn, wǒmen zài xiàmiàn.&quot;</p>
 <p class="zh">“太阳到那一半的时候，我们这一半就冷了。我们最热的时候，中国最冷。”</p><p class="py">&quot;Tàiyáng dào nà yíbàn de shíhou, wǒmen zhè yíbàn jiù lěng le. Wǒmen zuì rè de shíhou, Zhōngguó zuì lěng.&quot;</p>
 <p class="zh">我说：“我还没有见过下大雪的冬天。”</p><p class="py">Wǒ shuō: “Wǒ hái méiyǒu jiànguo xià dàxuě de dōngtiān.”</p>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 王老师小的时候，冬天下什么？</p><p class="en">What fell in winter when Teacher Wang was small?</p>
 <p class="zh">2. 王老师为什么画一个大圈？</p><p class="en">Why does Teacher Wang draw a big circle?</p>
 <p class="zh">3. 说一说：你想不想看下大雪的冬天？</p><p class="en">Say it: would you like to see a winter with heavy snow?</p>
@@ -1517,6 +1535,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">下雨的时候，我们不出去，就在教室里画画、唱歌，也很好玩。</p><p class="py">Xià yǔ de shíhou, wǒmen bù chūqù, jiù zài jiàoshì lǐ huàhuà, chànggē, yě hěn hǎowán.</p>
 <p class="zh">王老师说：“天天动一动，比什么都好。”</p><p class="py">Wáng lǎoshī shuō: &quot;Tiāntiān dòng yi dòng, bǐ shénme dōu hǎo.&quot;</p>
 <p class="zh">你呢？你最喜欢什么运动？你跑得快还是跳得高？</p><p class="py">Nǐ ne? Nǐ zuì xǐhuan shénme yùndòng? Nǐ pǎo de kuài háishi tiào de gāo?</p>
+<p class="endtext">课文完 · End of text</p>
+<h3>课文问题 / Questions about the text</h3>
 <p class="zh">1. 明明最爱什么运动？他跑得快不快？</p><p class="en">Which sport does Mingming love best, and is he a fast runner?</p>
 <p class="zh">2. 小红为什么说唱歌也是运动？</p><p class="en">Why does Xiaohong say singing is exercise too?</p>
 <p class="zh">3. 说一说：下雨的时候，你们在教室里做什么？</p><p class="en">Say it out loud: what do you do in the classroom when it rains?</p></div>
@@ -1560,13 +1580,13 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，答一答 · 核心</div>
+<div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">听一听，答一答。老师读三句，你回答两个问题。</p><p class="en">Listen and answer. Your teacher reads three sentences; you answer two questions.</p>
 <p class="stem">? 他们星期六早上做什么？</p>
 <p class="stem">? 王老师说什么最好？</p>
 </div>
 <div class="ex">
-<div class="exhead">2. 连一连 · 核心</div>
+<div class="exhead">2. 连一连 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">连一连。</p><p class="en">Match each word to its meaning.</p>
 <table class="">
 <thead><tr>
@@ -1585,7 +1605,7 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table>
 </div>
 <div class="ex">
-<div class="exhead">3. 填一填 · 核心</div>
+<div class="exhead">3. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：打 · 踢 · 跑 · 跳</p><p class="en">Fill each blank with 打, 踢, 跑 or 跳.</p>
 <p class="stem">· 我和同学一起＿＿篮球。</p>
 <p class="stem">· 星期六我们在学校＿＿足球。</p>
@@ -1593,7 +1613,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 明明＿＿得很高。</p>
 </div>
 <div class="ex">
-<div class="exhead">4. 填一填 · 核心</div>
+<div class="exhead">4. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：游 · 泳 · 运 · 动（每个字用一次）</p><p class="en">Fill each blank with 游, 泳, 运 or 动. Use each character once.</p>
 <p class="stem">· 夏天我们去＿＿泳。</p>
 <p class="stem">· 我会游＿＿，我弟弟还不会。</p>
@@ -1601,17 +1621,17 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 天天动一＿＿，比什么都好。</p>
 </div>
 <div class="ex">
-<div class="exhead">5. 找部首 · 核心</div>
+<div class="exhead">5. 找部首 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">找一找：下面哪些字里有“𧾷”？写出来。</p><p class="en">Which of these characters carry the foot radical? Write them down.</p>
 <div class="opts"><span class="opt">跑</span><span class="opt">跳</span><span class="opt">踢</span><span class="opt">跟</span><span class="opt">打</span><span class="opt">球</span></div>
 </div>
 <div class="ex">
-<div class="exhead">6. 排一排 · 核心</div>
+<div class="exhead">6. 排一排 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">排一排，说成一句话。</p><p class="en">Put these in order to make a sentence.</p>
-<p class="stem">· [&amp;#x27;跑步&amp;#x27;, &amp;#x27;跟爸爸一起&amp;#x27;, &amp;#x27;星期六&amp;#x27;, &amp;#x27;早上&amp;#x27;]</p>
+<div class="opts"><span class="opt">跑步</span><span class="opt">跟爸爸一起</span><span class="opt">星期六</span><span class="opt">早上</span></div>
 </div>
 <div class="ex">
-<div class="exhead">7. 对 / 不对 · 核心</div>
+<div class="exhead">7. 对 / 不对 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读课文，选一选：对 / 不对。</p><p class="en">Read the text, then choose 对 (true) or 不对 (false).</p>
 <p class="stem">· 明明跑得很快。</p>
 <p class="stem">· 小红喜欢唱歌，也喜欢画画。</p>
@@ -1620,7 +1640,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">对</span><span class="opt">不对</span></div>
 </div>
 <div class="ex">
-<div class="exhead">8. 读一读，答一答 · 核心</div>
+<div class="exhead">8. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读一读，写出来。</p><p class="en">Read each question and write the answer.</p>
 <p class="stem">? 明明跟同学打什么球？</p>
 <p class="stem">? 明明跳得高还是跑得快？</p>
@@ -1628,7 +1648,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 王老师说什么？</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 问一问，答一答 · 核心</div>
+<div class="exhead">9. 问一问，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">问一问，答一答。两个人一起做。</p><p class="en">Ask and answer in pairs.</p>
 <p class="stem">? 你最喜欢什么运动？</p>
 <p class="stem">? 你会不会游泳？</p>
@@ -1636,7 +1656,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 你跑得快还是跳得高？</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 选一选 · 拓展</div>
+<div class="exhead">10. 选一选 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">选一选：跟 · 比 · 才 · 得</p><p class="en">Choose 跟, 比, 才 or 得.</p>
 <p class="stem">· 我＿＿爸爸一起跑步。</p>
 <p class="stem">· 他跑＿＿很快。</p>
@@ -1645,11 +1665,11 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">跟</span><span class="opt">比</span><span class="opt">才</span><span class="opt">得</span></div>
 </div>
 <div class="ex">
-<div class="exhead">11. 写一写 · 拓展</div>
+<div class="exhead">11. 写一写 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">用下面的字，写四行：打 · 球 · 跑 · 跳 · 游 · 泳 · 踢 · 运 · 动</p><p class="en">Write four lines of your own using this unit&#x27;s characters.</p>
 </div>
 <div class="ex">
-<div class="exhead">12. 翻译 · 拓展</div>
+<div class="exhead">12. 翻译 · 拓展 · <span class="skill">听说</span></div>
 <p class="zh">用中文说一说。</p><p class="en">Say each of these in Chinese.</p>
 <p class="stem">? I like playing basketball.</p>
 <p class="stem">? He runs fast, but I jump high.</p>
@@ -1670,9 +1690,9 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">你好！我叫明明。我很喜欢运动。下课的时候，我跟同学一起打篮球，也踢足球。我跑得不快，可是我跳得很高。星期六早上，我跟爸爸一起跑步，跑完了很累。星期天我去游泳，水有一点冷，可是很好玩。下雨的时候，我们不出去，就在教室里画画、唱歌。王老师说，天天动一动，比什么都好。你呢？你最喜欢什么运动？</p><p class="py">Nǐ hǎo! Wǒ jiào Míngming. Wǒ hěn xǐhuan yùndòng. Xiàkè de shíhou, wǒ gēn tóngxué yìqǐ dǎ lánqiú, yě tī zúqiú. Wǒ pǎo de bú kuài, kěshì wǒ tiào de hěn gāo. Xīngqīliù zǎoshang, wǒ gēn bàba yìqǐ pǎobù, pǎowán le hěn lèi. Xīngqītiān wǒ qù yóuyǒng, shuǐ yǒu yì diǎn lěng, kěshì hěn hǎowán. Xià yǔ de shíhou, wǒmen bù chūqù, jiù zài jiàoshì lǐ huàhuà, chànggē. Wáng lǎoshī shuō, tiāntiān dòng yi dòng, bǐ shénme dōu hǎo. Nǐ ne? Nǐ zuì xǐhuan shénme yùndòng?</p><p class="en">Hello! My name is Mingming and I like sport a lot. At break I play basketball with my classmates and soccer too. I am not a fast runner, but I jump high. On Saturday mornings I go running with my dad, and I am worn out by the end. On Sunday I go swimming; the water is a bit cold but it is great fun. When it rains we stay in and draw and sing in the classroom. Teacher Wang says getting moving every day beats anything. What about you — which sport do you like best?</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说六个运动：打球、踢足球、跑步、跳高、游泳、跳舞。<br><span class="en">I can name six sports.</span></li><li>我会问“你最喜欢什么运动”，也会答。<br><span class="en">I can ask which sport someone likes best, and answer.</span></li><li>我会用“跑得快”“跳得高”说一个人怎么样。<br><span class="en">I can use 跑得快 and 跳得高 to say how well someone does something.</span></li><li>我会说“我跟同学一起打球”。<br><span class="en">I can use 跟 … 一起 … to say who I do things with.</span></li><li>我会说星期几：星期六、星期天。<br><span class="en">I can say the days of the week I need.</span></li><li>我会写“打、球、跑、跳、游、泳、踢、运、动”。<br><span class="en">I can write this unit&#x27;s nine characters.</span></li><li>我会读《登鹳雀楼》。<br><span class="en">I can recite &#x27;On the Stork Tower&#x27;.</span></li></ul>
-<p class="small">我最喜欢这一课：</p></div>
+<p class="small">这一课里，我最喜欢的一个字是＿＿。</p></div>
 <div class="block take_home"><h2>带回家 / Take home</h2>
-<h3>listen_speak</h3>
+<h3>听说 · Listening and speaking</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -1685,7 +1705,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>4</td><td>读课文，找一找明明最爱什么运动，再自己说一遍。</td><td>Read the text and find Mingming’s favourite sport, then say it aloud on your own.</td></tr>
 <tr><td>5</td><td>说给家里人听：我跑得＿＿，我跳得＿＿。也可以自己录一遍。</td><td>Tell someone at home how fast you run and how high you jump, or record yourself.</td></tr>
 </tbody></table>
-<h3>read_write</h3>
+<h3>读写 · Reading and writing</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -1719,6 +1739,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">小红就在我们队的前面唱歌。她一唱，我们就跑得快了一点。</p><p class="py">Xiǎohóng jiù zài wǒmen duì de qiánmiàn chànggē. Tā yí chàng, wǒmen jiù pǎo de kuài le yì diǎn.</p>
 <p class="zh">最后，我们队不是第一，可是老师说：“你们队最有精神。”</p><p class="py">Zuìhòu, wǒmen duì bú shì dì-yī, kěshì lǎoshī shuō: “Nǐmen duì zuì yǒu jīngshen.”</p>
 <p class="zh">回家的时候，小红问我：“下一次运动会，我可以画一张大画，好不好？”</p><p class="py">Huí jiā de shíhou, Xiǎohóng wèn wǒ: &quot;Xià yí cì yùndònghuì, wǒ kěyǐ huà yì zhāng dà huà, hǎo bu hǎo?&quot;</p>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 运动会那天，天气怎么样？</p><p class="en">What was the weather like on sports day?</p>
 <p class="zh">2. 小红不跑也不跳，她做了什么？</p><p class="en">Xiaohong did not run or jump — what did she do instead?</p>
 <p class="zh">3. 说一说：你们队里，每个人会什么？</p><p class="en">Say it: what can each person in your team do?</p>
@@ -1919,6 +1941,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">澳大利亚也有山。山不高，山上有树，也有袋鼠。</p><p class="py">Àodàlìyà yě yǒu shān. Shān bù gāo, shān shàng yǒu shù, yě yǒu dàishǔ.</p>
 <p class="zh">王老师说，中国也有大城市，也有大山大河。</p><p class="py">Wáng lǎoshī shuō, Zhōngguó yě yǒu dà chéngshì, yě yǒu dà shān dà hé.</p>
 <p class="zh">我很喜欢我住的地方。你住在哪儿？东边有什么？</p><p class="py">Wǒ hěn xǐhuan wǒ zhù de dìfang. Nǐ zhù zài nǎr? Dōngbian yǒu shénme?</p>
+<p class="endtext">课文完 · End of text</p>
+<h3>课文问题 / Questions about the text</h3>
 <p class="zh">1. 明明住在哪一个城市？这个城市在澳大利亚的哪一边？</p><p class="en">Which city does Mingming live in, and where is it in Australia?</p>
 <p class="zh">2. 从明明家到学校，走路要几分钟？开车到海边要多长时间？</p><p class="en">How many minutes is the walk from Mingming&#x27;s house to school, and how long is the drive to the sea?</p>
 <p class="zh">3. 说一说：你家的北边有什么？南边有什么？</p><p class="en">Say it: what is north of your house, and what is south of it?</p></div>
@@ -1961,13 +1985,13 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，答一答 · 核心</div>
+<div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">听一听，答一答。老师读三句，你回答两个问题。</p><p class="en">Listen and answer. Your teacher reads three sentences; you answer two questions.</p>
 <p class="stem">? 哪一个城市是中国的首都？</p>
 <p class="stem">? 地图上面是哪一边？</p>
 </div>
 <div class="ex">
-<div class="exhead">2. 连一连 · 核心</div>
+<div class="exhead">2. 连一连 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">连一连。</p><p class="en">Match each word to its meaning.</p>
 <table class="">
 <thead><tr>
@@ -1986,7 +2010,7 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table>
 </div>
 <div class="ex">
-<div class="exhead">3. 填一填 · 核心</div>
+<div class="exhead">3. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：东 · 西 · 南 · 北（每个字用一次）</p><p class="en">Fill each blank with 东, 西, 南 or 北. Use each character once.</p>
 <p class="stem">· 地图上，上面是北，下面是＿＿。</p>
 <p class="stem">· 地图上，左面是＿＿，右面是东。</p>
@@ -1994,7 +2018,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 上海在中国的＿＿边，靠着大海。</p>
 </div>
 <div class="ex">
-<div class="exhead">4. 填一填 · 核心</div>
+<div class="exhead">4. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：在 · 住 · 离 · 到</p><p class="en">Fill each blank with 在, 住, 离 or 到.</p>
 <p class="stem">· 我＿＿在墨尔本。</p>
 <p class="stem">· 公园＿＿我家的南边。</p>
@@ -2002,17 +2026,17 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 走十分钟就＿＿学校了。</p>
 </div>
 <div class="ex">
-<div class="exhead">5. 找部首 · 核心</div>
+<div class="exhead">5. 找部首 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">找一找：下面哪些字里有“氵”？写出来。</p><p class="en">Which of these characters carry the water radical? Write them down.</p>
 <div class="opts"><span class="opt">海</span><span class="opt">河</span><span class="opt">洲</span><span class="opt">澳</span><span class="opt">游</span><span class="opt">山</span><span class="opt">城</span><span class="opt">街</span></div>
 </div>
 <div class="ex">
-<div class="exhead">6. 排一排 · 核心</div>
+<div class="exhead">6. 排一排 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">排一排，说成一句话。</p><p class="en">Put these in order to make a sentence.</p>
-<p class="stem">· [&amp;#x27;在&amp;#x27;, &amp;#x27;我家&amp;#x27;, &amp;#x27;的&amp;#x27;, &amp;#x27;北边&amp;#x27;, &amp;#x27;学校&amp;#x27;]</p>
+<div class="opts"><span class="opt">在</span><span class="opt">我家</span><span class="opt">的</span><span class="opt">北边</span><span class="opt">学校</span></div>
 </div>
 <div class="ex">
-<div class="exhead">7. 对 / 不对 · 核心</div>
+<div class="exhead">7. 对 / 不对 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读课文，选一选：对 / 不对。</p><p class="en">Read the text, then choose 对 (true) or 不对 (false).</p>
 <p class="stem">· 明明住在悉尼。</p>
 <p class="stem">· 公园里有一条小河。</p>
@@ -2021,7 +2045,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">对</span><span class="opt">不对</span></div>
 </div>
 <div class="ex">
-<div class="exhead">8. 读一读，答一答 · 核心</div>
+<div class="exhead">8. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读一读，写出来。</p><p class="en">Read each question and write the answer.</p>
 <p class="stem">? 明明住在哪一个城市？</p>
 <p class="stem">? 明明家的街上有什么？</p>
@@ -2029,7 +2053,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 星期六，他们一家人去哪儿？</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 问一问，答一答 · 核心</div>
+<div class="exhead">9. 问一问，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">问一问，答一答。两个人一起做。</p><p class="en">Ask and answer in pairs.</p>
 <p class="stem">? 你住在哪儿？</p>
 <p class="stem">? 你家离学校远不远？</p>
@@ -2037,7 +2061,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 你走路上学还是坐车上学？</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 选一选 · 拓展</div>
+<div class="exhead">10. 选一选 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">选一选：条 · 个（有的词可以用两次）</p><p class="en">Choose the right measure word for each. Some options may be used twice.</p>
 <p class="stem">· 一＿＿小河</p>
 <p class="stem">· 一＿＿大城市</p>
@@ -2046,11 +2070,11 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">条</span><span class="opt">个</span></div>
 </div>
 <div class="ex">
-<div class="exhead">11. 写一写 · 拓展</div>
+<div class="exhead">11. 写一写 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">用下面的字，写四行：在 · 住 · 澳 · 洲 · 海 · 山 · 城 · 市 · 地</p><p class="en">Write four lines of your own using this unit&#x27;s characters.</p>
 </div>
 <div class="ex">
-<div class="exhead">12. 翻译 · 拓展</div>
+<div class="exhead">12. 翻译 · 拓展 · <span class="skill">听说</span></div>
 <p class="zh">用中文说一说。</p><p class="en">Say each of these in Chinese.</p>
 <p class="stem">? I live in Melbourne.</p>
 <p class="stem">? The park is south of my house.</p>
@@ -2071,9 +2095,9 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">你好！我叫明明，我住在澳大利亚的墨尔本。墨尔本是一个大城市，在澳洲的东南边。我家在一条不长的街上，街的两边有房子，也有大楼。出门走五分钟就到公园，公园里有草、有花，还有一条小河。从我家到学校，走路要十分钟；爸爸开车上班，二十分钟才到。大海离我家不远，星期六我们开车去海边。我很喜欢我住的地方。你住在哪儿？</p><p class="py">Nǐ hǎo! Wǒ jiào Míngming, wǒ zhù zài Àodàlìyà de Mò&#x27;ěrběn. Mò&#x27;ěrběn shì yí gè dà chéngshì, zài Àozhōu de dōngnánbian. Wǒ jiā zài yì tiáo bù cháng de jiē shang, jiē de liǎng biān yǒu fángzi, yě yǒu dàlóu. Chū mén zǒu wǔ fēnzhōng jiù dào gōngyuán, gōngyuán lǐ yǒu cǎo, yǒu huā, hái yǒu yì tiáo xiǎo hé. Cóng wǒ jiā dào xuéxiào, zǒulù yào shí fēnzhōng; bàba kāi chē shàngbān, èrshí fēnzhōng cái dào. Dàhǎi lí wǒ jiā bù yuǎn, xīngqīliù wǒmen kāi chē qù hǎibiān. Wǒ hěn xǐhuan wǒ zhù de dìfang. Nǐ zhù zài nǎr?</p><p class="en">Hello! My name is Mingming and I live in Melbourne, Australia. Melbourne is a big city in the south-east of the country. My house is on a short street with houses along both sides and some tall buildings as well. Five minutes out the door there is a park, with grass, flowers and a creek running through it. School is a ten-minute walk from home; my dad drives to work and it takes him twenty minutes. The sea is not far from us, and on Saturdays we drive down to the beach. I like the place I live in very much. Where do you live?</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说我住在哪儿：“我住在＿＿。”<br><span class="en">I can say where I live.</span></li><li>我会说东、西、南、北，也会说东边、南边。<br><span class="en">I can say the four directions and use them with 边.</span></li><li>我会用“离”说远近：“大海离我家不远。”<br><span class="en">I can use 离 to say how far away something is.</span></li><li>我会说走路和坐车要几分钟。<br><span class="en">I can say how many minutes something takes on foot or by car.</span></li><li>我会说公园里有什么：草、花、树、小河。<br><span class="en">I can say what is in a park.</span></li><li>我会看中国的地图，说出北京、上海在哪一边。<br><span class="en">I can read a map of China and say where Beijing and Shanghai are.</span></li><li>我会写“在、住、澳、洲、海、山、城、市、地”。<br><span class="en">I can write this unit&#x27;s nine characters.</span></li><li>我会读《望天门山》。<br><span class="en">I can recite &#x27;Looking at Heaven&#x27;s Gate Mountain&#x27;.</span></li></ul>
-<p class="small">我最喜欢这一课：</p></div>
+<p class="small">这一课里，我最喜欢的一个字是＿＿。</p></div>
 <div class="block take_home"><h2>带回家 / Take home</h2>
-<h3>listen_speak</h3>
+<h3>听说 · Listening and speaking</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -2086,7 +2110,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>4</td><td>读课文，找一找明明住在哪儿、从家到学校要多久，再自己说一遍。</td><td>Read the text and find where Mingming lives and how long it takes him to get to school, then say it aloud on your own.</td></tr>
 <tr><td>5</td><td>说给家里人听：我住在＿＿，我家离学校＿＿。也可以自己录一遍。</td><td>Tell someone at home where you live and how far it is to school, or record yourself.</td></tr>
 </tbody></table>
-<h3>read_write</h3>
+<h3>读写 · Reading and writing</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -2120,6 +2144,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">西边有山，山上有很多树。</p><p class="py">Xībian yǒu shān, shān shàng yǒu hěn duō shù.</p>
 <p class="zh">小红说：“我家看不到海，可是开车半个小时就到海边了。”</p><p class="py">Xiǎohóng shuō: &quot;Wǒ jiā kàn bu dào hǎi, kěshì kāi chē bàn gè xiǎoshí jiù dào hǎibiān le.&quot;</p>
 <p class="zh">王老师说：“地图上，上面是北，下面是南，记住这一点。”</p><p class="py">Wáng lǎoshī shuō: &quot;Dìtú shàng, shàngmiàn shì běi, xiàmiàn shì nán, jìzhù zhè yì diǎn.&quot;</p>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 小红家的北边是什么？南边呢？</p><p class="en">What is north of Xiaohong&#x27;s house, and what is south?</p>
 <p class="zh">2. 小红家看得到海看不到？开车到海边要多长时间？</p><p class="en">Can Xiaohong see the sea from home, and how long does it take to get there?</p>
 <p class="zh">3. 说一说：地图上，上面是什么？左面是什么？</p><p class="en">Say it: on a map, what is at the top and what is on the left?</p>
@@ -2316,6 +2342,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">妈妈和我一共买了四样东西，用了六十块五，小票上写着六十元五角。</p><p class="py">Māma hé wǒ yígòng mǎi le sì yàng dōngxi, yòng le liùshí kuài wǔ, xiǎopiào shàng xiě zhe liùshí yuán wǔ jiǎo.</p>
 <p class="zh">回家的时候，妈妈说：“买东西要看两样：一样是钱，一样是东西好不好。”</p><p class="py">Huí jiā de shíhou, māma shuō: “Mǎi dōngxi yào kàn liǎng yàng: yí yàng shì qián, yí yàng shì dōngxi hǎo bu hǎo.”</p>
 <p class="zh">“便宜的东西不一定好，贵的也不一定好。”我把这两句话记住了。</p><p class="py">&quot;Piányi de dōngxi bù yídìng hǎo, guì de yě bù yídìng hǎo.&quot; Wǒ bǎ zhè liǎng jù huà jìzhù le.</p>
+<p class="endtext">课文完 · End of text</p>
+<h3>课文问题 / Questions about the text</h3>
 <p class="zh">1. 妈妈在市场买了什么？一共多少钱？</p><p class="en">What did Mum buy at the market, and how much did it come to?</p>
 <p class="zh">2. 那一件红色的衣服，先要多少钱？后来多少钱？</p><p class="en">How much was the red top at first, and how much in the end?</p>
 <p class="zh">3. 说一说：妈妈说买东西要看两样，是哪两样？</p><p class="en">Say it: Mum says there are two things to look at when you buy something — which two?</p></div>
@@ -2354,13 +2382,13 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，答一答 · 核心</div>
+<div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">听一听，答一答。老师读三句，你回答两个问题。</p><p class="en">Listen and answer. Your teacher reads three sentences; you answer two questions.</p>
 <p class="stem">? 这一本书多少钱？</p>
 <p class="stem">? 他找了多少钱？</p>
 </div>
 <div class="ex">
-<div class="exhead">2. 连一连 · 核心</div>
+<div class="exhead">2. 连一连 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">连一连。</p><p class="en">Match each word to its meaning.</p>
 <table class="">
 <thead><tr>
@@ -2379,7 +2407,7 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table>
 </div>
 <div class="ex">
-<div class="exhead">3. 填一填 · 核心</div>
+<div class="exhead">3. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：买 · 卖 · 要 · 找（每个字用一次，“卖”用两次）</p><p class="en">Fill each blank with 买, 卖, 要 or 找. Use each once — 卖 twice.</p>
 <p class="stem">· 妈妈去店里＿＿米和菜。</p>
 <p class="stem">· 这个店＿＿书，也＿＿本子。</p>
@@ -2387,7 +2415,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 我给他五十块，他＿＿我十块。</p>
 </div>
 <div class="ex">
-<div class="exhead">4. 填一填 · 核心</div>
+<div class="exhead">4. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：多 · 少 · 贵 · 便宜</p><p class="en">Fill each blank with 多, 少, 贵 or 便宜.</p>
 <p class="stem">· 这个店里的东西很＿＿，什么都有。</p>
 <p class="stem">· 我的钱很＿＿，只有十块。</p>
@@ -2395,17 +2423,17 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 小店的东西＿＿，大店的东西贵。</p>
 </div>
 <div class="ex">
-<div class="exhead">5. 找部首 · 核心</div>
+<div class="exhead">5. 找部首 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">找一找：下面哪些字里有“亻”？写出来。</p><p class="en">Which of these characters carry the person radical? Write them down.</p>
 <div class="opts"><span class="opt">便</span><span class="opt">住</span><span class="opt">你</span><span class="opt">他</span><span class="opt">们</span><span class="opt">块</span><span class="opt">贵</span><span class="opt">店</span></div>
 </div>
 <div class="ex">
-<div class="exhead">6. 排一排 · 核心</div>
+<div class="exhead">6. 排一排 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">排一排，说成一句话。</p><p class="en">Put these in order to make a sentence.</p>
-<p class="stem">· [&amp;#x27;多少钱&amp;#x27;, &amp;#x27;衣服&amp;#x27;, &amp;#x27;这&amp;#x27;, &amp;#x27;一件&amp;#x27;]</p>
+<div class="opts"><span class="opt">多少钱</span><span class="opt">衣服</span><span class="opt">这</span><span class="opt">一件</span></div>
 </div>
 <div class="ex">
-<div class="exhead">7. 对 / 不对 · 核心</div>
+<div class="exhead">7. 对 / 不对 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读课文，选一选：对 / 不对。</p><p class="en">Read the text, then choose 对 (true) or 不对 (false).</p>
 <p class="stem">· 妈妈在市场买了米、菜和肉。</p>
 <p class="stem">· 那一件衣服，妈妈用三十块买了。</p>
@@ -2414,7 +2442,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">对</span><span class="opt">不对</span></div>
 </div>
 <div class="ex">
-<div class="exhead">8. 读一读，答一答 · 核心</div>
+<div class="exhead">8. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读一读，写出来。</p><p class="en">Read each question and write the answer.</p>
 <p class="stem">? 妈妈在市场用了多少钱？</p>
 <p class="stem">? 那一件红色的衣服，最后多少钱？</p>
@@ -2422,7 +2450,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 妈妈和明明一共用了多少钱？</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 问一问，答一答 · 核心</div>
+<div class="exhead">9. 问一问，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">问一问，答一答。一个人买，一个人卖。</p><p class="en">Ask and answer in pairs — one buys, one sells.</p>
 <p class="stem">? 这一件多少钱？</p>
 <p class="stem">? 太贵了，便宜一点好不好？</p>
@@ -2430,7 +2458,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 我给你五十块，你找我多少？</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 选一选 · 拓展</div>
+<div class="exhead">10. 选一选 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">选一选：件 · 双 · 本 · 样（每个字用一次）</p><p class="en">Choose 件, 双, 本 or 样.</p>
 <p class="stem">· 一＿＿衣服</p>
 <p class="stem">· 一＿＿鞋</p>
@@ -2439,11 +2467,11 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">件</span><span class="opt">双</span><span class="opt">本</span><span class="opt">样</span></div>
 </div>
 <div class="ex">
-<div class="exhead">11. 写一写 · 拓展</div>
+<div class="exhead">11. 写一写 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">用下面的字，写四行：买 · 卖 · 钱 · 多 · 少 · 块 · 元 · 贵 · 要</p><p class="en">Write four lines of your own using this unit&#x27;s characters.</p>
 </div>
 <div class="ex">
-<div class="exhead">12. 翻译 · 拓展</div>
+<div class="exhead">12. 翻译 · 拓展 · <span class="skill">听说</span></div>
 <p class="zh">用中文说一说。</p><p class="en">Say each of these in Chinese.</p>
 <p class="stem">? How much is this one?</p>
 <p class="stem">? That is too expensive.</p>
@@ -2464,9 +2492,9 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">我叫明明。星期六早上，我和妈妈去买东西。我们先到大街上的一个市场。市场不大，可是东西很多。妈妈买了米、菜和肉，一共三十五块五。我看到一件红色的衣服，我问：“这一件多少钱？”卖东西的人说三十块。妈妈说太贵了，要便宜一点。他说二十五块，不能再少了，妈妈就买了。妈妈给他五十块，他找了我们二十五块。回家的时候，妈妈说：买东西要看两样，一样是钱，一样是好不好。</p><p class="py">Wǒ jiào Míngming. Xīngqīliù zǎoshang, wǒ hé māma qù mǎi dōngxi. Wǒmen xiān dào dàjiē shàng de yí gè shìchǎng. Shìchǎng bú dà, kěshì dōngxi hěn duō. Māma mǎi le mǐ, cài hé ròu, yígòng sānshíwǔ kuài wǔ. Wǒ kàndào yí jiàn hóngsè de yīfu, wǒ wèn: &quot;Zhè yí jiàn duōshao qián?&quot; Mài dōngxi de rén shuō sānshí kuài. Māma shuō tài guì le, yào piányi yìdiǎn. Tā shuō èrshíwǔ kuài, bù néng zài shǎo le, māma jiù mǎi le. Māma gěi tā wǔshí kuài, tā zhǎo le wǒmen èrshíwǔ kuài. Huí jiā de shíhou, māma shuō: Mǎi dōngxi yào kàn liǎng yàng, yíyàng shì qián, yíyàng shì hǎo bù hǎo.</p><p class="en">On Saturday morning Mum and I went shopping. We went first to a market on the main street. It is not big, but there is plenty in it. Mum bought rice, vegetables and meat, thirty-five fifty in all. I saw a red top and asked how much it was. The seller said thirty. Mum said that was too dear and asked for something off. He said twenty-five and not a yuan less, so Mum took it. She handed him fifty and he gave us twenty-five back. On the way home Mum said there are two things to look at when you buy something: the price, and whether it is any good.</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会问“这个多少钱”，也会回答。<br><span class="en">I can ask how much something is, and answer.</span></li><li>我会说钱：一块、五块五角、二十元。<br><span class="en">I can say prices in 块, 角 and 元.</span></li><li>我会说“太贵了”，也会说“便宜一点好不好”。<br><span class="en">I can say something is too dear and ask for a discount.</span></li><li>我会说一共多少钱，也会说找了我多少。<br><span class="en">I can say the total and say how much change I got.</span></li><li>我会用“一件”“一双”“一样”说东西。<br><span class="en">I can use 件, 双 and 样 to count things.</span></li><li>我会说中国的钱：人民币，有元、角、分。<br><span class="en">I can say what Chinese money is called and name its units.</span></li><li>我会写“买、卖、钱、多、少、块、元、贵、要”。<br><span class="en">I can write this unit&#x27;s nine characters.</span></li><li>我会读《金缕衣》。<br><span class="en">I can recite &#x27;The Robe Sewn with Gold Thread&#x27;.</span></li></ul>
-<p class="small">我最喜欢这一课：</p></div>
+<p class="small">这一课里，我最喜欢的一个字是＿＿。</p></div>
 <div class="block take_home"><h2>带回家 / Take home</h2>
-<h3>listen_speak</h3>
+<h3>听说 · Listening and speaking</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -2479,7 +2507,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>4</td><td>读课文，找一找小红想买什么、她有多少钱，再自己说一遍。</td><td>Read the text and find what Xiaohong wants to buy and how much money she has, then say it aloud on your own.</td></tr>
 <tr><td>5</td><td>说给家里人听：我今天要买＿＿，要＿＿块。也可以自己录一遍。</td><td>Tell someone at home what you would buy and what it would cost, or record yourself.</td></tr>
 </tbody></table>
-<h3>read_write</h3>
+<h3>读写 · Reading and writing</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -2513,6 +2541,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">她去书店买了那本书，还有两块。</p><p class="py">Tā qù shūdiàn mǎi le nà běn shū, hái yǒu liǎng kuài.</p>
 <p class="zh">小红说：“我的钱少，可是我买到了我最想要的东西。”</p><p class="py">Xiǎohóng shuō: “Wǒ de qián shǎo, kěshì wǒ mǎi dào le wǒ zuì xiǎng yào de dōngxi.”</p>
 <p class="zh">王老师说：“想要的东西多，钱又少，就要想一想：什么是我最想要的？”</p><p class="py">Wáng lǎoshī shuō: &quot;Xiǎng yào de dōngxi duō, qián yòu shǎo, jiù yào xiǎng yi xiǎng: Shénme shì wǒ zuì xiǎng yào de?&quot;</p>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 小红的钱是哪儿来的？</p><p class="en">Where did Xiaohong&#x27;s money come from?</p>
 <p class="zh">2. 书要多少钱？小红先有多少？后来有多少？</p><p class="en">How much was the book? How much did Xiaohong have at first, and how much later?</p>
 <p class="zh">3. 说一说：你有钱的时候，先买什么？</p><p class="en">Say it: when you have some money, what do you buy first?</p>
@@ -2713,6 +2743,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">龙舟很长，上面坐着十几个人。大家一起划，船就走得很快。</p><p class="py">Lóngzhōu hěn cháng, shàngmiàn zuòzhe shí jǐ gè rén. Dàjiā yìqǐ huá, chuán jiù zǒu de hěn kuài.</p>
 <p class="zh">王老师说：“端午节还有一件事情：记住一个人。他叫屈原。”</p><p class="py">Wáng lǎoshī shuō: &quot;Duānwǔjié hái yǒu yí jiàn shìqing: jìzhù yí gè rén. Tā jiào Qū Yuán.&quot;</p>
 <p class="zh">我问：“屈原是谁啊？”王老师说：“下一次再说屈原。”</p><p class="py">Wǒ wèn: &quot;Qū Yuán shì shéi a?&quot; Wáng lǎoshī shuō: &quot;Xià yí cì zài shuō Qū Yuán.&quot;</p>
+<p class="endtext">课文完 · End of text</p>
+<h3>课文问题 / Questions about the text</h3>
 <p class="zh">1. 中秋节是哪一天？那一天的月亮是什么样的？</p><p class="en">Which day is Mid-Autumn, and what is the moon like on that day?</p>
 <p class="zh">2. 月饼和粽子，哪一样是圆的？哪一样有甜的也有咸的？</p><p class="en">Which of the two is round — the mooncake or the rice dumpling? And which comes both sweet and savoury?</p>
 <p class="zh">3. 说一说：中秋节是农历八月十五，在澳洲是几月几号？</p><p class="en">Say it: Mid-Autumn falls on the fifteenth of the eighth lunar month — what date is that here this year?</p></div>
@@ -2750,13 +2782,13 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，答一答 · 核心</div>
+<div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">听一听，答一答。老师读三句，你回答两个问题。</p><p class="en">Listen and answer. Your teacher reads three sentences; you answer two questions.</p>
 <p class="stem">? 中秋节那一天，我们吃什么？</p>
 <p class="stem">? 端午节是哪一天？</p>
 </div>
 <div class="ex">
-<div class="exhead">2. 连一连 · 核心</div>
+<div class="exhead">2. 连一连 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">连一连。</p><p class="en">Match each word to its meaning.</p>
 <table class="">
 <thead><tr>
@@ -2775,7 +2807,7 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table>
 </div>
 <div class="ex">
-<div class="exhead">3. 填一填 · 核心</div>
+<div class="exhead">3. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读课文，填一填：圆 · 亮 · 甜 · 咸。每个字用一次。</p><p class="en">Read the text, then fill each blank with 圆, 亮, 甜 or 咸. Use each character once.</p>
 <p class="stem">· 月饼和月亮都是＿＿的。</p>
 <p class="stem">· 八月十五的晚上，月亮很＿＿。</p>
@@ -2783,7 +2815,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 爸爸喜欢＿＿的月饼。</p>
 </div>
 <div class="ex">
-<div class="exhead">4. 填一填 · 核心</div>
+<div class="exhead">4. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：过 · 吗 · 啊 · 事（有的字可以用两次）</p><p class="en">Fill each blank with 过, 吗, 啊 or 事.</p>
 <p class="stem">· 你家＿＿不＿＿中秋节？</p>
 <p class="stem">· 你吃过咸的月饼＿＿？</p>
@@ -2791,17 +2823,17 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 端午节还有一件＿＿情：记住一个人。</p>
 </div>
 <div class="ex">
-<div class="exhead">5. 找部首 · 核心</div>
+<div class="exhead">5. 找部首 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">找一找：下面哪些字是“囗”围起来的？写出来。</p><p class="en">Which of these characters are closed inside the enclosure 囗? Write them down.</p>
 <div class="opts"><span class="opt">圆</span><span class="opt">团</span><span class="opt">国</span><span class="opt">园</span><span class="opt">月</span><span class="opt">船</span><span class="opt">甜</span><span class="opt">亮</span></div>
 </div>
 <div class="ex">
-<div class="exhead">6. 排一排 · 核心</div>
+<div class="exhead">6. 排一排 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">排一排，说成一句话。</p><p class="en">Put these in order to make a sentence.</p>
-<p class="stem">· [&amp;#x27;最圆&amp;#x27;, &amp;#x27;月亮&amp;#x27;, &amp;#x27;八月十五&amp;#x27;, &amp;#x27;的&amp;#x27;]</p>
+<div class="opts"><span class="opt">最圆</span><span class="opt">月亮</span><span class="opt">八月十五</span><span class="opt">的</span></div>
 </div>
 <div class="ex">
-<div class="exhead">7. 对 / 不对 · 核心</div>
+<div class="exhead">7. 对 / 不对 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读课文，选一选：对 / 不对。</p><p class="en">Read the text, then choose 对 (true) or 不对 (false).</p>
 <p class="stem">· 中秋节在八月十五。</p>
 <p class="stem">· 在澳洲，中秋节的时候是秋天。</p>
@@ -2810,7 +2842,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">对</span><span class="opt">不对</span></div>
 </div>
 <div class="ex">
-<div class="exhead">8. 读一读，答一答 · 核心</div>
+<div class="exhead">8. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读一读，写出来。</p><p class="en">Read each question and write the answer.</p>
 <p class="stem">? 中秋节是哪一天？端午节是哪一天？</p>
 <p class="stem">? 中秋节的晚上，一家人在一起做什么？</p>
@@ -2818,7 +2850,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 端午节记住的是谁？</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 问一问，答一答 · 核心</div>
+<div class="exhead">9. 问一问，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">问一问，答一答。两个人一起说。</p><p class="en">Ask and answer in pairs.</p>
 <p class="stem">? 你家过中秋节吗？</p>
 <p class="stem">? 你喜欢甜的月饼，还是咸的月饼？</p>
@@ -2826,7 +2858,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 中秋节的晚上，你和谁在一起？</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 选一选 · 拓展</div>
+<div class="exhead">10. 选一选 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">选一选：月 · 日 · 节 · 天（有的字可以用两次）</p><p class="en">Choose 月, 日, 节 or 天. Some options may be used twice.</p>
 <p class="stem">· 八＿＿十五是中秋节。</p>
 <p class="stem">· 五月五＿＿是端午节。</p>
@@ -2835,11 +2867,11 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">月</span><span class="opt">日</span><span class="opt">节</span><span class="opt">天</span></div>
 </div>
 <div class="ex">
-<div class="exhead">11. 写一写 · 拓展</div>
+<div class="exhead">11. 写一写 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">用下面的字，写四行：月 · 饼 · 甜 · 船 · 圆 · 团 · 过 · 亮 · 吗</p><p class="en">Write four lines of your own using this unit&#x27;s characters.</p>
 </div>
 <div class="ex">
-<div class="exhead">12. 翻译 · 拓展</div>
+<div class="exhead">12. 翻译 · 拓展 · <span class="skill">听说</span></div>
 <p class="zh">用中文说一说。</p><p class="en">Say each of these in Chinese.</p>
 <p class="stem">? Tonight&amp;#x27;s moon is very round.</p>
 <p class="stem">? Does your family celebrate Mid-Autumn?</p>
@@ -2860,9 +2892,9 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">八月十五是中秋节。这一天的月亮最圆，也最亮。中秋节的晚上，我们一家人坐在院子里，一起吃月饼，看月亮。妈妈说：月饼是圆的，月亮也是圆的，一家人在一起，就叫团圆。月饼有甜的，也有咸的，我喜欢甜的。五月五日是端午节。那一天我们吃粽子，去河边看赛龙舟。龙舟很长，上面坐着十几个人，大家一起划，船就走得很快。王老师说，端午节还要记住一个人，他叫屈原。</p><p class="py">Bāyuè shíwǔ shì Zhōngqiūjié. Zhè yì tiān de yuèliang zuì yuán, yě zuì liàng. Zhōngqiūjié de wǎnshang, wǒmen yìjiārén zuò zài yuànzi lǐ, yìqǐ chī yuèbǐng, kàn yuèliang. Māma shuō: Yuèbǐng shì yuán de, yuèliang yě shì yuán de, yìjiārén zài yìqǐ, jiù jiào tuányuán. Yuèbǐng yǒu tián de, yě yǒu xián de, wǒ xǐhuan tián de. Wǔyuè wǔrì shì Duānwǔjié. Nà yì tiān wǒmen chī zòngzi, qù hébiān kàn sài lóngzhōu. Lóngzhōu hěn cháng, shàngmiàn zuòzhe shí jǐ gè rén, dàjiā yìqǐ huá, chuán jiù zǒu de hěn kuài. Wáng lǎoshī shuō, Duānwǔjié hái yào jìzhù yí gè rén, tā jiào qū yuán.</p><p class="en">The fifteenth of the eighth month is Mid-Autumn. The moon that day is the roundest and the brightest of the year. On Mid-Autumn evening our family sits in the yard together, eats mooncakes and looks at the moon. Mum says a mooncake is round and the moon is round, and a family all in one place is round too — that is 团圆. Mooncakes come sweet and savoury; I like the sweet ones. The fifth of the fifth month is the Dragon Boat Festival. On that day we eat 粽子 and go down to the river to watch the dragon boats. A dragon boat is long, with a dozen or so people aboard; when they all move together the boat goes very fast. Teacher Wang says there is someone to remember at the Dragon Boat Festival too, a man called Qu Yuan.</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说中秋节是哪一天，端午节是哪一天。<br><span class="en">I can say which day Mid-Autumn falls on and which day the Dragon Boat Festival falls on.</span></li><li>我会说中秋节吃什么、做什么。<br><span class="en">I can say what people eat and do at Mid-Autumn.</span></li><li>我会说端午节吃什么、看什么。<br><span class="en">I can say what people eat and watch at the Dragon Boat Festival.</span></li><li>我会说“团圆”是什么意思。<br><span class="en">I can say what 团圆 means.</span></li><li>我会用“吗”问问题：“你家过中秋节吗？”<br><span class="en">I can ask a question with 吗.</span></li><li>我会说月饼有甜的，也有咸的。<br><span class="en">I can say mooncakes come both sweet and savoury.</span></li><li>我会说端午节要记住一个人，他叫屈原。<br><span class="en">I can say that Dragon Boat Festival remembers one man, and that his name is Qu Yuan.</span></li><li>我会写“月、饼、甜、船、圆、团、过、亮、吗”。<br><span class="en">I can write this unit&#x27;s nine characters.</span></li><li>我会读《十五夜望月》。<br><span class="en">I can read &#x27;Looking at the Moon on the Fifteenth Night&#x27;.</span></li></ul>
-<p class="small">我最喜欢这一课：</p></div>
+<p class="small">这一课里，我最喜欢的一个字是＿＿。</p></div>
 <div class="block take_home"><h2>带回家 / Take home</h2>
-<h3>listen_speak</h3>
+<h3>听说 · Listening and speaking</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -2875,7 +2907,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>4</td><td>读课文，找一找中秋节和端午节各吃什么，再自己说一遍。</td><td>Read the text and find what people eat at Mid-Autumn and at the Dragon Boat Festival, then say it aloud on your own.</td></tr>
 <tr><td>5</td><td>说给家里人听：中秋节在＿＿，我们吃＿＿；端午节在＿＿，我们吃＿＿。也可以自己录一遍。</td><td>Tell someone at home when each festival falls and what is eaten at each, or record yourself.</td></tr>
 </tbody></table>
-<h3>read_write</h3>
+<h3>读写 · Reading and writing</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -2909,6 +2941,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">鱼吃了米，就不吃屈原了。</p><p class="py">Yú chī le mǐ, jiù bù chī Qū Yuán le.</p>
 <p class="zh">后来，人们用米做粽子，一个一个包好，放到河里去。年年都做。</p><p class="py">Hòulái, rénmen yòng mǐ zuò zòngzi, yí gè yí gè bāo hǎo, fàng dào hé lǐ qù. Nián nián dōu zuò.</p>
 <p class="zh">今天，我们过端午节，吃粽子，看赛龙舟，就是为了记住这个人。</p><p class="py">Jīntiān, wǒmen guò Duānwǔjié, chī zòngzi, kàn sài lóngzhōu, jiùshì wèi le jìzhù zhège rén.</p>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 屈原是哪一天走到河里去的？</p><p class="en">On which day did Qu Yuan go into the river?</p>
 <p class="zh">2. 国里的人为什么把米放在水里？</p><p class="en">Why did people put rice into the water?</p>
 <p class="zh">3. 说一说：我们今天吃粽子，是为了记住谁？</p><p class="en">Say it: who are we remembering when we eat 粽子 today?</p>
@@ -3097,6 +3131,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">我们班还有很多同学。有的高，有的矮；有的爱说话，有的爱笑。</p><p class="py">Wǒmen bān hái yǒu hěn duō tóngxué. Yǒude gāo, yǒude ǎi; yǒude ài shuōhuà, yǒude ài xiào.</p>
 <p class="zh">下课的时候大家一起玩，谁也不想回教室。</p><p class="py">Xiàkè de shíhou dàjiā yìqǐ wán, shéi yě bù xiǎng huí jiàoshì.</p>
 <p class="zh">我想：有朋友，什么事都好办。</p><p class="py">Wǒ xiǎng: yǒu péngyou, shénme shì dōu hǎobàn.</p>
+<p class="endtext">课文完 · End of text</p>
+<h3>课文问题 / Questions about the text</h3>
 <p class="zh">1. 小红和明明，谁高一点？</p><p class="en">Which of the two is taller, Xiaohong or Mingming?</p>
 <p class="zh">2. 他们两个人，哪些地方不一样？哪些地方一样？</p><p class="en">In what ways are the two of them different, and in what ways the same?</p>
 <p class="zh">3. 说一说：王老师说的好朋友，是什么样的？</p><p class="en">Say it: what does Teacher Wang say a good friend is like?</p></div>
@@ -3129,13 +3165,13 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex">
-<div class="exhead">1. 听一听，答一答 · 核心</div>
+<div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">听一听，答一答。老师读三句，你回答两个问题。</p><p class="en">Listen and answer. Your teacher reads three sentences; you answer two questions.</p>
 <p class="stem">? 谁高一点？</p>
 <p class="stem">? 小红很会做什么？</p>
 </div>
 <div class="ex">
-<div class="exhead">2. 连一连 · 核心</div>
+<div class="exhead">2. 连一连 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">连一连。</p><p class="en">Match each word to its meaning.</p>
 <table class="">
 <thead><tr>
@@ -3154,7 +3190,7 @@ table.lexicon td { font-size: 1.05rem; }
 </tbody></table>
 </div>
 <div class="ex">
-<div class="exhead">3. 填一填 · 核心</div>
+<div class="exhead">3. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：矮 · 很 · 比（每个字可以用两次）</p><p class="en">Fill each blank with 矮, 很 or 比. Each may be used twice.</p>
 <p class="stem">· 小红＿＿我高一点。</p>
 <p class="stem">· 我不＿＿，可是小红＿＿我高。</p>
@@ -3162,7 +3198,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 我们班有的高，有的＿＿。</p>
 </div>
 <div class="ex">
-<div class="exhead">4. 填一填 · 核心</div>
+<div class="exhead">4. 填一填 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">填一填：会 · 帮 · 和 · 喜欢</p><p class="en">Fill each blank with 会, 帮, 和 or 喜欢.</p>
 <p class="stem">· 我不＿＿写的字，小红教我。</p>
 <p class="stem">· 我不会的时候，她＿＿我。</p>
@@ -3170,17 +3206,17 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 我最＿＿和朋友一起玩。</p>
 </div>
 <div class="ex">
-<div class="exhead">5. 找部首 · 核心</div>
+<div class="exhead">5. 找部首 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">找一找：下面哪些字里有“又”？写出来。</p><p class="en">Which of these characters have 又 in them? Write them down.</p>
 <div class="opts"><span class="opt">友</span><span class="opt">对</span><span class="opt">发</span><span class="opt">欢</span><span class="opt">朋</span><span class="opt">高</span><span class="opt">很</span><span class="opt">会</span></div>
 </div>
 <div class="ex">
-<div class="exhead">6. 排一排 · 核心</div>
+<div class="exhead">6. 排一排 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">排一排，说成一句话。</p><p class="en">Put these in order to make a sentence.</p>
-<p class="stem">· [&amp;#x27;高一点&amp;#x27;, &amp;#x27;比我&amp;#x27;, &amp;#x27;小红&amp;#x27;]</p>
+<div class="opts"><span class="opt">高一点</span><span class="opt">比我</span><span class="opt">小红</span></div>
 </div>
 <div class="ex">
-<div class="exhead">7. 对 / 不对 · 核心</div>
+<div class="exhead">7. 对 / 不对 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读课文，选一选：对 / 不对。</p><p class="en">Read the text, then choose 对 (true) or 不对 (false).</p>
 <p class="stem">· 明明比小红高。</p>
 <p class="stem">· 小红很会画画，明明很会打球。</p>
@@ -3189,7 +3225,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">对</span><span class="opt">不对</span></div>
 </div>
 <div class="ex">
-<div class="exhead">8. 读一读，答一答 · 核心</div>
+<div class="exhead">8. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">读一读，写出来。</p><p class="en">Read each question and write the answer.</p>
 <p class="stem">? 明明和小红，谁高一点？</p>
 <p class="stem">? 小红很会做什么？明明很会做什么？</p>
@@ -3197,7 +3233,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 王老师说，好朋友是什么样的？</p>
 </div>
 <div class="ex">
-<div class="exhead">9. 问一问，答一答 · 核心</div>
+<div class="exhead">9. 问一问，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">问一问，答一答。两个人一起说。</p><p class="en">Ask and answer in pairs.</p>
 <p class="stem">? 你有几个好朋友？</p>
 <p class="stem">? 你的好朋友比你高，还是比你矮？</p>
@@ -3205,7 +3241,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 你的朋友帮过你什么？</p>
 </div>
 <div class="ex">
-<div class="exhead">10. 选一选 · 拓展</div>
+<div class="exhead">10. 选一选 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">选一选：和 · 很 · 会 · 也</p><p class="en">Choose 和, 很, 会 or 也.</p>
 <p class="stem">· 我＿＿小红是同学。</p>
 <p class="stem">· 她的画画得＿＿好。</p>
@@ -3214,11 +3250,11 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="opts"><span class="opt">和</span><span class="opt">很</span><span class="opt">会</span><span class="opt">也</span></div>
 </div>
 <div class="ex">
-<div class="exhead">11. 写一写 · 拓展</div>
+<div class="exhead">11. 写一写 · 拓展 · <span class="skill">读写</span></div>
 <p class="zh">用下面的字，写四行：朋 · 友 · 高 · 矮 · 和 · 很 · 喜 · 欢 · 会</p><p class="en">Write four lines of your own using this unit&#x27;s characters.</p>
 </div>
 <div class="ex">
-<div class="exhead">12. 翻译 · 拓展</div>
+<div class="exhead">12. 翻译 · 拓展 · <span class="skill">听说</span></div>
 <p class="zh">用中文说一说。</p><p class="en">Say each of these in Chinese.</p>
 <p class="stem">? She is a little taller than me.</p>
 <p class="stem">? We are classmates, and good friends too.</p>
@@ -3239,9 +3275,9 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">小红是我最好的朋友。我们是同学，也是好朋友。小红比我高一点，我不矮，可是她比我高。我们两个人不一样：我很会打球，她很会画画。我喜欢在外面跑，她喜欢在教室里读书。可是我们也有一样的地方：都喜欢吃甜的，都不喜欢下雨天。上课的时候她坐在我的左边，我不会写的字，她教我。她打球打得不好，我就帮她。王老师说：好朋友就是这样，你会的你帮他，他会的他帮你。我自己想：有朋友，什么事情都好办。</p><p class="py">Xiǎohóng shì wǒ zuì hǎo de péngyou. Wǒmen shì tóngxué, yě shì hǎo péngyou. Xiǎohóng bǐ wǒ gāo yìdiǎn, wǒ bù ǎi, kěshì tā bǐ wǒ gāo. Wǒmen liǎng gè rén bù yíyàng: wǒ hěn huì dǎqiú, tā hěn huì huàhuà. Wǒ xǐhuan zài wàimiàn pǎo, tā xǐhuan zài jiàoshì lǐ dúshū. Kěshì wǒmen yě yǒu yíyàng de dìfang: dōu xǐhuan chī tián de, dōu bù xǐhuan xià yǔ tiān. Shàngkè de shíhou tā zuò zài wǒ de zuǒbian, wǒ bú huì xiě de zì, tā jiāo wǒ. Tā dǎqiú dǎ de bù hǎo, wǒ jiù bāng tā. Wáng lǎoshī shuō: hǎo péngyou jiù shì zhèyàng, nǐ huì de nǐ bāng tā, tā huì de tā bāng nǐ. Wǒ zìjǐ xiǎng: yǒu péngyou, shénme shìqing dōu hǎobàn.</p><p class="en">Xiaohong is my best friend. We are classmates and good friends too. She is a little taller than me — I am not short, but she is taller. The two of us are not alike: I am good at ball games and she is good at drawing. I like running about outside and she likes reading in the classroom. But we are alike in some things too: we both like sweet food and neither of us likes rainy days. She sits on my left in class and teaches me the characters I cannot write. She is not much good at ball, so I help her with that. Teacher Wang says that is what a good friend is: you help them with what you can do, and they help you with what they can do. I think to myself: with a friend, everything is easy to manage.</p></div>
 <div class="block i_can"><h2>这一课我会 / I can</h2>
 <ul class="ican"><li>我会说我的朋友叫什么，是不是我的同学。<br><span class="en">I can say who my friend is and whether they are a classmate.</span></li><li>我会用“比”说高矮：他比我高，我比他矮。<br><span class="en">I can compare heights with 比.</span></li><li>我会说“我很会＿＿”，也会说“我不会＿＿”。<br><span class="en">I can say what I am good at and what I cannot do.</span></li><li>我会用“和”把两个人放在一句话里。<br><span class="en">I can join two people in one sentence with 和.</span></li><li>我会说“我喜欢＿＿”和“我不喜欢＿＿”。<br><span class="en">I can say what I like and dislike.</span></li><li>我会说朋友怎么帮我，我怎么帮朋友。<br><span class="en">I can say how a friend helps me and how I help them.</span></li><li>我会说一个人很聪明。<br><span class="en">I can say that someone is clever.</span></li><li>我会写“朋、友、高、矮、和、很、喜、欢、会”。<br><span class="en">I can write this unit&#x27;s nine characters.</span></li><li>我会读《赠汪伦》。<br><span class="en">I can read &#x27;For Wang Lun&#x27;.</span></li></ul>
-<p class="small">我最喜欢这一课：</p></div>
+<p class="small">这一课里，我最喜欢的一个字是＿＿。</p></div>
 <div class="block take_home"><h2>带回家 / Take home</h2>
-<h3>listen_speak</h3>
+<h3>听说 · Listening and speaking</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -3254,7 +3290,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>4</td><td>读课文，找一找明明的好朋友是谁、他们一起做什么，再自己说一遍。</td><td>Read the text and find who Mingming’s best friend is and what they do together, then say it aloud on your own.</td></tr>
 <tr><td>5</td><td>说给家里人听：我很会＿＿，我的朋友很会＿＿。也可以自己录一遍。</td><td>Tell someone at home what you are good at and what your friend is good at, or record yourself.</td></tr>
 </tbody></table>
-<h3>read_write</h3>
+<h3>读写 · Reading and writing</h3>
 <table class="">
 <thead><tr>
 <th>Day</th>
@@ -3289,6 +3325,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">现在下课的时候，他和我们一起打球。</p><p class="py">Xiànzài xiàkè de shíhou, tā hé wǒmen yìqǐ dǎqiú.</p>
 <p class="zh">他很聪明，中文很好，还会帮我们读课文。</p><p class="py">Tā hěn cōngming, Zhōngwén hěn hǎo, hái huì bāng wǒmen dú kèwén.</p>
 <p class="zh">王老师说：“朋友不是一天就有的。你走一步，他也走一步。”</p><p class="py">Wáng lǎoshī shuō: &quot;Péngyou bú shì yì tiān jiù yǒu de. Nǐ zǒu yí bù, tā yě zǒu yí bù.&quot;</p>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 新同学是从哪里来的？他来了多长时间？</p><p class="en">Where has the new classmate come from, and how long has he been here?</p>
 <p class="zh">2. 小红做了什么？后来这个新同学怎么样了？</p><p class="en">What did Xiaohong do, and what happened to the new classmate after that?</p>
 <p class="zh">3. 说一说：王老师说“你走一步，他也走一步”，是什么意思？</p><p class="en">Say it: what does Teacher Wang mean by &#x27;you take a step and he takes a step&#x27;?</p>
@@ -4008,7 +4046,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>7</td><td>囗</td><td>国 园 圆 团</td></tr>
 <tr><td>8</td><td>又</td><td>友 对 发 欢</td></tr>
 </tbody></table>
-<h2>支持字</h2>
+<h2>带拼音的字</h2>
 <table class="">
 <thead><tr>
 <th>课</th>
