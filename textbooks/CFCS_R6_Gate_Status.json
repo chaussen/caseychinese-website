@@ -34,7 +34,7 @@
    "book": "b2",
    "content_sha256": "9d3b5d3b297258344216858ce25682294d31248b808e1e92851c332cba5db678",
    "language": {
-    "content_sha256": null,
+    "content_sha256": "9d3b5d3b297258344216858ce25682294d31248b808e1e92851c332cba5db678",
     "reviewed_content_sha256": "9d3b5d3b297258344216858ce25682294d31248b808e1e92851c332cba5db678",
     "open_A": 0,
     "open_B": 0,
@@ -42,7 +42,7 @@
     "reviewer": "language agent",
     "date": "2026-12-19",
     "verdict": "PASS",
-    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true."
+    "note": "PASS with no patches for B2; reviewed hash equals the current content hash."
    },
    "structure": {
     "verdict": "PASS",
@@ -56,7 +56,7 @@
     "date": "2026-12-19",
     "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent."
    },
-   "publishable": false
+   "publishable": true
   },
   {
    "book": "b3",
