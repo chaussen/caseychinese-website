@@ -58,7 +58,7 @@ Setting: 在学校里，明明和小红见到王老师。 Gone: 你会说什么�
 
 Still needed, before signing:
 
-1. **Language agent:** review the 51 new strings (`CFCS_Language_Agent_Brief_Run2.md`) and confirm B3 and B4 by delta. Its verdict outranks this run on wording.
+1. **Language agent:** review the changed strings (`CFCS_Language_Agent_Brief_Run2.md`, list in `_run2/language_review_strings.jsonl`) and confirm B3 and B4 by delta. Its verdict outranks this run on wording.
 2. **An independent pedagogy read:** this run wrote and reviewed in one session, so its pedagogy verdict is a self-review (`independent: false`). Any second reader that did not write the change, run by `CFCS_Pedagogy_Reviewer.md`, can confirm it.
 
 Your signature then:
