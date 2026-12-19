@@ -4391,7 +4391,7 @@
        "paragraphs_zh": [
         "我叫明明。我会说一、二、三、四、五、六、七、八、九、十。",
         "小红是我同学。小红说：“我家有七口人。”我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。",
-        "我有十张卡片。三张是红色的，两张是黄色的，还有五张是绿色的。",
+        "我有十张卡片。三张是红色的，两张是黄色的，三张是绿色的，一张是白色的，一张是黑色的。",
         "小红问我：“那个是什么颜色？”我说：“那个是蓝色的。”",
         "第一张是白色的，第二张是黑色的。小红问我：“你想要哪一张？”我说：“我要白色的。”",
         "老师说：“数一数，你们有多少张？”我们数：一、二、三……十。我们都说对了！"
@@ -4399,7 +4399,7 @@
        "paragraphs_pinyin": [
         "Wǒ jiào Míngming. Wǒ huì shuō yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí.",
         "Xiǎohóng shì wǒ tóngxué. Xiǎohóng shuō: “Wǒ jiā yǒu qī kǒu rén.” Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi, hái yǒu wǒ.",
-        "Wǒ yǒu shí zhāng kǎpiàn. Sān zhāng shì hóngsè de, liǎng zhāng shì huángsè de, hái yǒu wǔ zhāng shì lǜsè de.",
+        "Wǒ yǒu shí zhāng kǎpiàn. Sān zhāng shì hóngsè de, liǎng zhāng shì huángsè de, sān zhāng shì lǜsè de, yì zhāng shì báisè de, yì zhāng shì hēisè de.",
         "Xiǎohóng wèn wǒ: “Nàge shì shénme yánsè?” Wǒ shuō: “Nàge shì lánsè de.”",
         "Dì-yī zhāng shì báisè de, dì-èr zhāng shì hēisè de. Xiǎohóng wèn wǒ: “Nǐ xiǎng yào nǎ yì zhāng?” Wǒ shuō: “Wǒ yào báisè de.”",
         "Lǎoshī shuō: “Shǔ yi shǔ, nǐmen yǒu duōshao zhāng?” Wǒmen shǔ: yī, èr, sān…… shí. Wǒmen dōu shuō duì le!"
@@ -4828,11 +4828,11 @@
          "prompt_zh": "抄写：把课文里的两句话，抄在本子上。",
          "prompt_en": "Copy these two sentences from the text into your notebook, neatly.",
          "stem_zh": [
-          "我有十张卡片。三张是红色的，两张是黄色的，还有五张是绿色的。",
+          "我有十张卡片。三张是红色的，两张是黄色的，三张是绿色的，一张是白色的，一张是黑色的。",
           "小红问我：“那个是什么颜色？”我说：“那个是蓝色的。”"
          ],
          "answer": [
-          "我有十张卡片。三张是红色的，两张是黄色的，还有五张是绿色的。",
+          "我有十张卡片。三张是红色的，两张是黄色的，三张是绿色的，一张是白色的，一张是黑色的。",
           "小红问我：“那个是什么颜色？”我说：“那个是蓝色的。”"
          ],
          "stream": "core",
@@ -4979,9 +4979,9 @@
         }
        ],
        "say_model": {
-        "zh": "我有十张卡片。三张是红色的，两张是黄色的，还有五张是绿色的。我很喜欢红色。你有几张？",
-        "pinyin": "Wǒ yǒu shí zhāng kǎpiàn. Sān zhāng shì hóngsè de, liǎng zhāng shì huángsè de, hái yǒu wǔ zhāng shì lǜsè de. Wǒ hěn xǐhuan hóngsè. Nǐ yǒu jǐ zhāng?",
-        "en": "I have ten cards. Three are red, two are yellow and five are green. I like red very much. How many have you got?"
+        "zh": "我有十张卡片。三张是红色的，两张是黄色的，三张是绿色的，一张是白色的，一张是黑色的。我很喜欢红色。你有几张？",
+        "pinyin": "Wǒ yǒu shí zhāng kǎpiàn. Sān zhāng shì hóngsè de, liǎng zhāng shì huángsè de, sān zhāng shì lǜsè de, yì zhāng shì báisè de, yì zhāng shì hēisè de. Wǒ hěn xǐhuan hóngsè. Nǐ yǒu jǐ zhāng?",
+        "en": "I have ten cards. Three are red, two are yellow, three are green, one is white and one is black. I like red very much. How many have you got?"
        },
        "minimum": {
         "zh": "每人都要说：“我有……张。”“我喜欢……色。”",
@@ -4991,9 +4991,9 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "你好！我叫明明。我会数一到十：一、二、三、四、五、六、七、八、九、十。我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。我有十张卡片：三张红色的，两张黄色的，还有五张绿色的。我很喜欢红色，我同学小红也喜欢红色。你喜欢什么颜色？",
-        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Wǒ huì shǔ yī dào shí: yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí. Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi, hái yǒu wǒ. Wǒ yǒu shí zhāng kǎpiàn: sān zhāng hóngsè de, liǎng zhāng huángsè de, hái yǒu wǔ zhāng lǜsè de. Wǒ hěn xǐhuan hóngsè, wǒ tóngxué Xiǎohóng yě xǐhuan hóngsè. Nǐ xǐhuan shénme yánsè?",
-        "en": "Hello! My name is Mingming. I can count from one to ten: one, two, three, four, five, six, seven, eight, nine, ten. There are five of us at home: Dad, Mum, my older brother, my younger brother and me. I have ten cards — three red, two yellow and five green. Red is my favourite, and my classmate Xiaohong likes red too. What colour do you like?"
+        "zh": "你好！我叫明明。我会数一到十：一、二、三、四、五、六、七、八、九、十。我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。我有十张卡片：三张红色的，两张黄色的，三张绿色的，一张白色的，一张黑色的。我很喜欢红色，我同学小红也喜欢红色。你喜欢什么颜色？",
+        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Wǒ huì shǔ yī dào shí: yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí. Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi, hái yǒu wǒ. Wǒ yǒu shí zhāng kǎpiàn: sān zhāng hóngsè de, liǎng zhāng huángsè de, sān zhāng lǜsè de, yì zhāng báisè de, yì zhāng hēisè de. Wǒ hěn xǐhuan hóngsè, wǒ tóngxué Xiǎohóng yě xǐhuan hóngsè. Nǐ xǐhuan shénme yánsè?",
+        "en": "Hello! My name is Mingming. I can count from one to ten: one, two, three, four, five, six, seven, eight, nine, ten. There are five of us at home: Dad, Mum, my older brother, my younger brother and me. I have ten cards — three red, two yellow, three green, one white and one black. Red is my favourite, and my classmate Xiaohong likes red too. What colour do you like?"
        }
       },
       {
@@ -9890,11 +9890,11 @@
          "prompt_en": "Copy these two sentences from the text into your notebook, neatly.",
          "stem_zh": [
           "米饭很香，也很好吃。",
-          "米饭很香，也很好吃。我吃了两碗。"
+          "我吃了两碗。"
          ],
          "answer": [
           "米饭很香，也很好吃。",
-          "米饭很香，也很好吃。我吃了两碗。"
+          "我吃了两碗。"
          ],
          "stream": "core",
          "answer_note": {
