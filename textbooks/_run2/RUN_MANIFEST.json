@@ -18,5 +18,36 @@
   "instruction": 8,
   "teacher key": 8
  },
- "baseline": "_run2/baseline/ (content files and hashes at HEAD 313ec85)"
+ "baseline": "_run2/baseline/ (content files and hashes at HEAD 313ec85)",
+ "run_2b": {
+  "date": "2026-12-19",
+  "subagents": [
+   {
+    "role": "pedagogy reviewer, independent full read 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "language agent, check of 71 run-2b fields",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "language agent, confirmation of 45 fields",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "pedagogy reviewer, independent full read 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "language agent, final check of 36 round-2 fields",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "pedagogy reviewer, delta confirmation of 97 fields",
+    "model": "claude-opus-5-5"
+   }
+  ],
+  "authorisation": "John, 19 Dec 2026: \"Opus is fine for tasks\"",
+  "author_session": "claude-opus-5-5 (no subagent edited files)"
+ }
 }

@@ -38,12 +38,6 @@
    "reason": "他不在，你就再走一次 is generic 'you' in a recount of how children used to play."
   },
   {
-   "locator": "B4U2 extension.reading.paragraphs_zh[1]",
-   "code": "D11-B",
-   "verdict": "not a defect",
-   "reason": "你 is inside the grandfather's reported words."
-  },
-  {
    "locator": "B4U7 extension.reading.paragraphs_zh[7]",
    "code": "D11-B",
    "verdict": "not a defect",
@@ -60,6 +54,24 @@
    "code": "D11-B",
    "verdict": "not a defect",
    "reason": "你说的是你自己的事 is generic 'you' in the narrator's lesson learned."
+  },
+  {
+   "locator": "B1U7 review.say_prompts[2]",
+   "code": "D14-B",
+   "verdict": "not a defect",
+   "reason": "里 is a Book 1 instruction-lexicon character, printed with pinyin; the prompt reviews U6 (food)."
+  },
+  {
+   "locator": "B4U2 extension.reading.paragraphs_zh[1]",
+   "code": "D11-B",
+   "verdict": "not a defect",
+   "reason": "说一说 is the narrator's verb (看完了才好说一说: talk it over after watching), not a prompt to the reader. Reason corrected after the independent read."
+  },
+  {
+   "locator": "B2U1 review.say_prompts[1]",
+   "code": "D14-B",
+   "verdict": "not a defect",
+   "reason": "时候 is already familiar from Book 1 (about 20 occurrences); the prompt reviews B1U8 (New Year). Wording chosen by the language agent, which outranks the pedagogy reviewer on wording. (Reason corrected after the second independent read.)"
   }
  ]
 }

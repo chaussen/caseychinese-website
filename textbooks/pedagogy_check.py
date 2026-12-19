@@ -9,6 +9,9 @@ What it locates (the codes match the reviewer contract and Oracle D11, D13, D14)
 
   D14-A  the first unit of the series carries a review block, or words that
          assume earlier learning (学过, 复习, 还记得, 上一课 ...)
+  D14-B  a review say_prompt uses a character this unit introduces (core, extension
+         or recognise) that has not appeared in an earlier unit's 课文 or cards
+  D14-C  a review find_task that does not point at the previous unit (上一课)
   D11-A  a dialogue where one speaker has two turns in a row
   D11-B  a text that talks to the reader (你/你们/你呢/请你/说一说 ...) outside
          quoted speech, in a text type whose convention does not address a
@@ -17,6 +20,8 @@ What it locates (the codes match the reviewer contract and Oracle D11, D13, D14)
   D11-D  a `setting` that asks a question instead of describing the scene
   D11-E  a `text_type` outside the band's list in CFCS_Pedagogy_Reviewer.md §3
   D2-Q   a copy task (抄一抄) quotes a sentence that is not in its own 课文
+  M10    a must-know word that is never read or practised in its unit (not in
+         the 课文, the 拓展阅读 or any exercise), John's observation M10
   D13-T  a grammar pattern in a student-facing text before the band (or, in
          Book 1, the unit) where grammar_sequence.json first allows it
 
@@ -36,7 +41,7 @@ import sys
 BASE = os.path.dirname(os.path.abspath(__file__))
 HAN = re.compile(r'[\u4e00-\u9fff]')
 QUOTE = re.compile(r'[“"「][^”"」]*[”"」]')
-BACKREF = re.compile(r'复习|学过|还记得|上一课|上一次学|以前学的|前面学的')
+BACKREF = re.compile(r'复习|学过|还记得|上一课|上一次学|以前学的|前面学的|已经会|会说的中文|会说什么中文')
 READER = re.compile(r'你|您|请你|说一说|画一画|写一写')
 READER_TYPES_OK = {'letter', 'speech', 'article', 'presentation'}
 
@@ -101,6 +106,7 @@ def main():
     def loc(code, where, msg):
         found.append((code, where, msg))
 
+    seen = set()
     for b in (1, 2, 3, 4):
         units = load(b)['bands'][0]['units']
         for u in units:
@@ -114,9 +120,29 @@ def main():
             if b == 1 and n == 1:
                 if 'review' in bb:
                     loc('D14-A', w, 'first unit of the series has a review block')
-                for k, s in student_strings(u):
+                for k, s in student_strings(u) + [(f'take_home.tracks[{i}].days[{j}]', dd['task_zh'])
+                                                  for i, tr in enumerate(bb['take_home']['tracks'])
+                                                  for j, dd in enumerate(tr['days'])]:
                     if BACKREF.search(s):
                         loc('D14-A', f'{w} {k}', f'assumes earlier learning: {s[:40]}')
+
+            # D14-B, D14-C (added after the independent read of run 2b)
+            if 'review' in bb:
+                here = set(c['character'] for c in bb['characters_core']['cards']) \
+                    | set(c['character'] for c in bb['extension']['cards']) \
+                    | set(bb['characters_core'].get('recognise_row') or [])
+                fresh = here - seen
+                for i, p in enumerate(bb['review'].get('say_prompts') or []):
+                    hit = [ch for ch in p['zh'] if ch in fresh]
+                    if hit:
+                        loc('D14-B', f'{w} review.say_prompts[{i}]', f"uses this unit's new {''.join(hit)}: {p['zh'][:30]}")
+                fz = (bb['review'].get('find_task') or {}).get('zh', '')
+                if fz and '上一课' not in fz:
+                    loc('D14-C', f'{w} review.find_task', f'does not point at the previous unit: {fz[:30]}')
+            seen |= set(c['character'] for c in bb['characters_core']['cards'])
+            seen |= set(c['character'] for c in bb['extension']['cards'])
+            seen |= set(bb['characters_core'].get('recognise_row') or [])
+            seen |= set(''.join(x for _, x in text_lines(t)))
 
             # D11-A
             if 'turns' in t:
@@ -149,6 +175,23 @@ def main():
                     for s in it.get('stem_zh') or []:
                         if isinstance(s, str) and s not in whole:
                             loc('D2-Q', f'{w} exercises #{it["n"]}', f'copy task quotes a sentence not in the 课文: {s[:30]}')
+
+            # M10
+            def _zh(x):
+                if isinstance(x, dict):
+                    for k2, v in x.items():
+                        if not (k2.endswith('pinyin') or k2.endswith('_en') or k2 == 'en'):
+                            yield from _zh(v)
+                elif isinstance(x, list):
+                    for v in x:
+                        yield from _zh(v)
+                elif isinstance(x, str):
+                    yield x
+            met = whole + ''.join((bb.get('extension', {}).get('reading') or {}).get('paragraphs_zh') or []) \
+                + ''.join(_zh(bb['exercises']))
+            for wd in bb['vocabulary'].get('must_know') or []:
+                if wd not in met:
+                    loc('M10', f'{w} vocabulary', f'must-know {wd} is never read or practised in the unit')
 
             # D11-C
             lines = text_lines(t)

@@ -74,3 +74,13 @@ Your signature then:
 ## 7. To reverse anything
 
 Restore the field from `_run2/baseline/content_bN.json`, or `git revert` the run's commit, then `build_backmatter.py` twice, `validate_governance.py`, `r5_check.py`, `pedagogy_check.py`.
+
+## 8. Run 2b — to publishable (19 Dec, after the language review)
+
+**Gate now:** B1, B2 and B3 are publishable: language, structure and pedagogy all pass on the same hash (`CFCS_R6_Gate_Status.json`). B4 passes all three and stays a retained draft only because of LEDGER-0320.
+
+**What happened:** two independent pedagogy reads and three language checks, all on Opus (your 19 Dec word), none by the session that wrote the changes. Every A, B, P-A and P-B finding was applied. Biggest finds: review tasks in Books 3 and 4 pointed at the current unit (fixed in 18 units, with two new checks so it cannot come back); seven 头 readings printed as tou; a B4U8 true/false key that marked correct answers wrong; 24 take-home tasks asking for a recording that does not exist (your M8). M10 is closed by a rule: every must-know word is read or practised in its unit (43 added to matching exercises).
+
+**Open for the next revision (advisory, none blocks):** listed in `_run2/DECISION_LOG.md` E30.
+
+**Only you can:** sign the content and rules (runs 2 and 2b, P1–P3, M11), rule on LEDGER-0204 and LEDGER-0206 (they still "confirm" B1U1's old review and text), and lift LEDGER-0320 if Book 4 should ship.

@@ -565,7 +565,7 @@
          "en": "Say it: how old are you this year, and how many people are in your family?"
         },
         {
-         "zh": "说一说：新年的时候，你家吃什么？",
+         "zh": "说一说：过年的时候，你家吃什么？",
          "en": "Say it: what does your family eat at New Year?"
         },
         {
@@ -574,8 +574,8 @@
         }
        ],
        "find_task": {
-        "zh": "在上一本书里找一找：哪些字里有“日”？圈出来，读一遍。",
-        "en": "Look back through Book One: which characters carry 日? Circle them and read them out."
+        "zh": "在上一课的字里找一找：哪个字里有“日”？圈出来，读一遍。",
+        "en": "Look at the characters from the last unit: which one has 日 in it? Circle it and read it out."
        },
        "recycle_words": [],
        "recycle_pinyin": []
@@ -1501,6 +1501,10 @@
           {
            "left": "现在",
            "right": "now"
+          },
+          {
+           "left": "昨天",
+           "right": "yesterday"
           }
          ],
          "answer": "as listed",
@@ -1865,8 +1869,8 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "听课文录音，跟着读一遍。",
-           "task_en": "Listen to the recording of the text and read along once."
+           "task_zh": "大声读课文两遍。",
+           "task_en": "Read the text aloud twice."
           },
           {
            "day": 2,
@@ -2209,6 +2213,7 @@
       "词",
       "话",
       "辰",
+      "过",
       "连",
       "选",
       "钟",
@@ -3205,6 +3210,10 @@
           {
            "left": "写字",
            "right": "to write characters"
+          },
+          {
+           "left": "上学",
+           "right": "to go to school"
           }
          ],
          "answer": "as listed",
@@ -3522,7 +3531,7 @@
        "type": "speaking",
        "model": {
         "zh": "你好！我叫明明。我在三班。我的学校不大，也不小，学校里有八个班。我们班有二十个同学，一个老师。我们的老师是王老师，她教我们中文。我们的教室在大门的左边，教室里有书，有纸，也有笔。上课的时候，王老师说，我们就听；王老师问，我们就答。我不会写的字，我就请老师教我。下课了，我和同学在门外说话。我很爱我的学校，也很爱我的老师和同学。你的学校大不大？",
-        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Wǒ zài sān bān. Wǒ de xuéxiào bú dà, yě bù xiǎo, xuéxiào lǐ yǒu bā gè bān. Wǒmen bān yǒu èrshí gè tóngxué, yí gè lǎoshī. Wǒmen de lǎoshī shì Wáng lǎoshī, tā jiāo wǒmen Zhōngwén. Wǒmen de jiàoshì zài dàmén de zuǒbian, jiàoshì lǐ yǒu shū, yǒu zhǐ, yě yǒu bǐ. Shàngkè de shíhou, Wáng lǎoshī shuō, wǒmen jiù tīng; Wáng lǎoshī wèn, wǒmen jiù dá. Wǒ bú huì xiě de zì, wǒ jiù qǐng lǎoshī jiāo wǒ. Xiàkè le, wǒ hé tóngxué zài mén wài shuōhuà. Wǒ hěn ài wǒ de xuéxiào, yě hěn ài wǒ de lǎoshī hé tóngxué. Nǐ de xuéxiào dà bú dà?",
+        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Wǒ zài sān bān. Wǒ de xuéxiào bú dà, yě bù xiǎo, xuéxiào lǐ yǒu bā gè bān. Wǒmen bān yǒu èrshí gè tóngxué, yí gè lǎoshī. Wǒmen de lǎoshī shì Wáng lǎoshī, tā jiāo wǒmen Zhōngwén. Wǒmen de jiàoshì zài dàmén de zuǒbian, jiàoshì lǐ yǒu shū, yǒu zhǐ, yě yǒu bǐ. Shàngkè de shíhou, Wáng lǎoshī shuō, wǒmen jiù tīng; Wáng lǎoshī wèn, wǒmen jiù dá. Wǒ bú huì xiě de zì, wǒ jiù qǐng lǎoshī jiāo wǒ. Xiàkè le, wǒ hé tóngxué zài mén wài shuōhuà. Wǒ hěn ài wǒ de xuéxiào, yě hěn ài wǒ de lǎoshī hé tóngxué. Nǐ de xuéxiào dà bu dà?",
         "en": "Hello! My name is Mingming and I am in Class Three. My school is not big and not small; there are eight classes in it. There are twenty of us in my class and one teacher. Our teacher is Teacher Wang and she teaches us Chinese. Our classroom is on the left of the main gate, and there are books, paper and pens in it. In the lesson Teacher Wang speaks and we listen; she asks and we answer. When there is a character I cannot write, I ask the teacher to teach me. After the lesson I talk with my classmates outside the door. I love my school, and I love my teacher and my classmates. Is your school big?"
        }
       },
@@ -3569,8 +3578,8 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "听课文录音，跟着读一遍。",
-           "task_en": "Listen to the recording of the text and read along once."
+           "task_zh": "大声读课文两遍。",
+           "task_en": "Read the text aloud twice."
           },
           {
            "day": 2,
@@ -5007,6 +5016,14 @@
           {
            "left": "白云",
            "right": "white cloud"
+          },
+          {
+           "left": "太冷了",
+           "right": "too cold"
+          },
+          {
+           "left": "冷水",
+           "right": "cold water"
           }
          ],
          "answer": "as listed",
@@ -5365,8 +5382,8 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "听课文录音，跟着读一遍。",
-           "task_en": "Listen to the recording of the text and read along once."
+           "task_zh": "大声读课文两遍。",
+           "task_en": "Read the text aloud twice."
           },
           {
            "day": 2,
@@ -5692,7 +5709,6 @@
       "至",
       "蓝",
       "衣",
-      "过",
       "通",
       "邀",
       "部",
@@ -6670,7 +6686,7 @@
        "type": "text",
        "form": "prose",
        "title_zh": "我们都爱动",
-       "text_type": "narrative",
+       "text_type": "description",
        "setting": {
         "zh": "明明写一写他喜欢的运动。",
         "en": "Mingming writes about the sports he likes."
@@ -6887,6 +6903,10 @@
           {
            "left": "星期六",
            "right": "Saturday"
+          },
+          {
+           "left": "不动",
+           "right": "not moving, still"
           }
          ],
          "answer": "as listed",
@@ -7251,8 +7271,8 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "听课文录音，跟着读一遍。",
-           "task_en": "Listen to the recording of the text and read along once."
+           "task_zh": "大声读课文两遍。",
+           "task_en": "Read the text aloud twice."
           },
           {
            "day": 2,
@@ -9152,8 +9172,8 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "听课文录音，跟着读一遍。",
-           "task_en": "Listen to the recording of the text and read along once."
+           "task_zh": "大声读课文两遍。",
+           "task_en": "Read the text aloud twice."
           },
           {
            "day": 2,
@@ -9412,7 +9432,7 @@
           "en": "What is north of Xiaohong's house, and what is south?"
          },
          {
-          "zh": "小红家看得到海看不到？开车到海边要多长时间？",
+          "zh": "小红家能不能看到海？开车到海边要多长时间？",
           "en": "Can Xiaohong see the sea from home, and how long does it take to get there?"
          },
          {
@@ -10431,8 +10451,8 @@
         {
          "speaker_zh": "妈妈",
          "speaker_pinyin": "Māma",
-         "line_zh": "我们先到大街上的市场去。市场不大，可是东西很多，卖菜的、卖肉的、卖衣服的都有。我买了米、菜和肉，一共三十五块五。",
-         "line_pinyin": "Wǒmen xiān dào dàjiē shàng de shìchǎng qù. Shìchǎng bú dà, kěshì dōngxi hěn duō, mài cài de, mài ròu de, mài yīfu de dōu yǒu. Wǒ mǎi le mǐ, cài hé ròu, yígòng sānshí wǔ kuài wǔ."
+         "line_zh": "你们看，这个市场不大，可是东西很多，卖菜的、卖肉的、卖衣服的都有。我买了米、菜和肉，一共三十五块五。",
+         "line_pinyin": "Nǐmen kàn, zhège shìchǎng bú dà, kěshì dōngxi hěn duō, mài cài de, mài ròu de, mài yīfu de dōu yǒu. Wǒ mǎi le mǐ, cài hé ròu, yígòng sānshíwǔ kuài wǔ."
         },
         {
          "speaker_zh": "明明",
@@ -10981,7 +11001,7 @@
        "type": "speaking",
        "model": {
         "zh": "我叫明明。星期六早上，我和妈妈去买东西。我们先到大街上的一个市场。市场不大，可是东西很多。妈妈买了米、菜和肉，一共三十五块五。我看到一件红色的衣服，我问：“这一件多少钱？”卖东西的人说三十块。妈妈说太贵了，要便宜一点。他说二十五块，不能再少了，妈妈就买了。妈妈给他五十块，他找了我们二十五块。回家的时候，妈妈说：买东西要看两样，一样是钱，一样是好不好。",
-        "pinyin": "Wǒ jiào Míngming. Xīngqīliù zǎoshang, wǒ hé māma qù mǎi dōngxi. Wǒmen xiān dào dàjiē shàng de yí gè shìchǎng. Shìchǎng bú dà, kěshì dōngxi hěn duō. Māma mǎi le mǐ, cài hé ròu, yígòng sānshíwǔ kuài wǔ. Wǒ kàndào yí jiàn hóngsè de yīfu, wǒ wèn: \"Zhè yí jiàn duōshao qián?\" Mài dōngxi de rén shuō sānshí kuài. Māma shuō tài guì le, yào piányi yìdiǎn. Tā shuō èrshíwǔ kuài, bù néng zài shǎo le, māma jiù mǎi le. Māma gěi tā wǔshí kuài, tā zhǎo le wǒmen èrshíwǔ kuài. Huí jiā de shíhou, māma shuō: Mǎi dōngxi yào kàn liǎng yàng, yíyàng shì qián, yíyàng shì hǎo bù hǎo.",
+        "pinyin": "Wǒ jiào Míngming. Xīngqīliù zǎoshang, wǒ hé māma qù mǎi dōngxi. Wǒmen xiān dào dàjiē shàng de yí gè shìchǎng. Shìchǎng bú dà, kěshì dōngxi hěn duō. Māma mǎi le mǐ, cài hé ròu, yígòng sānshíwǔ kuài wǔ. Wǒ kàndào yí jiàn hóngsè de yīfu, wǒ wèn: \"Zhè yí jiàn duōshao qián?\" Mài dōngxi de rén shuō sānshí kuài. Māma shuō tài guì le, yào piányi yìdiǎn. Tā shuō èrshíwǔ kuài, bù néng zài shǎo le, māma jiù mǎi le. Māma gěi tā wǔshí kuài, tā zhǎo le wǒmen èrshíwǔ kuài. Huí jiā de shíhou, māma shuō: Mǎi dōngxi yào kàn liǎng yàng, yíyàng shì qián, yíyàng shì hǎo bu hǎo.",
         "en": "On Saturday morning Mum and I went shopping. We went first to a market on the main street. It is not big, but there is plenty in it. Mum bought rice, vegetables and meat, thirty-five fifty in all. I saw a red top and asked how much it was. The seller said thirty. Mum said that was too dear and asked for something off. He said twenty-five and not a yuan less, so Mum took it. She handed him fifty and he gave us twenty-five back. On the way home Mum said there are two things to look at when you buy something: the price, and whether it is any good."
        }
       },
@@ -11032,8 +11052,8 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "听课文录音，跟着读一遍。",
-           "task_en": "Listen to the recording of the text and read along once."
+           "task_zh": "大声读课文两遍。",
+           "task_en": "Read the text aloud twice."
           },
           {
            "day": 2,
@@ -11367,8 +11387,8 @@
        ],
        "say_prompts": [
         {
-         "zh": "说一说：上一课你买了什么？一共多少钱？",
-         "en": "Say it: what did you buy in the last unit, and what did it come to?"
+         "zh": "说一说：上一课，妈妈在市场买了什么？一共多少钱？",
+         "en": "Say it: in the last unit, what did Mum buy at the market, and how much did it come to altogether?"
         },
         {
          "zh": "问一问同学：这一件多少钱？太贵了，便宜一点好不好？",
@@ -11479,6 +11499,7 @@
         "要",
         "不要",
         "店",
+        "市场",
         "一共",
         "一件",
         "样",
@@ -11589,6 +11610,7 @@
         "yào",
         "bú yào",
         "diàn",
+        "shìchǎng",
         "yígòng",
         "yí jiàn",
         "yàng",
@@ -12943,8 +12965,8 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "听课文录音，跟着读一遍。",
-           "task_en": "Listen to the recording of the text and read along once."
+           "task_zh": "大声读课文两遍。",
+           "task_en": "Read the text aloud twice."
           },
           {
            "day": 2,
@@ -14324,14 +14346,14 @@
         {
          "speaker_zh": "明明",
          "speaker_pinyin": "Míngming",
-         "line_zh": "我们班还有很多同学。有的高，有的矮；有的爱说话，有的爱笑。下课的时候大家一起玩，谁也不想回教室。",
-         "line_pinyin": "Wǒmen bān hái yǒu hěn duō tóngxué. Yǒude gāo, yǒude ǎi; yǒude ài shuōhuà, yǒude ài xiào. Xiàkè de shíhou dàjiā yìqǐ wán, shuí yě bù xiǎng huí jiàoshì."
+         "line_zh": "王老师，我们班的同学也都是好朋友。有的高，有的矮；有的爱说话，有的爱笑。下课的时候大家一起玩，谁也不想回教室。",
+         "line_pinyin": "Wáng lǎoshī, wǒmen bān de tóngxué yě dōu shì hǎo péngyou. Yǒude gāo, yǒude ǎi; yǒude ài shuōhuà, yǒude ài xiào. Xiàkè de shíhou dàjiā yìqǐ wán, shéi yě bù xiǎng huí jiàoshì."
         },
         {
          "speaker_zh": "小红",
          "speaker_pinyin": "Xiǎohóng",
-         "line_zh": "对，有朋友，什么事都好办！",
-         "line_pinyin": "Duì, yǒu péngyou, shénme shì dōu hǎobàn!"
+         "line_zh": "对！有朋友，什么事都好办。",
+         "line_pinyin": "Duì! Yǒu péngyou, shénme shì dōu hǎobàn."
         }
        ],
        "after_tasks": [
@@ -14467,6 +14489,26 @@
           {
            "left": "自己",
            "right": "oneself"
+          },
+          {
+           "left": "老朋友",
+           "right": "an old friend"
+          },
+          {
+           "left": "小朋友",
+           "right": "a child; children"
+          },
+          {
+           "left": "友好",
+           "right": "friendly"
+          },
+          {
+           "left": "很高",
+           "right": "very tall"
+          },
+          {
+           "left": "我和你",
+           "right": "you and I"
           }
          ],
          "answer": "as listed",
@@ -14838,8 +14880,8 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "听课文录音，跟着读一遍。",
-           "task_en": "Listen to the recording of the text and read along once."
+           "task_zh": "大声读课文两遍。",
+           "task_en": "Read the text aloud twice."
           },
           {
            "day": 2,
@@ -21298,6 +21340,7 @@
         "词",
         "话",
         "辰",
+        "过",
         "连",
         "选",
         "钟",
@@ -21371,6 +21414,7 @@
         "cí",
         "huà",
         "chén",
+        "guò",
         "lián",
         "xuǎn",
         "zhōng",
@@ -21509,7 +21553,6 @@
         "至",
         "蓝",
         "衣",
-        "过",
         "通",
         "邀",
         "部",
@@ -21565,7 +21608,6 @@
         "zhì",
         "lán",
         "yī",
-        "guò",
         "tōng",
         "yāo",
         "bù",

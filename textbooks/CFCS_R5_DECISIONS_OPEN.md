@@ -287,3 +287,7 @@ John asked for a new reviewer for text form (checked against VCAA) and level, an
 | Q8 | `AGENTS.md` | Rule 10 (John's observations logged the same day in `CFCS_John_Observations.md`), rule 11 (three lanes). |
 
 Content: 132 field changes in `_run2/changed_strings.jsonl` (51 with new Chinese). The language agent reviews `_run2/language_review_strings.jsonl` (locator, before, after only) under the short brief `CFCS_Language_Agent_Brief_Run2.md`. Decisions with alternatives and cost to reverse: `_run2/DECISION_LOG.md`. Packet: `CFCS_Run2_Review_Packet.md`. The ledger was not touched; LEDGER-0204 and LEDGER-0206 (B1U1 review and text, "confirmed as it stands") now disagree with the content and need John's ruling.
+
+### Run 2b (2026-12-19, UNSIGNED)
+
+Q9: `pedagogy_check.py` gains M10 (must-know words read or practised in their unit), D14-B (review prompt uses a character the unit introduces), D14-C (find_task must point at 上一课), and back-reference wording in take-home. Q10: `pedagogy_waivers.json` now holds 12 reader verdicts, all agreed by a second independent reader. Content: see `_run2/DECISION_LOG.md` E23–E30 and `CFCS_Run2_Review_Packet.md` §8. Gate: B1–B3 publishable; B4 retained draft (LEDGER-0320).

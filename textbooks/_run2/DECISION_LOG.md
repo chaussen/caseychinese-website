@@ -26,3 +26,18 @@ John's instruction (学校 channel, 19 Dec): add a new reviewer for text form, w
 | E20 | Checks that cannot run here | `idiom_gate.py` needs a 60M-character database that is not in the repo; `audit.py` needs jieba and a reference file. Not run. Legacy `validate.py` unchanged at 195 errors (superseded, as the 19 Dec run recorded) | install or rebuild them | Both are language-lane tools with missing data, not missing code | n/a |
 | E21 | PDFs | Rebuilt for reading with WeasyPrint (Chromium is not available here), as the README asks after any content change. They are review copies: no book is publishable | leave the 19 Dec PDFs, now stale | John reads the books as PDFs on his phone | rebuild with Chromium locally |
 | E22 | Where the work lands | Committed and pushed to this task's branch `claude/project-thread-mygvaq`; merge to `main` waits for John's word | push to main | Pushing to `main` needs John's own instruction in the thread | merge or delete the branch |
+
+## Run 2b (after the language review; main at 6e66575 → this commit)
+
+John (19 Dec): continue until all books are publishable without asking; Opus is fine for tasks.
+
+| # | Point | Taken | Alternative | Why | Cost to reverse |
+|---|---|---|---|---|---|
+| E23 | M10 rule | A must-know word (the teaching list, M4) must be read or practised in its own unit: 课文, 拓展阅读 or an exercise. 43 words met nowhere were added to their unit's 连一连 item (word and English from the unit's own rows). `pedagogy_check.py` code M10 | rewrite texts to carry every vocabulary row | The teaching list is what must be practised; L-tier and support rows stay list-only. Rewriting texts for 600+ rows would turn texts back into word lists | remove the appended pairs |
+| E24 | Independent readers | Opus subagents (John: "Opus is fine for tasks"): pedagogy read 1, language check 1, language confirm 2, pedagogy read 2, language final, pedagogy delta confirmation. None saw this session's reasoning; none edited files | self-review | Gate §9 | n/a |
+| E25 | Review tasks one unit late | 18 find_tasks (B1U4, B2U1, B3U1–U8, B4U1–U8) and 12 say_prompts now point at the previous unit; new checks D14-B (a review prompt uses a character the unit introduces) and D14-C (a find_task that does not say 上一课) | patch only the P-A ones | Same defect as John's M2/O4, found in B3 and B4 by the first independent read | restore fields |
+| E26 | Old pinyin errors | 头 as neutral tou (7 fields), 一 tones, V不V neutral bu; my own V不V regex broke 一步一步 (6 fields) and the next language pass caught it; fixed | — | Language A findings | — |
+| E27 | Language C-notes from John's run | Applied: 下次 L row, B1U4 setting, B1U6 second 谢谢. Kept for next revision: unify 中文字/汉字 in B2; B2U8 speaking model repeating 小红's line | apply all | The two kept ones are spread across the book or are a style choice | — |
+| E28 | M8 | 24 take-home tasks in B2–B4 still said 听课文录音; now 大声读课文两遍 (B3–B4 add 第二遍读得快一点) | add recordings | No recordings exist; John flagged it | restore |
+| E29 | Convergence | Two review rounds per side, then a narrow delta confirmation; last edits remove words only (§8.2) | keep going | Joint Gate §8.5 round cap | — |
+| E30 | Advisory notes left open (P-C and language C) | Listed in the gate notes and the packet for the next revision: B1U3 setting.en wording; B1U8 谁给我们红包; B3U1 setting vs turns (where 小红 lives) and its speaking model's restart; grandfather's age 70/80 (B3U2, B3U3, B4U2); 小红's seat (B2U8 vs B1U7/B2U2); B3U1 class on Saturday afternoon vs B3U5; B3U4 and B4U4 true/false items needing outside knowledge; B4 vocabulary-carrier sentences (B4U3 ext, B4U8) | fix now | None blocks; each would reopen both language and pedagogy verdicts | — |

@@ -1211,6 +1211,12 @@
          "pinyin": "qǐngwèn",
          "meaning_en": "excuse me, may I ask",
          "tier": "L"
+        },
+        {
+         "word": "下次",
+         "pinyin": "xià cì",
+         "meaning_en": "next time",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -1442,6 +1448,10 @@
           {
            "left": "什么",
            "right": "what"
+          },
+          {
+           "left": "您好",
+           "right": "hello (polite — to an adult)"
           }
          ],
          "answer": "as listed",
@@ -1926,9 +1936,9 @@
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“我”“你”“他”“她”。",
-           "task_en": "Read the text once and circle every 我, 你, 他 and 她.",
-           "task_pinyin": "Dú kè wén yí biàn, quān chū “wǒ” “nǐ” “tā” “tā”."
+           "task_zh": "读课文一遍，圈出“我”“你”“她”。",
+           "task_en": "Read the text once and circle every 我, 你 and 她.",
+           "task_pinyin": "Dú kè wén yí biàn, quān chū “wǒ” “nǐ” “tā”."
           },
           {
            "day": 3,
@@ -1944,9 +1954,9 @@
           },
           {
            "day": 5,
-           "task_zh": "写一写：你会说的中文，写出来。",
-           "task_en": "Write down all the Chinese you can already say.",
-           "task_pinyin": "Xiě yi xiě: nǐ huì shuō de Zhōngwén, xiě chūlai."
+           "task_zh": "写一写：“你好！我叫……。我是学生。”",
+           "task_en": "Write: 'Hello! My name is … I am a student.'",
+           "task_pinyin": "Xiě yi xiě: “Nǐ hǎo! Wǒ jiào……. Wǒ shì xuésheng.”"
           }
          ]
         }
@@ -2289,7 +2299,8 @@
         "是",
         "不是",
         "叫",
-        "中国人"
+        "中国人",
+        "下次"
        ],
        "recycle_pinyin": [
         "nǐ hǎo",
@@ -2320,7 +2331,8 @@
         "shì",
         "bú shì",
         "jiào",
-        "Zhōngguórén"
+        "Zhōngguórén",
+        "xià cì"
        ]
       },
       {
@@ -2970,6 +2982,10 @@
           {
            "left": "奶奶",
            "right": "grandmother (dad's side)"
+          },
+          {
+           "left": "外公",
+           "right": "grandfather (mum's side)"
           }
          ],
          "answer": "as listed",
@@ -3699,14 +3715,14 @@
          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?"
         },
         {
-         "zh": "这是谁？他是不是你同学？",
-         "en": "Who is this? Is he your classmate?",
-         "pinyin": "Zhè shì shuí? Tā shì bu shì nǐ tóngxué?"
+         "zh": "这是谁？他是不是你哥哥？",
+         "en": "Who is this? Is he your older brother?",
+         "pinyin": "Zhè shì shéi? Tā shì bu shì nǐ gēge?"
         },
         {
-         "zh": "说一说：“你好”“谢谢”“再见”。",
-         "en": "Say all three: hello, thank you, goodbye.",
-         "pinyin": "Shuō yi shuō: “Nǐ hǎo” “xièxie” “zàijiàn”."
+         "zh": "说一说：你有没有姐姐？",
+         "en": "Say it: do you have an older sister?",
+         "pinyin": "Shuō yi shuō: nǐ yǒu méiyǒu jiějie?"
         }
        ],
        "find_task": {
@@ -4383,17 +4399,17 @@
        "type": "text",
        "form": "prose",
        "title_zh": "数一数",
-       "text_type": "narrative",
+       "text_type": "presentation",
        "setting": {
-        "zh": "明明和小红在数卡片、说颜色。",
-        "en": "Mingming and Xiaohong count cards and name colours."
+        "zh": "明明告诉同学们，他会数数，还有十张卡片。",
+        "en": "Mingming tells his class that he can count, and shows his ten cards."
        },
        "paragraphs_zh": [
         "我叫明明。我会说一、二、三、四、五、六、七、八、九、十。",
         "小红是我同学。小红说：“我家有七口人。”我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。",
         "我有十张卡片。三张是红色的，两张是黄色的，三张是绿色的，一张是白色的，一张是黑色的。",
         "小红问我：“那个是什么颜色？”我说：“那个是蓝色的。”",
-        "第一张是白色的，第二张是黑色的。小红问我：“你想要哪一张？”我说：“我要白色的。”",
+        "第一张是白色的，第二张是黑色的。我问小红：“你想要哪一张？”小红说：“我要白色的。”",
         "老师说：“数一数，你们有多少张？”我们数：一、二、三……十。我们都说对了！"
        ],
        "paragraphs_pinyin": [
@@ -4401,7 +4417,7 @@
         "Xiǎohóng shì wǒ tóngxué. Xiǎohóng shuō: “Wǒ jiā yǒu qī kǒu rén.” Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi, hái yǒu wǒ.",
         "Wǒ yǒu shí zhāng kǎpiàn. Sān zhāng shì hóngsè de, liǎng zhāng shì huángsè de, sān zhāng shì lǜsè de, yì zhāng shì báisè de, yì zhāng shì hēisè de.",
         "Xiǎohóng wèn wǒ: “Nàge shì shénme yánsè?” Wǒ shuō: “Nàge shì lánsè de.”",
-        "Dì-yī zhāng shì báisè de, dì-èr zhāng shì hēisè de. Xiǎohóng wèn wǒ: “Nǐ xiǎng yào nǎ yì zhāng?” Wǒ shuō: “Wǒ yào báisè de.”",
+        "Dì-yī zhāng shì báisè de, dì-èr zhāng shì hēisè de. Wǒ wèn Xiǎohóng: “Nǐ xiǎng yào nǎ yì zhāng?” Xiǎohóng shuō: “Wǒ yào báisè de.”",
         "Lǎoshī shuō: “Shǔ yi shǔ, nǐmen yǒu duōshao zhāng?” Wǒmen shǔ: yī, èr, sān…… shí. Wǒmen dōu shuō duì le!"
        ],
        "after_tasks": [
@@ -4729,12 +4745,12 @@
          "prompt_en": "Read the text and answer.",
          "questions_zh": [
           "明明有几张卡片？",
-          "红色的有几个？",
+          "红色的有几张？",
           "小红家有几口人？"
          ],
          "answer": [
-          "他有十个。",
-          "有三个红色的。",
+          "他有十张。",
+          "红色的有三张。",
           "她家有七口人。"
          ],
          "stream": "core",
@@ -5257,13 +5273,13 @@
          "我叫小红。我有十张卡片。",
          "三张是红色的，三张是黄色的，还有四张是绿色的。",
          "明明说：“我很喜欢红色的，你给我一张，好不好？”",
-         "我给他一张，我还有九张。他有一张红色的了。"
+         "我给他一张，我还有九张。他有三张红色的，现在有四张了。"
         ],
         "paragraphs_pinyin": [
          "Wǒ jiào Xiǎohóng. Wǒ yǒu shí zhāng kǎpiàn.",
          "Sān zhāng shì hóngsè de, sān zhāng shì huángsè de, hái yǒu sì zhāng shì lǜsè de.",
          "Míngming shuō: “Wǒ hěn xǐhuan hóngsè de, nǐ gěi wǒ yì zhāng, hǎo bu hǎo?”",
-         "Wǒ gěi tā yì zhāng, wǒ hái yǒu jiǔ zhāng. Tā yǒu yì zhāng hóngsè de le."
+         "Wǒ gěi tā yì zhāng, wǒ hái yǒu jiǔ zhāng. Tā yǒu sān zhāng hóngsè de, xiànzài yǒu sì zhāng le."
         ],
         "after_tasks": [
          {
@@ -5301,6 +5317,7 @@
       "包",
       "发",
       "吉",
+      "告",
       "咏",
       "囗",
       "因",
@@ -5327,6 +5344,7 @@
       "花",
       "蓝",
       "让",
+      "诉",
       "财",
       "过",
       "颜",
@@ -5360,9 +5378,9 @@
          "pinyin": "Shǔ yi shǔ: yí dào shí."
         },
         {
-         "zh": "说一说：你有几个同学？",
-         "en": "How many classmates do you have? Say the number.",
-         "pinyin": "Shuō yi shuō: nǐ yǒu jǐ gè tóngxué?"
+         "zh": "说一说：你有几张卡片？是什么颜色的？",
+         "en": "Say it: how many cards do you have? What colour are they?",
+         "pinyin": "Shuō yi shuō: nǐ yǒu jǐ zhāng kǎpiàn? Shì shénme yánsè de?"
         },
         {
          "zh": "你家有几口人？你有几个同学？",
@@ -5371,9 +5389,9 @@
         }
        ],
        "find_task": {
-        "zh": "在上面的词里找一找：哪些字里有“口”？圈出来。",
-        "en": "Look in the words above: which characters have 口 in them? Circle them.",
-        "pinyin": "Zài shàngmiàn de cí lǐ zhǎo yi zhǎo: nǎ xiē zì lǐ yǒu “kǒu”? Quān chūlai."
+        "zh": "在上一课的字里找一找：哪些字只有两笔？圈出来，读一遍。",
+        "en": "Look at the characters from the last unit: which ones have only two strokes? Circle them and read them out.",
+        "pinyin": "Zài shàng yí kè de zì lǐ zhǎo yi zhǎo: nǎ xiē zì zhǐ yǒu liǎng bǐ? Quān chūlai, dú yí biàn."
        },
        "recycle_words": [
         "你好",
@@ -5384,6 +5402,7 @@
         "学生",
         "我们",
         "你们",
+        "什么",
         "谁",
         "中国",
         "中文",
@@ -5430,6 +5449,8 @@
         "第一",
         "第二",
         "数一数",
+        "颜色",
+        "什么颜色",
         "这个",
         "对",
         "不对",
@@ -5448,6 +5469,7 @@
         "xuésheng",
         "wǒmen",
         "nǐmen",
+        "shénme",
         "shéi",
         "Zhōngguó",
         "Zhōngwén",
@@ -5494,6 +5516,8 @@
         "dì-yī",
         "dì-èr",
         "shǔ yi shǔ",
+        "yánsè",
+        "shénme yánsè",
         "zhège",
         "duì",
         "bú duì",
@@ -6064,7 +6088,7 @@
        "title_zh": "这是我",
        "text_type": "presentation",
        "setting": {
-        "zh": "明明指着自己的身体，给同学们说身体的名字。",
+        "zh": "明明指着自己的身体，给同学们介绍身体各部分的名字。",
         "en": "Mingming points to parts of his body and names them for the class."
        },
        "paragraphs_zh": [
@@ -6240,6 +6264,10 @@
           {
            "left": "头发",
            "right": "hair"
+          },
+          {
+           "left": "身体",
+           "right": "body"
           }
          ],
          "answer": "as listed",
@@ -6500,7 +6528,7 @@
           "我有两只＿＿，可以听。",
           "小红的＿＿又长又黑。",
           "我天天＿＿，牙很好。",
-          "我天天＿＿，手很小。"
+          "吃饭以前，我要＿＿。"
          ],
          "answer": [
           "眼睛",
@@ -6649,7 +6677,7 @@
         {
          "zh": "我会说我的身体：头、手、脚、眼睛、耳朵、嘴。",
          "en": "I can name the parts of my body.",
-         "pinyin": "Wǒ huì shuō wǒ de shēntǐ: tou, shǒu, jiǎo, yǎnjing, ěrduo, zuǐ."
+         "pinyin": "Wǒ huì shuō wǒ de shēntǐ: tóu, shǒu, jiǎo, yǎnjing, ěrduo, zuǐ."
         },
         {
          "zh": "我会说“我有两只手”。",
@@ -6664,7 +6692,7 @@
         {
          "zh": "我会问：“你的头发长不长？”",
          "en": "I can ask whether someone's hair is long.",
-         "pinyin": "Wǒ huì wèn: “Nǐ de tóufa cháng bù cháng?”"
+         "pinyin": "Wǒ huì wèn: “Nǐ de tóufa cháng bu cháng?”"
         },
         {
          "zh": "我会说“左手”“右手”。",
@@ -6674,7 +6702,7 @@
         {
          "zh": "我会写“头、手、目、耳、大、小、足”。",
          "en": "I can write this unit's seven characters.",
-         "pinyin": "Wǒ huì xiě “tou, shǒu, mù, ěr, dà, xiǎo, zú”."
+         "pinyin": "Wǒ huì xiě “tóu, shǒu, mù, ěr, dà, xiǎo, zú”."
         },
         {
          "zh": "我会读《身体歌》。",
@@ -6699,15 +6727,15 @@
           },
           {
            "day": 2,
-           "task_zh": "读《身体歌》，读到“头”就指头，读到“手”就指手。",
+           "task_zh": "读《身体歌》，读到“头”就指自己的头，读到“手”就指自己的手。",
            "task_en": "Say 'The Body Chant' and touch each part as you read: head, hands, eyes, feet.",
-           "task_pinyin": "Dú 《shēntǐ gē》, dú dào “tou” jiù zhǐ tou, dú dào “shǒu” jiù zhǐ shǒu."
+           "task_pinyin": "Dú 《shēntǐ gē》, dú dào “tóu” jiù zhǐ zìjǐ de tóu, dú dào “shǒu” jiù zhǐ zìjǐ de shǒu."
           },
           {
            "day": 3,
            "task_zh": "在家里说：这是我的头，这是我的手，这是我的脚。",
            "task_en": "At home, point and say: this is my head, these are my hands, these are my feet.",
-           "task_pinyin": "Zài jiā lǐ shuō: zhè shì wǒ de tou, zhè shì wǒ de shǒu, zhè shì wǒ de jiǎo."
+           "task_pinyin": "Zài jiā lǐ shuō: zhè shì wǒ de tóu, zhè shì wǒ de shǒu, zhè shì wǒ de jiǎo."
           },
           {
            "day": 4,
@@ -6736,13 +6764,13 @@
            "day": 2,
            "task_zh": "读课文一遍，圈出“头”“手”“脚”“牙”。",
            "task_en": "Read the text once and circle 头, 手, 脚 and 牙.",
-           "task_pinyin": "Dú kè wén yí biàn, quān chū “tou” “shǒu” “jiǎo” “yá”."
+           "task_pinyin": "Dú kè wén yí biàn, quān chū “tóu” “shǒu” “jiǎo” “yá”."
           },
           {
            "day": 3,
            "task_zh": "画一个人，写上：头、手、足、目、耳。",
            "task_en": "Draw a person and label: 头, 手, 足, 目, 耳.",
-           "task_pinyin": "Huà yí gè rén, xiě shàng: tou, shǒu, zú, mù, ěr."
+           "task_pinyin": "Huà yí gè rén, xiě shàng: tóu, shǒu, zú, mù, ěr."
           },
           {
            "day": 4,
@@ -6923,12 +6951,11 @@
         ]
        },
        "writing_task": {
-        "zh": "写一写你自己：你的头发长不长？你的手大不大？你天天刷牙洗手不？",
-        "en": "Write about yourself: is your hair long, are your hands big, and do you brush your teeth and wash your hands every day?",
+        "zh": "写一写你自己：你的头发长不长？你的手大不大？",
+        "en": "Write about yourself: is your hair long? Are your hands big?",
         "scaffold_zh": [
          "我的头发＿＿。",
-         "我的手＿＿。",
-         "我天天＿＿，也天天＿＿。"
+         "我的手＿＿。"
         ]
        }
       }
@@ -6939,6 +6966,7 @@
       "做",
       "健",
       "刷",
+      "吃",
       "嘴",
       "天",
       "康",
@@ -6955,13 +6983,16 @@
       "眼",
       "睛",
       "立",
+      "笔",
       "脑",
       "脚",
       "脸",
       "腿",
       "身",
       "较",
+      "部",
       "颗",
+      "饭",
       "鼻"
      ]
     },
@@ -6986,19 +7017,19 @@
        ],
        "say_prompts": [
         {
-         "zh": "说一说：这是我的头，这是我的手，这是我的足。",
+         "zh": "说一说：这是我的头，这是我的手，这是我的脚。",
          "en": "Say it: this is my head, these are my hands, these are my feet.",
-         "pinyin": "Shuō yi shuō: zhè shì wǒ de tou, zhè shì wǒ de shǒu, zhè shì wǒ de zú."
+         "pinyin": "Shuō yi shuō: zhè shì wǒ de tóu, zhè shì wǒ de shǒu, zhè shì wǒ de jiǎo."
         },
         {
          "zh": "问一问同学：你的手大不大？",
          "en": "Ask a classmate whether their hands are big.",
-         "pinyin": "Wèn yi wèn tóngxué: nǐ de shǒu dà bú dà?"
+         "pinyin": "Wèn yi wèn tóngxué: nǐ de shǒu dà bu dà?"
         },
         {
-         "zh": "说一说：“你好！”“再见！”",
-         "en": "Say them again: hello, goodbye.",
-         "pinyin": "Shuō yi shuō: “Nǐ hǎo!” “Zàijiàn!”"
+         "zh": "说一说：你的头发长不长？",
+         "en": "Say it: is your hair long?",
+         "pinyin": "Shuō yi shuō: nǐ de tóufa cháng bu cháng?"
         }
        ],
        "find_task": {
@@ -7060,11 +7091,13 @@
         "和",
         "字",
         "头",
+        "头发",
         "手",
         "目",
         "耳朵",
         "牙",
         "足",
+        "脚",
         "心",
         "身体",
         "长",
@@ -7129,11 +7162,13 @@
         "hé",
         "zì",
         "tóu",
+        "tóufa",
         "shǒu",
         "mù",
         "ěrduo",
         "yá",
         "zú",
+        "jiǎo",
         "xīn",
         "shēntǐ",
         "cháng",
@@ -7741,7 +7776,7 @@
         "王老师家有两只小鸟。鸟儿会叫，也会飞，它们的羽毛是黑白的。",
         "小红家有鱼，还有一只小虫子。她说：“虫子也是动物，也是我的朋友。”",
         "我还爱马。马很大很大，会走，也会跑。",
-        "你家有没有动物朋友？说一说，画一画，也写一写。"
+        "你家有没有动物朋友？"
        ],
        "paragraphs_pinyin": [
         "Wǒ jiào Míngming. Wǒ jiā yǒu yì zhī māo, yě yǒu yì zhī gǒu. Tāmen shì wǒ de dòngwù péngyou.",
@@ -7750,7 +7785,7 @@
         "Wáng lǎoshī jiā yǒu liǎng zhī xiǎoniǎo. Niǎor huì jiào, yě huì fēi, tāmen de yǔmáo shì hēibái de.",
         "Xiǎohóng jiā yǒu yú, hái yǒu yì zhī xiǎo chóngzi. Tā shuō: “Chóngzi yě shì dòngwù, yě shì wǒ de péngyou.”",
         "Wǒ hái ài mǎ. Mǎ hěn dà hěn dà, huì zǒu, yě huì pǎo.",
-        "Nǐ jiā yǒu méiyǒu dòngwù péngyou? Shuō yi shuō, huà yi huà, yě xiě yi xiě."
+        "Nǐ jiā yǒu méiyǒu dòngwù péngyou?"
        ],
        "after_tasks": [
         {
@@ -8636,7 +8671,6 @@
      "s_support": [
       "书",
       "友",
-      "吃",
       "吗",
       "宝",
       "尾",
@@ -9439,8 +9473,8 @@
         {
          "speaker_zh": "明明",
          "speaker_pinyin": "Míngming",
-         "line_zh": "米饭很香，也很好吃。我吃了两碗。",
-         "line_pinyin": "Mǐfàn hěn xiāng, yě hěn hǎo chī. Wǒ chī le liǎng wǎn."
+         "line_zh": "米饭很香，也很好吃。我要吃两碗。",
+         "line_pinyin": "Mǐfàn hěn xiāng, yě hěn hǎochī. Wǒ yào chī liǎng wǎn."
         },
         {
          "speaker_zh": "小红",
@@ -9464,7 +9498,7 @@
          "speaker_zh": "小红妈妈",
          "speaker_pinyin": "Xiǎohóng māma",
          "line_zh": "吃了饭，我们吃水果：一人一个大苹果。你们喝什么？",
-         "line_pinyin": "Chī le fàn, wǒmen chī shuǐguǒ: yī rén yí gè dà píngguǒ. Nǐmen hē shénme?"
+         "line_pinyin": "Chī le fàn, wǒmen chī shuǐguǒ: yì rén yí gè dà píngguǒ. Nǐmen hē shénme?"
         },
         {
          "speaker_zh": "明明",
@@ -9493,8 +9527,8 @@
         {
          "speaker_zh": "明明",
          "speaker_pinyin": "Míngming",
-         "line_zh": "好！谢谢阿姨，菜很好吃！",
-         "line_pinyin": "Hǎo! Xièxie āyí, cài hěn hǎochī!"
+         "line_zh": "好！阿姨，菜很好吃！",
+         "line_pinyin": "Hǎo! Āyí, cài hěn hǎochī!"
         }
        ],
        "after_tasks": [
@@ -9565,7 +9599,7 @@
          "en": "kind, sort; -shaped"
         }
        ],
-       "body_pinyin": "Zhōngguó hěn dà, nánbian hé běibian chī de bù yíyàng: Nánfāng rén ài chī mǐfàn, běifāng rén ài chī miàn. Zhōngguórén chīfàn yòng kuàizi, yì zhī shǒu jiù néng chī. Biéren zuò le cài gěi nǐ chī, nǐ yào shuō “xièxie”. Zhōngguórén jiànmiàn hái huì wèn: “Nǐ chī le méiyǒu?” Zhè bú shì wèn nǐ è bú è, shì zài wèn hǎo. Zài Àodàlìyà, wǒmen zhōngwǔ chángcháng chī miànbāo, wǎnshang chī mǐfàn hé cài."
+       "body_pinyin": "Zhōngguó hěn dà, nánbian hé běibian chī de bù yíyàng: Nánfāng rén ài chī mǐfàn, běifāng rén ài chī miàn. Zhōngguórén chīfàn yòng kuàizi, yì zhī shǒu jiù néng chī. Biéren zuò le cài gěi nǐ chī, nǐ yào shuō “xièxie”. Zhōngguórén jiànmiàn hái huì wèn: “Nǐ chī le méiyǒu?” Zhè bú shì wèn nǐ è bu è, shì zài wèn hǎo. Zài Àodàlìyà, wǒmen zhōngwǔ chángcháng chī miànbāo, wǎnshang chī mǐfàn hé cài."
       },
       {
        "type": "exercises",
@@ -9890,11 +9924,11 @@
          "prompt_en": "Copy these two sentences from the text into your notebook, neatly.",
          "stem_zh": [
           "米饭很香，也很好吃。",
-          "我吃了两碗。"
+          "我要吃两碗。"
          ],
          "answer": [
           "米饭很香，也很好吃。",
-          "我吃了两碗。"
+          "我要吃两碗。"
          ],
          "stream": "core",
          "answer_note": {
@@ -10052,8 +10086,8 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "你好！我叫明明。今天我去小红家吃饭。小红的妈妈做了三个菜：鱼、牛肉，还有青菜。我们一起吃米饭，米饭很香。小红最爱吃肉，我最爱吃鱼。吃了饭，妈妈给我们一人一个大苹果。我喝水，小红喝牛奶。我说：“谢谢！”你最爱吃什么？",
-        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Jīntiān wǒ qù Xiǎohóng jiā chīfàn. Xiǎohóng de māma zuò le sān gè cài: yú, niúròu, hái yǒu qīngcài. Wǒmen yìqǐ chī mǐfàn, mǐfàn hěn xiāng. Xiǎohóng zuì ài chī ròu, wǒ zuì ài chī yú. Chī le fàn, māma gěi wǒmen yì rén yí gè dà píngguǒ. Wǒ hē shuǐ, Xiǎohóng hē niúnǎi. Wǒ shuō: “Xièxie!” Nǐ zuì ài chī shénme?",
+        "zh": "你好！我叫明明。今天我去小红家吃饭。小红的妈妈做了三个菜：鱼、牛肉，还有青菜。我们一起吃米饭，米饭很香。小红最爱吃肉，我最爱吃鱼。吃了饭，阿姨给我们一人一个大苹果。我喝水，小红喝牛奶。我说：“谢谢！”你最爱吃什么？",
+        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Jīntiān wǒ qù Xiǎohóng jiā chīfàn. Xiǎohóng de māma zuò le sān gè cài: yú, niúròu, hái yǒu qīngcài. Wǒmen yìqǐ chī mǐfàn, mǐfàn hěn xiāng. Xiǎohóng zuì ài chī ròu, wǒ zuì ài chī yú. Chī le fàn, āyí gěi wǒmen yì rén yí gè dà píngguǒ. Wǒ hē shuǐ, Xiǎohóng hē niúnǎi. Wǒ shuō: “Xièxie!” Nǐ zuì ài chī shénme?",
         "en": "Hello! My name is Mingming. Today I went to Xiaohong's house for a meal. Her mum cooked three dishes: fish, beef and green vegetables. We ate rice together and it smelled wonderful. Xiaohong loves meat most; I love fish most. After the meal her mum gave us a big apple each. I drank water and Xiaohong drank milk. I said thank you. What do you love eating most?"
        }
       },
@@ -10374,7 +10408,6 @@
       "茶",
       "边",
       "青",
-      "饭",
       "饺",
       "饿",
       "香"
@@ -12105,6 +12138,7 @@
         "好",
         "我",
         "你",
+        "他",
         "人",
         "是",
         "不是",
@@ -12225,6 +12259,7 @@
         "hǎo",
         "wǒ",
         "nǐ",
+        "tā",
         "rén",
         "shì",
         "bú shì",
@@ -12903,7 +12938,7 @@
        "paragraphs_zh": [
         "今天是除夕。明天就是春节。我们一家人都到爷爷奶奶家过年。",
         "门上有红春联，门口有两个大红灯笼，家里很热闹。",
-        "奶奶和妈妈在做年夜饭。我们一起包饺子，我包了九个，小红包了十个。",
+        "奶奶和妈妈在做年夜饭。我们一起包饺子，我包了九个，哥哥包了十个。",
         "吃了年夜饭，爷爷给我一个红包。我说：“爷爷，新年好！”爷爷也很高兴。",
         "外面有烟花，火红的、黄的，很好看。哥哥说：“你看，那个最大！”妈妈说：“明天学校有舞龙。”",
         "我今年九岁了。新的一年，我要多写中文字。"
@@ -12911,7 +12946,7 @@
        "paragraphs_pinyin": [
         "Jīntiān shì Chúxī. Míngtiān jiù shì Chūnjié. Wǒmen yìjiā rén dōu dào yéye nǎinai jiā guònián.",
         "Mén shàng yǒu hóng chūnlián, ménkǒu yǒu liǎng gè dà hóng dēnglong, jiā lǐ hěn rènao.",
-        "Nǎinai hé māma zài zuò niányèfàn. Wǒmen yìqǐ bāo jiǎozi, wǒ bāo le jiǔ gè, Xiǎohóng bāo le shí gè.",
+        "Nǎinai hé māma zài zuò niányèfàn. Wǒmen yìqǐ bāo jiǎozi, wǒ bāo le jiǔ gè, gēge bāo le shí gè.",
         "Chī le niányèfàn, yéye gěi wǒ yí gè hóngbāo. Wǒ shuō: “Yéye, xīnnián hǎo!” Yéye yě hěn gāoxìng.",
         "Wàimiàn yǒu yānhuā, huǒhóng de, huáng de, hěn hǎokàn. Gēge shuō: “Nǐ kàn, nàge zuì dà!” Māma shuō: “Míngtiān xuéxiào yǒu wǔlóng.”",
         "Wǒ jīnnián jiǔ suì le. Xīn de yì nián, wǒ yào duō xiě Zhōngwén zì."
@@ -13297,13 +13332,13 @@
          "prompt_en": "Read the text and answer.",
          "questions_zh": [
           "谁在做年夜饭？",
-          "小红包了几个饺子？",
-          "我今年几岁？"
+          "哥哥包了几个饺子？",
+          "明明今年几岁？"
          ],
          "answer": [
           "奶奶和妈妈在做年夜饭。",
-          "小红包了十个。",
-          "我今年九岁。"
+          "哥哥包了十个。",
+          "他今年九岁。"
          ],
          "stream": "core",
          "prompt_pinyin": "Dú kè wén, huídá wèntí."
@@ -17380,6 +17415,16 @@
        "unit": 4
       },
       {
+       "word": "下次",
+       "pinyin": "xià cì",
+       "meaning_en": "next time",
+       "tier": "L",
+       "units": [
+        1
+       ],
+       "unit": 1
+      },
+      {
        "word": "下课",
        "pinyin": "xiàkè",
        "meaning_en": "class ends",
@@ -18545,6 +18590,7 @@
         "包",
         "发",
         "吉",
+        "告",
         "咏",
         "囗",
         "因",
@@ -18571,6 +18617,7 @@
         "花",
         "蓝",
         "让",
+        "诉",
         "财",
         "过",
         "颜",
@@ -18591,6 +18638,7 @@
         "bāo",
         "fā",
         "jí",
+        "gào",
         "yǒng",
         "wéi",
         "yīn",
@@ -18617,6 +18665,7 @@
         "huā",
         "lán",
         "ràng",
+        "sù",
         "cái",
         "guò",
         "yán",
@@ -18632,6 +18681,7 @@
         "做",
         "健",
         "刷",
+        "吃",
         "嘴",
         "天",
         "康",
@@ -18648,13 +18698,16 @@
         "眼",
         "睛",
         "立",
+        "笔",
         "脑",
         "脚",
         "脸",
         "腿",
         "身",
         "较",
+        "部",
         "颗",
+        "饭",
         "鼻"
        ],
        "pinyin": [
@@ -18663,6 +18716,7 @@
         "zuò",
         "jiàn",
         "shuā",
+        "chī",
         "zuǐ",
         "tiān",
         "kāng",
@@ -18679,13 +18733,16 @@
         "yǎn",
         "jīng",
         "lì",
+        "bǐ",
         "nǎo",
         "jiǎo",
         "liǎn",
         "tuǐ",
         "shēn",
         "jiào",
+        "bù",
         "kē",
+        "fàn",
         "bí"
        ]
       },
@@ -18694,7 +18751,6 @@
        "characters": [
         "书",
         "友",
-        "吃",
         "吗",
         "宝",
         "尾",
@@ -18728,7 +18784,6 @@
        "pinyin": [
         "shū",
         "yǒu",
-        "chī",
         "ma",
         "bǎo",
         "wěi",
@@ -18785,7 +18840,6 @@
         "茶",
         "边",
         "青",
-        "饭",
         "饺",
         "饿",
         "香"
@@ -18813,7 +18867,6 @@
         "chá",
         "biān",
         "qīng",
-        "fàn",
         "jiǎo",
         "è",
         "xiāng"
@@ -18947,9 +19000,9 @@
       "extension_W": 24,
       "band_W_total": 80,
       "recognise_R": 64,
-      "vocabulary_rows": 313,
+      "vocabulary_rows": 314,
       "distinct_W_cumulative_end_of_band": 80,
-      "s_support_declared": 315
+      "s_support_declared": 319
      }
     },
     "review": {
