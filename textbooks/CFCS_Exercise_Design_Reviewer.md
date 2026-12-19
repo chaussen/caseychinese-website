@@ -73,7 +73,7 @@ Machine checks are run by `exercise_check.py` (locate-only: it finds, the review
 | ED8 | advisory | Two question lines in different items of one unit are near-duplicates (character-bigram overlap 0.6 or more). The reviewer decides: different practice, or a repeat in disguise. Verdicts go in `exercise_design_waivers.json`. |
 | ED9 | advisory | A question line also appears in the previous unit of the same book. Recycling is welcome when it is stated; a copied item is not. |
 | ED10 | advisory | The key of a closed item (fill, choose, reorder, read or listen and answer, translate) is printed in another item of the unit, so a student can look it up. |
-| ED11 | fail | An exercise asks a question that the unit already asks in its 课文 questions, 拓展阅读 questions, extension writing task or take-home tasks. Added in run 3 after the independent readers found the B1U1 repeat between items and the unit's other blocks (the checker had read the exercise block alone). |
+| ED11 | fail | An exercise asks a question that the unit already asks in its 课文 questions, 拓展阅读 questions, extension writing task or take-home tasks. A task that names the item it builds on (用第十三题的问题，问家里的每个人…) is a stated sequence, not a repeat (run 3b). Added in run 3 after the independent readers found the B1U1 repeat between items and the unit's other blocks (the checker had read the exercise block alone). |
 | ED12 | advisory | An exercise asks a question that the unit's activity or review prompts also ask. Often intended (the activity uses what the item practised); the reader decides. |
 
 Beyond the machine checks, the reviewer reads each unit's set as a teacher would and records findings under these headings:
@@ -98,3 +98,39 @@ The exercise-design side signs `PASS` for a book when `exercise_check.py` report
 ## 8. Prompt for a reader
 
 > You are the exercise-design reviewer for the CFCS textbooks. Read `CFCS_Exercise_Design_Reviewer.md`, then `CFCS_John_Observations.md`. Run `python3 exercise_check.py` and read its report. Then read each unit's exercise block in `content_bN.json` as a set, in order, and record findings under §5 with severity §6. Quote unit, item number and current text for every finding, and propose the field change. Do not edit the content files. Do not judge idiom (language agent) or text form and level (pedagogy reviewer).
+
+## 9. Take-home tasks (added run 3b, 19 Dec 2026)
+
+John, 19 Dec 2026 (O11): "does that include take home exercises?" … "Review take-home too". The take-home block is a second exercise set: two tracks of five days, `listen_speak` (听说) and `read_write` (读写), done without a Chinese-speaking adult (R5 P8). This role reviews it as a set in the same way.
+
+Each day carries `purpose` (one code below, from its own track) and, for a stated sequence, `follows` (the day number in the same track that it builds on).
+
+| Code | What the day trains | Track | Stage |
+|---|---|---|---|
+| `HA` | read the 课文 aloud, shadow it | 听说 | 1 |
+| `HR` | recite the unit's poem or chant | 听说 | 1 |
+| `HL` | listen (someone reads to you, a video, a song) | 听说 | 1 |
+| `HS` | say set sentences of your own (to a mirror, a recording) | 听说 | 2 |
+| `HD` | use the Chinese for real at home (greet, ask, tell the time) | 听说 | 3 |
+| `HQ` | ask someone at home and say what they told you (English answers allowed) | 听说 | 3 |
+| `HP` | a short talk, guide or performance | 听说 | 4 |
+| `HC` | write the unit's characters | 读写 | 1 |
+| `HF` | find and mark in the 课文 | 读写 | 1 |
+| `HE` | read the 拓展阅读 or another text and answer | 读写 | 2 |
+| `HM` | make something with words on it (card, labelled picture) | 读写 | 2 |
+| `HW` | write sentences of your own | 读写 | 3 |
+| `HT` | write a text (paragraph, note, card, letter) | 读写 | 4 |
+
+Machine checks (`exercise_check.py`):
+
+| Code | Severity | A defect when |
+|---|---|---|
+| TH1 | fail | A day has no purpose, a code outside the table, or a code from the other track (a 听说 day that is really a writing task). |
+| TH2 | fail | The same task line or question is set on two days of the unit. |
+| TH3 | fail | A purpose appears twice in one track without `follows`. |
+| TH4 | fail | A track goes back a stage from one day to the next. |
+| TH5 | fail | The 听说 week never has the student say Chinese of their own, the 读写 week never has them write sentences of their own, or a track ends on a stage 1–2 task. |
+| TH6 | fail | A day sets again (character-bigram overlap 0.75 or more) what an exercise, the activity, the extension writing task or a 课文 question already sets. Building on an item is fine when the day names it (写完第十五题的…, 把第十七题说给家里人听) and asks for something the class item did not. |
+| TH7 | advisory | A day is close (0.5 or more) to one of those; the reader decides. |
+
+The reader also asks: can a child do each day alone in 10–15 minutes, with no Chinese-speaking adult; does each day say what to produce; does day 5 use what days 1–4 practised; does the English (`task_en`) say the same as the Chinese?

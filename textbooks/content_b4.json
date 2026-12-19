@@ -78,7 +78,7 @@
      {
       "zh": "带回家",
       "pinyin": "dài huí jiā",
-      "en": "Take home. Five days, two short tasks a day. The listen-and-speak track is for everyone. The read-and-write track is for Stream L and for anyone who wants more. Day 4 is always the extension reading. Your teacher will share the recordings. Stream S is the speaking and culture pathway; Stream L is the literacy pathway, which adds the extension characters and the written homework. Everyone is in the same classroom, and you can move between them."
+      "en": "Take home. Five days, two short tasks a day. The listen-and-speak track is for everyone. The read-and-write track is for Stream L and for anyone who wants more. Day 4 is always the extension reading. There are no recordings: you read aloud yourself, and where a task asks you to say something to someone at home, you can record yourself instead. Stream S is the speaking and culture pathway; Stream L is the literacy pathway, which adds the extension characters and the written homework. Everyone is in the same classroom, and you can move between them."
      },
      {
       "zh": "这一课我会",
@@ -2067,28 +2067,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍，第二遍读得快一点。",
-           "task_en": "Read the text aloud twice; read it a little faster the second time."
+           "task_zh": "大声读课文两遍。第二遍只读王老师的话，读到有“只要……就……”的那一句，慢一点，再读一遍。",
+           "task_en": "Read the text aloud twice. The second time, read only Ms Wang's lines; when you reach the sentence with 只要……就……, slow down and read it once more.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "对着镜子说：“我将来想做……，因为……。”说三遍。",
-           "task_en": "In front of a mirror say 'In future I want to be ..., because ...' three times."
+           "task_zh": "背《登飞来峰》，录下来听一听。哪一句背得还不好，就把那一句再背三遍。",
+           "task_en": "Recite 'Climbing Feilai Peak', record it and listen back. Recite any line you do not yet know well three more times.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "录一段一分钟的话：说一说你小时候最想做的事，和现在有什么不一样。",
-           "task_en": "Record a one-minute talk: what you most wanted to do when you were little, and how that is different now."
+           "task_zh": "用“只要……就……”说三句你自己的话，比如：“只要我每天……，就……。”录下来。",
+           "task_en": "Say three sentences of your own with 只要……就……, for example 'As long as I … every day, I will …'. Record them.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "背《登飞来峰》，录下来听一听。",
-           "task_en": "Recite 'Climbing Feilai Peak' and record yourself; listen back."
+           "task_zh": "找家里的一个人，问一问：小时候想做什么？后来做了什么？可以用英文回答。你用中文把答案说一遍，录下来。",
+           "task_en": "Find someone at home and ask them what they wanted to do when they were little, and what they went on to do. They may answer in English. Say their answer in Chinese and record it.",
+           "purpose": "HQ"
           },
           {
            "day": 5,
-           "task_zh": "用一分钟说你的半年目标，说给家里的人听，也可以录下来。",
-           "task_en": "Spend a minute on your half-year goal — say it to someone at home, or record it."
+           "task_zh": "录一段一分钟的话：先说第四天那个人小时候的梦想，再说你的梦想，最后用“只要……就……”说你下个月要做的一件小事。说给家里的人听，也可以只录下来。",
+           "task_en": "Record a one-minute talk: first the childhood dream of the person from day 4, then your own dream, and finish with one small thing you will do next month, using 只要……就……. Say it to someone at home, or just record it.",
+           "purpose": "HP",
+           "follows": 4
           }
          ]
         },
@@ -2097,28 +2103,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "写这一课的十九个字，每个写五遍，写上拼音。",
-           "task_en": "Write this unit's nineteen characters five times each, with pinyin."
+           "task_zh": "写这一课的十三个字和拓展的六个字，一共十九个，每个写三遍。然后不看书，每个字再写一遍，写错的圈起来。",
+           "task_en": "Write this unit's thirteen characters and the six extension characters, nineteen in all, three times each. Then close the book, write each one once more from memory, and circle any you got wrong.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，找出王老师说的三句话，写下来。",
-           "task_en": "Read the text once; find three things Teacher Wang says and write them out."
+           "task_zh": "在课文里找出有“一步一步”的句子，一共有几句？画出来，再把你最喜欢的一句写在本子上。",
+           "task_en": "Find the sentences in the text with 一步一步. How many are there? Underline them, then copy the one you like best into your exercise book.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "用“希望、努力、选择、目标”各写一句话。",
-           "task_en": "Write one sentence each with 希望, 努力, 选择 and 目标."
+           "task_zh": "在一张纸上写《我的半年计划》：上面写一个目标，下面写三件每个星期都要做的小事，每件一句话。",
+           "task_en": "On a sheet of paper, make 'My half-year plan': write one goal at the top, and below it three small things you will do every week, one sentence each.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《王老师的两条路》，回答后面的问题。",
-           "task_en": "Read the extension text 'Teacher Wang's Two Roads' and answer its questions."
+           "task_zh": "读拓展阅读《王老师的两条路》，回答后面的问题，每个问题用一两句话写下来。",
+           "task_en": "Read the extension text 'Ms Wang's Two Roads' and answer its questions in writing, one or two sentences each.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "写完第十五题的《十年以后的我》，下个星期六带来读给同学听。",
-           "task_en": "Finish exercise 15, 'Me in Ten Years' (10 to 12 sentences), and bring it next Saturday to read to the class."
+           "task_zh": "用第三天写的计划，给一个朋友写一封信（六到八句）：跟朋友说一说你这半年的目标和计划，你为什么选它，最后请朋友每个月问你一次：“做得怎么样了？”",
+           "task_en": "Using your day-3 plan, write a letter (six to eight sentences) to a friend: tell them your goal and plan for this half-year and why you chose it, and finally ask them to check with you once a month: 'How is it going?'",
+           "purpose": "HT",
+           "follows": 3
           }
          ]
         }
@@ -3918,28 +3930,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍，第二遍读得快一点。",
-           "task_en": "Read the text aloud twice; read it a little faster the second time."
+           "task_zh": "大声读课文两遍。第二遍读到王老师写的三句话（一，……二，……三，……），每一句读完停一下。",
+           "task_en": "Read the text aloud twice. The second time, pause after each of the three points Ms Wang writes (one …, two …, three …).",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "看一个中文节目（十分钟就好），说出你会说的三个词。",
-           "task_en": "Watch ten minutes of a Chinese programme and name three words you can say."
+           "task_zh": "背《题西林壁》，录下来听一听。有背错的字，看着书读两遍，再背一遍。",
+           "task_en": "Recite 'Written on the Wall of Xilin Temple', record it and listen back. Where you got a character wrong, read the poem twice from the book, then recite it once more.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "用中文说三句话：你每天在哪儿看新闻？你的新闻和爷爷那时候有什么不一样？",
-           "task_en": "Say three sentences in Chinese: where do you get your news each day, and how is it different from news in your grandparents' day?"
+           "task_zh": "选一条你这个星期看到的新闻（中文的、英文的都可以），用“虽然……但是……”说两句话，说一说这条新闻。录下来。",
+           "task_en": "Choose one news item you saw this week (in Chinese or in English), then say two sentences about it in Chinese with 虽然……但是……. Record them.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "背《题西林壁》，录下来听一听。",
-           "task_en": "Recite 'Written on the Wall of Xilin Temple' and record yourself; listen back."
+           "task_zh": "晚饭的时候，用中文把第三天的那条新闻告诉家里的人，再用英文说一遍，让不会中文的人也知道你说的是什么。家里没有人的时候，就录下来。",
+           "task_en": "At dinner, tell your family the news item from day 3 in Chinese, then once more in English so that anyone who does not speak Chinese can follow it. If no one is at home, record it.",
+           "purpose": "HD",
+           "follows": 3
           },
           {
            "day": 5,
-           "task_zh": "用一分钟说一条今天的新闻，先用中文，再用英文；说给家里的人听，也可以录下来。",
-           "task_en": "Spend a minute on one of today's news items, first in Chinese, then in English — say it to someone at home, or record it."
+           "task_zh": "录一段一分钟的《我家新闻》：你来做电视台的主播，播三条这个星期你家里的真事。说给家里的人听，也可以只录下来。",
+           "task_en": "Record a one-minute 'Family News': be the TV newsreader and report three true things that happened in your home this week. Say it to someone at home, or just record it.",
+           "purpose": "HP"
           }
          ]
         },
@@ -3948,28 +3966,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "写这一课的十九个字，每个写五遍，写上拼音。",
-           "task_en": "Write this unit's nineteen characters five times each, with pinyin."
+           "task_zh": "写这一课的十三个字和拓展的六个字，一共十九个，每个写三遍。然后不看书，每个字再写一遍，写错的圈起来。",
+           "task_en": "Write this unit's thirteen characters and the six extension characters, nineteen in all, three times each. Then close the book, write each one once more from memory, and circle any you got wrong.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，找出课文里的三个问句，写下来。",
-           "task_en": "Read the text once; find the three questions in it and write them out."
+           "task_zh": "在课文里找出说媒体的词（例如“报纸”），画出来，一共有几个？再把它们写在本子上，分成“老的媒体”和“新的媒体”两组。",
+           "task_en": "Find the words for media in the text (for example 报纸), underline them and count them. Then copy them into your book in two groups: 'old media' and 'new media'.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "找一条中文新闻，写下它是哪个媒体写的，再写两句话说它说了什么。",
-           "task_en": "Find one Chinese news item; write down which outlet published it, then two sentences on what it said."
+           "task_zh": "在一张纸上写《我的一天和媒体》：写下昨天你用了哪些媒体，每一样用了多长时间，看了什么。",
+           "task_en": "On a sheet of paper, make 'My day and the media': write down which media you used yesterday, how long you spent on each, and what you watched or read.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《我家的三个人》，回答后面的问题。",
-           "task_en": "Read the extension text 'The Three People in My Family' and answer its questions."
+           "task_zh": "读拓展阅读《我家的三个人》，回答后面的问题，每个问题用一两句话写下来。",
+           "task_en": "Read the extension text 'The Three People in My Family' and answer its questions in writing, one or two sentences each.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "写完第十五题的《网上的东西，我怎么看》，下个星期六带来读给同学听。",
-           "task_en": "Finish exercise 15, 'How I read things online' (10 to 12 sentences), and bring it next Saturday to read to the class."
+           "task_zh": "用第三天写的东西写一段话（六到八句）：你一天在媒体上用了多长时间？哪一样对你有用？最后写一写：下个星期你想少做哪一件事，多做哪一件事。",
+           "task_en": "Using what you wrote on day 3, write a paragraph (six to eight sentences): how much of your day goes on the media, which of it is useful to you, and finally what you want to do less of next week, and what more of.",
+           "purpose": "HT",
+           "follows": 3
           }
          ]
         }
@@ -5851,28 +5875,35 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍，第二遍读得快一点。",
-           "task_en": "Read the text aloud twice; read it a little faster the second time."
+           "task_zh": "大声读课文两遍。第二遍读明明和小红的话时，用两种不一样的声音读。",
+           "task_en": "Read the text aloud twice. The second time, use two different voices for Mingming and Xiaohong.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "录一段一分钟的话：说一说你们社区最大的问题，再说一个可以做的办法。",
-           "task_en": "Record a one-minute talk: the biggest problem in your neighbourhood, and one thing that could be done about it."
+           "task_zh": "背《悯农》（其一），录下来听一听。再背一遍，这一次一个字也不看。",
+           "task_en": "Recite 'Pity the Farmer (I)', record it and listen back. Then recite it once more, this time without looking at a single character.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "用中文说三句话，说一件你今天看见的、觉得不公平的事。",
-           "task_en": "Say three sentences in Chinese about one thing you saw today that seemed unfair."
+           "task_zh": "家务应该家里每个人一起做吗？用“我支持……，因为……”说一句，再用“我反对……，因为……”说一句。录下来。",
+           "task_en": "Should everyone at home share the housework? Say one sentence with 我支持……，因为…… and one with 我反对……，因为……. Record them.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "背《悯农》（其一），录下来听一听。",
-           "task_en": "Recite 'Pity the Farmer (I)', record yourself and listen back."
+           "task_zh": "找家里的一个人，问一问这个人对第三天那个问题的看法和理由，可以用英文回答。你用中文说一遍：“我家的……觉得……，因为……。”录下来。",
+           "task_en": "Find someone at home and ask what they think about the day-3 question, and why. They may answer in English. Say it in Chinese — '… in my family thinks …, because …' — and record it.",
+           "purpose": "HQ",
+           "follows": 3
           },
           {
            "day": 5,
-           "task_zh": "用一分钟说你的观点：门口的垃圾是谁的责任？说给家里的人听，也可以录下来。",
-           "task_en": "Spend a minute giving your view: whose responsibility is the rubbish at the gate? Say it to someone at home, or record it."
+           "task_zh": "录一段一分钟的话：先说第四天那个人的看法，再说你的看法，最后说一个你们两个人都能同意的办法。说给家里的人听，也可以只录下来。",
+           "task_en": "Record a one-minute talk: first the view of the person from day 4, then your own, and finally one plan you could both agree on. Say it to someone at home, or just record it.",
+           "purpose": "HP",
+           "follows": 4
           }
          ]
         },
@@ -5881,28 +5912,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "写这一课的十九个字，每个写五遍，写上拼音。",
-           "task_en": "Write this unit's nineteen characters five times each, with pinyin."
+           "task_zh": "写这一课的十三个字和拓展的六个字，一共十九个，每个写三遍。然后不看书，每个字再写一遍，写错的圈起来。",
+           "task_en": "Write this unit's thirteen characters and the six extension characters, nineteen in all, three times each. Then close the book, write each one once more from memory, and circle any you got wrong.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，找出王老师说的两句话，写下来。",
-           "task_en": "Read the text once; find two things Teacher Wang says and write them out."
+           "task_zh": "在课文里找出“责任”“义务”“应该”这三个词，每个词画出一句，写在本子上，再写上是谁说的。",
+           "task_en": "Find 责任, 义务 and 应该 in the text; underline one sentence for each, copy it into your book, and write who says it.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "写四句话：两句支持“学生应该做社区的事”，两句反对。",
-           "task_en": "Write four sentences: two supporting 'students should do community work' and two opposing it."
+           "task_zh": "画一张你们学校（或者社区）的小地图，标出三个每天有人为大家做事的地方，写上是谁、做什么，例如“门口：打扫的人，每天早上来”。",
+           "task_en": "Draw a small map of your school (or neighbourhood) and mark three places where someone works for everyone every day; write who it is and what they do, for example 'Gate: the cleaner, comes every morning'.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《星期六的食物银行》，回答后面的问题。",
-           "task_en": "Read the extension text 'Saturdays at the Food Bank' and answer its questions."
+           "task_zh": "读拓展阅读《星期六的食物银行》，回答后面的问题，每个问题用一两句话写下来。",
+           "task_en": "Read the extension text 'Saturdays at the Food Bank' and answer its questions in writing, one or two sentences each.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "写完第十五题的《我关心的一个社会议题》，下个星期六带来读给同学听。",
-           "task_en": "Finish exercise 15, 'A social issue I care about' (12 to 14 sentences), and bring it next Saturday to read to the class."
+           "task_zh": "从第三天的地图上选一个人，给这个人写几句谢谢的话（五到六句）：写一写你看见这个人每天做什么，这件事为什么对大家有用，最后说谢谢。",
+           "task_en": "Choose one person from your day-3 map and write them a thank-you note (five to six sentences): what you have seen them do each day, why it matters to everyone, and a thank-you to finish.",
+           "purpose": "HT",
+           "follows": 3
           }
          ]
         }
@@ -7845,28 +7882,35 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍，第二遍读得快一点。",
-           "task_en": "Read the text aloud twice; read it a little faster the second time."
+           "task_zh": "大声读课文两遍。第二遍读到朝代的名字和“丝绸之路”，读得慢一点、重一点。",
+           "task_en": "Read the text aloud twice. The second time, read the dynasty names and 丝绸之路 more slowly and firmly.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "录一段一分钟的话：你家里最老的一件东西是什么？它有多少年了？",
-           "task_en": "Record a one-minute talk: what is the oldest thing in your home, and how old is it?"
+           "task_zh": "背《乌衣巷》，录下来听一听。再背一遍，这一次每一句后面停一下。",
+           "task_en": "Recite 'Blackrobe Lane', record it and listen back. Recite it once more, this time pausing after each line.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "用中文说三句话，说一个你知道的中国古迹。",
-           "task_en": "Say three sentences in Chinese about one historic site in China that you know."
+           "task_zh": "你每天用的、吃的东西里，哪一样是从很远的地方来的？用“不但……而且……”说三句话。录下来。",
+           "task_en": "Of the things you use or eat every day, which one came from far away? Say three sentences about it with 不但……而且……. Record them.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "背《乌衣巷》，录下来听一听。",
-           "task_en": "Recite 'Blackrobe Lane', record yourself and listen back."
+           "task_zh": "找家里的一个人，问一问：我们家哪一样东西是从最远的地方来的？是谁带来的？可以用英文回答。你用中文把答案说一遍，录下来。",
+           "task_en": "Find someone at home and ask: which thing in our home came from farthest away, and who brought it? They may answer in English. Say their answer in Chinese and record it.",
+           "purpose": "HQ",
+           "follows": 3
           },
           {
            "day": 5,
-           "task_zh": "用一分钟说你要带到班上的那件老东西，说给家里的人听，也可以录下来。",
-           "task_en": "Spend a minute on the old object you will bring to class — say it to someone at home, or record it."
+           "task_zh": "录一段一分钟的话《一样东西的旅行》：选第三天说的那样东西，或者第四天家里的人说的那样东西，说一说它从哪里来、走了多远、怎么到了你家。说给家里的人听，也可以只录下来。",
+           "task_en": "Record a one-minute talk, 'The journey of a thing': choose the thing from day 3 or the thing someone at home told you about on day 4, and say where it came from, how far it travelled and how it reached your home. Say it to someone at home, or just record it.",
+           "purpose": "HP",
+           "follows": 3
           }
          ]
         },
@@ -7875,28 +7919,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "写这一课的十九个字，每个写五遍，写上拼音。",
-           "task_en": "Write this unit's nineteen characters five times each, with pinyin."
+           "task_zh": "写这一课的十三个字和拓展的六个字，一共十九个，每个写三遍。然后不看书，每个字再写一遍，写错的圈起来。",
+           "task_en": "Write this unit's thirteen characters and the six extension characters, nineteen in all, three times each. Then close the book, write each one once more from memory, and circle any you got wrong.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，把课文里的四个朝代按顺序写下来。",
-           "task_en": "Read the text once; write the four dynasties it names in the right order."
+           "task_zh": "在课文里找出说时间的词（例如“很久以前”），画出来，写在本子上。",
+           "task_en": "Find the words and phrases about time in the text (for example 很久以前), underline them and copy them into your book.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "画一条时间线，把秦、汉、唐、明四个朝代从先到后写上去。",
-           "task_en": "Draw a timeline and write the four dynasties — Qin, Han, Tang, Ming — on it in order."
+           "task_zh": "画一条你家的时间线：从你知道的最早的一件事开始，到今天，写上五个年份和五件事，例如“二〇一〇年：我出生了”。不知道的地方，可以画一个问号。",
+           "task_en": "Draw a timeline of your family, from the earliest thing you know about to today: write five years and five events, for example '2010: I was born'. Where you do not know, draw a question mark.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《奶奶的一块丝绸》，回答后面的问题。",
-           "task_en": "Read the extension text 'Grandma's Piece of Silk' and answer its questions."
+           "task_zh": "读拓展阅读《奶奶的一块丝绸》，回答后面的问题，每个问题用一两句话写下来。",
+           "task_en": "Read the extension text 'Grandma's Piece of Silk' and answer its questions in writing, one or two sentences each.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "写完第十五题的《我家的一件老东西》，下个星期六带来读给同学听。",
-           "task_en": "Finish exercise 15, 'One old thing in my family' (12 to 14 sentences), and bring it next Saturday to read to the class."
+           "task_zh": "用第三天的时间线写一段话（六到八句）《我家的历史》：从最早的那件事写到今天，用上“以前”“后来”“现在”。",
+           "task_en": "Using your day-3 timeline, write a paragraph (six to eight sentences), 'My family's history', from the earliest event to today, using 以前, 后来 and 现在.",
+           "purpose": "HT",
+           "follows": 3
           }
          ]
         }
@@ -8253,6 +8303,7 @@
         "饭馆",
         "手艺",
         "网上",
+        "广告",
         "真的",
         "问题",
         "决定",
@@ -8278,6 +8329,7 @@
         "",
         "",
         "shǒuyì",
+        "",
         "",
         "",
         "",
@@ -9735,28 +9787,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍，第二遍读得快一点。",
-           "task_en": "Read the text aloud twice; read it a little faster the second time."
+           "task_zh": "大声读课文两遍。这是一封信：第二遍读的时候，把自己当成明明，读给书店店长听。",
+           "task_en": "Read the text aloud twice. It is a letter: the second time, read it as if you were Mingming reading it to the bookshop manager.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "录一段一分钟的话：说一说你想做的第一份工作，和你要会的东西。",
-           "task_en": "Record a one-minute talk: the first job you would like, and the things you would need to be able to do."
+           "task_zh": "背《冬夜读书示子聿》，录下来听一听。哪一句背得最慢，就把那一句再背三遍。",
+           "task_en": "Recite 'Written for My Son Ziyu, Reading on a Winter Night', record it and listen back. Recite the line you were slowest on three more times.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "用中文说四句话，说一份你想做的兼职，也说为什么适合你。",
-           "task_en": "Say four sentences in Chinese about a part-time job you'd like and why it suits you."
+           "task_zh": "用“第一”“第二”“第三”说三句话，说你会做的三件事，每一句后面再说一个例子。录下来。",
+           "task_en": "Say three sentences with 第一, 第二 and 第三 about three things you can do, giving an example after each. Record them.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "背《冬夜读书示子聿》，录下来听一听。",
-           "task_en": "Recite 'Written for My Son Ziyu', record yourself and listen back."
+           "task_zh": "找家里的一个人，请这个人说一说自己的第一份工作：做的是什么，从那份工作里学会了什么。可以用英文说。你用中文把答案说一遍，录下来。",
+           "task_en": "Find someone at home and ask them to tell you about their first job: what it was, and what they learned from it. They may tell you in English. Say their answer in Chinese and record it.",
+           "purpose": "HQ"
           },
           {
            "day": 5,
-           "task_zh": "对着家里的人回答第13题的四个问题，录下来听一听。",
-           "task_en": "Answer the four questions from exercise 13 to someone at home; record it and listen back."
+           "task_zh": "录一段一分钟的话：如果你去申请第四天那个人做过的工作，面试的时候你怎么介绍自己？用上第三天说的三件事。说给家里的人听，也可以只录下来。",
+           "task_en": "Record a one-minute talk: if you applied for the job the person from day 4 once did, how would you introduce yourself at the interview? Use the three things from day 3. Say it to someone at home, or just record it.",
+           "purpose": "HP",
+           "follows": 3
           }
          ]
         },
@@ -9765,28 +9823,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "写这一课的十九个字，每个写五遍，写上拼音。",
-           "task_en": "Write this unit's nineteen characters five times each, with pinyin."
+           "task_zh": "写这一课的十三个字和拓展的六个字，一共十九个，每个写三遍。然后不看书，每个字再写一遍，写错的圈起来。",
+           "task_en": "Write this unit's thirteen characters and the six extension characters, nineteen in all, three times each. Then close the book, write each one once more from memory, and circle any you got wrong.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，找出明明信里的“第一”“第二”“第三”，写下你觉得最好的一句。",
-           "task_en": "Read the text once; find \"first\", \"second\" and \"third\" in Mingming's letter and write out the sentence you think is best."
+           "task_zh": "这是一封信。在课文里找出信的开头和结尾用的话（例如“您好”），画出来，写在本子上。",
+           "task_en": "This is a letter. Find the words used to open and close it (for example 您好), underline them and copy them into your book.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "在纸上写一份招聘启事：什么工作、什么时间、多少薪水、要什么样的人。",
-           "task_en": "Write a job advertisement: the job, the hours, the pay, and the sort of person wanted."
+           "task_zh": "做一张小广告：你可以教小朋友什么（中文、画画、足球……），什么时间可以教，一个小时多少钱。",
+           "task_en": "Make a small advertisement offering to teach children something (Chinese, drawing, football …): when you can teach, and how much you charge an hour.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《第一天上班》，回答后面的问题。",
-           "task_en": "Read the extension text 'The First Day' and answer its questions."
+           "task_zh": "读拓展阅读《第一天上班》，回答后面的问题，每个问题用一两句话写下来。",
+           "task_en": "Read the extension text 'The First Day' and answer its questions in writing, one or two sentences each.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "写第十六题的申请信，下个星期六带来读给同学听。",
-           "task_en": "Write the letter from exercise 16 (12 to 14 sentences) and bring it next Saturday to read to the class."
+           "task_zh": "一个家长看到了你第三天的小广告，想请你教孩子。给这个家长回一封邮件（六到八句）：说一说你会怎么教、什么时间能来、为什么你适合，最后用上第二天找到的结尾的话。",
+           "task_en": "A parent has seen your day-3 advertisement and wants you to teach their child. Write an email reply to the parent (six to eight sentences): how you would teach, when you can come, why you are suited to it, and close with the ending words you found on day 2.",
+           "purpose": "HT",
+           "follows": 3
           }
          ]
         }
@@ -11617,28 +11681,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍，第二遍读得快一点。",
-           "task_en": "Read the text aloud twice; read it a little faster the second time."
+           "task_zh": "大声读课文两遍。第二遍读到“华人”“华侨”“华裔”的时候，读慢一点，每个词读完停一下。",
+           "task_en": "Read the text aloud twice. The second time, slow down at 华人, 华侨 and 华裔 and pause after each word.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "用中文说三句话：你觉得一个人到了一个新的国家，最不习惯的是什么？",
-           "task_en": "Say three sentences in Chinese: what do you think a person finds hardest to get used to on arriving in a new country?"
+           "task_zh": "背《九月九日忆山东兄弟》，录下来听一听。有背错的地方，再背两遍。",
+           "task_en": "Recite 'Thinking of My Brothers in Shandong on the Double Ninth', record it and listen back. Recite any part you got wrong twice more.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "用中文说四句话，说一样你们家从那边带过来的东西，也说一说你为不为它骄傲。",
-           "task_en": "Say four sentences in Chinese about one thing your family brought with them, and whether you are proud of it."
+           "task_zh": "过节的时候，你最想的是哪一个不在身边的人？为什么？说三句话，录下来。",
+           "task_en": "At festival time, who is the person not with you that you miss most, and why? Say three sentences and record them.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "背《九月九日忆山东兄弟》，录下来听一听。",
-           "task_en": "Recite the poem, record yourself and listen back."
+           "task_zh": "找家里的一个人，问一问：小时候过年或者过节是怎么过的？可以用英文回答。你用中文把答案说一遍，录下来。",
+           "task_en": "Find someone at home and ask how they spent New Year or another festival when they were little. They may answer in English. Say their answer in Chinese and record it.",
+           "purpose": "HQ"
           },
           {
            "day": 5,
-           "task_zh": "用中文说三句话：你家里的人的家乡在哪里？那里有什么，这里没有？",
-           "task_en": "Say three sentences in Chinese: where is your family's home town, and what does it have that here does not?"
+           "task_zh": "录一段一分钟的话：第四天那个人小时候怎么过节，你现在怎么过，哪些一样，哪些不一样？最后用“既……也……”说一句你自己。说给家里的人听，也可以只录下来。",
+           "task_en": "Record a one-minute talk: how did the person from day 4 celebrate as a child, how do you celebrate now, and what is the same and what is different? Finish with one sentence about yourself using 既……也……. Say it to someone at home, or just record it.",
+           "purpose": "HP",
+           "follows": 4
           }
          ]
         },
@@ -11647,28 +11717,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "写这一课的十九个字，每个写五遍，写上拼音。",
-           "task_en": "Write this unit's nineteen characters five times each, with pinyin."
+           "task_zh": "写这一课的十三个字和拓展的六个字，一共十九个，每个写三遍。然后不看书，每个字再写一遍，写错的圈起来。",
+           "task_en": "Write this unit's thirteen characters and the six extension characters, nineteen in all, three times each. Then close the book, write each one once more from memory, and circle any you got wrong.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，把华人、华侨、华裔三个词和它们的解释写下来。",
-           "task_en": "Read the text once; write the three words 华人, 华侨 and 华裔 with their explanations."
+           "task_zh": "在课文里找出地方的名字（例如“北京”），画出来，写在本子上，再在旁边写上：这是谁出生或者从那里来的地方。",
+           "task_en": "Find the place names in the text (for example 北京), underline them and copy them into your book; next to each, write whose birthplace it is, or whose family came from there.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "写下你的中文名，一个字一个字说一说它是什么意思。",
-           "task_en": "Write out your Chinese name and say what each character in it means."
+           "task_zh": "照课文里王老师说的树，画一画你自己的树：在根上写三样你家从那边带来的东西（话、吃的、节日……），在上面写三样你在这里有的东西。",
+           "task_en": "Using Ms Wang's tree from the text, draw a tree of your own: on the roots write three things your family brought from there (a language, a food, a festival …), and higher up write three things you have here.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《我有两个名字》，回答后面的问题。",
-           "task_en": "Read the extension text 'I Have Two Names' and answer its questions."
+           "task_zh": "读拓展阅读《我有两个名字》，回答后面的问题，每个问题用一两句话写下来。",
+           "task_en": "Read the extension text 'I Have Two Names' and answer its questions in writing, one or two sentences each.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "写第十五题的《我是哪里人》，下个星期六带来读给同学听。",
-           "task_en": "Finish exercise 15, 'Where am I from' (14 to 16 sentences), and bring it next Saturday to read to the class."
+           "task_zh": "用第三天的树，给一个从中国新来的同学写一段话（五到六句）：告诉这个同学，你家从那边带来了什么，你在这里有什么，最后写一句你想对这个同学说的话。",
+           "task_en": "Using your day-3 tree, write a few lines (five to six sentences) to a classmate who has newly arrived from China: tell them what your family brought from there and what you have here, and end with one sentence you would like to say to them.",
+           "purpose": "HT",
+           "follows": 3
           }
          ]
         }
@@ -13393,28 +13469,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍，第二遍读得快一点。",
-           "task_en": "Read the text aloud twice; read it a little faster the second time."
+           "task_zh": "大声读课文两遍。第二遍读出节奏：长的句子慢一点，短的句子快一点。",
+           "task_en": "Read the text aloud twice. The second time, give it a rhythm: slower on the long sentences, quicker on the short ones.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "找一首你喜欢的中文歌，把词读一遍，选出你觉得最好的一句。",
-           "task_en": "Find a Chinese song you like, read its words through once, and pick the line you think is the best."
+           "task_zh": "背《论诗》（其二），一个字一个字地背，每一句的第四个字后面停一下。录下来听一听。",
+           "task_en": "Recite 'On Poetry (II)' character by character, pausing after the fourth character of each line. Record it and listen back.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "用中文说四句话：那一句好在哪儿？要说出一样看得见的东西。",
-           "task_en": "Say four sentences in Chinese about why that line is good — naming something you can point to."
+           "task_zh": "用“好像……一样”说四个比喻，说你家里的四样东西，例如：“我家的猫好像……一样。”录下来。",
+           "task_en": "Say four comparisons with 好像……一样 about four things in your home, for example 'Our cat is like …'. Record them.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "背《论诗》，录下来听一听。",
-           "task_en": "Recite 'On Poetry', record yourself and listen back."
+           "task_zh": "找家里的一个人，请这个人说一首喜欢的歌或者一本喜欢的书，再说出里面最好的一句（可以用英文说）。你用中文说一说：这一句好在哪儿？录下来。",
+           "task_en": "Find someone at home and ask them for a song or book they like and the best line in it (they may say it in English). Say in Chinese what makes that line good, and record it.",
+           "purpose": "HQ"
           },
           {
            "day": 5,
-           "task_zh": "录一段一分钟的话：背一首你会背的诗，再说一说你为什么喜欢它。",
-           "task_en": "Record a one-minute talk: recite a poem you know, then say why you like it."
+           "task_zh": "录一段一分钟的话：描写你家里的一个地方（厨房、你的房间……），用上第三天的比喻，不用“美丽”“好看”。说给家里的人听，也可以只录下来。",
+           "task_en": "Record a one-minute talk describing one place in your home (the kitchen, your room …), using comparisons from day 3 and without 美丽 or 好看. Say it to someone at home, or just record it.",
+           "purpose": "HP",
+           "follows": 3
           }
          ]
         },
@@ -13423,28 +13505,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "写这一课的十九个字，每个写五遍，写上拼音。",
-           "task_en": "Write this unit's nineteen characters five times each, with pinyin."
+           "task_zh": "写这一课的十三个字和拓展的六个字，一共十九个，每个写三遍。然后不看书，每个字再写一遍，写错的圈起来。",
+           "task_en": "Write this unit's thirteen characters and the six extension characters, nineteen in all, three times each. Then close the book, write each one once more from memory, and circle any you got wrong.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，找出课文里的一个比喻，写下来。",
-           "task_en": "Read the text once; find one simile or metaphor in it and write it out."
+           "task_zh": "在课文里找出所有的比喻，画出来，写在本子上，再在每一句旁边写上：把什么说成了什么。",
+           "task_en": "Find every comparison (simile or metaphor) in the text, underline them and copy them into your book; next to each, write what is being compared to what.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "仿写：照课文里“已经很晚了，他还没有睡，看见床前一片白，以为是霜”这一句，写一句你自己的。",
-           "task_en": "Imitation: on the model of the sentence about the whiteness on the floor, write one of your own."
+           "task_zh": "在一张纸上写《我的好句子》：从你读过的中文书里（这本书也可以）找出三个你觉得写得好的句子，每句下面用一句话写它好在哪儿。",
+           "task_en": "On a sheet of paper, make 'My good sentences': write out three sentences you think are well written from Chinese books you have read (this book counts), and under each write one sentence on what makes it good.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《我写的第一首诗》，回答后面的问题。",
-           "task_en": "Read the extension text 'The First Poem I Wrote' and answer its questions."
+           "task_zh": "读拓展阅读《我写的第一首诗》，回答后面的问题，每个问题用一两句话写下来。",
+           "task_en": "Read the extension text 'The First Poem I Wrote' and answer its questions in writing, one or two sentences each.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "写第十五题的《好在哪儿》，下个星期六带来读给同学听。",
-           "task_en": "Finish exercise 15, 'Where the good lies' (14 to 16 sentences), and bring it next Saturday to read to the class."
+           "task_zh": "从第三天的三个句子里选一个，给写这个句子的人写一封信（五到六句）：告诉作者这一句好在哪儿，你读的时候想起了什么。",
+           "task_en": "Choose one of your three sentences from day 3 and write a letter (five to six sentences) to the person who wrote it: tell the writer what makes the sentence good and what it made you think of.",
+           "purpose": "HT",
+           "follows": 3
           }
          ]
         }
@@ -15217,28 +15305,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍，第二遍读得快一点。",
-           "task_en": "Read the text aloud twice; read it a little faster the second time."
+           "task_zh": "大声读课文，像在比赛上一样：站着读，读到“（停一下）”就真的停下来，看一看前面。",
+           "task_en": "Read the text aloud as if you were at the contest: stand up, and at each '(pause)' really stop and look up.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "找一个中文的演讲或者故事来听，听三分钟，说一说它的开始好在哪儿。",
-           "task_en": "Find a talk or a story in Chinese, listen for three minutes, and say what is good about its opening."
+           "task_zh": "背《别董大》，录下来听一听：哪一句说得最不清楚？把那一句再背三遍。",
+           "task_en": "Recite 'Parting from Dong Da', record it and listen back: which line is least clear? Recite that line three more times.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "对着家里的人说三分钟：说一件你做过的事，中间至少停两次。",
-           "task_en": "Speak for three minutes to someone at home about something you have done, pausing at least twice."
+           "task_zh": "用“首先……例如……最后……”说一说你会做的一件事是怎么做的（做一个菜、打一场球……）。录下来。",
+           "task_en": "Using 首先…… 例如…… 最后……, explain how you do something you are good at (cooking a dish, playing a game …). Record it.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "背《别董大》，录下来听一听：哪一句你读得最慢？",
-           "task_en": "Recite 'Parting from Dong Da', record yourself and listen back: which line do you read most slowly?"
+           "task_zh": "对着家里的人说一分钟：这个星期发生的一件真事，不看本子。说完再说一遍，这一次说得更清楚一点。家里没有人的时候，就录下来。",
+           "task_en": "Tell someone at home, for one minute and without notes, about something true that happened this week. Then tell it again, more clearly this time. If no one is at home, record it.",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "把第14题的演讲稿说一遍，录下来自己听一听：哪一句说得太快了？哪里还要多停一下？",
-           "task_en": "Say your speech from exercise 14 aloud, record it and listen back: which line was too fast, and where do you need a longer pause?"
+           "task_zh": "为家里的一个人或者一个朋友准备一段一分钟的祝词：开头说一件真事，中间说一个例子，最后说一句祝福的话。说给这个人听，也可以只录下来。",
+           "task_en": "Prepare a one-minute toast for someone in your family or a friend: open with something true, give one example in the middle, and end with a good wish. Say it to that person, or just record it.",
+           "purpose": "HP",
+           "follows": 4
           }
          ]
         },
@@ -15247,28 +15341,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "写这一课的十九个字，每个写五遍，写上拼音。",
-           "task_en": "Write this unit's nineteen characters five times each, with pinyin."
+           "task_zh": "写这一课的十三个字和拓展的六个字，一共十九个，每个写三遍。然后不看书，每个字再写一遍，写错的圈起来。",
+           "task_en": "Write this unit's thirteen characters and the six extension characters, nineteen in all, three times each. Then close the book, write each one once more from memory, and circle any you got wrong.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，把明明用的三个例子写下来。",
-           "task_en": "Read the text once; write out the three examples Mingming uses."
+           "task_zh": "在课文里找出“第一个例子”“第二个例子”“第三个例子”和“最后”，画出来，再数一数每一部分有几句话。",
+           "task_en": "Find 第一个例子, 第二个例子, 第三个例子 and 最后 in the text, underline them, and count how many sentences each part has.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "写三个例子，都是你自己看见的、听见的、或者做过的事，一个例子两三句。",
-           "task_en": "Write three examples, all of them things you saw, heard or did yourself — two or three sentences each."
+           "task_zh": "在一张纸上写《上台以前》：写下你上台说话以前可以做的三件事，每件一句话，例如“在心里数三下”。",
+           "task_en": "On a sheet of paper, make 'Before I go up': write three things you can do before speaking in front of people, one sentence each, for example 'count to three in my head'.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《我不敢的那一年》，回答后面的问题。",
-           "task_en": "Read the extension text 'The Year I Did Not Dare' and answer its questions."
+           "task_zh": "读拓展阅读《我不敢的那一年》，回答后面的问题，每个问题用一两句话写下来。",
+           "task_en": "Read the extension text 'The Year I Did Not Dare' and answer its questions in writing, one or two sentences each.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "写第十四题的演讲稿，下个星期六带来说给同学听。",
-           "task_en": "Write the speech from exercise 14 (14 to 16 sentences) and bring it next Saturday to deliver to the class."
+           "task_zh": "一个同学下个星期要第一次上台说话，很紧张。用第三天写的三件事，给这个同学写一段话（五到六句）：说一说你的三个好办法，最后说一句鼓励的话。",
+           "task_en": "A classmate is going to speak in front of people for the first time next week and is nervous. Using the three things you wrote on day 3, write them a note (five to six sentences): give your three tips and end with a word of encouragement.",
+           "purpose": "HT",
+           "follows": 3
           }
          ]
         }

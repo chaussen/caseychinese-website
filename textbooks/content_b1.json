@@ -66,7 +66,7 @@
      {
       "zh": "带回家",
       "pinyin": "dài huí jiā",
-      "en": "Take home. Five days, two short tasks a day. The listen-and-speak track is for everyone. The read-and-write track is for Stream L and for anyone who wants more. Day 4 is always the extension reading. Stream S is the speaking and culture pathway; Stream L is the literacy pathway, which adds the extension characters and the written homework. Everyone is in the same classroom, and you can move between them."
+      "en": "Take home. Five days, two short tasks a day. The listen-and-speak track is for everyone. The read-and-write track is for Stream L and for anyone who wants more. Day 3 of the read-and-write track is always the extension reading. Where a task asks you to say something to someone at home, you can record yourself instead. Stream S is the speaking and culture pathway; Stream L is the literacy pathway, which adds the extension characters and the written homework. Everyone is in the same classroom, and you can move between them."
      },
      {
       "zh": "这一课我会",
@@ -1956,33 +1956,39 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "请家里人把课文读给你听，你再跟着读一遍。",
-           "task_en": "Ask someone at home to read the text aloud to you, then read it aloud after them once. If nobody at home reads Chinese, read it aloud to yourself twice.",
-           "task_pinyin": "Qǐng jiā lǐ rén bǎ kè wén dú gěi nǐ tīng, nǐ zài gēnzhe dú yí biàn."
+           "task_zh": "大声读课文两遍。不会读的字，看拼音读。",
+           "task_en": "Read the text aloud twice. If you cannot read a character, read its pinyin.",
+           "task_pinyin": "Dàshēng dú kèwén liǎng biàn. Bú huì dú de zì, kàn pīnyīn dú.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "说给家里人听，也录下来：“你好！我叫……”",
-           "task_en": "Say it to someone at home, or record yourself: 'Hello! My name is ...'",
-           "task_pinyin": "Shuō gěi jiā lǐ rén tīng, yě lù xià lái: “Nǐ hǎo! Wǒ jiào……”"
+           "task_zh": "读《问好歌》三遍，第三遍不看，自己说出来。",
+           "task_en": "Say 'The Greeting Chant' three times; the third time, say it without looking.",
+           "task_pinyin": "Dú 《wèn hǎo gē》 sān biàn, dì-sān biàn bú kàn, zìjǐ shuō chūlai.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "读《问好歌》，读给家里人听，也录下来。",
-           "task_en": "Read the Greeting Chant aloud to someone at home, or record yourself doing it.",
-           "task_pinyin": "Dú 《wèn hǎo gē》, dú gěi jiā lǐ rén tīng, yě lù xià lái."
+           "task_zh": "说三句话，说你自己：“我叫……。”“我姓……。”“我是……人。”说给家里人听，也可以自己录一遍。",
+           "task_en": "Say three sentences about yourself: 我叫……。我姓……。我是……人。 Say them to someone at home, or record yourself.",
+           "task_pinyin": "Shuō sān jù huà, shuō nǐ zìjǐ: “Wǒ jiào …….” “Wǒ xìng …….” “Wǒ shì …… rén.” Shuō gěi jiā lǐ rén tīng, yě kěyǐ zìjǐ lù yí biàn.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "在家里问好：早上说“早上好”，回家说“我回来了”。",
-           "task_en": "Greet people at home: 早上好 in the morning, and 我回来了 — 'I'm home!' — when you get back.",
-           "task_pinyin": "Zài jiā lǐ wèn hǎo: zǎoshang shuō “zǎoshang hǎo”, huí jiā shuō “wǒ huílái le”."
+           "task_zh": "在家里问好：早上说“早上好”，出门说“再见”。",
+           "task_en": "Greet people at home: say 早上好 in the morning, and 再见 when you go out.",
+           "task_pinyin": "Zài jiā lǐ wèn hǎo: zǎoshang shuō “zǎoshang hǎo”, chūmén shuō “zàijiàn”.",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听，也录下来：“老师好！”“谢谢！”“再见！”",
-           "task_en": "Say these to someone at home, or record yourself: “老师好！” “谢谢！” “再见！”",
-           "task_pinyin": "Shuō gěi jiā lǐ rén tīng, yě lù xià lái: “Lǎoshī hǎo!” “Xièxie!” “Zàijiàn!”"
+           "task_zh": "说一说你是谁：说“你好！”，说你的三句话，再说“再见！”。说给家里人听，也可以录下来，自己听一听。",
+           "task_en": "Say who you are: say 你好!, then your three sentences about yourself, then 再见!. Say it to someone at home, or record it and listen to yourself.",
+           "task_pinyin": "Shuō yi shuō nǐ shì shéi: shuō “Nǐ hǎo!”, shuō nǐ de sān jù huà, zài shuō “Zàijiàn!”. Shuō gěi jiā lǐ rén tīng, yě kěyǐ lù xiàlai, zìjǐ tīng yi tīng.",
+           "purpose": "HP",
+           "follows": 3
           }
          ]
         },
@@ -1991,33 +1997,38 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters.",
-           "task_pinyin": "Zhè yí kè yào xiě de zì, měi zì xiě yì xíng."
+           "task_zh": "写这一课的字：你、好、我、是、叫、人、再。每个字写一行。",
+           "task_en": "Write this unit's characters — 你, 好, 我, 是, 叫, 人, 再 — one full line of each.",
+           "task_pinyin": "Xiě zhè yí kè de zì: nǐ, hǎo, wǒ, shì, jiào, rén, zài. Měi gè zì xiě yì háng.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“我”“你”“她”。",
-           "task_en": "Read the text once and circle every 我, 你 and 她.",
-           "task_pinyin": "Dú kè wén yí biàn, quān chū “wǒ” “nǐ” “tā”."
+           "task_zh": "读课文，圈出每一个“叫”，再读一读有“叫”的句子。",
+           "task_en": "Read the text and circle every 叫, then read aloud the sentences that have 叫 in them.",
+           "task_pinyin": "Dú kèwén, quān chū měi yí gè “jiào”, zài dú yi dú yǒu “jiào” de jùzi.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "写你的名字卡片，带到学校。",
-           "task_en": "Make your name card and bring it to school.",
-           "task_pinyin": "Xiě nǐ de míngzi kǎ piàn, dài dào xuéxiào."
+           "task_zh": "读拓展阅读《我们班》，回答后面的问题。",
+           "task_en": "Read the extension text 'Our Class' and answer the questions after it.",
+           "task_pinyin": "Dú tuòzhǎn yuèdú 《wǒmen bān》, huídá hòumiàn de wèntí.",
+           "purpose": "HE"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《我们班》，回答后面的问题。",
-           "task_en": "Read the extension text 'Our Class' and answer the questions after it.",
-           "task_pinyin": "Dú tuò zhǎn yuè dú 《wǒmen bān》, huídá hòumiàn de wèntí."
+           "task_zh": "写三句话，说家里的一个人：他（她）叫什么？是不是学生？是哪国人？",
+           "task_en": "Write three sentences about someone in your family: what their name is, whether they are a student, and which country they are from.",
+           "task_pinyin": "Xiě sān jù huà, shuō jiā lǐ de yí gè rén: tā (tā) jiào shénme? Shì bu shì xuésheng? Shì nǎ guó rén?",
+           "purpose": "HW"
           },
           {
            "day": 5,
-           "task_zh": "写一写：“你好！我叫……。我是学生。”",
-           "task_en": "Write: 'Hello! My name is … I am a student.'",
-           "task_pinyin": "Xiě yi xiě: “Nǐ hǎo! Wǒ jiào……. Wǒ shì xuésheng.”"
+           "task_zh": "给王老师写一张卡片：第一句写“王老师好！”，再写你叫什么、是哪国人、学不学中文，最后写上你的名字。",
+           "task_en": "Write a card to Teacher Wang: start with 王老师好!, then write your name, which country you are from and whether you study Chinese, and sign your name at the end.",
+           "task_pinyin": "Gěi Wáng lǎoshī xiě yì zhāng kǎpiàn: dì-yī jù xiě “Wáng lǎoshī hǎo!”, zài xiě nǐ jiào shénme, shì nǎ guó rén, xué bu xué Zhōngwén, zuìhòu xiě shàng nǐ de míngzi.",
+           "purpose": "HT"
           }
          ]
         }
@@ -2288,6 +2299,7 @@
       "选",
       "造",
       "都",
+      "门",
       "集",
       "项",
       "高"
@@ -2362,8 +2374,7 @@
         "是",
         "不是",
         "叫",
-        "中国人",
-        "下次"
+        "中国人"
        ],
        "recycle_pinyin": [
         "nǐ hǎo",
@@ -2393,8 +2404,7 @@
         "shì",
         "bú shì",
         "jiào",
-        "Zhōngguórén",
-        "xià cì"
+        "Zhōngguórén"
        ]
       },
       {
@@ -3564,33 +3574,39 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "请家里人把课文读给你听，你再跟着读一遍。",
-           "task_en": "Ask someone at home to read the text aloud to you, then read it aloud after them once. If nobody at home reads Chinese, read it aloud to yourself twice.",
-           "task_pinyin": "Qǐng jiā lǐ rén bǎ kè wén dú gěi nǐ tīng, nǐ zài gēnzhe dú yí biàn."
+           "task_zh": "大声读课文两遍。没读好的句子，再读一遍。",
+           "task_en": "Read the text aloud twice. Read any sentence you got stuck on once more.",
+           "task_pinyin": "Dàshēng dú kèwén liǎng biàn. Méi dú hǎo de jùzi, zài dú yí biàn.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "说给家里人听，也录下来：“我家有……口人。”",
-           "task_en": "Say it to someone at home, or record yourself: 'There are ... people in my family.'",
-           "task_pinyin": "Shuō gěi jiā lǐ rén tīng, yě lù xià lái: “Wǒ jiā yǒu…… kǒu rén.”"
+           "task_zh": "读《静夜思》三遍，第三遍不看，自己说出来。",
+           "task_en": "Say 'Thoughts on a Quiet Night' three times; the third time, say it without looking.",
+           "task_pinyin": "Dú 《jìng yè sī》 sān biàn, dì-sān biàn bú kàn, zìjǐ shuō chūlai.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "读《静夜思》，读给爸爸妈妈听，也录下来。",
-           "task_en": "Read 'Thoughts on a Quiet Night' aloud to your parents, or record yourself doing it.",
-           "task_pinyin": "Dú 《jìng yè sī》, dú gěi bàba māma tīng, yě lù xià lái."
+           "task_zh": "用“有”和“没有”说三句话，说你的家。说给家里人听，也可以自己录一遍。",
+           "task_en": "Say three sentences about your family using 有 and 没有. Say them to someone at home, or record yourself.",
+           "task_pinyin": "Yòng “yǒu” hé “méiyǒu” shuō sān jù huà, shuō nǐ de jiā. Shuō gěi jiā lǐ rén tīng, yě kěyǐ zìjǐ lù yí biàn.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "说一说，也录下来：“这是我爷爷，这是我奶奶。”",
-           "task_en": "Say it out loud, or record yourself: 'This is my grandpa, this is my grandma.'",
-           "task_pinyin": "Shuō yi shuō, yě lù xià lái: “Zhè shì wǒ yéye, zhè shì wǒ nǎinai.”"
+           "task_zh": "在家里叫人，都用中文叫：“爸爸！”“妈妈！”“哥哥！”……看谁回答你。",
+           "task_en": "At home, call everyone by the Chinese word for who they are to you — 爸爸!, 妈妈!, 哥哥! … — and see who answers.",
+           "task_pinyin": "Zài jiā lǐ jiào rén, dōu yòng Zhōngwén jiào: “Bàba!” “Māma!” “Gēge!”…… Kàn shéi huídá nǐ.",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "说一说：你家有谁？下次上课说给同学听。",
-           "task_en": "Practise saying who is in your family; tell a classmate next lesson.",
-           "task_pinyin": "Shuō yi shuō: nǐ jiā yǒu shuí? Xià cì shàngkè shuō gěi tóngxué tīng."
+           "task_zh": "看着家里人的照片，说一说你的家：第一句说“这是我的家”，再说照片里的人是谁，最后说第三天的三句话。没有照片，就画一画你的家人。说给家里人听，也可以录下来，自己听一听。",
+           "task_en": "Look at a photo of your family and talk about it: start with 这是我的家, say who each person in the photo is, and finish with your three sentences from day 3. No photo? Draw your family first. Say it to someone at home, or record it and listen to yourself.",
+           "task_pinyin": "Kànzhe jiā lǐ rén de zhàopiàn, shuō yi shuō nǐ de jiā: dì-yī jù shuō “zhè shì wǒ de jiā”, zài shuō zhàopiàn lǐ de rén shì shéi, zuìhòu shuō dì-sān tiān de sān jù huà. Méiyǒu zhàopiàn, jiù huà yi huà nǐ de jiārén. Shuō gěi jiā lǐ rén tīng, yě kěyǐ lù xiàlai, zìjǐ tīng yi tīng.",
+           "purpose": "HP",
+           "follows": 3
           }
          ]
         },
@@ -3599,33 +3615,38 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters.",
-           "task_pinyin": "Zhè yí kè yào xiě de zì, měi zì xiě yì xíng."
+           "task_zh": "写这一课的字：的、爸、妈、家、有、几、口。每个字写一行。",
+           "task_en": "Write this unit's characters — 的, 爸, 妈, 家, 有, 几, 口 — one full line of each.",
+           "task_pinyin": "Xiě zhè yí kè de zì: de, bà, mā, jiā, yǒu, jǐ, kǒu. Měi gè zì xiě yì háng.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“家”“有”“口”。",
-           "task_en": "Read the text once and circle every 家, 有 and 口.",
-           "task_pinyin": "Dú kè wén yí biàn, quān chū “jiā” “yǒu” “kǒu”."
+           "task_zh": "读课文，圈出每一个“也”和“都”。“也”有几个？“都”有几个？",
+           "task_en": "Read the text and circle every 也 and every 都. How many 也 are there? How many 都?",
+           "task_pinyin": "Dú kèwén, quān chū měi yí gè “yě” hé “dōu”. “Yě” yǒu jǐ gè? “Dōu” yǒu jǐ gè?",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "在卡片上写你家人：爸爸、妈妈、哥哥……写上拼音。",
-           "task_en": "Write your family members on cards, with pinyin.",
-           "task_pinyin": "Zài kǎ piàn shàng xiě nǐ jiārén: bàba, māma, gēge…… xiě shàng pīnyīn."
+           "task_zh": "读拓展阅读《小红的家》，回答后面的问题。",
+           "task_en": "Read the extension text 'Xiaohong's Family' and answer the questions after it.",
+           "task_pinyin": "Dú tuòzhǎn yuèdú 《Xiǎohóng de jiā》, huídá hòumiàn de wèntí.",
+           "purpose": "HE"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《小红的家》，回答后面的问题。",
-           "task_en": "Read the extension text 'Xiaohong's Family' and answer the questions after it.",
-           "task_pinyin": "Dú tuò zhǎn yuè dú 《xiǎo hóng de jiā》, huídá hòumiàn de wèntí."
+           "task_zh": "写两句话，说你家里的人：一句用“也”，一句用“都”。",
+           "task_en": "Write two sentences about people in your family: one with 也 and one with 都.",
+           "task_pinyin": "Xiě liǎng jù huà, shuō nǐ jiā lǐ de rén: yí jù yòng “yě”, yí jù yòng “dōu”.",
+           "purpose": "HW"
           },
           {
            "day": 5,
-           "task_zh": "读一读：把你写的“我的家”读给家里人听。",
-           "task_en": "Read what you wrote in item 18 (My Family) aloud to someone at home.",
-           "task_pinyin": "Dú yi dú: bǎ nǐ xiě de “Wǒ de jiā” dú gěi jiā lǐ rén tīng."
+           "task_zh": "写几句话，说明明的家，也说你的家：“明明有……，我也有……。”“明明没有……，我有……。”",
+           "task_en": "Write a few sentences about Mingming's family and yours, like 明明有……，我也有……。 and 明明没有……，我有……。",
+           "task_pinyin": "Xiě jǐ jù huà, shuō Míngming de jiā, yě shuō nǐ de jiā: “Míngming yǒu ……, wǒ yě yǒu …….” “Míngming méiyǒu ……, wǒ yǒu …….”",
+           "purpose": "HT"
           }
          ]
         }
@@ -3807,6 +3828,7 @@
       "图",
       "外",
       "夜",
+      "天",
       "妹",
       "姨",
       "婆",
@@ -3869,7 +3891,6 @@
        },
        "recycle_words": [
         "你好",
-        "请",
         "老师",
         "同学",
         "学生",
@@ -3915,7 +3936,6 @@
        ],
        "recycle_pinyin": [
         "nǐ hǎo",
-        "qǐng",
         "lǎoshī",
         "tóngxué",
         "xuésheng",
@@ -5254,33 +5274,39 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "请家里人把一到十说给你听，你再跟着数一遍。",
-           "task_en": "Ask someone at home to say one to ten aloud to you, then count along after them once. If nobody at home speaks Chinese, count aloud to yourself twice.",
-           "task_pinyin": "Qǐng jiā lǐ rén bǎ yī dào shí shuō gěi nǐ tīng, nǐ zài gēnzhe shǔ yí biàn."
+           "task_zh": "大声读课文两遍。读到数，就用手指数出来。",
+           "task_en": "Read the text aloud twice. Each time you read a number, count it out on your fingers.",
+           "task_pinyin": "Dàshēng dú kèwén liǎng biàn. Dú dào shù, jiù yòng shǒuzhǐ shǔ chūlai.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "在家里数一数：家里有几个人？说出来。",
-           "task_en": "Count the people at home and say the number out loud in Chinese.",
-           "task_pinyin": "Zài jiā lǐ shǔ yi shǔ: jiā lǐ yǒu jǐ gè rén? Shuō chūlai."
+           "task_zh": "读《山村咏怀》三遍，第三遍不看，自己说出来。",
+           "task_en": "Say 'A Mountain Village' three times; the third time, say it without looking.",
+           "task_pinyin": "Dú 《shān cūn yǒng huái》 sān biàn, dì-sān biàn bú kàn, zìjǐ shuō chūlai.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "读《山村咏怀》，读给家里人听，也录下来。",
-           "task_en": "Read 'A Mountain Village' aloud to someone at home, or record yourself doing it.",
-           "task_pinyin": "Dú 《shān cūn yǒng huái》, dú gěi jiā lǐ rén tīng, yě lù xià lái."
+           "task_zh": "在家里找颜色：红的、黄的、蓝的、绿的，每个颜色数一数，用中文说出来：“红的有三个。”",
+           "task_en": "Look for colours at home — red, yellow, blue, green. Count the things of each colour and say it in Chinese, like 红的有三个 (there are three red ones).",
+           "task_pinyin": "Zài jiā lǐ zhǎo yánsè: hóng de, huáng de, lán de, lǜ de, měi gè yánsè shǔ yi shǔ, yòng Zhōngwén shuō chūlai: “Hóng de yǒu sān gè.”",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "找一找家里的颜色：红的、黄的、蓝的，说出来。",
-           "task_en": "Hunt for colours at home — something red, something yellow, something blue — and name each one in Chinese.",
-           "task_pinyin": "Zhǎo yi zhǎo jiā lǐ de yánsè: hóng de, huáng de, lán de, shuō chūlai."
+           "task_zh": "用第十三题的问题，问家里的每个人：你喜欢什么颜色？他们可以用英文回答，你用中文说：“妈妈喜欢……色。”",
+           "task_en": "Ask each person at home the question from item 13: what colour do they like? They can answer in English; you say it in Chinese: 妈妈喜欢……色.",
+           "task_pinyin": "Yòng dì-shísān tí de wèntí, wèn jiā lǐ de měi gè rén: nǐ xǐhuan shénme yánsè? Tāmen kěyǐ yòng Yīngwén huídá, nǐ yòng Zhōngwén shuō: “Māma xǐhuan …… sè.”",
+           "purpose": "HQ"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听，也录下来：你最喜欢什么颜色？",
-           "task_en": "Tell someone at home, or record yourself, saying which colour you like best.",
-           "task_pinyin": "Shuō gěi jiā lǐ rén tīng, yě lù xià lái: nǐ zuì xǐhuan shénme yánsè?"
+           "task_zh": "说一说你家的人喜欢什么颜色：“我家有……口人。爸爸喜欢……色……我喜欢……色。”说给家里人听，也可以录下来，自己听一听。",
+           "task_en": "Tell what colours the people in your family like: 我家有……口人。爸爸喜欢……色 … 我喜欢……色. Say it to someone at home, or record it and listen to yourself.",
+           "task_pinyin": "Shuō yi shuō nǐ jiā de rén xǐhuan shénme yánsè: “Wǒ jiā yǒu …… kǒu rén. Bàba xǐhuan …… sè …… wǒ xǐhuan …… sè.” Shuō gěi jiā lǐ rén tīng, yě kěyǐ lù xiàlai, zìjǐ tīng yi tīng.",
+           "purpose": "HP",
+           "follows": 4
           }
          ]
         },
@@ -5289,33 +5315,38 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters.",
-           "task_pinyin": "Zhè yí kè yào xiě de zì, měi zì xiě yì xíng."
+           "task_zh": "写这一课的字：一、二、三、四、五、六、十。每个字写一行。",
+           "task_en": "Write this unit's characters — 一, 二, 三, 四, 五, 六, 十 — one full line of each.",
+           "task_pinyin": "Xiě zhè yí kè de zì: yī, èr, sān, sì, wǔ, liù, shí. Měi gè zì xiě yì háng.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "写一到十，写两遍。",
-           "task_en": "Write the numbers one to ten, twice through.",
-           "task_pinyin": "Xiě yí dào shí, xiě liǎng biàn."
+           "task_zh": "读课文，圈出每一个数字和每一个颜色。",
+           "task_en": "Read the text and circle every number and every colour word.",
+           "task_pinyin": "Dú kèwén, quān chū měi yí gè shùzì hé měi yí gè yánsè.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "读课文一遍，圈出每一个数。",
-           "task_en": "Read the text once and circle every number in it.",
-           "task_pinyin": "Dú kè wén yí biàn, quān chū měi yí gè shǔ."
+           "task_zh": "读拓展阅读《小红的卡片》，回答后面的问题。",
+           "task_en": "Read the extension text 'Xiaohong's Cards' and answer the questions after it.",
+           "task_pinyin": "Dú tuòzhǎn yuèdú 《Xiǎohóng de kǎpiàn》, huídá hòumiàn de wèntí.",
+           "purpose": "HE"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《小红的卡片》，回答后面的问题。",
-           "task_en": "Read the extension text 'Xiaohong's Cards' and answer the questions after it.",
-           "task_pinyin": "Dú tuò zhǎn yuè dú 《xiǎo hóng de kǎ piàn》, huídá hòumiàn de wèntí."
+           "task_zh": "用“第一”“第二”“第三”写三句话：“第一张卡片是……色的。”",
+           "task_en": "Write three sentences with 第一, 第二 and 第三, like 第一张卡片是……色的.",
+           "task_pinyin": "Yòng “dì-yī” “dì-èr” “dì-sān” xiě sān jù huà: “Dì-yī zhāng kǎpiàn shì …… sè de.”",
+           "purpose": "HW"
           },
           {
            "day": 5,
-           "task_zh": "写一写：我有＿＿张卡片，＿＿张是红色的。",
-           "task_en": "Write it out: how many cards you have, and how many are red.",
-           "task_pinyin": "Xiě yi xiě: wǒ yǒu＿＿ zhāng kǎ piàn, ＿＿ zhāng shì hóngsè de."
+           "task_zh": "写一写你自己，写四句话：你叫什么，你家有几口人，你喜欢什么颜色，你喜欢哪个数。",
+           "task_en": "Write four sentences about yourself: your name, how many people are in your family, a colour you like and a number you like.",
+           "task_pinyin": "Xiě yi xiě nǐ zìjǐ, xiě sì jù huà: nǐ jiào shénme, nǐ jiā yǒu jǐ kǒu rén, nǐ xǐhuan shénme yánsè, nǐ xǐhuan nǎge shù.",
+           "purpose": "HT"
           }
          ]
         }
@@ -5611,6 +5642,7 @@
         "不是",
         "叫",
         "爸爸",
+        "妈妈",
         "弟弟",
         "几口人",
         "还有",
@@ -5676,6 +5708,7 @@
         "bú shì",
         "jiào",
         "bàba",
+        "māma",
         "dìdi",
         "jǐ kǒu rén",
         "hái yǒu",
@@ -6957,33 +6990,39 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "请家里人把课文读给你听，你再跟着读一遍。",
-           "task_en": "Ask someone at home to read the text aloud to you, then read it aloud after them once. If nobody at home reads Chinese, read it aloud to yourself twice.",
-           "task_pinyin": "Qǐng jiā lǐ rén bǎ kè wén dú gěi nǐ tīng, nǐ zài gēnzhe dú yí biàn."
+           "task_zh": "大声读课文两遍。第二遍，读到身体的哪里，就指一指哪里。",
+           "task_en": "Read the text aloud twice. The second time, point to each part of your body as you read its name.",
+           "task_pinyin": "Dàshēng dú kèwén liǎng biàn. Dì-èr biàn, dú dào shēntǐ de nǎlǐ, jiù zhǐ yi zhǐ nǎlǐ.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《身体歌》，读到“头”就指自己的头，读到“手”就指自己的手。",
-           "task_en": "Say 'The Body Chant' and touch each part as you read: head, hands, eyes, feet.",
-           "task_pinyin": "Dú 《shēntǐ gē》, dú dào “tóu” jiù zhǐ zìjǐ de tóu, dú dào “shǒu” jiù zhǐ zìjǐ de shǒu."
+           "task_zh": "读《身体歌》三遍，第三遍不看，自己说出来。",
+           "task_en": "Say 'The Body Chant' three times; the third time, say it without looking.",
+           "task_pinyin": "Dú 《shēntǐ gē》 sān biàn, dì-sān biàn bú kàn, zìjǐ shuō chūlai.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "在家里说：这是我的头，这是我的手，这是我的脚。",
-           "task_en": "At home, point and say: this is my head, these are my hands, these are my feet.",
-           "task_pinyin": "Zài jiā lǐ shuō: zhè shì wǒ de tóu, zhè shì wǒ de shǒu, zhè shì wǒ de jiǎo."
+           "task_zh": "用“左手”“右手”说三句话，说你用哪只手做什么：“我用右手写字。”说给家里人听，也可以自己录一遍。",
+           "task_en": "Say three sentences with 左手 and 右手 about which hand you use for what, like 我用右手写字. Say them to someone at home, or record yourself.",
+           "task_pinyin": "Yòng “zuǒshǒu” “yòushǒu” shuō sān jù huà, shuō nǐ yòng nǎ zhī shǒu zuò shénme: “Wǒ yòng yòushǒu xiě zì.” Shuō gěi jiā lǐ rén tīng, yě kěyǐ zìjǐ lù yí biàn.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "刷牙、洗手的时候，说出来：“刷牙。”“洗手。”",
-           "task_en": "Say 刷牙 and 洗手 out loud each time you brush your teeth and wash your hands.",
-           "task_pinyin": "Shuāyá, xǐ shǒu de shíhou, shuō chūlai: “Shuāyá.” “Xǐ shǒu.”"
+           "task_zh": "和家里的一个人比一比手、脚和头发，用中文说出来：“妈妈的手大，我的手小。”",
+           "task_en": "Compare your hands, feet and hair with someone at home, and say it in Chinese, like 妈妈的手大，我的手小.",
+           "task_pinyin": "Hé jiā lǐ de yí gè rén bǐ yi bǐ shǒu, jiǎo hé tóufa, yòng Zhōngwén shuō chūlai: “Māma de shǒu dà, wǒ de shǒu xiǎo.”",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听，也录下来：谁的头发长？谁的手大？",
-           "task_en": "Tell someone at home, or record yourself, saying whose hair is long and whose hands are big.",
-           "task_pinyin": "Shuō gěi jiā lǐ rén tīng, yě lù xià lái: shuí de tóufa cháng? Shuí de shǒu dà?"
+           "task_zh": "说一说家里的一个人：他（她）的头发、眼睛、手、脚是什么样的？说五句话。说给家里人听，也可以录下来，自己听一听。",
+           "task_en": "Talk about someone in your family: what are their hair, eyes, hands and feet like? Say five sentences. Say it to someone at home, or record it and listen to yourself.",
+           "task_pinyin": "Shuō yi shuō jiā lǐ de yí gè rén: tā (tā) de tóufa, yǎnjing, shǒu, jiǎo shì shénme yàng de? Shuō wǔ jù huà. Shuō gěi jiā lǐ rén tīng, yě kěyǐ lù xiàlai, zìjǐ tīng yi tīng.",
+           "purpose": "HP",
+           "follows": 4
           }
          ]
         },
@@ -6992,33 +7031,38 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters.",
-           "task_pinyin": "Zhè yí kè yào xiě de zì, měi zì xiě yì xíng."
+           "task_zh": "写这一课的字：头、手、目、耳、大、小、足。每个字写一行。",
+           "task_en": "Write this unit's characters — 头, 手, 目, 耳, 大, 小, 足 — one full line of each.",
+           "task_pinyin": "Xiě zhè yí kè de zì: tóu, shǒu, mù, ěr, dà, xiǎo, zú. Měi gè zì xiě yì háng.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“头”“手”“脚”“牙”。",
-           "task_en": "Read the text once and circle 头, 手, 脚 and 牙.",
-           "task_pinyin": "Dú kè wén yí biàn, quān chū “tóu” “shǒu” “jiǎo” “yá”."
+           "task_zh": "读课文，找出“又……又……”和“不……也不……”，圈出来。",
+           "task_en": "Read the text, find 又……又…… and 不……也不……, and circle them.",
+           "task_pinyin": "Dú kèwén, zhǎo chū “yòu…… yòu……” hé “bù…… yě bù……”, quān chūlai.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "画一个人，写上：头、手、足、目、耳。",
-           "task_en": "Draw a person and label: 头, 手, 足, 目, 耳.",
-           "task_pinyin": "Huà yí gè rén, xiě shàng: tóu, shǒu, zú, mù, ěr."
+           "task_zh": "读拓展阅读《我们不一样》，回答后面的问题。",
+           "task_en": "Read the extension text 'We Are Not the Same' and answer the questions after it.",
+           "task_pinyin": "Dú tuòzhǎn yuèdú 《wǒmen bù yíyàng》, huídá hòumiàn de wèntí.",
+           "purpose": "HE"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《我们不一样》，回答后面的问题。",
-           "task_en": "Read the extension text 'We Are Not the Same' and answer the questions after it.",
-           "task_pinyin": "Dú tuò zhǎn yuè dú 《wǒmen bù yíyàng》, huídá hòumiàn de wèntí."
+           "task_zh": "用“不……也不……”写两句话，说你自己。",
+           "task_en": "Write two sentences about yourself using 不……也不…….",
+           "task_pinyin": "Yòng “bù…… yě bù……” xiě liǎng jù huà, shuō nǐ zìjǐ.",
+           "purpose": "HW"
           },
           {
            "day": 5,
-           "task_zh": "写一写：我有两只＿＿，我的头发＿＿。",
-           "task_en": "Write it out: what you have two of, and what your hair is like.",
-           "task_pinyin": "Xiě yi xiě: wǒ yǒu liǎng zhī＿＿, wǒ de tóufa＿＿."
+           "task_zh": "写一写“我”：你的头发、眼睛、手、脚怎么样？你天天做什么？写五句话。",
+           "task_en": "Write about yourself (我): what are your hair, eyes, hands and feet like, and what do you do every day? Write five sentences.",
+           "task_pinyin": "Xiě yi xiě “wǒ”: nǐ de tóufa, yǎnjing, shǒu, jiǎo zěnmeyàng? Nǐ tiāntiān zuò shénme? Xiě wǔ jù huà.",
+           "purpose": "HT"
           }
          ]
         }
@@ -7205,7 +7249,6 @@
       "刷",
       "吃",
       "嘴",
-      "天",
       "康",
       "忘",
       "朵",
@@ -7314,9 +7357,13 @@
         "一",
         "二",
         "三",
+        "四",
+        "五",
         "六",
         "十",
         "一个",
+        "一张",
+        "第一",
         "第二",
         "颜色",
         "白色",
@@ -7383,9 +7430,13 @@
         "yī",
         "èr",
         "sān",
+        "sì",
+        "wǔ",
         "liù",
         "shí",
         "yí gè",
+        "yì zhāng",
+        "dì-yī",
         "dì-èr",
         "yánsè",
         "báisè",
@@ -8705,33 +8756,39 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "请家里人把课文读给你听，你再跟着读一遍。",
-           "task_en": "Ask someone at home to read the text aloud to you, then read it aloud after them once. If nobody at home reads Chinese, read it aloud to yourself twice.",
-           "task_pinyin": "Qǐng jiā lǐ rén bǎ kè wén dú gěi nǐ tīng, nǐ zài gēnzhe dú yí biàn."
+           "task_zh": "大声读课文两遍。读到哪个动物，就学它的样子。",
+           "task_en": "Read the text aloud twice. Each time an animal comes up, act like it.",
+           "task_pinyin": "Dàshēng dú kèwén liǎng biàn. Dú dào nǎge dòngwù, jiù xué tā de yàngzi.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《咏鹅》两遍，读“鹅，鹅，鹅”的声音要长。",
-           "task_en": "Say 'Ode to the Goose' twice, holding the sound long on 鹅, 鹅, 鹅.",
-           "task_pinyin": "Dú 《yǒng é》 liǎng biàn, dú “é, é, é” de shēngyīn yào cháng."
+           "task_zh": "读《咏鹅》三遍，“鹅，鹅，鹅”的声音要长。第三遍不看，自己说出来。",
+           "task_en": "Say 'Ode to the Goose' three times, holding the sound long on 鹅, 鹅, 鹅. The third time, say it without looking.",
+           "task_pinyin": "Dú 《yǒng é》 sān biàn, “é, é, é” de shēngyīn yào cháng. Dì-sān biàn bú kàn, zìjǐ shuō chūlai.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "在外面找一找动物：鸟、狗、猫、虫子。找到一个，说出来。",
-           "task_en": "Go outside and look for animals — birds, dogs, cats, bugs. Name each one you find, out loud.",
-           "task_pinyin": "Zài wàimiàn zhǎo yi zhǎo dòngwù: niǎo, gǒu, māo, chóngzi. Zhǎodào yí gè, shuō chūlai."
+           "task_zh": "用“会”和“不会”说四句话，说四个动物：“鱼会……，不会……。”说给家里人听，也可以自己录一遍。",
+           "task_en": "Say four sentences about four animals using 会 and 不会, like 鱼会……，不会……. Say them to someone at home, or record yourself.",
+           "task_pinyin": "Yòng “huì” hé “bú huì” shuō sì jù huà, shuō sì gè dòngwù: “Yú huì ……, bú huì …….” Shuō gěi jiā lǐ rén tīng, yě kěyǐ zìjǐ lù yí biàn.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "说给家里人听，也录下来：“我属＿＿。”说三遍。",
-           "task_en": "Say it to someone at home three times, or record yourself: “I was born in the year of the …”",
-           "task_pinyin": "Shuō gěi jiā lǐ rén tīng, yě lù xià lái: “Wǒ shǔ＿＿.” Shuō sān biàn."
+           "task_zh": "到外面找一找动物：鸟、狗、猫、虫子。找到一个，就用中文说出来。",
+           "task_en": "Go outside and look for animals — birds, dogs, cats, insects. Each time you find one, say its name in Chinese.",
+           "task_pinyin": "Dào wàimiàn zhǎo yi zhǎo dòngwù: niǎo, gǒu, māo, chóngzi. Zhǎodào yí gè, jiù yòng Zhōngwén shuō chūlai.",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听，也录下来：我爱的动物是＿＿，它会＿＿。",
-           "task_en": "Tell someone at home, or record yourself, saying which animal you love and what it can do.",
-           "task_pinyin": "Shuō gěi jiā lǐ rén tīng, yě lù xià lái: wǒ ài de dòngwù shì＿＿, tā huì＿＿."
+           "task_zh": "说四句话，说一说第四天看见的一个动物：它在哪里，是什么颜色的，会做什么。说给家里人听，也可以录下来，自己听一听。",
+           "task_en": "Say four sentences about one animal you saw on day 4: where it was, what colour it was and what it can do. Say it to someone at home, or record it and listen to yourself.",
+           "task_pinyin": "Shuō sì jù huà, shuō yi shuō dì-sì tiān kànjiàn de yí gè dòngwù: tā zài nǎlǐ, shì shénme yánsè de, huì zuò shénme. Shuō gěi jiā lǐ rén tīng, yě kěyǐ lù xiàlai, zìjǐ tīng yi tīng.",
+           "purpose": "HP",
+           "follows": 4
           }
          ]
         },
@@ -8740,33 +8797,38 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters.",
-           "task_pinyin": "Zhè yí kè yào xiě de zì, měi zì xiě yì xíng."
+           "task_zh": "写这一课的字：马、鸟、鱼、虫、猫、狗、爱。每个字写一行。",
+           "task_en": "Write this unit's characters — 马, 鸟, 鱼, 虫, 猫, 狗, 爱 — one full line of each.",
+           "task_pinyin": "Xiě zhè yí kè de zì: mǎ, niǎo, yú, chóng, māo, gǒu, ài. Měi gè zì xiě yì háng.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“猫”“狗”“鸟”“鱼”。",
-           "task_en": "Read the text once and circle 猫, 狗, 鸟 and 鱼.",
-           "task_pinyin": "Dú kè wén yí biàn, quān chū “māo” “gǒu” “niǎo” “yú”."
+           "task_zh": "读课文，圈出每一个“只”和“条”，看一看它们后面是什么动物。",
+           "task_en": "Read the text and circle every 只 and 条. Look at which animal comes after each one.",
+           "task_pinyin": "Dú kèwén, quān chū měi yí gè “zhī” hé “tiáo”, kàn yi kàn tāmen hòumiàn shì shénme dòngwù.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "画一只你爱的动物，在下面写上：马、鸟、鱼、虫、猫、狗。",
-           "task_en": "Draw an animal you love and write this unit's animal characters underneath.",
-           "task_pinyin": "Huà yì zhī nǐ ài de dòngwù, zài xiàmiàn xiě shàng: mǎ, niǎo, yú, chóng, māo, gǒu."
+           "task_zh": "读拓展阅读《小红的三个朋友》，回答后面的问题。",
+           "task_en": "Read the extension text 'Xiaohong's Three Friends' and answer the questions after it.",
+           "task_pinyin": "Dú tuòzhǎn yuèdú 《Xiǎohóng de sān gè péngyou》, huídá hòumiàn de wèntí.",
+           "purpose": "HE"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《小红的三个朋友》，回答后面的问题。",
-           "task_en": "Read the extension text 'Xiaohong's Three Friends' and answer the questions after it.",
-           "task_pinyin": "Dú tuò zhǎn yuè dú 《xiǎo hóng de sān gè péngyou》, huídá hòumiàn de wèntí."
+           "task_zh": "用“一只”和“一条”写三句话，说你看见过的动物。",
+           "task_en": "Write three sentences with 一只 and 一条 about animals you have seen.",
+           "task_pinyin": "Yòng “yì zhī” hé “yì tiáo” xiě sān jù huà, shuō nǐ kànjiàn guo de dòngwù.",
+           "purpose": "HW"
           },
           {
            "day": 5,
-           "task_zh": "写一写：我家有一只＿＿，它爱吃＿＿。",
-           "task_en": "Write it out: what animal you have, and what it eats.",
-           "task_pinyin": "Xiě yi xiě: wǒ jiā yǒu yì zhī＿＿, tā ài chī＿＿."
+           "task_zh": "给你的动物朋友写一张卡片：第一句写“小狗，你好！”（也可以写别的动物），最后写“我爱你！”。写四五句话。",
+           "task_en": "Write a card to an animal friend: start with 小狗，你好! (or another animal) and end with 我爱你!. Write four or five sentences.",
+           "task_pinyin": "Gěi nǐ de dòngwù péngyou xiě yì zhāng kǎpiàn: dì-yī jù xiě “Xiǎogǒu, nǐ hǎo!” (yě kěyǐ xiě bié de dòngwù), zuìhòu xiě “Wǒ ài nǐ!”. Xiě sì wǔ jù huà.",
+           "purpose": "HT"
           }
          ]
         }
@@ -9078,15 +9140,17 @@
         "三",
         "四",
         "七",
-        "八",
         "十",
         "几个",
         "一个",
         "两个",
+        "一张",
+        "第一",
         "第二",
         "这个",
         "对",
         "和",
+        "一样",
         "字",
         "长",
         "真",
@@ -9158,15 +9222,17 @@
         "sān",
         "sì",
         "qī",
-        "bā",
         "shí",
         "jǐ gè",
         "yí gè",
         "liǎng gè",
+        "yì zhāng",
+        "dì-yī",
         "dì-èr",
         "zhège",
         "duì",
         "hé",
+        "yíyàng",
         "zì",
         "cháng",
         "zhēn",
@@ -10493,33 +10559,39 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "请家里人把课文读给你听，你再跟着读一遍。",
-           "task_en": "Ask someone at home to read the text aloud to you, then read it aloud after them once. If nobody at home reads Chinese, read it aloud to yourself twice.",
-           "task_pinyin": "Qǐng jiā lǐ rén bǎ kè wén dú gěi nǐ tīng, nǐ zài gēnzhe dú yí biàn."
+           "task_zh": "大声读课文两遍。第二遍，用不一样的声音读每个人的话。",
+           "task_en": "Read the text aloud twice. The second time, use a different voice for each person.",
+           "task_pinyin": "Dàshēng dú kèwén liǎng biàn. Dì-èr biàn, yòng bù yíyàng de shēngyīn dú měi gè rén de huà.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《悯农（其二）》两遍，读给家里人听，也录下来。",
-           "task_en": "Say 'Pity the Farmer (II)' twice, read it to someone at home, and record yourself doing it.",
-           "task_pinyin": "Dú 《mǐn nóng (qí èr)》 liǎng biàn, dú gěi jiā lǐ rén tīng, yě lù xià lái."
+           "task_zh": "读《悯农（其二）》三遍，第三遍不看，自己说出来。",
+           "task_en": "Say 'Pity the Farmer (II)' three times; the third time, say it without looking.",
+           "task_pinyin": "Dú 《mǐn nóng (qí èr)》 sān biàn, dì-sān biàn bú kàn, zìjǐ shuō chūlai.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "早饭、午饭、晚饭，都说出来：这是＿＿，很好吃。",
-           "task_en": "At breakfast, lunch and dinner, name what is on your plate: 这是…，很好吃.",
-           "task_pinyin": "Zǎofàn, wǔfàn, wǎnfàn, dōu shuō chūlai: zhè shì＿＿, hěn hǎo chī."
+           "task_zh": "说三句话：“我最爱吃……。”“我爱喝……。”“我不爱吃……。”说给家里人听，也可以自己录一遍。",
+           "task_en": "Say three sentences: 我最爱吃……。我爱喝……。我不爱吃……。 Say them to someone at home, or record yourself.",
+           "task_pinyin": "Shuō sān jù huà: “Wǒ zuì ài chī …….” “Wǒ ài hē …….” “Wǒ bú ài chī …….” Shuō gěi jiā lǐ rén tīng, yě kěyǐ zìjǐ lù yí biàn.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "说三遍：我爱吃＿＿，我爱喝＿＿，我不爱吃＿＿。",
-           "task_en": "Say these three sentences out loud, filling in your own foods and drinks: 我爱吃..., 我爱喝..., 我不爱吃... Say them three times.",
-           "task_pinyin": "Shuō sān biàn: wǒ ài chī＿＿, wǒ ài hē＿＿, wǒ bú ài chī＿＿."
+           "task_zh": "吃饭的时候，用中文说一说你吃的：“这是……，很好吃。”吃完了说“谢谢！”",
+           "task_en": "At a meal, use Chinese: name what you are eating — 这是……，很好吃 — and say 谢谢! when you finish.",
+           "task_pinyin": "Chīfàn de shíhou, yòng Zhōngwén shuō yi shuō nǐ chī de: “Zhè shì ……, hěn hǎochī.” Chī wán le shuō “Xièxie!”",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听，也录下来：今天我吃了＿＿，也喝了＿＿。",
-           "task_en": "Tell someone at home, or record yourself, saying what you ate and drank today.",
-           "task_pinyin": "Shuō gěi jiā lǐ rén tīng, yě lù xià lái: jīntiān wǒ chī le＿＿, yě hē le＿＿."
+           "task_zh": "做小老师：告诉家里人三样吃的用中文怎么说，请他们跟着你说。再用第三天的三句话，告诉他们你最爱吃什么、爱喝什么、不爱吃什么。没有人在家，就录下来。",
+           "task_en": "Be the teacher: teach someone at home how to say three foods in Chinese, and have them say each one after you. Then use your three sentences from day 3 to tell them what you like to eat most, what you like to drink and what you don't like to eat. If nobody is home, record yourself.",
+           "task_pinyin": "Zuò xiǎo lǎoshī: gàosu jiā lǐ rén sān yàng chī de yòng Zhōngwén zěnme shuō, qǐng tāmen gēnzhe nǐ shuō. Zài yòng dì-sān tiān de sān jù huà, gàosu tāmen nǐ zuì ài chī shénme, ài hē shénme, bú ài chī shénme. Méiyǒu rén zài jiā, jiù lù xiàlai.",
+           "purpose": "HP",
+           "follows": 3
           }
          ]
         },
@@ -10528,33 +10600,38 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters.",
-           "task_pinyin": "Zhè yí kè yào xiě de zì, měi zì xiě yì xíng."
+           "task_zh": "写这一课的字：吃、喝、米、水、果、菜、肉。每个字写一行。",
+           "task_en": "Write this unit's characters — 吃, 喝, 米, 水, 果, 菜, 肉 — one full line of each.",
+           "task_pinyin": "Xiě zhè yí kè de zì: chī, hē, mǐ, shuǐ, guǒ, cài, ròu. Měi gè zì xiě yì háng.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“吃”“喝”“菜”“肉”。",
-           "task_en": "Read the text once and circle 吃, 喝, 菜 and 肉.",
-           "task_pinyin": "Dú kè wén yí biàn, quān chū “chī” “hē” “cài” “ròu”."
+           "task_zh": "读课文，圈出每一个“吃”和“喝”，看一看：吃的是什么？喝的是什么？",
+           "task_en": "Read the text and circle every 吃 and 喝. Look: what is eaten, and what is drunk?",
+           "task_pinyin": "Dú kèwén, quān chū měi yí gè “chī” hé “hē”, kàn yi kàn: chī de shì shénme? Hē de shì shénme?",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "把第十八题写的话读给家里人听。",
-           "task_en": "Read what you wrote in item 18 aloud to someone at home.",
-           "task_pinyin": "Bǎ dì-shíbā tí xiě de huà dú gěi jiā lǐ rén tīng."
+           "task_zh": "读拓展阅读《爸爸做的面》，回答后面的问题。",
+           "task_en": "Read the extension text 'The Noodles Dad Makes' and answer the questions after it.",
+           "task_pinyin": "Dú tuòzhǎn yuèdú 《bàba zuò de miàn》, huídá hòumiàn de wèntí.",
+           "purpose": "HE"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《爸爸做的面》，回答后面的问题。",
-           "task_en": "Read the extension text 'The Noodles Dad Makes' and answer the questions after it.",
-           "task_pinyin": "Dú tuò zhǎn yuè dú 《bàba zuò de miàn》, huídá hòumiàn de wèntí."
+           "task_zh": "把第十三题里你说的早饭写下来，写三句话：早饭吃什么，喝什么，好吃不好吃。",
+           "task_en": "Write down the breakfast you talked about in item 13, in three sentences: what you eat and drink for breakfast, and whether it is tasty.",
+           "task_pinyin": "Bǎ dì-shísān tí lǐ nǐ shuō de zǎofàn xiě xiàlai, xiě sān jù huà: zǎofàn chī shénme, hē shénme, hǎochī bu hǎochī.",
+           "purpose": "HW"
           },
           {
            "day": 5,
-           "task_zh": "写一写：我最爱吃＿＿，我不爱吃＿＿。",
-           "task_en": "Write it out: what you love eating, and what you do not.",
-           "task_pinyin": "Xiě yi xiě: wǒ zuì ài chī＿＿, wǒ bú ài chī＿＿."
+           "task_zh": "给小红的妈妈写一张谢谢卡：第一句写“阿姨：谢谢您！”，再写什么菜很好吃，最后写上你的名字。",
+           "task_en": "Write a thank-you card to Xiaohong's mum: start with 阿姨：谢谢您!, then say which dishes were delicious, and sign your name at the end.",
+           "task_pinyin": "Gěi Xiǎohóng de māma xiě yì zhāng xièxie kǎ: dì-yī jù xiě “Āyí: xièxie nín!”, zài xiě shénme cài hěn hǎochī, zuìhòu xiě shàng nǐ de míngzi.",
+           "purpose": "HT"
           }
          ]
         }
@@ -10834,6 +10911,7 @@
         "是",
         "不是",
         "叫",
+        "妈妈",
         "没有",
         "还有",
         "两",
@@ -10849,6 +10927,7 @@
         "二",
         "三",
         "四",
+        "五",
         "七",
         "一个",
         "一张",
@@ -10871,10 +10950,12 @@
         "黑",
         "爱",
         "吃",
+        "条",
         "外面",
         "水",
         "会",
         "多",
+        "吃饭",
         "喝",
         "水果",
         "菜",
@@ -10912,6 +10993,7 @@
         "shì",
         "bú shì",
         "jiào",
+        "māma",
         "méiyǒu",
         "hái yǒu",
         "liǎng",
@@ -10927,6 +11009,7 @@
         "èr",
         "sān",
         "sì",
+        "wǔ",
         "qī",
         "yí gè",
         "yì zhāng",
@@ -10949,10 +11032,12 @@
         "hēi",
         "ài",
         "chī",
+        "tiáo",
         "wàimiàn",
         "shuǐ",
         "huì",
         "duō",
+        "chīfàn",
         "hē",
         "shuǐguǒ",
         "cài",
@@ -12217,33 +12302,38 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "请家里人把课文读给你听，你再跟着读一遍。",
-           "task_en": "Ask someone at home to read the text aloud to you, then read it aloud after them once. If nobody at home reads Chinese, read it aloud to yourself twice.",
-           "task_pinyin": "Qǐng jiā lǐ rén bǎ kè wén dú gěi nǐ tīng, nǐ zài gēnzhe dú yí biàn."
+           "task_zh": "大声读课文两遍。第二遍，老师说的话，学老师的声音读。",
+           "task_en": "Read the text aloud twice. The second time, read the teacher's words in a teacher's voice.",
+           "task_pinyin": "Dàshēng dú kèwén liǎng biàn. Dì-èr biàn, lǎoshī shuō de huà, xué lǎoshī de shēngyīn dú.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《上课歌》两遍，读给家里人听，也录下来。",
-           "task_en": "Say 'The Lesson Chant' twice, read it to someone at home, and record yourself doing it.",
-           "task_pinyin": "Dú 《shàngkè gē》 liǎng biàn, dú gěi jiā lǐ rén tīng, yě lù xià lái."
+           "task_zh": "读《上课歌》三遍，第三遍不看，自己说出来。",
+           "task_en": "Say 'The Lesson Chant' three times; the third time, say it without looking.",
+           "task_pinyin": "Dú 《shàngkè gē》 sān biàn, dì-sān biàn bú kàn, zìjǐ shuō chūlai.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "说一说：书在桌子的上面，还是下面？笔在书包的里面，还是外面？",
-           "task_en": "Say it out loud: is the book on the desk or under it? Is the pen inside the bag or outside?",
-           "task_pinyin": "Shuō yi shuō: shū zài zhuōzi de shàngmiàn, hái shì xiàmiàn? Bǐ zài shūbāo de lǐmiàn, hái shì wàimiàn?"
+           "task_zh": "看一看家里的一张桌子，说四句话，说桌子上面、下面有什么：“桌子上面有书。”说给家里人听，也可以自己录一遍。",
+           "task_en": "Look at a table at home and say four sentences about what is on it and under it, like 桌子上面有书. Say them to someone at home, or record yourself.",
+           "task_pinyin": "Kàn yi kàn jiā lǐ de yì zhāng zhuōzi, shuō sì jù huà, shuō zhuōzi shàngmiàn, xiàmiàn yǒu shénme: “Zhuōzi shàngmiàn yǒu shū.” Shuō gěi jiā lǐ rén tīng, yě kěyǐ zìjǐ lù yí biàn.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "说给家里人听，也录下来：我的书包里有＿＿、＿＿，还有＿＿。",
-           "task_en": "Tell someone at home, or record yourself, saying what is in your schoolbag.",
-           "task_pinyin": "Shuō gěi jiā lǐ rén tīng, yě lù xià lái: wǒ de shūbāo lǐ yǒu＿＿, ＿＿, hái yǒu＿＿."
+           "task_zh": "在家里，开门的时候说“开门”，关门的时候说“关门”；吃饭的时候，请家里人坐下，说“请坐”。",
+           "task_en": "At home, say 开门 when you open a door and 关门 when you close one; at mealtimes, ask someone to sit down by saying 请坐.",
+           "task_pinyin": "Zài jiā lǐ, kāi mén de shíhou shuō “kāi mén”, guān mén de shíhou shuō “guān mén”; chīfàn de shíhou, qǐng jiā lǐ rén zuòxià, shuō “qǐng zuò”.",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "用中文说：我坐在＿＿的前面，＿＿坐在我的后面。",
-           "task_en": "Say it in Chinese: who you sit in front of, and who sits behind you.",
-           "task_pinyin": "Yòng Zhōngwén shuō: wǒ zuò zài＿＿ de qiánmiàn, ＿＿ zuò zài wǒ de hòumiàn."
+           "task_zh": "说五句话，说一说你们的中文教室：教室里有什么，老师在哪里，你坐在哪里。说给家里人听，也可以录下来，自己听一听。",
+           "task_en": "Say five sentences about your Chinese classroom: what is in it, where the teacher is and where you sit. Say it to someone at home, or record it and listen to yourself.",
+           "task_pinyin": "Shuō wǔ jù huà, shuō yi shuō nǐmen de Zhōngwén jiàoshì: jiàoshì lǐ yǒu shénme, lǎoshī zài nǎlǐ, nǐ zuò zài nǎlǐ. Shuō gěi jiā lǐ rén tīng, yě kěyǐ lù xiàlai, zìjǐ tīng yi tīng.",
+           "purpose": "HP"
           }
          ]
         },
@@ -12252,33 +12342,38 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters.",
-           "task_pinyin": "Zhè yí kè yào xiě de zì, měi zì xiě yì xíng."
+           "task_zh": "写这一课的字：书、笔、门、上、下、中、看。每个字写一行。",
+           "task_en": "Write this unit's characters — 书, 笔, 门, 上, 下, 中, 看 — one full line of each.",
+           "task_pinyin": "Xiě zhè yí kè de zì: shū, bǐ, mén, shàng, xià, zhōng, kàn. Měi gè zì xiě yì háng.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“书”“笔”“门”“看”。",
-           "task_en": "Read the text once and circle 书, 笔, 门 and 看.",
-           "task_pinyin": "Dú kè wén yí biàn, quān chū “shū” “bǐ” “mén” “kàn”."
+           "task_zh": "读课文，圈出每一个“上”和“下”，读一读有“上”“下”的词。",
+           "task_en": "Read the text and circle every 上 and 下, then read aloud the words they are in.",
+           "task_pinyin": "Dú kèwén, quān chū měi yí gè “shàng” hé “xià”, dú yi dú yǒu “shàng” “xià” de cí.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "在一张纸上画你的书包，写上：书、笔、纸。",
-           "task_en": "Draw your schoolbag on a sheet of paper and label it 书, 笔, 纸.",
-           "task_pinyin": "Zài yì zhāng zhǐ shàng huà nǐ de shūbāo, xiě shàng: shū, bǐ, zhǐ."
+           "task_zh": "读拓展阅读《我的书包》，回答后面的问题。",
+           "task_en": "Read the extension text 'My Schoolbag' and answer the questions after it.",
+           "task_pinyin": "Dú tuòzhǎn yuèdú 《wǒ de shūbāo》, huídá hòumiàn de wèntí.",
+           "purpose": "HE"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《我的书包》，回答后面的问题。",
-           "task_en": "Read the extension text 'My Schoolbag' and answer the questions after it.",
-           "task_pinyin": "Dú tuò zhǎn yuè dú 《wǒ de shūbāo》, huídá hòumiàn de wèntí."
+           "task_zh": "坐车的时候，家里人都坐在哪里？写三句话：“妈妈坐在前面，我坐在后面。”",
+           "task_en": "When your family goes by car, where does everyone sit? Write three sentences, like 妈妈坐在前面，我坐在后面.",
+           "task_pinyin": "Zuò chē de shíhou, jiā lǐ rén dōu zuò zài nǎlǐ? Xiě sān jù huà: “Māma zuò zài qiánmiàn, wǒ zuò zài hòumiàn.”",
+           "purpose": "HW"
           },
           {
            "day": 5,
-           "task_zh": "写一写：我的教室里有＿＿。我坐在＿＿的前面。",
-           "task_en": "Write it out: what is in your classroom, and who you sit in front of.",
-           "task_pinyin": "Xiě yi xiě: wǒ de jiàoshì lǐ yǒu＿＿. Wǒ zuò zài＿＿ de qiánmiàn."
+           "task_zh": "给王老师写一张小纸条，说你下个星期不能来上课：“王老师：我下个星期不能来上课，我要去……。”最后写上你的名字。",
+           "task_en": "Write a short note to Teacher Wang saying you cannot come to class next week: 王老师：我下个星期不能来上课，我要去……。 Finish it with where you are going, and sign your name at the end.",
+           "task_pinyin": "Gěi Wáng lǎoshī xiě yì zhāng xiǎo zhǐtiáo, shuō nǐ xià ge xīngqī bù néng lái shàngkè: “Wáng lǎoshī: wǒ xià ge xīngqī bù néng lái shàngkè, wǒ yào qù …….” Zuìhòu xiě shàng nǐ de míngzi.",
+           "purpose": "HT"
           }
          ]
         }
@@ -12478,7 +12573,8 @@
       "田",
       "笑",
       "纟",
-      "西"
+      "西",
+      "车"
      ]
     },
     {
@@ -12525,7 +12621,6 @@
        "recycle_words": [
         "你好",
         "谢谢",
-        "请",
         "名字",
         "老师",
         "同学",
@@ -12551,6 +12646,7 @@
         "不是",
         "叫",
         "中国人",
+        "爸爸",
         "妈妈",
         "哥哥",
         "爷爷",
@@ -12571,6 +12667,7 @@
         "的",
         "一",
         "二",
+        "三",
         "四",
         "五",
         "六",
@@ -12584,7 +12681,9 @@
         "一张",
         "第一",
         "第二",
+        "颜色",
         "红色",
+        "什么颜色",
         "那个",
         "这个",
         "对",
@@ -12614,6 +12713,7 @@
         "花",
         "面",
         "饺子",
+        "一点",
         "最",
         "就",
         "今天",
@@ -12645,7 +12745,6 @@
        "recycle_pinyin": [
         "nǐ hǎo",
         "xièxie",
-        "qǐng",
         "míngzi",
         "lǎoshī",
         "tóngxué",
@@ -12671,6 +12770,7 @@
         "bú shì",
         "jiào",
         "Zhōngguórén",
+        "bàba",
         "māma",
         "gēge",
         "yéye",
@@ -12691,6 +12791,7 @@
         "de",
         "yī",
         "èr",
+        "sān",
         "sì",
         "wǔ",
         "liù",
@@ -12704,7 +12805,9 @@
         "yì zhāng",
         "dì-yī",
         "dì-èr",
+        "yánsè",
         "hóngsè",
+        "shénme yánsè",
         "nàge",
         "zhège",
         "duì",
@@ -12734,6 +12837,7 @@
         "huā",
         "miàn",
         "jiǎozi",
+        "yìdiǎn",
         "zuì",
         "jiù",
         "jīntiān",
@@ -14131,33 +14235,39 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "请家里人把课文读给你听，你再跟着读一遍。",
-           "task_en": "Ask someone at home to read the text aloud to you, then read it aloud after them once. If nobody at home reads Chinese, read it aloud to yourself twice.",
-           "task_pinyin": "Qǐng jiā lǐ rén bǎ kè wén dú gěi nǐ tīng, nǐ zài gēnzhe dú yí biàn."
+           "task_zh": "大声读课文两遍，第二遍读快一点。",
+           "task_en": "Read the text aloud twice; the second time, read a little faster.",
+           "task_pinyin": "Dàshēng dú kèwén liǎng biàn, dì-èr biàn dú kuài yìdiǎn.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《元日》两遍，读给爷爷奶奶听，也录下来。",
-           "task_en": "Say 'New Year's Day' twice, read it to your grandparents, and record yourself doing it.",
-           "task_pinyin": "Dú 《yuán rì》 liǎng biàn, dú gěi yéye nǎinai tīng, yě lù xià lái."
+           "task_zh": "读《元日》三遍，第三遍不看，自己说出来。",
+           "task_en": "Say 'New Year's Day' three times; the third time, say it without looking.",
+           "task_pinyin": "Dú 《yuán rì》 sān biàn, dì-sān biàn bú kàn, zìjǐ shuō chūlai.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "说一说十二生肖，一年一个。再说：“我属＿＿。”",
-           "task_en": "Say the twelve zodiac animals in order, one animal for each year, then say which one you were born under: 我属...",
-           "task_pinyin": "Shuō yi shuō shí'èr shēngxiào, yì nián yí gè. Zài shuō: “Wǒ shǔ＿＿.”"
+           "task_zh": "说三句话，说你家过年做什么：“我们一起……。”“我们吃……。”“……给我红包。”说给家里人听，也可以自己录一遍。",
+           "task_en": "Say three sentences about what your family does at New Year: 我们一起……。我们吃……。……给我红包。 Say them to someone at home, or record yourself.",
+           "task_pinyin": "Shuō sān jù huà, shuō nǐ jiā guònián zuò shénme: “Wǒmen yìqǐ …….” “Wǒmen chī …….” “…… gěi wǒ hóngbāo.” Shuō gěi jiā lǐ rén tīng, yě kěyǐ zìjǐ lù yí biàn.",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "说给家里人听，也录下来：我家过年吃＿＿，也做＿＿。",
-           "task_en": "Tell someone at home, or record yourself, saying what your family eats and does at New Year.",
-           "task_pinyin": "Shuō gěi jiā lǐ rén tīng, yě lù xià lái: wǒ jiā guònián chī＿＿, yě zuò＿＿."
+           "task_zh": "跟家里的每个人拜年：“爸爸，新年快乐！”“妈妈，新年好！”",
+           "task_en": "Wish each person at home a happy New Year in Chinese: 爸爸，新年快乐! 妈妈，新年好!",
+           "task_pinyin": "Gēn jiā lǐ de měi gè rén bàinián: “Bàba, xīnnián kuàilè!” “Māma, xīnnián hǎo!”",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "在家里找一找红的东西，一个一个说出来。",
-           "task_en": "Find the red things at home and name them one by one.",
-           "task_pinyin": "Zài jiā lǐ zhǎo yi zhǎo hóng de dōngxi, yí gè yí gè shuō chūlai."
+           "task_zh": "把第十七题写的新年卡读给家里人听，再说第三天的三句话。也可以录下来，发给爷爷奶奶。",
+           "task_en": "Read the New Year card you wrote in item 17 aloud to someone at home, then say your three sentences from day 3. You can also record it and send it to your grandparents.",
+           "task_pinyin": "Bǎ dì-shíqī tí xiě de xīnnián kǎ dú gěi jiā lǐ rén tīng, zài shuō dì-sān tiān de sān jù huà. Yě kěyǐ lù xiàlai, fā gěi yéye nǎinai.",
+           "purpose": "HP",
+           "follows": 3
           }
          ]
         },
@@ -14166,33 +14276,39 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters.",
-           "task_pinyin": "Zhè yí kè yào xiě de zì, měi zì xiě yì xíng."
+           "task_zh": "写这一课的字：春、节、年、红、火、乐、龙。每个字写一行。",
+           "task_en": "Write this unit's characters — 春, 节, 年, 红, 火, 乐, 龙 — one full line of each.",
+           "task_pinyin": "Xiě zhè yí kè de zì: chūn, jié, nián, hóng, huǒ, lè, lóng. Měi gè zì xiě yì háng.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“春”“节”“年”“红”。",
-           "task_en": "Read the text once and circle 春, 节, 年 and 红.",
-           "task_pinyin": "Dú kè wén yí biàn, quān chū “chūn” “jié” “nián” “hóng”."
+           "task_zh": "读课文，把过年的东西都圈出来。有几样？",
+           "task_en": "Read the text and circle all the New Year things in it. How many are there?",
+           "task_pinyin": "Dú kèwén, bǎ guònián de dōngxi dōu quān chūlai. Yǒu jǐ yàng?",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "在一张红纸上写“新年快乐”，带到学校来。",
-           "task_en": "Write 新年快乐 on a sheet of red paper and bring it to school: it is your sheet for the class activity.",
-           "task_pinyin": "Zài yì zhāng hóng zhǐ shàng xiě “Xīnnián kuàilè”, dài dào xuéxiào lái."
+           "task_zh": "读拓展阅读《学校里的舞龙》，回答后面的问题。",
+           "task_en": "Read the extension text 'The Dragon Dance at School' and answer the questions after it.",
+           "task_pinyin": "Dú tuòzhǎn yuèdú 《xuéxiào lǐ de wǔlóng》, huídá hòumiàn de wèntí.",
+           "purpose": "HE"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《学校里的舞龙》，回答后面的问题。",
-           "task_en": "Read the extension text 'The Dragon Dance at School' and answer the questions after it.",
-           "task_pinyin": "Dú tuò zhǎn yuè dú 《xuéxiào lǐ de wǔlóng》, huídá hòumiàn de wèntí."
+           "task_zh": "写三句话，写一写过年的东西是什么颜色的：“灯笼是红色的。”",
+           "task_en": "Write three sentences about the colours of New Year things, like 灯笼是红色的.",
+           "task_pinyin": "Xiě sān jù huà, xiě yi xiě guònián de dōngxi shì shénme yánsè de: “Dēnglong shì hóngsè de.”",
+           "purpose": "HW"
           },
           {
            "day": 5,
-           "task_zh": "写一写：今年是＿＿年，我今年＿＿岁。我家过年吃＿＿。",
-           "task_en": "Write it out: the zodiac year, your age, and what your family eats at New Year.",
-           "task_pinyin": "Xiě yi xiě: jīnnián shì＿＿ nián, wǒ jīnnián＿＿ suì. Wǒ jiā guònián chī＿＿."
+           "task_zh": "有一个同学没有过过春节。给他（她）写几句话：第一句写“你好！”，再写过年有什么东西，是什么颜色的（可以用第四天写的话），最后写上你的名字。",
+           "task_en": "A classmate has never had a Spring Festival. Write them a few sentences: start with 你好!, then say what New Year things there are and what colour they are (you can use your sentences from day 4), and sign your name at the end.",
+           "task_pinyin": "Yǒu yí gè tóngxué méiyǒu guò guo Chūnjié. Gěi tā (tā) xiě jǐ jù huà: dì-yī jù xiě “Nǐ hǎo!”, zài xiě guònián yǒu shénme dōngxi, shì shénme yánsè de (kěyǐ yòng dì-sì tiān xiě de huà), zuìhòu xiě shàng nǐ de míngzi.",
+           "purpose": "HT",
+           "follows": 4
           }
          ]
         }
@@ -18877,6 +18993,7 @@
         "选",
         "造",
         "都",
+        "门",
         "集",
         "项",
         "高"
@@ -18983,6 +19100,7 @@
         "xuǎn",
         "zào",
         "dōu",
+        "mén",
         "jí",
         "xiàng",
         "gāo"
@@ -19005,6 +19123,7 @@
         "图",
         "外",
         "夜",
+        "天",
         "妹",
         "姨",
         "婆",
@@ -19038,6 +19157,7 @@
         "tú",
         "wài",
         "yè",
+        "tiān",
         "mèi",
         "yí",
         "pó",
@@ -19164,7 +19284,6 @@
         "刷",
         "吃",
         "嘴",
-        "天",
         "康",
         "忘",
         "朵",
@@ -19198,7 +19317,6 @@
         "shuā",
         "chī",
         "zuǐ",
-        "tiān",
         "kāng",
         "wàng",
         "duǒ",
@@ -19375,7 +19493,8 @@
         "田",
         "笑",
         "纟",
-        "西"
+        "西",
+        "车"
        ],
        "pinyin": [
         "gǔn",
@@ -19395,7 +19514,8 @@
         "tián",
         "xiào",
         "sī",
-        "xī"
+        "xī",
+        "chē"
        ]
       },
       {
@@ -19487,7 +19607,7 @@
       "recognise_R": 64,
       "vocabulary_rows": 314,
       "distinct_W_cumulative_end_of_band": 80,
-      "s_support_declared": 325
+      "s_support_declared": 327
      }
     },
     "review": {

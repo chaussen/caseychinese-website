@@ -145,5 +145,52 @@
   "changed_strings": 3465,
   "changed_strings_file": "_run2/changed_strings_run3.jsonl",
   "reports": "_run2/run3/"
+ },
+ "run_3b": {
+  "date": "2026-12-19",
+  "instruction": "John, 19 Dec 2026: \"Review take-home too\" (O11)",
+  "subagents": [
+   {
+    "role": "take-home author, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "take-home author, Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "take-home author, Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "take-home author, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent take-home reader (language + design), Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent take-home reader (language + design), Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent take-home reader (language + design), Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent take-home reader (language + design), Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent delta check of the 22 applied findings",
+    "model": "claude-opus-5-5"
+   }
+  ],
+  "subagent_count": 9,
+  "no_fable": true,
+  "changed_strings": 1034,
+  "changed_strings_file": "_run2/changed_strings_run3b.jsonl",
+  "reports": "_run2/run3b/"
  }
 }

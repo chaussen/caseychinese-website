@@ -100,7 +100,7 @@ Speaker, pinyin and speech are never concatenated. `line_pinyin` is authored (re
    { "stream":"listen_speak", "days":[ {"day":1,"task_zh":"…","task_en":"…"}, …day 5 ] },
    { "stream":"read_write",   "days":[ …5… ] } ] }
 ```
-Exactly 5 days per track, every unit. Tasks completable without a Chinese-speaking adult.
+Exactly 5 days per track, every unit. Tasks completable without a Chinese-speaking adult. Each day also carries `purpose` (a take-home code from `CFCS_Exercise_Design_Reviewer.md` §9) and, for a stated sequence, `follows` (the day it builds on, same track); run 3b.
 
 **`extension`** — `{ cards: character_card[], radical_corner: { radical, explain_zh, explain_en, family: {character,pinyin,meaning_en}[] }, reading: prose-text payload, writing_task: {zh, en, scaffold_zh[]} }`. Card list matches progression `ext` tier exactly. **`radical_corner` is present in Bands 1–3 only.** Band 4 extension omits the key entirely (ruled Round 2, R2-XB-D3-011/012: radical-family framing reads as below-cohort at VCE level — Oracle v1.3 D3's own register note already names "radical recognition in Band 4" as the canonical below-cohort example). `validate.py` and `build_backmatter.py`/`build_refpack.py` treat the key as optional and skip it for Band 4. The `find_radical` exercise `kind` is likewise Bands 1–3 only; no Band 4 unit should carry one.
 

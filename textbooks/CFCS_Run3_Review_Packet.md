@@ -21,3 +21,6 @@ Authors: one Opus session per book. Then, none of them authors: 8 Opus readers (
 3. The ladder counts every 写一写 item as open, copying included (real open share in B1 is about 22%).
 4. 第15题 (exercises) and 第十五题 (take-home) styles; 吧 and 才 in B2 before a 课文 models them; 首先/例如 in B4 with no 课文 model.
 5. Signing: the run-3 strings, the new reviewer and Gate §10, and the earlier LEDGER-0204/0206 items.
+
+## Run 3b · take-home (same day)
+You asked: "Review take-home too". The exercise-design reviewer now covers take-home (§9, checks TH1–TH7). All 64 weeks (4 books × 8 units × 2 tracks) were redesigned: each day has a purpose, each track builds day 1 → day 5, nothing is set twice in a week or set again from class, and day 5 is the child's own talk or text. B2–B4 front matter no longer promises recordings. Independent Opus readers found 22 more problems; all were fixed and a final independent check passed all four books. Left for you: `_run2/DECISION_LOG.md` E41 (祝你 vs 祝您 in the B3U8 课文, 拓展阅读 set as homework, a few days that need someone at home to talk to, 19 characters on B4 day 1).

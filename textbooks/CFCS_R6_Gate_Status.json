@@ -4,182 +4,185 @@
  "books": [
   {
    "book": "b1",
-   "content_sha256": "77158b10b649cde0ce50ba29dcda0f10a6c2c33484534ab7f5f24d1fd38e75ed",
+   "content_sha256": "7226fc424d8c20d20432d44c26fa924b39bf76c94b51d7db44b29d32bce815cd",
    "language": {
     "verdict": "PASS",
-    "content_sha256": "77158b10b649cde0ce50ba29dcda0f10a6c2c33484534ab7f5f24d1fd38e75ed",
+    "content_sha256": "7226fc424d8c20d20432d44c26fa924b39bf76c94b51d7db44b29d32bce815cd",
     "open_A": 0,
     "open_B": 0,
     "open_C": "advisory, in _run2/run3/confirm*/",
-    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent; run 3b take-home: independent Opus reader per book, then an independent Opus delta check of every applied fix (claude-opus-5-5)",
     "date": "2026-12-19",
     "independent": true,
     "note": "Every A and B finding applied (verbatim or with a recorded alternative where the proposed character is not yet allowed in that unit). Earlier run-2b language verdicts carry forward for strings run 3 did not touch."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "77158b10b649cde0ce50ba29dcda0f10a6c2c33484534ab7f5f24d1fd38e75ed",
-    "reader_sha256": "6537612a5853d96d70fc00d8858c6d7acdb2eb0bbd4edea7d7da7af3addb1027",
-    "teacher_key_sha256": "f398ab71334ce2e33c91145e976fd32f59370a8ec0ace356bb5ea317a20fad60",
+    "content_sha256": "7226fc424d8c20d20432d44c26fa924b39bf76c94b51d7db44b29d32bce815cd",
+    "reader_sha256": "3d495a2f520656952781ce433b565012d23aa9bacc8e1651fd76557cd1b47f64",
+    "teacher_key_sha256": "e448115b84e6517cdf400b9d5d0beeaef399bf0f88929dd8ea3df74bf260b36f",
     "open_S_A": 0,
     "waivers": [],
     "reviewer": "run-3 lead session (machine checks)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output)."
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output). Run 3b: same checks clean after the take-home redesign; exercise_check now includes TH1-TH7."
    },
    "publishable": true,
    "pedagogy": {
     "verdict": "PASS",
-    "content_sha256": "77158b10b649cde0ce50ba29dcda0f10a6c2c33484534ab7f5f24d1fd38e75ed",
-    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent",
+    "content_sha256": "7226fc424d8c20d20432d44c26fa924b39bf76c94b51d7db44b29d32bce815cd",
+    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent; run 3b: the take-home readers also checked D13/D14 and rule P8",
     "date": "2026-12-19",
     "independent": true,
     "open_P_A": 0,
     "open_P_B": 0,
     "pedagogy_check": "0 unwaived (12 reader verdicts in pedagogy_waivers.json)"
    },
-   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, run 3, 19 Dec 2026. Provisional until John signs.",
+   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, runs 3 and 3b, 19 Dec 2026. Provisional until John signs.",
    "exercise_design": {
     "verdict": "PASS",
-    "content_sha256": "77158b10b649cde0ce50ba29dcda0f10a6c2c33484534ab7f5f24d1fd38e75ed",
+    "content_sha256": "7226fc424d8c20d20432d44c26fa924b39bf76c94b51d7db44b29d32bce815cd",
     "exercise_check": "0 fail; every advisory has a reader verdict in exercise_design_waivers.json",
-    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent; run 3b take-home (TH1-TH7): authored by one Opus session per book, independent Opus reader per book (22 findings, applied), independent Opus delta check: PASS (claude-opus-5-5)",
     "date": "2026-12-19",
     "independent": true,
     "open_E_A": 0,
     "open_E_B": 0,
-    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36"
+    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36",
+    "take_home": "PASS (run 3b, 19 Dec 2026)"
    }
   },
   {
    "book": "b2",
-   "content_sha256": "46289606d1e725026dc8b6340b5928501f578ec98d0e36706f1a439415d6cb8d",
+   "content_sha256": "e339d4683d82e44c960cec542644184f93183b43e83db8a29039ff71400d14fd",
    "language": {
     "verdict": "PASS",
-    "content_sha256": "46289606d1e725026dc8b6340b5928501f578ec98d0e36706f1a439415d6cb8d",
+    "content_sha256": "e339d4683d82e44c960cec542644184f93183b43e83db8a29039ff71400d14fd",
     "open_A": 0,
     "open_B": 0,
     "open_C": "advisory, in _run2/run3/confirm*/",
-    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent; run 3b take-home: independent Opus reader per book, then an independent Opus delta check of every applied fix (claude-opus-5-5)",
     "date": "2026-12-19",
     "independent": true,
     "note": "Every A and B finding applied (verbatim or with a recorded alternative where the proposed character is not yet allowed in that unit). Earlier run-2b language verdicts carry forward for strings run 3 did not touch."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "46289606d1e725026dc8b6340b5928501f578ec98d0e36706f1a439415d6cb8d",
-    "reader_sha256": "68116722879be5350eb33b9d4bff691f802c8059cf9187c5ddb45d451a80664b",
-    "teacher_key_sha256": "b4558bc2805e34329a65f4d80f949e4d70a86724472bf9f80a1b42e4da9e1fb9",
+    "content_sha256": "e339d4683d82e44c960cec542644184f93183b43e83db8a29039ff71400d14fd",
+    "reader_sha256": "da59dab72cf644ec5177ad87178c9feba328e45700fcb810eb71d1a2e394fa22",
+    "teacher_key_sha256": "2f6d089ef710feae17495ec3b75aed65c16dc92cd075958fca988a06b7b1916a",
     "open_S_A": 0,
     "waivers": [],
     "reviewer": "run-3 lead session (machine checks)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output)."
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output). Run 3b: same checks clean after the take-home redesign; exercise_check now includes TH1-TH7."
    },
    "publishable": true,
    "pedagogy": {
     "verdict": "PASS",
-    "content_sha256": "46289606d1e725026dc8b6340b5928501f578ec98d0e36706f1a439415d6cb8d",
-    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent",
+    "content_sha256": "e339d4683d82e44c960cec542644184f93183b43e83db8a29039ff71400d14fd",
+    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent; run 3b: the take-home readers also checked D13/D14 and rule P8",
     "date": "2026-12-19",
     "independent": true,
     "open_P_A": 0,
     "open_P_B": 0,
     "pedagogy_check": "0 unwaived (12 reader verdicts in pedagogy_waivers.json)"
    },
-   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, run 3, 19 Dec 2026. Provisional until John signs.",
+   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, runs 3 and 3b, 19 Dec 2026. Provisional until John signs.",
    "exercise_design": {
     "verdict": "PASS",
-    "content_sha256": "46289606d1e725026dc8b6340b5928501f578ec98d0e36706f1a439415d6cb8d",
+    "content_sha256": "e339d4683d82e44c960cec542644184f93183b43e83db8a29039ff71400d14fd",
     "exercise_check": "0 fail; every advisory has a reader verdict in exercise_design_waivers.json",
-    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent; run 3b take-home (TH1-TH7): authored by one Opus session per book, independent Opus reader per book (22 findings, applied), independent Opus delta check: PASS (claude-opus-5-5)",
     "date": "2026-12-19",
     "independent": true,
     "open_E_A": 0,
     "open_E_B": 0,
-    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36"
+    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36",
+    "take_home": "PASS (run 3b, 19 Dec 2026)"
    }
   },
   {
    "book": "b3",
-   "content_sha256": "2ed86b94e615ff4e4bceb3cedc39717ec68fad718b6b13fb47e493f6dcb63bd4",
+   "content_sha256": "0e63ad354130f5f43c550da2533f53a941beab179890f673a3305d49c2fc714f",
    "language": {
     "verdict": "PASS",
-    "content_sha256": "2ed86b94e615ff4e4bceb3cedc39717ec68fad718b6b13fb47e493f6dcb63bd4",
+    "content_sha256": "0e63ad354130f5f43c550da2533f53a941beab179890f673a3305d49c2fc714f",
     "open_A": 0,
     "open_B": 0,
     "open_C": "advisory, in _run2/run3/confirm*/",
-    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent; run 3b take-home: independent Opus reader per book, then an independent Opus delta check of every applied fix (claude-opus-5-5)",
     "date": "2026-12-19",
     "independent": true,
     "note": "Every A and B finding applied (verbatim or with a recorded alternative where the proposed character is not yet allowed in that unit). Earlier run-2b language verdicts carry forward for strings run 3 did not touch."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "2ed86b94e615ff4e4bceb3cedc39717ec68fad718b6b13fb47e493f6dcb63bd4",
-    "reader_sha256": "5ddcefb85b80d23103668c57af883fa466faffb2741a56dcb805c9509254cbee",
-    "teacher_key_sha256": "68b73542a11b13c65144afbb24ef82beb156d63f3f2846df62c98ff11b7cbf3d",
+    "content_sha256": "0e63ad354130f5f43c550da2533f53a941beab179890f673a3305d49c2fc714f",
+    "reader_sha256": "90277f3f236a42a9918bac4fa7ae2a359ac4f05434facc6ca59cdc23587907a8",
+    "teacher_key_sha256": "ac4d6f34e1dc669548d0cbbb97d28bf06c3a2b60db4ad7598b23dad7ba9777fd",
     "open_S_A": 0,
     "waivers": [],
     "reviewer": "run-3 lead session (machine checks)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output)."
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output). Run 3b: same checks clean after the take-home redesign; exercise_check now includes TH1-TH7."
    },
    "publishable": true,
    "pedagogy": {
     "verdict": "PASS",
-    "content_sha256": "2ed86b94e615ff4e4bceb3cedc39717ec68fad718b6b13fb47e493f6dcb63bd4",
-    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent",
+    "content_sha256": "0e63ad354130f5f43c550da2533f53a941beab179890f673a3305d49c2fc714f",
+    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent; run 3b: the take-home readers also checked D13/D14 and rule P8",
     "date": "2026-12-19",
     "independent": true,
     "open_P_A": 0,
     "open_P_B": 0,
     "pedagogy_check": "0 unwaived (12 reader verdicts in pedagogy_waivers.json)"
    },
-   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, run 3, 19 Dec 2026. Provisional until John signs.",
+   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, runs 3 and 3b, 19 Dec 2026. Provisional until John signs.",
    "exercise_design": {
     "verdict": "PASS",
-    "content_sha256": "2ed86b94e615ff4e4bceb3cedc39717ec68fad718b6b13fb47e493f6dcb63bd4",
+    "content_sha256": "0e63ad354130f5f43c550da2533f53a941beab179890f673a3305d49c2fc714f",
     "exercise_check": "0 fail; every advisory has a reader verdict in exercise_design_waivers.json",
-    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent; run 3b take-home (TH1-TH7): authored by one Opus session per book, independent Opus reader per book (22 findings, applied), independent Opus delta check: PASS (claude-opus-5-5)",
     "date": "2026-12-19",
     "independent": true,
     "open_E_A": 0,
     "open_E_B": 0,
-    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36"
+    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36",
+    "take_home": "PASS (run 3b, 19 Dec 2026)"
    }
   },
   {
    "book": "b4",
-   "content_sha256": "dd6e2399da7f009ab47681984fb369124501a8655de38369daf782311f0f575c",
+   "content_sha256": "38f2ee9746f0f0e3e20c210fcd6062230f5588a67cd2f2db60882d1246558594",
    "language": {
     "verdict": "PASS",
-    "content_sha256": "dd6e2399da7f009ab47681984fb369124501a8655de38369daf782311f0f575c",
+    "content_sha256": "38f2ee9746f0f0e3e20c210fcd6062230f5588a67cd2f2db60882d1246558594",
     "open_A": 0,
     "open_B": 0,
     "open_C": "advisory, in _run2/run3/confirm*/",
-    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent; run 3b take-home: independent Opus reader per book, then an independent Opus delta check of every applied fix (claude-opus-5-5)",
     "date": "2026-12-19",
     "independent": true,
     "note": "Every A and B finding applied (verbatim or with a recorded alternative where the proposed character is not yet allowed in that unit). Earlier run-2b language verdicts carry forward for strings run 3 did not touch."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "dd6e2399da7f009ab47681984fb369124501a8655de38369daf782311f0f575c",
-    "reader_sha256": "3629343981473b1a1c85becf5555a33a28f8e2df57bd6e4d5f127ad607863783",
-    "teacher_key_sha256": "0594f7b07acae9fb3fbe2006acaf1f6d133c00c51f136f98e3a00585782d8d94",
+    "content_sha256": "38f2ee9746f0f0e3e20c210fcd6062230f5588a67cd2f2db60882d1246558594",
+    "reader_sha256": "bf12b50b5355ff6fffd8c8829e744258c611b599d356f7a20818d1b39ee9b9f4",
+    "teacher_key_sha256": "ca8413524a80d9af0cbbae85d272cc391630e8abd3b02a640efef1ee4f3503c6",
     "open_S_A": 0,
     "waivers": [],
     "reviewer": "run-3 lead session (machine checks)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output)."
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output). Run 3b: same checks clean after the take-home redesign; exercise_check now includes TH1-TH7."
    },
    "publishable": true,
-   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, run 3, 19 Dec 2026. Provisional until John signs. LEDGER-0320 part (1) lifted by John on 19 Dec 2026 (LEDGER-0326), so Book 4 is no longer held.",
+   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, runs 3 and 3b, 19 Dec 2026. Provisional until John signs. LEDGER-0320 part (1) lifted by John on 19 Dec 2026 (LEDGER-0326), so Book 4 is no longer held.",
    "pedagogy": {
     "verdict": "PASS",
-    "content_sha256": "dd6e2399da7f009ab47681984fb369124501a8655de38369daf782311f0f575c",
-    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent",
+    "content_sha256": "38f2ee9746f0f0e3e20c210fcd6062230f5588a67cd2f2db60882d1246558594",
+    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent; run 3b: the take-home readers also checked D13/D14 and rule P8",
     "date": "2026-12-19",
     "independent": true,
     "open_P_A": 0,
@@ -188,14 +191,15 @@
    },
    "exercise_design": {
     "verdict": "PASS",
-    "content_sha256": "dd6e2399da7f009ab47681984fb369124501a8655de38369daf782311f0f575c",
+    "content_sha256": "38f2ee9746f0f0e3e20c210fcd6062230f5588a67cd2f2db60882d1246558594",
     "exercise_check": "0 fail; every advisory has a reader verdict in exercise_design_waivers.json",
-    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent; run 3b take-home (TH1-TH7): authored by one Opus session per book, independent Opus reader per book (22 findings, applied), independent Opus delta check: PASS (claude-opus-5-5)",
     "date": "2026-12-19",
     "independent": true,
     "open_E_A": 0,
     "open_E_B": 0,
-    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36"
+    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36",
+    "take_home": "PASS (run 3b, 19 Dec 2026)"
    }
   }
  ],

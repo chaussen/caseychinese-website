@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exercise-design check (CFCS_Exercise_Design_Reviewer.md §5). Locate-only.
 
-Reads each unit's exercise set and reports ED1-ED7 and ED11 (fail) and ED8-ED10 and ED12 (advisory).
+Reads each unit's exercise set and reports ED1-ED7, ED11 and TH1-TH6 (fail) and ED8-ED10, ED12 and TH7 (advisory).
 Advisory items with a verdict in exercise_design_waivers.json are listed as answered.
 
 Usage: python3 exercise_check.py [--book N] [--json out.json] [--quiet]
@@ -104,6 +104,111 @@ def bigrams(s):
 def text_refs(obj):
     s = json.dumps(obj, ensure_ascii=False)
     return [cn_to_int(m) for m in re.findall(r'第([一二三四五六七八九十]+|[0-9]+)题', s)]
+
+
+# Take-home day purposes (CFCS_Exercise_Design_Reviewer.md §9, run 3b): code -> (track, stage)
+HOME = {
+    'HA': ('listen_speak', 1),  # read the 课文 aloud, shadow it
+    'HR': ('listen_speak', 1),  # recite the unit's poem or chant
+    'HL': ('listen_speak', 1),  # listen (someone reads to you, a video, a song)
+    'HS': ('listen_speak', 2),  # say set sentences of your own (mirror, record yourself)
+    'HD': ('listen_speak', 3),  # use the Chinese for real at home (greet, ask, tell the time)
+    'HQ': ('listen_speak', 3),  # ask someone at home and say what they told you (English answers allowed)
+    'HP': ('listen_speak', 4),  # a short talk, guide or performance for someone at home or the class
+    'HC': ('read_write', 1),    # write the unit's characters
+    'HF': ('read_write', 1),    # find and mark in the 课文 (characters, words, sentences)
+    'HE': ('read_write', 2),    # read the 拓展阅读 or another text and answer
+    'HM': ('read_write', 2),    # make something with words on it (card, label, picture with labels)
+    'HW': ('read_write', 3),    # write sentences of your own
+    'HT': ('read_write', 4),    # write a text (paragraph, note, card, letter)
+}
+
+
+def home_lines(day):
+    return [x for x in re.split(r'[。！？!?；]', day.get('task_zh', '')) if len(norm(x)) >= 6]
+
+
+def check_home(loc, u, items, fails, adv, waivers):
+    th = next((x for x in u['blocks'] if x.get('type') == 'take_home'), None)
+    if not th:
+        return
+    days = [(tr['stream'], dd) for tr in th.get('tracks', []) for dd in tr.get('days', [])]
+    tag = lambda st, dd: f"{'听说' if st == 'listen_speak' else '读写'} day {dd['day']}"
+    # TH1 purpose fits the track
+    for st, dd in days:
+        p = dd.get('purpose')
+        if p not in HOME:
+            fails.append((loc, tag(st, dd), 'TH1', f'take-home purpose {p!r} missing or not a §9 code'))
+        elif HOME[p][0] != st:
+            fails.append((loc, tag(st, dd), 'TH1', f'purpose {p} belongs to the {HOME[p][0]} track, not {st}'))
+    # TH2 the same task line or question twice in the week
+    seen = {}
+    for st, dd in days:
+        for ln in home_lines(dd) + clauses(dd.get('task_zh', '')):
+            k = norm(ln)
+            if k in seen and seen[k] != tag(st, dd):
+                fails.append((loc, tag(st, dd), 'TH2', f'"{ln}" already set on {seen[k]}'))
+            seen.setdefault(k, tag(st, dd))
+    # TH3 one purpose per track unless the later day follows the earlier one
+    for track in ('listen_speak', 'read_write'):
+        tdays = [dd for st, dd in days if st == track]
+        first = {}
+        for dd in tdays:
+            p = dd.get('purpose')
+            if p not in HOME:
+                continue
+            if p in first and dd.get('follows') != first[p]:
+                fails.append((loc, tag(track, dd), 'TH3', f'purpose {p} already set on day {first[p]} of this track, and no follows link'))
+            first.setdefault(p, dd['day'])
+        # TH4 order within the week
+        last = 0
+        for dd in tdays:
+            p = dd.get('purpose')
+            if p not in HOME:
+                continue
+            stg = HOME[p][1]
+            if stg < last:
+                fails.append((loc, tag(track, dd), 'TH4', f'stage {stg} ({p}) after stage {last}'))
+            last = max(last, stg)
+        # TH5 the week ends in the learner's own Chinese
+        ps = [dd.get('purpose') for dd in tdays]
+        if track == 'listen_speak' and not ({'HS', 'HD', 'HQ', 'HP'} & set(ps)):
+            fails.append((loc, '-', 'TH5', 'the 听说 week never has the student say Chinese of their own'))
+        if track == 'read_write' and not ({'HW', 'HT'} & set(ps)):
+            fails.append((loc, '-', 'TH5', 'the 读写 week never has the student write sentences of their own'))
+        if tdays and tdays[-1].get('purpose') in HOME and HOME[tdays[-1]['purpose']][1] < 3:
+            fails.append((loc, tag(track, tdays[-1]), 'TH5', 'the week ends on a stage 1-2 task; day 5 should use the week'))
+    # TH6 (fail) / TH7 (advisory): a day sets again what an exercise or another block already sets
+    others = []
+    for i in items:
+        for k in ('prompt_zh',):
+            if i.get(k):
+                others.append((f'exercise {i["n"]}', i[k]))
+        for ln in lines_of(i):
+            others.append((f'exercise {i["n"]}', ln))
+    for blk in u['blocks']:
+        t = blk.get('type')
+        if t == 'activity':
+            others += [('the activity', x.get('zh', '') if isinstance(x, dict) else x) for x in blk.get('steps', [])]
+        elif t == 'extension':
+            w = blk.get('writing_task') or {}
+            others.append(('the extension writing task', w.get('zh', '')))
+        elif t == 'text':
+            others += [('the 课文 questions', x.get('zh', '')) for x in blk.get('after_tasks', [])]
+    for st, dd in days:
+        A = bigrams(dd.get('task_zh', ''))
+        for where, s2 in others:
+            if not s2:
+                continue
+            B = bigrams(s2)
+            if not A or not B:
+                continue
+            j = len(A & B) / len(A | B)
+            if j >= 0.75:
+                fails.append((loc, tag(st, dd), 'TH6', f'sets again what {where} sets ({j:.2f}): "{s2}"'))
+            elif j >= 0.5:
+                key = f'{loc}|{tag(st, dd)}|{where}|{norm(s2)}'
+                adv.append((loc, tag(st, dd), 'TH7', f'close to {where} ({j:.2f}): "{s2}"', waivers.get(key), key))
 
 
 def check_book(b, waivers):
@@ -235,11 +340,14 @@ def check_book(b, waivers):
                     k = norm(q)
                     if k in qs_ex:
                         n0, q0 = qs_ex[k]
+                        if n0 in text_refs(st):
+                            continue  # the task names the item it builds on (第N题): a stated sequence
                         if sev == 'fail':
                             fails.append((loc, n0, 'ED11', f'question "{q0}" is also asked in {where}'))
                         else:
                             key = f'{loc}|{n0}|{where}|{k}'
                             adv.append((loc, n0, 'ED12', f'question "{q0}" is also asked in {where}', waivers.get(key), key))
+        check_home(loc, u, items, fails, adv, waivers)
         # ED9
         here = {norm(ln): (i['n'], ln) for i in items for ln in lines_of(i) if is_q(ln)}
         for k, (nn, ln) in here.items():

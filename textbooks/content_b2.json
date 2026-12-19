@@ -66,7 +66,7 @@
      {
       "zh": "带回家",
       "pinyin": "dài huí jiā",
-      "en": "Take home. Five days, two short tasks a day. The listen-and-speak track is for everyone. The read-and-write track is for Stream L and for anyone who wants more. Day 4 is always the extension reading. Your teacher will share the recordings. Stream S is the speaking and culture pathway; Stream L is the literacy pathway, which adds the extension characters and the written homework. Everyone is in the same classroom, and you can move between them."
+      "en": "Take home. Five days, two short tasks a day. The listen-and-speak track is for everyone. The read-and-write track is for Stream L and for anyone who wants more. Day 4 is always the extension reading. There are no recordings: you read aloud yourself, and where a task asks you to say something to someone at home, you can record yourself instead. Stream S is the speaking and culture pathway; Stream L is the literacy pathway, which adds the extension characters and the written homework. Everyone is in the same classroom, and you can move between them."
      },
      {
       "zh": "这一课我会",
@@ -1934,28 +1934,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍。",
-           "task_en": "Read the text aloud twice."
+           "task_zh": "大声读课文两遍。第二遍，读到最后明明问“你呢？”的时候，你自己回答他。",
+           "task_en": "Read the text aloud twice. The second time, when Mingming asks 你呢？ at the end, answer him yourself.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《长歌行》两遍，也读给家里人听，或者自己录一遍。",
-           "task_en": "Say 'A Long Song' twice and read it to someone at home, or record yourself."
+           "task_zh": "读《长歌行》三遍，再不看书，自己说一遍。说给家里人听，或者自己录一遍。",
+           "task_en": "Read 'A Long Song' three times, then say it once without the book. Say it to someone at home, or record yourself.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "读课文，找一找明明几点起床、几点睡觉，再自己说一遍。",
-           "task_en": "Read the text and find what time Mingming gets up and goes to bed, then say it aloud on your own."
+           "task_zh": "用“我先＿＿，然后＿＿”说三句话：一句说早上，一句说放学以后，一句说晚上。自己录下来，再听一听：说对了没有？",
+           "task_en": "Say three sentences with 我先…，然后…: one about the morning, one about after school and one about the evening. Record yourself and listen back: did you get them right?",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "说给家里人听：我早上先＿＿，然后＿＿。也可以自己录一遍。",
-           "task_en": "Tell someone at home what you do first in the morning and what you do next, or record yourself."
+           "task_zh": "问家里的一个人每天几点起床、几点睡觉（他可以用英文回答），再用中文说出来：“爸爸每天六点起床，十点睡觉。”",
+           "task_en": "Ask someone at home what time they get up and go to bed each day (they can answer in English). Then say it in Chinese, like this: 爸爸每天六点起床，十点睡觉。",
+           "purpose": "HQ"
           },
           {
            "day": 5,
-           "task_zh": "看一看家里的钟，说一说：现在几点几分？",
-           "task_en": "Look at a clock at home and say what time it is."
+           "task_zh": "说一说“我家的早上”（四五句）：家里的人几点起床？谁先吃早饭？谁先出门？说给家里的一个人听，也可以录下来。",
+           "task_en": "Give a short talk, 'Mornings in my family' (four or five sentences): what time people get up, who has breakfast first, who leaves home first. Say it to someone at home, or record it.",
+           "purpose": "HP"
           }
          ]
         },
@@ -1964,28 +1969,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters."
+           "task_zh": "这一课要写的九个字，每个字写一行。写完了，不看书，每个字再写一个。",
+           "task_en": "Write one line of each of this unit's nine characters. Then, without looking at the book, write each one once more.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“早”“晚”“时”“点”。",
-           "task_en": "Read the text once and circle 早, 晚, 时 and 点."
+           "task_zh": "读课文，圈出课文里的时间（六点半、八点四十五分……）。数一数：有几个？",
+           "task_en": "Read the text and circle the times of day in it (六点半, 八点四十五分 …). How many are there?",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "写一写：我每天六点半起床，八点半睡觉。再写你自己的。",
-           "task_en": "Copy the sentence about getting up and going to sleep, then write your own."
+           "task_zh": "画四张小画：起床、刷牙、吃早饭、去学校。每张画下面写上你的时间：“六点半 起床”。",
+           "task_en": "Draw four small pictures: getting up, brushing your teeth, having breakfast, going to school. Under each one write your own time, like this: 六点半 起床.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《王老师的星期六》，回答后面的问题。",
-           "task_en": "Read the extension text 'Teacher Wang's Saturday' and answer the questions after it."
+           "task_zh": "读拓展阅读《王老师的星期六》，回答后面的前两个问题，答案写在本子上。",
+           "task_en": "Read the extension text 'Teacher Wang's Saturday' and write down your answers to the first two questions after it.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "画一个钟，画上八点半，在下面写“八点半”。",
-           "task_en": "Draw a clock showing half past eight and write 八点半 underneath it."
+           "task_zh": "看着你的四张小画，给家里人写一张条子：明天早上你几点起床，先做什么，然后做什么，几点出门。写四句，放在家里的门上。",
+           "task_en": "Using your four pictures, write your family a note: what time you will get up tomorrow, what you will do first and next, and what time you will leave. Four sentences; put it on a door at home.",
+           "purpose": "HT",
+           "follows": 3
           }
          ]
         }
@@ -3701,28 +3712,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍。",
-           "task_en": "Read the text aloud twice."
+           "task_zh": "大声读课文两遍。第二遍读到王老师说的话，学老师的样子读。",
+           "task_en": "Read the text aloud twice. The second time, read Teacher Wang's words the way a teacher says them.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《观书有感》两遍，也读给家里人听，或者自己录一遍。",
-           "task_en": "Say 'On Reading a Book' twice and read it to someone at home, or record yourself."
+           "task_zh": "读《观书有感》三遍，再不看书，自己说一遍。说给家里人听，或者自己录一遍。",
+           "task_en": "Read 'On Reading a Book' three times, then say it once without the book. Say it to someone at home, or record yourself.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "说给家里人听：我在＿＿班，我们的老师是＿＿。也可以自己录一遍。",
-           "task_en": "Tell someone at home which class you are in and who your teacher is, or record yourself."
+           "task_zh": "用“我在＿＿班”“我们班有＿＿个同学”“我们的老师是＿＿”说三句话，说你的中文班。自己录下来，再听一听：说对了没有？",
+           "task_en": "Say three sentences about your Chinese class with 我在…班, 我们班有…个同学 and 我们的老师是…. Record yourself and listen back: did you get them right?",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "读课文，找一找明明在哪个班、老师是谁，再自己说一遍。",
-           "task_en": "Read the text and find which class Mingming is in and who his teacher is, then say it aloud on your own."
+           "task_zh": "今天在家里说三次中文：出门的时候说“我去上学了”，回家的时候说“我回来了”，有不会的事，就说“请你教我”。",
+           "task_en": "Use Chinese three times at home today: say 我去上学了 when you leave, 我回来了 when you come home, and 请你教我 when you need help with something.",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "说一说：你最爱上什么课？为什么？",
-           "task_en": "Say which lesson you like best, and why."
+           "task_zh": "在家里做一次小老师：给家里的一个人上五分钟的中文课。先说“上课了”，再用第三天的三句话说一说你的中文班，然后教他两个字，最后说“下课了”。没有人听，就录下来。",
+           "task_en": "Be the teacher at home: give someone at home a five-minute Chinese lesson. Start with 上课了, tell them about your Chinese class with your three sentences from day 3, then teach them two characters, and finish with 下课了. If no one is free, record it.",
+           "purpose": "HP",
+           "follows": 3
           }
          ]
         },
@@ -3731,28 +3748,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters."
+           "task_zh": "这一课要写的九个字，每个字写一行。写完了，不看书，每个字再写一个。",
+           "task_en": "Write one line of each of this unit's nine characters. Then, without looking at the book, write each one once more.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“学”“校”“老”“师”。",
-           "task_en": "Read the text once and circle 学, 校, 老 and 师."
+           "task_zh": "读课文，圈出“说”“听”“问”“答”“读”。数一数：每个字有几个？",
+           "task_en": "Read the text and circle 说, 听, 问, 答 and 读. How many times does each one appear?",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "在一张卡片上写自己的名字和班，带到学校来。",
-           "task_en": "Write your name and your class on a card and bring it to school."
+           "task_zh": "做三张小卡片：一张写“上课了”，一张写“下课了”，一张写“请老师教我”。在家里做小老师的时候，可以用这三张卡片。",
+           "task_en": "Make three small cards: one saying 上课了, one 下课了 and one 请老师教我. You can use them when you play teacher at home.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《我们的教室》，回答后面的问题。",
-           "task_en": "Read the extension text 'Our Classroom' and answer the questions after it."
+           "task_zh": "读拓展阅读《我们的教室》，回答后面的前两个问题，答案写在本子上。",
+           "task_en": "Read the extension text 'Our Classroom' and write down your answers to the first two questions after it.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "画一画你们的教室，在上面写“教室”“门”“位子”。",
-           "task_en": "Draw your classroom and label it with 教室, 门 and 位子."
+           "task_zh": "给你的中文老师写一张条子（三四句）：这一课的字，你会写哪几个？哪一个最不好写？请老师教你什么？带到学校来。",
+           "task_en": "Write a note to your Chinese teacher (three or four sentences): which of this unit's characters you can write, which one is hardest to write, and what you would like the teacher to teach you. Bring it to school.",
+           "purpose": "HT"
           }
          ]
         }
@@ -4104,6 +4126,7 @@
         "上课",
         "文",
         "中文",
+        "名字",
         "班",
         "读",
         "读一遍",
@@ -4112,6 +4135,7 @@
         "请",
         "很",
         "出去",
+        "对了",
         "明"
        ],
        "recycle_pinyin": [
@@ -4156,6 +4180,7 @@
         "shàngkè",
         "wén",
         "Zhōngwén",
+        "míngzi",
         "bān",
         "dú",
         "dú yí biàn",
@@ -4164,6 +4189,7 @@
         "qǐng",
         "hěn",
         "chūqù",
+        "duì le",
         "míng"
        ]
       },
@@ -5572,28 +5598,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍。",
-           "task_en": "Read the text aloud twice."
+           "task_zh": "大声读课文两遍。读到“因为”“所以”“但是”的时候，声音大一点。",
+           "task_en": "Read the text aloud twice. Each time you come to 因为, 所以 or 但是, say it a little louder.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《江雪》两遍，也读给家里人听，或者自己录一遍。",
-           "task_en": "Say 'River Snow' twice and read it to someone at home, or record yourself."
+           "task_zh": "读《江雪》三遍，再不看书，自己说一遍。说给家里人听，或者自己录一遍。",
+           "task_en": "Read 'River Snow' three times, then say it once without the book. Say it to someone at home, or record yourself.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "看一看外面，说一说：今天天气怎么样？",
-           "task_en": "Look outside and say what the weather is like today."
+           "task_zh": "用“因为……所以……”说三句话，说天气和你做的事：“因为下雨了，所以我在家里看书。”自己录下来，再听一听：说对了没有？",
+           "task_en": "Say three sentences with 因为…所以… about the weather and what you do, like this: 因为下雨了，所以我在家里看书。 Record yourself and listen back: did you get them right?",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "读课文，找一找明明最爱哪个季节、为什么，再自己说一遍。",
-           "task_en": "Read the text and find Mingming’s favourite season and why, then say it aloud on your own."
+           "task_zh": "早上出门以前，看一看外面，再用中文跟家里人说：今天冷不冷，风大不大，要不要带雨伞。",
+           "task_en": "Before you go out in the morning, look outside and tell someone at home, in Chinese, whether it is cold, whether it is windy, and whether to take an umbrella.",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听：因为＿＿，所以我＿＿。也可以自己录一遍。",
-           "task_en": "Say a 因为 … 所以 … sentence out loud to someone at home, or record yourself."
+           "task_zh": "说一说昨天、今天和明天的天气（四五句），要用一次“因为……所以……”。说给家里的一个人听，也可以录下来。",
+           "task_en": "Talk about the weather yesterday, today and tomorrow (four or five sentences), using 因为…所以… once. Say it to someone at home, or record it.",
+           "purpose": "HP"
           }
          ]
         },
@@ -5602,28 +5633,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters."
+           "task_zh": "这一课要写的九个字，每个字写一行。写完了，不看书，每个字再写一个。",
+           "task_en": "Write one line of each of this unit's nine characters. Then, without looking at the book, write each one once more.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“冷”“热”“风”“雨”。",
-           "task_en": "Read the text once and circle 冷, 热, 风 and 雨."
+           "task_zh": "读课文，圈出“春天”“夏天”“秋天”“冬天”。数一数：哪一个季节最多？",
+           "task_en": "Read the text and circle 春天, 夏天, 秋天 and 冬天. Which season comes up most often?",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "写一写：一年有四个季节，我最爱＿＿天。再写为什么。",
-           "task_en": "Write which season you like best out of the four, then write why."
+           "task_zh": "画你最爱的季节，在画上写这个季节的名字，再写三个说这个季节的词。夏天可以写“热”“太阳”“出去玩”。",
+           "task_en": "Draw your favourite season. Write its name on the picture, and three words about that season. For summer you could write 热, 太阳, 出去玩.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《王老师的冬天》，回答后面的问题。",
-           "task_en": "Read the extension text 'Teacher Wang's Winter' and answer the questions after it."
+           "task_zh": "读拓展阅读《王老师的冬天》，回答后面的前两个问题，答案写在本子上。",
+           "task_en": "Read the extension text 'Teacher Wang's Winter' and write down your answers to the first two questions after it.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "画七个大圈，画这七天的天气，下面写上“晴”“阴”“雨”。",
-           "task_en": "Draw seven boxes, draw the weather for seven days and label each with 晴, 阴 or 雨."
+           "task_zh": "给王老师写一张条子（四句）：这里的冬天是什么样的？和中国的冬天有什么不一样？要用一次“但是”。",
+           "task_en": "Write Teacher Wang a note (four sentences): what winter is like here, and how it is different from winter in China. Use 但是 once.",
+           "purpose": "HT"
           }
          ]
         }
@@ -5985,6 +6021,7 @@
         "下课",
         "文",
         "中文",
+        "名字",
         "班",
         "我们班",
         "教",
@@ -5997,6 +6034,7 @@
         "请",
         "很",
         "出去",
+        "对了",
         "明",
         "天气",
         "气",
@@ -6062,6 +6100,7 @@
         "xiàkè",
         "wén",
         "Zhōngwén",
+        "míngzi",
         "bān",
         "wǒmen bān",
         "jiāo",
@@ -6074,6 +6113,7 @@
         "qǐng",
         "hěn",
         "chūqù",
+        "duì le",
         "míng",
         "tiānqì",
         "qì",
@@ -7523,28 +7563,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍。",
-           "task_en": "Read the text aloud twice."
+           "task_zh": "大声读课文两遍。第二遍读到小红说的话，学小红的样子读。",
+           "task_en": "Read the text aloud twice. The second time, read Xiaohong's words the way she would say them.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《登鹳雀楼》两遍，也读给家里人听，或者自己录一遍。",
-           "task_en": "Say 'On the Stork Tower' twice and read it to someone at home, or record yourself."
+           "task_zh": "读《登鹳雀楼》三遍，再不看书，自己说一遍。说给家里人听，或者自己录一遍。",
+           "task_en": "Read 'On the Stork Tower' three times, then say it once without the book. Say it to someone at home, or record yourself.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "出去动一动：跑一跑，跳一跳。回来说一说：你做了什么？",
-           "task_en": "Go out and get moving — a run, a few jumps. Come back and say what you did."
+           "task_zh": "用“得”说三句话，说你自己：我跑得＿＿，我跳得＿＿，我＿＿得＿＿。自己录下来，再听一听：说对了没有？",
+           "task_en": "Say three sentences about yourself with 得: 我跑得…, 我跳得…, 我…得…. Record yourself and listen back: did you get them right?",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "读课文，找一找明明最爱什么运动，再自己说一遍。",
-           "task_en": "Read the text and find Mingming’s favourite sport, then say it aloud on your own."
+           "task_zh": "跟家里的一个人出去动一动：跑一跑，跳一跳。一边动，一边用中文说：“一、二、三，跑！”“你跑得真快！”",
+           "task_en": "Go out and get moving with someone at home: run, jump. As you go, say in Chinese: 一、二、三，跑！ and 你跑得真快！",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听：我跑得＿＿，我跳得＿＿。也可以自己录一遍。",
-           "task_en": "Tell someone at home how fast you run and how high you jump, or record yourself."
+           "task_zh": "说一说你和家里人一起动的那一次（四五句）：你们做了什么？谁跑得快？谁跳得高？说给家里的一个人听，也可以录下来。",
+           "task_en": "Talk about the time you got moving with someone at home (four or five sentences): what you did, who ran faster and who jumped higher. Say it to someone at home, or record it.",
+           "purpose": "HP",
+           "follows": 4
           }
          ]
         },
@@ -7553,28 +7599,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters."
+           "task_zh": "这一课要写的九个字，每个字写一行。写完了，不看书，每个字再写一个。",
+           "task_en": "Write one line of each of this unit's nine characters. Then, without looking at the book, write each one once more.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“打”“跑”“跳”“踢”。",
-           "task_en": "Read the text once and circle 打, 跑, 跳 and 踢."
+           "task_zh": "读课文，圈出“得”字和后面的话（跑得不快……）。数一数：有几个？",
+           "task_en": "Read the text and circle each 得 with the words after it (跑得不快 …). How many are there?",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "写一写：星期六我做什么？星期天我做什么？写四行。",
-           "task_en": "Write four lines about what you do on Saturday and on Sunday."
+           "task_zh": "画一张你最喜欢的运动。在画上写它的名字，再写上在哪里做、跟谁一起做：“打篮球 学校 同学”。",
+           "task_en": "Draw the sport you like best. On the picture write its name, where you do it and who with, like this: 打篮球 学校 同学.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《小红的运动会》，回答后面的问题。",
-           "task_en": "Read the extension text 'Xiaohong's Sports Day' and answer the questions after it."
+           "task_zh": "读拓展阅读《小红的运动会》，回答后面的前两个问题，答案写在本子上。",
+           "task_en": "Read the extension text 'Xiaohong's Sports Day' and write down your answers to the first two questions after it.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "画一张运动的画，下面写上：我最喜欢＿＿。",
-           "task_en": "Draw a picture of a sport and write underneath which one you like best."
+           "task_zh": "读了《小红的运动会》，给小红写一张小卡片（三四句）：她做的事里，你最喜欢哪一件？下一次运动会，你想和她一起做什么？",
+           "task_en": "After reading 'Xiaohong's Sports Day', write Xiaohong a small card (three or four sentences): which of the things she did you liked best, and what you would like to do with her at the next sports day.",
+           "purpose": "HT"
           }
          ]
         }
@@ -7900,7 +7951,10 @@
         "早",
         "早上",
         "时",
+        "时候",
+        "的时候",
         "小时",
+        "候",
         "点",
         "分",
         "十分",
@@ -7927,6 +7981,8 @@
         "下课",
         "文",
         "中文",
+        "英文",
+        "名字",
         "班",
         "读",
         "读一遍",
@@ -7934,6 +7990,7 @@
         "问题",
         "请",
         "很",
+        "对了",
         "明",
         "冷",
         "很冷",
@@ -7966,6 +8023,7 @@
         "比",
         "比一比",
         "一次",
+        "带",
         "喜欢",
         "一起",
         "很多",
@@ -7976,7 +8034,10 @@
         "zǎo",
         "zǎoshang",
         "shí",
+        "shíhou",
+        "de shíhou",
         "xiǎoshí",
+        "hòu",
         "diǎn",
         "fēn",
         "shí fēn",
@@ -8003,6 +8064,8 @@
         "xiàkè",
         "wén",
         "Zhōngwén",
+        "Yīngwén",
+        "míngzi",
         "bān",
         "dú",
         "dú yí biàn",
@@ -8010,6 +8073,7 @@
         "wèntí",
         "qǐng",
         "hěn",
+        "duì le",
         "míng",
         "lěng",
         "hěn lěng",
@@ -8042,6 +8106,7 @@
         "bǐ",
         "bǐ yi bǐ",
         "yí cì",
+        "dài",
         "xǐhuan",
         "yìqǐ",
         "hěn duō",
@@ -9477,28 +9542,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍。",
-           "task_en": "Read the text aloud twice."
+           "task_zh": "大声读课文两遍。第二遍读得快一点。",
+           "task_en": "Read the text aloud twice. Read a little faster the second time.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《望天门山》两遍，也读给家里人听，或者自己录一遍。",
-           "task_en": "Say 'Looking at Heaven's Gate Mountain' twice and read it to someone at home, or record yourself."
+           "task_zh": "读《望天门山》三遍，再不看书，自己说一遍。说给家里人听，或者自己录一遍。",
+           "task_en": "Read 'Looking at Heaven's Gate Mountain' three times, then say it once without the book. Say it to someone at home, or record yourself.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "出门走一走。回来说一说：你家的东边有什么？西边有什么？",
-           "task_en": "Go for a walk, then come back and say what is east and west of your home."
+           "task_zh": "用“我住在＿＿”“我家离＿＿不远”“从我家到＿＿，走路要＿＿分钟”说三句话。自己录下来，再听一听：说对了没有？",
+           "task_en": "Say three sentences with 我住在…, 我家离…不远 and 从我家到…，走路要…分钟. Record yourself and listen back: did you get them right?",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "读课文，找一找明明住在哪儿、从家到学校要多久，再自己说一遍。",
-           "task_en": "Read the text and find where Mingming lives and how long it takes him to get to school, then say it aloud on your own."
+           "task_zh": "问家里的一个人小的时候住在哪一个城市、离这里远不远（他可以用英文回答），再用中文说出来：“妈妈小的时候住在上海，离这里很远。”",
+           "task_en": "Ask someone at home which city they lived in as a child and whether it is far from here (they can answer in English). Then say it in Chinese, like this: 妈妈小的时候住在上海，离这里很远。",
+           "purpose": "HQ"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听：我住在＿＿，我家离学校＿＿。也可以自己录一遍。",
-           "task_en": "Tell someone at home where you live and how far it is to school, or record yourself."
+           "task_zh": "带家里的一个人在你家外面走一走，用中文给他说五句话：这是什么？在你家的哪一边？没有人一起去，就画一张小地图，对着地图说，录下来。",
+           "task_en": "Take someone at home for a walk outside your home and, like a guide, tell them five things in Chinese: what each place is and which side of your home it is on. If no one can come, draw a little map and record yourself talking through it.",
+           "purpose": "HP"
           }
          ]
         },
@@ -9507,28 +9577,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters."
+           "task_zh": "这一课要写的九个字，每个字写一行。写完了，不看书，每个字再写一个。",
+           "task_en": "Write one line of each of this unit's nine characters. Then, without looking at the book, write each one once more.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“在”“住”“海”“山”。",
-           "task_en": "Read the text once and circle 在, 住, 海 and 山."
+           "task_zh": "读课文，圈出“东”“西”“南”“北”。数一数：哪一个字最多？",
+           "task_en": "Read the text and circle 东, 西, 南 and 北. Which one comes up most often?",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "写四行：我家的北边有什么？南边有什么？东边和西边呢？",
-           "task_en": "Write four lines about what lies north, south, east and west of your home."
+           "task_zh": "做一张小卡片：上面写“我住在＿＿”，下面画你家外面的一个地方（公园、海边、大街），写上它的名字和它在你家的哪一边。",
+           "task_en": "Make a small card: write 我住在… at the top, then draw one place near your home (a park, the beach, a main street) and write its name and which side of your home it is on.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《小红的地图》，回答后面的问题。",
-           "task_en": "Read the extension text 'Xiaohong's Map' and answer the questions after it."
+           "task_zh": "读拓展阅读《小红的地图》，回答后面的前两个问题，答案写在本子上。",
+           "task_en": "Read the extension text 'Xiaohong's Map' and write down your answers to the first two questions after it.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "画一张地图，上面写“北”，下面写“南”，再写上：我住在＿＿。",
-           "task_en": "Draw a map with 北 at the top and 南 at the bottom, and write where you live."
+           "task_zh": "给小红写一张卡片（四句）：说一说你去玩的一个地方（海边、山上、一个城市）。它在哪一边？离你家远不远？你在那里做了什么？",
+           "task_en": "Write Xiaohong a card (four sentences) about a place you went to on an outing (the beach, the hills, a city): which direction it is in, whether it is far from your home, and what you did there.",
+           "purpose": "HT"
           }
          ]
         }
@@ -9760,7 +9835,6 @@
       }
      ],
      "s_support": [
-      "久",
       "交",
       "向",
       "囗",
@@ -9825,8 +9899,6 @@
         "en": "Look back at the last unit: which characters carry the water radical? Circle them and read them out."
        },
        "recycle_words": [
-        "天",
-        "今天",
         "早",
         "早上",
         "时",
@@ -9858,6 +9930,8 @@
         "下课",
         "文",
         "中文",
+        "英文",
+        "名字",
         "班",
         "我们班",
         "室",
@@ -9865,7 +9939,9 @@
         "读一遍",
         "回答",
         "问题",
+        "请",
         "很",
+        "对了",
         "明",
         "出",
         "出来",
@@ -9874,6 +9950,7 @@
         "可是",
         "好看",
         "地",
+        "当",
         "打",
         "打球",
         "球",
@@ -9908,8 +9985,6 @@
         "以后"
        ],
        "recycle_pinyin": [
-        "tiān",
-        "jīntiān",
         "zǎo",
         "zǎoshang",
         "shí",
@@ -9941,6 +10016,8 @@
         "xiàkè",
         "wén",
         "Zhōngwén",
+        "Yīngwén",
+        "míngzi",
         "bān",
         "wǒmen bān",
         "shì",
@@ -9948,7 +10025,9 @@
         "dú yí biàn",
         "huídá",
         "wèntí",
+        "qǐng",
         "hěn",
+        "duì le",
         "míng",
         "chū",
         "chūlai",
@@ -9957,6 +10036,7 @@
         "kěshì",
         "hǎokàn",
         "dì",
+        "dāng",
         "dǎ",
         "dǎ qiú",
         "qiú",
@@ -11425,28 +11505,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍。",
-           "task_en": "Read the text aloud twice."
+           "task_zh": "大声读课文两遍。第二遍读的时候，每个人说的话，用不一样的声音读。",
+           "task_en": "Read the text aloud twice. The second time, give each speaker a different voice.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《金缕衣》两遍，也读给家里人听，或者自己录一遍。",
-           "task_en": "Say 'The Robe Sewn with Gold Thread' twice and read it to someone at home, or record yourself."
+           "task_zh": "读《金缕衣》三遍，再不看书，自己说一遍。说给家里人听，或者自己录一遍。",
+           "task_en": "Read 'The Robe Sewn with Gold Thread' three times, then say it once without the book. Say it to someone at home, or record yourself.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "自己玩买东西：看着课文里的东西，先说“我要买＿＿”，再说“多少钱”，最后说价钱。",
-           "task_en": "Play shop on your own: look at the things in the text, say 我要买…, ask 多少钱 and say the price."
+           "task_zh": "一个人说两个人的话：先当买的人，问“这个多少钱？”；再当卖的人，说价钱。最后说“一共＿＿块，找你＿＿块”。自己录下来，再听一听：说对了没有？",
+           "task_en": "Play both people in a shop: first as the buyer, ask 这个多少钱？; then as the seller, give the price. Finish with 一共…块，找你…块. Record yourself and listen back: did you get it right?",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "读课文，找一找小红想买什么、她有多少钱，再自己说一遍。",
-           "task_en": "Read the text and find what Xiaohong wants to buy and how much money she has, then say it aloud on your own."
+           "task_zh": "找一张买东西的小票，用中文说一说：买了几样东西？一共多少钱？",
+           "task_en": "Find a shopping receipt at home and say in Chinese how many things were bought and what the total was.",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听：我今天要买＿＿，要＿＿块。也可以自己录一遍。",
-           "task_en": "Tell someone at home what you would buy and what it would cost, or record yourself."
+           "task_zh": "在家里开一个小店：请家里的一个人来买东西（他可以说英文）。你用中文说多少钱、一共多少钱、找他多少钱。没有人来买，就自己录下来。",
+           "task_en": "Open a little shop at home: have someone at home come and buy (they can speak English). You say in Chinese how much each thing costs, the total, and the change. If no one can play, record yourself.",
+           "purpose": "HP"
           }
          ]
         },
@@ -11455,28 +11540,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters."
+           "task_zh": "这一课要写的九个字，每个字写一行。写完了，不看书，每个字再写一个。",
+           "task_en": "Write one line of each of this unit's nine characters. Then, without looking at the book, write each one once more.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“买”“卖”“钱”“贵”。",
-           "task_en": "Read the text once and circle 买, 卖, 钱 and 贵."
+           "task_zh": "读课文，圈出课文里所有的钱数（三十块、二十五块……）。数一数：一共有几个？",
+           "task_en": "Read the text and circle every amount of money in it (三十块, 二十五块 …). How many are there altogether?",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "看一看家里的一张小票，写下上面的三样东西，再写一共多少钱。",
-           "task_en": "Look at a receipt at home: write down three things on it and the total."
+           "task_zh": "做三张价钱卡：在家里找三样东西，在小纸上写它的名字和多少钱：“书 十二块”。",
+           "task_en": "Make three price tags: find three things at home and write each one's name and price on a slip of paper, like 书 十二块.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《小红的小红包》，回答后面的问题。",
-           "task_en": "Read the extension text 'Xiaohong's Little Red Envelope' and answer the questions after it."
+           "task_zh": "读拓展阅读《小红的小红包》，回答后面的前两个问题，答案写在本子上。",
+           "task_en": "Read the extension text 'Xiaohong's Little Red Envelope' and write down your answers to the first two questions after it.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "画一个你的小店，画三样东西，下面写上多少钱。",
-           "task_en": "Draw your own shop with three things in it and write the price under each."
+           "task_zh": "照第十题的样子，给你的小店写一张门上的话（四句）：你的店卖什么？多少钱？什么时候开门？",
+           "task_en": "Following item 10, write a notice for the door of your own shop (four sentences): what it sells, what things cost and when it is open.",
+           "purpose": "HT"
           }
          ]
         }
@@ -11793,6 +11883,7 @@
         "半",
         "起",
         "午",
+        "现在",
         "先",
         "从",
         "和",
@@ -11810,6 +11901,7 @@
         "课",
         "文",
         "中文",
+        "英文",
         "班",
         "读",
         "读一遍",
@@ -11818,7 +11910,7 @@
         "问题",
         "请",
         "很",
-        "出去",
+        "对了",
         "明",
         "天气",
         "气",
@@ -11901,6 +11993,7 @@
         "bàn",
         "qǐ",
         "wǔ",
+        "xiànzài",
         "xiān",
         "cóng",
         "hé",
@@ -11918,6 +12011,7 @@
         "kè",
         "wén",
         "Zhōngwén",
+        "Yīngwén",
         "bān",
         "dú",
         "dú yí biàn",
@@ -11926,7 +12020,7 @@
         "wèntí",
         "qǐng",
         "hěn",
-        "chūqù",
+        "duì le",
         "míng",
         "tiānqì",
         "qì",
@@ -13406,28 +13500,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍。",
-           "task_en": "Read the text aloud twice."
+           "task_zh": "大声读课文两遍。第二遍读得快一点。",
+           "task_en": "Read the text aloud twice. Read a little faster the second time.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《十五夜望月》两遍，也读给家里人听，或者自己录一遍。",
-           "task_en": "Read 'Looking at the Moon on the Fifteenth Night' twice and read it to someone at home, or record yourself."
+           "task_zh": "读《十五夜望月》三遍，再不看书，自己说一遍。说给家里人听，或者自己录一遍。",
+           "task_en": "Read 'Looking at the Moon on the Fifteenth Night' three times, then say it once without the book. Say it to someone at home, or record yourself.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "晚上出去看一次月亮。回来说一说：今天的月亮圆不圆？亮不亮？",
-           "task_en": "Go outside one evening and look at the moon. Come back and say whether it is round and whether it is bright."
+           "task_zh": "用“吗”问三个问题，再自己回答：“你看过龙舟吗？我没有看过。”自己录下来，再听一听：说对了没有？",
+           "task_en": "Ask three questions with 吗 and answer them yourself, like this: 你看过龙舟吗？我没有看过。 Record yourself and listen back: did you get them right?",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "读课文，找一找中秋节和端午节各吃什么，再自己说一遍。",
-           "task_en": "Read the text and find what people eat at Mid-Autumn and at the Dragon Boat Festival, then say it aloud on your own."
+           "task_zh": "问家里的一个人小的时候过什么节、吃什么（他可以用英文回答），再用中文说出来：“爸爸小的时候过中秋节，吃月饼。”",
+           "task_en": "Ask someone at home which festival they kept as a child and what they ate (they can answer in English). Then say it in Chinese, like this: 爸爸小的时候过中秋节，吃月饼。",
+           "purpose": "HQ"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听：中秋节在＿＿，我们吃＿＿；端午节在＿＿，我们吃＿＿。也可以自己录一遍。",
-           "task_en": "Tell someone at home when each festival falls and what is eaten at each, or record yourself."
+           "task_zh": "说四五句话：家里的人小的时候怎么过节？现在你们怎么过？有什么不一样？说给家里的一个人听，也可以录下来。",
+           "task_en": "Say four or five sentences: how people in your family kept the festival when they were small, how you keep it now, and what is different. Say it to someone at home, or record it.",
+           "purpose": "HP"
           }
          ]
         },
@@ -13436,28 +13535,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters."
+           "task_zh": "这一课要写的九个字，每个字写一行。写完了，不看书，每个字再写一个。",
+           "task_en": "Write one line of each of this unit's nine characters. Then, without looking at the book, write each one once more.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“月”“圆”“团”“过”。",
-           "task_en": "Read the text once and circle 月, 圆, 团 and 过."
+           "task_zh": "读课文，圈出所有的“圆”字。数一数有几个，再找一找：课文里什么东西是圆的？",
+           "task_en": "Read the text and circle every 圆. Count them, then find which things in the text are round.",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "写四行：你家过哪一个节日？在哪一天？吃什么？你喜欢什么？",
-           "task_en": "Write four lines: which festival your family keeps, on what day, what you eat and what you like."
+           "task_zh": "晚上看一看月亮，把它画下来。在画下面写：今天的月亮圆不圆？亮不亮？",
+           "task_en": "Look at the moon one evening and draw it. Under the picture, write whether it is round tonight and whether it is bright.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《屈原和粽子》，回答后面的问题。",
-           "task_en": "Read the extension text 'Qu Yuan and the Rice Dumplings' and answer the questions after it."
+           "task_zh": "读拓展阅读《屈原和粽子》，回答后面的前两个问题，答案写在本子上。",
+           "task_en": "Read the extension text 'Qu Yuan and the Rice Dumplings' and write down your answers to the first two questions after it.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "画一个月饼，画一个粽子。下面写：月饼是圆的，粽子不是圆的。",
-           "task_en": "Draw a mooncake and a 粽子, and write underneath that one is round and the other is not."
+           "task_zh": "给一个不过端午节的朋友写一张小卡片（四句）：端午节是哪一天？那一天吃什么、看什么？为什么吃粽子？",
+           "task_en": "Write a small card (four sentences) to a friend who does not keep the Dragon Boat Festival: what day it is, what people eat and watch that day, and why they eat 粽子.",
+           "purpose": "HT"
           }
          ]
         }
@@ -13690,6 +13794,7 @@
      ],
      "s_support": [
       "与",
+      "久",
       "亠",
       "划",
       "历",
@@ -13798,6 +13903,7 @@
         "回答",
         "问题",
         "很",
+        "对了",
         "左边",
         "明",
         "雨",
@@ -13942,6 +14048,7 @@
         "huídá",
         "wèntí",
         "hěn",
+        "duì le",
         "zuǒbian",
         "míng",
         "yǔ",
@@ -15428,28 +15535,33 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "大声读课文两遍。",
-           "task_en": "Read the text aloud twice."
+           "task_zh": "大声读课文两遍。第二遍，明明、小红和王老师的话，用三个不一样的声音读。",
+           "task_en": "Read the text aloud twice. The second time, give Mingming, Xiaohong and Teacher Wang three different voices.",
+           "purpose": "HA"
           },
           {
            "day": 2,
-           "task_zh": "读《赠汪伦》两遍，也读给家里人听，或者自己录一遍。",
-           "task_en": "Read 'For Wang Lun' twice and read it to someone at home, or record yourself."
+           "task_zh": "读《赠汪伦》三遍，再不看书，自己说一遍。说给你的一个朋友听，或者自己录一遍。",
+           "task_en": "Read 'For Wang Lun' three times, then say it once without the book. Say it to a friend, or record yourself.",
+           "purpose": "HR"
           },
           {
            "day": 3,
-           "task_zh": "和家里人说一说你的好朋友：他叫什么？比你高还是比你矮？也可以自己录一遍。",
-           "task_en": "Tell someone at home about your good friend: their name, and whether they are taller or shorter than you, or record yourself."
+           "task_zh": "用“比”说三句话，说你和家里的人：“哥哥比我高。”自己录下来，再听一听：说对了没有？",
+           "task_en": "Say three sentences with 比 comparing yourself with people at home, like this: 哥哥比我高。 Record yourself and listen back: did you get them right?",
+           "purpose": "HS"
           },
           {
            "day": 4,
-           "task_zh": "读课文，找一找明明的好朋友是谁、他们一起做什么，再自己说一遍。",
-           "task_en": "Read the text and find who Mingming’s best friend is and what they do together, then say it aloud on your own."
+           "task_zh": "今天家里的人帮你的时候，用中文说“谢谢你帮我＿＿”。说三次。",
+           "task_en": "Today, whenever someone at home helps you, thank them in Chinese: 谢谢你帮我…. Do it three times.",
+           "purpose": "HD"
           },
           {
            "day": 5,
-           "task_zh": "说给家里人听：我很会＿＿，我的朋友很会＿＿。也可以自己录一遍。",
-           "task_en": "Tell someone at home what you are good at and what your friend is good at, or record yourself."
+           "task_zh": "说一说一个不在你们班的朋友（五句）：他叫什么，比你高还是矮，很会做什么，你们常常一起玩什么。说给家里的一个人听，也可以录下来。",
+           "task_en": "Talk about a friend who is not in your class (five sentences): their name, whether they are taller or shorter than you, what they are good at, and what you often play together. Say it to someone at home, or record it.",
+           "purpose": "HP"
           }
          ]
         },
@@ -15458,28 +15570,34 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "这一课要写的字，每字写一行。",
-           "task_en": "Write one full line of each of this unit's characters."
+           "task_zh": "这一课要写的九个字，每个字写一行。写完了，不看书，每个字再写一个。",
+           "task_en": "Write one line of each of this unit's nine characters. Then, without looking at the book, write each one once more.",
+           "purpose": "HC"
           },
           {
            "day": 2,
-           "task_zh": "读课文一遍，圈出“朋”“友”“高”“矮”。",
-           "task_en": "Read the text once and circle 朋, 友, 高 and 矮."
+           "task_zh": "读课文，圈出所有的“比”字和“会”字。数一数：每个字有几个？",
+           "task_en": "Read the text and circle every 比 and every 会. How many of each are there?",
+           "purpose": "HF"
           },
           {
            "day": 3,
-           "task_zh": "写四行：你和你的好朋友，有什么地方不一样？",
-           "task_en": "Write four lines on how you and your good friend are different."
+           "task_zh": "做一张朋友卡：画你的一个朋友，写上他的名字，再写两个词说一说他：“聪明”“很会画画”……",
+           "task_en": "Make a friend card: draw one of your friends, write their name, and add two words about them, such as 聪明 or 很会画画.",
+           "purpose": "HM"
           },
           {
            "day": 4,
-           "task_zh": "读拓展阅读《新同学》，回答后面的问题。",
-           "task_en": "Read the extension text 'The New Classmate' and answer the questions after it."
+           "task_zh": "读拓展阅读《新同学》，回答后面的前两个问题，答案写在本子上。",
+           "task_en": "Read the extension text 'The New Classmate' and write down your answers to the first two questions after it.",
+           "purpose": "HE"
           },
           {
            "day": 5,
-           "task_zh": "画你和你的好朋友。下面写：这是我，这是我的朋友＿＿。",
-           "task_en": "Draw yourself and your good friend, and write underneath which is which."
+           "task_zh": "看着你的朋友卡，给这个朋友写一张小卡片（四句）：他什么地方比你好？你们什么地方一样？你想和他一起做什么？",
+           "task_en": "Using your friend card, write that friend a small card (four sentences): what they are better at than you, how you are alike, and what you would like to do together.",
+           "purpose": "HT",
+           "follows": 3
           }
          ]
         }
@@ -22257,7 +22375,6 @@
       {
        "unit": 5,
        "characters": [
-        "久",
         "交",
         "向",
         "囗",
@@ -22281,7 +22398,6 @@
         "鼠"
        ],
        "pinyin": [
-        "jiǔ",
         "jiāo",
         "xiàng",
         "wéi",
@@ -22368,6 +22484,7 @@
        "unit": 7,
        "characters": [
         "与",
+        "久",
         "亠",
         "划",
         "历",
@@ -22386,6 +22503,7 @@
        ],
        "pinyin": [
         "yǔ",
+        "jiǔ",
         "tóu",
         "huà",
         "lì",
