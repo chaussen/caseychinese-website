@@ -24,3 +24,6 @@ Authors: one Opus session per book. Then, none of them authors: 8 Opus readers (
 
 ## Run 3b · take-home (same day)
 You asked: "Review take-home too". The exercise-design reviewer now covers take-home (§9, checks TH1–TH7). All 64 weeks (4 books × 8 units × 2 tracks) were redesigned: each day has a purpose, each track builds day 1 → day 5, nothing is set twice in a week or set again from class, and day 5 is the child's own talk or text. B2–B4 front matter no longer promises recordings. Independent Opus readers found 22 more problems; all were fixed and a final independent check passed all four books. Left for you: `_run2/DECISION_LOG.md` E41 (祝你 vs 祝您 in the B3U8 课文, 拓展阅读 set as homework, a few days that need someone at home to talk to, 19 characters on B4 day 1).
+
+## Book 1 design render (same day)
+`textbooks/design/`: Book 1 in full (265 A4 pages, HTML and PDF) with 115 labelled picture placeholders; `book1/PROMPT_PACKAGE.md` and `illustrations/prompts.csv` hold a ready prompt for every picture and 8 character sheets; drop `images/<id>.png` in and re-run `python3 textbooks/design/render_design.py` to swap. No pictures were generated (no image tool here). For you: the B1U3 blue card (`_run2/DECISION_LOG.md` E44).

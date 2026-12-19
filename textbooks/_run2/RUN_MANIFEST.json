@@ -192,5 +192,34 @@
   "changed_strings": 1034,
   "changed_strings_file": "_run2/changed_strings_run3b.jsonl",
   "reports": "_run2/run3b/"
+ },
+ "design_b1": {
+  "date": "2026-12-19",
+  "instruction": "John, 19 Dec 2026 (O12)",
+  "subagents": [
+   {
+    "role": "art director (design system, characters, manifest, prompt package)",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "layout engineer (render_design.py, HTML, PDF)",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent design reviewer",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "fix engineer",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent checker of the fixes",
+    "model": "claude-opus-5-5"
+   }
+  ],
+  "no_fable": true,
+  "image_generation": "not run: no image-generation model or service in the workspace",
+  "reports": "_run2/design_b1/"
  }
 }
