@@ -1540,6 +1540,16 @@
          "kind": "listen_answer",
          "prompt_zh": "听一听，指一指，再答一答。老师读几句话，你先指出听到的词，再回答两个问题。",
          "prompt_en": "Listen, point, then answer. Your teacher reads several sentences: point to the words you hear, then answer two questions.",
+         "script_zh": [
+          "我是小红的弟弟，今年十岁。",
+          "我姐姐的理想是当老师，所以她常常教我读中文书。",
+          "我的梦想和她不一样：我将来想做医生，因为医生能帮生病的人。",
+          "我今年的目标是每天跑步二十分钟，让身体更好。"
+         ],
+         "questions_zh": [
+          "弟弟的梦想是什么？他为什么这样想？",
+          "为了让身体更好，弟弟每天做什么？"
+         ],
          "options": [
           "将来",
           "希望",
@@ -1549,20 +1559,16 @@
           "目标"
          ],
          "answer": [
-          "他喜欢画画，也喜欢用电脑做动画。",
-          "画二十个动物，选出最好的十个。"
+          "他将来想做医生，因为医生能帮生病的人。",
+          "他每天跑步二十分钟。"
          ],
+         "answer_note": {
+          "zh": "要指出的词：将来、梦想、目标（希望、努力、选择没有读到）。问题的答案见上。",
+          "en": "Words to point to: 将来, 梦想, 目标 (希望, 努力, 选择 are not read). Answers to the questions are above."
+         },
          "stream": "core",
-         "script_zh": [
-          "我叫明明，我喜欢画画，也喜欢用电脑做动画。",
-          "王老师问我们十年以后会在哪儿，我一下子答不出来。",
-          "我将来想做一名画家，可是我知道这条路不好走。",
-          "我今年的目标不大：画二十个动物，选出最好的十个。"
-         ],
-         "questions_zh": [
-          "明明喜欢做什么？",
-          "明明今年的目标是什么？"
-         ]
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 2,
@@ -1612,32 +1618,48 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
         },
         {
          "n": 3,
          "kind": "choose",
-         "prompt_zh": "选一选：将来 · 目标 · 努力 · 实现。每个词用一次。",
+         "prompt_zh": "选一选：希望 · 实现 · 目标 · 挑战 · 将来 · 选择 · 努力 · 计划。每个词用一次。",
          "prompt_en": "Choose the right word for each sentence. Use each word once.",
          "stem_zh": [
           "我＿＿想做一名医生，这是我从小的理想。",
-          "想要成功，先得定一个＿＿。",
+          "想要成功，先要知道自己想走到哪儿，这就是你的＿＿。",
           "只有＿＿，才能把梦想一步一步变成现实。",
-          "我希望有一天能＿＿自己的梦想。"
+          "我希望有一天能＿＿自己的梦想。",
+          "我＿＿明年能去中国。",
+          "我们做了一个半年的读书＿＿。",
+          "中文很难，对我来说是一个大＿＿。",
+          "读什么专业，是我自己的＿＿。"
          ],
          "options": [
-          "将来",
+          "希望",
+          "实现",
           "目标",
+          "挑战",
+          "将来",
+          "选择",
           "努力",
-          "实现"
+          "计划"
          ],
          "answer": [
           "将来",
           "目标",
           "努力",
-          "实现"
+          "实现",
+          "希望",
+          "计划",
+          "挑战",
+          "选择"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写"
         },
         {
          "n": 4,
@@ -1656,60 +1678,16 @@
           "标",
           "实"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "第一题填“未”或“将”都对：我未（将）来的路很长。",
-          "en": "For sentence 1, either 未 or 将 is correct: 我未（将）来的路很长。"
-         }
+          "zh": "第一句填“未”最好：我未来的路很长。填“将”（我将来的路很长）也说得通。",
+          "en": "For sentence 1, 未 is best (我未来的路很长); 将 (我将来的路很长) is also acceptable."
+         },
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 5,
-         "kind": "choose",
-         "prompt_zh": "选一选：希望 / 计划 / 选择 / 挑战。每个词用一次。",
-         "prompt_en": "Choose the right word for each sentence. Use each word once.",
-         "stem_zh": [
-          "我＿＿明年能去中国。",
-          "我们做了一个半年的读书＿＿。",
-          "中文很难，对我来说是一个大＿＿。",
-          "读什么专业，是我自己的＿＿。"
-         ],
-         "options": [
-          "希望",
-          "计划",
-          "选择",
-          "挑战"
-         ],
-         "answer": [
-          "希望",
-          "计划",
-          "挑战",
-          "选择"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 6,
-         "kind": "true_false",
-         "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
-         "prompt_en": "Read the text. Tick if true, cross if false.",
-         "stem_zh": [
-          "明明一下子就说出了自己的将来。",
-          "王老师说，将来是一步一步走出来的。",
-          "小红的梦想是做老师。",
-          "明明的三样兴趣不能放在一起。",
-          "明明的目标是这半年里画二十个动物。"
-         ],
-         "answer": [
-          "✗",
-          "✓",
-          "✓",
-          "✗",
-          "✓"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 7,
          "kind": "reorder",
          "prompt_zh": "把词排成一句话。",
          "prompt_en": "Put the words in order to make a sentence.",
@@ -1741,37 +1719,66 @@
           "只要努力，就有希望。",
           "我们一步一步地实现梦想。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "两种语序都对：我将来想做画家 / 将来我想做画家。",
           "en": "Either word order is correct: 我将来想做画家 / 将来我想做画家."
-         }
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
+        },
+        {
+         "n": 6,
+         "kind": "write_sentence",
+         "label_zh": "只要……就……",
+         "prompt_zh": "第5题的第二句用了“只要……就……”。照这个样子，用下面的词各写一句话。",
+         "prompt_en": "Item 5, sentence 2 uses 只要……就……. Following that model, write one sentence for each prompt.",
+         "stem_zh": [
+          "多问老师",
+          "每天做一点",
+          "有计划",
+          "不停下来"
+         ],
+         "answer": [
+          "只要多问老师，不会的地方就会少很多。",
+          "只要每天做一点，你就会一步一步做好。",
+          "只要有计划，大的梦想就不难。",
+          "只要不停下来，你就会成功。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。“只要”后面说条件，“就”后面说结果，两部分要连得上。",
+          "en": "Sample answers. 只要 introduces the condition and 就 the result, and the two must connect."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 5
+        },
+        {
+         "n": 7,
+         "kind": "true_false",
+         "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
+         "prompt_en": "Read the text. Tick if true, cross if false.",
+         "stem_zh": [
+          "明明一下子就说出了自己的将来。",
+          "王老师说，将来是一步一步走出来的。",
+          "小红的梦想是做老师。",
+          "明明的三样兴趣不能放在一起。",
+          "明明的目标是这半年里画二十个动物。"
+         ],
+         "answer": [
+          "✗",
+          "✓",
+          "✓",
+          "✗",
+          "✓"
+         ],
+         "stream": "core",
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 8,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。和同学一起做。",
-         "prompt_en": "Ask and answer with a partner.",
-         "stem_zh": [
-          "你将来想做什么工作？为什么？",
-          "你最大的兴趣是什么？",
-          "你今年的目标是什么？",
-          "你觉得实现梦想最难的地方在哪儿？"
-         ],
-         "answer": [
-          "我将来想做……，因为……。",
-          "我最大的兴趣是……。",
-          "我今年的目标是……。",
-          "我觉得最难的是……。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。好的回答要说出一个工作，并且给出一个跟自己有关的理由，不是“因为有钱”。",
-          "en": "Marking guide: a strong answer names a job and gives a reason about the student, not about money."
-         }
-        },
-        {
-         "n": 9,
          "kind": "read_answer",
          "prompt_zh": "读一读，用中文回答问题。",
          "prompt_en": "Read the passage and answer in Chinese.",
@@ -1786,162 +1793,203 @@
           "他先给别人打工两年，学一些真本事，再自己做一个帮孩子学中文的软件。",
           "因为他想先学会做真的东西，再自己做。"
          ],
-         "stream": "L"
+         "stream": "L",
+         "purpose": "UR",
+         "skill": "读写"
+        },
+        {
+         "n": 9,
+         "kind": "translate",
+         "prompt_zh": "读一读课文里的这几句话，用英文说出它们的意思。",
+         "prompt_en": "Read these lines from the text and say what they mean in English.",
+         "stem_zh": [
+          "将来不是一天想出来的，是一步一步走出来的。",
+          "大的梦想，要有一个小的计划。",
+          "选择你自己愿意做的事，你才走得远。",
+          "小事做多了，才能一步一步靠近梦想。"
+         ],
+         "answer": [
+          "The future isn't something you work out in a day; you reach it one step at a time.",
+          "A big dream needs a small plan.",
+          "Only by choosing something you really want to do will you go a long way.",
+          "Only by doing lots of small things can you get closer to your dream, step by step."
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生用英文口头说，意思对就可以，不用一个词一个词地翻。",
+          "en": "Sample answers. Students say the meaning in English; accept any rendering that keeps the meaning, not a word-for-word translation."
+         },
+         "stream": "core",
+         "purpose": "MZ",
+         "skill": "读写"
         },
         {
          "n": 10,
-         "kind": "write_sentence",
-         "prompt_zh": "用下面的词各写一句话：希望 · 努力 · 选择 · 实现",
-         "prompt_en": "Write one sentence with each word.",
+         "kind": "ask_answer",
+         "prompt_zh": "问一问，答一答。和同学一起做。",
+         "prompt_en": "Ask and answer with a partner.",
          "stem_zh": [
-          "希望",
-          "努力",
-          "选择",
-          "实现"
+          "你将来想做什么工作？为什么？",
+          "你最大的兴趣是什么？",
+          "为了这个梦想，你今年可以先做哪一件小事？",
+          "你觉得实现梦想最难的地方在哪儿？"
          ],
          "answer": [
-          "我希望明年去中国。",
-          "他学中文很努力。",
-          "读什么书是我自己的选择。",
-          "我一定会实现这个目标。"
+          "我将来想做……，因为……。",
+          "我最大的兴趣是……。",
+          "我今年可以先……。",
+          "我觉得最难的是……。"
          ],
-         "stream": "L",
          "answer_note": {
-          "zh": "参考答案。每一句用上所给的词，意思对、句子通顺就可以。",
-          "en": "Sample answers. Each sentence should use the given word and be correct in meaning and read smoothly."
-         }
+          "zh": "参考答案。好的回答要说出一个工作，并且给出一个跟自己有关的理由，不是“因为有钱”。",
+          "en": "Marking guide: a strong answer names a job and gives a reason about the student, not about money."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
         },
         {
          "n": 11,
-         "kind": "translate",
-         "prompt_zh": "翻译成中文。",
-         "prompt_en": "Translate into Chinese.",
-         "stem_en": [
-          "In future I want to be a teacher.",
-          "As long as you work hard, you will succeed.",
-          "This is my goal for this year.",
-          "Everyone has their own choices to make."
+         "kind": "write_sentence",
+         "prompt_zh": "用下面的词各写一句话：理想 · 兴趣 · 愿意 · 成功",
+         "prompt_en": "Write one sentence with each word.",
+         "stem_zh": [
+          "理想",
+          "兴趣",
+          "愿意",
+          "成功"
          ],
          "answer": [
-          "我将来想做老师。",
-          "只要努力，就会成功。",
-          "这是我今年的目标。",
-          "每个人都有自己的选择。"
+          "我的理想是做一名医生。",
+          "我弟弟的兴趣是踢足球。",
+          "这件事很难，可是我愿意做。",
+          "努力的人不一定都会成功，可是不努力就一定不会成功。"
          ],
-         "stream": "L",
          "answer_note": {
-          "zh": "参考答案。意思对、语序对就可以。",
-          "en": "Sample answers. Accept any answer that is correct in meaning and in word order."
-         }
+          "zh": "参考答案。每一句用上所给的词，意思对、句子通顺就可以。",
+          "en": "Sample answers. Each sentence should use the given word and be correct in meaning and read smoothly."
+         },
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 12,
-         "kind": "write_paragraph",
-         "prompt_zh": "写一段话（十到十二句）：《十年以后的我》。写你在哪儿、做什么工作、为什么选它。",
-         "prompt_en": "Write 10 to 12 sentences titled 'Me in Ten Years': where you are, what work you do, and why you chose it.",
-         "stem_zh": [
-          "十年以后，我……",
-          "我做的工作是……",
-          "我选它，因为……",
-          "为了这个目标，我现在……"
+         "kind": "translate",
+         "prompt_zh": "你的朋友不会说中文，他想跟王老师说下面这些话。请你用中文说给王老师听。",
+         "prompt_en": "Your friend doesn't speak Chinese and wants Teacher Wang to know the following. Say it to Teacher Wang in Chinese.",
+         "stem_en": [
+          "I don't know yet what I want to do in the future.",
+          "I like drawing, and I'm also interested in computers.",
+          "My goal this term is to finish one short animation.",
+          "My parents hope I'll be a doctor, but that isn't my own choice."
          ],
          "answer": [
-          "开放题，答案不唯一。"
+          "我还不知道将来想做什么。",
+          "我喜欢画画，也对电脑很有兴趣。",
+          "我这个学期的目标是做完一个小动画。",
+          "我爸爸妈妈希望我做医生，可是这不是我自己的选择。"
          ],
-         "stream": "L",
          "answer_note": {
-          "zh": "开放题，答案不唯一。先数一数句数（十到十二句），再看每一句是不是完整、用的字词对不对。",
-          "en": "An open task with no single answer. Count the sentences first (10 to 12), then mark for complete sentences and correct use of the unit language."
-         }
+          "zh": "参考答案。学生口头说，意思对、语序对就可以；能用上“将来、兴趣、目标、希望、选择”更好。",
+          "en": "Sample answers. Said aloud. Accept any answer correct in meaning and word order; credit the use of 将来, 兴趣, 目标, 希望 and 选择."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
         },
         {
          "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "只要……就……",
-         "prompt_zh": "用“只要……就……”各写一句话。",
-         "prompt_en": "Write a sentence with 只要……就…… for each.",
-         "stem_zh": [
-          "努力",
-          "每天做一点",
-          "有计划",
-          "不停下来"
-         ],
-         "answer": [
-          "只要努力，就能一步一步靠近梦想。",
-          "只要每天做一点，你就会一步一步做好。",
-          "只要有计划，大的梦想就不难。",
-          "只要不停下来，你就会成功。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。“只要”后面说条件，“就”后面说结果，两部分要连得上。",
-          "en": "Sample answers. 只要 introduces the condition and 就 the result, and the two must connect."
-         }
-        },
-        {
-         "n": 14,
          "kind": "ask_answer",
          "label_zh": "说一说你的看法",
-         "prompt_zh": "和同学说一说，每个人要说出理由。",
-         "prompt_en": "Discuss with a partner. Each person gives reasons.",
+         "prompt_zh": "和第10题的同学一起说一说下面的问题。同学说完以后，你先用“你的意思是……”把他的话说一遍，然后说你同意不同意，为什么。",
+         "prompt_en": "Discuss these questions with your partner from item 10. When your partner finishes, first restate their point with 你的意思是……, then say whether you agree and why.",
          "stem_zh": [
-          "选工作的时候，你先想兴趣，还是先想钱？",
-          "你同意吗？为什么？",
-          "如果你的看法和同学不一样，你们怎么做？"
+          "选工作的时候，你先想兴趣，还是先想钱？为什么？",
+          "小红的妈妈说，做老师要很努力，但不一定有钱。你同意她的话吗？",
+          "如果家里人想让你做的工作，和你自己想做的不一样，你会怎么做？"
          ],
          "answer": [
           "我先想兴趣，因为喜欢做的事，才会做得久。",
-          "我同意一半：钱也有用，可是不是最先想的。",
-          "我们可以先听完对方的理由，再做决定。"
+          "我同意。做老师要很努力，也不一定有很多钱，可是如果你真的喜欢教别人，这个工作就很好。",
+          "我会先听完他们的理由，再说我自己的想法。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。好的回答要有看法，也要有理由；听同学说的时候，要用“你的意思是……”再问一遍。",
           "en": "Marking guide: a strong answer gives a view with a reason, and checks the partner's point by restating it."
-         }
+         },
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "follows": 10
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "一分钟的小演讲",
+         "prompt_zh": "准备一个一分钟的小演讲：《我的小目标》，说给全班听。先说一个目标，再说为什么，最后请大家帮你想一个办法。可以先在本子上写几个词，可是不要照着本子读。",
+         "prompt_en": "Prepare a one-minute talk, \"My Small Goal\", and give it to the class: a goal, why, and a closing request for ideas. You may jot down a few words, but do not read from a script.",
+         "stem_zh": [
+          "大家好！……",
+          "我这半年的目标是……",
+          "我想做这件事，因为……",
+          "请大家……"
+         ],
+         "answer": [
+          "大家好！我这半年的目标是每个星期画两个动物。我想做这件事，因为我将来想做动画，画得多了，才画得好。可是我常常画到一半就不想画了。请大家帮我想一个办法：怎么才能每个星期都画完？谢谢大家！"
+         ],
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看开头有没有问好，中间有没有理由，最后有没有请大家做一件事；说一分钟左右，眼睛看着听的人。",
+          "en": "Open task. Check for an opening greeting, a reason in the middle and a closing request to the audience; about one minute, looking at the listeners rather than reading."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说"
         },
         {
          "n": 15,
          "kind": "write_paragraph",
-         "label_zh": "给自己的一封信",
-         "prompt_zh": "写一封信（十到十二句）：给十年以后的自己写信，说一说你现在的目标、你的计划，还有你想问他的一件事。",
-         "prompt_en": "Write a letter of 10 to 12 sentences to yourself ten years from now: your goals, your plan, and one thing you want to ask.",
+         "prompt_zh": "写一段话（十到十二句）：《十年以后的我》。写你在哪儿、做什么工作、为什么选它，再写一写那时候你的一天是怎么过的。",
+         "prompt_en": "Write 10 to 12 sentences titled 'Me in Ten Years': where you are, what work you do, why you chose it, and what a day in your life is like then.",
          "stem_zh": [
-          "十年以后的我，你好：",
+          "十年以后，我……",
+          "我做的工作是……",
+          "我选它，因为……",
+          "我的一天是这样过的：……"
+         ],
+         "answer": [
+          "开放题，答案不唯一。"
+         ],
+         "answer_note": {
+          "zh": "开放题，答案不唯一。先数一数句数（十到十二句），再看每一句是不是完整、用的字词对不对。",
+          "en": "An open task with no single answer. Count the sentences first (10 to 12), then mark for complete sentences and correct use of the unit language."
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写"
+        },
+        {
+         "n": 16,
+         "kind": "write_paragraph",
+         "label_zh": "给自己的一封信",
+         "prompt_zh": "读一读你在第15题写的《十年以后的我》。现在给那时候的自己写一封信（十到十二句）：写一写你现在是什么样的人，为了走到那一天你现在每天在做什么，最后问那时候的自己一个问题。",
+         "prompt_en": "Reread 'Me in Ten Years' from item 15. Now write a letter of 10 to 12 sentences to that future self: who you are now, what you do each day to get there, and one question for them.",
+         "stem_zh": [
+          "十年以后的我：你好！",
           "我现在……",
-          "我的目标是……",
-          "为了这个目标，我……",
+          "为了成为你，我现在每天……",
           "我想问你：……"
          ],
          "answer": [
           "开放题，答案不唯一。"
          ],
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看信的格式（称呼、问好、结尾），再看写的是不是现在的自己，每天做的事是不是具体，和第15题连不连得上。",
+          "en": "Open task. Check the letter format (salutation, greeting, closing), that it is about the writer's present self, that the daily steps are specific, and that it connects to item 15."
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "开放题，答案不唯一。看信的格式（称呼、问好、结尾），再看目标和计划是不是具体。",
-          "en": "Open task. Check the letter format (salutation, greeting, closing), then whether the goal and the plan are specific."
-         }
-        },
-        {
-         "n": 16,
-         "kind": "write_paragraph",
-         "label_zh": "一分钟的小演讲",
-         "prompt_zh": "写一段话（八到十句），准备一分钟的小演讲：《我的小目标》。先说一个目标，再说为什么，最后请大家一起想办法。",
-         "prompt_en": "Write 8 to 10 sentences for a one-minute talk 'My Small Goal': a goal, why, and a closing request for ideas.",
-         "stem_zh": [
-          "大家好！……",
-          "我这半年的目标是……",
-          "我选它，因为……",
-          "请大家……"
-         ],
-         "answer": [
-          "开放题，答案不唯一。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "开放题，答案不唯一。看开头有没有问好，中间有没有理由，最后有没有请大家做一件事。",
-          "en": "Open task. Check for an opening greeting, a reason in the middle, and a closing request to the audience."
-         }
+         "purpose": "WT",
+         "skill": "读写",
+         "follows": 15
         }
        ]
       },
@@ -2069,8 +2117,8 @@
           },
           {
            "day": 5,
-           "task_zh": "写《十年以后的我》，和第十二题一样长，下个星期六带来读给同学听。",
-           "task_en": "Write 'Me in Ten Years' — the same length as exercise 12 (10 to 12 sentences) — and bring it next Saturday to read to the class."
+           "task_zh": "写完第十五题的《十年以后的我》，下个星期六带来读给同学听。",
+           "task_en": "Finish exercise 15, 'Me in Ten Years' (10 to 12 sentences), and bring it next Saturday to read to the class."
           }
          ]
         }
@@ -2359,7 +2407,6 @@
       "艺",
       "讠",
       "讲",
-      "译",
       "辶",
       "连",
       "通",
@@ -2420,18 +2467,9 @@
         "en": "Read the last unit's text; find the sentence where Teacher Wang talks about dreams and plans, and write it out."
        },
        "recycle_words": [
-        "将来",
-        "未来",
-        "希望",
-        "努力",
-        "成功",
         "梦想",
-        "理想",
-        "兴趣",
-        "选择",
         "计划",
         "目标",
-        "实现",
         "一定",
         "电脑",
         "以后",
@@ -2444,15 +2482,6 @@
         "书店"
        ],
        "recycle_pinyin": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
         "",
         "",
         "",
@@ -3383,6 +3412,16 @@
          "kind": "listen_answer",
          "prompt_zh": "听一听，指一指，再答一答。老师读几句话，你先指出听到的词，再回答两个问题。",
          "prompt_en": "Listen, point, then answer. Your teacher reads several sentences: point to the words you hear, then answer two questions.",
+         "script_zh": [
+          "我们班这个星期办了一次“小小电视台”，四个人一组。",
+          "小红是主播，我是记者，我们两个人一共说了三条新闻，中间还放了一个广告。",
+          "第一条是学校的，第二条是社区的，最后一条是我们自己写的。",
+          "全班听完都笑了，没有一个人看出来那是假的。"
+         ],
+         "questions_zh": [
+          "小红在小小电视台里做什么？“我”做什么？",
+          "全班听完以后怎么样？有没有人看出来哪一条是假的？"
+         ],
          "options": [
           "媒体",
           "新闻",
@@ -3392,20 +3431,16 @@
           "电视剧"
          ],
          "answer": [
-          "班上做了一次小小的电视台，四个人一组。",
-          "是他们自己写的假新闻。"
+          "小红是主播，“我”是记者。",
+          "全班都笑了。没有一个人看出来最后一条新闻是假的。"
          ],
+         "answer_note": {
+          "zh": "要指出的词：新闻、广告（媒体、明星、粉丝、电视剧没有读到）。问题的答案见上。",
+          "en": "Words to point to: 新闻, 广告 (媒体, 明星, 粉丝, 电视剧 are not read). Answers to the questions are above."
+         },
          "stream": "core",
-         "script_zh": [
-          "我们班这个星期做了一次小小的电视台，四个人一组。",
-          "小红是主播，我是记者，我们两个人一共说了三条新闻。",
-          "第一条是学校的，第二条是社区的，最后一条是我们自己写的。",
-          "全班听完都笑了，没有一个人看出来那是假的。"
-         ],
-         "questions_zh": [
-          "这个星期班上做了一件什么事？",
-          "最后一条新闻是谁写的？"
-         ]
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 2,
@@ -3439,32 +3474,48 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
         },
         {
          "n": 3,
          "kind": "choose",
-         "prompt_zh": "选一选：媒体 · 假新闻 · 流行 · 影响。每个词用一次。",
+         "prompt_zh": "选一选：广告 · 流行 · 球迷 · 媒体 · 电影 · 影响 · 明星 · 假新闻。每个词用一次。",
          "prompt_en": "Choose the right word for each sentence. Use each word once.",
          "stem_zh": [
           "电视、报纸、网络都是＿＿。",
           "网上的新闻不一定都是真的，有的是＿＿。",
           "这首歌今年很＿＿，大家都在唱。",
-          "媒体对我们的想法有很大的＿＿。"
+          "媒体对我们的想法有很大的＿＿。",
+          "节目中间常常放很多＿＿，一个只有半分钟。",
+          "他是一个会唱歌也会做菜的＿＿。",
+          "周末我们一家人去看了一部＿＿。",
+          "我爸爸是一个老＿＿，每场球赛都看。"
          ],
          "options": [
-          "媒体",
-          "假新闻",
+          "广告",
           "流行",
-          "影响"
+          "球迷",
+          "媒体",
+          "电影",
+          "影响",
+          "明星",
+          "假新闻"
          ],
          "answer": [
           "媒体",
           "假新闻",
           "流行",
-          "影响"
+          "影响",
+          "广告",
+          "明星",
+          "电影",
+          "球迷"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写"
         },
         {
          "n": 4,
@@ -3472,8 +3523,8 @@
          "prompt_zh": "填一填。",
          "prompt_en": "Fill in each blank.",
          "stem_zh": [
-          "报纸和电视都是＿＿体。",
-          "这首歌今年很＿＿行。",
+          "网络也是一种＿＿体。",
+          "这种手机今年很＿＿行。",
           "这条新闻是＿＿的，不要信。",
           "这个球赛今天晚上直＿＿。"
          ],
@@ -3483,35 +3534,78 @@
           "假",
           "播"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 5,
-         "kind": "choose",
-         "prompt_zh": "选一选：电影 / 明星 / 广告 / 球迷。每个词用一次。",
-         "prompt_en": "Choose the right word for each sentence. Use each word once.",
+         "kind": "reorder",
+         "prompt_zh": "把词排成一句话。",
+         "prompt_en": "Put the words in order to make a sentence.",
          "stem_zh": [
-          "节目中间常常放很多＿＿，一个只有半分钟。",
-          "他是一个会唱歌也会做菜的＿＿。",
-          "周末我们一家人去看了一部＿＿。",
-          "我爸爸是一个老＿＿，每场球赛都看。"
-         ],
-         "options": [
-          "电影",
-          "明星",
-          "广告",
-          "球迷"
+          [
+           "这条新闻",
+           "谁",
+           "写的",
+           "是"
+          ],
+          [
+           "虽然",
+           "很快",
+           "网上的新闻",
+           "但是",
+           "快的",
+           "不一定",
+           "是真的"
+          ],
+          [
+           "对",
+           "影响",
+           "很大",
+           "广告",
+           "孩子",
+           "的"
+          ]
          ],
          "answer": [
-          "广告",
-          "明星",
-          "电影",
-          "球迷"
+          "这条新闻是谁写的？",
+          "虽然网上的新闻很快，但是快的不一定是真的。",
+          "广告对孩子的影响很大。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
         },
         {
          "n": 6,
+         "kind": "write_sentence",
+         "label_zh": "虽然……但是……",
+         "prompt_zh": "第5题的第二句用了“虽然……但是……”。照这个样子，用下面的话各写一句。",
+         "prompt_en": "Item 5, sentence 2 uses 虽然……但是……. Following that model, write one sentence for each prompt.",
+         "stem_zh": [
+          "这个广告很好看",
+          "电视台的新闻要到晚上才有",
+          "这个明星很有名",
+          "很多人都说它好"
+         ],
+         "answer": [
+          "虽然这个广告很好看，但是东西不一定好。",
+          "虽然电视台的新闻要到晚上才有，但是比较可靠。",
+          "虽然这个明星很有名，但是他说的话不一定都对。",
+          "虽然很多人都说它好，但是我要自己看一看。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。“虽然”和“但是”连起相反的两个意思，句子要通顺。",
+          "en": "Sample answers. 虽然 and 但是 join two contrasting ideas; the sentence must read smoothly."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 5
+        },
+        {
+         "n": 7,
          "kind": "true_false",
          "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
          "prompt_en": "Read the text. Tick if true, cross if false.",
@@ -3529,53 +3623,57 @@
           "✓",
           "✓"
          ],
-         "stream": "core"
-        },
-        {
-         "n": 7,
-         "kind": "reorder",
-         "prompt_zh": "把词排成一句话。",
-         "prompt_en": "Put the words in order to make a sentence.",
-         "stem_zh": [
-          [
-           "新闻",
-           "这",
-           "假",
-           "条",
-           "是",
-           "的"
-          ],
-          [
-           "很",
-           "今年",
-           "这",
-           "流行",
-           "歌",
-           "首"
-          ],
-          [
-           "影响",
-           "很大",
-           "媒体",
-           "对",
-           "有",
-           "我们",
-           "的"
-          ]
-         ],
-         "answer": [
-          "这条新闻是假的。",
-          "这首歌今年很流行。",
-          "媒体对我们有很大的影响。"
-         ],
          "stream": "core",
-         "answer_note": {
-          "zh": "两种语序都对：这首歌今年很流行 / 今年这首歌很流行。",
-          "en": "Either word order is correct: 这首歌今年很流行 / 今年这首歌很流行."
-         }
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 8,
+         "kind": "read_answer",
+         "prompt_zh": "读一读，用中文回答问题。",
+         "prompt_en": "Read the passage and answer in Chinese.",
+         "stem_zh": "我姐姐在一家电视台做事。她说，一条新闻播出以前，要三个人看过：一个人写，一个人问他“这是从哪儿来的”，还有一个人看有没有别的媒体也这样说。三个人都同意了，这条新闻才能播。她说：“我们做得慢，可是我们不会说假话。”",
+         "questions_zh": [
+          "我姐姐在哪儿做事？",
+          "一条新闻播出以前要几个人看过？他们各做什么？",
+          "她为什么说“我们做得慢”？"
+         ],
+         "answer": [
+          "她在一家电视台做事。",
+          "要三个人看过：一个写，一个问它是从哪儿来的，一个看别的媒体说不说。",
+          "因为三个人都同意了才能播，这样才不会说假话。"
+         ],
+         "stream": "L",
+         "purpose": "UR",
+         "skill": "读写"
+        },
+        {
+         "n": 9,
+         "kind": "translate",
+         "prompt_zh": "读一读课文里的这几句话，用英文说出它们的意思。",
+         "prompt_en": "Read these lines from the text and say what they mean in English.",
+         "stem_zh": [
+          "网上的东西，谁都可以发。",
+          "人多，看的角度也多；可是一个人，只能看见山的一面。",
+          "我们没拿他一分钱，却都在帮他做广告。",
+          "好的广告会让你知道它是广告。"
+         ],
+         "answer": [
+          "Anyone can post things online.",
+          "With more people there are more angles; one person alone can only see one side of the mountain.",
+          "We didn't take a cent from him, yet we were all advertising for him.",
+          "A good advertisement lets you know that it is an advertisement."
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生用英文口头说，意思对就可以，不用一个词一个词地翻。",
+          "en": "Sample answers. Students say the meaning in English; accept any rendering that keeps the meaning, not a word-for-word translation."
+         },
+         "stream": "core",
+         "purpose": "MZ",
+         "skill": "读写"
+        },
+        {
+         "n": 10,
          "kind": "ask_answer",
          "prompt_zh": "问一问，答一答。和同学一起做。",
          "prompt_en": "Ask and answer with a partner.",
@@ -3591,32 +3689,16 @@
           "我一天用……个小时。",
           "我看它是谁写的，还看别的媒体说不说。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "参考答案。好的回答要说出一个具体的例子，并且说出这个例子从哪里来。",
           "en": "Marking guide: a strong answer gives one concrete example and says where it came from."
-         }
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
         },
         {
-         "n": 9,
-         "kind": "read_answer",
-         "prompt_zh": "读一读，用中文回答问题。",
-         "prompt_en": "Read the passage and answer in Chinese.",
-         "stem_zh": "我姐姐在一家电视台做事。她说，一条新闻播出以前，要三个人看过：一个人写，一个人问他“这是从哪儿来的”，还有一个人看有没有别的媒体也这样说。三个人都同意了，这条新闻才能播。她说：“我们做得慢，可是我们不会说假话。”",
-         "questions_zh": [
-          "我姐姐在哪儿做事？",
-          "一条新闻播出以前要几个人看过？他们各做什么？",
-          "她为什么说“我们做得慢”？"
-         ],
-         "answer": [
-          "她在一家电视台做事。",
-          "要三个人看过：一个写，一个问它是从哪儿来的，一个看别的媒体说不说。",
-          "因为三个人都同意了才能播，这样才不会说假话。"
-         ],
-         "stream": "L"
-        },
-        {
-         "n": 10,
+         "n": 11,
          "kind": "write_sentence",
          "prompt_zh": "用下面的词各写一句话：流行 · 影响 · 直播 · 真假",
          "prompt_en": "Write one sentence with each word.",
@@ -3627,42 +3709,94 @@
           "真假"
          ],
          "answer": [
-          "这首歌今年很流行。",
-          "媒体对我们有很大的影响。",
+          "这种手机在学生中很流行。",
+          "明星说的话对粉丝的影响很大。",
           "今天晚上有一个球赛直播。",
           "网上的东西要先看真假。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。每一句用上所给的词，意思对、句子通顺就可以。",
           "en": "Sample answers. Each sentence should use the given word and be correct in meaning and read smoothly."
-         }
-        },
-        {
-         "n": 11,
-         "kind": "translate",
-         "prompt_zh": "翻译成中文。",
-         "prompt_en": "Translate into Chinese.",
-         "stem_en": [
-          "Newspapers and television are both media.",
-          "This song is very popular this year.",
-          "Don't believe it — this news is fake.",
-          "The public can see everything that goes online."
-         ],
-         "answer": [
-          "报纸和电视都是媒体。",
-          "这首歌今年很流行。",
-          "不要信，这条新闻是假的。",
-          "网上有什么，大家都看得见。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。意思对、语序对就可以。",
-          "en": "Sample answers. Accept any answer that is correct in meaning and in word order."
-         }
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 12,
+         "kind": "translate",
+         "prompt_zh": "你在手机上看到一条英文新闻，想告诉奶奶。奶奶不会英文，请你用中文说给她听。",
+         "prompt_en": "You saw an English news story on your phone and want to tell your grandmother, who doesn't read English. Say it to her in Chinese.",
+         "stem_en": [
+          "I saw this news on my phone this morning.",
+          "A friend forwarded it to me, but I don't know who wrote it.",
+          "Let's see whether the TV station reports it tonight.",
+          "Don't forward it yet: it might be fake news."
+         ],
+         "answer": [
+          "今天早上我在手机上看到这条新闻。",
+          "是朋友转发给我的，可是我不知道是谁写的。",
+          "我们看看今天晚上电视台播不播。",
+          "先不要转发，它可能是假新闻。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生口头说，意思对、语序对就可以。",
+          "en": "Sample answers. Said aloud. Accept any answer that is correct in meaning and in word order."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 13,
+         "kind": "ask_answer",
+         "label_zh": "说一说你的看法",
+         "prompt_zh": "和第10题的同学一起说一说。说完自己的看法，再问同学：“你呢？为什么？”",
+         "prompt_en": "Discuss with your partner from item 10. After giving your view, ask: 'What about you? Why?'",
+         "stem_zh": [
+          "广告和新闻，你分得出来吗？你看到过写得和新闻一样的广告吗？",
+          "明星在网上说一个东西好，你会去买吗？为什么？",
+          "你看到一条很有意思的新闻，会马上转发给朋友吗？为什么？"
+         ],
+         "answer": [
+          "不一定分得出来。我看到过：一条“新闻”说一种手机最好，后来才发现是卖手机的人写的，这就是软广告。",
+          "我不会马上买，因为可能有人给了他钱。",
+          "我不会马上转发，我先看看别的媒体怎么说。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。好的回答要说出自己怎么做，也要说出为什么。",
+          "en": "Marking guide: a strong answer says what the student does and why."
+         },
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "follows": 10
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "我常用的媒体",
+         "prompt_zh": "向全班介绍一个你常用的媒体，说一分钟。可以是一个网站、一个电视节目，也可以是一份报纸。说一说它是什么、你为什么常用它，你觉得它说的东西可靠不可靠，为什么。",
+         "prompt_en": "Introduce to the class, for one minute, a media source you use often: a website, a TV programme or a newspaper. Say what it is, why you use it, and whether what it says can be trusted, and why.",
+         "stem_zh": [
+          "大家好！我常用的媒体是……",
+          "我常常用它，因为……",
+          "我觉得它说的东西……，因为……",
+          "所以我……"
+         ],
+         "answer": [
+          "大家好！我常用的媒体是一个中文新闻网站。我每天早上在上学的路上看十分钟。我常常用它，因为它的新闻很短，一条只有几句话，读起来不难。我觉得它说的东西比较可靠，因为每一条新闻都写着是从哪儿来的，别的媒体也这样说。可是它也有广告，有的广告写得和新闻一样。所以我看的时候，会先看一看它是不是广告。谢谢大家！"
+         ],
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有说清它是什么、为什么常用它、它说的东西可靠不可靠，还有理由；说的时候看着听的人。",
+          "en": "Open task. Check that the student says what the source is, why they use it, whether it can be trusted and why; the speaker looks at the audience."
+         },
+         "stream": "L",
+         "purpose": "SP",
+         "skill": "听说"
+        },
+        {
+         "n": 15,
          "kind": "write_paragraph",
          "prompt_zh": "写一段话（十到十二句）：《网上的东西，我怎么看》。说你在哪儿看、看什么、你用什么方法看它是不是真的。",
          "prompt_en": "Write 10 to 12 sentences on 'How I read things online': where you read, what you read, and how you work out whether it is true.",
@@ -3675,85 +3809,20 @@
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。先数一数句数（十到十二句），再看每一句是不是完整、用的字词对不对。",
           "en": "An open task with no single answer. Count the sentences first (10 to 12), then mark for complete sentences and correct use of the unit language."
-         }
-        },
-        {
-         "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "虽然……但是……",
-         "prompt_zh": "用“虽然……但是……”写一句话。",
-         "prompt_en": "Write a sentence with 虽然……但是…….",
-         "stem_zh": [
-          "网上的新闻很快",
-          "电视台的新闻要到晚上才有",
-          "广告让你知道有一个新东西",
-          "很多人都说它好"
-         ],
-         "answer": [
-          "虽然网上的新闻很快，但是不一定是真的。",
-          "虽然电视台的新闻要到晚上才有，但是比较可靠。",
-          "虽然广告让你知道有一个新东西，但是你要想一想要不要买。",
-          "虽然很多人都说它好，但是我要自己看一看。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。“虽然”和“但是”连起相反的两个意思，句子要通顺。",
-          "en": "Sample answers. 虽然 and 但是 join two contrasting ideas; the sentence must read smoothly."
-         }
-        },
-        {
-         "n": 14,
-         "kind": "ask_answer",
-         "label_zh": "说一说你的看法",
-         "prompt_zh": "和同学说一说，每个人要说出理由。",
-         "prompt_en": "Discuss with a partner. Each person gives reasons.",
-         "stem_zh": [
-          "你一天看多长时间的手机？",
-          "你在哪儿看新闻？你相信它吗？为什么？",
-          "你看到一条很有意思的新闻，马上转发给朋友吗？为什么？"
-         ],
-         "answer": [
-          "我一天看两个小时的手机。",
-          "我在网上看新闻，可是我不太相信，因为有的是假的。",
-          "我不会马上转发，我先看看别的媒体怎么说。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。好的回答要说出自己怎么做，也要说出为什么。",
-          "en": "Marking guide: a strong answer says what the student does and why."
-         }
-        },
-        {
-         "n": 15,
-         "kind": "write_paragraph",
-         "label_zh": "一篇小报道",
-         "prompt_zh": "写一篇小报道（十到十二句）：写你们学校或者班上的一件事。要写清楚时间、地点、人、事，最后写一句话说一说这件事对大家有什么影响。",
-         "prompt_en": "Write a short news report of 10 to 12 sentences about something at your school or class: when, where, who, what, and a closing line on its effect.",
-         "stem_zh": [
-          "题目：……",
-          "星期……，在……",
-          "……说：……",
-          "这件事让大家……"
-         ],
-         "answer": [
-          "开放题，答案不唯一。"
-         ],
-         "stream": "L",
-         "answer_note": {
-          "zh": "开放题，答案不唯一。看有没有题目，有没有时间、地点、人和事；报道只说看见的事，不说自己的看法。",
-          "en": "Open task. Check for a headline and for time, place, people and event. A report states what happened, not the writer's opinion."
-         }
+         "purpose": "WT",
+         "skill": "读写"
         },
         {
          "n": 16,
          "kind": "write_paragraph",
          "label_zh": "给朋友的一封邮件",
-         "prompt_zh": "写一封邮件（八到十句）：朋友转发给你一条新闻，你怀疑它是假的。写一封邮件告诉他，你为什么怀疑，你想怎么查。",
-         "prompt_en": "Write an email of 8 to 10 sentences: a friend forwarded you a news story you doubt. Say why you doubt it and how you would check.",
+         "prompt_zh": "朋友转发给你一条新闻，你怀疑它是假的。用你在第15题写的方法，给他写一封邮件（八到十句）：告诉他你为什么怀疑，你想怎么查。",
+         "prompt_en": "A friend forwarded you a news story you doubt. Using the checks you described in item 15, write an email of 8 to 10 sentences: why you doubt it and how you would check.",
          "stem_zh": [
           "你好！……",
           "谢谢你给我这条新闻。",
@@ -3764,11 +3833,14 @@
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "开放题，答案不唯一。看语气是不是客气，理由和办法是不是具体。",
           "en": "Open task. Check that the tone is polite and the reason and the method are specific."
-         }
+         },
+         "stream": "core",
+         "purpose": "WT",
+         "skill": "读写",
+         "follows": 15
         }
        ]
       },
@@ -3856,8 +3928,8 @@
           },
           {
            "day": 3,
-           "task_zh": "写三句话：你每天在哪儿看新闻？你的新闻和爷爷那时候有什么不一样？",
-           "task_en": "Write three sentences: where do you get your news each day, and how is it different from news in your grandparents' day?"
+           "task_zh": "用中文说三句话：你每天在哪儿看新闻？你的新闻和爷爷那时候有什么不一样？",
+           "task_en": "Say three sentences in Chinese: where do you get your news each day, and how is it different from news in your grandparents' day?"
           },
           {
            "day": 4,
@@ -3896,8 +3968,8 @@
           },
           {
            "day": 5,
-           "task_zh": "写《网上的东西，我怎么看》（十到十二句），下个星期六带来读给同学听。",
-           "task_en": "Write 'How I read things online' (10 to 12 sentences) and bring it next Saturday to read to the class."
+           "task_zh": "写完第十五题的《网上的东西，我怎么看》，下个星期六带来读给同学听。",
+           "task_en": "Finish exercise 15, 'How I read things online' (10 to 12 sentences), and bring it next Saturday to read to the class."
           }
          ]
         }
@@ -4132,9 +4204,12 @@
       "丝",
       "主",
       "亻",
+      "介",
+      "份",
       "例",
       "却",
       "反",
+      "向",
       "周",
       "壁",
       "始",
@@ -4147,16 +4222,17 @@
       "林",
       "查",
       "核",
-      "楚",
       "氵",
       "特",
       "疑",
       "相",
       "短",
       "篇",
+      "绍",
       "编",
       "虽",
       "诉",
+      "译",
       "赚",
       "赶",
       "转",
@@ -4218,29 +4294,16 @@
        },
        "recycle_words": [
         "愿意",
-        "成功",
-        "实现",
         "以后",
         "别人",
         "同意",
         "发现",
-        "媒体",
         "新闻",
-        "电视",
-        "电视台",
-        "报纸",
         "网上",
-        "广告",
-        "流行",
-        "录音",
-        "电影",
-        "影响",
         "明星",
-        "粉丝",
         "真的",
         "假新闻",
-        "手机",
-        "马上"
+        "手机"
        ],
        "recycle_pinyin": [
         "",
@@ -4250,19 +4313,6 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "lùyīn",
-        "",
-        "",
-        "",
-        "fěnsī",
         "",
         "",
         "",
@@ -5274,6 +5324,17 @@
          "kind": "listen_answer",
          "prompt_zh": "听一听，指一指，再答一答。老师读几句话，你先指出听到的词，再回答两个问题。",
          "prompt_en": "Listen, point, then answer. Your teacher reads several sentences: point to the words you hear, then answer two questions.",
+         "script_zh": [
+          "我们这个月的议题是社区里的垃圾。",
+          "我家门口有三个垃圾桶，可是我以前常常把东西扔错。",
+          "现在我在每个桶前面贴了一张纸，上面写着里面放什么。",
+          "弟弟也学会了，我们家现在有两个人会分。",
+          "老师说，这件事不难解决，就是要每天做。"
+         ],
+         "questions_zh": [
+          "这个月的议题是什么？",
+          "“我”现在怎么让家里人不扔错？"
+         ],
          "options": [
           "议题",
           "讨论",
@@ -5284,20 +5345,15 @@
          ],
          "answer": [
           "社区里的垃圾。",
-          "他在每个桶前面贴了一张纸，上面写着里面放什么；弟弟也学会了。"
+          "“我”在每个桶前面贴了一张纸，上面写着里面放什么。"
          ],
+         "answer_note": {
+          "zh": "要指出的词：议题、解决（讨论、平等、权利、责任没有读到）。问题的答案见上。",
+          "en": "Words to point to: 议题, 解决 (讨论, 平等, 权利, 责任 are not read). Answers to the questions are above."
+         },
          "stream": "core",
-         "script_zh": [
-          "我们这个月的议题是社区里的垃圾。",
-          "我家门口有三个垃圾桶，可是我以前常常把东西扔错。",
-          "现在我在每个桶前面贴了一张纸，上面写着里面放什么。",
-          "弟弟也学会了，我们家现在有两个人会分。",
-          "老师说，这件事不难，就是要每天做。"
-         ],
-         "questions_zh": [
-          "这个月的议题是什么？",
-          "“我”现在怎么教弟弟？"
-         ]
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 2,
@@ -5335,32 +5391,48 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
         },
         {
          "n": 3,
          "kind": "choose",
-         "prompt_zh": "选一选：讨论 · 解决 · 平等 · 支持。每个词用一次。",
+         "prompt_zh": "选一选：公平 · 支持 · 责任 · 讨论 · 政府 · 平等 · 义务 · 解决。每个词用一次。",
          "prompt_en": "Choose the right word for each sentence. Use each word once.",
          "stem_zh": [
           "这个议题很难，大家＿＿了很久，还没有结果。",
           "问题已经出现了，应该早一点想办法＿＿。",
-          "不管男女，都应该被＿＿对待。",
-          "我＿＿这个新政策，因为它对大家都有好处。"
+          "很多国家的法律里都写着：男女＿＿。",
+          "我＿＿这个新政策，因为它对大家都有好处。",
+          "接受教育是每个孩子的权利，也是每个孩子的＿＿。",
+          "政府有政府的＿＿，公民有公民的义务。",
+          "＿＿收了税，就要为大家做事。",
+          "一个人多，一个人少，这样不＿＿。"
          ],
          "options": [
+          "公平",
+          "支持",
+          "责任",
           "讨论",
-          "解决",
+          "政府",
           "平等",
-          "支持"
+          "义务",
+          "解决"
          ],
          "answer": [
           "讨论",
           "解决",
           "平等",
-          "支持"
+          "支持",
+          "义务",
+          "责任",
+          "政府",
+          "公平"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写"
         },
         {
          "n": 4,
@@ -5379,70 +5451,22 @@
           "持",
           "利"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 5,
-         "kind": "choose",
-         "prompt_zh": "读课文，选一选：责任 / 义务 / 政府 / 公平 / 应该。每个词用一次。",
-         "prompt_en": "Choose the right word for each sentence. Use each word once.",
-         "stem_zh": [
-          "接受教育是每个孩子的权利，也是每个孩子的＿＿。",
-          "政府有政府的＿＿，公民有公民的义务。",
-          "这些路和学校是＿＿在做的。",
-          "一个人多，一个人少，这样不＿＿。",
-          "有的事我们＿＿自己做，不能什么都等政府。"
-         ],
-         "options": [
-          "责任",
-          "义务",
-          "政府",
-          "公平",
-          "应该"
-         ],
-         "answer": [
-          "义务",
-          "责任",
-          "政府",
-          "公平",
-          "应该"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 6,
-         "kind": "true_false",
-         "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
-         "prompt_en": "Read the text. Tick if true, cross if false.",
-         "stem_zh": [
-          "王老师那天上新课文了。",
-          "明明说门口的垃圾是政府的责任。",
-          "小红说每个人都有义务把自己的东西带走。",
-          "王老师说，你可以反对一个人的看法，也可以说这个人不好。",
-          "最后班上决定下课以后去校门口做十分钟。"
-         ],
-         "answer": [
-          "✗",
-          "✓",
-          "✓",
-          "✗",
-          "✓"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 7,
          "kind": "reorder",
          "prompt_zh": "把词排成一句话。",
          "prompt_en": "Put the words in order to make a sentence.",
          "stem_zh": [
           [
-           "平等",
-           "人",
-           "的",
-           "人",
-           "是",
-           "和"
+           "我",
+           "支持",
+           "学校",
+           "多买几个",
+           "垃圾桶"
           ],
           [
            "这",
@@ -5471,42 +5495,71 @@
           ]
          ],
          "answer": [
-          "人和人是平等的。",
+          "我支持学校多买几个垃圾桶。",
           "这个议题我们要讨论一下。",
           "这是谁的责任？",
           "垃圾是被人扔在地上的。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。两种语序都对：这个议题我们要讨论一下／我们要讨论一下这个议题；垃圾是被人扔在地上的／垃圾是被人在地上扔的。",
-          "en": "Both orders are correct for each of the two sentences."
-         }
+          "zh": "参考答案。第二句两种语序都对：这个议题我们要讨论一下／我们要讨论一下这个议题。第四句是：垃圾是被人扔在地上的。",
+          "en": "Sample answers. Sentence 2 may go either way (这个议题我们要讨论一下 / 我们要讨论一下这个议题). Sentence 4 is 垃圾是被人扔在地上的."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
+        },
+        {
+         "n": 6,
+         "kind": "write_sentence",
+         "label_zh": "支持和反对",
+         "prompt_zh": "第5题的第一句说出了一个看法。照这个样子，用“我支持……，因为……”或者“我反对……，因为……”各写一句话。",
+         "prompt_en": "Item 5, sentence 1 states a position. Following that model, write one sentence for each prompt with 我支持……，因为…… or 我反对……，因为…….",
+         "stem_zh": [
+          "下课以后去校门口捡十分钟垃圾",
+          "每个星期做一次大扫除",
+          "学校门口不让汽车停",
+          "同学自己带水来"
+         ],
+         "answer": [
+          "我支持下课以后去校门口捡十分钟垃圾，因为十分钟不长，大家都做得到。",
+          "我支持每个星期做一次大扫除，因为大家一起做，学校就会更干净。",
+          "我反对学校门口不让汽车停，因为有的家长要接送孩子。",
+          "我支持同学自己带水来，因为这样可以少用塑料。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。要有一个看法，也要有一个理由。",
+          "en": "Sample answers. Each needs a position and a reason."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 5
+        },
+        {
+         "n": 7,
+         "kind": "true_false",
+         "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
+         "prompt_en": "Read the text. Tick if true, cross if false.",
+         "stem_zh": [
+          "王老师那天上新课文了。",
+          "明明说门口的垃圾是政府的责任。",
+          "小红说每个人都有义务把自己的东西带走。",
+          "王老师说，你可以反对一个人的看法，也可以说这个人不好。",
+          "最后小红说，可以四个人一组，下课以后去校门口捡十分钟垃圾。"
+         ],
+         "answer": [
+          "✗",
+          "✓",
+          "✓",
+          "✗",
+          "✓"
+         ],
+         "stream": "core",
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 8,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。和同学一起做。",
-         "prompt_en": "Ask and answer with a partner.",
-         "stem_zh": [
-          "你们社区里有什么问题？",
-          "这个问题是谁的责任？",
-          "你有什么解决的办法？",
-          "你支持还是反对？为什么？"
-         ],
-         "answer": [
-          "我们社区里的问题是……。",
-          "我觉得这是……的责任。",
-          "我的办法是……。",
-          "我支持／反对，因为……。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。好的回答要说出是谁，并且说出这个人或者这个机构真正能做什么。",
-          "en": "Marking guide: a strong answer names who, and says what that person or body could actually do."
-         }
-        },
-        {
-         "n": 9,
          "kind": "read_answer",
          "prompt_zh": "读一读，用中文回答问题。",
          "prompt_en": "Read the passage and answer in Chinese.",
@@ -5523,10 +5576,62 @@
           "他们还要有人和他们说话，听他们说以前的事。",
           "有的事要政府来做，有的事政府做不了，要每个人自己去做。"
          ],
-         "stream": "L"
+         "stream": "L",
+         "purpose": "UR",
+         "skill": "读写"
+        },
+        {
+         "n": 9,
+         "kind": "translate",
+         "prompt_zh": "读一读课文里的这几句话，用英文说出它们的意思。",
+         "prompt_en": "Read these lines from the text and say what they mean in English.",
+         "stem_zh": [
+          "一个人说的时候，别人先听完，再说自己的看法。",
+          "争论不是生气。",
+          "写在纸上和真的做到，常常不一样。",
+          "我看见了，就有了责任。"
+         ],
+         "answer": [
+          "When one person is speaking, everyone else listens to the end before giving their own view.",
+          "Arguing is not the same as being angry.",
+          "Writing something on paper and actually doing it are often not the same.",
+          "Once I have seen it, it is my responsibility too."
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生用英文口头说，意思对就可以，不用一个词一个词地翻。",
+          "en": "Sample answers. Students say the meaning in English; accept any rendering that keeps the meaning, not a word-for-word translation."
+         },
+         "stream": "core",
+         "purpose": "MZ",
+         "skill": "读写"
         },
         {
          "n": 10,
+         "kind": "ask_answer",
+         "prompt_zh": "问一问，答一答。和同学一起做。",
+         "prompt_en": "Ask and answer with a partner.",
+         "stem_zh": [
+          "你们社区里有什么问题？",
+          "这个问题是谁的责任？",
+          "你有什么解决的办法？",
+          "如果有人反对你的办法，他可能会怎么说？"
+         ],
+         "answer": [
+          "我们社区里的问题是……。",
+          "我觉得这是……的责任。",
+          "我的办法是……。",
+          "他可能会说：……。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。好的回答要说出是谁，并且说出这个人或者这个机构真正能做什么。",
+          "en": "Marking guide: a strong answer names who, and says what that person or body could actually do."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
+        },
+        {
+         "n": 11,
          "kind": "write_sentence",
          "prompt_zh": "用下面的词各写一句话：解决 · 平等 · 支持 · 责任",
          "prompt_en": "Write one sentence with each word.",
@@ -5542,37 +5647,89 @@
           "我支持小红的看法。",
           "门口的垃圾也有我的责任。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。每一句用上所给的词，意思对、句子通顺就可以。",
           "en": "Sample answers. Each sentence should use the given word and be correct in meaning and read smoothly."
-         }
-        },
-        {
-         "n": 11,
-         "kind": "translate",
-         "prompt_zh": "翻译成中文。",
-         "prompt_en": "Translate into Chinese.",
-         "stem_en": [
-          "Everyone has the right to speak.",
-          "This problem is not easy to solve.",
-          "Some things are the government's responsibility, and some are everyone's duty.",
-          "I oppose his view, but I do not think he is a bad person."
-         ],
-         "answer": [
-          "每个人都有说话的权利。",
-          "这个问题不好解决。",
-          "有的事是政府的责任，有的事是每个人的义务。",
-          "我反对他的看法，可是我不觉得他这个人不好。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。意思对、语序对就可以。",
-          "en": "Sample answers. Accept any answer that is correct in meaning and in word order."
-         }
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 12,
+         "kind": "translate",
+         "prompt_zh": "社区开会，你的邻居不会说中文。请你把他的话用中文说给大家听。",
+         "prompt_en": "At a community meeting your neighbour can't speak Chinese. Say what they want to say to everyone, in Chinese.",
+         "stem_en": [
+          "The rubbish at our door is getting worse every day.",
+          "I don't think it's only the government's job.",
+          "I support putting one more bin at the door.",
+          "Could everyone please take their own things with them?"
+         ],
+         "answer": [
+          "我们门口的垃圾一天比一天多。",
+          "我觉得这不只是政府的责任。",
+          "我支持在门口多放一个垃圾桶。",
+          "请大家把自己的东西带走，好吗？"
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生口头说，意思对、语序对就可以。",
+          "en": "Sample answers. Said aloud. Accept any answer that is correct in meaning and in word order."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 13,
+         "kind": "ask_answer",
+         "label_zh": "小讨论",
+         "prompt_zh": "和第10题的同学一起做。每个人先把自己说的社区问题说给对方听，两个人再选一个问题一起讨论。一个人说的时候，另一个人先听完再说。",
+         "prompt_en": "With your partner from item 10. Each of you first tells the other the community problem you described; then together choose one and discuss it. While one speaks, the other listens to the end before speaking.",
+         "stem_zh": [
+          "这个问题，政府应该做什么？我们每个人可以做什么？",
+          "如果你不同意同学的话，你怎么说？",
+          "你们最后决定用哪一个办法？为什么？"
+         ],
+         "answer": [
+          "政府可以多放几个垃圾桶，我们每个人可以把自己的东西带走。",
+          "你说得有道理，可是我想再说一点。",
+          "我们决定每天下课以后捡十分钟垃圾，因为大家都做得到。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。不同意的时候，先说对方哪里有道理，再说自己的看法。",
+          "en": "Marking guide: when disagreeing, first acknowledge what is right in the other view, then give your own."
+         },
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "follows": 10
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "一分钟说看法",
+         "prompt_zh": "学校应该不应该让学生用手机？想好一段一分钟的话，说给全班听：说出你的看法和一个理由，再说一个反对你的人会怎么说，你怎么回答他。",
+         "prompt_en": "Should schools let students use phones? Prepare a one-minute statement for the class: your view and a reason, what someone who disagrees would say, and your reply.",
+         "stem_zh": [
+          "我觉得……",
+          "理由是……",
+          "有人说……",
+          "可是我觉得……"
+         ],
+         "answer": [
+          "我觉得学校应该让学生用手机，可是只在下课的时候用。理由是，有的时候我们要给家里人打电话。有人说，有了手机，大家上课就不听了。可是我觉得，上课的时候可以把手机放在老师那里，下课再拿回来。这样，大家都方便。谢谢！"
+         ],
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有看法、理由、反对的话和自己的回答；说的人要看着听的人，不要看着纸读。",
+          "en": "Open task. Check for a view, a reason, an opposing view and a reply; the speaker looks at the audience rather than reading."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说"
+        },
+        {
+         "n": 15,
          "kind": "write_paragraph",
          "prompt_zh": "写一段话（十二到十四句）：《我关心的一个社会议题》。先说这是什么问题，再说你的观点，还要写出一个反对你的人会怎么说，最后说一个可以做的办法。",
          "prompt_en": "Write 12 to 14 sentences on 'A social issue I care about': state the problem, give your view, say what someone who disagrees would argue, and finish with one thing that could actually be done.",
@@ -5585,64 +5742,20 @@
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。先数一数句数（十二到十四句），再看每一句是不是完整、用的字词对不对。",
           "en": "An open task with no single answer. Count the sentences first (12 to 14), then mark for complete sentences and correct use of the unit language."
-         }
-        },
-        {
-         "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "支持和反对",
-         "prompt_zh": "用“我支持……，因为……”或者“我反对……，因为……”写一句话。",
-         "prompt_en": "Write a sentence with 我支持……，因为…… or 我反对……，因为……",
-         "stem_zh": [
-          "学校多买垃圾桶",
-          "每个星期做一次大扫除",
-          "学校门口不让汽车停",
-          "同学自己带水来"
-         ],
-         "answer": [
-          "我支持学校多买垃圾桶，因为垃圾桶多了，大家就方便扔垃圾。",
-          "我支持每个星期做一次大扫除，因为大家一起做，学校就会更干净。",
-          "我反对学校门口不让汽车停，因为有的家长要接送孩子。",
-          "我支持同学自己带水来，因为这样可以少用塑料。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。要有一个看法，也要有一个理由。",
-          "en": "Sample answers. Each needs a position and a reason."
-         }
-        },
-        {
-         "n": 14,
-         "kind": "ask_answer",
-         "label_zh": "小讨论",
-         "prompt_zh": "四个人一组，讨论一个问题。每个人先说，别人听完再说。",
-         "prompt_en": "In groups of four, discuss one question. Each person speaks in turn; the others listen first.",
-         "stem_zh": [
-          "学校的垃圾，是谁的责任？",
-          "如果你不同意同学的话，你怎么说？",
-          "最后，你们有什么办法？"
-         ],
-         "answer": [
-          "我觉得是每个人的责任，因为垃圾是大家扔的。",
-          "你说得有道理，可是我想再说一点。",
-          "我们先每天捡十分钟，再看看有没有用。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。不同意的时候，先说对方哪里有道理，再说自己的看法。",
-          "en": "Marking guide: when disagreeing, first acknowledge what is right in the other view, then give your own."
-         }
+         "purpose": "WT",
+         "skill": "读写"
         },
         {
-         "n": 15,
+         "n": 16,
          "kind": "write_paragraph",
          "label_zh": "给校长的一封信",
-         "prompt_zh": "写一封信（十到十二句）：给校长写，说一说你关心的一个学校问题，你有什么办法，请校长支持。",
-         "prompt_en": "Write a letter of 10 to 12 sentences to the principal about a school problem you care about, your solution, and a request for support.",
+         "prompt_zh": "第15题写了你关心的一个议题。如果它是学校里的问题，就写它；如果不是，就选一个学校里的问题。给校长写一封信（十到十二句）：说一说这个问题，你有什么办法，请校长支持。",
+         "prompt_en": "Item 15 was about an issue you care about. If it is a school problem, use it; if not, choose a school problem. Write a letter of 10 to 12 sentences to the principal: the problem, your solution, and a request for support.",
          "stem_zh": [
           "校长，您好：",
           "我是……班的学生。",
@@ -5653,32 +5766,14 @@
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。看信的格式、语气是不是有礼貌，问题和办法是不是具体。",
           "en": "Open task. Check the letter format, a respectful tone, and a specific problem and solution."
-         }
-        },
-        {
-         "n": 16,
-         "kind": "write_paragraph",
-         "label_zh": "我的看法",
-         "prompt_zh": "写一段话（八到十句）：学校应该不应该让学生用手机？写出你的看法、一个理由，再写一个反对你的人会怎么说，你怎么回答。",
-         "prompt_en": "Write 8 to 10 sentences: should schools let students use phones? Give your view, a reason, an opposing view, and your reply.",
-         "stem_zh": [
-          "我觉得……",
-          "理由是……",
-          "有人说……",
-          "可是我觉得……"
-         ],
-         "answer": [
-          "开放题，答案不唯一。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "开放题，答案不唯一。看有没有看法、理由、反对的话和自己的回答。",
-          "en": "Open task. Check for a view, a reason, an opposing view and a reply."
-         }
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写",
+         "follows": 15
         }
        ]
       },
@@ -5806,8 +5901,8 @@
           },
           {
            "day": 5,
-           "task_zh": "写《我关心的一个社会议题》，和第十二题一样长，下个星期六带来读给同学听。",
-           "task_en": "Write 'A social issue I care about' — the same length as exercise 12 (12 to 14 sentences) — and bring it next Saturday to read to the class."
+           "task_zh": "写完第十五题的《我关心的一个社会议题》，下个星期六带来读给同学听。",
+           "task_en": "Finish exercise 15, 'A social issue I care about' (12 to 14 sentences), and bring it next Saturday to read to the class."
           }
          ]
         }
@@ -6057,17 +6152,18 @@
       "加",
       "厨",
       "受",
+      "另",
       "品",
       "处",
       "守",
       "害",
-      "待",
       "律",
       "悯",
       "捡",
       "接",
       "服",
       "构",
+      "楚",
       "民",
       "池",
       "湿",
@@ -6148,11 +6244,9 @@
         "同意",
         "发现",
         "名字",
-        "新闻",
+        "饭馆",
         "音乐",
-        "录音",
         "粉丝",
-        "假新闻",
         "马上",
         "社会",
         "议题",
@@ -6161,15 +6255,9 @@
         "会议",
         "问题",
         "题目",
-        "解决",
         "看法",
         "应该",
-        "平等",
-        "公平",
-        "权利",
         "责任",
-        "义务",
-        "政府",
         "支持",
         "反对",
         "丝绸"
@@ -6177,14 +6265,6 @@
        "recycle_pinyin": [
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "lùyīn",
         "",
         "",
         "",
@@ -7245,6 +7325,17 @@
          "kind": "listen_answer",
          "prompt_zh": "听一听，指一指，再答一答。老师读几句话，你先指出听到的词，再回答两个问题。",
          "prompt_en": "Listen, point, then answer. Your teacher reads several sentences: point to the words you hear, then answer two questions.",
+         "script_zh": [
+          "上个周末，我和爸爸去博物馆看了兵马俑。",
+          "爸爸说，兵马俑是秦朝的皇帝留下来的，是世界文化遗产。",
+          "那些兵有八千多个，每一个的脸都不一样。",
+          "爸爸说，这些兵是照着身边的人一个一个做出来的。",
+          "我站在那儿想：他们和我们一样，也有自己的家。"
+         ],
+         "questions_zh": [
+          "“我”是和谁一起去的？在哪儿看到兵马俑的？",
+          "“我”站在兵马俑前面想到了什么？"
+         ],
          "options": [
           "历史",
           "文化",
@@ -7254,21 +7345,16 @@
           "遗产"
          ],
          "answer": [
-          "他们去博物馆看了兵马俑。",
-          "是照着身边的人一个一个做出来的。"
+          "和爸爸一起去的，在博物馆看到的。",
+          "他们和我们一样，也有自己的家。"
          ],
+         "answer_note": {
+          "zh": "要指出的词：皇帝、文化、遗产（历史、朝代、丝绸没有读到）。问题的答案见上。",
+          "en": "Words to point to: 皇帝, 文化, 遗产 (历史, 朝代, 丝绸 are not read). Answers to the questions are above."
+         },
          "stream": "core",
-         "script_zh": [
-          "上个周末，我和爸爸去博物馆看了兵马俑。",
-          "那些兵有八千多个，每一个的脸都不一样。",
-          "爸爸说，做这些兵的人，是照着身边的人一个一个做出来的。",
-          "我站在那儿想：他们和我们一样，也有自己的家。",
-          "我还问了爸爸一个问题：这些人叫什么名字？"
-         ],
-         "questions_zh": [
-          "上个周末，“我”和爸爸看了什么？",
-          "爸爸说，做这些兵的人是怎么做的？"
-         ]
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 2,
@@ -7310,32 +7396,48 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
         },
         {
          "n": 3,
          "kind": "choose",
-         "prompt_zh": "选一选：历史 · 遗产 · 博物馆 · 古代。每个词用一次。",
+         "prompt_zh": "选一选：传统 · 博物馆 · 现代 · 历史 · 朝代 · 遗产 · 发展 · 古代。每个词用一次。",
          "prompt_en": "Choose the right word for each sentence. Use each word once.",
          "stem_zh": [
           "中国有五千多年的＿＿。",
           "兵马俑是世界文化＿＿。",
           "我们在＿＿里看到了很多文物。",
-          "从＿＿到现在，中国经历了很多朝代。"
+          "从＿＿到现在，中国经历了很多朝代。",
+          "秦、汉、唐、明都是中国的＿＿。",
+          "这个城市这几十年＿＿得很快。",
+          "过年吃饺子是我家的＿＿。",
+          "我们住的是＿＿的城市，可是也有很古老的东西。"
          ],
          "options": [
-          "历史",
-          "遗产",
+          "传统",
           "博物馆",
+          "现代",
+          "历史",
+          "朝代",
+          "遗产",
+          "发展",
           "古代"
          ],
          "answer": [
           "历史",
           "遗产",
           "博物馆",
-          "古代"
+          "古代",
+          "朝代",
+          "发展",
+          "传统",
+          "现代"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写"
         },
         {
          "n": 4,
@@ -7346,7 +7448,7 @@
           "中国的历＿＿很长。",
           "秦始皇是中国第一个皇＿＿。",
           "丝＿＿是用丝织出来的。",
-          "长城是世界文化遗＿＿。"
+          "我们要好好保护这些文化遗＿＿。"
          ],
          "answer": [
           "史",
@@ -7354,35 +7456,80 @@
           "绸",
           "产"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 5,
-         "kind": "choose",
-         "prompt_zh": "选一选：发展 / 现代 / 朝代 / 传统。每个词用一次。",
-         "prompt_en": "Choose the right word for each sentence. Use each word once.",
+         "kind": "reorder",
+         "prompt_zh": "把词排成一句话。",
+         "prompt_en": "Put the words in order to make a sentence.",
          "stem_zh": [
-          "秦、汉、唐、明都是中国的＿＿。",
-          "这个城市这几十年＿＿得很快。",
-          "过年吃饺子是我家的＿＿。",
-          "我们住的是＿＿的城市，可是也有很古老的东西。"
-         ],
-         "options": [
-          "发展",
-          "现代",
-          "朝代",
-          "传统"
+          [
+           "学",
+           "是为了",
+           "历史",
+           "知道",
+           "我们",
+           "从哪里来"
+          ],
+          [
+           "古代",
+           "只有",
+           "中国",
+           "能",
+           "生产",
+           "丝绸"
+          ],
+          [
+           "丝绸之路",
+           "不但",
+           "把丝绸",
+           "带了出去",
+           "而且",
+           "把新的东西",
+           "带了进来"
+          ]
          ],
          "answer": [
-          "朝代",
-          "发展",
-          "传统",
-          "现代"
+          "学历史是为了知道我们从哪里来。",
+          "古代只有中国能生产丝绸。",
+          "丝绸之路不但把丝绸带了出去，而且把新的东西带了进来。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
         },
         {
          "n": 6,
+         "kind": "write_sentence",
+         "label_zh": "不但……而且……",
+         "prompt_zh": "第5题的第三句用了“不但……而且……”。照这个样子，用下面的词各写一句话。",
+         "prompt_en": "Item 5, sentence 3 uses 不但……而且……. Following that model, write one sentence with each word.",
+         "stem_zh": [
+          "长城",
+          "兵马俑",
+          "唐人街",
+          "历史"
+         ],
+         "answer": [
+          "长城不但很长，而且有两千多年的历史。",
+          "兵马俑不但很多，而且每一个的脸都不一样。",
+          "唐人街不但有很多饭馆，而且有一百多年的历史。",
+          "历史不但是过去的事，而且能帮我们想现在的事。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。“不但”和“而且”连起意思更进一步的两部分。",
+          "en": "Sample answers. 不但 and 而且 join two parts, the second going further than the first."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 5
+        },
+        {
+         "n": 7,
          "kind": "true_false",
          "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
          "prompt_en": "Read the text. Tick if true, cross if false.",
@@ -7392,7 +7539,7 @@
           "兵马俑是唐朝的皇帝的。",
           "王老师说，丝绸出去了，还有一些事物传到了中国。",
           "明明最后说，学历史是看我们自己是怎么来的。",
-          "丝绸之路是从长安开始的。"
+          "唐朝的长安，街上没有外国人。"
          ],
          "answer": [
           "✓",
@@ -7400,96 +7547,86 @@
           "✗",
           "✓",
           "✓",
-          "✓"
+          "✗"
          ],
          "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。课文说丝绸“从西安走出去”，西安就是古代的长安，所以这一句是对的。",
-          "en": "Xi’an is ancient Chang’an. The text says silk went out from 西安, so ✓ is correct."
-         }
-        },
-        {
-         "n": 7,
-         "kind": "reorder",
-         "prompt_zh": "把词排成一句话。",
-         "prompt_en": "Put the words in order to make a sentence.",
-         "stem_zh": [
-          [
-           "历史",
-           "中国",
-           "很",
-           "的",
-           "长"
-          ],
-          [
-           "遗产",
-           "文化",
-           "是",
-           "长城",
-           "世界"
-          ],
-          [
-           "生产",
-           "古代",
-           "中国",
-           "丝绸",
-           "的"
-          ]
-         ],
-         "answer": [
-          "中国的历史很长。",
-          "长城是世界文化遗产。",
-          "古代的中国生产丝绸。"
-         ],
-         "stream": "core"
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 8,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。和同学一起做。",
-         "prompt_en": "Ask and answer with a partner.",
-         "stem_zh": [
-          "你家里有什么很老的东西？",
-          "它是从哪儿来的？",
-          "你们家有什么传统？",
-          "你想去中国的哪一个古迹？为什么？",
-          "说一说：你知道维多利亚哪些地方还留着华人金矿时代的痕迹？"
-         ],
-         "answer": [
-          "我家里有……。",
-          "它是从……来的。",
-          "我们家的传统是……。",
-          "我想去……，因为……。",
-          "墨尔本的唐人街，巴拉瑞特和本迪戈的庙和墓地。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。好的回答要说出一件具体的事，不是一个大题目。",
-          "en": "Marking guide: a strong answer gives one concrete thing, not a general topic."
-         }
-        },
-        {
-         "n": 9,
          "kind": "read_answer",
          "prompt_zh": "读一读，用中文回答问题。",
          "prompt_en": "Read the passage and answer in Chinese.",
          "stem_zh": "故宫在北京，是明朝的皇帝建造的皇宫，明朝和清朝的皇帝都住在这里。它已经有六百年了，房间很多，一个人一天走不完。从前只有皇帝一家人和给他们做事的人可以进去；现在它是一个博物馆，谁买了票都能进。有人说，故宫最大的变化不是里面的东西，是门口的人：从前门是关着的，现在门是开着的。",
          "questions_zh": [
-          "故宫在哪个城市？它有多少年了？",
+          "故宫在哪个城市？是谁建造的？",
           "从前什么人可以进故宫？",
           "现在什么人可以进去？",
           "“故宫最大的变化是门口的人”这句话是什么意思？"
          ],
          "answer": [
-          "故宫在北京，已经有六百年了。",
+          "故宫在北京，是明朝的皇帝建造的。",
           "从前只有皇帝一家人和给他们做事的人可以进去。",
           "现在谁买了票都能进去。",
           "从前故宫只属于皇帝一家，现在属于大家。"
          ],
-         "stream": "L"
+         "stream": "L",
+         "purpose": "UR",
+         "skill": "读写"
+        },
+        {
+         "n": 9,
+         "kind": "translate",
+         "prompt_zh": "读一读课文里的这几句话，用英文说出它们的意思。",
+         "prompt_en": "Read these lines from the text and say what they mean in English.",
+         "stem_zh": [
+          "一个朝代，就是一个家族统治中国的那段时间。",
+          "他们和我们一样，也是有名有姓的人。",
+          "文化不是一个人自己长出来的。",
+          "古人做过的事，好的和不好的，都被写了下来。"
+         ],
+         "answer": [
+          "A dynasty is the period when one family ruled China.",
+          "They were just like us: real people with names of their own.",
+          "A culture doesn't grow up by itself.",
+          "What people did in the past, good and bad, has all been written down."
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生用英文口头说，意思对就可以，不用一个词一个词地翻。",
+          "en": "Sample answers. Students say the meaning in English; accept any rendering that keeps the meaning, not a word-for-word translation."
+         },
+         "stream": "core",
+         "purpose": "MZ",
+         "skill": "读写"
         },
         {
          "n": 10,
+         "kind": "ask_answer",
+         "prompt_zh": "问一问，答一答。和同学一起做。",
+         "prompt_en": "Ask and answer with a partner.",
+         "stem_zh": [
+          "你们家有什么传统？是从谁那里传下来的？",
+          "你最想去中国的哪一个古迹？为什么？",
+          "你去过墨尔本的唐人街吗？那里有什么老的东西？",
+          "如果可以回到古代，你想去哪个朝代看一看？为什么？"
+         ],
+         "answer": [
+          "我们家的传统是……，是……传下来的。",
+          "我最想去……，因为……。",
+          "去过／没去过。那里有……。",
+          "我想去……朝看一看，因为……。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。好的回答要说出一件具体的事，不是一个大题目。",
+          "en": "Marking guide: a strong answer gives one concrete thing, not a general topic."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
+        },
+        {
+         "n": 11,
          "kind": "write_sentence",
          "prompt_zh": "用下面的词各写一句话：历史 · 传统 · 遗产 · 变化",
          "prompt_en": "Write one sentence with each word.",
@@ -7500,42 +7637,94 @@
           "变化"
          ],
          "answer": [
-          "中国的历史很长。",
-          "过年吃饺子是我家的传统。",
-          "长城是世界文化遗产。",
-          "这个城市这十年有很大的变化。"
+          "我们学校已经有三十年的历史了。",
+          "中秋节吃月饼是我们家的传统。",
+          "故宫是世界文化遗产。",
+          "我们家这几年变化很大。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。每一句用上所给的词，意思对、句子通顺就可以。",
           "en": "Sample answers. Each sentence should use the given word and be correct in meaning and read smoothly."
-         }
-        },
-        {
-         "n": 11,
-         "kind": "translate",
-         "prompt_zh": "翻译成中文。",
-         "prompt_en": "Translate into Chinese.",
-         "stem_en": [
-          "For a long time only China could make silk; other places could not.",
-          "The Terracotta Army has stood underground for more than two thousand years.",
-          "A culture does not grow up on its own.",
-          "We read history books so that we do not have to walk the same road twice."
-         ],
-         "answer": [
-          "在相当长的一段时间里，只有中国能制作丝绸，别的地方还做不出来。",
-          "兵马俑在土里已经两千多年了。",
-          "文化不是一个人自己长出来的。",
-          "我们读史书，就不用再走一次一样的路。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。意思对、语序对就可以。",
-          "en": "Sample answers. Accept any answer that is correct in meaning and in word order."
-         }
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 12,
+         "kind": "translate",
+         "prompt_zh": "你带一个不会说中文的朋友去唐人街。他想问一家老店里的人几个问题，请你用中文帮他问。",
+         "prompt_en": "You take a friend who doesn't speak Chinese to Chinatown. They have some questions for the people at an old shop. Ask them in Chinese.",
+         "stem_en": [
+          "How long has this shop been here?",
+          "Did your family come from Guangdong?",
+          "Is this an old photo of Chinatown?",
+          "What has changed most here over the years?"
+         ],
+         "answer": [
+          "这家店在这里开了多少年了？",
+          "您家是从广东来的吗？",
+          "这是唐人街以前的老照片吗？",
+          "这些年这里最大的变化是什么？"
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生口头问，意思对、语序对就可以；对年纪大的人要用“您”。",
+          "en": "Sample answers. Asked aloud. Accept any question correct in meaning and word order; 您 is expected when addressing an older person."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 13,
+         "kind": "ask_answer",
+         "label_zh": "说一说你的看法",
+         "prompt_zh": "和第10题的同学一起讨论。每个人说出自己的看法，还要说一件具体的事。",
+         "prompt_en": "Discuss with your partner from item 10. Each person gives a view and one concrete case.",
+         "stem_zh": [
+          "明明问：“学历史有什么用？”你会怎么回答他？",
+          "如果只能选一个，你觉得古代的东西应该保护，还是现代的东西应该多建？为什么？",
+          "唐人街今天还在变。你觉得它应该变，还是应该留着老样子？为什么？"
+         ],
+         "answer": [
+          "我会说：学历史能让我们知道自己从哪里来。",
+          "我觉得古代的东西应该保护，因为没有了就找不回来了。",
+          "我觉得可以变，可是老的房子要留下来。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。好的回答要有看法、有理由，还要说一件具体的事。",
+          "en": "Marking guide: a strong answer has a view, a reason and one concrete case."
+         },
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "follows": 10
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "小导游",
+         "prompt_zh": "你是一个小导游，带大家去看一个古迹或者一个老地方，中国的、墨尔本的都可以，比如唐人街。用一分钟介绍：它在哪儿、有多少年了、以前是做什么的、为什么值得去看。",
+         "prompt_en": "You are a young tour guide taking people to a historic site or an old place, in China or in Melbourne (Chinatown, for example). Introduce it for one minute: where it is, how old it is, what it used to be, and why it is worth a visit.",
+         "stem_zh": [
+          "大家好！我们现在在……",
+          "这里已经有……年了。",
+          "以前，这里是……",
+          "我觉得大家应该来看一看，因为……"
+         ],
+         "answer": [
+          "大家好！我们现在在墨尔本的唐人街。这条街已经有一百七十多年了。一八五〇年代，很多广东人坐船来到维多利亚找金子，有的人后来就住在了这里。以前，这里有很多华人开的小店和饭馆。今天，这里还有很多饭馆，过年的时候人很多。我觉得大家应该来看一看，因为这条街不但是吃饭的地方，而且是我们这里华人的历史。谢谢大家！"
+         ],
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看开头有没有问好，有没有说清在哪儿、有多少年、以前是做什么的，最后有没有说为什么值得去看；说的时候看着听的人。",
+          "en": "Open task. Check for an opening greeting, where it is, how old, what it used to be, and a closing reason to visit; the speaker looks at the audience."
+         },
+         "stream": "L",
+         "purpose": "SP",
+         "skill": "听说"
+        },
+        {
+         "n": 15,
          "kind": "write_paragraph",
          "prompt_zh": "写一段话（十二到十四句）：《我家的一件老东西》。写出它是什么、从哪儿来、有多少年了，再写一写：为什么你家里的人一直放着它？",
          "prompt_en": "Write 12 to 14 sentences on 'One old thing in my family': what it is, where it came from and how old it is, then explain why your family has kept it all this time.",
@@ -7548,100 +7737,37 @@
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。先数一数句数（十二到十四句），再看每一句是不是完整、用的字词对不对。",
           "en": "An open task with no single answer. Count the sentences first (12 to 14), then mark for complete sentences and correct use of the unit language."
-         }
-        },
-        {
-         "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "不但……而且……",
-         "prompt_zh": "用“不但……而且……”写一句话。",
-         "prompt_en": "Write a sentence with 不但……而且….",
-         "stem_zh": [
-          "长城",
-          "兵马俑",
-          "丝绸之路",
-          "历史"
-         ],
-         "answer": [
-          "长城不但很长，而且有两千多年的历史。",
-          "兵马俑不但很大，而且每一个都不一样。",
-          "丝绸之路不但带走了丝绸，而且带来了新东西。",
-          "历史不但是过去的事，而且能帮我们想现在的事。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。“不但”和“而且”连起意思更进一步的两部分。",
-          "en": "Sample answers. 不但 and 而且 join two parts, the second going further than the first."
-         }
-        },
-        {
-         "n": 14,
-         "kind": "ask_answer",
-         "label_zh": "说一说你的看法",
-         "prompt_zh": "和同学说一说，每个人要说出理由。",
-         "prompt_en": "Discuss with a partner. Each person gives reasons.",
-         "stem_zh": [
-          "你觉得为什么要学历史？",
-          "你去过哪一个历史的地方？你看到了什么？",
-          "如果只能选一个，你觉得古代的东西应该保护，还是现代的东西应该多建？为什么？"
-         ],
-         "answer": [
-          "我觉得学历史可以知道我们从哪儿来。",
-          "我去过博物馆，看到了很老的东西。",
-          "我觉得古代的东西应该保护，因为没有了就找不回来了。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。好的回答要有看法，也要有理由。",
-          "en": "Marking guide: a strong answer has a view and a reason."
-         }
-        },
-        {
-         "n": 15,
-         "kind": "write_paragraph",
-         "label_zh": "博物馆的介绍",
-         "prompt_zh": "写一段介绍（十到十二句）：你是博物馆的小导游，向来参观的人介绍一件东西。要写它是什么、有多老、有什么用、为什么重要。",
-         "prompt_en": "Write a presentation of 10 to 12 sentences as a young museum guide introducing one object: what it is, its age, its use, and why it matters.",
-         "stem_zh": [
-          "大家好！这里是……",
-          "大家请看这件……",
-          "它有……年了",
-          "它是用来……的",
-          "它重要，因为……"
-         ],
-         "answer": [
-          "开放题，答案不唯一。"
-         ],
-         "stream": "L",
-         "answer_note": {
-          "zh": "开放题，答案不唯一。看开头有没有问好，介绍的顺序是不是清楚，最后有没有说它为什么重要。",
-          "en": "Open task. Check for an opening welcome, a clear order, and a closing line on why it matters."
-         }
+         "purpose": "WT",
+         "skill": "读写"
         },
         {
          "n": 16,
          "kind": "write_paragraph",
          "label_zh": "一件老东西的采访",
-         "prompt_zh": "写一段采访（八到十句）：你采访家里年纪大的人，问他小时候的生活。写出你问的三个问题和他的回答。",
-         "prompt_en": "Write an interview of 8 to 10 sentences with an older relative about their childhood: three questions and their answers.",
+         "prompt_zh": "这一题回家做。第15题写了你家的一件老东西。请家里年纪大的人说一说这件东西和自己小时候的生活，写一篇采访记录（八到十句）：写出你问的三个问题和对方的回答。可以用英文问，用中文写。",
+         "prompt_en": "Do this at home. Item 15 was about an old thing in your family. Ask an older relative about it and about their childhood, then write up the interview in 8 to 10 sentences: your three questions and their answers. You may ask in English and write in Chinese.",
          "stem_zh": [
           "我问：……",
-          "他说：……",
+          "奶奶（爷爷……）说：……",
           "我又问：……",
-          "他回答：……"
+          "奶奶（爷爷……）回答：……"
          ],
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "开放题，答案不唯一。看三个问题是不是不一样，回答是不是接得上问题。",
           "en": "Open task. Check that the three questions differ and each answer follows from its question."
-         }
+         },
+         "stream": "core",
+         "purpose": "WT",
+         "skill": "读写",
+         "follows": 15
         }
        ]
       },
@@ -7769,8 +7895,8 @@
           },
           {
            "day": 5,
-           "task_zh": "写《我家的一件老东西》，和第十二题一样长，下个星期六带来读给同学听。",
-           "task_en": "Write 'One old thing in my family' — the same length as exercise 12 (12 to 14 sentences) — and bring it next Saturday to read to the class."
+           "task_zh": "写完第十五题的《我家的一件老东西》，下个星期六带来读给同学听。",
+           "task_en": "Finish exercise 15, 'One old thing in my family' (12 to 14 sentences), and bring it next Saturday to read to the class."
           }
          ]
         }
@@ -8014,15 +8140,13 @@
       "乌",
       "于",
       "井",
-      "介",
+      "值",
       "克",
       "制",
       "匠",
       "千",
       "华",
       "厂",
-      "另",
-      "向",
       "土",
       "埋",
       "墓",
@@ -8044,7 +8168,6 @@
       "活",
       "珍",
       "瑞",
-      "痕",
       "白",
       "百",
       "矿",
@@ -8052,7 +8175,6 @@
       "立",
       "纟",
       "线",
-      "绍",
       "维",
       "脚",
       "脸",
@@ -8128,30 +8250,16 @@
         "同意",
         "名字",
         "书店",
+        "饭馆",
         "手艺",
         "网上",
-        "录音",
         "真的",
         "问题",
-        "办法",
+        "决定",
         "想法",
-        "应该",
-        "支持",
-        "反对",
-        "丝绸",
         "历史",
-        "文化",
-        "传统",
-        "发展",
-        "古代",
-        "现代",
         "朝代",
-        "皇帝",
-        "丝绸之路",
-        "遗产",
-        "兵马俑",
-        "博物馆",
-        "汉字",
+        "当",
         "特"
        ],
        "recycle_pinyin": [
@@ -8168,30 +8276,16 @@
         "",
         "",
         "",
+        "",
         "shǒuyì",
         "",
-        "lùyīn",
         "",
         "",
         "",
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Sīchóu zhī Lù",
-        "",
-        "",
-        "",
-        "",
+        "dāng",
         "tè"
        ]
       },
@@ -9113,6 +9207,16 @@
          "kind": "listen_answer",
          "prompt_zh": "听一听，指一指，再答一答。老师读几句话，你先指出听到的词，再回答两个问题。",
          "prompt_en": "Listen, point, then answer. Your teacher reads several sentences: point to the words you hear, then answer two questions.",
+         "script_zh": [
+          "这个星期六，我一共面试了三个人。",
+          "第一个人有很多经验，可是他一个星期只能来一天。",
+          "第二个人会三种话，还问了我们很多问题。",
+          "最后我们选了一个不太会说话、可是很会听的人，因为他一直在听我们说。"
+         ],
+         "questions_zh": [
+          "这个星期六，“我”一共面试了几个人？",
+          "最后选了一个什么样的人？"
+         ],
          "options": [
           "工作",
           "职业",
@@ -9125,17 +9229,13 @@
           "三个人。",
           "选了一个不太会说话、可是很会听的人。"
          ],
+         "answer_note": {
+          "zh": "要指出的词：面试、经验（工作、职业、简历、薪水没有读到）。问题的答案见上。",
+          "en": "Words to point to: 面试, 经验 (工作, 职业, 简历, 薪水 are not read). Answers to the questions are above."
+         },
          "stream": "core",
-         "script_zh": [
-          "这个星期六，我一共面试了三个人。",
-          "第一个人有很多经验，可是他一个星期只能来一天。",
-          "第二个人会三种话，还问了我们很多问题。",
-          "最后我们选了一个不太会说话、可是很会听的人，因为他一直在听我们说。"
-         ],
-         "questions_zh": [
-          "这个星期六，“我”一共面试了几个人？",
-          "最后选了一个什么样的人？"
-         ]
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 2,
@@ -9189,35 +9289,48 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
         },
         {
          "n": 3,
          "kind": "choose",
-         "prompt_zh": "选一选：简历 · 招聘 · 面试 · 适合 · 学习。每个词用一次。",
+         "prompt_zh": "选一选：申请 · 面试 · 公司 · 经验 · 简历 · 薪水 · 招聘 · 适合。每个词用一次。",
          "prompt_en": "Choose the right word for each sentence. Use each word once.",
          "stem_zh": [
           "找工作以前，要先写一份＿＿。",
-          "我看到那家公司在＿＿周末店员。",
+          "我看到那家书店在＿＿周末店员。",
           "明天我要去那家公司＿＿。",
           "这份工作很＿＿我，因为我不怕跟人说话。",
-          "我妹妹今年开始＿＿中文。"
+          "这份工作他已经做了三年，很有＿＿。",
+          "这份工作的＿＿是每小时二十五块。",
+          "我＿＿了三份周末的工作。",
+          "我妈妈在一家小＿＿上班，一共只有六个人。"
          ],
          "options": [
-          "简历",
-          "招聘",
+          "申请",
           "面试",
-          "适合",
-          "学习"
+          "公司",
+          "经验",
+          "简历",
+          "薪水",
+          "招聘",
+          "适合"
          ],
          "answer": [
           "简历",
           "招聘",
           "面试",
           "适合",
-          "学习"
+          "经验",
+          "薪水",
+          "申请",
+          "公司"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写"
         },
         {
          "n": 4,
@@ -9226,9 +9339,9 @@
          "prompt_en": "Fill in each blank.",
          "stem_zh": [
           "我想找一份周末的工＿＿。",
-          "这家书店在招＿＿周末的店员。",
+          "他们想招＿＿一个会说中文的店员。",
           "做这份工作要有经＿＿吗？",
-          "这份工作很适＿＿你。"
+          "你觉得哪一种工作最适＿＿你？"
          ],
          "answer": [
           "作",
@@ -9236,38 +9349,76 @@
           "验",
           "合"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 5,
-         "kind": "choose",
-         "prompt_zh": "选一选：经验 · 薪水 · 申请 · 适合 · 公司。每个词用一次。",
-         "prompt_en": "Choose the right word for each sentence. Use each word once.",
+         "kind": "reorder",
+         "prompt_zh": "把词排成一句话。",
+         "prompt_en": "Put the words in order to make a sentence.",
          "stem_zh": [
-          "他做过三年，很有＿＿。",
-          "这份工作的＿＿是每小时二十五块。",
-          "我＿＿了三份周末的工作。",
-          "这份工作很＿＿爱和人说话的人。",
-          "我妈妈在一家小＿＿上班，一共只有六个人。"
-         ],
-         "options": [
-          "经验",
-          "薪水",
-          "申请",
-          "适合",
-          "公司"
+          [
+           "经验",
+           "自己",
+           "做出来",
+           "是",
+           "的",
+           "你"
+          ],
+          [
+           "只要",
+           "我",
+           "就会",
+           "有人教我",
+           "认真地学"
+          ],
+          [
+           "适合",
+           "工作",
+           "在书店",
+           "爱看书的人"
+          ]
          ],
          "answer": [
-          "经验",
-          "薪水",
-          "申请",
-          "适合",
-          "公司"
+          "经验是你自己做出来的。",
+          "只要有人教我，我就会认真地学。",
+          "爱看书的人适合在书店工作。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
         },
         {
          "n": 6,
+         "kind": "write_sentence",
+         "label_zh": "适合，不适合",
+         "prompt_zh": "第5题的第三句用了“适合”。照这个样子，用“适合”或者“不适合”各写一句话。",
+         "prompt_en": "Item 5, sentence 3 uses 适合. Following that model, write one sentence for each prompt with 适合 or 不适合.",
+         "stem_zh": [
+          "爱说话的人",
+          "做事认真的人",
+          "想要很多休息时间的人",
+          "会说中文和英文的人"
+         ],
+         "answer": [
+          "爱说话的人适合做老师。",
+          "做事认真的人适合做医生。",
+          "想要很多休息时间的人不适合做这份工作。",
+          "会说中文和英文的人适合在机场工作。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。“适合”后面要接一份工作或者一件事。",
+          "en": "Sample answers. 适合 should be followed by a job or an activity."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 5
+        },
+        {
+         "n": 7,
          "kind": "true_false",
          "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
          "prompt_en": "Read the text. Tick if true, cross if false.",
@@ -9285,52 +9436,59 @@
           "✓",
           "✗"
          ],
-         "stream": "core"
-        },
-        {
-         "n": 7,
-         "kind": "reorder",
-         "prompt_zh": "把词排成一句话。",
-         "prompt_en": "Put the words in order to make a sentence.",
-         "stem_zh": [
-          [
-           "工作",
-           "一份",
-           "找",
-           "周末",
-           "想",
-           "我",
-           "的"
-          ],
-          [
-           "经验",
-           "自己",
-           "做出来",
-           "是",
-           "的",
-           "你"
-          ],
-          [
-           "适合",
-           "工作",
-           "这份",
-           "你",
-           "很"
-          ]
-         ],
-         "answer": [
-          "我想找一份周末的工作。",
-          "经验是你自己做出来的。",
-          "这份工作很适合你。"
-         ],
          "stream": "core",
-         "answer_note": {
-          "zh": "两种语序都对：这份工作很适合你 / 你很适合这份工作。",
-          "en": "Either word order is correct: 这份工作很适合你 / 你很适合这份工作."
-         }
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 8,
+         "kind": "read_answer",
+         "prompt_zh": "读一读，用中文回答问题。",
+         "prompt_en": "Read the passage and answer in Chinese.",
+         "stem_zh": "我姐姐今年十八岁，在一家中文学校做兼职老师，每个星期六上午三个小时。她是去年申请的。那时候学校在网上招聘，只招一个人，要求是：会说中文和英文，喜欢小朋友，做事认真。她的简历不长，只写了三样：学过什么，做过什么，会做什么。面试的时候，人家只问了她三个问题，最后一个是：“一个小朋友不想上课，你怎么办？”她说：“我先坐下来，坐得和他一样高，再问他为什么。”后来学校就要了她。她说，那份工作的薪水不高，可是她学到的东西比钱多。",
+         "questions_zh": [
+          "我姐姐做的是什么工作？她是什么时候申请的？",
+          "学校招聘的时候，要什么样的人？",
+          "一个小朋友不想上课，我姐姐说她会怎么做？",
+          "她说“学到的东西比钱多”，你觉得她学到了什么？"
+         ],
+         "answer": [
+          "她在一家中文学校做兼职老师。她是去年申请的。",
+          "要会说中文和英文、喜欢小朋友、做事认真的人。",
+          "她说她先坐下来，坐得和他一样高，再问他为什么。",
+          "她学到了怎么和人说话、怎么等一个人、怎么先问再说——这些都是钱买不到的能力。"
+         ],
+         "stream": "L",
+         "purpose": "UR",
+         "skill": "读写"
+        },
+        {
+         "n": 9,
+         "kind": "translate",
+         "prompt_zh": "读一读课文里的这几句话，用英文说出它们的意思。",
+         "prompt_en": "Read these lines from the text and say what they mean in English.",
+         "stem_zh": [
+          "工作是两方的事：我适合它，它也要适合我。",
+          "薪水不是我最在意的，我更想学东西。",
+          "书店不只是卖书的地方。",
+          "我知道，我没有在书店工作过，经验不多。"
+         ],
+         "answer": [
+          "A job works both ways: I have to suit it, and it has to suit me.",
+          "Pay is not what I care about most; I would rather learn things.",
+          "A bookshop is not just a place that sells books.",
+          "I know I have never worked in a bookshop and don't have much experience."
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生用英文口头说，意思对就可以，不用一个词一个词地翻。",
+          "en": "Sample answers. Students say the meaning in English; accept any rendering that keeps the meaning, not a word-for-word translation."
+         },
+         "stream": "core",
+         "purpose": "MZ",
+         "skill": "读写"
+        },
+        {
+         "n": 10,
          "kind": "ask_answer",
          "prompt_zh": "问一问，答一答。和同学一起做。",
          "prompt_en": "Ask and answer with a partner.",
@@ -9346,34 +9504,16 @@
           "我想找一份……的兼职。",
           "因为我会……，我也做过……。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "参考答案。好的回答要说出一件自己做过的事，并且说出从中学到了什么。",
           "en": "Marking guide: a strong answer names something the student has actually done and what they took from it."
-         }
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
         },
         {
-         "n": 9,
-         "kind": "read_answer",
-         "prompt_zh": "读一读，用中文回答问题。",
-         "prompt_en": "Read the passage and answer in Chinese.",
-         "stem_zh": "我姐姐今年十八岁，在一家中文学校做兼职老师，每个星期六上午三个小时。她是去年申请的。那时候学校在网上招聘，只招一个人，要求是：会说中文和英文，喜欢小朋友，做事认真。她的简历不长，只写了三样：学过什么，做过什么，会做什么。面试的时候，人家只问了她三个问题，最后一个是：“一个小朋友不想上课，你怎么办？”她说：“我先坐下来，坐得和他一样高，再问他为什么。”后来学校就要了她。她说，那份工作的薪水不高，可是她学到的东西比钱多。",
-         "questions_zh": [
-          "我姐姐做的是什么工作？一个星期做多长时间？",
-          "学校招聘的时候，要什么样的人？",
-          "面试的最后一个问题是什么？她是怎么答的？",
-          "她说“学到的东西比钱多”，你觉得她学到了什么？"
-         ],
-         "answer": [
-          "她在一家中文学校做兼职老师，一个星期三个小时。",
-          "要会说中文和英文、喜欢小朋友、做事认真的人。",
-          "最后一个问题是“一个小朋友不想上课，你怎么办”。她说她先坐下来，坐得和他一样高，再问他为什么。",
-          "她学到了怎么和人说话、怎么等一个人、怎么先问再说——这些都是钱买不到的能力。"
-         ],
-         "stream": "L"
-        },
-        {
-         "n": 10,
+         "n": 11,
          "kind": "write_sentence",
          "prompt_zh": "用下面的词各写一句话：经验 · 适合 · 申请 · 合作",
          "prompt_en": "Write one sentence with each word.",
@@ -9389,103 +9529,88 @@
           "我申请了一份周末的兼职。",
           "我们两个人合作，一个上午就做完了。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。每一句用上所给的词，意思对、句子通顺就可以。",
           "en": "Sample answers. Each sentence should use the given word and be correct in meaning and read smoothly."
-         }
-        },
-        {
-         "n": 11,
-         "kind": "translate",
-         "prompt_zh": "翻译成中文。",
-         "prompt_en": "Translate into Chinese.",
-         "stem_en": [
-          "This bookshop is hiring a weekend shop assistant.",
-          "Experience is not something other people give you.",
-          "The pay for this job isn't high, but I like it a lot.",
-          "You suit the job, and the job has to suit you too."
-         ],
-         "answer": [
-          "这家书店在招聘周末的店员。",
-          "经验不是别人给你的。",
-          "这份工作的薪水不高，可是我很喜欢。",
-          "你适合这份工作，这份工作也要适合你。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。意思对、语序对就可以。",
-          "en": "Sample answers. Accept any answer that is correct in meaning and in word order."
-         }
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 12,
-         "kind": "write_paragraph",
-         "prompt_zh": "书店在招聘周末的店员。给书店写信申请这份工作（十二到十四句）：说一说你是谁、你会做什么、你做过什么，最后说一说你为什么觉得自己适合这份工作。",
-         "prompt_en": "The bookshop is hiring a weekend assistant. Write to the shop applying for the job (12 to 14 sentences): who you are, what you can do, what you have done, and finally why you think you suit this job.",
-         "stem_zh": [
-          "我看到了你们的招聘，想申请这份周末的工作。",
-          "我今年……岁，在……上学。",
-          "我会……，也会……。",
-          "我做过……，那时候我学会了……。",
-          "我觉得我很适合这份工作，因为……。"
+         "kind": "translate",
+         "prompt_zh": "你的朋友想在书店打工，可是他不会说中文。请你把他的话用中文告诉书店老板。",
+         "prompt_en": "Your friend wants a job at the bookshop but doesn't speak Chinese. Tell the shop owner what your friend wants to say, in Chinese.",
+         "stem_en": [
+          "My friend would like to apply for the weekend job.",
+          "He is sixteen and has worked in a restaurant before.",
+          "He can work every Saturday and Sunday.",
+          "Could he come for an interview next week?"
          ],
          "answer": [
-          "开放题，答案不唯一。"
+          "我的朋友想申请周末的工作。",
+          "他今年十六岁，以前在饭馆打过工。",
+          "他每个星期六、星期日都可以来上班。",
+          "他下个星期可以来面试吗？"
          ],
-         "stream": "L",
          "answer_note": {
-          "zh": "开放题，答案不唯一。先数一数句数（十二到十四句），再看每一句是不是完整、用的字词对不对。",
-          "en": "An open task with no single answer. Count the sentences first (12 to 14), then mark for complete sentences and correct use of the unit language."
-         }
+          "zh": "参考答案。学生口头说，意思对、语序对就可以。",
+          "en": "Sample answers. Said aloud. Accept any answer that is correct in meaning and in word order."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
         },
         {
          "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "适合，不适合",
-         "prompt_zh": "用“适合”或者“不适合”写一句话。",
-         "prompt_en": "Write a sentence with 适合 or 不适合.",
-         "stem_zh": [
-          "爱说话的人",
-          "做事认真的人",
-          "想要很多休息时间的人",
-          "会说中文和英文的人"
-         ],
-         "answer": [
-          "爱说话的人适合做老师。",
-          "做事认真的人适合做医生。",
-          "想要很多休息时间的人不适合做这份工作。",
-          "会说中文和英文的人适合在书店做事。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。“适合”后面要接一份工作或者一件事。",
-          "en": "Sample answers. 适合 should be followed by a job or an activity."
-         }
-        },
-        {
-         "n": 14,
          "kind": "ask_answer",
          "label_zh": "面试",
-         "prompt_zh": "两个人一组：一个人是店老板，一个人来面试。然后换一换。",
-         "prompt_en": "In pairs: one is the shop owner, one is the applicant. Then swap.",
+         "prompt_zh": "两个人一组做面试：一个人是书店老板，一个人来面试。回答的时候，用上你在第10题说的事。然后换一换。",
+         "prompt_en": "In pairs: one is the bookshop owner, one is the applicant. When you answer, use what you said in item 10. Then swap.",
          "stem_zh": [
           "你为什么想做这份工作？",
-          "你做过什么？",
+          "你以前在哪里帮过忙？学到了什么？",
           "你有什么能力？",
           "你每个星期能做几个小时？"
          ],
          "answer": [
           "我想做这份工作，因为我喜欢书。",
-          "我在图书馆帮过小朋友读书。",
+          "我在图书馆帮过小朋友读书，学会了慢慢地说。",
           "我会说中文和英文，也会和人合作。",
           "我每个星期六能做六个小时。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。回答要说出具体的事，不要只说“我很好”。",
           "en": "Marking guide: answers should name specific things, not just 'I am good'."
-         }
+         },
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "follows": 10
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "面试以后",
+         "prompt_zh": "做完第13题的面试以后，向全班说一说你当老板的时候面试的那个人：他做过什么、会做什么？你要不要他？为什么？",
+         "prompt_en": "After the interviews in item 13, report to the class on the person you interviewed when you were the owner: what they have done and can do, whether you would take them on, and why.",
+         "stem_zh": [
+          "我面试的是……",
+          "他做过……，也会……",
+          "我要／不要他，因为……"
+         ],
+         "answer": [
+          "我面试的是小明。他今年十五岁，在中文学校学了很多年中文。他在妈妈的店里帮过忙，会找钱，也会和客人说话。他每个星期六都可以来。我要他，因为他做事认真，也很会听别人说话。"
+         ],
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有说清楚同学说过的事（做过什么、会做什么），有没有自己的决定和理由。说的是同学的话，要用“他说……”或者“她说……”。",
+          "en": "Open task. Check that the student reports accurately what the partner said (experience, skills) and gives a decision with a reason, reporting in the third person."
+         },
+         "stream": "L",
+         "purpose": "SP",
+         "skill": "听说",
+         "follows": 13
         },
         {
          "n": 15,
@@ -9502,32 +9627,37 @@
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "开放题，答案不唯一。看四样是不是都有，写的是不是真的。",
           "en": "Open task. Check that all four parts are present and truthful."
-         }
+         },
+         "stream": "core",
+         "purpose": "WT",
+         "skill": "读写"
         },
         {
          "n": 16,
          "kind": "write_paragraph",
-         "label_zh": "工作的建议",
-         "prompt_zh": "写一段话（八到十句）：朋友想找一份周末的工作，请你给他一个建议。说一说什么工作适合他，为什么，他应该怎么准备。",
-         "prompt_en": "Write 8 to 10 sentences advising a friend who wants a weekend job: which job suits them, why, and how to prepare.",
+         "prompt_zh": "书店在招聘周末的店员。用你在第15题写的简历，给书店写信申请这份工作（十二到十四句）：说一说你是谁、你会做什么、你做过什么，最后说一说你为什么觉得自己适合这份工作。",
+         "prompt_en": "The bookshop is hiring a weekend assistant. Using your résumé from item 15, write to the shop applying for the job (12 to 14 sentences): who you are, what you can do, what you have done, and finally why you think you suit the job.",
          "stem_zh": [
-          "我觉得……适合你。",
-          "因为……",
-          "你应该……",
-          "如果……，你就……"
+          "我看到了你们的招聘启事，想申请这份周末的工作。",
+          "我今年……岁，在……上学。",
+          "我会……，也会……。",
+          "我做过……，那时候我学会了……。",
+          "我觉得我很适合这份工作，因为……。"
          ],
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "L",
          "answer_note": {
-          "zh": "开放题，答案不唯一。看建议有没有理由，准备的办法是不是具体。",
-          "en": "Open task. Check that the advice has a reason and the preparation is specific."
-         }
+          "zh": "开放题，答案不唯一。先数一数句数（十二到十四句），再看每一句是不是完整、用的字词对不对。",
+          "en": "An open task with no single answer. Count the sentences first (12 to 14), then mark for complete sentences and correct use of the unit language."
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写",
+         "follows": 15
         }
        ]
       },
@@ -9625,8 +9755,8 @@
           },
           {
            "day": 5,
-           "task_zh": "和同学做一次面试：他问三个问题，你用中文答，录下来听一听。",
-           "task_en": "Do a practice interview with a classmate: they ask three questions, you answer in Chinese — record it and listen back."
+           "task_zh": "对着家里的人回答第13题的四个问题，录下来听一听。",
+           "task_en": "Answer the four questions from exercise 13 to someone at home; record it and listen back."
           }
          ]
         },
@@ -9655,8 +9785,8 @@
           },
           {
            "day": 5,
-           "task_zh": "写第十二题的申请信，下个星期六带来读给同学听。",
-           "task_en": "Write the letter from exercise 12 (12 to 14 sentences) and bring it next Saturday to read to the class."
+           "task_zh": "写第十六题的申请信，下个星期六带来读给同学听。",
+           "task_en": "Write the letter from exercise 16 (12 to 14 sentences) and bring it next Saturday to read to the class."
           }
          ]
         }
@@ -9898,14 +10028,12 @@
      "s_support": [
       "举",
       "乙",
-      "值",
       "允",
       "单",
       "启",
       "员",
       "复",
       "夜",
-      "妹",
       "官",
       "寒",
       "忙",
@@ -9982,6 +10110,7 @@
        "recycle_words": [
         "希望",
         "真实",
+        "一定",
         "工作",
         "长大",
         "以后",
@@ -9989,23 +10118,18 @@
         "名字",
         "饭馆",
         "而是",
-        "新闻",
         "报纸",
-        "录音",
         "真的",
         "编辑",
+        "讨论",
         "问题",
-        "解决",
         "了解",
         "决定",
         "想法",
         "看法",
         "应该",
+        "平安",
         "文化",
-        "兵马俑",
-        "博物馆",
-        "汉字",
-        "一代人",
         "华",
         "族",
         "留",
@@ -10013,19 +10137,11 @@
         "维",
         "金",
         "当",
-        "学习",
         "作业",
-        "职业",
-        "公司",
         "周末",
-        "经验",
-        "招聘",
-        "面试",
-        "简历",
         "申请",
         "合格",
         "适合",
-        "薪水",
         "认真",
         "生活",
         "退休"
@@ -10039,15 +10155,11 @@
         "",
         "",
         "",
+        "",
         "érshì",
         "",
         "",
-        "lùyīn",
-        "",
         "biānjí",
-        "",
-        "",
-        "",
         "",
         "",
         "",
@@ -10065,15 +10177,7 @@
         "jīn",
         "dāng",
         "",
-        "",
-        "",
-        "",
         "zhōumò",
-        "",
-        "",
-        "",
-        "",
-        "",
         "",
         "",
         "",
@@ -10986,6 +11090,17 @@
          "kind": "listen_answer",
          "prompt_zh": "听一听，指一指，再答一答。老师读几句话，你先指出听到的词，再回答两个问题。",
          "prompt_en": "Listen, point, then answer. Your teacher reads several sentences: point to the words you hear, then answer two questions.",
+         "script_zh": [
+          "上个星期六，我们班来了一个新同学，叫小月。",
+          "她爸爸是在澳大利亚出生的，妈妈是二十年前从上海移民来的。",
+          "小月在家里跟妈妈说中文，跟爸爸说英文。",
+          "有人问她是哪里人，她笑着说：“两个地方都是我的家乡。”",
+          "王老师说，这就是融合。"
+         ],
+         "questions_zh": [
+          "小月的妈妈是什么时候、从哪里来的？",
+          "小月在家里跟谁说中文？跟谁说英文？"
+         ],
          "options": [
           "身份",
           "国籍",
@@ -10995,21 +11110,16 @@
           "家乡"
          ],
          "answer": [
-          "华人、华侨、华裔。",
-          "因为他在这里出生，父母从广东来，两样都是他的。"
+          "她是二十年前从上海移民来的。",
+          "她跟妈妈说中文，跟爸爸说英文。"
          ],
+         "answer_note": {
+          "zh": "要指出的词：移民、家乡（身份、国籍、华侨、华裔没有读到）。问题的答案见上。",
+          "en": "Words to point to: 移民, 家乡 (身份, 国籍, 华侨, 华裔 are not read). Answers to the questions are above."
+         },
          "stream": "core",
-         "script_zh": [
-          "上个星期六，我们班上说了三个词：华人、华侨、华裔。",
-          "我是在这里出生的，我的父母是从广东来的。",
-          "所以我是一个华裔：两样都是我的，我不用选一个。",
-          "王老师说，这两样都应该让我骄傲。",
-          "下课以后，小红说，她的名字是奶奶给的。"
-         ],
-         "questions_zh": [
-          "上星期六，班上说了哪三个词？",
-          "“我”为什么说自己是一个华裔？"
-         ]
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 2,
@@ -11059,32 +11169,42 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
         },
         {
          "n": 3,
          "kind": "choose",
-         "prompt_zh": "选一选：移民 · 融合 · 尊重 · 华裔。每个词用一次。",
+         "prompt_zh": "选一选：华人 · 尊重 · 华裔 · 融合 · 移民 · 华侨。每个词用一次。",
          "prompt_en": "Choose the right word for each sentence. Use each word once.",
          "stem_zh": [
-          "我在澳洲出生，父母是从中国＿＿来的。",
           "两种文化＿＿在一起，会产生一种新的文化。",
           "不管身份怎么样，人和人都要互相＿＿。",
-          "在国外出生、父母或祖父母从中国来的人，叫＿＿。"
+          "他在外国住了二十年，可是国籍还是中国的，他是＿＿。",
+          "我在这里出生，父母来自中国。最准确地说，我是＿＿。",
+          "爷爷五十年前从广东＿＿到澳大利亚，后来一直住在这里。",
+          "文化上是中国人，住在哪个国家都可以，这样的人叫＿＿。"
          ],
          "options": [
-          "移民",
-          "融合",
+          "华人",
           "尊重",
-          "华裔"
+          "华裔",
+          "融合",
+          "移民",
+          "华侨"
          ],
          "answer": [
-          "移民",
           "融合",
           "尊重",
-          "华裔"
+          "华侨",
+          "华裔",
+          "移民",
+          "华人"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写"
         },
         {
          "n": 4,
@@ -11094,8 +11214,8 @@
          "stem_zh": [
           "澳大利亚是一个移＿＿国家。",
           "他有两个国＿＿。",
-          "我们家的＿＿在广东。",
-          "他一步就＿＿过了那条小河。"
+          "树的＿＿在土里，我们看不见。",
+          "＿＿文化的生活，有难的地方，也有好的地方。"
          ],
          "answer": [
           "民",
@@ -11103,77 +11223,28 @@
           "根",
           "跨"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 5,
-         "kind": "choose",
-         "prompt_zh": "选一选：华人 / 华侨 / 华裔 / 移民。每个词用一次。",
-         "prompt_en": "Choose the right word for each sentence. Use each word once.",
-         "stem_zh": [
-          "他在外国住了二十年，可是国籍还是中国的，他是＿＿。",
-          "我在这里出生，父母来自中国。说得最准的一个词是＿＿。",
-          "他们的爷爷那一代人就来了，他们是早期的＿＿。",
-          "文化上是中国人，住在哪个国家都可以，这样的人叫＿＿。"
-         ],
-         "options": [
-          "华人",
-          "华侨",
-          "华裔",
-          "移民"
-         ],
-         "answer": [
-          "华侨",
-          "华裔",
-          "移民",
-          "华人"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 6,
-         "kind": "true_false",
-         "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
-         "prompt_en": "Read the text. Tick if true, cross if false.",
-         "stem_zh": [
-          "明明是在运动会上被问“你是哪里人”的。",
-          "小红是在澳大利亚出生的。",
-          "“华侨”是长期住在外国的中国人。",
-          "王老师说，身份是一张证书，要去考试、要合格。",
-          "王老师说，融合是两样东西合在一起，产生新的东西。",
-          "明明最后说：“我在这里出生，我家从广东来。”",
-          "小红在北京出生，七岁来到澳大利亚。"
-         ],
-         "answer": [
-          "✓",
-          "✗",
-          "✓",
-          "✗",
-          "✓",
-          "✓",
-          "✓"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 7,
          "kind": "reorder",
          "prompt_zh": "把词排成一句话。",
          "prompt_en": "Put the words in order to make a sentence.",
          "stem_zh": [
           [
-           "国家",
-           "澳大利亚",
-           "移民",
-           "一个",
-           "是"
+           "不是",
+           "身份",
+           "一张证书"
           ],
           [
-           "广东",
-           "根",
-           "我们家",
-           "在",
-           "的"
+           "既",
+           "在这里",
+           "长大",
+           "也",
+           "从那边来",
+           "你"
           ],
           [
            "融合",
@@ -11184,41 +11255,74 @@
           ]
          ],
          "answer": [
-          "澳大利亚是一个移民国家。",
-          "我们家的根在广东。",
+          "身份不是一张证书。",
+          "你既在这里长大，也从那边来。",
           "两种文化在这里融合了。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "两种语序都对：两种文化在这里融合了 / 在这里两种文化融合了。",
           "en": "Either word order is correct: 两种文化在这里融合了 / 在这里两种文化融合了."
-         }
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
+        },
+        {
+         "n": 6,
+         "kind": "write_sentence",
+         "label_zh": "既……也……",
+         "prompt_zh": "第5题的第二句用了“既……也……”。照这个样子，用下面的词各写一句话，说一说你自己或者一个朋友。",
+         "prompt_en": "Item 5, sentence 2 uses 既……也……. Following that model, write one sentence with each word, about yourself or a friend.",
+         "stem_zh": [
+          "语言",
+          "家人",
+          "节日",
+          "朋友"
+         ],
+         "answer": [
+          "我既会说中文，也会说英文。",
+          "我既在这里长大，也有一个中国的家。",
+          "我们家既过春节，也过中秋节。",
+          "我的朋友既有中国人，也有澳洲人。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。“既”和“也”连起两样都有的事，两部分要对得上。",
+          "en": "Sample answers. 既 and 也 join two things that are both true, and the two parts should match in form."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 5
+        },
+        {
+         "n": 7,
+         "kind": "true_false",
+         "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
+         "prompt_en": "Read the text. Tick if true, cross if false.",
+         "stem_zh": [
+          "明明是在运动会上被问“你是哪里人”的。",
+          "小红是在澳大利亚出生的。",
+          "“华侨”是长期住在外国的中国人。",
+          "王老师说，身份是一张证书，要去考试、要合格。",
+          "王老师说，融合是两样东西合在一起，产生新的东西。",
+          "明明最后说：“我在这里出生，我家从广东来。”",
+          "王老师说，我们大多数人是华侨。"
+         ],
+         "answer": [
+          "✓",
+          "✗",
+          "✓",
+          "✗",
+          "✓",
+          "✓",
+          "✗"
+         ],
+         "stream": "core",
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 8,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。和同学一起做。",
-         "prompt_en": "Ask and answer with a partner.",
-         "stem_zh": [
-          "你在哪里出生？你家里的人是从哪里来的？",
-          "你家里说几种话？在什么时候说哪一种？",
-          "你们家有哪些从那边带过来的习惯？",
-          "有人问你“你是哪里人”，你现在会怎么答？"
-         ],
-         "answer": [
-          "我在……出生，我家里的人是从……来的。",
-          "我们家说……和……，在……的时候说……。",
-          "我们家过……，也……。",
-          "我会说：我在……出生，我家从……来。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。好的回答要说出一个具体的身份词，并且说明为什么用这个词最准确。",
-          "en": "Marking guide: a strong answer picks one of the identity words and says why it is the most exact one."
-         }
-        },
-        {
-         "n": 9,
          "kind": "read_answer",
          "prompt_zh": "读一读，用中文回答问题。",
          "prompt_en": "Read the passage and answer in Chinese.",
@@ -11235,62 +11339,162 @@
           "一个是他的儿女在这里，一个是他做了三十年饭的地方在这里。",
           "“回去看一看”说的是故乡，“家在这里”说的是他自己的生活。这两样可以放在一起，不用选一个。"
          ],
-         "stream": "L"
+         "stream": "L",
+         "purpose": "UR",
+         "skill": "读写"
+        },
+        {
+         "n": 9,
+         "kind": "translate",
+         "prompt_zh": "读一读课文里的这几句话，用英文说出它们的意思。",
+         "prompt_en": "Read these lines from the text and say what they mean in English.",
+         "stem_zh": [
+          "两边都对，两边也都不太对。",
+          "人也一样，你说的话、你家里的饭、你过的节日，都是根。",
+          "融合不是把一个东西变成另一个东西，而是两样东西合在一起，产生一样新的东西。",
+          "我在这里出生，我家从广东来，这两句都是真的。"
+         ],
+         "answer": [
+          "Both sides are right, and neither is quite right.",
+          "People are the same: the language you speak, the food at home, the festivals you keep are all roots.",
+          "Blending doesn't turn one thing into another; it puts two things together and makes something new.",
+          "I was born here and my family comes from Guangdong: both statements are true."
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生用英文口头说，意思对就可以，不用一个词一个词地翻。",
+          "en": "Sample answers. Students say the meaning in English; accept any rendering that keeps the meaning, not a word-for-word translation."
+         },
+         "stream": "core",
+         "purpose": "MZ",
+         "skill": "读写"
         },
         {
          "n": 10,
+         "kind": "ask_answer",
+         "prompt_zh": "问一问，答一答。和同学一起做。",
+         "prompt_en": "Ask and answer with a partner.",
+         "stem_zh": [
+          "你觉得自己哪些地方和这里的人一样，哪些地方和你家里的人一样？",
+          "你家里说几种话？在什么时候说哪一种？",
+          "在家里和在学校，你有什么不一样？",
+          "有人问你“你是哪里人”，你现在会怎么答？"
+         ],
+         "answer": [
+          "我觉得……和这里的人一样，……和我家里的人一样。",
+          "我们家说……和……，在……的时候说……。",
+          "在家里我……，在学校我……。",
+          "我会说：我在……出生，我家从……来。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。好的回答要说出一件具体的事，不用选一个“对”的答案。",
+          "en": "Marking guide: a strong answer gives one concrete thing; there is no single 'right' answer."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
+        },
+        {
+         "n": 11,
          "kind": "write_sentence",
-         "prompt_zh": "用下面的词各写一句话：身份 · 移民 · 融合 · 家乡 · 属于 · 自己 · 认识",
+         "prompt_zh": "用下面的词各写一句话：身份 · 移民 · 融合 · 家乡 · 属于",
          "prompt_en": "Write one sentence with each word.",
          "stem_zh": [
           "身份",
           "移民",
           "融合",
           "家乡",
-          "属于",
-          "自己",
-          "认识"
+          "属于"
          ],
          "answer": [
           "我的身份是两样都有：我是澳大利亚人，也是华裔。",
           "我们家是三十年前移民来的。",
           "两种文化在这个城市里融合了。",
           "我爸爸的家乡在广东。",
-          "这本书属于图书馆，不是我的。",
-          "这件事你自己决定。",
-          "我认识很多从广东来的华人。"
+          "这本书属于图书馆，不是我的。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。每一句用上所给的词，意思对、句子通顺就可以。",
           "en": "Sample answers. Each sentence should use the given word and be correct in meaning and read smoothly."
-         }
-        },
-        {
-         "n": 11,
-         "kind": "translate",
-         "prompt_zh": "翻译成中文。",
-         "prompt_en": "Translate into Chinese.",
-         "stem_en": [
-          "Everyone should respect other people's cultures.",
-          "Our family's roots are in Guangdong.",
-          "Identity is not a certificate: nobody has to examine you or give you a mark.",
-          "You grew up here, and you also came from over there — both are true."
-         ],
-         "answer": [
-          "每个人都应该尊重别人的文化。",
-          "我们家的根在广东。",
-          "身份不是一张证书，不需要你去考试，也不需要谁给你打分。",
-          "你在这里长大，也从那边来——这两件事都是真的。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。意思对、语序对就可以。",
-          "en": "Sample answers. Accept any answer that is correct in meaning and in word order."
-         }
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 12,
+         "kind": "translate",
+         "prompt_zh": "你的同学不会说中文，他想问一位从中国来的老奶奶几个问题。请你用中文帮他问（可以请一个同学做奶奶）。",
+         "prompt_en": "A classmate who doesn't speak Chinese wants to ask an elderly woman from China some questions. Ask them for your classmate in Chinese (a partner can play the grandmother).",
+         "stem_en": [
+          "Where were you born?",
+          "How old were you when you came to Australia?",
+          "What was the hardest thing to get used to in the first year?",
+          "Does your hometown still feel like home?"
+         ],
+         "answer": [
+          "您是在哪里出生的？",
+          "您来澳大利亚的时候多大？",
+          "第一年您最不习惯的是什么？",
+          "您现在还把家乡当成自己的家吗？"
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生口头问，意思对、语序对就可以；对老人要用“您”。",
+          "en": "Sample answers. Asked aloud. Accept any question correct in meaning and word order; 您 is expected when addressing an older person."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 13,
+         "kind": "ask_answer",
+         "label_zh": "说一说你的看法",
+         "prompt_zh": "和第10题的同学一起讨论，每个人都要说出理由。",
+         "prompt_en": "Discuss with your partner from item 10. Each person gives reasons.",
+         "stem_zh": [
+          "有人问“你本来是哪里人”，你觉得这样问有没有问题？为什么？",
+          "你觉得一个人可以有两个家乡吗？为什么？",
+          "在外国长大的孩子，一定要会说中文吗？为什么？"
+         ],
+         "answer": [
+          "我觉得要看他怎么问。如果他是想多了解我，就没有问题。",
+          "我觉得可以，因为我在这里长大，我家人在那边出生。",
+          "我觉得不一定，可是会说中文，就能和爷爷奶奶说话。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。好的回答要说出自己的真实想法，不用选一个“对”的答案。",
+          "en": "Marking guide: a strong answer states the student's own view; there is no single correct answer."
+         },
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "follows": 10
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "我的名字的故事",
+         "prompt_zh": "向全班说一说你的名字的故事（一分钟）：你的名字是谁起的？有什么意思？你喜欢吗？它跟你的身份有什么关系？",
+         "prompt_en": "Tell the class the story of your name (one minute): who chose it, what it means, whether you like it, and how it relates to your identity.",
+         "stem_zh": [
+          "我的名字叫……",
+          "这个名字是……起的",
+          "它的意思是……",
+          "我觉得……"
+         ],
+         "answer": [
+          "我的中文名字叫安安。这个名字是我奶奶起的。“安”的意思是平安，奶奶希望我在这里过得平平安安。我的英文名字是我爸爸起的。在学校，大家叫我的英文名字；在家里，奶奶叫我“安安”。我觉得两个名字都是我：一个说我从哪里来，一个说我在哪里长大。"
+         ],
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有说名字的来历和意思，最后有没有说自己的感觉；说的时候看着听的人。",
+          "en": "Open task. Check for the origin and meaning of the name and a closing personal feeling; the speaker looks at the audience."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说"
+        },
+        {
+         "n": 15,
          "kind": "write_paragraph",
          "prompt_zh": "写一段话（十四到十六句）：《我是哪里人》。先说一说你自己：在哪里出生、家里的人从哪里来、家里说什么话。再说一说有人这样问你的时候，你以前是怎么答的，现在又想怎么答。最后用“既……也……”写一句，说清楚你自己的想法。",
          "prompt_en": "Write 14 to 16 sentences on 'Where am I from'. Start with yourself: where you were born, where your family came from, what is spoken at home. Then say how you used to answer that question and how you would answer it now. Finish with one sentence using 既…也… that states your own position clearly.",
@@ -11304,67 +11508,23 @@
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。先数一数句数（十四到十六句），再看每一句是不是完整、用的字词对不对。",
           "en": "An open task with no single answer. Count the sentences first (14 to 16), then mark for complete sentences and correct use of the unit language."
-         }
-        },
-        {
-         "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "既……也……",
-         "prompt_zh": "用“既……也……”写一句话，说一说你自己或者一个朋友。",
-         "prompt_en": "Write a sentence with 既……也…… about yourself or a friend.",
-         "stem_zh": [
-          "语言",
-          "家人",
-          "节日",
-          "朋友"
-         ],
-         "answer": [
-          "我既会说中文，也会说英文。",
-          "我既在这里长大，也有一个中国的家。",
-          "我们家既过春节，也过中秋节。",
-          "我的朋友既有中国人，也有澳洲人。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。“既”和“也”连起两样都有的事，两部分要对得上。",
-          "en": "Sample answers. 既 and 也 join two things that are both true, and the two parts should match in form."
-         }
-        },
-        {
-         "n": 14,
-         "kind": "ask_answer",
-         "label_zh": "说一说你的看法",
-         "prompt_zh": "和同学说一说，每个人要说出理由。",
-         "prompt_en": "Discuss with a partner. Each person gives reasons.",
-         "stem_zh": [
-          "有人问你“你是哪里人”，你觉得这个问题怎么样？",
-          "你家里说什么话？你说得怎么样？",
-          "你觉得一个人可以有两个家乡吗？为什么？"
-         ],
-         "answer": [
-          "我觉得这个问题没有错，可是要看那个人怎么问。",
-          "我家里说中文，可是我说得不太好。",
-          "我觉得可以，因为我在这里长大，我家人在那边出生。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。好的回答要说出自己的真实想法，不用选一个“对”的答案。",
-          "en": "Marking guide: a strong answer states the student's own view; there is no single correct answer."
-         }
+         "purpose": "WT",
+         "skill": "读写"
         },
         {
-         "n": 15,
+         "n": 16,
          "kind": "write_paragraph",
          "label_zh": "给报纸的一封读者来信",
-         "prompt_zh": "写一封读者来信（十到十二句）：报纸上有一个人说，在国外长大的孩子应该只说当地的话。写信说一说你的看法。",
-         "prompt_en": "Write a reader's letter of 10 to 12 sentences: a newspaper article says children raised abroad should speak only the local language. Give your view.",
+         "prompt_zh": "报纸上有一封读者来信说，在国外长大的孩子应该只说当地的话。用你在第15题里想清楚的看法，也给报纸的编辑写一封读者来信（十到十二句），说说你的看法。",
+         "prompt_en": "A reader's letter in a newspaper says children raised abroad should speak only the local language. Drawing on what you worked out in item 15, write your own letter of 10 to 12 sentences to the editor, giving your view.",
          "stem_zh": [
           "编辑，您好：",
-          "我读了你们报纸上的一条新闻《……》。",
+          "我读了你们报纸上的一封读者来信。",
           "我的看法是……",
           "我这样想，是因为……",
           "希望……"
@@ -11372,32 +11532,14 @@
          "answer": [
           "开放题，答案不唯一。"
          ],
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看读者来信的格式，看看有没有先说对那封信的看法，再说理由。",
+          "en": "Open task. Check the letter-to-the-editor format, and that the view on the other letter comes before the reasons."
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "开放题，答案不唯一。看读者来信的格式，看看有没有先说对这个人的话的看法，再说理由。",
-          "en": "Open task. Check the letter-to-the-editor format, and that the view on the article comes before the reasons."
-         }
-        },
-        {
-         "n": 16,
-         "kind": "write_paragraph",
-         "label_zh": "我的名字的故事",
-         "prompt_zh": "写一段话（八到十句）：你的名字是谁起的？有什么意思？你喜欢吗？你的名字跟你的身份有什么关系？",
-         "prompt_en": "Write 8 to 10 sentences: who chose your name, what it means, whether you like it, and how it relates to your identity.",
-         "stem_zh": [
-          "我的名字叫……",
-          "这个名字是……起的",
-          "它的意思是……",
-          "我觉得……"
-         ],
-         "answer": [
-          "开放题，答案不唯一。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "开放题，答案不唯一。看有没有说名字的来历和意思，最后有没有说自己的感觉。",
-          "en": "Open task. Check for the origin and meaning of the name, and a closing personal feeling."
-         }
+         "purpose": "WT",
+         "skill": "读写",
+         "follows": 15
         }
        ]
       },
@@ -11480,8 +11622,8 @@
           },
           {
            "day": 2,
-           "task_zh": "写三句话：你觉得一个人到了一个新的国家，最不习惯的是什么？",
-           "task_en": "Write three sentences: what do you think a person finds hardest to get used to on arriving in a new country?"
+           "task_zh": "用中文说三句话：你觉得一个人到了一个新的国家，最不习惯的是什么？",
+           "task_en": "Say three sentences in Chinese: what do you think a person finds hardest to get used to on arriving in a new country?"
           },
           {
            "day": 3,
@@ -11495,8 +11637,8 @@
           },
           {
            "day": 5,
-           "task_zh": "写三句话：你家里的人的家乡在哪里？那里有什么，这里没有？",
-           "task_en": "Write three sentences: where is your family's home town, and what does it have that here does not?"
+           "task_zh": "用中文说三句话：你家里的人的家乡在哪里？那里有什么，这里没有？",
+           "task_en": "Say three sentences in Chinese: where is your family's home town, and what does it have that here does not?"
           }
          ]
         },
@@ -11525,8 +11667,8 @@
           },
           {
            "day": 5,
-           "task_zh": "写第十二题的《我是哪里人》，下个星期六带来读给同学听。",
-           "task_en": "Write 'Where am I from' — the same length as exercise 12 (14 to 16 sentences) — and bring it next Saturday to read to the class."
+           "task_zh": "写第十五题的《我是哪里人》，下个星期六带来读给同学听。",
+           "task_en": "Finish exercise 15, 'Where am I from' (14 to 16 sentences), and bring it next Saturday to read to the class."
           }
          ]
         }
@@ -11847,36 +11989,20 @@
         "以后",
         "从小",
         "别人",
+        "同意",
         "手艺",
         "音乐",
-        "录音",
         "电影",
         "真的",
         "马上",
+        "讨论",
         "问题",
         "题目",
         "看法",
-        "文化",
-        "汉字",
-        "华",
         "留",
-        "薪水",
-        "退休",
-        "跨文化",
-        "认识",
         "自己",
         "身份",
-        "国籍",
-        "移民",
-        "华人",
-        "华侨",
-        "华裔",
-        "祖国",
         "家乡",
-        "异乡",
-        "融合",
-        "彼此",
-        "尊重",
         "拿"
        ],
        "recycle_pinyin": [
@@ -11885,8 +12011,6 @@
         "",
         "",
         "",
-        "",
-        "lùyīn",
         "",
         "",
         "",
@@ -11897,20 +12021,6 @@
         "",
         "",
         "liú",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
         "",
         "",
         "",
@@ -12762,6 +12872,17 @@
          "kind": "listen_answer",
          "prompt_zh": "听一听，指一指，再答一答。老师读几句话，你先指出听到的词，再回答两个问题。",
          "prompt_en": "Listen, point, then answer. Your teacher reads several sentences: point to the words you hear, then answer two questions.",
+         "script_zh": [
+          "昨天晚上，我在家里读了一篇很短的散文。",
+          "里面没有一句说“难过”，只写了一个人在下雨的车站等了很久。",
+          "可是我读完以后，心里很难过。",
+          "我想，这就是王老师说的描写。",
+          "我把最喜欢的一句写在本子上，想照着它也写一句。"
+         ],
+         "questions_zh": [
+          "这篇散文里写了什么？",
+          "“我”读完以后怎么样？"
+         ],
          "options": [
           "文学",
           "艺术",
@@ -12771,20 +12892,16 @@
           "散文"
          ],
          "answer": [
-          "说的是文学和艺术。",
-          "不是把话说完，是让读的人自己看见。"
+          "写了一个人在下雨的车站等了很久。",
+          "“我”心里很难过，还想照着最喜欢的一句也写一句。"
          ],
+         "answer_note": {
+          "zh": "要指出的词：散文、描写（文学、艺术、比喻、韵律没有读到）。问题的答案见上。",
+          "en": "Words to point to: 散文, 描写 (文学, 艺术, 比喻, 韵律 are not read). Answers to the questions are above."
+         },
          "stream": "core",
-         "script_zh": [
-          "我们这一课说的是文学和艺术。",
-          "王老师说，好的描写不是把话说完，是让读的人自己看见。",
-          "她写了两句：他很想家；他看见床前一片白，以为是霜。",
-          "我读了以后，也想写一句我自己看见的。"
-         ],
-         "questions_zh": [
-          "这一课说的是什么？",
-          "王老师说，好的描写是什么样的？"
-         ]
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 2,
@@ -12830,58 +12947,19 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
         },
         {
          "n": 3,
          "kind": "choose",
-         "prompt_zh": "选一选：描写 · 感动 · 想象 · 优秀。每个词用一次。",
+         "prompt_zh": "选一选：描写 · 优秀 · 散文 · 感动 · 比喻 · 想象 · 韵律。每个词用一次。",
          "prompt_en": "Choose the right word for each sentence. Use each word once.",
          "stem_zh": [
-          "这一段文字把下雨的早上＿＿得很清楚，我好像看见了一样。",
           "读到这一句，我很＿＿，差点儿哭了出来。",
           "读这本书的时候，我一直在＿＿书里的情景。",
-          "这是一篇很＿＿的散文，老师常常拿来做例子。"
-         ],
-         "options": [
-          "描写",
-          "感动",
-          "想象",
-          "优秀"
-         ],
-         "answer": [
-          "描写",
-          "感动",
-          "想象",
-          "优秀"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 4,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填。",
-         "prompt_en": "Fill in each blank.",
-         "stem_zh": [
-          "这两句押＿＿，读起来很好听。",
-          "这一句写得很＿＿，可是我不知道好在哪儿。",
-          "这一＿＿话有五句，我读了三遍。",
-          "散文没有韵，可是也有＿＿。"
-         ],
-         "answer": [
-          "韵",
-          "美",
-          "段",
-          "律"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 5,
-         "kind": "choose",
-         "prompt_zh": "选一选：描写 / 比喻 / 韵律 / 散文。每个词用一次。",
-         "prompt_en": "Choose the right word for each sentence. Use each word once.",
-         "stem_zh": [
+          "这是一篇很＿＿的散文，老师常常拿来做例子。",
           "把一样东西说成别的东西，这叫＿＿。",
           "古诗读起来好听，是因为它有＿＿。",
           "不说“他很想家”，只写他看见的那一地的白，这叫＿＿。",
@@ -12889,52 +12967,59 @@
          ],
          "options": [
           "描写",
+          "优秀",
+          "散文",
+          "感动",
           "比喻",
-          "韵律",
-          "散文"
+          "想象",
+          "韵律"
          ],
          "answer": [
+          "感动",
+          "想象",
+          "优秀",
           "比喻",
           "韵律",
           "描写",
           "散文"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写"
         },
         {
-         "n": 6,
-         "kind": "true_false",
-         "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
-         "prompt_en": "Read the text. Tick if true, cross if false.",
+         "n": 4,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填。",
+         "prompt_en": "Fill in each blank.",
          "stem_zh": [
-          "王老师说，会背一首诗就是读明白了它。",
-          "王老师说，好的描写是让读的人自己看见。",
-          "小红说，歌词里也有很多比喻。",
-          "王老师说，散文没有韵，所以也没有律。",
-          "小红最后写下的一行是：“好”是说得出道理的。"
+          "这首诗第二句和第四句押＿＿。",
+          "我喜欢画画，所以选了＿＿术课。",
+          "这一＿＿话有五句，我读了三遍。",
+          "散文不用格＿＿，可是也有自己的节奏。"
          ],
          "answer": [
-          "✗",
-          "✓",
-          "✓",
-          "✗",
-          "✓"
+          "韵",
+          "美",
+          "段",
+          "律"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
-         "n": 7,
+         "n": 5,
          "kind": "reorder",
          "prompt_zh": "把词排成一句话。",
          "prompt_en": "Put the words in order to make a sentence.",
          "stem_zh": [
           [
-           "自己",
-           "让",
-           "是",
-           "看见",
-           "好的描写",
-           "读的人"
+           "他",
+           "跑起来",
+           "好像",
+           "风",
+           "一样"
           ],
           [
            "押韵",
@@ -12944,47 +13029,73 @@
            "所以"
           ],
           [
-           "也",
-           "散文",
-           "有",
-           "韵",
-           "律",
-           "没有",
-           "可是"
+           "我的心",
+           "一间",
+           "是",
+           "空房子"
           ]
          ],
          "answer": [
-          "好的描写是让读的人自己看见。",
+          "他跑起来好像风一样。",
           "这两句押韵，所以读起来很好听。",
-          "散文没有韵，可是也有律。"
+          "我的心是一间空房子。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
+        },
+        {
+         "n": 6,
+         "kind": "write_sentence",
+         "label_zh": "比喻",
+         "prompt_zh": "第5题的第一句用了“好像……一样”。照这个样子，用“像……一样”或者“好像……”各写一句话。",
+         "prompt_en": "Item 5, sentence 1 uses 好像……一样. Following that model, write a comparison for each prompt with 像……一样 or 好像…….",
+         "stem_zh": [
+          "月亮",
+          "朋友",
+          "一天的时间",
+          "读书"
+         ],
+         "answer": [
+          "天上的月亮像一个大月饼。",
+          "朋友好像一个大房子，天冷的时候，你可以进去。",
+          "一天的时间好像水一样，一下子就流走了。",
+          "读书好像和一个很老的朋友说话。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。比喻要让读的人看见那个东西，不要只是说“很好”。",
+          "en": "Sample answers. A simile should let the reader see the thing, not just call it good."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 5
+        },
+        {
+         "n": 7,
+         "kind": "true_false",
+         "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
+         "prompt_en": "Read the text. Tick if true, cross if false.",
+         "stem_zh": [
+          "明明说，古诗他读不懂。",
+          "王老师说，好的描写是让读的人自己看见。",
+          "小红说，歌词里也有很多比喻。",
+          "王老师说，散文不押韵，所以读起来没有节奏。",
+          "小红最后写下的一行是：“好”是说得出道理的。"
+         ],
+         "answer": [
+          "✗",
+          "✓",
+          "✓",
+          "✗",
+          "✓"
+         ],
+         "stream": "core",
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 8,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。和同学一起做。",
-         "prompt_en": "Ask and answer with a partner.",
-         "stem_zh": [
-          "你最喜欢的一首歌是哪一首？歌词里哪一句最好？好在哪儿？",
-          "你会背的古诗里，哪一首你觉得最美？",
-          "你读过的书里，有没有一段话让你感动过？说一说。",
-          "你写东西的时候，是先想好再写，还是一边写一边想？"
-         ],
-         "answer": [
-          "我最喜欢的是……，最好的一句是……，因为……。",
-          "我觉得最美的是……，它写的是……。",
-          "有／没有。让我感动的是……，因为……。",
-          "我是先……的，因为……。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。好的回答要指出作品里的一处——一个词、一个比喻、一个韵脚——不是只说自己的感受。",
-          "en": "Marking guide: a strong answer points at something in the line itself — a word, a comparison, a rhyme — not at how the song makes them feel."
-         }
-        },
-        {
-         "n": 9,
          "kind": "read_answer",
          "prompt_zh": "读一读，用中文回答问题。",
          "prompt_en": "Read the passage and answer in Chinese.",
@@ -13001,10 +13112,62 @@
           "因为爷爷说写字不是为了写得好，写的时候心是安的，这就行了。",
           "因为写字的那十分钟是我一天里最喜欢的。这一课说“好”要说得出道理；爷爷的道理不在字上，在写字的人身上。"
          ],
-         "stream": "L"
+         "stream": "L",
+         "purpose": "UR",
+         "skill": "读写"
+        },
+        {
+         "n": 9,
+         "kind": "translate",
+         "prompt_zh": "读一读课文里的这几句话，用英文说出它们的意思。",
+         "prompt_en": "Read these lines from the text and say what they mean in English.",
+         "stem_zh": [
+          "写诗是一种艺术，也是一种表达。",
+          "好的句子，是把你心里有过的感觉写出来。",
+          "你会说了，你就多了一个自己。",
+          "“好”是说得出道理的。"
+         ],
+         "answer": [
+          "Writing poetry is an art, and also a way of expressing yourself.",
+          "A good sentence puts into words a feeling you have actually had.",
+          "Once you can put it into words, you have gained another self.",
+          "If something is good, you can say why."
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生用英文口头说，意思对就可以，不用一个词一个词地翻。",
+          "en": "Sample answers. Students say the meaning in English; accept any rendering that keeps the meaning, not a word-for-word translation."
+         },
+         "stream": "core",
+         "purpose": "MZ",
+         "skill": "读写"
         },
         {
          "n": 10,
+         "kind": "ask_answer",
+         "prompt_zh": "问一问，答一答。和同学一起做。",
+         "prompt_en": "Ask and answer with a partner.",
+         "stem_zh": [
+          "你最喜欢的一首歌是哪一首？歌词里哪一句最好？好在哪儿？",
+          "你会背的古诗里，哪一首你觉得最美？",
+          "你读过的书里，有没有一段话让你感动过？说一说。",
+          "你写东西的时候，是先想好再写，还是一边写一边想？"
+         ],
+         "answer": [
+          "我最喜欢的是……，最好的一句是……，因为……。",
+          "我觉得最美的是……，它写的是……。",
+          "有／没有。让我感动的是……，因为……。",
+          "我是先……的，因为……。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。好的回答要指出作品里的一处——一个词、一个比喻、一个韵脚——不是只说自己的感受。",
+          "en": "Marking guide: a strong answer points at something in the line itself — a word, a comparison, a rhyme — not at how the song makes them feel."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
+        },
+        {
+         "n": 11,
          "kind": "write_sentence",
          "prompt_zh": "用下面的词各写一句话：描写 · 比喻 · 想象 · 感动 · 表达",
          "prompt_en": "Write one sentence with each word.",
@@ -13022,37 +13185,90 @@
           "这一篇散文让我很感动。",
           "这一句把他的心情表达得很好。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。每一句用上所给的词，意思对、句子通顺就可以。",
           "en": "Sample answers. Each sentence should use the given word and be correct in meaning and read smoothly."
-         }
-        },
-        {
-         "n": 11,
-         "kind": "translate",
-         "prompt_zh": "翻译成中文。",
-         "prompt_en": "Translate into Chinese.",
-         "stem_en": [
-          "Good description does not finish the sentence for you — it lets you see it yourself.",
-          "These two lines rhyme, so they are easy to remember.",
-          "Prose does not rhyme, but good prose has its own measure.",
-          "This poem has no beautiful words in it at all, and it moved me."
-         ],
-         "answer": [
-          "好的描写不是把话说完，是让你自己看见。",
-          "这两句押韵，所以很好背。",
-          "散文没有韵，可是好的散文也有律。",
-          "这首诗里一个好看的词也没有，可是它让我很感动。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。意思对、语序对就可以。",
-          "en": "Sample answers. Accept any answer that is correct in meaning and in word order."
-         }
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 12,
+         "kind": "translate",
+         "prompt_zh": "你的同学不会说中文。他读了一首中文诗的英文翻译，想把下面的话告诉王老师。请你用中文说给王老师听。",
+         "prompt_en": "A classmate who doesn't speak Chinese has read an English translation of a Chinese poem and wants Teacher Wang to know the following. Say it to her in Chinese.",
+         "stem_en": [
+          "I like the third line of this poem best.",
+          "It never says he misses home, but I can feel it.",
+          "The moon in this line is like an old friend.",
+          "Because it rhymes, I remembered it after reading it twice."
+         ],
+         "answer": [
+          "这首诗里，我最喜欢第三句。",
+          "它没有说他想家，可是我感觉得到。",
+          "这一句里的月亮像一个老朋友。",
+          "因为它押韵，我读了两遍就记住了。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生口头说，意思对、语序对就可以。",
+          "en": "Sample answers. Said aloud. Accept any answer that is correct in meaning and in word order."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 13,
+         "kind": "ask_answer",
+         "label_zh": "说一说你的看法",
+         "prompt_zh": "和第10题的同学一起讨论，每个人都要说出理由。",
+         "prompt_en": "Discuss with your partner from item 10. Each person gives reasons.",
+         "stem_zh": [
+          "王老师说，“我很难过”不如“那天我一个人在球场上坐到人都走了”。你同意吗？为什么？",
+          "你觉得歌词算不算文学？为什么？",
+          "我们又不是诗人，学写诗有什么用？"
+         ],
+         "answer": [
+          "我同意，因为第二句让我自己看见了，我就感觉到了。",
+          "我觉得算，因为好的歌词也有比喻和韵律。",
+          "写诗能让我们把心里的感觉说出来。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。好的回答要有看法，也要有一个具体的例子，不要只说“很美”。",
+          "en": "Marking guide: a strong answer has a view and a specific example, not just \"beautiful\"."
+         },
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "follows": 10
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "一分钟的介绍",
+         "prompt_zh": "向全班说一说一首歌、一部电影或者一本书（一分钟）：先说它是什么，再说你喜欢什么、不喜欢什么，最后说你想不想让大家也去看、去听。",
+         "prompt_en": "Talk to the class for one minute about a song, film or book: what it is, what you like and dislike about it, and whether you would want others to see or hear it.",
+         "stem_zh": [
+          "我想说一说……",
+          "它讲的是……",
+          "我喜欢……，因为……",
+          "不过……",
+          "我想／不想让大家也……"
+         ],
+         "answer": [
+          "我想说一说一本书，叫《小王子》。它讲的是一个从很小的星球来的孩子。我喜欢里面的一句话：“真正重要的东西，眼睛是看不见的。”这一句没有一个难的字，可是我读了很多遍。不过，书的中间有一点长，我读得有点慢。我想让大家也去看，因为每个人读，都会看见不一样的东西。"
+         ],
+         "answer_note": {
+          "zh": "开放题，答案不唯一。看有没有说清它是什么，喜欢和不喜欢是不是各有理由，最后有没有说想不想让别人也看；说的时候看着听的人。",
+          "en": "Open task. Check that the work is identified, likes and dislikes each have a reason, and there is a closing recommendation; the speaker looks at the audience."
+         },
+         "stream": "L",
+         "purpose": "SP",
+         "skill": "听说"
+        },
+        {
+         "n": 15,
          "kind": "write_paragraph",
          "prompt_zh": "写一段话（十四到十六句）：《好在哪儿》。选一样作品——一首诗、一首歌、一篇散文、一张画、一段舞蹈都行。先用两三句说清它是什么、你是在哪里读到或者看到的。再说它好在哪儿：要说出一样看得见的东西，不要只说“很美”“很好”。最后写一句，说一说它和你自己有什么关系。",
          "prompt_en": "Write 14 to 16 sentences called 'Where the good lies'. Choose one work — a poem, a song, an essay, a painting, a dance. Take two or three sentences to say what it is and where you met it. Then say where the good lies: name something you can actually point to, not just 'beautiful' or 'good'. Finish with one sentence on what it has to do with you.",
@@ -13066,86 +13282,20 @@
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。先数一数句数（十四到十六句），再看每一句是不是完整、用的字词对不对。",
           "en": "An open task with no single answer. Count the sentences first (14 to 16), then mark for complete sentences and correct use of the unit language."
-         }
-        },
-        {
-         "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "比喻",
-         "prompt_zh": "用“像……一样”或者“好像……”写一句话。",
-         "prompt_en": "Write a simile with 像……一样 or 好像……",
-         "stem_zh": [
-          "月亮",
-          "朋友",
-          "一天的时间",
-          "读书"
-         ],
-         "answer": [
-          "月亮像一个大月饼在天上。",
-          "朋友好像一个大房子，天冷的时候，你可以进去。",
-          "一天的时间好像水一样，一下子就流走了。",
-          "读书好像和一个很老的朋友说话。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。比喻要让读的人看见那个东西，不要只是说“很好”。",
-          "en": "Sample answers. A simile should let the reader see the thing, not just call it good."
-         }
-        },
-        {
-         "n": 14,
-         "kind": "ask_answer",
-         "label_zh": "说一说你的看法",
-         "prompt_zh": "和同学说一说，每个人要说出理由。",
-         "prompt_en": "Discuss with a partner. Each person gives reasons.",
-         "stem_zh": [
-          "你最喜欢哪一首诗或者哪一首歌？",
-          "它好在哪儿？说出一样看得见或者听得见的东西。",
-          "读它的时候，你想起了什么？"
-         ],
-         "answer": [
-          "我最喜欢一首写月亮的诗。",
-          "它好在有一句话，我读了，好像看见了月亮。",
-          "读它的时候，我想起了很远的家。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。好的回答要说出一句具体的话，不要只说“很美”。",
-          "en": "Marking guide: a strong answer quotes a specific line, not just 'beautiful'."
-         }
-        },
-        {
-         "n": 15,
-         "kind": "write_paragraph",
-         "label_zh": "一篇短评",
-         "prompt_zh": "写一篇短评（十到十二句）：评一首歌、一部电影或者一本书。先说它是什么，再说你喜欢什么、不喜欢什么，最后你想不想让别人也看。",
-         "prompt_en": "Write a short review of 10 to 12 sentences of a song, film or book: what it is, what you like and dislike, and whether you recommend it.",
-         "stem_zh": [
-          "我想说一说……",
-          "它的故事是……",
-          "我喜欢……，因为……",
-          "不过……",
-          "我想／不想让别人也看……"
-         ],
-         "answer": [
-          "开放题，答案不唯一。"
-         ],
-         "stream": "L",
-         "answer_note": {
-          "zh": "开放题，答案不唯一。看有没有说清它是什么，喜欢和不喜欢是不是各有理由，最后有没有说想不想让别人也看。",
-          "en": "Open task. Check that the work is identified, likes and dislikes each have a reason, and there is a closing recommendation."
-         }
+         "purpose": "WT",
+         "skill": "读写"
         },
         {
          "n": 16,
          "kind": "write_paragraph",
          "label_zh": "仿写",
-         "prompt_zh": "写一段话（六到八句）：写一个你一个人的晚上。不要说“我很难过”，要写出看见的东西。",
-         "prompt_en": "Write 6 to 8 sentences about an evening you spent alone. Do not say 'I was sad'; write what you saw.",
+         "prompt_zh": "第15题你说了别人的作品好在哪儿。现在你自己来写：写一段话（六到八句），写你一个人过的一个晚上。不要直接说“我很难过”，要写出看得见、听得见的东西，让读的人自己感觉到。",
+         "prompt_en": "In item 15 you explained where the good lies in someone else's work. Now write your own: 6 to 8 sentences about an evening you spent alone. Do not say 'I was sad' outright; write what can be seen and heard, and let the reader feel it.",
          "stem_zh": [
           "那天晚上……",
           "我看见……",
@@ -13155,11 +13305,14 @@
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "开放题，答案不唯一。看有没有写出看得见、听得见的东西，而不是直接说感觉。",
           "en": "Open task. Check that what is seen and heard is written, rather than the feeling stated outright."
-         }
+         },
+         "stream": "core",
+         "purpose": "WT",
+         "skill": "读写",
+         "follows": 15
         }
        ]
       },
@@ -13290,8 +13443,8 @@
           },
           {
            "day": 5,
-           "task_zh": "写第十二题的《好在哪儿》，下个星期六带来读给同学听。",
-           "task_en": "Write 'Where the good lies' — the same length as exercise 12 (14 to 16 sentences) — and bring it next Saturday to read to the class."
+           "task_zh": "写第十五题的《好在哪儿》，下个星期六带来读给同学听。",
+           "task_en": "Finish exercise 15, 'Where the good lies' (14 to 16 sentences), and bring it next Saturday to read to the class."
           }
          ]
         }
@@ -13608,7 +13761,7 @@
         "以后",
         "别人",
         "同意",
-        "录音",
+        "饭馆",
         "真的",
         "手机",
         "跳舞",
@@ -13616,36 +13769,25 @@
         "题目",
         "办法",
         "想法",
+        "看法",
         "应该",
-        "汉字",
         "过去",
         "练习",
         "作业",
         "开始",
         "自己",
         "家乡",
-        "融合",
         "语言",
-        "尊重",
         "两种",
         "考试",
         "拿",
         "文学",
-        "艺术",
         "作品",
-        "表达",
         "描写",
-        "情景",
         "意思",
-        "优秀",
-        "句子",
         "一段话",
-        "散文",
-        "一篇",
         "韵律",
         "比喻",
-        "想象",
-        "感动",
         "声音"
        ],
        "recycle_pinyin": [
@@ -13655,7 +13797,7 @@
         "",
         "",
         "",
-        "lùyīn",
+        "",
         "",
         "",
         "",
@@ -13672,19 +13814,8 @@
         "",
         "",
         "",
-        "",
-        "",
         "liǎng zhǒng",
         "kǎoshì",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
         "",
         "",
         "",
@@ -14569,19 +14700,6 @@
          "kind": "listen_answer",
          "prompt_zh": "听一听，指一指，再答一答。老师读几句话，你先指出听到的词，再回答两个问题。",
          "prompt_en": "Listen, point, then answer. Your teacher reads several sentences: point to the words you hear, then answer two questions.",
-         "options": [
-          "演讲",
-          "准备",
-          "紧张",
-          "内容",
-          "总结",
-          "停顿"
-         ],
-         "answer": [
-          "演讲比赛，王老师让明明去。",
-          "他读得太快，两分钟就读完了，小红一句也没有记住。"
-         ],
-         "stream": "core",
          "script_zh": [
           "下个月学校有演讲比赛，王老师让我去。",
           "我准备了三天，第一遍读给小红听，两分钟就读完了。",
@@ -14592,103 +14710,81 @@
          "questions_zh": [
           "下个月学校有什么比赛？谁去？",
           "第一次读给小红听，出了什么问题？"
-         ]
+         ],
+         "options": [
+          "演讲",
+          "准备",
+          "紧张",
+          "内容",
+          "总结",
+          "停顿"
+         ],
+         "answer": [
+          "演讲比赛，王老师让“我”去。",
+          "“我”读得太快，两分钟就读完了，小红一句也没有记住。"
+         ],
+         "answer_note": {
+          "zh": "要指出的词：演讲、准备（紧张、内容、总结、停顿没有读到）。问题的答案见上。",
+          "en": "Words to point to: 演讲, 准备 (紧张, 内容, 总结, 停顿 are not read). Answers to the questions are above."
+         },
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 2,
          "kind": "match",
-         "prompt_zh": "连一连。",
-         "prompt_en": "Match the word to its meaning.",
+         "prompt_zh": "连一连：把词和它的中文意思连起来。",
+         "prompt_en": "Match each word to its meaning, explained in Chinese.",
          "pairs": [
           {
            "left": "演讲稿",
-           "right": "the script of a speech"
+           "right": "上台以前写好的、要说的话"
           },
           {
            "left": "根据",
-           "right": "grounds; evidence"
+           "right": "说一个看法的时候，用来说明它的真事"
           },
           {
            "left": "停顿",
-           "right": "a pause"
+           "right": "说话的时候中间停一下"
           },
           {
            "left": "总结",
-           "right": "to sum up"
+           "right": "最后把要说的话再说一遍"
           },
           {
            "left": "听众",
-           "right": "the audience"
+           "right": "听你说话的人"
           },
           {
            "left": "吸引",
-           "right": "to draw people in"
+           "right": "让人很想看、很想听"
           },
           {
            "left": "表演",
-           "right": "to perform; a performance"
+           "right": "在台上做给大家看"
           },
           {
            "left": "结束",
-           "right": "to end; to finish"
+           "right": "做完了，不再做下去"
           },
           {
            "left": "结果",
-           "right": "a result; in the end"
+           "right": "一件事最后怎么样了"
           },
           {
            "left": "总是",
-           "right": "always"
+           "right": "每一次都是这样"
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
         },
         {
          "n": 3,
-         "kind": "choose",
-         "prompt_zh": "选一选：开始 / 中间 / 最后。下面每一句，应该放在一篇三分钟演讲的哪一部分？每个词可以用两次。",
-         "prompt_en": "Choose 开始, 中间 or 最后: where does each of these belong in a three-minute speech? A word may be used twice.",
-         "options": [
-          "开始",
-          "中间",
-          "最后"
-         ],
-         "answer": [
-          "开始",
-          "中间",
-          "最后",
-          "中间"
-         ],
-         "stream": "core",
-         "stem_zh": [
-          "去年，我奶奶在医院里，医生说的话只有我一个人明白，医院的翻译来之前，是我一句一句说给她听的。（＿＿）",
-          "第二个例子，是我去年在中文学校做小老师的时候。（＿＿）",
-          "所以我说，中文对我不是一门功课，是一条回家的路。（＿＿）",
-          "第三个例子，是我奶奶住院的那件事。（＿＿）"
-         ]
-        },
-        {
-         "n": 4,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填。",
-         "prompt_en": "Fill in each blank.",
-         "stem_zh": [
-          "你说的话要有根＿＿，不能空着说。",
-          "最后一句是总＿＿，要好记。",
-          "演讲要有开头、中间和结尾，说话要有＿＿序。",
-          "这次演讲比赛，他最＿＿拿了第一名。"
-         ],
-         "answer": [
-          "据",
-          "结",
-          "顺",
-          "终"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 5,
          "kind": "choose",
          "prompt_zh": "选一选：例如 / 如果 / 其实 / 而且。每个词用一次。",
          "prompt_en": "Choose the right word for each sentence. Use each word once.",
@@ -14710,40 +14806,43 @@
           "例如",
           "其实"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写"
         },
         {
-         "n": 6,
-         "kind": "true_false",
-         "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
-         "prompt_en": "Read the text. Tick if true, cross if false.",
+         "n": 4,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填。",
+         "prompt_en": "Fill in each blank.",
          "stem_zh": [
-          "明明说完“大家好”，先说的是一件真事。",
-          "明明用了四个例子。",
-          "明明说，奶奶在医院里，医生说的话只有他一个人明白。",
-          "明明的演讲稿里，每个例子后面都写了“停一下”。",
-          "明明说，学中文只是为了考试。"
+          "你说的话要有根＿＿，不能空着说。",
+          "最后一句是总＿＿，要好记。",
+          "演讲要有开头、中间和结尾，说话要有＿＿序。",
+          "练了一个月，他＿＿于拿了第一名。"
          ],
          "answer": [
-          "✓",
-          "✗",
-          "✓",
-          "✓",
-          "✗"
+          "据",
+          "结",
+          "顺",
+          "终"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
-         "n": 7,
+         "n": 5,
          "kind": "reorder",
          "prompt_zh": "把词排成一句话。",
          "prompt_en": "Put the words in order to make a sentence.",
          "stem_zh": [
           [
+           "首先",
            "要",
-           "你说的话",
-           "根据",
-           "有"
+           "说",
+           "一件",
+           "真事"
           ],
           [
            "停",
@@ -14761,34 +14860,94 @@
           ]
          ],
          "answer": [
-          "你说的话要有根据。",
+          "首先要说一件真事。",
           "说完一个例子要停一下。",
           "清楚比好听更重要。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
+        },
+        {
+         "n": 6,
+         "kind": "write_sentence",
+         "label_zh": "首先、例如、而且、最后",
+         "prompt_zh": "第5题的第一句用了“首先”。照这个样子，用“首先、例如、而且、最后”写四句话，说一说你怎么准备一个演讲。",
+         "prompt_en": "Item 5, sentence 1 uses 首先. Following that model, write four sentences with 首先, 例如, 而且 and 最后 on how you prepare a speech.",
+         "stem_zh": [
+          "首先，……",
+          "……，例如……",
+          "而且，……",
+          "最后，……"
+         ],
+         "answer": [
+          "首先，我要想好第一句，第一句要说一件真的事。",
+          "中间要有三个例子，例如我自己看见过、做过的事。",
+          "而且，每说完一个例子，我都要停一下。",
+          "最后，我要回到开始的那件事，把它说完。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。四个词都要用上。“首先”和“最后”说先后，“例如”说例子，“而且”再加一点；四句话要照演讲的顺序：先说开头，再说中间，最后说结尾。",
+          "en": "Sample answers. All four words must be used: 首先 and 最后 mark order, 例如 gives an example and 而且 adds a point; the sentences follow the order of a speech: opening, middle, end."
+         },
+         "stream": "L",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 5
+        },
+        {
+         "n": 7,
+         "kind": "true_false",
+         "prompt_zh": "读课文，对的打“✓”，错的打“✗”。",
+         "prompt_en": "Read the text. Tick if true, cross if false.",
+         "stem_zh": [
+          "明明说完“大家好”，先说的是一件真事。",
+          "明明用了四个例子。",
+          "明明说，奶奶在医院里，医生说的话只有他一个人明白。",
+          "明明的演讲稿里，每个例子后面都写了“停一下”。",
+          "明明说，学中文只是为了考试。"
+         ],
+         "answer": [
+          "✓",
+          "✗",
+          "✓",
+          "✓",
+          "✗"
+         ],
+         "stream": "core",
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 8,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。和同学一起做。",
-         "prompt_en": "Ask and answer with a partner.",
+         "kind": "choose",
+         "prompt_zh": "第7题看的是课文说了什么，这一题看课文是怎么安排的：下面每一句，在明明演讲的哪一部分？选“开头”“中间”或者“结尾”。",
+         "prompt_en": "Item 7 checked what the text says; this item checks how it is built. Where in Mingming's speech does each line come: 开头 (opening), 中间 (middle) or 结尾 (end)?",
          "stem_zh": [
-          "你在很多人面前说过话吗？那一次你是怎么样的？",
-          "你紧张的时候，身上哪儿先知道？手？声音？还是别的？",
-          "如果给你三分钟，你最想讲的是哪一件事？为什么偏偏是这一件？",
-          "听别人讲话的时候，什么样的开头会让你想听下去？"
+          "去年，奶奶从中国来看我们。（＿＿）",
+          "小红的中文比我好，她教我写字，我教她打球。（＿＿）",
+          "我想做动画，中国和澳洲都有很多人看动画。（＿＿）",
+          "奶奶出院的时候，对我说：“你的中文，比药还有用。”（＿＿）"
+         ],
+         "options": [
+          "开头",
+          "中间",
+          "结尾"
          ],
          "answer": [
-          "说过／没有说过。那一次我……。",
-          "我紧张的时候，先是……。",
-          "我想讲……，因为……。",
-          "……样的开头会让我想听下去，因为……。"
+          "开头",
+          "中间",
+          "中间",
+          "结尾"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。好的开头要讲一件真实发生的事，不是先说题目。",
-          "en": "Marking guide: a strong answer describes an opening that gives a real incident rather than announcing a topic."
-         }
+          "zh": "第四句说的也是奶奶，可是在演讲的结尾：明明总结的时候回到了开头的那件事。",
+          "en": "Line 4 is about the grandmother too, but it comes at the end: Mingming returns to the opening incident in his summary."
+         },
+         "stream": "core",
+         "purpose": "UT",
+         "skill": "读写",
+         "follows": 7
         },
         {
          "n": 9,
@@ -14799,86 +14958,46 @@
          "questions_zh": [
           "这一场辩论的题目是什么？“我”在哪一边？",
           "“我”开始的时候为什么很有信心？后来出了什么问题？",
-          "反方的同学说的是什么？说完以后，台下的人怎么样？",
+          "那一边的同学说的是什么？说完以后，下面的人怎么样？",
           "老师说的“想法”和“根据”，不一样在哪儿？你同意吗？"
          ],
          "answer": [
           "题目是中文学校应该不应该有作业，“我”在说不应该的那一边。",
           "因为我准备了很多话。可是我一站起来就都说完了，只用了一分钟。",
-          "他说他去年一年没有做过作业，一年下来自己也不知道学会了什么。他说完就坐下了，台下很多人在想。",
+          "他说他去年一年没有做过作业，一年下来自己也不知道学会了什么。他说完就坐下了，下面很多人在想。",
           "想法是人人都想得出来的话，根据是自己做过、看见过的事。同意／不同意，因为……。"
          ],
-         "stream": "L"
+         "stream": "L",
+         "purpose": "UR",
+         "skill": "读写"
         },
         {
          "n": 10,
-         "kind": "write_sentence",
-         "prompt_zh": "用下面的词各写一句话：根据 · 例如 · 停顿 · 总结",
-         "prompt_en": "Write one sentence with each word.",
+         "kind": "ask_answer",
+         "prompt_zh": "问一问，答一答。和同学一起做。",
+         "prompt_en": "Ask and answer with a partner.",
          "stem_zh": [
-          "根据",
-          "例如",
-          "停顿",
-          "总结"
+          "你见过谁在很多人面前说话说得很好？他是怎么说的？",
+          "你紧张的时候，身上哪儿先知道？手？声音？还是别的？",
+          "如果给你三分钟，你最想讲的是哪一件事？为什么偏偏是这一件？",
+          "听别人讲话的时候，什么样的开头会让你想听下去？"
          ],
          "answer": [
-          "你说这样好，你的根据是什么？",
-          "很多东西都可以讲，例如你自己家里的事。",
-          "说完一个例子，中间要有一个停顿。",
-          "最后一句是总结，要回到开始那一件事。"
+          "我见过……，他……。",
+          "我紧张的时候，先是……。",
+          "我想讲……，因为……。",
+          "……样的开头会让我想听下去，因为……。"
          ],
-         "stream": "L",
          "answer_note": {
-          "zh": "参考答案。每一句用上所给的词，意思对、句子通顺就可以。",
-          "en": "Sample answers. Each sentence should use the given word and be correct in meaning and read smoothly."
-         }
+          "zh": "参考答案。好的开头要讲一件真实发生的事，不是先说题目。",
+          "en": "Marking guide: a strong answer describes an opening that gives a real incident rather than announcing a topic."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
         },
         {
          "n": 11,
-         "kind": "translate",
-         "prompt_zh": "翻译成中文。",
-         "prompt_en": "Translate into Chinese.",
-         "stem_en": [
-          "The first sentence has to catch people straight away.",
-          "What you say has to have grounds behind it.",
-          "When you finish an example, pause and look at the people listening to you.",
-          "Being clear matters more than sounding good."
-         ],
-         "answer": [
-          "第一句就要把人吸引住。",
-          "你说的话要有根据。",
-          "说完一个例子，停一下，看一看听你的人。",
-          "清楚比好听更重要。"
-         ],
-         "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。意思对、语序对就可以。",
-          "en": "Sample answers. Accept any answer that is correct in meaning and in word order."
-         }
-        },
-        {
-         "n": 12,
-         "kind": "write_paragraph",
-         "prompt_zh": "写一个三分钟的演讲稿（十四到十六句），题目自己定。三条：一、开始的第一句要说一件真的事，不能说“我今天要讲的题目是……”；二、中间要有三个例子，其中至少一个是你自己看见的、听见的、或者做过的；三、最后一句回到开始那一件事，把它说完。写好以后，在你要停顿的地方画一道线。",
-         "prompt_en": "Write a three-minute speech script of 14 to 16 sentences on a topic of your own. Three rules: open with a real incident, not 'the topic I am speaking on today is…'; give three examples in the middle, at least one of them something you yourself saw, heard or did; and close by returning to the incident you opened with and finishing it. When it is written, mark a line at every place you mean to pause.",
-         "stem_zh": [
-          "（开始）……。",
-          "（第一个例子）……。",
-          "（第二个例子）例如……。",
-          "（第三个例子）而且……。",
-          "（总结）所以我说……。"
-         ],
-         "answer": [
-          "Open response. A strong script opens on one concrete incident with a time and a place, not on a statement of the topic, and the closing sentence must return to that same incident and finish it — a general moral in the last line does not meet the task. Of the three examples, at least one has to be first-hand and identifiable as such; three opinions in a row is the failure this task is written against. The pause marks should fall between examples and before the closing sentence, not inside a clause. It should use at least six of: 演讲、准备、内容、根据、例子、例如、比如、其中、首先、而且、最后、总结、清楚、停顿、听众、鼓励、紧张、自信."
-         ],
-         "stream": "L",
-         "answer_note": {
-          "zh": "开放题，答案不唯一。先数一数句数（十四到十六句），再看每一句是不是完整、用的字词对不对。",
-          "en": "An open task with no single answer. Count the sentences first (14 to 16), then mark for complete sentences and correct use of the unit language."
-         }
-        },
-        {
-         "n": 13,
          "kind": "write_sentence",
          "label_zh": "演讲的第一句",
          "prompt_zh": "写出三个不同的第一句，用来开始一个演讲。不要用“我今天要讲的题目是……”。",
@@ -14889,22 +15008,49 @@
           "题目：《一次让我很高兴的旅行》"
          ],
          "answer": [
-          "上个月，我奶奶在医院里，医生说的话只有我一个人明白。",
+          "去年在中国，我一个人去饭馆，菜单上一个英文字也没有。",
           "去年有一天，我的朋友一个人在球场上坐到很晚。",
           "那天早上五点，我们一家人站在机场里，谁也没有说话。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "参考答案。第一句要说一件真的事，让听的人想听下去。",
           "en": "Sample answers. The first line should state something that really happened and make the audience want to hear more."
-         }
+         },
+         "stream": "core",
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
-         "n": 14,
+         "n": 12,
+         "kind": "translate",
+         "prompt_zh": "一位英文老师来教大家怎么演讲。请你把她的话用中文说给同学听。",
+         "prompt_en": "An English teacher visits to give tips on public speaking. Pass on what she says to the class, in Chinese.",
+         "stem_en": [
+          "Don't start with 'Today my topic is…'.",
+          "Tell a real story first.",
+          "Speak a little more slowly than you think you need to.",
+          "At the end, thank the people who listened to you."
+         ],
+         "answer": [
+          "不要用“我今天要讲的题目是……”开始。",
+          "先说一件真的事。",
+          "就算你觉得已经很慢了，也要再慢一点。",
+          "最后，要谢谢听你说话的人。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生口头说，意思对、语序对就可以。",
+          "en": "Sample answers. Said aloud. Accept any answer that is correct in meaning and in word order."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 13,
          "kind": "ask_answer",
          "label_zh": "练习演讲",
-         "prompt_zh": "两个人一组。一个人说一分钟，一个人听。听的人说出：哪一句最清楚、哪里要停一下。",
-         "prompt_en": "In pairs. One speaks for a minute, one listens. The listener says which sentence was clearest and where to pause.",
+         "prompt_zh": "两个人一组。从你在第11题写的三个第一句里选一个来开头，把第10题里你最想讲的那件事说一分钟。听的人说出：哪一句最清楚、哪里要停一下。然后换一换。",
+         "prompt_en": "In pairs. Start with one of your opening lines from item 11 and speak for a minute about the event you chose in item 10. The listener says which sentence was clearest and where to pause. Then swap.",
          "stem_zh": [
           "你的第一句是什么？",
           "你有几个例子？",
@@ -14917,54 +15063,80 @@
           "我在每个例子后面停了一下。",
           "第二个例子最清楚。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。听的人要说出具体哪一句，不要只说“很好”。",
           "en": "Marking guide: the listener names the specific sentence, not just 'good'."
-         }
+         },
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "follows": 10
         },
         {
-         "n": 15,
+         "n": 14,
          "kind": "write_paragraph",
-         "label_zh": "三分钟演讲稿",
-         "prompt_zh": "写一个三分钟的演讲稿（十四到十六句），题目是《我为什么学中文》。要有第一句、三个例子、最后一句。写好以后，在要停顿的地方画一道线。",
-         "prompt_en": "Write a three-minute speech of 14 to 16 sentences titled 'Why I Learn Chinese', with an opening line, three examples and a closing line. Mark the places to pause.",
+         "prompt_zh": "写一个三分钟的演讲稿（十四到十六句），题目自己定。三条：一、开始的第一句要说一件真的事，不能说“我今天要讲的题目是……”；二、中间要有三个例子，其中至少一个是你自己看见的、听见的、或者做过的；三、最后一句回到开始那一件事，把它说完。写好以后，在你要停顿的地方画一道线。",
+         "prompt_en": "Write a three-minute speech script of 14 to 16 sentences on a topic of your own. Three rules: open with a real incident, not 'the topic I am speaking on today is…'; give three examples in the middle, at least one of them something you yourself saw, heard or did; and close by returning to the incident you opened with and finishing it. When it is written, mark a line at every place you mean to pause.",
          "stem_zh": [
-          "开始：……",
-          "第一个例子：……",
-          "第二个例子：……",
-          "第三个例子：……",
-          "最后：……"
+          "（开始）……。",
+          "（第一个例子）……。",
+          "（第二个例子）例如……。",
+          "（第三个例子）而且……。",
+          "（总结）所以我说……。"
          ],
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "L",
          "answer_note": {
-          "zh": "开放题，答案不唯一。看第一句是不是一件真的事，三个例子是不是各不相同，最后一句是不是回到开始。",
-          "en": "Open task. Check that the first line is a real event, the three examples differ, and the last line returns to the start."
-         }
+          "zh": "开放题，答案不唯一。先数一数句数（十四到十六句）。第一句要说一件有时间、有地点的真事，不是说题目；最后一句要回到开头那件事，把它说完。三个例子里至少一个是自己看见、听见或者做过的。停顿的线画在例子和例子中间、最后一句以前。看每一句是不是完整、用的字词对不对。",
+          "en": "An open task with no single answer. Count the sentences first (14 to 16). A strong script opens on one concrete incident with a time and a place, not on a statement of the topic, and the closing sentence returns to that same incident and finishes it; a general moral in the last line does not meet the task. At least one of the three examples is first-hand; three opinions in a row is the failure this task is written against. Pause marks fall between examples and before the closing sentence, not inside a clause. Then mark for complete sentences and correct use of the unit language (at least six of 演讲、准备、内容、根据、例子、例如、比如、其中、首先、而且、最后、总结、清楚、停顿、听众、鼓励、紧张、自信)."
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写"
+        },
+        {
+         "n": 15,
+         "kind": "speak",
+         "label_zh": "三分钟演讲",
+         "prompt_zh": "把你在第14题写的演讲稿说给全班听（三分钟）。不要一直看着稿子：每说完一个例子，停一下，看一看听你的人。",
+         "prompt_en": "Give the speech you wrote in item 14 to the class (three minutes). Don't keep your eyes on the script: after each example, pause and look at your listeners.",
+         "answer": [
+          "开放题，答案不唯一。课文《三分钟》可以作参考：先说一件真的事，中间三个例子，最后回到开始那件事。"
+         ],
+         "answer_note": {
+          "zh": "看第一句是不是一件真的事，三个例子是不是各不相同，有没有在例子后面停顿，最后一句是不是回到开始；说的人要看着听的人。",
+          "en": "Check that the opening is a real event, the three examples differ, the speaker pauses after each example, and the close returns to the opening; the speaker looks at the audience."
+         },
+         "stream": "L",
+         "purpose": "SP",
+         "skill": "听说",
+         "follows": 14
         },
         {
          "n": 16,
          "kind": "write_paragraph",
          "label_zh": "给演讲的人写几句话",
-         "prompt_zh": "写一段话（六到八句）：你听了一个同学的演讲。给他写几句话：哪里好，哪里可以再好一点，为什么。",
-         "prompt_en": "Write 6 to 8 sentences of feedback to a classmate on their speech: what worked, what could improve, and why.",
+         "prompt_zh": "你听了一个同学在第15题的演讲。按第14题的三条要求，给这个同学写一段话（六到八句）：哪里好，哪里可以再好一点，为什么。最后说一句鼓励的话。",
+         "prompt_en": "You listened to a classmate's speech in item 15. Following the three rules from item 14, write 6 to 8 sentences to them: what worked, what could be better, and why. End with a word of encouragement.",
          "stem_zh": [
           "你好！我听了你的演讲。",
           "最好的地方是……",
           "可以再好一点的地方是……",
-          "因为……"
+          "因为……",
+          "最后，我想鼓励你：……"
          ],
          "answer": [
           "开放题，答案不唯一。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "开放题，答案不唯一。看有没有说具体的好处和一个具体的办法，语气是不是友好。",
           "en": "Open task. Check for a specific strength and a specific suggestion, in a friendly tone."
-         }
+         },
+         "stream": "core",
+         "purpose": "WT",
+         "skill": "读写",
+         "follows": 14
         }
        ]
       },
@@ -15065,8 +15237,8 @@
           },
           {
            "day": 5,
-           "task_zh": "写三句话：你在很多人面前说过话吗？那一次最难的是什么？下一次你想怎么做？",
-           "task_en": "Write three sentences: have you ever spoken in front of a lot of people? What was hardest? What will you do differently next time?"
+           "task_zh": "把第14题的演讲稿说一遍，录下来自己听一听：哪一句说得太快了？哪里还要多停一下？",
+           "task_en": "Say your speech from exercise 14 aloud, record it and listen back: which line was too fast, and where do you need a longer pause?"
           }
          ]
         },
@@ -15095,8 +15267,8 @@
           },
           {
            "day": 5,
-           "task_zh": "写第十二题的演讲稿，下个星期六带来说给同学听。",
-           "task_en": "Write the speech from exercise 12 (14 to 16 sentences) and bring it next Saturday to deliver to the class."
+           "task_zh": "写第十四题的演讲稿，下个星期六带来说给同学听。",
+           "task_en": "Write the speech from exercise 14 (14 to 16 sentences) and bring it next Saturday to deliver to the class."
           }
          ]
         }
@@ -21082,7 +21254,6 @@
         "艺",
         "讠",
         "讲",
-        "译",
         "辶",
         "连",
         "通",
@@ -21141,7 +21312,6 @@
         "yì",
         "yán",
         "jiǎng",
-        "yì",
         "chuò",
         "lián",
         "tōng",
@@ -21157,9 +21327,12 @@
         "丝",
         "主",
         "亻",
+        "介",
+        "份",
         "例",
         "却",
         "反",
+        "向",
         "周",
         "壁",
         "始",
@@ -21172,16 +21345,17 @@
         "林",
         "查",
         "核",
-        "楚",
         "氵",
         "特",
         "疑",
         "相",
         "短",
         "篇",
+        "绍",
         "编",
         "虽",
         "诉",
+        "译",
         "赚",
         "赶",
         "转",
@@ -21194,9 +21368,12 @@
         "sī",
         "zhǔ",
         "rén",
+        "jiè",
+        "fèn",
         "lì",
         "què",
         "fǎn",
+        "xiàng",
         "zhōu",
         "bì",
         "shǐ",
@@ -21209,16 +21386,17 @@
         "lín",
         "chá",
         "hé",
-        "chǔ",
         "shui",
         "tè",
         "yí",
         "xiāng",
         "duǎn",
         "piān",
+        "shào",
         "biān",
         "suī",
         "sù",
+        "yì",
         "zhuàn",
         "gǎn",
         "zhuǎn",
@@ -21240,17 +21418,18 @@
         "加",
         "厨",
         "受",
+        "另",
         "品",
         "处",
         "守",
         "害",
-        "待",
         "律",
         "悯",
         "捡",
         "接",
         "服",
         "构",
+        "楚",
         "民",
         "池",
         "湿",
@@ -21282,17 +21461,18 @@
         "jiā",
         "chú",
         "shòu",
+        "lìng",
         "pǐn",
         "chù",
         "shǒu",
         "hài",
-        "dài",
         "lǜ",
         "mǐn",
         "jiǎn",
         "jiē",
         "fú",
         "gòu",
+        "chǔ",
         "mín",
         "chí",
         "shī",
@@ -21322,15 +21502,13 @@
         "乌",
         "于",
         "井",
-        "介",
+        "值",
         "克",
         "制",
         "匠",
         "千",
         "华",
         "厂",
-        "另",
-        "向",
         "土",
         "埋",
         "墓",
@@ -21352,7 +21530,6 @@
         "活",
         "珍",
         "瑞",
-        "痕",
         "白",
         "百",
         "矿",
@@ -21360,7 +21537,6 @@
         "立",
         "纟",
         "线",
-        "绍",
         "维",
         "脚",
         "脸",
@@ -21376,15 +21552,13 @@
         "wū",
         "yú",
         "jǐng",
-        "jiè",
+        "zhí",
         "kè",
         "zhì",
         "jiàng",
         "qiān",
         "huá",
         "chǎng",
-        "lìng",
-        "xiàng",
         "tǔ",
         "mái",
         "mù",
@@ -21406,7 +21580,6 @@
         "huó",
         "zhēn",
         "ruì",
-        "hén",
         "bái",
         "bǎi",
         "kuàng",
@@ -21414,7 +21587,6 @@
         "lì",
         "sī",
         "xiàn",
-        "shào",
         "wéi",
         "jiǎo",
         "liǎn",
@@ -21431,14 +21603,12 @@
        "characters": [
         "举",
         "乙",
-        "值",
         "允",
         "单",
         "启",
         "员",
         "复",
         "夜",
-        "妹",
         "官",
         "寒",
         "忙",
@@ -21464,14 +21634,12 @@
        "pinyin": [
         "jǔ",
         "yǐ",
-        "zhí",
         "yǔn",
         "dān",
         "qǐ",
         "yuán",
         "fù",
         "yè",
-        "mèi",
         "guān",
         "hán",
         "máng",
@@ -21634,7 +21802,7 @@
       "recognise_R": 64,
       "vocabulary_rows": 389,
       "distinct_W_cumulative_end_of_band": 464,
-      "s_support_declared": 270
+      "s_support_declared": 268
      }
     },
     "review": {

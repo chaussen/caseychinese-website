@@ -9,7 +9,7 @@
   "bands": [ …4 band objects… ] }
 ```
 
-**Series length (ruled R5, 14 Dec 2026).** The series is **three textbooks**: Foundation, Elementary and Intermediate. The fourth band (Senior/高级, Book 4) is a retained draft, not part of the shipped series: it is validated and rendered like the others so that it can be reopened later, but no wording in the shipped books may promise it ("four books" is out of date — see `CFCS_R5_DECISIONS_OPEN.md`). Nothing in the book content needs to change for this; the number of books is a property of the series, not of a unit.
+**Series length (ruled R5, 14 Dec 2026; changed 19 Dec 2026, LEDGER-0326).** The series is **four textbooks**: Foundation, Elementary, Intermediate and Senior (高级, Book 4). John lifted the R5 retained-draft rule for Book 4 on 19 Dec 2026 ("LEDGER-0320 can be lifted now"); Book 4 ships when its gate passes like the others. Nothing in the book content needs to change for this.
 
 ## `band`
 | Field | Type | Notes |
@@ -86,7 +86,7 @@ Speaker, pinyin and speech are never concatenated. `line_pinyin` is authored (re
   "pairs": [ {"left":"爸爸","right":"dad"}, {"left":"妈妈","right":"mum"} ],
   "optional": false, "stream": "core|L" }
 ```
-`kind` ∈ `listen_point | match | fill_blank | ask_answer | find_radical | reorder | read_answer | write_sentence | translate | draw_label | true_false | choose`. Typed payloads: `fill_blank` uses `＿＿` markers in `stem_zh` + `answer`; `match` stores pairs **in answer order** — shuffling the right column is presentation, never content; `reorder` stores the correct sequence. Every kind carries its `answer` — the teacher key is generated, not separately authored.
+`kind` ∈ `listen_point | listen_answer | match | fill_blank | ask_answer | speak | find_radical | reorder | read_answer | write_sentence | write_paragraph | translate | draw_label | true_false | choose` (`speak`, 说一说, added in run 3 for reports, talks and role plays). Every item also carries `purpose` (a code from `CFCS_Exercise_Design_Reviewer.md` §4), `skill` (`听说` or `读写`, explicit; printed beside each item) and, for a stated sequence, `follows` (the `n` of the earlier item, which the prompt names as 第N题). English to translate into Chinese goes in `stem_en`. Typed payloads: `fill_blank` uses `＿＿` markers in `stem_zh` + `answer`; `match` stores pairs **in answer order** — shuffling the right column is presentation, never content; `reorder` stores the correct sequence. Every kind carries its `answer` — the teacher key is generated, not separately authored.
 
 **`activity`** — `{ title_zh, title_en, steps: {zh, en}[], say_model: {zh, pinyin, en} | null, minimum: {zh, en} }`.
 

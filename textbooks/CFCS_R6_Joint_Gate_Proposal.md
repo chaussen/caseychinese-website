@@ -177,3 +177,13 @@ John asked for a reviewer that owns text form and level after the B1U1 text pass
 - **Precedence:** on wording, the language agent's naturalness verdict outranks the pedagogy reviewer (John, 19 Dec). On form, level and sequence, the pedagogy reviewer rules; a disagreement goes to John with both views.
 - **John's observations:** the pedagogy side cannot sign `PASS` while an observation in its lane is open in `CFCS_John_Observations.md`.
 - **Record:** `CFCS_R6_Gate_Status.json` carries a `pedagogy` object per book beside `language` and `structure`.
+
+## 10. Exercise-design gate — the fourth side (added 2026-12-19, run 3, under John's delegation; unsigned)
+
+John, 19 Dec 2026 (observations O7, O9, O10): exercise sets repeated their own questions (B1U1 items 10 and 16 identical, items 9 and 16 similar; the same pattern in later units and books) and no reviewer read the set as a design. Run 3 adds a fourth side.
+
+- **Owner:** the exercise-design reviewer, `CFCS_Exercise_Design_Reviewer.md`, run with `exercise_check.py` (locate-only; codes ED1–ED12). Never the session that wrote the change (§2 of that contract).
+- **Verdict:** `PASS` for a book when `exercise_check.py` reports 0 fails for it, every advisory (ED8, ED9, ED10, ED12) has a reader verdict in `exercise_design_waivers.json`, and an independent reader has no open `E-A` or `E-B`.
+- **Record:** `CFCS_R6_Gate_Status.json` gains `exercise_design` per book, on the same `content_sha256` as the other three sides.
+- **Publishable:** language, structure, pedagogy and exercise design all pass on the same hash.
+- **Lanes:** the language agent still outranks this side on wording; the pedagogy reviewer keeps text form and level. Convergence follows §8 (delta confirmation; at most two delta rounds before the remainder goes to John).

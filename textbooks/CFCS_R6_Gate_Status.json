@@ -1,165 +1,201 @@
 {
- "_about": "Created 2026-12-18 after John signed the joint gate proposal. A book may go to PDF only when language.verdict and structure.verdict are both PASS or PASS_WITH_WAIVERS on the same content_sha256 and reader_sha256. Null or mismatched hash = not publishable. B4 is a retained draft (LEDGER-0320) and is never published as part of the series. Any edit to content_bN.json invalidates both verdicts (proposal section 2); a stale verdict may be carried forward only by delta confirmation (section 8). Run 2 (2026-12-19) added a third side, `pedagogy` (Joint Gate §9): a book is publishable only when language, structure and pedagogy all pass on the same hash, and the pedagogy verdict is independent of the author.",
+ "_about": "Created 2026-12-18 after John signed the joint gate proposal. A book may go to PDF only when language.verdict and structure.verdict are both PASS or PASS_WITH_WAIVERS on the same content_sha256 and reader_sha256. Null or mismatched hash = not publishable. B4 is a retained draft (LEDGER-0320) and is never published as part of the series. Any edit to content_bN.json invalidates both verdicts (proposal section 2); a stale verdict may be carried forward only by delta confirmation (section 8). Run 2 (2026-12-19) added a third side, `pedagogy` (Joint Gate §9): a book is publishable only when language, structure and pedagogy all pass on the same hash, and the pedagogy verdict is independent of the author. Run 3 (2026-12-19) added a fourth side, `exercise_design` (Joint Gate §10). LEDGER-0320 part (1) was lifted by John on 19 Dec 2026 (recorded as LEDGER-0326): Book 4 is no longer held, and all four books are judged on the same four sides.",
  "signed_by_john": "2026-12-18",
  "books": [
   {
    "book": "b1",
-   "content_sha256": "f5c5d1e2380fea6796bfacd6fd67bf3262fe6312ec253edf37309d4b26255bbf",
+   "content_sha256": "77158b10b649cde0ce50ba29dcda0f10a6c2c33484534ab7f5f24d1fd38e75ed",
    "language": {
     "verdict": "PASS",
-    "content_sha256": "f5c5d1e2380fea6796bfacd6fd67bf3262fe6312ec253edf37309d4b26255bbf",
+    "content_sha256": "77158b10b649cde0ce50ba29dcda0f10a6c2c33484534ab7f5f24d1fd38e75ed",
     "open_A": 0,
     "open_B": 0,
-    "open_C": "advisory, listed in note",
-    "reviewer": "language agent: John's run-2 review (P1–P3, applied at 6e66575) + three Opus language-agent passes in run 2b (2b review, round-2 confirmation, final check of round-2 wording)",
+    "open_C": "advisory, in _run2/run3/confirm*/",
+    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent",
     "date": "2026-12-19",
     "independent": true,
-    "note": "Every A and B finding was applied verbatim (pinyin 头 tóu ×7, 一 tones, 一步一步, 放在一起, B4U5 letter wording, review prompts). The last two edits (B1U4 writing_task en/scaffold, B1U1 day-2 circle list) only remove words: carried forward by delta under §8.2. pinyin_sync 0 sandhi / 0 drift on this hash. C notes: B1U3 setting.en wording; B1U8 after_tasks 谁给我们红包→谁给明明红包; B1U4 shuā yá spacing; B1U4 day 5 shuí/lù xià lái"
+    "note": "Every A and B finding applied (verbatim or with a recorded alternative where the proposed character is not yet allowed in that unit). Earlier run-2b language verdicts carry forward for strings run 3 did not touch."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "f5c5d1e2380fea6796bfacd6fd67bf3262fe6312ec253edf37309d4b26255bbf",
-    "reader_sha256": "e0b54c5d9d7962a61a4d1286c1f1fa1c433030d777d0fe360dc57a79d91db61f",
-    "teacher_key_sha256": "78e5958072b80980906e7629b8704c59de5164a40e349e1977a55333b3a33f7f",
+    "content_sha256": "77158b10b649cde0ce50ba29dcda0f10a6c2c33484534ab7f5f24d1fd38e75ed",
+    "reader_sha256": "6537612a5853d96d70fc00d8858c6d7acdb2eb0bbd4edea7d7da7af3addb1027",
+    "teacher_key_sha256": "f398ab71334ce2e33c91145e976fd32f59370a8ec0ace356bb5ea317a20fad60",
     "open_S_A": 0,
     "waivers": [],
-    "reviewer": "run-2b session (machine checks)",
+    "reviewer": "run-3 lead session (machine checks)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0 (with D14), r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL, pedagogy_check 0 unwaived, build_backmatter and render_r5 (student + teacher) idempotent."
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output)."
    },
    "publishable": true,
    "pedagogy": {
     "verdict": "PASS",
-    "content_sha256": "f5c5d1e2380fea6796bfacd6fd67bf3262fe6312ec253edf37309d4b26255bbf",
+    "content_sha256": "77158b10b649cde0ce50ba29dcda0f10a6c2c33484534ab7f5f24d1fd38e75ed",
+    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent",
+    "date": "2026-12-19",
+    "independent": true,
     "open_P_A": 0,
     "open_P_B": 0,
-    "open_P_C": "advisory, see _run2/DECISION_LOG.md E30",
-    "independent": true,
-    "reviewer": "pedagogy reviewer: two independent Opus readers (full read, then a second full read), plus a delta confirmation of every round-2 change",
-    "date": "2026-12-19",
-    "waivers": "pedagogy_waivers.json (12 reader verdicts, all agreed by the second reader)",
-    "note": "All P-A and P-B findings of both reads were applied; the delta confirmation found all eight round-2 defects resolved and two P-B (B1U4 writing task, B1U1 day-2 circle list), both fixed by removing words. No open observation in the pedagogy lane."
+    "pedagogy_check": "0 unwaived (12 reader verdicts in pedagogy_waivers.json)"
    },
-   "publishable_note": "Language, structure and pedagogy all PASS on this hash (Joint Gate §1 and §9). Content stays unsigned until John signs."
+   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, run 3, 19 Dec 2026. Provisional until John signs.",
+   "exercise_design": {
+    "verdict": "PASS",
+    "content_sha256": "77158b10b649cde0ce50ba29dcda0f10a6c2c33484534ab7f5f24d1fd38e75ed",
+    "exercise_check": "0 fail; every advisory has a reader verdict in exercise_design_waivers.json",
+    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "date": "2026-12-19",
+    "independent": true,
+    "open_E_A": 0,
+    "open_E_B": 0,
+    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36"
+   }
   },
   {
    "book": "b2",
-   "content_sha256": "c317b5052df4704291b2b6d65d2e7075f35902f2b946d619578296d43625363f",
+   "content_sha256": "46289606d1e725026dc8b6340b5928501f578ec98d0e36706f1a439415d6cb8d",
    "language": {
     "verdict": "PASS",
-    "content_sha256": "c317b5052df4704291b2b6d65d2e7075f35902f2b946d619578296d43625363f",
+    "content_sha256": "46289606d1e725026dc8b6340b5928501f578ec98d0e36706f1a439415d6cb8d",
     "open_A": 0,
     "open_B": 0,
-    "open_C": "advisory, listed in note",
-    "reviewer": "language agent: John's run-2 review (P1–P3, applied at 6e66575) + three Opus language-agent passes in run 2b (2b review, round-2 confirmation, final check of round-2 wording)",
+    "open_C": "advisory, in _run2/run3/confirm*/",
+    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent",
     "date": "2026-12-19",
     "independent": true,
-    "note": "Every A and B finding was applied verbatim (pinyin 头 tóu ×7, 一 tones, 一步一步, 放在一起, B4U5 letter wording, review prompts). The last two edits (B1U4 writing_task en/scaffold, B1U1 day-2 circle list) only remove words: carried forward by delta under §8.2. pinyin_sync 0 sandhi / 0 drift on this hash. C notes: unify 中文字/汉字; B2U8 speaking.model repeats 小红's line; B2U6 turn 1 那一件/这一件, hǎo kàn spacing"
+    "note": "Every A and B finding applied (verbatim or with a recorded alternative where the proposed character is not yet allowed in that unit). Earlier run-2b language verdicts carry forward for strings run 3 did not touch."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "c317b5052df4704291b2b6d65d2e7075f35902f2b946d619578296d43625363f",
-    "reader_sha256": "8d6354d302c6e0b0d02ff01fb906eb870122d1fbb2a2ebf17fff90cff3144d46",
-    "teacher_key_sha256": "6e0b6faf2e75439a45ae0a6afa945b5e31f3e6860db8ec90aeca61eb62409f98",
+    "content_sha256": "46289606d1e725026dc8b6340b5928501f578ec98d0e36706f1a439415d6cb8d",
+    "reader_sha256": "68116722879be5350eb33b9d4bff691f802c8059cf9187c5ddb45d451a80664b",
+    "teacher_key_sha256": "b4558bc2805e34329a65f4d80f949e4d70a86724472bf9f80a1b42e4da9e1fb9",
     "open_S_A": 0,
     "waivers": [],
-    "reviewer": "run-2b session (machine checks)",
+    "reviewer": "run-3 lead session (machine checks)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0 (with D14), r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL, pedagogy_check 0 unwaived, build_backmatter and render_r5 (student + teacher) idempotent."
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output)."
    },
    "publishable": true,
    "pedagogy": {
     "verdict": "PASS",
-    "content_sha256": "c317b5052df4704291b2b6d65d2e7075f35902f2b946d619578296d43625363f",
+    "content_sha256": "46289606d1e725026dc8b6340b5928501f578ec98d0e36706f1a439415d6cb8d",
+    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent",
+    "date": "2026-12-19",
+    "independent": true,
     "open_P_A": 0,
     "open_P_B": 0,
-    "open_P_C": "advisory, see _run2/DECISION_LOG.md E30",
-    "independent": true,
-    "reviewer": "pedagogy reviewer: two independent Opus readers (full read, then a second full read), plus a delta confirmation of every round-2 change",
-    "date": "2026-12-19",
-    "waivers": "pedagogy_waivers.json (12 reader verdicts, all agreed by the second reader)",
-    "note": "All P-A and P-B findings of both reads were applied; the delta confirmation found all eight round-2 defects resolved and two P-B (B1U4 writing task, B1U1 day-2 circle list), both fixed by removing words. No open observation in the pedagogy lane."
+    "pedagogy_check": "0 unwaived (12 reader verdicts in pedagogy_waivers.json)"
    },
-   "publishable_note": "Language, structure and pedagogy all PASS on this hash (Joint Gate §1 and §9). Content stays unsigned until John signs."
+   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, run 3, 19 Dec 2026. Provisional until John signs.",
+   "exercise_design": {
+    "verdict": "PASS",
+    "content_sha256": "46289606d1e725026dc8b6340b5928501f578ec98d0e36706f1a439415d6cb8d",
+    "exercise_check": "0 fail; every advisory has a reader verdict in exercise_design_waivers.json",
+    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "date": "2026-12-19",
+    "independent": true,
+    "open_E_A": 0,
+    "open_E_B": 0,
+    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36"
+   }
   },
   {
    "book": "b3",
-   "content_sha256": "f62e4e9a7e1c334307f0e8f1190c17a6dd8ca6c9f785ce47cb352ef98667268c",
+   "content_sha256": "2ed86b94e615ff4e4bceb3cedc39717ec68fad718b6b13fb47e493f6dcb63bd4",
    "language": {
     "verdict": "PASS",
-    "content_sha256": "f62e4e9a7e1c334307f0e8f1190c17a6dd8ca6c9f785ce47cb352ef98667268c",
+    "content_sha256": "2ed86b94e615ff4e4bceb3cedc39717ec68fad718b6b13fb47e493f6dcb63bd4",
     "open_A": 0,
     "open_B": 0,
-    "open_C": "advisory, listed in note",
-    "reviewer": "language agent: John's run-2 review (P1–P3, applied at 6e66575) + three Opus language-agent passes in run 2b (2b review, round-2 confirmation, final check of round-2 wording)",
+    "open_C": "advisory, in _run2/run3/confirm*/",
+    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent",
     "date": "2026-12-19",
     "independent": true,
-    "note": "Every A and B finding was applied verbatim (pinyin 头 tóu ×7, 一 tones, 一步一步, 放在一起, B4U5 letter wording, review prompts). The last two edits (B1U4 writing_task en/scaffold, B1U1 day-2 circle list) only remove words: carried forward by delta under §8.2. pinyin_sync 0 sandhi / 0 drift on this hash. C notes: B3U3 say_prompts[1] wording; B3U1 setting vs turns 2–3 (where 小红 lives)"
+    "note": "Every A and B finding applied (verbatim or with a recorded alternative where the proposed character is not yet allowed in that unit). Earlier run-2b language verdicts carry forward for strings run 3 did not touch."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "f62e4e9a7e1c334307f0e8f1190c17a6dd8ca6c9f785ce47cb352ef98667268c",
-    "reader_sha256": "f1e8fcf164c4b061cb6272eeea33fd36d741bcc71e51c25ead463e6873a08cf9",
-    "teacher_key_sha256": "7f52b2ba8e171c55be94620b2d3a0589679505a77e74b778bedee61d33d28c7c",
+    "content_sha256": "2ed86b94e615ff4e4bceb3cedc39717ec68fad718b6b13fb47e493f6dcb63bd4",
+    "reader_sha256": "5ddcefb85b80d23103668c57af883fa466faffb2741a56dcb805c9509254cbee",
+    "teacher_key_sha256": "68b73542a11b13c65144afbb24ef82beb156d63f3f2846df62c98ff11b7cbf3d",
     "open_S_A": 0,
     "waivers": [],
-    "reviewer": "run-2b session (machine checks)",
+    "reviewer": "run-3 lead session (machine checks)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0 (with D14), r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL, pedagogy_check 0 unwaived, build_backmatter and render_r5 (student + teacher) idempotent."
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output)."
    },
    "publishable": true,
    "pedagogy": {
     "verdict": "PASS",
-    "content_sha256": "f62e4e9a7e1c334307f0e8f1190c17a6dd8ca6c9f785ce47cb352ef98667268c",
+    "content_sha256": "2ed86b94e615ff4e4bceb3cedc39717ec68fad718b6b13fb47e493f6dcb63bd4",
+    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent",
+    "date": "2026-12-19",
+    "independent": true,
     "open_P_A": 0,
     "open_P_B": 0,
-    "open_P_C": "advisory, see _run2/DECISION_LOG.md E30",
-    "independent": true,
-    "reviewer": "pedagogy reviewer: two independent Opus readers (full read, then a second full read), plus a delta confirmation of every round-2 change",
-    "date": "2026-12-19",
-    "waivers": "pedagogy_waivers.json (12 reader verdicts, all agreed by the second reader)",
-    "note": "All P-A and P-B findings of both reads were applied; the delta confirmation found all eight round-2 defects resolved and two P-B (B1U4 writing task, B1U1 day-2 circle list), both fixed by removing words. No open observation in the pedagogy lane."
+    "pedagogy_check": "0 unwaived (12 reader verdicts in pedagogy_waivers.json)"
    },
-   "publishable_note": "Language, structure and pedagogy all PASS on this hash (Joint Gate §1 and §9). Content stays unsigned until John signs."
+   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, run 3, 19 Dec 2026. Provisional until John signs.",
+   "exercise_design": {
+    "verdict": "PASS",
+    "content_sha256": "2ed86b94e615ff4e4bceb3cedc39717ec68fad718b6b13fb47e493f6dcb63bd4",
+    "exercise_check": "0 fail; every advisory has a reader verdict in exercise_design_waivers.json",
+    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent",
+    "date": "2026-12-19",
+    "independent": true,
+    "open_E_A": 0,
+    "open_E_B": 0,
+    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36"
+   }
   },
   {
    "book": "b4",
-   "content_sha256": "5631b5ca7017ba979d6f12a898655e21ff6625fdd4022d2c50da97d5d12d4eda",
+   "content_sha256": "dd6e2399da7f009ab47681984fb369124501a8655de38369daf782311f0f575c",
    "language": {
     "verdict": "PASS",
-    "content_sha256": "5631b5ca7017ba979d6f12a898655e21ff6625fdd4022d2c50da97d5d12d4eda",
+    "content_sha256": "dd6e2399da7f009ab47681984fb369124501a8655de38369daf782311f0f575c",
     "open_A": 0,
     "open_B": 0,
-    "open_C": "advisory, listed in note",
-    "reviewer": "language agent: John's run-2 review (P1–P3, applied at 6e66575) + three Opus language-agent passes in run 2b (2b review, round-2 confirmation, final check of round-2 wording)",
+    "open_C": "advisory, in _run2/run3/confirm*/",
+    "reviewer": "run 3: independent Opus language reader of every changed string (round 1), independent Opus reread of every fix (round 2), independent Opus delta check of the last 25 strings (round 3); Opus 5.5 (claude-opus-5-5) for every subagent",
     "date": "2026-12-19",
     "independent": true,
-    "note": "Every A and B finding was applied verbatim (pinyin 头 tóu ×7, 一 tones, 一步一步, 放在一起, B4U5 letter wording, review prompts). The last two edits (B1U4 writing_task en/scaffold, B1U1 day-2 circle list) only remove words: carried forward by delta under §8.2. pinyin_sync 0 sandhi / 0 drift on this hash. C notes: B4U1 才能走得远, 每一份工作; B4U5 两种语言, 简历 sentence; B4U6 find_task wording; B4U8 演讲稿 line"
+    "note": "Every A and B finding applied (verbatim or with a recorded alternative where the proposed character is not yet allowed in that unit). Earlier run-2b language verdicts carry forward for strings run 3 did not touch."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "5631b5ca7017ba979d6f12a898655e21ff6625fdd4022d2c50da97d5d12d4eda",
-    "reader_sha256": "dbec0ee903211e56e314aca85fc0aa95930f3bbcbf627a52e594224284920614",
-    "teacher_key_sha256": "89f833b9d216b6858ccb6f4ee7b0fddbf7ea90d7cb3ac8aee534d247a95ab08b",
+    "content_sha256": "dd6e2399da7f009ab47681984fb369124501a8655de38369daf782311f0f575c",
+    "reader_sha256": "3629343981473b1a1c85becf5555a33a28f8e2df57bd6e4d5f127ad607863783",
+    "teacher_key_sha256": "0594f7b07acae9fb3fbe2006acaf1f6d133c00c51f136f98e3a00585782d8d94",
     "open_S_A": 0,
     "waivers": [],
-    "reviewer": "run-2b session (machine checks)",
+    "reviewer": "run-3 lead session (machine checks)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0 (with D14), r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL, pedagogy_check 0 unwaived, build_backmatter and render_r5 (student + teacher) idempotent."
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check 0/0, pinyin_sync 0/0, cfcs_ladder_check 0 FAIL (open share unchanged), pedagogy_check 0 unwaived, exercise_check 0 fail, build_backmatter and render_r5 (student + teacher) idempotent. build_backmatter recycle-word search fixed in run 3 (it had matched words across joined strings and its own output)."
    },
-   "publishable": false,
-   "publishable_note": "All three sides pass on this hash. Held false only because B4 is a retained draft under LEDGER-0320, which only John can lift.",
+   "publishable": true,
+   "publishable_note": "All four sides (language, structure, pedagogy, exercise design) pass on this hash, run 3, 19 Dec 2026. Provisional until John signs. LEDGER-0320 part (1) lifted by John on 19 Dec 2026 (LEDGER-0326), so Book 4 is no longer held.",
    "pedagogy": {
     "verdict": "PASS",
-    "content_sha256": "5631b5ca7017ba979d6f12a898655e21ff6625fdd4022d2c50da97d5d12d4eda",
+    "content_sha256": "dd6e2399da7f009ab47681984fb369124501a8655de38369daf782311f0f575c",
+    "reviewer": "run 3: the independent exercise-design readers also read every new reading passage, listening script and changed after-task, activity and take-home string for D13 level and D14 sequence (rounds 1–3); run-2b pedagogy verdict carried forward for everything else; Opus 5.5 (claude-opus-5-5) for every subagent",
+    "date": "2026-12-19",
+    "independent": true,
     "open_P_A": 0,
     "open_P_B": 0,
-    "open_P_C": "advisory, see _run2/DECISION_LOG.md E30",
-    "independent": true,
-    "reviewer": "pedagogy reviewer: two independent Opus readers (full read, then a second full read), plus a delta confirmation of every round-2 change",
+    "pedagogy_check": "0 unwaived (12 reader verdicts in pedagogy_waivers.json)"
+   },
+   "exercise_design": {
+    "verdict": "PASS",
+    "content_sha256": "dd6e2399da7f009ab47681984fb369124501a8655de38369daf782311f0f575c",
+    "exercise_check": "0 fail; every advisory has a reader verdict in exercise_design_waivers.json",
+    "reviewer": "run 3: authored by one Opus session per book; independent Opus design reader (round 1: FAIL), fix session, independent Opus reread (round 2), lead applied the leftovers, independent Opus delta check (round 3: PASS); Opus 5.5 (claude-opus-5-5) for every subagent",
     "date": "2026-12-19",
-    "waivers": "pedagogy_waivers.json (12 reader verdicts, all agreed by the second reader)",
-    "note": "All P-A and P-B findings of both reads were applied; the delta confirmation found all eight round-2 defects resolved and two P-B (B1U4 writing task, B1U1 day-2 circle list), both fixed by removing words. No open observation in the pedagogy lane."
+    "independent": true,
+    "open_E_A": 0,
+    "open_E_B": 0,
+    "open_E_C": "logged for John in _run2/run3/ and DECISION_LOG E31–E36"
    }
   }
  ],

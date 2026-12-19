@@ -70,6 +70,8 @@ def strict_strings(u):
         if isinstance(o, str):
             if key.endswith('_en') or key == 'en' or 'pinyin' in key.lower():
                 return
+            if key in ('skill', 'purpose'):
+                return  # exercise design labels (run 3), not printed content
             out.append(o)
         elif isinstance(o, dict):
             for k, v in o.items():
@@ -228,7 +230,12 @@ for _u in units:
     if _rv is not None:  # None only for B1U1 (D14)
         if _prev is not None:
             _rv['read_chars'] = list(_prev)
-        _str = ''.join(strict_strings(_u))
+        # Run 3: search the unit's own content only (not the review list this script
+        # writes), with a separator so no word is found across two strings.
+        _gen = ('read_chars', 'recycle_words', 'recycle_pinyin')
+        _str = '\n'.join(strict_strings({**_u, 'blocks': [
+            {k: v for k, v in x.items() if k not in _gen} if x['type'] == 'review' else x
+            for x in _u['blocks']]}))
         _rv['recycle_words'] = sorted((w for w in _taught if w in _str),
                                       key=lambda w: _taught[w])
         # Round 6: a recycled word prints with its reading wherever the book still

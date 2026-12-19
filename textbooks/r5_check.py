@@ -24,7 +24,7 @@ FAILS = []
 CANON_KINDS = {'listen_point', 'listen_answer', 'match', 'fill_blank', 'choose',
                'reorder', 'true_false', 'read_answer', 'ask_answer',
                'write_sentence', 'write_paragraph', 'translate', 'draw_label',
-               'find_radical'}
+               'find_radical', 'speak'}
 FAMILY = ('问家里人', '问家里的大人', '问家里最年长的人', '问一问家里人')
 FLOOR_ROWS = {1: 41, 2: 51, 3: 27, 4: 24}
 MUST_KNOW_TOP = {1: 12, 2: 14, 3: 16, 4: 18}

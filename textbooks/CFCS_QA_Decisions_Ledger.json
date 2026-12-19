@@ -15,7 +15,8 @@
   "round_2": "Round 2 (GLM, blind review per the standing brief) closed and applied 18 September 2026. 36 book-specific questionnaire items, 9 cross-book policy items, and 3 additional issues found during the fix pass itself (the verb+directional-complement pinyin family, Band 4's direct radical-testing exercises, and the Band 4 radical_corner device) — the latter two closing out LEDGER-0257, carried forward from Round 1 as 'the first item of Round 2' but not re-raised by GLM. One item (R2-XB-D9-009, B3's s_tier_policy) did not hold up against the actual files and was recorded not-changed. Reference pack regenerated to v1.2.",
   "round_2_closeout": "Round 2 sign-offs closed 18 Sep 2026. John delegated the outstanding Chinese sign-offs to the fix-pass reviewer (\"decide for me and close them off\"); entries LEDGER-0310 to 0316 record each decision. Round 3 opened the same day.",
   "round_3": "Round 3 open. LEDGER-0317 and 0318 decided mid-round (19 Sep 2026) under John's delegation, on the two needs-John items from R3-B05.",
-  "round_5_note": "Round 5 (RQ5) added LEDGER-0319 and superseded 0266. Provenance: 0317, 0318 and 0319 were drafted by the reviewer from the design agent's R5 answers and are marked disposition \"draft\" until John signs them; 0266 is superseded by 0319 and is not itself evidence any more. If the two ever disagree, the file is wrong — report it, do not quietly follow either."
+  "round_5_note": "Round 5 (RQ5) added LEDGER-0319 and superseded 0266. Provenance: 0317, 0318 and 0319 were drafted by the reviewer from the design agent's R5 answers and are marked disposition \"draft\" until John signs them; 0266 is superseded by 0319 and is not itself evidence any more. If the two ever disagree, the file is wrong — report it, do not quietly follow either.",
+  "round_6_run3": "Run 3 (19 Dec 2026) added LEDGER-0326, John's written ruling lifting LEDGER-0320 part (1), recorded verbatim with its date. No other entry was changed."
  },
  "entries": [
   {
@@ -5873,6 +5874,28 @@
     "B3U4 recite title_en, i_can and take-home English aligned",
     "B4U6 recite replaced; i_can and take-home day 4 name the new poem; generated contents, appendix and back-matter review refreshed",
     "the new gloss and English appreciation are provisional until John signs them"
+   ]
+  },
+  {
+   "id": "LEDGER-0326",
+   "locator": "SERIES › policy › series length (LEDGER-0320 part 1)",
+   "dimension": "Consistency",
+   "type": "judgement",
+   "raised_as": "—",
+   "finding": "LEDGER-0320 (1) held Book 4 as a retained draft outside the shipped series. After run 2b all three gate sides passed on Book 4, which was held back only by this entry.",
+   "ruling": "→ John, in his words (学校 channel, 19 December 2026): “LEDGER-0320 can be lifted now. all four must get publishable after your next autonomous run”. The series is four textbooks; Book 4 ships when its gate passes. LEDGER-0320 part (2) (三本中文书 in 明明’s bag) is unaffected.",
+   "status": "ruled",
+   "disposition": "fixed",
+   "content_changed": false,
+   "reopened": false,
+   "round": 6,
+   "part": "run 3",
+   "decided_by": "John, 学校 channel message of 19 December 2026 (written ruling; entry recorded verbatim by the run-3 session)",
+   "supersedes": "LEDGER-0320 part (1)",
+   "john_answer": "LEDGER-0320 can be lifted now. all four must get publishable after your next autonomous run",
+   "applied": [
+    "Content_Schema_v2_1.md series-length paragraph updated",
+    "CFCS_R6_Gate_Status.json: B4 no longer held by the retained-draft rule"
    ]
   }
  ]

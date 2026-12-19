@@ -1442,26 +1442,6 @@
        "items": [
         {
          "n": 1,
-         "kind": "listen_answer",
-         "prompt_zh": "听一听，答一答。老师读三句，你回答两个问题。",
-         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
-         "answer": [
-          "六点半。",
-          "去中文学校。"
-         ],
-         "stream": "core",
-         "script_zh": [
-          "明明每天早上六点半起床。",
-          "他七点半去学校，八点四十五分上课。",
-          "星期六早上，他去中文学校。"
-         ],
-         "questions_zh": [
-          "明明几点起床？",
-          "明明星期六早上去哪里？"
-         ]
-        },
-        {
-         "n": 2,
          "kind": "match",
          "prompt_zh": "连一连。",
          "prompt_en": "Match each word to its meaning.",
@@ -1508,48 +1488,70 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
+        },
+        {
+         "n": 2,
+         "kind": "listen_point",
+         "label_zh": "听一听，圈一圈",
+         "prompt_zh": "听一听，圈一圈。老师读四句话，你圈出听到的词。",
+         "prompt_en": "Listen and circle. Your teacher reads four sentences; circle the word you hear in each one.",
+         "script_zh": [
+          "我每天早上六点起床。",
+          "晚饭以后，我先写汉字。",
+          "下午三点，我们放学。",
+          "现在八点半，要上课了。"
+         ],
+         "options": [
+          "早饭",
+          "午饭",
+          "晚饭",
+          "起床",
+          "上床",
+          "上午",
+          "下午",
+          "现在"
+         ],
+         "answer": [
+          "起床",
+          "晚饭",
+          "下午",
+          "现在"
+         ],
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。每句话里只有一个上面的词，还有四个词是听不到的。",
+          "en": "Read the four script sentences, each twice. Each sentence holds exactly one printed word; the other four words are distractors with a near sound or a near meaning."
+         },
+         "stream": "core",
+         "purpose": "RL",
+         "skill": "听说"
         },
         {
          "n": 3,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：天 · 早 · 晚 · 时",
-         "prompt_en": "Fill each blank with 天, 早, 晚 or 时.",
-         "stem_zh": [
-          "今＿＿我们在外面吃午饭。",
-          "＿＿上六点半，我就起床了。",
-          "＿＿上八点半，我上床睡觉。",
-          "上课的＿＿候，我们都在听。"
+         "kind": "listen_answer",
+         "prompt_zh": "听一听，答一答。老师读三句话，你回答两个问题。",
+         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
+         "script_zh": [
+          "小红每天早上七点起床。",
+          "她七点半吃早饭，八点去学校。",
+          "星期六早上，她和明明一起去中文学校。"
+         ],
+         "questions_zh": [
+          "小红几点起床？",
+          "星期六早上，小红和谁一起去中文学校？"
          ],
          "answer": [
-          "天",
-          "早",
-          "晚",
-          "时"
+          "七点。",
+          "和明明一起去。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 4,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：点 · 分 · 半 · 午",
-         "prompt_en": "Fill each blank with 点, 分, 半 or 午.",
-         "stem_zh": [
-          "我六＿＿起床。",
-          "八点四十五＿＿上课。",
-          "七点＿＿，妈妈带我去学校。",
-          "中＿＿十二点，我们吃午饭。"
-         ],
-         "answer": [
-          "点",
-          "分",
-          "半",
-          "午"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 5,
          "kind": "find_radical",
          "prompt_zh": "找一找：下面哪些字里有“日”？写出来。",
          "prompt_en": "Which of these characters carry 日? Write them down.",
@@ -1567,101 +1569,44 @@
           "时",
           "春"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RC",
+         "skill": "读写"
+        },
+        {
+         "n": 5,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：天 · 早 · 晚 · 时 · 点 · 半（每个字用一次）",
+         "prompt_en": "Fill each blank with 天, 早, 晚, 时, 点 or 半. Use each character once.",
+         "stem_zh": [
+          "今＿＿我们在外面吃午饭。",
+          "＿＿上六点半，我就起床了。",
+          "＿＿上八点半，我上床睡觉。",
+          "上课的＿＿候，我们都在听。",
+          "八＿＿四十五分上课。",
+          "七点＿＿，妈妈带我去学校。"
+         ],
+         "answer": [
+          "天",
+          "早",
+          "晚",
+          "时",
+          "点",
+          "半"
+         ],
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 6,
-         "kind": "reorder",
-         "prompt_zh": "排一排，说成一句话。",
-         "prompt_en": "Put these in order to make a sentence.",
-         "stem_zh": [
-          [
-           "起床",
-           "六点半",
-           "早上",
-           "每天"
-          ]
-         ],
-         "answer": [
-          "每天早上六点半起床。"
-         ],
-         "stream": "core",
-         "note_en": "Chinese puts time before the action: 每天早上｜六点半｜起床. English does it the other way round."
-        },
-        {
-         "n": 7,
-         "kind": "true_false",
-         "prompt_zh": "读课文，选一选：对 / 不对。",
-         "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
-         "stem_zh": [
-          "明明六点半起床。",
-          "明明先吃早饭，再刷牙。",
-          "中午十二点，他们吃午饭。",
-          "明明晚上十点才睡觉。"
-         ],
-         "options": [
-          "对",
-          "不对"
-         ],
-         "answer": [
-          "对",
-          "不对",
-          "对",
-          "不对"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 8,
-         "kind": "read_answer",
-         "prompt_zh": "读一读，写出来。",
-         "prompt_en": "Read each question and write the answer.",
-         "questions_zh": [
-          "明明几点上课？",
-          "午饭以后，明明做什么？",
-          "明明回到家里，先做什么？",
-          "明明几点上床睡觉？"
-         ],
-         "answer": [
-          "八点四十五分。",
-          "他和同学在外面走一走。",
-          "他先写中文字。",
-          "晚上八点半。"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 9,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。两个人一起做。",
-         "prompt_en": "Ask and answer in pairs.",
-         "questions_zh": [
-          "你几点起床？",
-          "你几点上课？",
-          "你中午吃什么？",
-          "你晚上几点睡觉？"
-         ],
-         "answer": [
-          "我＿＿点＿＿起床。",
-          "我＿＿点上课。",
-          "我中午吃＿＿。",
-          "我晚上＿＿点睡觉。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。说出一个时间，加上做的事，不用完整句子也可以。",
-          "en": "Marking guide: a time plus the activity is enough; a full sentence is not required."
-         }
-        },
-        {
-         "n": 10,
          "kind": "choose",
          "prompt_zh": "选一选：先 / 然后 / 现在 / 已经（每个词用一次）",
          "prompt_en": "Choose 先, 然后, 现在 or 已经.",
          "stem_zh": [
           "起床以后，我＿＿刷牙。",
           "刷了牙，＿＿吃早饭。",
-          "＿＿是八点半，要上课了。",
+          "＿＿是十二点，我们吃午饭。",
           "午饭我＿＿吃了。"
          ],
          "options": [
@@ -1676,10 +1621,142 @@
           "现在",
           "已经"
          ],
-         "stream": "L"
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写"
+        },
+        {
+         "n": 7,
+         "kind": "reorder",
+         "prompt_zh": "排一排，排成两句话，再读一读。",
+         "prompt_en": "Put the words in order to make two sentences, then read them aloud.",
+         "stem_zh": [
+          [
+           "起床",
+           "六点半",
+           "早上",
+           "每天"
+          ],
+          [
+           "然后",
+           "看书",
+           "先",
+           "写汉字",
+           "我"
+          ]
+         ],
+         "answer": [
+          "每天早上六点半起床。",
+          "我先写汉字，然后看书。"
+         ],
+         "note_en": "Chinese puts time before the action: 每天早上｜六点半｜起床. 先……然后…… puts two actions in order.",
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
+        },
+        {
+         "n": 8,
+         "kind": "write_sentence",
+         "label_zh": "先……然后……",
+         "prompt_zh": "照第7题第二句的样子，用“先……然后……”回答下面的问题。",
+         "prompt_en": "Follow the second sentence of item 7 and answer the questions below with 先……然后…….",
+         "stem_zh": [
+          "放学回家以后，你先做什么，然后做什么？",
+          "星期六早上，你先做什么，然后做什么？"
+         ],
+         "answer": [
+          "放学回家以后，我先写汉字，然后看书。",
+          "星期六早上，我先起床，然后去中文学校。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。用上“先……然后……”，两件事的顺序要对。",
+          "en": "Sample answers. Each sentence must use 先……然后…… and put the two things in the right order."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 7
+        },
+        {
+         "n": 9,
+         "kind": "true_false",
+         "prompt_zh": "读课文，选一选：对 / 不对。",
+         "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
+         "stem_zh": [
+          "明明六点半起床。",
+          "明明先吃早饭，再刷牙。",
+          "中午十二点，他们吃午饭。",
+          "明明晚上十点睡觉。"
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "对",
+          "不对",
+          "对",
+          "不对"
+         ],
+         "stream": "core",
+         "purpose": "UT",
+         "skill": "读写"
+        },
+        {
+         "n": 10,
+         "kind": "read_answer",
+         "prompt_zh": "读一读明明的星期天，写出来。",
+         "prompt_en": "Read about Mingming's Sunday, then write the answers.",
+         "stem_zh": [
+          "星期天，明明不去学校。他早上八点起床。上午，他和爸爸在外面走一走。中午十二点半，一家人一起吃午饭。下午，他先写汉字，然后看书。晚上九点，他上床睡觉。"
+         ],
+         "questions_zh": [
+          "星期天，明明几点起床？",
+          "星期天上午，明明做什么？",
+          "星期天晚上，明明几点睡觉？",
+          "星期天，明明起床早还是起床晚？"
+         ],
+         "answer": [
+          "早上八点。",
+          "他和爸爸在外面走一走。",
+          "晚上九点。",
+          "晚。他八点起床。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。前三题照上面的话回答；第四题要和课文比一比：上学的时候，明明六点半起床；星期天，他八点起床。",
+          "en": "Sample answers. Questions 1-3 come straight from the passage; question 4 compares it with the 课文 (6:30 on school days, 8:00 on Sunday)."
+         },
+         "stream": "core",
+         "purpose": "UR",
+         "skill": "读写"
         },
         {
          "n": 11,
+         "kind": "translate",
+         "prompt_zh": "用中文说一说。",
+         "prompt_en": "Say each of these in Chinese.",
+         "stem_en": [
+          "I get up at seven o'clock.",
+          "It is half past eight now.",
+          "After lunch we go outside for a walk.",
+          "Tomorrow is Saturday. In the morning I go to Chinese school."
+         ],
+         "answer": [
+          "我早上七点起床。",
+          "现在八点半。",
+          "吃了午饭，我们出去走一走。",
+          "明天是星期六，早上我去中文学校。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。“七点”“八点半”也可以说成“七点钟”“八点三十分”。",
+          "en": "Sample answers. 七点 and 八点半 may also be said as 七点钟 and 八点三十分."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 12,
          "kind": "write_sentence",
          "prompt_zh": "用下面的字，写三行：早 · 晚 · 时 · 点 · 半 · 起 · 睡",
          "prompt_en": "Write three lines of your own using 早, 晚, 时, 点, 半, 起 and 睡.",
@@ -1688,97 +1765,85 @@
           "我晚上九点睡觉。",
           "上课的时候，我在听老师说。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。学生写自己的情况，句子完整、用词正确即可。",
           "en": "Sample answers. Accept any complete, correct sentence about the student's own life."
-         }
-        },
-        {
-         "n": 12,
-         "kind": "translate",
-         "prompt_zh": "用中文说一说。",
-         "prompt_en": "Say each of these in Chinese.",
-         "questions_zh": [
-          "I get up at seven o'clock.",
-          "It is half past eight now.",
-          "After lunch we go outside.",
-          "I brush my teeth first, then I have breakfast."
-         ],
-         "answer": [
-          "我早上七点起床。",
-          "现在八点半。",
-          "吃了午饭，我们出去走走。",
-          "我先刷牙，再吃早饭。"
-         ],
+         },
          "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。“七点”“八点半”也可以说成“七点钟”“八点三十分”。",
-          "en": "Sample answers. “七点” and “八点半” may also be said as “七点钟” and “八点三十分”."
-         }
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "先……然后……",
-         "prompt_zh": "照样子写。",
-         "prompt_en": "The first line is the model. Follow it and write your own.",
-         "stem_zh": [
-          "我先刷牙，然后吃早饭。",
-          "写一写：放学回家以后，你先做什么，然后做什么？",
-          "写一写：星期六早上，你先做什么，然后做什么？"
-         ],
-         "answer": [
-          "放学回家以后，我先写汉字，然后看书。",
-          "星期六早上，我先起床，然后去中文学校。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。用上“先……然后……”，两件事的顺序要对。",
-          "en": "Sample answers. Each sentence must use 先……然后… and put the two things in the right order."
-         }
-        },
-        {
-         "n": 14,
          "kind": "ask_answer",
-         "label_zh": "问同学，再告诉大家",
-         "prompt_zh": "问一问同学，再告诉大家。",
-         "prompt_en": "Ask a classmate, then tell the class what you found out.",
-         "stem_zh": [
+         "prompt_zh": "问一问，答一答。两个人一起做，记住同学的回答。",
+         "prompt_en": "Ask and answer in pairs. Remember your partner's answers: you will need them in item 14.",
+         "questions_zh": [
           "你每天几点起床？",
           "你早饭吃什么？",
-          "放学以后，你先做什么？",
+          "你几点吃晚饭？",
           "你晚上几点睡觉？"
          ],
          "answer": [
-          "他每天六点半起床。他早饭吃面包和鸡蛋。放学以后，他先看书。他晚上八点半睡觉。"
+          "我每天＿＿点起床。",
+          "我早饭吃＿＿。",
+          "我＿＿点吃晚饭。",
+          "我晚上＿＿点睡觉。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。先问，再用“他”或者“她”说给大家听，不要说“你”。",
-          "en": "Sample answer. Ask first, then report to the class with 他 or 她, not 你."
-         }
+          "zh": "参考答案。说出一个时间或者一件事就可以，不用完整句子。",
+          "en": "Sample answers. A time or an activity is enough; a full sentence is not required."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "说给大家听",
+         "prompt_zh": "说一说：第13题里，你的同学说了什么？用“他”或者“她”说给大家听。",
+         "prompt_en": "Tell the class how your partner answered in item 13. Use 他 or 她, not 你.",
+         "stem_zh": [
+          "他每天＿＿点起床。",
+          "他早饭吃＿＿。",
+          "他＿＿点吃晚饭。",
+          "他晚上＿＿点睡觉。"
+         ],
+         "answer": [
+          "她每天七点起床，早饭吃面包和鸡蛋。她六点半吃晚饭，晚上八点半睡觉。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。说的是同学的回答：用“他”或者“她”，不说“你”。四件事说出三件就可以。",
+          "en": "Sample answer. The student reports the partner's answers with 他 or 她, not 你. Three of the four points is enough."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说",
+         "follows": 13
         },
         {
          "n": 15,
          "kind": "write_paragraph",
-         "label_zh": "我的一天",
-         "prompt_zh": "写一段话（五到六句）：我的一天。要写上时间。",
-         "prompt_en": "Write 5 to 6 sentences about your day. Include the times.",
+         "label_zh": "我的星期天",
+         "prompt_zh": "写一段话（四到五句）：我的星期天。照第10题的样子，要写上时间。",
+         "prompt_en": "Write 4 to 5 sentences about your Sunday, like Mingming's Sunday in item 10. Include the times.",
          "stem_zh": [
-          "我每天……点起床。",
-          "上午我……",
-          "下午放学以后，我……",
-          "晚上我……点睡觉。"
+          "星期天，我……点起床。",
+          "上午，我……",
+          "下午，我先……，然后……",
+          "晚上……点，我……"
          ],
          "answer": [
-          "我每天六点半起床。上午我在学校上课。下午放学以后，我先写汉字，然后看书。晚上八点半，我上床睡觉。"
+          "星期天，我八点半起床。上午，我看一本新书。中午十二点，我们一家人一起吃午饭。下午，我先写汉字，然后和同学在外面走一走。晚上九点，我上床睡觉。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。数一数句数，再看每一句有没有时间，时间和事情的顺序对不对。",
           "en": "Open task. Count the sentences, then check that each has a time and that the order of times and events is right."
-         }
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写"
         }
        ]
       },
@@ -2156,11 +2221,9 @@
       "件",
       "况",
       "刂",
-      "加",
       "即",
       "参",
       "句",
-      "告",
       "和",
       "唯",
       "喜",
@@ -2209,7 +2272,6 @@
       "者",
       "脸",
       "英",
-      "诉",
       "词",
       "话",
       "辰",
@@ -2270,7 +2332,6 @@
         "每天",
         "早",
         "早上",
-        "晚",
         "时",
         "时候",
         "的时候",
@@ -2291,7 +2352,6 @@
         "下午",
         "午饭",
         "饭",
-        "刷",
         "先",
         "然后",
         "从",
@@ -2308,7 +2368,6 @@
         "měi tiān",
         "zǎo",
         "zǎoshang",
-        "wǎn",
         "shí",
         "shíhou",
         "de shíhou",
@@ -2329,7 +2388,6 @@
         "xiàwǔ",
         "wǔfàn",
         "fàn",
-        "shuā",
         "xiān",
         "ránhòu",
         "cóng",
@@ -3147,26 +3205,6 @@
        "items": [
         {
          "n": 1,
-         "kind": "listen_answer",
-         "prompt_zh": "听一听，答一答。老师读三句，你回答两个问题。",
-         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
-         "answer": [
-          "三班。",
-          "左边。"
-         ],
-         "stream": "core",
-         "script_zh": [
-          "我在三班，我们班有二十个同学。",
-          "我们的教室在大门的左边。",
-          "中午十二点放学。"
-         ],
-         "questions_zh": [
-          "“我”在哪个班？",
-          "教室在大门的哪一边？"
-         ]
-        },
-        {
-         "n": 2,
          "kind": "match",
          "prompt_zh": "连一连。",
          "prompt_en": "Match each word to its meaning.",
@@ -3217,50 +3255,70 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
+        },
+        {
+         "n": 2,
+         "kind": "listen_point",
+         "label_zh": "听一听，圈一圈",
+         "prompt_zh": "听一听，圈一圈。老师读四句话，你圈出听到的词。",
+         "prompt_en": "Listen and circle. Your teacher reads four sentences; circle the word you hear in each one.",
+         "script_zh": [
+          "我们的学校不大。",
+          "我们班有二十个学生。",
+          "下课了，我们出去走一走。",
+          "王老师教我们写字。"
+         ],
+         "options": [
+          "学校",
+          "学生",
+          "同学",
+          "老师",
+          "上课",
+          "下课",
+          "教室",
+          "中文"
+         ],
+         "answer": [
+          "学校",
+          "学生",
+          "下课",
+          "老师"
+         ],
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。每句话里只有一个上面的词，还有四个词是听不到的。",
+          "en": "Read the four script sentences, each twice. Each sentence holds exactly one printed word; the other four words are distractors with a near sound or a near meaning."
+         },
+         "stream": "core",
+         "purpose": "RL",
+         "skill": "听说"
         },
         {
          "n": 3,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：学 · 校 · 老 · 师",
-         "prompt_en": "Fill each blank with 学, 校, 老 or 师.",
-         "stem_zh": [
-          "我每天八点到＿＿校。",
-          "我们学＿＿不大，也不小。",
-          "王＿＿师教我们中文。",
-          "老＿＿说：“读一遍。”"
+         "kind": "listen_answer",
+         "prompt_zh": "听一听，答一答。老师读三句话，你回答两个问题。",
+         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
+         "script_zh": [
+          "小红在五班，他们班有十八个同学。",
+          "他们的教室在大门的右边。",
+          "他们的老师也是王老师。"
+         ],
+         "questions_zh": [
+          "小红在哪个班？",
+          "五班的教室在大门的哪一边？"
          ],
          "answer": [
-          "学",
-          "校",
-          "老",
-          "师"
+          "五班。",
+          "右边。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 4,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：同 · 生 · 课 · 文 · 字",
-         "prompt_en": "Fill each blank with 同, 生, 课, 文 or 字.",
-         "stem_zh": [
-          "我和小红是＿＿学。",
-          "我们班有二十个学＿＿。",
-          "八点四十五分上＿＿。",
-          "我会说中＿＿，也会说英文。",
-          "这个＿＿我不会写。"
-         ],
-         "answer": [
-          "同",
-          "生",
-          "课",
-          "文",
-          "字"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 5,
          "kind": "find_radical",
          "prompt_zh": "找一找：下面哪些字里有“讠”？写出来。",
          "prompt_en": "Which of these characters carry 讠? Write them down.",
@@ -3278,28 +3336,118 @@
           "课",
           "请"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RC",
+         "skill": "读写"
+        },
+        {
+         "n": 5,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：学 · 校 · 师 · 同 · 课 · 字（每个字用一次）",
+         "prompt_en": "Fill each blank with 学, 校, 师, 同, 课 or 字. Use each character once.",
+         "stem_zh": [
+          "我每天八点到＿＿校。",
+          "我们学＿＿不大，也不小。",
+          "老＿＿写一遍，我跟着写一遍。",
+          "我和小红是＿＿学。",
+          "八点四十五分上＿＿。",
+          "这个＿＿我不会写。"
+         ],
+         "answer": [
+          "学",
+          "校",
+          "师",
+          "同",
+          "课",
+          "字"
+         ],
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 6,
+         "kind": "choose",
+         "prompt_zh": "选一选：说 / 听 / 问 / 答 / 读（每个字用一次）",
+         "prompt_en": "Choose 说, 听, 问, 答 or 读. Use each character once.",
+         "stem_zh": [
+          "王老师＿＿：“同学们好！”",
+          "上课的时候，老师说，我们就＿＿。",
+          "这个字我不会写，我就＿＿老师。",
+          "老师问我，我就＿＿。",
+          "老师说：“大家一起＿＿一遍。”"
+         ],
+         "options": [
+          "说",
+          "听",
+          "问",
+          "答",
+          "读"
+         ],
+         "answer": [
+          "说",
+          "听",
+          "问",
+          "答",
+          "读"
+         ],
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写"
+        },
+        {
+         "n": 7,
          "kind": "reorder",
-         "prompt_zh": "排一排，说成一句话。",
-         "prompt_en": "Put these in order to make a sentence.",
+         "prompt_zh": "排一排，排成两句话，再读一读。",
+         "prompt_en": "Put the words in order to make two sentences, then read them aloud.",
          "stem_zh": [
           [
            "中文",
            "教",
            "王老师",
            "我们"
+          ],
+          [
+           "二十个",
+           "我们班",
+           "同学",
+           "有"
           ]
          ],
          "answer": [
-          "王老师教我们中文。"
+          "王老师教我们中文。",
+          "我们班有二十个同学。"
          ],
-         "stream": "core"
+         "note_en": "教 takes the person, then the thing: 王老师｜教｜我们｜中文. 有 + number + 个 + noun counts people and things.",
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
         },
         {
-         "n": 7,
+         "n": 8,
+         "kind": "write_sentence",
+         "label_zh": "我们班",
+         "prompt_zh": "照第7题第二句的样子，用“有”回答下面的问题。",
+         "prompt_en": "Follow the second sentence of item 7 and answer the questions below with 有.",
+         "stem_zh": [
+          "你的学校有几个班？",
+          "你们的教室里有什么？"
+         ],
+         "answer": [
+          "我的学校有八个班。",
+          "我们的教室里有书，有笔，也有纸。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。用上“有”，数字和东西要对。",
+          "en": "Sample answers. Use 有, with correct numbers and objects."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 7
+        },
+        {
+         "n": 9,
          "kind": "true_false",
          "prompt_zh": "读课文，选一选：对 / 不对。",
          "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
@@ -3319,80 +3467,63 @@
           "对",
           "不对"
          ],
-         "stream": "core"
-        },
-        {
-         "n": 8,
-         "kind": "read_answer",
-         "prompt_zh": "读一读，写出来。",
-         "prompt_en": "Read each question and write the answer.",
-         "questions_zh": [
-          "明明在哪个班？",
-          "谁教明明中文？",
-          "教室在哪里？",
-          "学校几点开门？"
-         ],
-         "answer": [
-          "三班。",
-          "王老师。",
-          "在大门的左边。",
-          "早上八点半。"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 9,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。两个人一起做。",
-         "prompt_en": "Ask and answer in pairs.",
-         "questions_zh": [
-          "你在哪个班？",
-          "你们班有几个同学？",
-          "你们的老师是谁？",
-          "你们几点上课？"
-         ],
-         "answer": [
-          "我在＿＿班。",
-          "我们班有＿＿个同学。",
-          "我们的老师是＿＿。",
-          "我们＿＿点上课。"
-         ],
          "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
-          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
-         }
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 10,
-         "kind": "choose",
-         "prompt_zh": "选一选：说 / 听 / 问 / 答 / 读（每个字用一次）",
-         "prompt_en": "Choose 说, 听, 问, 答 or 读. Use each character once.",
+         "kind": "read_answer",
+         "prompt_zh": "读一读王老师写的条子，写出来。",
+         "prompt_en": "Read Teacher Wang's note, then write the answers.",
          "stem_zh": [
-          "老师＿＿，我们听。",
-          "上课的时候，老师开始讲了，我们就＿＿。",
-          "老师＿＿，我们答。",
-          "老师问，我们＿＿。",
-          "老师让我＿＿课文。"
+          "同学们：下个星期六，我们班要来一个新同学，她叫小文。她八岁，会说英文，也会说一点中文。上课以前，请大家到大门的左边去，带她到教室来。下课的时候，请和她一起说话，一起走一走。王老师"
          ],
-         "options": [
-          "说",
-          "听",
-          "问",
-          "答",
-          "读"
+         "questions_zh": [
+          "新同学叫什么名字？",
+          "上课以前，大家要到哪里去？",
+          "下课的时候，王老师请大家做什么？"
          ],
          "answer": [
-          "说",
-          "听",
-          "问",
-          "答",
-          "读"
+          "她叫小文。",
+          "到大门的左边去。",
+          "和她一起说话，一起走一走。"
          ],
-         "stream": "L"
+         "answer_note": {
+          "zh": "参考答案。第三题说出一件事就可以。这张条子也是第15题的样子。",
+          "en": "Sample answers. One activity is enough for question 3. The note is also the model for item 15."
+         },
+         "stream": "core",
+         "purpose": "UR",
+         "skill": "读写"
         },
         {
          "n": 11,
+         "kind": "translate",
+         "prompt_zh": "用中文说一说。",
+         "prompt_en": "Say each of these in Chinese.",
+         "stem_en": [
+          "I am in Class Three.",
+          "We read the text together.",
+          "Our classroom is on the left of the gate.",
+          "Teacher, please teach me this character."
+         ],
+         "answer": [
+          "我在三班。",
+          "我们一起读课文。",
+          "我们的教室在大门的左边。",
+          "老师，请你教我这个字。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。意思对就可以。",
+          "en": "Sample answers. Accept any version with the right meaning."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 12,
          "kind": "write_sentence",
          "prompt_zh": "用下面的字，写三行：学 · 校 · 老 · 师 · 同 · 课 · 字",
          "prompt_en": "Write three lines of your own using 学, 校, 老, 师, 同, 课 and 字.",
@@ -3401,72 +3532,62 @@
           "我们的老师是王老师，她很好。",
           "上课的时候，同学们一起写中文字。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。学生写自己的情况，句子完整、用词正确即可。",
           "en": "Sample answers. Accept any complete, correct sentence about the student's own life."
-         }
-        },
-        {
-         "n": 12,
-         "kind": "translate",
-         "prompt_zh": "用中文说一说。",
-         "prompt_en": "Say each of these in Chinese.",
-         "questions_zh": [
-          "I am in Class Three.",
-          "There are twenty students in our class.",
-          "Our teacher teaches us Chinese.",
-          "The classroom is on the left of the gate."
-         ],
-         "answer": [
-          "我在三班。",
-          "我们班有二十个学生。",
-          "我们的老师教我们中文。",
-          "教室在大门的左边。"
-         ],
-         "stream": "L"
+         },
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "我们班",
-         "prompt_zh": "照样子写。",
-         "prompt_en": "The first line is the model. Follow it and write your own.",
-         "stem_zh": [
-          "我们班有二十个同学，一个老师。",
-          "写一写：你的学校有几个班？",
-          "写一写：你们的教室里有什么？"
+         "kind": "ask_answer",
+         "prompt_zh": "问一问，答一答。两个人一起做，记住同学的回答。",
+         "prompt_en": "Ask and answer in pairs. Remember your partner's answers: you will need them in item 14.",
+         "questions_zh": [
+          "你几点到学校？",
+          "你和谁一起来学校？",
+          "下课的时候，你和谁一起说话？",
+          "你在学校最爱做什么？"
          ],
          "answer": [
-          "我的学校有八个班。",
-          "我们的教室里有书，有笔，也有纸。"
+          "我＿＿点到学校。",
+          "我和＿＿一起来学校。",
+          "下课的时候，我和＿＿一起说话。",
+          "我在学校最爱＿＿。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。句子要完整，数字和东西要对。",
-          "en": "Sample answers. Sentences must be complete, with correct numbers and objects."
-         }
+          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
+          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
         },
         {
          "n": 14,
-         "kind": "ask_answer",
-         "label_zh": "问同学，再告诉大家",
-         "prompt_zh": "问一问同学，再告诉大家。",
-         "prompt_en": "Ask a classmate, then tell the class what you found out.",
+         "kind": "speak",
+         "label_zh": "说给大家听",
+         "prompt_zh": "说一说：第13题里，你的同学说了什么？用“他”或者“她”说给大家听。",
+         "prompt_en": "Tell the class how your partner answered in item 13. Use 他 or 她, not 你.",
          "stem_zh": [
-          "你的学校大不大？",
-          "你们班有几个同学？",
-          "你们的老师教你们什么？",
-          "上课的时候，你们做什么？"
+          "他＿＿点到学校。",
+          "他和＿＿一起来学校。",
+          "下课的时候，他和＿＿一起说话。",
+          "他在学校最爱＿＿。"
          ],
          "answer": [
-          "他的学校不大，也不小。他们班有二十个同学。老师教他们中文。上课的时候，他们听，也读，也写。"
+          "他八点半到学校，他和妈妈一起来。下课的时候，他和明明一起说话。他在学校最爱写字。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。先问，再用“他”或者“她”说给大家听。",
-          "en": "Sample answer. Ask first, then report with 他 or 她."
-         }
+          "zh": "参考答案。先听同学说，再用“他”或者“她”说给大家听。",
+          "en": "Sample answer. Report the partner's answers with 他 or 她."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说",
+         "follows": 13
         },
         {
          "n": 15,
@@ -3483,11 +3604,13 @@
          "answer": [
           "你好！我叫明明。我们的学校不大，有八个班。我们的老师是王老师，她教我们中文。星期六早上，请你八点半来学校。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。看有没有问好、有没有介绍学校、有没有请新同学做一件事。",
           "en": "Open task. Check for a greeting, a description of the school, and a request to the new classmate."
-         }
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写"
         }
        ]
       },
@@ -3870,11 +3993,12 @@
       "古",
       "塾",
       "女",
-      "始",
       "宀",
       "实",
       "巾",
       "得",
+      "思",
+      "意",
       "感",
       "把",
       "攵",
@@ -3892,7 +4016,6 @@
       "西",
       "观",
       "讠",
-      "讲",
       "贴",
       "身",
       "边",
@@ -3955,9 +4078,11 @@
         "点",
         "分",
         "半",
-        "点半",
         "一半",
         "起",
+        "午",
+        "上午",
+        "下午",
         "先",
         "从",
         "和",
@@ -3980,9 +4105,6 @@
         "文",
         "中文",
         "班",
-        "教",
-        "教室",
-        "室",
         "读",
         "读一遍",
         "回答",
@@ -4008,9 +4130,11 @@
         "diǎn",
         "fēn",
         "bàn",
-        "diǎn bàn",
         "yíbàn",
         "qǐ",
+        "wǔ",
+        "shàngwǔ",
+        "xiàwǔ",
         "xiān",
         "cóng",
         "hé",
@@ -4033,9 +4157,6 @@
         "wén",
         "Zhōngwén",
         "bān",
-        "jiāo",
-        "jiàoshì",
-        "shì",
         "dú",
         "dú yí biàn",
         "huídá",
@@ -4957,26 +5078,6 @@
        "items": [
         {
          "n": 1,
-         "kind": "listen_answer",
-         "prompt_zh": "听一听，答一答。老师读三句，再读两个问题。",
-         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
-         "answer": [
-          "九月、十月、十一月。",
-          "冬天。"
-         ],
-         "stream": "core",
-         "script_zh": [
-          "这里的春天是九月、十月、十一月。",
-          "中国的夏天，是这里的冬天。",
-          "冬天最冷。这里不下雪，可是常常下雨。"
-         ],
-         "questions_zh": [
-          "这里的春天是哪三个月？",
-          "中国的夏天，这里是什么季节？"
-         ]
-        },
-        {
-         "n": 2,
          "kind": "match",
          "prompt_zh": "连一连。",
          "prompt_en": "Match each word to its meaning.",
@@ -5027,48 +5128,70 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
+        },
+        {
+         "n": 2,
+         "kind": "listen_point",
+         "label_zh": "听一听，圈一圈",
+         "prompt_zh": "听一听，圈一圈。老师读四句话，你圈出听到的词。",
+         "prompt_en": "Listen and circle. Your teacher reads four sentences; circle the word you hear in each one.",
+         "script_zh": [
+          "今天是阴天，天上没有太阳。",
+          "这里的冬天不下雪。",
+          "我最爱秋天。",
+          "今天很热，要多喝水。"
+         ],
+         "options": [
+          "晴天",
+          "阴天",
+          "下雨",
+          "下雪",
+          "春天",
+          "秋天",
+          "很冷",
+          "很热"
+         ],
+         "answer": [
+          "阴天",
+          "下雪",
+          "秋天",
+          "很热"
+         ],
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。每句话里只有一个上面的词，还有四个词是听不到的。",
+          "en": "Read the four script sentences, each twice. Each sentence holds exactly one printed word; the other four words are distractors with a near sound or a near meaning."
+         },
+         "stream": "core",
+         "purpose": "RL",
+         "skill": "听说"
         },
         {
          "n": 3,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：气 · 冷 · 热 · 风",
-         "prompt_en": "Fill each blank with 气, 冷, 热 or 风.",
-         "stem_zh": [
-          "今天天＿＿很好。",
-          "冬天很＿＿，出去要多穿一点。",
-          "夏天太＿＿了，我们不出去。",
-          "今天＿＿很大，天上没有云。"
+         "kind": "listen_answer",
+         "prompt_zh": "听一听，答一答。老师读三句话，你回答两个问题。",
+         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
+         "script_zh": [
+          "这里的春天是九月、十月、十一月。",
+          "中国是夏天的时候，这里是冬天。",
+          "冬天最冷。这里不下雪，可是常常下雨。"
+         ],
+         "questions_zh": [
+          "这里的春天是哪三个月？",
+          "中国是夏天的时候，这里是什么季节？"
          ],
          "answer": [
-          "气",
-          "冷",
-          "热",
-          "风"
+          "九月、十月、十一月。",
+          "冬天。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 4,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：雨 · 雪 · 云 · 晴",
-         "prompt_en": "Fill each blank with 雨, 雪, 云 or 晴.",
-         "stem_zh": [
-          "下＿＿的时候，我带雨伞去学校。",
-          "中国的冬天下大＿＿。",
-          "天上有白＿＿，也有太阳。",
-          "今天是＿＿天，我们出去上课。"
-         ],
-         "answer": [
-          "雨",
-          "雪",
-          "云",
-          "晴"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 5,
          "kind": "find_radical",
          "prompt_zh": "找一找：下面哪些字里有“雨”？写出来。",
          "prompt_en": "Which of these characters carry 雨? Write them down.",
@@ -5085,13 +5208,67 @@
           "雷",
           "雾"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RC",
+         "skill": "读写"
+        },
+        {
+         "n": 5,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：气 · 冷 · 热 · 风 · 雨 · 雪（每个字用一次）",
+         "prompt_en": "Fill each blank with 气, 冷, 热, 风, 雨 or 雪. Use each character once.",
+         "stem_zh": [
+          "今天天＿＿很好。",
+          "冬天很＿＿，出去要多穿一点。",
+          "夏天太＿＿了，我们不出去。",
+          "今天＿＿很大，天上没有云。",
+          "下＿＿的时候，我带雨伞去学校。",
+          "中国有的地方，冬天下大＿＿。"
+         ],
+         "answer": [
+          "气",
+          "冷",
+          "热",
+          "风",
+          "雨",
+          "雪"
+         ],
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 6,
+         "kind": "choose",
+         "prompt_zh": "选一选：因为 / 所以 / 但是 / 非常（每个词用一次）",
+         "prompt_en": "Choose 因为, 所以, 但是 or 非常. Use each word once.",
+         "stem_zh": [
+          "＿＿今天下大雨，我们不出去。",
+          "夏天太热了，＿＿我们在家里看书。",
+          "春天风很大，＿＿不太冷。",
+          "冬天的风＿＿冷。"
+         ],
+         "options": [
+          "因为",
+          "所以",
+          "但是",
+          "非常"
+         ],
+         "answer": [
+          "因为",
+          "所以",
+          "但是",
+          "非常"
+         ],
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写"
+        },
+        {
+         "n": 7,
          "kind": "reorder",
-         "prompt_zh": "连一连，按课文说出这两句。",
-         "prompt_en": "Join the tiles to make the two sentences from the text, then read them aloud.",
+         "prompt_zh": "排一排，排成两句话，再读一读。",
+         "prompt_en": "Put the words in order to make two sentences, then read them aloud.",
          "stem_zh": [
           [
            "下大雨",
@@ -5099,15 +5276,49 @@
            "出太阳",
            "今天",
            "了"
+          ],
+          [
+           "所以",
+           "因为",
+           "我",
+           "太冷了",
+           "要多穿一点"
           ]
          ],
          "answer": [
-          "昨天下大雨，今天出太阳了。"
+          "昨天下大雨，今天出太阳了。",
+          "因为太冷了，所以我要多穿一点。"
          ],
-         "stream": "core"
+         "note_en": "Time words come first: 昨天…，今天…了. 因为 gives the reason, 所以 the result.",
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
         },
         {
-         "n": 7,
+         "n": 8,
+         "kind": "write_sentence",
+         "label_zh": "因为……所以……",
+         "prompt_zh": "照第7题第二句的样子，用“因为……所以……”写完这两句。",
+         "prompt_en": "Follow the second sentence of item 7 and finish these two sentences with 因为……所以…….",
+         "stem_zh": [
+          "因为外面风很大，所以……",
+          "因为今天是晴天，所以……"
+         ],
+         "answer": [
+          "因为外面风很大，所以我们在家里看书。",
+          "因为今天是晴天，所以我们出去上课。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。“因为”说原因，“所以”说结果，两部分的意思要连得上。",
+          "en": "Sample answers. 因为 gives the reason, 所以 the result, and the two parts must connect in meaning."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 7
+        },
+        {
+         "n": 9,
          "kind": "true_false",
          "prompt_zh": "读课文，选一选：对 / 不对。",
          "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
@@ -5127,150 +5338,127 @@
           "对",
           "不对"
          ],
-         "stream": "core"
-        },
-        {
-         "n": 8,
-         "kind": "read_answer",
-         "prompt_zh": "读一读，写出来。",
-         "prompt_en": "Read each question and write the answer.",
-         "questions_zh": [
-          "春天的天气怎么样？",
-          "夏天热的时候，明明在家里做什么？",
-          "下雨的时候，明明带什么去学校？",
-          "明明为什么最爱秋天？"
-         ],
-         "answer": [
-          "春天不冷也不热。",
-          "他在家里看书。",
-          "他带雨伞。",
-          "因为秋天不太热，也不太冷。"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 9,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。两个人一起做。",
-         "prompt_en": "Ask and answer in pairs.",
-         "questions_zh": [
-          "今天天气怎么样？",
-          "你最爱哪一个季节？",
-          "下雨的时候，你带什么？",
-          "这里的冬天冷不冷？"
-         ],
-         "answer": [
-          "今天是＿＿天。",
-          "我最爱＿＿天。",
-          "我带＿＿。",
-          "这里的冬天＿＿。"
-         ],
          "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
-          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
-         }
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 10,
-         "kind": "choose",
-         "prompt_zh": "选一选：因为 / 所以 / 但是 / 非常",
-         "prompt_en": "Choose 因为, 所以, 但是 or 非常.",
+         "kind": "read_answer",
+         "prompt_zh": "读一读小红写的条子，写出来。",
+         "prompt_en": "Read Xiaohong's note, then write the answers.",
          "stem_zh": [
-          "＿＿今天下大雨，我们不出去。",
-          "夏天太热了，＿＿我们在家里看书。",
-          "春天风很大，＿＿不太冷。",
-          "冬天的风＿＿冷。"
+          "明明：明天是星期六，天气不好，早上下大雨，下午风也很大。我们上午不出去了，你来我家吧，我们一起看书、画画。妈妈说，下午三点雨会小一点，那时候她带我们去吃冰。小红"
          ],
-         "options": [
-          "因为",
-          "所以",
-          "但是",
-          "非常"
+         "questions_zh": [
+          "明天早上天气怎么样？",
+          "小红请明明来做什么？",
+          "下午三点，他们去做什么？"
          ],
          "answer": [
-          "因为",
-          "所以",
-          "但是",
-          "非常"
+          "明天早上下大雨。",
+          "来她家一起看书、画画。",
+          "小红的妈妈带他们去吃冰。"
          ],
-         "stream": "L"
+         "answer_note": {
+          "zh": "参考答案。这张条子也是第15题的样子：说天气，再请朋友。",
+          "en": "Sample answers. The note also models item 15: the weather, then an invitation."
+         },
+         "stream": "core",
+         "purpose": "UR",
+         "skill": "读写"
         },
         {
          "n": 11,
-         "kind": "write_sentence",
-         "prompt_zh": "用下面的字，写四行：气 · 冷 · 热 · 风 · 雨 · 雪 · 夏 · 秋 · 冬",
-         "prompt_en": "Write four lines of your own using this unit's characters.",
-         "answer": [
-          "冬天很冷，中国下大雪，这里不下。",
-          "这里的春天风很大。",
-          "夏天很热，我们要多喝水。"
-         ],
-         "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。每一行用上至少一个所列的字，句子通顺即可；三行合起来要用上所有的字。",
-          "en": "Sample answers. Each line must use at least one of the listed characters; between them, all the characters must be used."
-         }
-        },
-        {
-         "n": 12,
          "kind": "translate",
          "prompt_zh": "用中文说一说。",
          "prompt_en": "Say each of these in Chinese.",
-         "questions_zh": [
-          "What is the weather like today?",
-          "It is raining, so I am not going out.",
+         "stem_en": [
+          "It is windy today, but it is not cold.",
+          "Autumn is not too hot and not too cold.",
           "Winter here is cold, but it does not snow.",
           "Summer is the hottest season."
          ],
          "answer": [
-          "今天天气怎么样？",
-          "下雨了，所以我不出去。",
+          "今天风很大，但是不冷。",
+          "秋天不太热，也不太冷。",
           "这里的冬天很冷，但是不下雪。",
           "夏天是最热的季节。"
          ],
-         "stream": "L"
+         "answer_note": {
+          "zh": "参考答案。意思对就可以。",
+          "en": "Sample answers. Accept any version with the right meaning."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 12,
+         "kind": "write_sentence",
+         "prompt_zh": "用下面的字，写四行：气 · 冷 · 热 · 风 · 雨 · 雪 · 夏 · 秋 · 冬",
+         "prompt_en": "Write four lines of your own using this unit's characters.",
+         "answer": [
+          "今天天气很好，风不大。",
+          "夏天很热，我们要多喝水。",
+          "秋天不冷也不热，我最爱秋天。",
+          "这里的冬天常常下雨，不下雪。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。每一行用上至少一个所列的字，句子通顺即可。",
+          "en": "Sample answers. Each line must use at least one of the listed characters."
+         },
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "因为……所以……",
-         "prompt_zh": "照样子写。",
-         "prompt_en": "The first line is the model. Follow it and write your own.",
-         "stem_zh": [
-          "因为天气很冷，所以我多穿一点。",
-          "写一写：因为今天下大雨，所以……",
-          "写一写：因为我喜欢秋天，所以……"
+         "kind": "ask_answer",
+         "prompt_zh": "问一问，答一答。两个人一起做，记住同学的回答。",
+         "prompt_en": "Ask and answer in pairs. Remember your partner's answers: you will need them in item 14.",
+         "questions_zh": [
+          "你最爱哪一个季节？为什么？",
+          "这个季节你常常做什么？",
+          "下雨的时候，你带什么？",
+          "太热的时候，你喝什么？"
          ],
          "answer": [
-          "因为今天下大雨，所以我带雨伞去学校。",
-          "因为我喜欢秋天，所以我最爱秋天的云。"
+          "我最爱＿＿天，因为＿＿。",
+          "我常常＿＿。",
+          "我带＿＿。",
+          "我喝＿＿。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。“因为”说原因，“所以”说结果，两部分的意思要连得上。",
-          "en": "Sample answers. 因为 gives the reason, 所以 the result, and the two parts must connect in meaning."
-         }
+          "zh": "参考答案。学生说出自己的真实情况；第一题要说一个原因。",
+          "en": "Sample answers. True for the student; question 1 needs one reason."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
         },
         {
          "n": 14,
-         "kind": "ask_answer",
-         "label_zh": "问同学，再告诉大家",
-         "prompt_zh": "问一问同学，再告诉大家。",
-         "prompt_en": "Ask a classmate, then tell the class what you found out.",
+         "kind": "speak",
+         "label_zh": "说给大家听",
+         "prompt_zh": "说一说：第13题里，你的同学说了什么？用“他”或者“她”说给大家听。",
+         "prompt_en": "Tell the class how your partner answered in item 13. Use 他 or 她, not 你.",
          "stem_zh": [
-          "你最爱哪一个季节？为什么？",
-          "这个季节的天气怎么样？",
-          "这个季节你常常做什么？"
+          "他最爱＿＿天，因为＿＿。",
+          "这个季节，他常常＿＿。",
+          "下雨的时候，他带＿＿。"
          ],
          "answer": [
-          "他最爱秋天，因为秋天不冷也不热。秋天的天气很好。秋天他常常在外面走一走。"
+          "他最爱秋天，因为秋天不冷也不热。秋天他常常在外面走一走。下雨的时候，他带雨伞。"
          ],
-         "stream": "core",
          "answer_note": {
           "zh": "参考答案。回答里要有一个原因，用“因为”说出来。",
-          "en": "Sample answer. The answer should give one reason, introduced with 因为."
-         }
+          "en": "Sample answer. The report gives one reason, introduced with 因为."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说",
+         "follows": 13
         },
         {
          "n": 15,
@@ -5287,11 +5475,13 @@
          "answer": [
           "今天的天气很冷，也下雨了。明天是晴天，不冷也不热。天气好的时候，我们就一起出去走一走。请你早上九点来我家。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。看有没有说今天的天气、明天的天气，有没有一个邀请。",
           "en": "Open task. Check for today's weather, tomorrow's weather, and an invitation."
-         }
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写"
         }
        ]
       },
@@ -5677,20 +5867,17 @@
       "原",
       "友",
       "各",
-      "合",
       "堆",
       "墨",
       "夂",
       "多",
+      "始",
       "定",
       "少",
       "尔",
       "差",
       "庄",
       "当",
-      "思",
-      "意",
-      "按",
       "据",
       "收",
       "暖",
@@ -5761,8 +5948,8 @@
        "recycle_words": [
         "天",
         "今天",
-        "明天",
         "每天",
+        "一天",
         "早",
         "早上",
         "早饭",
@@ -5773,10 +5960,12 @@
         "点",
         "分",
         "起",
+        "午",
+        "下午",
+        "午饭",
         "饭",
         "先",
         "然后",
-        "放学",
         "才",
         "和",
         "字",
@@ -5815,11 +6004,8 @@
         "热",
         "很热",
         "太热了",
-        "风",
         "雨",
         "下雨",
-        "雪",
-        "云",
         "阴",
         "阴天",
         "晴",
@@ -5839,8 +6025,8 @@
        "recycle_pinyin": [
         "tiān",
         "jīntiān",
-        "míngtiān",
         "měi tiān",
+        "yì tiān",
         "zǎo",
         "zǎoshang",
         "zǎofàn",
@@ -5851,10 +6037,12 @@
         "diǎn",
         "fēn",
         "qǐ",
+        "wǔ",
+        "xiàwǔ",
+        "wǔfàn",
         "fàn",
         "xiān",
         "ránhòu",
-        "fàngxué",
         "cái",
         "hé",
         "zì",
@@ -5893,11 +6081,8 @@
         "rè",
         "hěn rè",
         "tài rè le",
-        "fēng",
         "yǔ",
         "xià yǔ",
-        "xuě",
-        "yún",
         "yīn",
         "yīntiān",
         "qíng",
@@ -6844,26 +7029,6 @@
        "items": [
         {
          "n": 1,
-         "kind": "listen_answer",
-         "prompt_zh": "听一听，答一答。老师读三句，你回答两个问题。",
-         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
-         "answer": [
-          "跟爸爸一起跑步。",
-          "天天动一动。"
-         ],
-         "stream": "core",
-         "script_zh": [
-          "下课的时候，我和同学打篮球。",
-          "星期六早上，我跟爸爸一起跑步。",
-          "王老师说：“天天动一动，比什么都好。”"
-         ],
-         "questions_zh": [
-          "他们星期六早上做什么？",
-          "王老师说什么最好？"
-         ]
-        },
-        {
-         "n": 2,
          "kind": "match",
          "prompt_zh": "连一连。",
          "prompt_en": "Match each word to its meaning.",
@@ -6910,48 +7075,70 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
+        },
+        {
+         "n": 2,
+         "kind": "listen_point",
+         "label_zh": "听一听，圈一圈",
+         "prompt_zh": "听一听，圈一圈。老师读四句话，你圈出听到的词。",
+         "prompt_en": "Listen and circle. Your teacher reads four sentences; circle the word you hear in each one.",
+         "script_zh": [
+          "下课的时候，我们去打篮球。",
+          "小红很会唱歌。",
+          "星期天我去游泳。",
+          "明明很会跳高。"
+         ],
+         "options": [
+          "踢球",
+          "跑步",
+          "跳高",
+          "游泳",
+          "唱歌",
+          "画画",
+          "足球",
+          "篮球"
+         ],
+         "answer": [
+          "篮球",
+          "唱歌",
+          "游泳",
+          "跳高"
+         ],
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。每句话里只有一个上面的词，还有四个词是听不到的。",
+          "en": "Read the four script sentences, each twice. Each sentence holds exactly one printed word; the other four words are distractors with a near sound or a near meaning."
+         },
+         "stream": "core",
+         "purpose": "RL",
+         "skill": "听说"
         },
         {
          "n": 3,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：打 · 踢 · 跑 · 跳",
-         "prompt_en": "Fill each blank with 打, 踢, 跑 or 跳.",
-         "stem_zh": [
-          "我和同学一起＿＿篮球。",
-          "星期六我们在学校＿＿足球。",
-          "他＿＿得很快，一次也没有输。",
-          "明明＿＿得很高。"
+         "kind": "listen_answer",
+         "prompt_zh": "听一听，答一答。老师读三句话，你回答两个问题。",
+         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
+         "script_zh": [
+          "小红星期六早上去游泳。",
+          "星期天下午，她跟妈妈一起去跑步。",
+          "她说：“游泳比跑步好玩。”"
+         ],
+         "questions_zh": [
+          "小红星期六早上做什么？",
+          "星期天下午，小红跟谁一起去跑步？"
          ],
          "answer": [
-          "打",
-          "踢",
-          "跑",
-          "跳"
+          "她去游泳。",
+          "跟妈妈一起去。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 4,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：游 · 泳 · 运 · 动（每个字用一次）",
-         "prompt_en": "Fill each blank with 游, 泳, 运 or 动. Use each character once.",
-         "stem_zh": [
-          "夏天我们去＿＿泳。",
-          "我会游＿＿，我弟弟还不会。",
-          "我们学校的＿＿动会在秋天。",
-          "天天动一＿＿，比什么都好。"
-         ],
-         "answer": [
-          "游",
-          "泳",
-          "运",
-          "动"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 5,
          "kind": "find_radical",
          "prompt_zh": "找一找：下面哪些字里有“𧾷”？写出来。",
          "prompt_en": "Which of these characters carry the foot radical? Write them down.",
@@ -6969,105 +7156,45 @@
           "踢",
           "跟"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RC",
+         "skill": "读写"
+        },
+        {
+         "n": 5,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：打 · 踢 · 跑 · 跳 · 游 · 动（每个字用一次）",
+         "prompt_en": "Fill each blank with 打, 踢, 跑, 跳, 游 or 动. Use each character once.",
+         "stem_zh": [
+          "我和同学一起＿＿篮球。",
+          "星期六我们在学校＿＿足球。",
+          "他＿＿得很快，一次也没有输。",
+          "明明＿＿得很高。",
+          "夏天我们去＿＿泳。",
+          "天天＿＿一动，比什么都好。"
+         ],
+         "answer": [
+          "打",
+          "踢",
+          "跑",
+          "跳",
+          "游",
+          "动"
+         ],
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 6,
-         "kind": "reorder",
-         "prompt_zh": "排一排，说成一句话。",
-         "prompt_en": "Put these in order to make a sentence.",
-         "stem_zh": [
-          [
-           "跑步",
-           "跟爸爸一起",
-           "星期六",
-           "早上"
-          ]
-         ],
-         "answer": [
-          "星期六早上跟爸爸一起跑步。"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 7,
-         "kind": "true_false",
-         "prompt_zh": "读课文，选一选：对 / 不对。",
-         "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
-         "stem_zh": [
-          "明明跑得很快。",
-          "小红喜欢唱歌，也喜欢画画。",
-          "星期六早上，明明跟爸爸一起跑步。",
-          "下雨的时候，他们还是出去打球。"
-         ],
-         "options": [
-          "对",
-          "不对"
-         ],
-         "answer": [
-          "不对",
-          "对",
-          "对",
-          "不对"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 8,
-         "kind": "read_answer",
-         "prompt_zh": "读一读，写出来。",
-         "prompt_en": "Read each question and write the answer.",
-         "questions_zh": [
-          "明明跟同学打什么球？",
-          "明明跳得高还是跑得快？",
-          "星期天明明去做什么？",
-          "王老师说什么？"
-         ],
-         "answer": [
-          "他们打篮球，也踢足球。",
-          "他跳得高。",
-          "他去游泳。",
-          "她说：“天天动一动，比什么都好。”"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。明明打篮球，也踢足球；只写“篮球”或写“篮球，也踢足球”都可以。",
-          "en": "Both 篮球 alone and 篮球，也踢足球 answer 打什么球; accept either."
-         }
-        },
-        {
-         "n": 9,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。两个人一起做。",
-         "prompt_en": "Ask and answer in pairs.",
-         "questions_zh": [
-          "你最喜欢什么运动？",
-          "你会不会游泳？",
-          "你星期六做什么？",
-          "你跑得快还是跳得高？"
-         ],
-         "answer": [
-          "我最喜欢＿＿。",
-          "我＿＿游泳。",
-          "星期六我＿＿。",
-          "我＿＿得＿＿。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
-          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
-         }
-        },
-        {
-         "n": 10,
          "kind": "choose",
-         "prompt_zh": "选一选：跟 · 比 · 才 · 得",
-         "prompt_en": "Choose 跟, 比, 才 or 得.",
+         "prompt_zh": "选一选：跟 · 比 · 才 · 得（每个字用一次）",
+         "prompt_en": "Choose 跟, 比, 才 or 得. Use each once.",
          "stem_zh": [
           "我＿＿爸爸一起跑步。",
           "他跑＿＿很快。",
           "打球＿＿看书好玩。",
-          "放学以后，我们＿＿去打球。"
+          "我们跑了很远，十点＿＿回家。"
          ],
          "options": [
           "跟",
@@ -7081,31 +7208,123 @@
           "比",
           "才"
          ],
-         "stream": "L"
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写"
         },
         {
-         "n": 11,
-         "kind": "write_sentence",
-         "prompt_zh": "用下面的字，写四行：打 · 球 · 跑 · 跳 · 游 · 泳 · 踢 · 运 · 动",
-         "prompt_en": "Write four lines of your own using this unit's characters.",
-         "answer": [
-          "我很喜欢打球，也喜欢踢足球。",
-          "星期六早上，我跟爸爸一起跑步。",
-          "夏天太热了，我们去游泳。",
-          "我跳得很高，我很喜欢运动。"
+         "n": 7,
+         "kind": "reorder",
+         "prompt_zh": "排一排，排成两句话，再读一读。",
+         "prompt_en": "Put the words in order to make two sentences, then read them aloud.",
+         "stem_zh": [
+          [
+           "跑步",
+           "跟爸爸一起",
+           "星期六",
+           "早上",
+           "我"
+          ],
+          [
+           "得",
+           "小红",
+           "很好",
+           "画"
+          ]
          ],
-         "stream": "L",
+         "answer": [
+          "我星期六早上跟爸爸一起跑步。",
+          "小红画得很好。"
+         ],
+         "note_en": "Time comes first, then 跟…一起 and the action. 得 joins an action to how well it is done: 画得很好.",
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
          "answer_note": {
-          "zh": "参考答案。每一行用上至少一个所列的字，句子通顺即可；四行合起来要用上所有的字。",
-          "en": "Sample answers. Each line must use at least one of the listed characters; between them, all the characters must be used."
+          "zh": "第一句也可以说“星期六早上我跟爸爸一起跑步。”",
+          "en": "The first sentence may also be 星期六早上我跟爸爸一起跑步."
          }
         },
         {
-         "n": 12,
+         "n": 8,
+         "kind": "write_sentence",
+         "label_zh": "比一比",
+         "prompt_zh": "照第7题第二句的样子，用“得”写一写你自己和你的同学。",
+         "prompt_en": "Follow the second sentence of item 7 and write about yourself and a classmate with 得.",
+         "stem_zh": [
+          "我跑得＿＿，可是我＿＿得＿＿。",
+          "我的同学＿＿得＿＿。"
+         ],
+         "answer": [
+          "我跑得很快，可是我跳得不高。",
+          "我的同学唱得很好。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。用上“得”，第一句再用“可是”说出不一样的地方。",
+          "en": "Sample answers. Use 得 for how well something is done, and 可是 for the contrast in the first sentence."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 7
+        },
+        {
+         "n": 9,
+         "kind": "true_false",
+         "prompt_zh": "读课文，选一选：对 / 不对。",
+         "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
+         "stem_zh": [
+          "明明跑得很快。",
+          "小红喜欢唱歌，也喜欢画画。",
+          "星期天，明明去游泳。",
+          "下雨的时候，他们还是出去打球。"
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "不对",
+          "对",
+          "对",
+          "不对"
+         ],
+         "stream": "core",
+         "purpose": "UT",
+         "skill": "读写"
+        },
+        {
+         "n": 10,
+         "kind": "read_answer",
+         "prompt_zh": "读一读我们班这个星期的运动，写出来。",
+         "prompt_en": "Read our class's sport plan for this week, then write the answers.",
+         "stem_zh": [
+          "这个星期，我们班的运动是这样的：星期一下课，我们打篮球；星期三下课，我们踢足球；星期五下午两点，我们去游泳，请带泳衣。下雨的时候不出去，我们在教室里唱歌。"
+         ],
+         "questions_zh": [
+          "星期三下课，他们做什么？",
+          "星期几去游泳？要带什么？",
+          "下雨的时候，他们做什么？"
+         ],
+         "answer": [
+          "他们踢足球。",
+          "星期五下午。要带泳衣。",
+          "他们在教室里唱歌。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。第二题两部分都要答。",
+          "en": "Sample answers. Question 2 needs both the day and what to bring."
+         },
+         "stream": "core",
+         "purpose": "UR",
+         "skill": "读写"
+        },
+        {
+         "n": 11,
          "kind": "translate",
          "prompt_zh": "用中文说一说。",
          "prompt_en": "Say each of these in Chinese.",
-         "questions_zh": [
+         "stem_en": [
           "I like playing basketball.",
           "He runs fast, but I jump high.",
           "On Sunday I go swimming with my friends.",
@@ -7117,56 +7336,87 @@
           "星期天我跟朋友一起去游泳。",
           "天天动一动。"
          ],
-         "stream": "L"
+         "answer_note": {
+          "zh": "参考答案。意思对就可以。",
+          "en": "Sample answers. Accept any version with the right meaning."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 12,
+         "kind": "write_sentence",
+         "prompt_zh": "用下面的字，写四行：打 · 球 · 跑 · 跳 · 游 · 泳 · 踢 · 运 · 动",
+         "prompt_en": "Write four lines of your own using this unit's characters.",
+         "answer": [
+          "我很喜欢打球，也喜欢踢足球。",
+          "星期六早上，我跟爸爸一起跑步。",
+          "夏天太热了，我们去游泳。",
+          "我跳得很高，我很喜欢运动。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。每一行用上至少一个所列的字，句子通顺即可。",
+          "en": "Sample answers. Each line must use at least one of the listed characters."
+         },
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "比一比",
-         "prompt_zh": "照样子写。",
-         "prompt_en": "The first line is the model. Follow it and write your own.",
-         "stem_zh": [
-          "我跑得不快，可是我跳得很高。",
-          "写一写：说一说你和同学：我打球打得……，可是……",
-          "写一写：你跟朋友比一比，谁跑得快？"
-         ],
-         "answer": [
-          "我打球打得很好，可是我游泳游得不快。",
-          "我跑得比他快，可是他跳得比我高。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。用上“得”，再用“可是”说出不一样的地方。",
-          "en": "Sample answers. Use 得 for the manner, and 可是 to give the contrast."
-         }
-        },
-        {
-         "n": 14,
          "kind": "ask_answer",
-         "label_zh": "问同学，再告诉大家",
-         "prompt_zh": "问一问同学，再告诉大家。",
-         "prompt_en": "Ask a classmate, then tell the class what you found out.",
-         "stem_zh": [
+         "prompt_zh": "问一问，答一答。两个人一起做，记住同学的回答。",
+         "prompt_en": "Ask and answer in pairs. Remember your partner's answers: you will need them in item 14.",
+         "questions_zh": [
           "你最喜欢什么运动？",
           "你一个星期运动几次？",
           "你跟谁一起运动？",
-          "你跑得快还是跳得高？"
+          "你会不会游泳？"
          ],
          "answer": [
-          "他最喜欢打篮球。他一个星期打两次。他跟同学一起打。他跳得比跑得好。"
+          "我最喜欢＿＿。",
+          "我一个星期运动＿＿次。",
+          "我跟＿＿一起运动。",
+          "我＿＿游泳。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。先问，再用“他”或者“她”说给大家听。",
-          "en": "Sample answer. Ask first, then report with 他 or 她."
-         }
+          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
+          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "说给大家听",
+         "prompt_zh": "说一说：第13题里，你的同学说了什么？用“他”或者“她”说给大家听。",
+         "prompt_en": "Tell the class how your partner answered in item 13. Use 他 or 她, not 你.",
+         "stem_zh": [
+          "他最喜欢＿＿。",
+          "他一个星期运动＿＿次，跟＿＿一起。",
+          "我和他一样，也＿＿。／我和他不一样，我＿＿。"
+         ],
+         "answer": [
+          "他最喜欢打篮球。他一个星期打两次，跟同学一起打。我和他不一样，我最喜欢游泳。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。先说同学的回答，最后一句说自己和同学一样还是不一样。",
+          "en": "Sample answer. Report the partner, then add one sentence comparing yourself (一样 / 不一样)."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说",
+         "follows": 13
         },
         {
          "n": 15,
          "kind": "write_paragraph",
          "label_zh": "请你来运动",
-         "prompt_zh": "写一段话（四到五句）：写一张条子，请朋友星期六一起去运动。",
-         "prompt_en": "Write 4 to 5 sentences: a note inviting a friend to do sport together on Saturday.",
+         "prompt_zh": "写一段话（五到六句）：写一张条子，请朋友星期六一起去运动。",
+         "prompt_en": "Write 5 to 6 sentences: a note inviting a friend to do sport together on Saturday.",
          "stem_zh": [
           "星期六……",
           "我们去……",
@@ -7174,13 +7424,15 @@
           "你来不来？"
          ],
          "answer": [
-          "星期六早上天气很好。我们一起去公园打球吧。我们先跑步，然后打篮球。你来不来？"
+          "听说星期六早上天气很好。我们一起去公园打球吧。我们先跑步，然后打篮球。打完球，我们一起吃午饭。你来不来？"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。看有没有时间、地方、做什么，最后有没有一个问题请朋友回答。",
           "en": "Open task. Check for a time, a place, an activity, and a closing question for the friend to answer."
-         }
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写"
         }
        ]
       },
@@ -7541,14 +7793,14 @@
         ]
        },
        "writing_task": {
-        "zh": "写一写你的运动：你最喜欢什么运动？跟谁一起做？星期几做？写五行。",
-        "en": "Write about your own sport: which one you like best, who you do it with and which day you do it. Five lines.",
+        "zh": "写一写你们的运动会，或者你和朋友一起运动的一天：那天天气怎么样？你们做了什么？谁跑得最快？写五行。",
+        "en": "Write about your sports day, or a day you did sport with friends: what the weather was like, what you did, and who ran fastest. Five lines.",
         "scaffold_zh": [
-         "我最喜欢＿＿。",
-         "我跟＿＿一起＿＿。",
-         "星期＿＿，我们在＿＿。",
-         "我跑得＿＿，跳得＿＿。",
-         "＿＿的时候，我不出去，就在家里＿＿。"
+         "那天是星期＿＿，天气＿＿。",
+         "我们在＿＿运动。",
+         "我＿＿了一次，我＿＿得＿＿。",
+         "＿＿跑得最快。",
+         "那天我很＿＿，因为＿＿。"
         ]
        }
       }
@@ -7648,16 +7900,14 @@
         "早",
         "早上",
         "时",
-        "时候",
-        "的时候",
         "小时",
-        "候",
         "点",
         "分",
         "十分",
         "半",
         "起",
-        "先",
+        "午",
+        "下午",
         "从",
         "才",
         "和",
@@ -7666,7 +7916,6 @@
         "学",
         "学生",
         "学校",
-        "上学",
         "同学",
         "校",
         "同",
@@ -7683,11 +7932,13 @@
         "读一遍",
         "回答",
         "问题",
+        "请",
         "很",
         "明",
         "冷",
         "很冷",
         "热",
+        "太阳",
         "冬天",
         "出",
         "出来",
@@ -7698,19 +7949,9 @@
         "地",
         "运动",
         "动",
-        "打",
-        "打球",
-        "球",
-        "踢",
         "跑",
-        "跑步",
-        "步",
         "跳",
         "游",
-        "游泳",
-        "唱",
-        "唱歌",
-        "歌",
         "画",
         "玩",
         "得",
@@ -7722,6 +7963,8 @@
         "星期六",
         "星期天",
         "跟",
+        "比",
+        "比一比",
         "一次",
         "喜欢",
         "一起",
@@ -7733,16 +7976,14 @@
         "zǎo",
         "zǎoshang",
         "shí",
-        "shíhou",
-        "de shíhou",
         "xiǎoshí",
-        "hòu",
         "diǎn",
         "fēn",
         "shí fēn",
         "bàn",
         "qǐ",
-        "xiān",
+        "wǔ",
+        "xiàwǔ",
         "cóng",
         "cái",
         "hé",
@@ -7751,7 +7992,6 @@
         "xué",
         "xuésheng",
         "xuéxiào",
-        "shàng xué",
         "tóngxué",
         "xiào",
         "tóng",
@@ -7768,11 +8008,13 @@
         "dú yí biàn",
         "huídá",
         "wèntí",
+        "qǐng",
         "hěn",
         "míng",
         "lěng",
         "hěn lěng",
         "rè",
+        "tàiyáng",
         "dōngtiān",
         "chū",
         "chūlai",
@@ -7783,19 +8025,9 @@
         "dì",
         "yùndòng",
         "dòng",
-        "dǎ",
-        "dǎ qiú",
-        "qiú",
-        "tī",
         "pǎo",
-        "pǎobù",
-        "bù",
         "tiào",
         "yóu",
-        "yóuyǒng",
-        "chàng",
-        "chànggē",
-        "gē",
         "huà",
         "wán",
         "de",
@@ -7807,6 +8039,8 @@
         "xīngqīliù",
         "xīngqītiān",
         "gēn",
+        "bǐ",
+        "bǐ yi bǐ",
         "yí cì",
         "xǐhuan",
         "yìqǐ",
@@ -8747,26 +8981,6 @@
        "items": [
         {
          "n": 1,
-         "kind": "listen_answer",
-         "prompt_zh": "听一听，答一答。老师读三句，你回答两个问题。",
-         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
-         "answer": [
-          "北京。",
-          "北边。"
-         ],
-         "stream": "core",
-         "script_zh": [
-          "北京在中国的北边，是中国的首都。",
-          "上海在中国的东边，靠着大海。",
-          "看地图，上面是北，下面是南。"
-         ],
-         "questions_zh": [
-          "哪一个城市是中国的首都？",
-          "地图上面是哪一边？"
-         ]
-        },
-        {
-         "n": 2,
          "kind": "match",
          "prompt_zh": "连一连。",
          "prompt_en": "Match each word to its meaning.",
@@ -8809,48 +9023,70 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
+        },
+        {
+         "n": 2,
+         "kind": "listen_point",
+         "label_zh": "听一听，圈一圈",
+         "prompt_zh": "听一听，圈一圈。老师读四句话，你圈出听到的词。",
+         "prompt_en": "Listen and circle. Your teacher reads four sentences; circle the word you hear in each one.",
+         "script_zh": [
+          "学校在我家的西边。",
+          "星期六，我们去海边。",
+          "墨尔本是一个大城市。",
+          "我们看一看中国的地图。"
+         ],
+         "options": [
+          "东边",
+          "西边",
+          "南边",
+          "北边",
+          "海边",
+          "公园",
+          "城市",
+          "地图"
+         ],
+         "answer": [
+          "西边",
+          "海边",
+          "城市",
+          "地图"
+         ],
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。每句话里只有一个上面的词，还有四个词是听不到的。",
+          "en": "Read the four script sentences, each twice. Each sentence holds exactly one printed word; the other four words are distractors with a near sound or a near meaning."
+         },
+         "stream": "core",
+         "purpose": "RL",
+         "skill": "听说"
         },
         {
          "n": 3,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：东 · 西 · 南 · 北（每个字用一次）",
-         "prompt_en": "Fill each blank with 东, 西, 南 or 北. Use each character once.",
-         "stem_zh": [
-          "地图上，上面是北，下面是＿＿。",
-          "地图上，左面是＿＿，右面是东。",
-          "北京在中国的＿＿边，冬天很冷。",
-          "上海在中国的＿＿边，靠着大海。"
+         "kind": "listen_answer",
+         "prompt_zh": "听一听，答一答。老师读三句话，你回答两个问题。",
+         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
+         "script_zh": [
+          "北京在中国的北边，是中国的首都。",
+          "上海在中国的东边，靠着大海。",
+          "看地图，上面是北，下面是南。"
+         ],
+         "questions_zh": [
+          "哪一个城市是中国的首都？",
+          "上海在中国的哪一边？"
          ],
          "answer": [
-          "南",
-          "西",
-          "北",
-          "东"
+          "北京。",
+          "东边。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说"
         },
         {
          "n": 4,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：在 · 住 · 离 · 到",
-         "prompt_en": "Fill each blank with 在, 住, 离 or 到.",
-         "stem_zh": [
-          "我＿＿在墨尔本。",
-          "公园＿＿我家的南边。",
-          "大海＿＿我家不远。",
-          "走十分钟就＿＿学校了。"
-         ],
-         "answer": [
-          "住",
-          "在",
-          "离",
-          "到"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 5,
          "kind": "find_radical",
          "prompt_zh": "找一找：下面哪些字里有“氵”？写出来。",
          "prompt_en": "Which of these characters carry the water radical? Write them down.",
@@ -8871,13 +9107,69 @@
           "澳",
           "游"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RC",
+         "skill": "读写"
+        },
+        {
+         "n": 5,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：北 · 西 · 东 · 住 · 离 · 到（每个字用一次）",
+         "prompt_en": "Fill each blank with 北, 西, 东, 住, 离 or 到. Use each character once.",
+         "stem_zh": [
+          "北京在中国的＿＿边，冬天很冷。",
+          "地图上，左面是＿＿。",
+          "太阳从＿＿边出来。",
+          "我＿＿在墨尔本。",
+          "公园＿＿我家很近。",
+          "走十分钟就＿＿学校了。"
+         ],
+         "answer": [
+          "北",
+          "西",
+          "东",
+          "住",
+          "离",
+          "到"
+         ],
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 6,
+         "kind": "choose",
+         "prompt_zh": "选一选：条 · 个（每个字用三次）",
+         "prompt_en": "Choose 条 or 个. Use each three times.",
+         "stem_zh": [
+          "一＿＿小河",
+          "一＿＿大街",
+          "一＿＿大城市",
+          "一＿＿小路",
+          "一＿＿公园",
+          "一＿＿好地方"
+         ],
+         "options": [
+          "条",
+          "个"
+         ],
+         "answer": [
+          "条",
+          "条",
+          "个",
+          "条",
+          "个",
+          "个"
+         ],
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写"
+        },
+        {
+         "n": 7,
          "kind": "reorder",
-         "prompt_zh": "排一排，说成一句话。",
-         "prompt_en": "Put these in order to make a sentence.",
+         "prompt_zh": "排一排，排成两句话，再读一读。",
+         "prompt_en": "Put the words in order to make two sentences, then read them aloud.",
          "stem_zh": [
           [
            "在",
@@ -8885,15 +9177,48 @@
            "的",
            "北边",
            "学校"
+          ],
+          [
+           "离",
+           "大海",
+           "不远",
+           "我家"
           ]
          ],
          "answer": [
-          "学校在我家的北边。"
+          "学校在我家的北边。",
+          "大海离我家不远。"
          ],
-         "stream": "core"
+         "note_en": "A 在 B 的北边: A is north of B. A 离 B 不远: A is not far from B.",
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
         },
         {
-         "n": 7,
+         "n": 8,
+         "kind": "write_sentence",
+         "label_zh": "在哪儿？离多远？",
+         "prompt_zh": "照第7题的样子，回答下面的问题。",
+         "prompt_en": "Follow item 7 and answer the questions below.",
+         "stem_zh": [
+          "学校在你家的哪一边？",
+          "你家离海边近还是远？"
+         ],
+         "answer": [
+          "学校在我家的东边。",
+          "我家离海边很远，开车要一个小时。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。第一句说方向，第二句用“离”说远近。",
+          "en": "Sample answers. The first sentence gives a direction, the second uses 离 for distance."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 7
+        },
+        {
+         "n": 9,
          "kind": "true_false",
          "prompt_zh": "读课文，选一选：对 / 不对。",
          "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
@@ -8913,75 +9238,63 @@
           "对",
           "不对"
          ],
-         "stream": "core"
-        },
-        {
-         "n": 8,
-         "kind": "read_answer",
-         "prompt_zh": "读一读，写出来。",
-         "prompt_en": "Read each question and write the answer.",
-         "questions_zh": [
-          "明明住在哪一个城市？",
-          "明明家的街上有什么？",
-          "公园里有什么？",
-          "星期六，他们一家人去哪儿？"
-         ],
-         "answer": [
-          "他住在墨尔本。",
-          "街的两边有房子，也有大楼。",
-          "公园里有草、有花、有树，还有一条小河。",
-          "他们去海边。"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 9,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。两个人一起做。",
-         "prompt_en": "Ask and answer in pairs.",
-         "questions_zh": [
-          "你住在哪儿？",
-          "你家离学校远不远？",
-          "你家的东边有什么？",
-          "你走路上学还是坐车上学？"
-         ],
-         "answer": [
-          "我住在＿＿。",
-          "我家离学校＿＿。",
-          "我家的东边有＿＿。",
-          "我＿＿上学。"
-         ],
          "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
-          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
-         }
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 10,
-         "kind": "choose",
-         "prompt_zh": "选一选：条 · 个（有的词可以用两次）",
-         "prompt_en": "Choose the right measure word for each. Some options may be used twice.",
+         "kind": "read_answer",
+         "prompt_zh": "读一读小红写给明明的话，写出来。",
+         "prompt_en": "Read Xiaohong's message to Mingming, then write the answers.",
          "stem_zh": [
-          "一＿＿小河",
-          "一＿＿大城市",
-          "一＿＿大街",
-          "一＿＿公园"
+          "明明：星期六来我家玩吧！我家在学校的南边，从学校走路要十分钟。出了学校大门，走五分钟，就到了一个公园。公园的东边有一个大楼，我家就在这个大楼里。小红"
          ],
-         "options": [
-          "条",
-          "个"
+         "questions_zh": [
+          "小红家在学校的哪一边？",
+          "从学校到小红家，走路要几分钟？",
+          "小红家在公园的东边还是西边？"
          ],
          "answer": [
-          "条",
-          "个",
-          "条",
-          "个"
+          "在学校的南边。",
+          "要十分钟。",
+          "在公园的东边。"
          ],
-         "stream": "L"
+         "answer_note": {
+          "zh": "参考答案。第三题也可以答“在公园东边的大楼里”。",
+          "en": "Sample answers. For question 3, “in the building east of the park” is also right."
+         },
+         "stream": "core",
+         "purpose": "UR",
+         "skill": "读写"
         },
         {
          "n": 11,
+         "kind": "translate",
+         "prompt_zh": "用中文说一说。",
+         "prompt_en": "Say each of these in Chinese.",
+         "stem_en": [
+          "I live in Melbourne.",
+          "The park is south of my house.",
+          "My school is far from my house.",
+          "It takes ten minutes to walk to school."
+         ],
+         "answer": [
+          "我住在墨尔本。",
+          "公园在我家的南边。",
+          "学校离我家很远。",
+          "走路到学校要十分钟。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。意思对就可以。",
+          "en": "Sample answers. Accept any version with the right meaning."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 12,
          "kind": "write_sentence",
          "prompt_zh": "用下面的字，写四行：在 · 住 · 澳 · 洲 · 海 · 山 · 城 · 市 · 地",
          "prompt_en": "Write four lines of your own using this unit's characters.",
@@ -8991,93 +9304,85 @@
           "从我家走到公园，五分钟就到了。",
           "我很喜欢我住的地方。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。学生写自己的情况，句子完整、用词正确即可。",
           "en": "Sample answers. Accept any complete, correct sentence about the student's own life."
-         }
-        },
-        {
-         "n": 12,
-         "kind": "translate",
-         "prompt_zh": "用中文说一说。",
-         "prompt_en": "Say each of these in Chinese.",
-         "questions_zh": [
-          "I live in Melbourne.",
-          "The park is south of my house.",
-          "The sea is not far from us.",
-          "It takes ten minutes to walk to school."
-         ],
-         "answer": [
-          "我住在墨尔本。",
-          "公园在我家的南边。",
-          "大海离我们不远。",
-          "走路到学校要十分钟。"
-         ],
-         "stream": "L"
+         },
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "在哪儿？离多远？",
-         "prompt_zh": "照样子写。",
-         "prompt_en": "The first line is the model. Follow it and write your own.",
-         "stem_zh": [
-          "我家在学校的南边，走路要十分钟。",
-          "写一写：你家在哪儿？离学校远不远？",
-          "写一写：你家的东边有什么？西边有什么？"
+         "kind": "ask_answer",
+         "prompt_zh": "问一问，答一答。两个人一起做，记住同学的回答。",
+         "prompt_en": "Ask and answer in pairs. Remember your partner's answers: you will need them in item 14.",
+         "questions_zh": [
+          "你住在哪儿？",
+          "你怎么去学校？",
+          "从你家到学校要几分钟？",
+          "星期六，你常常去哪里？"
          ],
          "answer": [
-          "我家在学校的东边，开车要十分钟。",
-          "我家的东边有公园，西边有大街。"
+          "我住在＿＿。",
+          "我＿＿去学校。",
+          "要＿＿分钟。",
+          "我常常去＿＿。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。说出方向，也说出远近。",
-          "en": "Sample answers. Give a direction and a distance."
-         }
+          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
+          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
         },
         {
          "n": 14,
-         "kind": "ask_answer",
-         "label_zh": "问同学，再告诉大家",
-         "prompt_zh": "问一问同学，再告诉大家。",
-         "prompt_en": "Ask a classmate, then tell the class what you found out.",
+         "kind": "speak",
+         "label_zh": "说给大家听",
+         "prompt_zh": "说一说：第13题里，你的同学说了什么？用“他”或者“她”说给大家听。",
+         "prompt_en": "Tell the class how your partner answered in item 13. Use 他 or 她, not 你.",
          "stem_zh": [
-          "你住在哪个城市？",
-          "你家的西边有什么？",
-          "你怎么去学校？",
-          "从你家到学校要几分钟？"
+          "他住在＿＿。",
+          "他＿＿去学校，要＿＿分钟。",
+          "星期六，他常常去＿＿。",
+          "我家离学校＿＿，他家离学校＿＿。"
          ],
          "answer": [
-          "他住在墨尔本。他家的东边有一个大街。他坐车去学校，要二十分钟。"
+          "他住在墨尔本。他坐车去学校，要二十分钟。星期六，他常常去海边。我家离学校近，他家离学校远。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。先问，再用“他”或者“她”说给大家听。",
-          "en": "Sample answer. Ask first, then report with 他 or 她."
-         }
+          "zh": "参考答案。最后一句用“离”比一比两家离学校的远近。",
+          "en": "Sample answer. The last sentence compares the two homes' distance from school with 离."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说",
+         "follows": 13
         },
         {
          "n": 15,
          "kind": "write_paragraph",
-         "label_zh": "我住的地方",
-         "prompt_zh": "写一段话（五到六句）：我住的地方。写一写它在哪儿，有什么。",
-         "prompt_en": "Write 5 to 6 sentences about where you live: where it is and what is there.",
+         "label_zh": "从学校到我家",
+         "prompt_zh": "写一段话（五到六句）：同学星期六要来你家玩。给他写几句话，说一说从学校到你家怎么走。照第10题的样子。",
+         "prompt_en": "Write 5 to 6 sentences to a classmate who is coming to your home on Saturday: tell them how to get there from school, like Xiaohong's message in item 10.",
          "stem_zh": [
-          "我住在……",
-          "我家的东边……",
-          "从我家到……",
-          "我很喜欢……，因为……"
+          "星期六，请你……",
+          "我家在学校的……边。",
+          "出了学校大门，走……",
+          "我家离……"
          ],
          "answer": [
-          "我住在墨尔本。我家的东边有一个公园，西边是大街。从我家到学校，走路要十分钟。我很喜欢我住的地方，因为公园里有花，也有树。"
+          "星期六，请你来我家玩。我家在学校的东边，走路要十五分钟。出了学校大门，走十分钟，就到了一条大街。我家就在这条大街上，门前有很多花。我家离海边不远，下午我们可以一起去海边。"
          ],
-         "stream": "L",
          "answer_note": {
-          "zh": "开放题，答案不唯一。看有没有说地方、方向、远近，最后有没有说一个原因。",
-          "en": "Open task. Check for place, direction and distance, and a closing reason."
-         }
+          "zh": "开放题，答案不唯一。看有没有说方向、要走多长时间，同学能不能照着找到你家。",
+          "en": "Open task. Check for direction and time taken, and whether a classmate could find the home by following it."
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写"
         }
        ]
       },
@@ -9534,6 +9839,8 @@
         "半",
         "一半",
         "起",
+        "午",
+        "上午",
         "先",
         "和",
         "字",
@@ -9582,7 +9889,6 @@
         "一起",
         "很多",
         "完",
-        "澳洲",
         "中国",
         "城市",
         "住",
@@ -9592,9 +9898,6 @@
         "东",
         "西",
         "上面",
-        "海",
-        "山",
-        "河",
         "街",
         "街上",
         "大街",
@@ -9619,6 +9922,8 @@
         "bàn",
         "yíbàn",
         "qǐ",
+        "wǔ",
+        "shàngwǔ",
         "xiān",
         "hé",
         "zì",
@@ -9667,7 +9972,6 @@
         "yìqǐ",
         "hěn duō",
         "wán",
-        "Àozhōu",
         "Zhōngguó",
         "chéngshì",
         "zhù",
@@ -9677,9 +9981,6 @@
         "dōng",
         "xī",
         "shàngmiàn",
-        "hǎi",
-        "shān",
-        "hé",
         "jiē",
         "jiē shang",
         "dàjiē",
@@ -10625,26 +10926,6 @@
        "items": [
         {
          "n": 1,
-         "kind": "listen_answer",
-         "prompt_zh": "听一听，答一答。老师读三句，你回答两个问题。",
-         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
-         "answer": [
-          "二十块。",
-          "三十块。"
-         ],
-         "stream": "core",
-         "script_zh": [
-          "这一本书要二十块。",
-          "我给他五十块，他找我三十块。",
-          "妈妈说：“太贵了，便宜一点吧。”"
-         ],
-         "questions_zh": [
-          "这一本书多少钱？",
-          "他找了多少钱？"
-         ]
-        },
-        {
-         "n": 2,
          "kind": "match",
          "prompt_zh": "连一连。",
          "prompt_en": "Match each word to its meaning.",
@@ -10687,49 +10968,77 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
+        },
+        {
+         "n": 2,
+         "kind": "listen_point",
+         "label_zh": "听一听，圈一圈",
+         "prompt_zh": "听一听，圈一圈。老师读四句话，你圈出听到的词。",
+         "prompt_en": "Listen and circle. Your teacher reads four sentences; circle the word you hear in each one.",
+         "script_zh": [
+          "这个店卖鞋。",
+          "这个本子四块。",
+          "太贵了，我不要了。",
+          "这两样东西，一共五块。"
+         ],
+         "options": [
+          "买",
+          "卖",
+          "四块",
+          "十块",
+          "太贵了",
+          "便宜",
+          "一共",
+          "多少"
+         ],
+         "answer": [
+          "卖",
+          "四块",
+          "太贵了",
+          "一共"
+         ],
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。每句话里只有一个上面的词，还有四个词是听不到的。",
+          "en": "Read the four script sentences, each twice. Each sentence holds exactly one printed word; the other four words are distractors with a near sound or a near meaning."
+         },
+         "stream": "core",
+         "purpose": "RL",
+         "skill": "听说"
         },
         {
          "n": 3,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：买 · 卖 · 要 · 找（每个字用一次，“卖”用两次）",
-         "prompt_en": "Fill each blank with 买, 卖, 要 or 找. Use each once — 卖 twice.",
-         "stem_zh": [
-          "妈妈去店里＿＿米和菜。",
-          "这个店＿＿书，也＿＿本子。",
-          "这一双鞋＿＿四十块。",
-          "我给他五十块，他＿＿我十块。"
+         "kind": "listen_answer",
+         "prompt_zh": "听一听，答一答。老师读四句话，你回答三个问题。",
+         "prompt_en": "Listen and answer. Your teacher reads four sentences; you answer three questions.",
+         "script_zh": [
+          "这一本书要二十块。",
+          "我给他五十块，他找我三十块。",
+          "我还买了两个本子，一个三块。",
+          "我很喜欢这一本书。"
+         ],
+         "questions_zh": [
+          "这一本书多少钱？",
+          "他找了我多少钱？",
+          "书和本子，我一共用了多少钱？"
          ],
          "answer": [
-          "买",
-          "卖",
-          "卖",
-          "要",
-          "找"
+          "二十块。",
+          "三十块。",
+          "二十六块。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。第三题要算一算：书二十块，两个本子六块，一共二十六块。",
+          "en": "Read the four sentences, each twice. Question 3 needs a sum: the book is 20 and two exercise books are 6, so 26."
+         }
         },
         {
          "n": 4,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：多 · 少 · 贵 · 便宜",
-         "prompt_en": "Fill each blank with 多, 少, 贵 or 便宜.",
-         "stem_zh": [
-          "这个店里的东西很＿＿，什么都有。",
-          "我的钱很＿＿，只有十块。",
-          "这一件三十块，太＿＿了。",
-          "小店的东西＿＿，大店的东西贵。"
-         ],
-         "answer": [
-          "多",
-          "少",
-          "贵",
-          "便宜"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 5,
          "kind": "find_radical",
          "prompt_zh": "找一找：下面哪些字里有“亻”？写出来。",
          "prompt_en": "Which of these characters carry the person radical? Write them down.",
@@ -10750,28 +11059,115 @@
           "他",
           "们"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RC",
+         "skill": "读写"
+        },
+        {
+         "n": 5,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：买 · 卖 · 要 · 找 · 贵 · 少（每个字用一次）",
+         "prompt_en": "Fill each blank with 买, 卖, 要, 找, 贵 or 少. Use each character once.",
+         "stem_zh": [
+          "妈妈去店里＿＿米和菜。",
+          "这个店＿＿书和本子。",
+          "这一双鞋＿＿四十块。",
+          "我给他五十块，他＿＿我十块。",
+          "这一件三十块，太＿＿了。",
+          "我的钱很＿＿，只有十块。"
+         ],
+         "answer": [
+          "买",
+          "卖",
+          "要",
+          "找",
+          "贵",
+          "少"
+         ],
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 6,
+         "kind": "choose",
+         "prompt_zh": "选一选：件 · 双 · 本 · 样（每个字用一次）",
+         "prompt_en": "Choose 件, 双, 本 or 样.",
+         "stem_zh": [
+          "一＿＿衣服",
+          "一＿＿鞋",
+          "一＿＿书",
+          "我买了两＿＿东西：一个本子，一个球。"
+         ],
+         "options": [
+          "件",
+          "双",
+          "本",
+          "样"
+         ],
+         "answer": [
+          "件",
+          "双",
+          "本",
+          "样"
+         ],
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写"
+        },
+        {
+         "n": 7,
          "kind": "reorder",
-         "prompt_zh": "排一排，说成一句话。",
-         "prompt_en": "Put these in order to make a sentence.",
+         "prompt_zh": "排一排，排成两句话，再读一读。",
+         "prompt_en": "Put the words in order to make two sentences, then read them aloud.",
          "stem_zh": [
           [
            "多少钱",
            "衣服",
            "这",
            "一件"
+          ],
+          [
+           "太贵了",
+           "一点",
+           "便宜",
+           "好不好"
           ]
          ],
          "answer": [
-          "这一件衣服多少钱？"
+          "这一件衣服多少钱？",
+          "太贵了，便宜一点好不好？"
          ],
-         "stream": "core"
+         "note_en": "这 + 一件 + 衣服 asks about one thing. 便宜一点好不好？ is a polite way to ask for a lower price.",
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
         },
         {
-         "n": 7,
+         "n": 8,
+         "kind": "write_sentence",
+         "label_zh": "买东西",
+         "prompt_zh": "照第7题的样子，你在店里会怎么说？写下来。",
+         "prompt_en": "Follow item 7: what would you say in the shop? Write it down.",
+         "stem_zh": [
+          "你要买两本书，想知道一共要给多少钱。你怎么问？",
+          "你只有二十块，可是东西要二十五块。你怎么说？"
+         ],
+         "answer": [
+          "这两本书一共多少钱？",
+          "我只有二十块，便宜一点好不好？"
+         ],
+         "answer_note": {
+          "zh": "参考答案。句子要像买东西的时候说的话。",
+          "en": "Sample answers. The sentences should sound like something said when shopping."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 7
+        },
+        {
+         "n": 9,
          "kind": "true_false",
          "prompt_zh": "读课文，选一选：对 / 不对。",
          "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
@@ -10791,98 +11187,42 @@
           "对",
           "对"
          ],
-         "stream": "core"
-        },
-        {
-         "n": 8,
-         "kind": "read_answer",
-         "prompt_zh": "读一读，写出来。",
-         "prompt_en": "Read each question and write the answer.",
-         "questions_zh": [
-          "妈妈在市场用了多少钱？",
-          "那一件红色的衣服，最后多少钱？",
-          "小红的鞋要多少钱？她有多少钱？",
-          "妈妈和明明一共用了多少钱？"
-         ],
-         "answer": [
-          "她用了三十五块五角。",
-          "二十五块。",
-          "鞋要四十块，她只有三十块。",
-          "六十块五角。"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 9,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。一个人买，一个人卖。",
-         "prompt_en": "Ask and answer in pairs — one buys, one sells.",
-         "questions_zh": [
-          "这一件多少钱？",
-          "太贵了，便宜一点好不好？",
-          "你要几个？",
-          "我给你五十块，你找我多少？"
-         ],
-         "answer": [
-          "这一件＿＿块。",
-          "好，＿＿块，不能再少了。",
-          "我要＿＿个。",
-          "我找你＿＿块。"
-         ],
          "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
-          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
-         }
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 10,
-         "kind": "choose",
-         "prompt_zh": "选一选：件 · 双 · 本 · 样（每个字用一次）",
-         "prompt_en": "Choose 件, 双, 本 or 样.",
+         "kind": "read_answer",
+         "prompt_zh": "读一读小店门上写的话，写出来。",
+         "prompt_en": "Read the sign on the little shop's door, then write the answers.",
          "stem_zh": [
-          "一＿＿衣服",
-          "一＿＿鞋",
-          "一＿＿书",
-          "妈妈和我一共买了四＿＿东西。"
+          "我们的小店卖书、本子和笔。书十二块一本，本子三块一本，笔两块。买三本书，一共三十块，便宜六块。小店星期六上午开门。"
          ],
-         "options": [
-          "件",
-          "双",
-          "本",
-          "样"
+         "questions_zh": [
+          "本子多少钱一本？",
+          "买三本书，一共多少钱？",
+          "小店什么时候开门？"
          ],
          "answer": [
-          "件",
-          "双",
-          "本",
-          "样"
+          "三块一本。",
+          "一共三十块。",
+          "星期六上午。"
          ],
-         "stream": "L"
+         "answer_note": {
+          "zh": "参考答案。第二题：一本十二块，三本是三十六块，便宜六块，一共三十块。",
+          "en": "Sample answers. Question 2: three books at 12 would be 36; the sign takes 6 off, so 30."
+         },
+         "stream": "core",
+         "purpose": "UR",
+         "skill": "读写"
         },
         {
          "n": 11,
-         "kind": "write_sentence",
-         "prompt_zh": "用下面的字，写四行：买 · 卖 · 钱 · 多 · 少 · 块 · 元 · 贵 · 要",
-         "prompt_en": "Write four lines of your own using this unit's characters.",
-         "answer": [
-          "星期六我和妈妈去买东西，买东西的人多，卖东西的人少。",
-          "我要买一本新书，这一本卖二十块。",
-          "这一件太贵了，要五十元，那一件便宜一点。",
-          "我一共用了三十五块钱。"
-         ],
-         "stream": "L",
-         "answer_note": {
-          "zh": "参考答案。学生写自己的情况，句子完整、用词正确即可。",
-          "en": "Sample answers. Accept any complete, correct sentence about the student's own life."
-         }
-        },
-        {
-         "n": 12,
          "kind": "translate",
          "prompt_zh": "用中文说一说。",
          "prompt_en": "Say each of these in Chinese.",
-         "questions_zh": [
+         "stem_en": [
           "How much is this one?",
           "That is too expensive.",
           "I only have thirty yuan.",
@@ -10892,51 +11232,82 @@
           "这一个多少钱？",
           "那个太贵了。",
           "我只有三十块。",
-          "一共六十块五角。"
+          "一共六十块五。"
          ],
-         "stream": "L"
+         "answer_note": {
+          "zh": "参考答案。“块”也可以说“元”；“六十块五”也可以说“六十元五角”。",
+          "en": "Sample answers. 元 may be said for 块; 六十块五 may also be 六十元五角."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 12,
+         "kind": "write_sentence",
+         "prompt_zh": "用下面的字，写四行：买 · 卖 · 钱 · 多 · 少 · 块 · 元 · 贵 · 要",
+         "prompt_en": "Write four lines of your own using this unit's characters.",
+         "answer": [
+          "星期六我和妈妈去买东西，买东西的人多，卖东西的人少。",
+          "我要买一本新书，这一本卖二十块。",
+          "这一件太贵了，要五十元，那一件便宜一点。",
+          "我一共用了三十五块钱。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。学生写自己的情况，句子完整、用词正确即可。",
+          "en": "Sample answers. Accept any complete, correct sentence about the student's own life."
+         },
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "买东西",
-         "prompt_zh": "照样子写。",
-         "prompt_en": "The first line is the model. Follow it and write your own.",
-         "stem_zh": [
-          "这一件太贵了，便宜一点好不好？",
-          "写一写：你要买一本书。你怎么问多少钱？",
-          "写一写：东西太贵了，你怎么说？"
+         "kind": "ask_answer",
+         "prompt_zh": "问一问，答一答。一个人买，一个人卖。要买什么，买的人自己想一想。",
+         "prompt_en": "Ask and answer in pairs: one buys, one sells. The buyer chooses what to buy.",
+         "questions_zh": [
+          "你好，你想买什么？",
+          "这一件多少钱？",
+          "太贵了，便宜一点好不好？",
+          "我给你五十块，你找我多少？"
          ],
          "answer": [
-          "这一本书多少钱？",
-          "太贵了，便宜一点好不好？"
+          "我想买＿＿。",
+          "这一件＿＿块。",
+          "好，＿＿块，不能再少了。",
+          "我找你＿＿块。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。句子要像买东西的时候说的话。",
-          "en": "Sample answers. The sentences should sound like something said when shopping."
-         }
+          "zh": "参考答案。两个人说的钱要对得上：多少钱，给多少，找多少。",
+          "en": "Sample answers. The money must add up: price, amount given and change."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
         },
         {
          "n": 14,
-         "kind": "ask_answer",
-         "label_zh": "买和卖",
-         "prompt_zh": "一个人买，一个人卖。买的人自己想要买什么。",
-         "prompt_en": "One person buys, one person sells. The buyer chooses what to buy.",
+         "kind": "speak",
+         "label_zh": "说给大家听",
+         "prompt_zh": "两个人到前面来，把第13题里买东西的话再说一遍。看的同学听一听，说一说他买了什么、多少钱。",
+         "prompt_en": "Two students perform their item 13 role-play for the class. The others listen and say what was bought and how much it cost.",
          "stem_zh": [
-          "你要买什么？",
-          "你要几个？",
-          "一共多少钱？",
-          "你给我多少钱？我找你多少？"
+          "买的人说：我想买＿＿。",
+          "卖的人说：＿＿块。",
+          "看的同学说：他买了＿＿，一共＿＿块，找了＿＿块。"
          ],
          "answer": [
-          "我要买两本书。一本二十块，一共四十块。我给你五十块，你找我十块。"
+          "买的人：我想买一件衣服。这一件多少钱？卖的人：三十块。买的人：太贵了，便宜一点好不好？卖的人：好，二十五块。买的人：给你五十块。卖的人：找你二十五块。看的同学：他买了一件衣服，二十五块，找了二十五块。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。钱要算对：一共多少，给多少，找多少。",
-          "en": "Sample answer. The money must add up: total, amount given and change."
-         }
+          "zh": "参考答案。两个人说，看的同学要听，说出买了什么、多少钱、找了多少。",
+          "en": "Sample answer. Two students perform; a listener reports what was bought, the price and the change."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说",
+         "follows": 13
         },
         {
          "n": 15,
@@ -10951,13 +11322,15 @@
           "如果……，我就……"
          ],
          "answer": [
-          "星期六，我和妈妈去买东西。我买了一件红色的衣服，三十块。妈妈买了米和菜，一共二十五块。如果东西不贵，我就买得多一点。"
+          "星期六，我和妈妈去买东西。我买了一件红色的衣服，三十块。我给了五十块，他找了我二十块。妈妈买了米和菜，一共二十五块。如果东西不贵，我就多买一点。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。看有没有买什么、多少钱，钱的数字有没有写对。",
           "en": "Open task. Check for what was bought, the prices, and that the numbers are consistent."
-         }
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写"
         }
        ]
       },
@@ -11092,8 +11465,8 @@
           },
           {
            "day": 3,
-           "task_zh": "写四行：你要买什么？要多少钱？你有多少钱？",
-           "task_en": "Write four lines: what you want to buy, what it costs and how much you have."
+           "task_zh": "看一看家里的一张小票，写下上面的三样东西，再写一共多少钱。",
+           "task_en": "Look at a receipt at home: write down three things on it and the total."
           },
           {
            "day": 4,
@@ -11406,8 +11779,9 @@
        "recycle_words": [
         "天",
         "今天",
-        "明天",
         "一天",
+        "早",
+        "早上",
         "晚",
         "晚上",
         "时",
@@ -11415,8 +11789,8 @@
         "的时候",
         "候",
         "点",
+        "几点",
         "半",
-        "点半",
         "起",
         "午",
         "先",
@@ -11453,13 +11827,13 @@
         "出",
         "出来",
         "因为",
+        "怎么",
         "可是",
         "跑",
         "跳",
         "画",
         "得",
         "快",
-        "跟",
         "比",
         "一次",
         "带",
@@ -11478,11 +11852,9 @@
         "东",
         "西",
         "边",
-        "西边",
         "上面",
         "河",
         "买",
-        "卖",
         "东西",
         "钱",
         "多少钱",
@@ -11490,15 +11862,12 @@
         "多",
         "少",
         "块",
-        "元",
-        "角",
         "贵",
         "太贵了",
         "便宜",
         "便宜一点",
         "要",
         "不要",
-        "店",
         "市场",
         "一共",
         "一件",
@@ -11508,6 +11877,7 @@
         "意思",
         "有意思",
         "一点",
+        "只有",
         "给",
         "用",
         "红色",
@@ -11517,8 +11887,9 @@
        "recycle_pinyin": [
         "tiān",
         "jīntiān",
-        "míngtiān",
         "yì tiān",
+        "zǎo",
+        "zǎoshang",
         "wǎn",
         "wǎnshang",
         "shí",
@@ -11526,8 +11897,8 @@
         "de shíhou",
         "hòu",
         "diǎn",
+        "jǐ diǎn",
         "bàn",
-        "diǎn bàn",
         "qǐ",
         "wǔ",
         "xiān",
@@ -11564,13 +11935,13 @@
         "chū",
         "chūlai",
         "yīnwèi",
+        "zěnme",
         "kěshì",
         "pǎo",
         "tiào",
         "huà",
         "de",
         "kuài",
-        "gēn",
         "bǐ",
         "yí cì",
         "dài",
@@ -11589,11 +11960,9 @@
         "dōng",
         "xī",
         "biān",
-        "xībian",
         "shàngmiàn",
         "hé",
         "mǎi",
-        "mài",
         "dōngxi",
         "qián",
         "duōshao qián",
@@ -11601,15 +11970,12 @@
         "duō",
         "shǎo",
         "kuài",
-        "yuán",
-        "jiǎo",
         "guì",
         "tài guì le",
         "piányi",
         "piányi yìdiǎn",
         "yào",
         "bú yào",
-        "diàn",
         "shìchǎng",
         "yígòng",
         "yí jiàn",
@@ -11619,6 +11985,7 @@
         "yìsi",
         "yǒu yìsi",
         "yìdiǎn",
+        "zhǐ yǒu",
         "gěi",
         "yòng",
         "hóngsè",
@@ -12534,26 +12901,6 @@
        "items": [
         {
          "n": 1,
-         "kind": "listen_answer",
-         "prompt_zh": "听一听，答一答。老师读三句，你回答两个问题。",
-         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
-         "answer": [
-          "月饼。",
-          "五月五日。"
-         ],
-         "stream": "core",
-         "script_zh": [
-          "八月十五是中秋节，那一天的月亮最圆。",
-          "中秋节我们吃月饼，也看月亮。",
-          "五月五日是端午节，我们吃粽子。"
-         ],
-         "questions_zh": [
-          "中秋节那一天，我们吃什么？",
-          "端午节是哪一天？"
-         ]
-        },
-        {
-         "n": 2,
          "kind": "match",
          "prompt_zh": "连一连。",
          "prompt_en": "Match each word to its meaning.",
@@ -12596,49 +12943,77 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
+        },
+        {
+         "n": 2,
+         "kind": "listen_point",
+         "label_zh": "听一听，圈一圈",
+         "prompt_zh": "听一听，圈一圈。老师读四句话，你圈出听到的词。",
+         "prompt_en": "Listen and circle. Your teacher reads four sentences; circle the word you hear in each one.",
+         "script_zh": [
+          "这一天的月亮很圆。",
+          "我喜欢吃咸的。",
+          "端午节我们去河边。",
+          "粽子是用米做的。"
+         ],
+         "options": [
+          "月亮",
+          "月饼",
+          "中秋节",
+          "端午节",
+          "粽子",
+          "龙舟",
+          "甜的",
+          "咸的"
+         ],
+         "answer": [
+          "月亮",
+          "咸的",
+          "端午节",
+          "粽子"
+         ],
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。每句话里只有一个上面的词，还有四个词是听不到的。",
+          "en": "Read the four script sentences, each twice. Each sentence holds exactly one printed word; the other four words are distractors with a near sound or a near meaning."
+         },
+         "stream": "core",
+         "purpose": "RL",
+         "skill": "听说"
         },
         {
          "n": 3,
-         "kind": "fill_blank",
-         "prompt_zh": "读课文，填一填：圆 · 亮 · 甜 · 咸。每个字用一次。",
-         "prompt_en": "Read the text, then fill each blank with 圆, 亮, 甜 or 咸. Use each character once.",
-         "stem_zh": [
-          "月饼和月亮都是＿＿的。",
-          "八月十五的晚上，月亮很＿＿。",
-          "我喜欢＿＿的月饼。",
-          "爸爸喜欢＿＿的月饼。"
+         "kind": "listen_answer",
+         "prompt_zh": "听一听，答一答。老师读四句话，你回答三个问题。",
+         "prompt_en": "Listen and answer. Your teacher reads four sentences; you answer three questions.",
+         "script_zh": [
+          "今年的中秋节，我们去王老师家过节。",
+          "王老师家的院子里有很多灯笼。",
+          "我们一起吃月饼，月饼都是甜的。",
+          "爸爸不喜欢甜的，他只吃了一个。"
+         ],
+         "questions_zh": [
+          "今年的中秋节，我们去谁家过节？",
+          "王老师家的月饼是甜的还是咸的？",
+          "爸爸为什么只吃了一个月饼？"
          ],
          "answer": [
-          "圆",
-          "亮",
-          "甜",
-          "咸"
+          "去王老师家。",
+          "是甜的。",
+          "因为月饼都是甜的，爸爸不喜欢甜的。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。第三题要把第三句和第四句连起来想。",
+          "en": "Read the four sentences, each twice. Question 3 joins the third and fourth sentences."
+         }
         },
         {
          "n": 4,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：过 · 吗 · 啊 · 事（有的字可以用两次）",
-         "prompt_en": "Fill each blank with 过, 吗, 啊 or 事.",
-         "stem_zh": [
-          "你家＿＿不＿＿中秋节？",
-          "你吃过咸的月饼＿＿？",
-          "屈原是谁＿＿？",
-          "端午节还有一件＿＿情：记住一个人。"
-         ],
-         "answer": [
-          "过",
-          "过",
-          "吗",
-          "啊",
-          "事"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 5,
          "kind": "find_radical",
          "prompt_zh": "找一找：下面哪些字是“囗”围起来的？写出来。",
          "prompt_en": "Which of these characters are closed inside the enclosure 囗? Write them down.",
@@ -12658,93 +13033,37 @@
           "国",
           "园"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RC",
+         "skill": "读写"
+        },
+        {
+         "n": 5,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：圆 · 亮 · 甜 · 过 · 吗 · 船（每个字用一次）",
+         "prompt_en": "Fill each blank with 圆, 亮, 甜, 过, 吗 or 船. Use each character once.",
+         "stem_zh": [
+          "月饼和月亮都是＿＿的。",
+          "八月十五的晚上，月亮很＿＿。",
+          "我喜欢＿＿的月饼。",
+          "你家＿＿中秋节吗？",
+          "粽子是圆的＿＿？不是。",
+          "大家一起划，＿＿就走得很快。"
+         ],
+         "answer": [
+          "圆",
+          "亮",
+          "甜",
+          "过",
+          "吗",
+          "船"
+         ],
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 6,
-         "kind": "reorder",
-         "prompt_zh": "排一排，说成一句话。",
-         "prompt_en": "Put these in order to make a sentence.",
-         "stem_zh": [
-          [
-           "最圆",
-           "月亮",
-           "八月十五",
-           "的"
-          ]
-         ],
-         "answer": [
-          "八月十五的月亮最圆。"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 7,
-         "kind": "true_false",
-         "prompt_zh": "读课文，选一选：对 / 不对。",
-         "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
-         "stem_zh": [
-          "中秋节在八月十五。",
-          "在澳洲，中秋节的时候是秋天。",
-          "月饼有甜的，也有咸的。",
-          "端午节的时候，我们吃粽子，看赛龙舟。"
-         ],
-         "options": [
-          "对",
-          "不对"
-         ],
-         "answer": [
-          "对",
-          "不对",
-          "对",
-          "对"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 8,
-         "kind": "read_answer",
-         "prompt_zh": "读一读，写出来。",
-         "prompt_en": "Read each question and write the answer.",
-         "questions_zh": [
-          "中秋节是哪一天？端午节是哪一天？",
-          "中秋节的晚上，一家人在一起做什么？",
-          "粽子是用什么做的？",
-          "端午节记住的是谁？"
-         ],
-         "answer": [
-          "中秋节是八月十五，端午节是五月五日。",
-          "一家人在一起吃月饼，看月亮。",
-          "粽子是用米和肉做的。",
-          "是屈原。"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 9,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。两个人一起说。",
-         "prompt_en": "Ask and answer in pairs.",
-         "questions_zh": [
-          "你家过中秋节吗？",
-          "你喜欢甜的月饼，还是咸的月饼？",
-          "你看过赛龙舟吗？",
-          "中秋节的晚上，你和谁在一起？"
-         ],
-         "answer": [
-          "我家过／不过中秋节。",
-          "我喜欢＿＿的月饼。",
-          "我看过／没有看过。",
-          "我和＿＿在一起。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
-          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
-         }
-        },
-        {
-         "n": 10,
          "kind": "choose",
          "prompt_zh": "选一选：月 · 日 · 节 · 天（有的字可以用两次）",
          "prompt_en": "Choose 月, 日, 节 or 天. Some options may be used twice.",
@@ -12767,10 +13086,140 @@
           "节",
           "天"
          ],
-         "stream": "L"
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写"
+        },
+        {
+         "n": 7,
+         "kind": "reorder",
+         "prompt_zh": "排一排，排成两句话，再读一读。",
+         "prompt_en": "Put the words in order to make two sentences, then read them aloud.",
+         "stem_zh": [
+          [
+           "最圆",
+           "月亮",
+           "八月十五",
+           "的"
+          ],
+          [
+           "吗",
+           "你",
+           "过",
+           "吃",
+           "月饼"
+          ]
+         ],
+         "answer": [
+          "八月十五的月亮最圆。",
+          "你吃过月饼吗？"
+         ],
+         "note_en": "过 after a verb says something has been done before; 吗 at the end makes a yes/no question.",
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写"
+        },
+        {
+         "n": 8,
+         "kind": "write_sentence",
+         "label_zh": "你……过吗？",
+         "prompt_zh": "照第7题第二句的样子，用下面每一组词问一个问题，再写你自己的回答。",
+         "prompt_en": "Follow the second sentence of item 7: ask a question with each pair of words, then write your own answer.",
+         "stem_zh": [
+          "看 · 赛龙舟",
+          "吃 · 粽子"
+         ],
+         "answer": [
+          "你看过赛龙舟吗？我看过。",
+          "你吃过粽子吗？我没有吃过。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。问题要用“过”和“吗”；回答说做过或者没有做过。",
+          "en": "Sample answers. Each question uses 过 and 吗; each answer says whether it has been done."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 7
+        },
+        {
+         "n": 9,
+         "kind": "true_false",
+         "prompt_zh": "读课文，选一选：对 / 不对。",
+         "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
+         "stem_zh": [
+          "中秋节在八月十五。",
+          "在澳洲，中秋节的时候是秋天。",
+          "月饼有甜的，也有咸的。",
+          "端午节的时候，我们吃粽子，看赛龙舟。"
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "对",
+          "不对",
+          "对",
+          "对"
+         ],
+         "stream": "core",
+         "purpose": "UT",
+         "skill": "读写"
+        },
+        {
+         "n": 10,
+         "kind": "read_answer",
+         "prompt_zh": "读一读小红写给明明的条子，写出来。",
+         "prompt_en": "Read Xiaohong's note to Mingming, then write the answers.",
+         "stem_zh": [
+          "明明：八月十五是中秋节。那天晚上六点，请你来我家过节。我们在院子里吃月饼、看月亮，还要一起做灯笼。我家的月饼有甜的，也有咸的。你喜欢哪一种？小红"
+         ],
+         "questions_zh": [
+          "小红请明明几点来她家？",
+          "那天晚上，他们要做什么？",
+          "小红问了明明什么？"
+         ],
+         "answer": [
+          "晚上六点。",
+          "吃月饼、看月亮，还要一起做灯笼。",
+          "她问明明喜欢甜的月饼还是咸的月饼。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。第二题说出两件事就可以。这张条子也是第15题的样子。",
+          "en": "Sample answers. Two activities are enough for question 2. The note also models item 15."
+         },
+         "stream": "core",
+         "purpose": "UR",
+         "skill": "读写"
         },
         {
          "n": 11,
+         "kind": "translate",
+         "prompt_zh": "用中文说一说。",
+         "prompt_en": "Say each of these in Chinese.",
+         "stem_en": [
+          "Tonight's moon is very round.",
+          "Do you like dragon boats?",
+          "I like the sweet ones, not the savoury ones.",
+          "On the fifth of the fifth month we eat rice dumplings and watch the dragon boats."
+         ],
+         "answer": [
+          "今天晚上的月亮很圆。",
+          "你喜欢龙舟吗？",
+          "我喜欢甜的，不喜欢咸的。",
+          "五月五日我们吃粽子，看赛龙舟。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。意思对就可以。",
+          "en": "Sample answers. Accept any version with the right meaning."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 12,
          "kind": "write_sentence",
          "prompt_zh": "用下面的字，写四行：月 · 饼 · 甜 · 船 · 圆 · 团 · 过 · 亮 · 吗",
          "prompt_en": "Write four lines of your own using this unit's characters.",
@@ -12780,93 +13229,85 @@
           "月饼有甜的，我最喜欢甜的。",
           "河上有很多船，我们是去看赛龙舟的。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。学生写自己的情况，句子完整、用词正确即可。",
           "en": "Sample answers. Accept any complete, correct sentence about the student's own life."
-         }
-        },
-        {
-         "n": 12,
-         "kind": "translate",
-         "prompt_zh": "用中文说一说。",
-         "prompt_en": "Say each of these in Chinese.",
-         "questions_zh": [
-          "Tonight's moon is very round.",
-          "Does your family celebrate Mid-Autumn?",
-          "I like the sweet ones, not the savoury ones.",
-          "On the fifth of the fifth month we eat rice dumplings and watch the dragon boats."
-         ],
-         "answer": [
-          "今天晚上的月亮很圆。",
-          "你家过中秋节吗？",
-          "我喜欢甜的，不喜欢咸的。",
-          "五月五日我们吃粽子，看赛龙舟。"
-         ],
-         "stream": "L"
+         },
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "你……过吗？",
-         "prompt_zh": "照样子写。",
-         "prompt_en": "The first line is the model. Follow it and write your own.",
-         "stem_zh": [
-          "你吃过咸的月饼没有？我没有吃过。",
-          "写一写：问一问同学，他看过赛龙舟吗？",
-          "写一写：说一说，你过过什么节？"
-         ],
-         "answer": [
-          "你看过赛龙舟吗？我没有看过。",
-          "我过过中秋节，我们吃月饼，看月亮。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。用上“过”和“吗”，说出做过或者没有做过。",
-          "en": "Sample answers. Use 过 and 吗, and say what has or has not been done."
-         }
-        },
-        {
-         "n": 14,
          "kind": "ask_answer",
-         "label_zh": "问同学，再告诉大家",
-         "prompt_zh": "问一问同学，再告诉大家。",
-         "prompt_en": "Ask a classmate, then tell the class what you found out.",
-         "stem_zh": [
+         "prompt_zh": "问一问，答一答。两个人一起做，记住同学的回答。",
+         "prompt_en": "Ask and answer in pairs. Remember your partner's answers: you will need them in item 14.",
+         "questions_zh": [
           "你家过什么节？",
-          "这一天你们做什么？",
-          "你们吃什么？",
+          "这一天，你们吃什么？做什么？",
+          "中秋节的晚上，你们在哪里看月亮？",
           "你最喜欢哪一个节日？为什么？"
          ],
          "answer": [
-          "他家过中秋节。这一天他们一家人一起吃月饼，看月亮。他最喜欢中秋节，因为一家人团圆。"
+          "我家过＿＿。",
+          "我们吃＿＿，也＿＿。",
+          "我们在＿＿看月亮。",
+          "我最喜欢＿＿，因为＿＿。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。先问，再用“他”或者“她”说给大家听。",
-          "en": "Sample answer. Ask first, then report with 他 or 她."
-         }
+          "zh": "参考答案。学生说出自己的真实情况；家里不过这些节的，可以说自己家过的节日。",
+          "en": "Sample answers. True for the student; a student whose family keeps other festivals names one of those."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "说给大家听",
+         "prompt_zh": "说一说：第13题里，你的同学说了什么？用“他”或者“她”说给大家听。",
+         "prompt_en": "Tell the class how your partner answered in item 13. Use 他 or 她, not 你.",
+         "stem_zh": [
+          "他家过＿＿。",
+          "这一天，他们＿＿。",
+          "他最喜欢＿＿，因为＿＿。",
+          "我家也＿＿。／我家不＿＿，我家＿＿。"
+         ],
+         "answer": [
+          "他家过中秋节。这一天，他们一家人一起吃月饼，看月亮。他最喜欢中秋节，因为一家人团圆。我家也过中秋节。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。先说同学家怎么过节，最后一句说自己家一样还是不一样。",
+          "en": "Sample answer. Report the partner, then one sentence on whether your own family does the same."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说",
+         "follows": 13
         },
         {
          "n": 15,
          "kind": "write_paragraph",
          "label_zh": "请你来过节",
-         "prompt_zh": "写一段话（四到五句）：写一张条子，请朋友来你家过节。",
-         "prompt_en": "Write 4 to 5 sentences: a note inviting a friend to your home for a festival.",
+         "prompt_zh": "写一段话（五到六句）：写一张条子，请朋友来你家过节。",
+         "prompt_en": "Write 5 to 6 sentences: a note inviting a friend to your home for a festival.",
          "stem_zh": [
-          "八月十五是……",
-          "我们一家人……",
+          "……是……节。",
+          "那一天，我们一家人……",
           "我们会吃……",
           "请你……来我家。"
          ],
          "answer": [
-          "八月十五是中秋节。晚上我们一家人在院子里看月亮。我们会吃月饼，月饼有甜的，也有咸的。请你晚上六点来我家。"
+          "五月五日是端午节。那一天，我们一家人去河边看赛龙舟。龙舟很长，走得很快。我们还吃粽子，粽子是用米和肉做的。请你早上九点来我家，我们一起去。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。看有没有说节日、做什么、吃什么，最后有没有一个邀请。",
           "en": "Open task. Check for the festival, activities, food, and a closing invitation."
-         }
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写"
         }
        ]
       },
@@ -13260,6 +13701,7 @@
       "屈",
       "平",
       "拿",
+      "组",
       "舌",
       "院",
       "饣"
@@ -13307,11 +13749,13 @@
        },
        "recycle_words": [
         "天",
+        "今天",
+        "昨天",
         "一天",
-        "白天",
         "时",
         "时候",
         "的时候",
+        "小时",
         "候",
         "点",
         "起",
@@ -13327,6 +13771,7 @@
         "了",
         "学",
         "学生",
+        "上学",
         "同学",
         "同",
         "老",
@@ -13359,32 +13804,41 @@
         "下雨",
         "出",
         "出来",
+        "因为",
         "怎么",
         "怎么样",
         "可是",
+        "好看",
         "地",
         "当",
         "打",
         "打球",
         "球",
+        "篮球",
+        "打篮球",
         "跑",
-        "跑步",
         "步",
+        "唱",
+        "唱歌",
+        "歌",
         "画",
         "画画",
         "玩",
         "得",
+        "跑得快",
         "快",
         "高",
         "星期",
-        "跟",
         "比",
+        "一次",
+        "带",
         "喜欢",
         "朋友",
         "一起",
         "很多",
         "完",
         "中国",
+        "住",
         "在",
         "地方",
         "这里",
@@ -13400,8 +13854,10 @@
         "把",
         "意思",
         "一点",
+        "只有",
         "给",
         "用",
+        "记住",
         "谢谢",
         "月",
         "月饼",
@@ -13415,13 +13871,12 @@
         "过",
         "团圆",
         "圆",
-        "亮",
         "甜",
         "甜的",
         "咸",
         "咸的",
-        "船",
-        "赛",
+        "舟",
+        "龙舟",
         "吗",
         "好吗",
         "日",
@@ -13430,6 +13885,7 @@
         "情",
         "发",
         "思",
+        "很快",
         "什么样",
         "拿",
         "大家",
@@ -13437,11 +13893,13 @@
        ],
        "recycle_pinyin": [
         "tiān",
+        "jīntiān",
+        "zuótiān",
         "yì tiān",
-        "báitiān",
         "shí",
         "shíhou",
         "de shíhou",
+        "xiǎoshí",
         "hòu",
         "diǎn",
         "qǐ",
@@ -13457,6 +13915,7 @@
         "le",
         "xué",
         "xuésheng",
+        "shàng xué",
         "tóngxué",
         "tóng",
         "lǎo",
@@ -13489,32 +13948,41 @@
         "xià yǔ",
         "chū",
         "chūlai",
+        "yīnwèi",
         "zěnme",
         "zěnmeyàng",
         "kěshì",
+        "hǎokàn",
         "dì",
         "dāng",
         "dǎ",
         "dǎ qiú",
         "qiú",
+        "lánqiú",
+        "dǎ lánqiú",
         "pǎo",
-        "pǎobù",
         "bù",
+        "chàng",
+        "chànggē",
+        "gē",
         "huà",
         "huàhuà",
         "wán",
         "de",
+        "pǎo de kuài",
         "kuài",
         "gāo",
         "xīngqī",
-        "gēn",
         "bǐ",
+        "yí cì",
+        "dài",
         "xǐhuan",
         "péngyou",
         "yìqǐ",
         "hěn duō",
         "wán",
         "Zhōngguó",
+        "zhù",
         "zài",
         "dìfang",
         "zhèlǐ",
@@ -13530,8 +13998,10 @@
         "bǎ",
         "yìsi",
         "yìdiǎn",
+        "zhǐ yǒu",
         "gěi",
         "yòng",
+        "jìzhù",
         "xièxie",
         "yuè",
         "yuèbǐng",
@@ -13545,13 +14015,12 @@
         "guò / guo",
         "tuányuán",
         "yuán",
-        "liàng",
         "tián",
         "tián de",
         "xián",
         "xián de",
-        "chuán",
-        "sài",
+        "zhōu",
+        "lóngzhōu",
         "ma",
         "hǎo ma",
         "rì",
@@ -13560,6 +14029,7 @@
         "qíng",
         "fā",
         "sī",
+        "hěn kuài",
         "shénme yàng",
         "ná",
         "dàjiā",
@@ -14430,26 +14900,6 @@
        "items": [
         {
          "n": 1,
-         "kind": "listen_answer",
-         "prompt_zh": "听一听，答一答。老师读三句，你回答两个问题。",
-         "prompt_en": "Listen and answer. Your teacher reads three sentences; you answer two questions.",
-         "answer": [
-          "小红。",
-          "画画。"
-         ],
-         "stream": "core",
-         "script_zh": [
-          "小红比我高一点。",
-          "我很会打球，她很会画画。",
-          "我不会写的字，她教我。"
-         ],
-         "questions_zh": [
-          "谁高一点？",
-          "小红很会做什么？"
-         ]
-        },
-        {
-         "n": 2,
          "kind": "match",
          "prompt_zh": "连一连。",
          "prompt_en": "Match each word to its meaning.",
@@ -14512,50 +14962,77 @@
           }
          ],
          "answer": "as listed",
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写"
+        },
+        {
+         "n": 2,
+         "kind": "listen_point",
+         "label_zh": "听一听，圈一圈",
+         "prompt_zh": "听一听，圈一圈。老师读四句话，你圈出听到的词。",
+         "prompt_en": "Listen and circle. Your teacher reads four sentences; circle the word you hear in each one.",
+         "script_zh": [
+          "我的朋友很高，比我高一点。",
+          "他是我的老朋友，我们一起上学。",
+          "他很聪明，中文也很好。",
+          "她很会画画，她画的龙舟最好看。"
+         ],
+         "options": [
+          "很高",
+          "很矮",
+          "好朋友",
+          "老朋友",
+          "聪明",
+          "帮助",
+          "唱歌",
+          "画画"
+         ],
+         "answer": [
+          "很高",
+          "老朋友",
+          "聪明",
+          "画画"
+         ],
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。每句话里只有一个上面的词，还有四个词是听不到的。",
+          "en": "Read the four script sentences, each twice. Each sentence holds exactly one printed word; the other four words are distractors with a near sound or a near meaning."
+         },
+         "stream": "core",
+         "purpose": "RL",
+         "skill": "听说"
         },
         {
          "n": 3,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：矮 · 很 · 比（每个字可以用两次）",
-         "prompt_en": "Fill each blank with 矮, 很 or 比. Each may be used twice.",
-         "stem_zh": [
-          "小红＿＿我高一点。",
-          "我不＿＿，可是小红＿＿我高。",
-          "他＿＿聪明，中文也＿＿好。",
-          "我们班有的高，有的＿＿。"
+         "kind": "listen_answer",
+         "prompt_zh": "听一听，答一答。老师读四句话，你回答三个问题。",
+         "prompt_en": "Listen and answer. Your teacher reads four sentences; you answer three questions.",
+         "script_zh": [
+          "我有一个新朋友，他叫大明。",
+          "大明比我矮一点，可是他跑得很快。",
+          "他很会唱歌，我不会，他就教我。",
+          "现在，我会唱三首中文歌了。"
+         ],
+         "questions_zh": [
+          "大明比“我”高还是矮？",
+          "大明很会做什么？",
+          "“我”为什么会唱中文歌了？"
          ],
          "answer": [
-          "比",
-          "矮",
-          "比",
-          "很",
-          "很",
-          "矮"
+          "他比“我”矮一点。",
+          "他很会唱歌。",
+          "因为大明教“我”唱。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "answer_note": {
+          "zh": "老师读四句话，每句读两遍。第三题要把第三句和第四句连起来想。",
+          "en": "Read the four sentences, each twice. Question 3 joins the third and fourth sentences."
+         }
         },
         {
          "n": 4,
-         "kind": "fill_blank",
-         "prompt_zh": "填一填：会 · 帮 · 和 · 喜欢",
-         "prompt_en": "Fill each blank with 会, 帮, 和 or 喜欢.",
-         "stem_zh": [
-          "我不＿＿写的字，小红教我。",
-          "我不会的时候，她＿＿我。",
-          "我＿＿小红是同学，也是好朋友。",
-          "我最＿＿和朋友一起玩。"
-         ],
-         "answer": [
-          "会",
-          "帮",
-          "和",
-          "喜欢"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 5,
          "kind": "find_radical",
          "prompt_zh": "找一找：下面哪些字里有“又”？写出来。",
          "prompt_en": "Which of these characters have 又 in them? Write them down.",
@@ -14575,27 +15052,118 @@
           "发",
           "欢"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "RC",
+         "skill": "读写"
+        },
+        {
+         "n": 5,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：比 · 矮 · 朋 · 友 · 会 · 高（每个字用一次）",
+         "prompt_en": "Fill each blank with 比, 矮, 朋, 友, 会 or 高. Use each character once.",
+         "stem_zh": [
+          "明明＿＿小红矮一点。",
+          "我不＿＿，可是小红比我高。",
+          "小红是我最好的＿＿友。",
+          "他是我的好朋＿＿。",
+          "我很＿＿打球，她很会画画。",
+          "你会长＿＿的。"
+         ],
+         "answer": [
+          "比",
+          "矮",
+          "朋",
+          "友",
+          "会",
+          "高"
+         ],
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写"
         },
         {
          "n": 6,
+         "kind": "choose",
+         "prompt_zh": "选一选：和 · 也 · 都 · 还（每个字用一次）",
+         "prompt_en": "Choose 和, 也, 都 or 还. Use each once.",
+         "stem_zh": [
+          "我＿＿小红是同学。",
+          "我会打球，她＿＿会。",
+          "我们＿＿喜欢吃甜的。",
+          "九点了，她＿＿在画画。"
+         ],
+         "options": [
+          "和",
+          "也",
+          "都",
+          "还"
+         ],
+         "answer": [
+          "和",
+          "也",
+          "都",
+          "还"
+         ],
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写"
+        },
+        {
+         "n": 7,
          "kind": "reorder",
-         "prompt_zh": "排一排，说成一句话。",
-         "prompt_en": "Put these in order to make a sentence.",
+         "prompt_zh": "排一排，排成两句话，再读一读。",
+         "prompt_en": "Put the words in order to make two sentences, then read them aloud.",
          "stem_zh": [
           [
            "高一点",
            "比我",
            "小红"
+          ],
+          [
+           "画得",
+           "小红",
+           "好",
+           "比我"
           ]
          ],
          "answer": [
-          "小红比我高一点。"
+          "小红比我高一点。",
+          "小红比我画得好。"
          ],
-         "stream": "core"
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "note_en": "A 比 B 高一点 compares two people; A 比 B 画得好 compares how well they do something.",
+         "answer_note": {
+          "zh": "第二句也可以说“小红画得比我好。”",
+          "en": "The second sentence may also be 小红画得比我好."
+         }
         },
         {
-         "n": 7,
+         "n": 8,
+         "kind": "write_sentence",
+         "label_zh": "我比你……",
+         "prompt_zh": "照第7题的样子，用“比”写两句：一句说高矮，一句说谁跑得快。",
+         "prompt_en": "Follow item 7 and write two sentences with 比: one about height, one about who runs faster.",
+         "stem_zh": [
+          "你和你的朋友，谁高一点？",
+          "你和你的朋友，谁跑得快？"
+         ],
+         "answer": [
+          "我的朋友比我高一点。",
+          "我比我的朋友跑得快。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。两句都要用上“比”。",
+          "en": "Sample answers. Both sentences must use 比."
+         },
+         "stream": "core",
+         "purpose": "FG",
+         "skill": "读写",
+         "follows": 7
+        },
+        {
+         "n": 9,
          "kind": "true_false",
          "prompt_zh": "读课文，选一选：对 / 不对。",
          "prompt_en": "Read the text, then choose 对 (true) or 不对 (false).",
@@ -14615,77 +15183,65 @@
           "对",
           "对"
          ],
-         "stream": "core"
-        },
-        {
-         "n": 8,
-         "kind": "read_answer",
-         "prompt_zh": "读一读，写出来。",
-         "prompt_en": "Read each question and write the answer.",
-         "questions_zh": [
-          "明明和小红，谁高一点？",
-          "小红很会做什么？明明很会做什么？",
-          "他们两个人，什么地方一样？",
-          "王老师说，好朋友是什么样的？"
-         ],
-         "answer": [
-          "小红比明明高一点。",
-          "小红很会画画，明明很会打球。",
-          "他们都喜欢吃甜的，都不喜欢下雨天。",
-          "你会的，你帮他；他会的，他帮你。"
-         ],
-         "stream": "core"
-        },
-        {
-         "n": 9,
-         "kind": "ask_answer",
-         "prompt_zh": "问一问，答一答。两个人一起说。",
-         "prompt_en": "Ask and answer in pairs.",
-         "questions_zh": [
-          "你有几个好朋友？",
-          "你的好朋友比你高，还是比你矮？",
-          "你们一起做什么？",
-          "你的朋友帮过你什么？"
-         ],
-         "answer": [
-          "我有＿＿个好朋友。",
-          "他比我＿＿。",
-          "我们一起＿＿。",
-          "我不会＿＿的时候，他帮我。"
-         ],
          "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
-          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
-         }
+         "purpose": "UT",
+         "skill": "读写"
         },
         {
          "n": 10,
-         "kind": "choose",
-         "prompt_zh": "选一选：和 · 很 · 会 · 也",
-         "prompt_en": "Choose 和, 很, 会 or 也.",
+         "kind": "read_answer",
+         "prompt_zh": "读一读小红写给明明的话，写出来。",
+         "prompt_en": "Read Xiaohong's message to Mingming, then write the answers.",
          "stem_zh": [
-          "我＿＿小红是同学。",
-          "她的画画得＿＿好。",
-          "我不＿＿写这个字。",
-          "他是我的同学，＿＿是我的朋友。"
+          "明明：谢谢你！昨天我篮球打得不好，你教了我一个小时。今天下课，我们又打了一次，我打得好一点了。我很会画画，下个星期，我教你画龙舟，好吗？下个星期三下课，我们在教室里画。我带纸和笔，你什么都不用带。你的好朋友小红"
          ],
-         "options": [
-          "和",
-          "很",
-          "会",
-          "也"
+         "questions_zh": [
+          "小红为什么谢谢明明？",
+          "今天下课，小红打球打得怎么样？",
+          "下个星期，小红要教明明做什么？",
+          "下个星期三，明明要带什么？为什么？"
          ],
          "answer": [
-          "和",
-          "很",
-          "会",
-          "也"
+          "因为明明教她打篮球。",
+          "她打得好一点了。",
+          "教明明画龙舟。",
+          "什么都不用带，因为小红带纸和笔。"
          ],
-         "stream": "L"
+         "answer_note": {
+          "zh": "参考答案。这张条子也是第15题的样子：说谢谢，说朋友帮过什么。",
+          "en": "Sample answers. The note also models item 15: thanks, and what the friend did."
+         },
+         "stream": "core",
+         "purpose": "UR",
+         "skill": "读写"
         },
         {
          "n": 11,
+         "kind": "translate",
+         "prompt_zh": "用中文说一说。",
+         "prompt_en": "Say each of these in Chinese.",
+         "stem_en": [
+          "My good friend and I are not the same.",
+          "We are classmates, and good friends too.",
+          "He is very clever, and his Chinese is good.",
+          "When I cannot do it, my friend helps me."
+         ],
+         "answer": [
+          "我和我的好朋友不一样。",
+          "我们是同学，也是好朋友。",
+          "他很聪明，中文也很好。",
+          "我不会的时候，我的朋友帮我。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。意思对就可以。",
+          "en": "Sample answers. Accept any version with the right meaning."
+         },
+         "stream": "L",
+         "purpose": "ME",
+         "skill": "听说"
+        },
+        {
+         "n": 12,
          "kind": "write_sentence",
          "prompt_zh": "用下面的字，写四行：朋 · 友 · 高 · 矮 · 和 · 很 · 喜 · 欢 · 会",
          "prompt_en": "Write four lines of your own using this unit's characters.",
@@ -14695,79 +15251,69 @@
           "我很喜欢和她一起玩。",
           "我不会的时候，她会帮我。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "参考答案。学生写自己的情况，句子完整、用词正确即可。",
           "en": "Sample answers. Accept any complete, correct sentence about the student's own life."
-         }
-        },
-        {
-         "n": 12,
-         "kind": "translate",
-         "prompt_zh": "用中文说一说。",
-         "prompt_en": "Say each of these in Chinese.",
-         "questions_zh": [
-          "She is a little taller than me.",
-          "We are classmates, and good friends too.",
-          "He is very clever, and his Chinese is good.",
-          "When I cannot do it, my friend helps me."
-         ],
-         "answer": [
-          "她比我高一点。",
-          "我们是同学，也是好朋友。",
-          "他很聪明，中文也很好。",
-          "我不会的时候，我的朋友帮我。"
-         ],
-         "stream": "L"
+         },
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写"
         },
         {
          "n": 13,
-         "kind": "write_sentence",
-         "label_zh": "我比你……",
-         "prompt_zh": "照样子写。",
-         "prompt_en": "The first line is the model. Follow it and write your own.",
-         "stem_zh": [
-          "小红比我高一点，可是我打球打得比她好。",
-          "写一写：你和朋友有什么不一样？",
-          "写一写：你和朋友有什么一样的地方？"
-         ],
-         "answer": [
-          "我的朋友比我高，可是我跑得比他快。",
-          "我们都喜欢吃甜的，也都不喜欢下雨天。"
-         ],
-         "stream": "core",
-         "answer_note": {
-          "zh": "参考答案。一句说不一样，一句说一样。",
-          "en": "Sample answers. One sentence about a difference, one about a likeness."
-         }
-        },
-        {
-         "n": 14,
          "kind": "ask_answer",
-         "label_zh": "问同学，再告诉大家",
-         "prompt_zh": "问一问同学，再告诉大家。",
-         "prompt_en": "Ask a classmate, then tell the class what you found out.",
-         "stem_zh": [
+         "prompt_zh": "问一问，答一答。两个人一起做，记住同学的回答。",
+         "prompt_en": "Ask and answer in pairs. Remember your partner's answers: you will need them in item 14.",
+         "questions_zh": [
           "你的好朋友叫什么名字？",
           "你们一起做什么？",
           "你的朋友帮过你什么？",
-          "你帮过他什么？"
+          "你和你的朋友，有什么地方一样？"
          ],
          "answer": [
-          "他的好朋友叫小红。他们一起打球，也一起读书。小红教过他写字，他也帮过小红打球。"
+          "我的好朋友叫＿＿。",
+          "我们一起＿＿。",
+          "我不会＿＿的时候，他帮我。",
+          "我们都＿＿。"
          ],
-         "stream": "core",
          "answer_note": {
-          "zh": "参考答案。先问，再用“他”或者“她”说给大家听。",
-          "en": "Sample answer. Ask first, then report with 他 or 她."
-         }
+          "zh": "参考答案。学生说出自己的真实情况，句子完整即可。",
+          "en": "Sample answers. Accept any complete sentence that is true for the student; the details will differ."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说"
+        },
+        {
+         "n": 14,
+         "kind": "speak",
+         "label_zh": "说给大家听",
+         "prompt_zh": "说一说：第13题里，你的同学说了什么？用“他”或者“她”说给大家听。",
+         "prompt_en": "Tell the class how your partner answered in item 13. Use 他 or 她, not 你.",
+         "stem_zh": [
+          "他的好朋友叫＿＿。",
+          "他们一起＿＿。",
+          "他不会＿＿的时候，＿＿帮他。",
+          "他们都＿＿。"
+         ],
+         "answer": [
+          "他的好朋友叫小红。他们一起打球，也一起读书。他不会写字的时候，小红帮他。他们都喜欢吃甜的。"
+         ],
+         "answer_note": {
+          "zh": "参考答案。先听同学说，再用“他”或者“她”说给大家听。",
+          "en": "Sample answer. Report the partner's answers with 他 or 她."
+         },
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说",
+         "follows": 13
         },
         {
          "n": 15,
          "kind": "write_paragraph",
          "label_zh": "谢谢你，朋友",
-         "prompt_zh": "写一段话（五到六句）：给好朋友写几句话，谢谢他帮过你。",
-         "prompt_en": "Write 5 to 6 sentences to a good friend, thanking them for helping you.",
+         "prompt_zh": "写一段话（六到七句）：给好朋友写几句话，谢谢他帮过你。",
+         "prompt_en": "Write 6 to 7 sentences to a good friend, thanking them for helping you.",
          "stem_zh": [
           "我的好朋友……",
           "你帮过我……",
@@ -14775,13 +15321,15 @@
           "谢谢你，……"
          ],
          "answer": [
-          "小红，你是我最好的朋友。你教我写字，也帮我读课文。我们一起打球，一天比一天好。谢谢你，有你这样的朋友，真好。"
+          "小红，你是我最好的朋友。你比我高一点，也比我聪明。我不会写的字，你教我写。你也帮我读课文。我们一起打球，一天比一天好。谢谢你，有你这样的朋友，真好。"
          ],
-         "stream": "L",
          "answer_note": {
           "zh": "开放题，答案不唯一。看有没有说朋友帮过什么、一起做过什么，最后有没有说谢谢。",
           "en": "Open task. Check for what the friend did, what they did together, and a closing thanks."
-         }
+         },
+         "stream": "L",
+         "purpose": "WT",
+         "skill": "读写"
         }
        ]
       },
@@ -14920,8 +15468,8 @@
           },
           {
            "day": 3,
-           "task_zh": "写四行：你的好朋友是谁？他会什么？你会什么？你们一起做什么？",
-           "task_en": "Write four lines: who your good friend is, what they can do, what you can do and what you do together."
+           "task_zh": "写四行：你和你的好朋友，有什么地方不一样？",
+           "task_en": "Write four lines on how you and your good friend are different."
           },
           {
            "day": 4,
@@ -15152,14 +15700,14 @@
         ]
        },
        "writing_task": {
-        "zh": "写一写你的一个好朋友：他叫什么？高还是矮？他会什么？你们一起做什么？他帮过你什么？写五行。",
-        "en": "Write about one good friend: their name, whether they are tall or short, what they are good at, what you do together and how they have helped you. Five lines.",
+        "zh": "读了《新同学》，写一写：我们班来了一个新同学，你会怎么做？写五行。",
+        "en": "After reading 'The New Classmate', write what you would do if a new classmate joined our class. Five lines.",
         "scaffold_zh": [
-         "我有一个好朋友，他叫＿＿。",
-         "他比我＿＿一点。",
-         "他很会＿＿，我很会＿＿。",
-         "我们喜欢一起＿＿。",
-         "我不会＿＿的时候，他帮我。"
+         "我们班来了一个新同学，他叫＿＿。",
+         "他从＿＿来，他会说＿＿。",
+         "下课的时候，我问他：“＿＿？”",
+         "我教他＿＿，他教我＿＿。",
+         "我想和他做好朋友，因为＿＿。"
         ]
        }
       }
@@ -21283,11 +21831,9 @@
         "件",
         "况",
         "刂",
-        "加",
         "即",
         "参",
         "句",
-        "告",
         "和",
         "唯",
         "喜",
@@ -21336,7 +21882,6 @@
         "者",
         "脸",
         "英",
-        "诉",
         "词",
         "话",
         "辰",
@@ -21357,11 +21902,9 @@
         "jiàn",
         "kuàng",
         "dāo",
-        "jiā",
         "jí",
         "cān",
         "jù",
-        "gào",
         "hé",
         "wéi",
         "xǐ",
@@ -21410,7 +21953,6 @@
         "zhě",
         "liǎn",
         "yīng",
-        "sù",
         "cí",
         "huà",
         "chén",
@@ -21437,11 +21979,12 @@
         "古",
         "塾",
         "女",
-        "始",
         "宀",
         "实",
         "巾",
         "得",
+        "思",
+        "意",
         "感",
         "把",
         "攵",
@@ -21459,7 +22002,6 @@
         "西",
         "观",
         "讠",
-        "讲",
         "贴",
         "身",
         "边",
@@ -21475,11 +22017,12 @@
         "gǔ",
         "shú",
         "nǚ",
-        "shǐ",
         "mián",
         "shí",
         "jīn",
         "de",
+        "sī",
+        "yì",
         "gǎn",
         "bǎ",
         "pū",
@@ -21497,7 +22040,6 @@
         "xī",
         "guān",
         "yán",
-        "jiǎng",
         "tiē",
         "shēn",
         "biān",
@@ -21521,20 +22063,17 @@
         "原",
         "友",
         "各",
-        "合",
         "堆",
         "墨",
         "夂",
         "多",
+        "始",
         "定",
         "少",
         "尔",
         "差",
         "庄",
         "当",
-        "思",
-        "意",
-        "按",
         "据",
         "收",
         "暖",
@@ -21576,20 +22115,17 @@
         "yuán",
         "yǒu",
         "gè",
-        "hé",
         "duī",
         "mò",
         "zhǐ",
         "duō",
+        "shǐ",
         "dìng",
         "shǎo",
         "ěr",
         "chà",
         "zhuāng",
         "dāng",
-        "sī",
-        "yì",
-        "àn",
         "jù",
         "shōu",
         "nuǎn",
@@ -21843,6 +22379,7 @@
         "屈",
         "平",
         "拿",
+        "组",
         "舌",
         "院",
         "饣"
@@ -21860,6 +22397,7 @@
         "qū",
         "píng",
         "ná",
+        "zǔ",
         "shé",
         "yuàn",
         "shí"
@@ -21906,7 +22444,7 @@
       "recognise_R": 64,
       "vocabulary_rows": 466,
       "distinct_W_cumulative_end_of_band": 184,
-      "s_support_declared": 284
+      "s_support_declared": 279
      }
     },
     "review": {

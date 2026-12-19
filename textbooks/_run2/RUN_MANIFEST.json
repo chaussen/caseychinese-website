@@ -49,5 +49,101 @@
   ],
   "authorisation": "John, 19 Dec 2026: \"Opus is fine for tasks\"",
   "author_session": "claude-opus-5-5 (no subagent edited files)"
+ },
+ "run_3": {
+  "date": "2026-12-19",
+  "authorisation": "John, 19 Dec 2026: \"Opus is fine for tasks\"; run instruction O10",
+  "subagents": [
+   {
+    "role": "exercise-design author, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "exercise-design author, Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "exercise-design author, Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "exercise-design author, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent language reader round 1, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent language reader round 1, Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent language reader round 1, Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent language reader round 1, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent exercise-design and pedagogy reader round 1, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent exercise-design and pedagogy reader round 1, Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent exercise-design and pedagogy reader round 1, Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent exercise-design and pedagogy reader round 1, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "round-1 fix session, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "round-1 fix session, Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "round-1 fix session, Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "round-1 fix session, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent reread round 2 (language + design), Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent reread round 2 (language + design), Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent reread round 2 (language + design), Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent reread round 2 (language + design), Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent delta check of the last 25 fields, all books",
+    "model": "claude-opus-5-5"
+   }
+  ],
+  "subagent_count": 21,
+  "no_fable": true,
+  "author_session": "claude-opus-5-5 (lead: reviewer contract, checker, renderer and back-matter fixes, merges, 25 leftover fields)",
+  "changed_strings": 3465,
+  "changed_strings_file": "_run2/changed_strings_run3.jsonl",
+  "reports": "_run2/run3/"
  }
 }

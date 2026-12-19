@@ -23,9 +23,11 @@ past the `*.pdf` ignore rule) at John's request, so it can be read from GitHub m
 Rebuild them after any content change and commit again; a PDF older than its
 `content_bN.json` is stale. Round 6 had removed the committed R5v1 PDFs: they
 predated the student/teacher split and printed every answer under its item.
-`book4*.pdf` is a draft until LEDGER-0320 is lifted.
+John lifted LEDGER-0320 part (1) on 19 Dec 2026 (LEDGER-0326), so `book4*.pdf` is no longer a draft.
 
-**Run 2 (2026-12-19):** the committed PDFs were rebuilt from the run-2 content with WeasyPrint (Chromium was not available in that session), so page layout differs slightly from a Chromium print. Run 2b: rebuilt again the same way from the final content; B1–B3 are publishable per `CFCS_R6_Gate_Status.json`, B4 is a draft (LEDGER-0320).
+**Run 2 (2026-12-19):** the committed PDFs were rebuilt from the run-2 content with WeasyPrint (Chromium was not available in that session), so page layout differs slightly from a Chromium print. Run 2b: rebuilt again the same way from the final content; B1–B3 were publishable per `CFCS_R6_Gate_Status.json` and B4 a draft (LEDGER-0320).
+
+**Run 3 (2026-12-19):** rebuilt again with WeasyPrint after the exercise redesign. All four books are publishable per `CFCS_R6_Gate_Status.json`. The teacher key now prints each item's purpose, and translation items print their English sentences (`stem_en`), which earlier builds left out.
 
 The edition is deliberately plain: serif body, pinyin under Chinese lines,
 tables for vocabulary and appendix, no JavaScript, no images. It is for

@@ -271,7 +271,7 @@ KIND_ZH = {
     'find_radical': '找部首', 'fill_blank': '填一填', 'choose': '选一选', 'reorder': '排一排',
     'true_false': '对 / 不对', 'read_answer': '读一读，答一答', 'ask_answer': '问一问，答一答',
     'write_sentence': '写一写', 'translate': '翻译', 'draw_label': '画一画，写一写',
-    'listen_answer': '听一听，答一答', 'write_paragraph': '写一段话',
+    'listen_answer': '听一听，答一答', 'write_paragraph': '写一段话', 'speak': '说一说',
     'choose_word': '选词填空', 'choose_sentence': '选句子', 'fill_word': '填词',
 }
 STREAM_ZH = {'core': '核心', 'L': '拓展'}
@@ -288,6 +288,28 @@ TRACK_LABEL = {'listen_speak': '听说 · Listening and speaking',
 
 def skill_of(item):
     return item.get('skill') or SKILL_BY_KIND.get(item.get('kind'), '读写')
+
+
+# Exercise purpose (CFCS_Exercise_Design_Reviewer.md §4). Printed in the teacher
+# edition only, so a teacher sees what each item is for and how the set builds.
+PURPOSE_EN = {
+    'RL': 'recognise words by ear', 'UL': 'listening comprehension', 'RM': 'recognise meaning',
+    'RC': 'character parts', 'FC': 'characters in context', 'FW': 'words in context',
+    'FG': 'grammar pattern, controlled', 'WC': 'copying, handwriting', 'WP': 'pinyin to characters',
+    'UT': 'understanding the text', 'UR': 'reading a new passage', 'MZ': 'mediation, Chinese to English',
+    'SI': 'spoken interaction', 'ME': 'mediation, English to Chinese', 'WS': 'guided sentence writing',
+    'SP': 'speaking to the class', 'WT': 'writing a text', 'DL': 'draw and label',
+}
+
+
+def purpose_line(item):
+    code = item.get('purpose')
+    if not code:
+        return ''
+    s = f'Purpose: {PURPOSE_EN.get(code, code)}'
+    if item.get('follows'):
+        s += f'; builds on item {item["follows"]}'
+    return p(s, 'small')
 TIER_ZH = {'core': '核心', 'L': '拓展'}
 
 def render_exercises(b):
@@ -310,6 +332,12 @@ def render_exercises(b):
                     out.append(f'<p class="py stem">{esc(spy[k])}</p>')
                 if i.get('kind') in ('write_sentence', 'write_paragraph'):
                     out.append('<div class="wline"></div>')
+        if i.get('stem_en'):
+            # English sentences to put into Chinese (translate, B3-B4). Before run 3
+            # this field was never printed, so the student had nothing to translate.
+            for s in (i['stem_en'] if isinstance(i['stem_en'], list) else [i['stem_en']]):
+                out.append(f'<p class="stem en">· {esc(s)}</p>')
+                out.append('<div class="wline"></div>')
         if i.get('questions_zh'):
             qs = i['questions_zh'] if isinstance(i['questions_zh'], list) else [i['questions_zh']]
             qpy = i.get('questions_pinyin') or []
@@ -346,6 +374,7 @@ def render_answer_key(band_no, units):
                 continue
             for i in blk.get('items', []):
                 out.append(f'<div class="ex"><div class="exhead">{esc(i.get("n",""))}. {esc(KIND_ZH.get(i.get("kind",""), i.get("kind","")))}</div>')
+                out.append(purpose_line(i))
                 if i.get('answer') is not None:
                     out.append(p('答案：' + fmt_answer(i.get('answer')), 'ans'))
                 if i.get('answer_note'):

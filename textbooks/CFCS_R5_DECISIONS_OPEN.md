@@ -9,7 +9,7 @@ Date: 14 December 2026. This file is the live list of decisions that have been t
 | Decision | What was decided | State |
 |---|---|---|
 | R5 D3 — three books in 明明's bag | 我的书包里有**三本**中文书、一本笔记本, everywhere | **Applied**: B1U7 speaking model and extension reading. LEDGER-0319 `fixed`, 0266 `superseded`, 0320 records the sign-off. |
-| Series length — three textbooks | Foundation, Elementary, Intermediate ship; Book 4 (Senior) is a retained draft, validated and rendered but not part of the series | **Recorded** in `Content_Schema_v2_1.md` and LEDGER-0320. |
+| Series length — four textbooks | Foundation, Elementary, Intermediate and Senior. Book 4 was a retained draft under LEDGER-0320 until John lifted part (1) on 19 Dec 2026: "LEDGER-0320 can be lifted now. all four must get publishable after your next autonomous run" | **Recorded** in `Content_Schema_v2_1.md` and LEDGER-0326 (supersedes LEDGER-0320 part 1). |
 | R5 P1 / LEDGER-0318 — no 课文 pinyin in Bands 3–4 | `line_pinyin` stays authored data; the renderer does not print it | **Applied** in `render_r5.py`. |
 | F1 six blockers | 张, 十分 = quite, 世界 shìjiè (no 天下), 倒过来, B4U4 key ✓, B4U5 招＿＿聘 | **Applied**; LEDGER-0321. |
 

@@ -18,7 +18,7 @@ RESPONSE = {
     'match':'receptive','choose':'receptive','true_false':'receptive','find_radical':'receptive',
     'read_answer':'receptive','reorder':'controlled','fill_blank':'controlled',
     'translate':'controlled','draw_label':'controlled',
-    'ask_answer':'open','write_sentence':'open','write_paragraph':'open',
+    'ask_answer':'open','speak':'open','write_sentence':'open','write_paragraph':'open',
 }
 BAND = {1:'F-2',2:'3-5',3:'6-8',4:'9-10'}
 
