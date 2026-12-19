@@ -18,9 +18,12 @@ Print a PDF locally from the HTML you need:
 
     chromium --headless --no-pdf-header-footer --print-to-pdf=book1.pdf book1.html
 
-PDFs are ignored build artifacts and are not committed. Round 6 removed the
-committed R5v1 PDFs: they predated the student/teacher split and printed every
-answer under its item.
+PDFs are build output, but since 2026-12-19 the current set is committed (force-added
+past the `*.pdf` ignore rule) at John's request, so it can be read from GitHub mobile.
+Rebuild them after any content change and commit again; a PDF older than its
+`content_bN.json` is stale. Round 6 had removed the committed R5v1 PDFs: they
+predated the student/teacher split and printed every answer under its item.
+`book4*.pdf` is a draft until LEDGER-0320 is lifted.
 
 The edition is deliberately plain: serif body, pinyin under Chinese lines,
 tables for vocabulary and appendix, no JavaScript, no images. It is for
