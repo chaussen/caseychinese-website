@@ -1,6 +1,119 @@
 {
  "_about": "Created 2026-12-18 after John signed the joint gate proposal. A book may go to PDF only when language.verdict and structure.verdict are both PASS or PASS_WITH_WAIVERS on the same content_sha256 and reader_sha256. Null or mismatched hash = not publishable. B4 is a retained draft (LEDGER-0320) and is never published as part of the series. Any edit to content_bN.json invalidates both verdicts (proposal section 2); a stale verdict may be carried forward only by delta confirmation (section 8).",
  "signed_by_john": "2026-12-18",
- "books": [],
- "_stale_removed": "2026-12-19: the four entries from 2026-12-18 were removed at John's instruction. Every content file changed in the ladder upgrade (commits 003ffa4 onward), so each hash mismatched and none was publishable. Previous entries: `git show 216110b:textbooks/CFCS_R6_Gate_Status.json`. A new entry per book is written only when a fresh language verdict and a fresh structure verdict exist on the same content_sha256. Empty list = nothing publishable."
+ "books": [
+  {
+   "book": "b1",
+   "content_sha256": "3a2b0416860346922cfb3d3ddd94d921bf41033a2fc808617352c9e0587c22e6",
+   "language": {
+    "content_sha256": null,
+    "reviewed_content_sha256": "64e09fd84a0fb3934a43adedf9e9640badf339d8856f8d528df04f2fca7ee0fb",
+    "open_A": 0,
+    "open_B": 0,
+    "open_C": 0,
+    "reviewer": "language agent",
+    "date": "2026-12-19",
+    "verdict": "PASS",
+    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true."
+   },
+   "structure": {
+    "verdict": "PASS",
+    "content_sha256": "3a2b0416860346922cfb3d3ddd94d921bf41033a2fc808617352c9e0587c22e6",
+    "reader_sha256": "efaaca99f5916883fcfe02eb65e2c66d44b80546f90d290563fd621cc3a770ed",
+    "teacher_key_sha256": "8df247764fa66a4449d907067e8600c00c1308f7fe7a36dc0ac9a391a9c9bbf4",
+    "open_S_A": 0,
+    "waivers": [],
+    "advisory_S_C": [],
+    "reviewer": "structure agent",
+    "date": "2026-12-19",
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent."
+   },
+   "publishable": false
+  },
+  {
+   "book": "b2",
+   "content_sha256": "9d3b5d3b297258344216858ce25682294d31248b808e1e92851c332cba5db678",
+   "language": {
+    "content_sha256": null,
+    "reviewed_content_sha256": "9d3b5d3b297258344216858ce25682294d31248b808e1e92851c332cba5db678",
+    "open_A": 0,
+    "open_B": 0,
+    "open_C": 0,
+    "reviewer": "language agent",
+    "date": "2026-12-19",
+    "verdict": "PASS",
+    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true."
+   },
+   "structure": {
+    "verdict": "PASS",
+    "content_sha256": "9d3b5d3b297258344216858ce25682294d31248b808e1e92851c332cba5db678",
+    "reader_sha256": "67f0cac40b55606c84438e45a01e9985f2fe5fbd2357c63c240c28f04aca1d20",
+    "teacher_key_sha256": "36a323d32388d248f40f44c02198251cd54afc49d7b3f5c0cc3229c0e54574ab",
+    "open_S_A": 0,
+    "waivers": [],
+    "advisory_S_C": [],
+    "reviewer": "structure agent",
+    "date": "2026-12-19",
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent."
+   },
+   "publishable": false
+  },
+  {
+   "book": "b3",
+   "content_sha256": "569ccc289e88622e09108c561440ec8c6c3360a5c5bffe64746d42fbb5a6a9d6",
+   "language": {
+    "content_sha256": null,
+    "reviewed_content_sha256": "91cf514d45955b4e66ddd50d4bd17407da0ecc43af9852e82e4f4160b538eb69",
+    "open_A": 0,
+    "open_B": 0,
+    "open_C": 0,
+    "reviewer": "language agent",
+    "date": "2026-12-19",
+    "verdict": "PASS",
+    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true."
+   },
+   "structure": {
+    "verdict": "PASS",
+    "content_sha256": "569ccc289e88622e09108c561440ec8c6c3360a5c5bffe64746d42fbb5a6a9d6",
+    "reader_sha256": "974ce85d0679bf2324a1bb911d0c37d3b4f49c55404eeff419b2350fe3c734e3",
+    "teacher_key_sha256": "a9d28355d98bc86d3caef65b280dc8979dadb46160a8f8d6014c00b16fb22818",
+    "open_S_A": 0,
+    "waivers": [],
+    "advisory_S_C": [],
+    "reviewer": "structure agent",
+    "date": "2026-12-19",
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent."
+   },
+   "publishable": false
+  },
+  {
+   "book": "b4",
+   "content_sha256": "c34ea4970e0ccdc3c2f606b825bb5866dc6be6a374493c0bfdeba9fcec56a51d",
+   "language": {
+    "content_sha256": null,
+    "reviewed_content_sha256": "f03a22a1d4300d404917e4273faeb8aca7d7ce670596215834ce3c60b5c960bf",
+    "open_A": 0,
+    "open_B": 0,
+    "open_C": 0,
+    "reviewer": "language agent",
+    "date": "2026-12-19",
+    "verdict": "PASS",
+    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true."
+   },
+   "structure": {
+    "verdict": "PASS",
+    "content_sha256": "c34ea4970e0ccdc3c2f606b825bb5866dc6be6a374493c0bfdeba9fcec56a51d",
+    "reader_sha256": "84291a167bd1fc1efa647ba94fd0c89f0fda9e592b332043215ee1e6f6c0422a",
+    "teacher_key_sha256": "80355be96fb10a73cc586075ceb2efe73c3cfb01c32051b997ba2263b45100a8",
+    "open_S_A": 0,
+    "waivers": [],
+    "advisory_S_C": [],
+    "reviewer": "structure agent",
+    "date": "2026-12-19",
+    "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent. B4 remains a retained draft under LEDGER-0320 until John's final sign-off."
+   },
+   "publishable": false
+  }
+ ],
+ "_stale_removed": "2026-12-19: the four entries from 2026-12-18 were removed; see git show 216110b:textbooks/CFCS_R6_Gate_Status.json. New entries written the same day after the language agent's PASS-with-15-patches; publishable stays false until the language agent confirms the patched hash (language.content_sha256 must equal structure.content_sha256)."
 }
