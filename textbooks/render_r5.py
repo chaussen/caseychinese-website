@@ -107,7 +107,7 @@ def render_front(fm):
     out = ['<section class="front">']
     ds = fm.get('dear_student', {})
     if ds:
-        out.append(h('h1', esc(ds.get('title_zh', '写给学生'))))
+        out.append(h('h1', esc(ds.get('title_zh', '致同学们'))))
         zhs = ds.get('paragraphs', [])
         pys = ds.get('paragraphs_pinyin') or []
         for i, z in enumerate(zhs):
@@ -116,7 +116,7 @@ def render_front(fm):
             out.append(p(ds['en'], 'en'))
     cv = fm.get('conventions', [])
     if cv:
-        out.append(h('h2', '体例 / How to use this book'))
+        out.append(h('h2', '怎样用这本书 / How to use this book'))
         out.append(table(['', '拼音', 'English'], [[esc(x.get('zh','')), esc(x.get('pinyin','')), esc(x.get('en',''))] for x in cv]))
     ct = fm.get('contents', {}).get('rows', [])
     if ct:
@@ -129,7 +129,7 @@ def render_front(fm):
     ss = fm.get('s_support')
     if ss:
         out.append(h('h2', '带拼音的字 / Characters with pinyin'))
-        out.append(p('这些字这本书要用，可是不要求你会写。读拼音就行。', 'small'))
+        out.append(p('这些字本书要用，不要求会写；看着拼音，读出来就行。', 'small'))
         out.append(p('These characters appear in this book, but you are not expected to write them. Read them off the pinyin and keep going.', 'en'))
         if isinstance(ss, list):
             out.append(charboxes(ss))

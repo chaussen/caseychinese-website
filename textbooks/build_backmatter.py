@@ -181,8 +181,8 @@ if isinstance(_lex, list):
     _lex = ''.join(_lex)
 _fm['instruction_page'] = {
     "generated": True,
-    "title_zh": "书上叫你做什么的字",
-    "title_en": "The characters that tell you what to do",
+    "title_zh": "题目里的字",
+    "title_en": "The characters in the instructions",
     "note_zh": "这些字只用来说清楚要你做什么。它们每次都带拼音，你不用会写。",
     "note_en": "These characters tell you what to do. They carry pinyin everywhere they appear, and you never have to write them.",
     "rows": [{"zh": c, "pinyin": _ipy.get(c, "")} for c in _lex],
@@ -193,7 +193,7 @@ _fm['instruction_page'] = {
 import re as _re
 _n_lex = len(_lex)
 for _c in _fm.get('conventions') or []:
-    if _c.get('zh') == '书上叫你做什么的字':
+    if _c.get('zh') == '题目里的字':
         _c['en'] = _re.sub(r'\b\d+(?= (?:characters|in all))', str(_n_lex), _c['en'], count=1)
 for _k, _v in list(d['s_tier_policy'].items()):
     if _k.endswith('_note') and isinstance(_v, str):
