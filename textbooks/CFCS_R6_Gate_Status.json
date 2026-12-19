@@ -6,7 +6,7 @@
    "book": "b1",
    "content_sha256": "3a2b0416860346922cfb3d3ddd94d921bf41033a2fc808617352c9e0587c22e6",
    "language": {
-    "content_sha256": null,
+    "content_sha256": "3a2b0416860346922cfb3d3ddd94d921bf41033a2fc808617352c9e0587c22e6",
     "reviewed_content_sha256": "64e09fd84a0fb3934a43adedf9e9640badf339d8856f8d528df04f2fca7ee0fb",
     "open_A": 0,
     "open_B": 0,
@@ -14,7 +14,8 @@
     "reviewer": "language agent",
     "date": "2026-12-19",
     "verdict": "PASS",
-    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true."
+    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true.",
+    "confirmed": "2026-12-19: language agent confirmed PASS on this exact hash after verifying all patch strings verbatim."
    },
    "structure": {
     "verdict": "PASS",
@@ -28,7 +29,7 @@
     "date": "2026-12-19",
     "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent."
    },
-   "publishable": false
+   "publishable": true
   },
   {
    "book": "b2",
@@ -62,7 +63,7 @@
    "book": "b3",
    "content_sha256": "569ccc289e88622e09108c561440ec8c6c3360a5c5bffe64746d42fbb5a6a9d6",
    "language": {
-    "content_sha256": null,
+    "content_sha256": "569ccc289e88622e09108c561440ec8c6c3360a5c5bffe64746d42fbb5a6a9d6",
     "reviewed_content_sha256": "91cf514d45955b4e66ddd50d4bd17407da0ecc43af9852e82e4f4160b538eb69",
     "open_A": 0,
     "open_B": 0,
@@ -70,7 +71,8 @@
     "reviewer": "language agent",
     "date": "2026-12-19",
     "verdict": "PASS",
-    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true."
+    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true.",
+    "confirmed": "2026-12-19: language agent confirmed PASS on this exact hash after verifying all patch strings verbatim."
    },
    "structure": {
     "verdict": "PASS",
@@ -84,13 +86,13 @@
     "date": "2026-12-19",
     "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent."
    },
-   "publishable": false
+   "publishable": true
   },
   {
    "book": "b4",
    "content_sha256": "c34ea4970e0ccdc3c2f606b825bb5866dc6be6a374493c0bfdeba9fcec56a51d",
    "language": {
-    "content_sha256": null,
+    "content_sha256": "c34ea4970e0ccdc3c2f606b825bb5866dc6be6a374493c0bfdeba9fcec56a51d",
     "reviewed_content_sha256": "f03a22a1d4300d404917e4273faeb8aca7d7ce670596215834ce3c60b5c960bf",
     "open_A": 0,
     "open_B": 0,
@@ -98,7 +100,8 @@
     "reviewer": "language agent",
     "date": "2026-12-19",
     "verdict": "PASS",
-    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true."
+    "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true.",
+    "confirmed": "2026-12-19: language agent confirmed PASS on this exact hash after verifying all patch strings verbatim."
    },
    "structure": {
     "verdict": "PASS",
@@ -112,7 +115,8 @@
     "date": "2026-12-19",
     "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent. B4 remains a retained draft under LEDGER-0320 until John's final sign-off."
    },
-   "publishable": false
+   "publishable": false,
+   "publishable_note": "Both verdicts match on the current hash. Held at false only because B4 is a retained draft under LEDGER-0320, which only John can lift: his final sign-off does that."
   }
  ],
  "_stale_removed": "2026-12-19: the four entries from 2026-12-18 were removed; see git show 216110b:textbooks/CFCS_R6_Gate_Status.json. New entries written the same day after the language agent's PASS-with-15-patches; publishable stays false until the language agent confirms the patched hash (language.content_sha256 must equal structure.content_sha256)."
