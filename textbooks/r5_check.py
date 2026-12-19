@@ -77,26 +77,39 @@ def check_book(b, only=None):
                 fail(f'{w} vocab', f'row {r["word"]} repeats {seen_words[r["word"]]} (P2: review_rows)')
             else:
                 seen_words[r['word']] = w
-        rows_n = len(bb['vocabulary']['rows']) + len(bb['review'].get('recycle_words') or [])
+        rows_n = len(bb['vocabulary']['rows']) + len((bb.get('review') or {}).get('recycle_words') or [])
         if rows_n < FLOOR_ROWS[b]:
             fail(f'{w} vocab', f'rows + review_rows {rows_n} below the floor {FLOOR_ROWS[b]} (P2)')
         mk = len(bb['vocabulary']['must_know'])
         if mk < MUST_KNOW_TOP[b]:
             fail(f'{w} vocab', f'must_know {mk} below {MUST_KNOW_TOP[b]} (P2)')
 
-        if n > 1:
-            pb = blocks(units[n - 2])
+        # D14 (2026-12-19): the first unit of the series has nothing to review.
+        # Every other unit reviews the unit before it, across book boundaries
+        # (B2U1 reviews B1U8). The old check skipped unit 1 of every book, which
+        # is how B1U1's review of its own characters survived R5-S14.
+        if b == 1 and n == 1:
+            if 'review' in bb:
+                fail(f'{w} review', 'the first unit of the series has a review block (D14)')
+        else:
+            if n > 1:
+                pb = blocks(units[n - 2])
+            else:
+                pb = blocks(load(f'content_b{b - 1}.json')['bands'][0]['units'][-1])
             want = [c['character'] for c in pb['characters_core']['cards']]
             want += [c['character'] for c in pb['extension']['cards']]
-            have = bb['review']['read_chars']
+            have = (bb.get('review') or {}).get('read_chars', [])
+            if 'review' not in bb:
+                fail(f'{w} review', 'no review block (only B1U1 may have none, D14)')
             for ch in want:
                 if ch not in have:
                     fail(f'{w} review', f'previous-unit character {ch} not reviewed (P5)')
             here = [c['character'] for c in bb['characters_core']['cards']]
             here += [c['character'] for c in bb['extension']['cards']]
+            here += bb['characters_core'].get('recognise_row', [])
             for ch in have:
                 if ch in here:
-                    fail(f'{w} review', f'current-unit character {ch} in review (P5)')
+                    fail(f'{w} review', f'current-unit character {ch} in review (P5, D14)')
 
         cul = bb['culture']
         cul_n = len(HAN.findall(cul['body_zh']))

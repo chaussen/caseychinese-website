@@ -114,10 +114,10 @@ def main():
                     if b >= 3 and not set(it['answer']) <= {'✓', '✗'}:
                         fail(w, f'true_false #{it["n"]}: Books 3-4 use ✓/✗ keys')
             # 6 -- recycle readings parallel to words
-            rv = blk(u, 'review')
+            rv = next((x for x in u['blocks'] if x['type'] == 'review'), {})  # B1U1 has none (D14)
             if len(rv.get('recycle_pinyin', [])) != len(rv.get('recycle_words', [])):
                 fail(w, 'review.recycle_pinyin not parallel to recycle_words - run build_backmatter.py')
-            elif b <= 2 and any(not x for x in rv['recycle_pinyin']):
+            elif b <= 2 and any(not x for x in rv.get('recycle_pinyin', [])):
                 fail(w, 'a recycled word prints without a reading in Book 1/2')
         # balance table ------------------------------------------------------------------
         w_core = {c['character'] for c in prog if c['band'] == b}

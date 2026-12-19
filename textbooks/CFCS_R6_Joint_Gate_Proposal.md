@@ -164,3 +164,16 @@ A larger diff needs a full re-review. A delta confirmation writes the new hash i
 **8.7 Applied now to B2.** B2 is at round 1: the structure patch produced H1 (`66a8b699…`), one string, from already-printed 课文 text, inside 8.2 and 8.3. Delta request to the language side: confirm that `春天风很大，＿＿不太冷。` (B2U3 `exercises` item 10, stem 3) is not an A-level defect, with key `因为 / 所以 / 但是 / 非常` unchanged. If it is not A-level, the B2 language `PASS` carries to H1. A B/C remark on the stem is recorded, not patched, and does not reopen the loop.
 
 **8.8 What this does not change.** No PDF is built while either verdict is missing, stale, or `BLOCK`. Nothing here weakens section 1: both sides still sign the same hash. It only fixes *how* a stale verdict is brought current.
+
+
+## 9. Pedagogy gate — the third side (added 2026-12-19, run 2, under John's delegation; unsigned)
+
+John asked for a reviewer that owns text form and level after the B1U1 text passed both sides twice. From this date a book is publishable only when **three** verdicts are `PASS` or `PASS_WITH_WAIVERS` on the same content hash: language (§3–5), structure (§7) and **pedagogy** (this section). §1 is read with three sides wherever it says two.
+
+- **Who:** the pedagogy reviewer, `CFCS_Pedagogy_Reviewer.md`. Never the session that wrote the change. A verdict written by the author's own session is recorded with `"independent": false` and does not make a book publishable.
+- **What:** Oracle D11 (text form), D13 (level, both directions), D14 (sequence logic: nothing before it exists; no review in the first unit).
+- **Machine checks, zero tolerance:** `pedagogy_check.py` prints no unwaived location; `r5_check.py` 0 failures (it now enforces D14); `cfcs_ladder_check.py` 0 FAIL.
+- **Severity and thresholds:** P-A / P-B / P-C and the zones in the reviewer contract §5.
+- **Precedence:** on wording, the language agent's naturalness verdict outranks the pedagogy reviewer (John, 19 Dec). On form, level and sequence, the pedagogy reviewer rules; a disagreement goes to John with both views.
+- **John's observations:** the pedagogy side cannot sign `PASS` while an observation in its lane is open in `CFCS_John_Observations.md`.
+- **Record:** `CFCS_R6_Gate_Status.json` carries a `pedagogy` object per book beside `language` and `structure`.

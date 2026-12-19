@@ -1,6 +1,67 @@
 {
- "_about": "Grammar and function registry, DRAFT v0.1, unsigned. `match` lists strings that must co-occur in one text or item for the pattern to count (count-and-locate only). `proposed_first_band` is a proposal from CFCS_Can_Do_Ladder_v1.md section 4. `allowed_users` rule: an exercise item may rely on a pattern only if an earlier or same-unit 课文 contains it.",
+ "_about": "Grammar and function registry, DRAFT v0.1, unsigned. `match` lists strings that must co-occur in one text or item for the pattern to count (count-and-locate only). `proposed_first_band` is a proposal from CFCS_Can_Do_Ladder_v1.md section 4. `allowed_users` rule: an exercise item may rely on a pattern only if an earlier or same-unit 课文 contains it. Run 2 (2026-12-19, pedagogy reviewer): Book 1 patterns carry `proposed_first_unit`, and pedagogy_check.py tests 课文, review prompts, speaking and activity models and 拓展阅读 against both fields (Oracle D13 extended to texts). Unsigned, decided under John's delegation of 19 Dec.",
  "patterns": [
+  {
+   "pattern": "了 (change or completion)",
+   "match": [
+    "了"
+   ],
+   "proposed_first_band": 1,
+   "proposed_first_unit": 3,
+   "note": "Not in a first lesson. B1U3 onward (说对了, 吃了)."
+  },
+  {
+   "pattern": "会 (can)",
+   "match": [
+    "会"
+   ],
+   "proposed_first_band": 1,
+   "proposed_first_unit": 3,
+   "note": "B1U3 我会说一二三 is the first model."
+  },
+  {
+   "pattern": "想 (want, would like)",
+   "match": [
+    "想"
+   ],
+   "proposed_first_band": 1,
+   "proposed_first_unit": 3
+  },
+  {
+   "pattern": "能 (be able to)",
+   "match": [
+    "能"
+   ],
+   "proposed_first_band": 1,
+   "proposed_first_unit": 4
+  },
+  {
+   "pattern": "又…又",
+   "match": [
+    "又"
+   ],
+   "min_count": 2,
+   "proposed_first_band": 1,
+   "proposed_first_unit": 4
+  },
+  {
+   "pattern": "最 (most)",
+   "match": [
+    "最"
+   ],
+   "proposed_first_band": 1,
+   "proposed_first_unit": 6
+  },
+  {
+   "pattern": "要…了 (about to)",
+   "match": [
+    "要",
+    "了"
+   ],
+   "proposed_first_band": 2,
+   "note": "要 + short verb phrase + 了 in one clause",
+   "regex": "要[^，。！？；“”]{1,4}了"
+  },
   {
    "pattern": "吗",
    "match": [
@@ -43,7 +104,8 @@
    "match": [
     "但是"
    ],
-   "proposed_first_band": 3
+   "proposed_first_band": 2,
+   "note": "Run 2: moved to B2 beside 可是 (same meaning; B2U3 exercises and text already use it)"
   },
   {
    "pattern": "虽然…但是",
@@ -59,7 +121,8 @@
     "如果",
     "就"
    ],
-   "proposed_first_band": 3
+   "proposed_first_band": 2,
+   "note": "Run 2: B2U6 teaches it (vocabulary row 如果, exercise 15 如果……，我就……) and its 课文 models it; the ladder's B3 proposal contradicted the book"
   },
   {
    "pattern": "一边…一边",
@@ -81,7 +144,9 @@
    "match": [
     "把"
    ],
-   "proposed_first_band": 3
+   "proposed_first_band": 3,
+   "extension_first_band": 2,
+   "note": "课文, speaking and review prompts from B3; 拓展阅读 (Going further) may use it from B2 for recognition (run 2 decision)"
   },
   {
    "pattern": "只要…就",

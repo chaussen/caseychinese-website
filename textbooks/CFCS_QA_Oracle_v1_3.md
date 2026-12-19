@@ -219,7 +219,7 @@ patterns, and sentences that exist only to use a target character.
 *Note: tone sandhi and all Chinese wording are signed off by the school president personally.
 Report; do not rewrite silently.*
 
-**Register (new in v1.3).** Correctness is not the whole of D3. A line can parse, mean what it
+**Register (new in v1.3; two-way from run 2, 2026-12-19).** Correctness is not the whole of D3. Pitch runs both ways: language above the band (a structure Band 1 has not modelled in Band 1's first unit) is a defect owned by the pedagogy reviewer under D13, just as language below Band 4 is. A line can parse, mean what it
 should, and still be pitched below the people reading it. Band 4 covers Years 9–10 (VCAA
 Levels 9–10, reaching back into Level 8); prose written at Band 2's level there is a defect, not a style
 preference. Two specific patterns to look for, both raised in Round 1:
@@ -297,13 +297,18 @@ appendix rows consistent with the units as delivered? Is the student-facing fram
 what the book asks?
 
 ### D11 · Text as communication · added 2026-12-19
-*Count by script, judge by reader.* Does each text's declared `form` and `text_type` match what a blind reader perceives? Are speaker, situation and function clear from the text and its `setting`? Does every sentence have a point in its situation (no stray sentence that exists only to carry a vocabulary word)?
+*Owner: the pedagogy reviewer (`CFCS_Pedagogy_Reviewer.md`, run 2). Located by `pedagogy_check.py`, judged by a reader who did not write the change.* *Count by script, judge by reader.* Does each text's declared `form` and `text_type` match what a blind reader perceives? Are speaker, situation and function clear from the text and its `setting`? Does every sentence have a point in its situation (no stray sentence that exists only to carry a vocabulary word)?
 
 ### D12 · Vertical progression · added 2026-12-19
 *Counted by `cfcs_ladder_check.py`.* Open-item share does not fall from one band to the next; no `text_type` exceeds 50% of a band; interaction (dialogue) share per band meets `CFCS_Can_Do_Ladder_v1.md` §3; B4 has at least three authentic text types; mean sentence length rises from U1–3 to U6–8 within a band and does not fall by more than 1.0 from a band's U8 to the next band's U1.
 
 ### D13 · Grammar and function load · added 2026-12-19
 *Counted against `grammar_sequence.json`.* An exercise item may rely on a pattern only if an earlier or same-unit 课文 contains it. Reader judges whether the function (greet, ask, compare, persuade…) is actually modelled, not merely the pattern.
+
+*Extended in run 2 (owner: pedagogy reviewer).* The check also runs the other way: a 课文, its setting and after_tasks, a review prompt, a speaking or activity model, or a 拓展阅读 may use a registry pattern only from its `proposed_first_band` (Book 1: `proposed_first_unit`; 拓展阅读: `extension_first_band` where given). Beyond the registry the reader judges level: Band 1 turns are single-idea and formulaic (VCAA VC2LC2E03). Register is two-way: too hard for the band is a defect, as too easy is (D3).
+
+### D14 · Sequence logic · added 2026-12-19 (run 2)
+*Owner: the pedagogy reviewer. Enforced in part by `r5_check.py` and `validate_governance.py`.* Nothing may review, recycle, quote or assume what has not yet been taught. The first unit of the series (B1U1) has no review block and no review wording (复习, 学过, 还记得, 上一课). Every other unit reviews the unit before it, across book boundaries, and never its own core, extension or recognise characters. Raised by John on 19 Dec ("how can lesson 1 have revision content?"); R5-S14 had found the same defect and it was dropped because `r5_check.py` skipped unit 1 and `build_backmatter.py` kept B1U1 "as signed" (LEDGER-0204).
 
 ---
 

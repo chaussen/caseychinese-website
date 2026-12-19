@@ -671,41 +671,6 @@
      "title_en": "Hello!",
      "blocks": [
       {
-       "type": "review",
-       "read_chars": [
-        "这",
-        "不",
-        "也",
-        "什",
-        "么",
-        "谁"
-       ],
-       "say_prompts": [
-        {
-         "zh": "你好！",
-         "en": "Turn to the person next to you and say hello.",
-         "pinyin": "Nǐ hǎo!"
-        },
-        {
-         "zh": "你会说什么中文？",
-         "en": "What Chinese can you already say? Say it out loud.",
-         "pinyin": "Nǐ huì shuō shénme Zhōngwén?"
-        },
-        {
-         "zh": "老师好！同学好！",
-         "en": "Greet your teacher, then greet the class.",
-         "pinyin": "Lǎoshī hǎo! Tóngxué hǎo!"
-        }
-       ],
-       "find_task": {
-        "zh": "在这一页找一找：哪些字里有“亻”？圈出来。",
-        "en": "Look at this page: which characters have 亻, the standing person, in them? Circle them.",
-        "pinyin": "Zài zhè yí yè zhǎo yi zhǎo: nǎ xiē zì lǐ yǒu “rén”? Quān chūlai."
-       },
-       "recycle_words": [],
-       "recycle_pinyin": []
-      },
-      {
        "type": "recite",
        "title_zh": "问好歌",
        "title_en": "The Greeting Chant",
@@ -1270,15 +1235,39 @@
        "title_zh": "你好，我叫明明",
        "text_type": "dialogue",
        "setting": {
-        "zh": "中文课上，明明、小红和王老师见面。",
-        "en": "In Chinese class, Mingming meets his classmate Xiaohong and his teacher Ms Wang."
+        "zh": "在学校里，明明和小红见到王老师。",
+        "en": "At school, Mingming and Xiaohong meet their Chinese teacher, Ms Wang."
        },
        "turns": [
         {
+         "speaker_zh": "王老师",
+         "speaker_pinyin": "Wáng lǎoshī",
+         "line_zh": "你们好！我是中文老师。",
+         "line_pinyin": "Nǐmen hǎo! Wǒ shì Zhōngwén lǎoshī."
+        },
+        {
          "speaker_zh": "明明",
          "speaker_pinyin": "Míngming",
-         "line_zh": "你好！我叫明明。我是学生。我不是中国人，我是澳大利亚人。我也学中文。",
-         "line_pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Wǒ shì xuésheng. Wǒ bú shì Zhōngguórén, wǒ shì Àodàlìyà rén. Wǒ yě xué Zhōngwén."
+         "line_zh": "老师好！我叫明明。我是学生。",
+         "line_pinyin": "Lǎoshī hǎo! Wǒ jiào Míngming. Wǒ shì xuésheng."
+        },
+        {
+         "speaker_zh": "王老师",
+         "speaker_pinyin": "Wáng lǎoshī",
+         "line_zh": "明明，你好！你是不是中国人？",
+         "line_pinyin": "Míngming, nǐ hǎo! Nǐ shì bu shì Zhōngguórén?"
+        },
+        {
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "我不是中国人，我是澳大利亚人。我学中文。",
+         "line_pinyin": "Wǒ bú shì Zhōngguórén, wǒ shì Àodàlìyàrén. Wǒ xué Zhōngwén."
+        },
+        {
+         "speaker_zh": "王老师",
+         "speaker_pinyin": "Wáng lǎoshī",
+         "line_zh": "这是谁？",
+         "line_pinyin": "Zhè shì shéi?"
         },
         {
          "speaker_zh": "明明",
@@ -1289,56 +1278,44 @@
         {
          "speaker_zh": "小红",
          "speaker_pinyin": "Xiǎohóng",
-         "line_zh": "你好！我叫小红。我是中国人。我说中文，明明也说中文。",
-         "line_pinyin": "Nǐ hǎo! Wǒ jiào Xiǎohóng. Wǒ shì Zhōngguórén. Wǒ shuō Zhōngwén, Míngming yě shuō Zhōngwén."
+         "line_zh": "老师好！我叫小红。我是中国人，我也学中文。",
+         "line_pinyin": "Lǎoshī hǎo! Wǒ jiào Xiǎohóng. Wǒ shì Zhōngguórén, wǒ yě xué Zhōngwén."
         },
         {
          "speaker_zh": "明明",
          "speaker_pinyin": "Míngming",
-         "line_zh": "这是王老师。她是中文老师。我们叫她王老师。",
-         "line_pinyin": "Zhè shì Wáng lǎoshī. Tā shì Zhōngwén lǎoshī. Wǒmen jiào tā Wáng lǎoshī."
+         "line_zh": "老师，您叫什么名字？",
+         "line_pinyin": "Lǎoshī, nín jiào shénme míngzi?"
         },
         {
          "speaker_zh": "王老师",
          "speaker_pinyin": "Wáng lǎoshī",
-         "line_zh": "你叫什么名字？",
-         "line_pinyin": "Nǐ jiào shénme míngzi?"
+         "line_zh": "我姓王，你们叫我王老师。",
+         "line_pinyin": "Wǒ xìng Wáng, nǐmen jiào wǒ Wáng lǎoshī."
         },
         {
-         "speaker_zh": "明明",
-         "speaker_pinyin": "Míngming",
-         "line_zh": "我叫明明。",
-         "line_pinyin": "Wǒ jiào Míngming."
+         "speaker_zh": "小红",
+         "speaker_pinyin": "Xiǎohóng",
+         "line_zh": "王老师好！",
+         "line_pinyin": "Wáng lǎoshī hǎo!"
         },
         {
          "speaker_zh": "王老师",
          "speaker_pinyin": "Wáng lǎoshī",
-         "line_zh": "你好，明明！",
-         "line_pinyin": "Nǐ hǎo, Míngming!"
+         "line_zh": "明明、小红，我们下次再见！",
+         "line_pinyin": "Míngming, Xiǎohóng, wǒmen xià cì zàijiàn!"
         },
         {
          "speaker_zh": "明明",
          "speaker_pinyin": "Míngming",
-         "line_zh": "老师好！",
-         "line_pinyin": "Lǎoshī hǎo!"
+         "line_zh": "王老师再见！小红，再见！",
+         "line_pinyin": "Wáng lǎoshī zàijiàn! Xiǎohóng, zàijiàn!"
         },
         {
          "speaker_zh": "小红",
          "speaker_pinyin": "Xiǎohóng",
-         "line_zh": "下课了，老师再见！",
-         "line_pinyin": "Xiàkè le, lǎoshī zàijiàn!"
-        },
-        {
-         "speaker_zh": "明明",
-         "speaker_pinyin": "Míngming",
-         "line_zh": "同学再见！",
-         "line_pinyin": "Tóngxué zàijiàn!"
-        },
-        {
-         "speaker_zh": "小红",
-         "speaker_pinyin": "Xiǎohóng",
-         "line_zh": "你是不是学生？请你也说一说：“你好！我叫……”",
-         "line_pinyin": "Nǐ shì bu shì xuésheng? Qǐng nǐ yě shuō yi shuō: “Nǐ hǎo! Wǒ jiào……”"
+         "line_zh": "明明，再见！",
+         "line_pinyin": "Míngming, zàijiàn!"
         }
        ],
        "after_tasks": [
@@ -1590,12 +1567,12 @@
          "prompt_zh": "读课文，回答问题。",
          "prompt_en": "Read the text and answer.",
          "questions_zh": [
-          "第一个说话的人叫什么名字？",
+          "王老师姓什么？",
           "小红是谁？",
           "王老师是不是中文老师？"
          ],
          "answer": [
-          "他叫明明。",
+          "她姓王。",
           "她是明明的同学，她也是学生。",
           "是，她是中文老师。"
          ],
@@ -1632,24 +1609,24 @@
         {
          "n": 10,
          "kind": "write_sentence",
-         "prompt_zh": "写一写。",
-         "prompt_en": "Write it out.",
+         "prompt_zh": "写一写：回答问题，写完整的句子。",
+         "prompt_en": "Answer each question with a whole sentence.",
          "stem_zh": [
-          "写：我叫＿＿。",
-          "写：我是＿＿人。",
-          "写：这是我同学，她叫＿＿。"
+          "你叫什么名字？",
+          "你是不是中国人？",
+          "你同学叫什么名字？"
          ],
          "answer": [
           "我叫明明。",
-          "我是澳大利亚人。",
-          "这是我同学，她叫小红。"
+          "我不是中国人，我是澳大利亚人。",
+          "我同学叫小红。"
          ],
          "stream": "core",
          "answer_note": {
-          "zh": "参考答案。学生写自己的名字、同学的名字，句子完整可以。",
-          "en": "Sample answer only. Accept the student's own names and any complete sentence."
+          "zh": "参考答案。学生写自己的情况，句子完整、意思对就可以。",
+          "en": "Sample answers. Accept any whole, sensible sentence that answers the question about the student's own life."
          },
-         "prompt_pinyin": "Xiě yi xiě."
+         "prompt_pinyin": "Xiě yi xiě: huídá wèntí, xiě wánzhěng de jùzi."
         },
         {
          "n": 11,
@@ -1696,11 +1673,11 @@
          "prompt_zh": "抄写：把课文里的两句话，抄在本子上。",
          "prompt_en": "Copy these two sentences from the text into your notebook, neatly.",
          "stem_zh": [
-          "你好！我叫明明。我是学生。",
+          "老师好！我叫明明。我是学生。",
           "这是小红。她也是学生，她是我同学。"
          ],
          "answer": [
-          "你好！我叫明明。我是学生。",
+          "老师好！我叫明明。我是学生。",
           "这是小红。她也是学生，她是我同学。"
          ],
          "stream": "core",
@@ -2104,14 +2081,14 @@
         "paragraphs_zh": [
          "这是我们班。这是王老师，她是中文老师。",
          "这是小红，她是中国人。这是明明，他是澳大利亚人。我们都学中文。",
-         "上课了，我们说：“老师好！”下课了，我们说：“老师再见！同学再见！”",
-         "你也学中文？请你说一说。"
+         "王老师说：“同学们好！”我们说：“老师好！”",
+         "我们也说：“老师再见！同学再见！”"
         ],
         "paragraphs_pinyin": [
          "Zhè shì wǒmen bān. Zhè shì Wáng lǎoshī, tā shì Zhōngwén lǎoshī.",
          "Zhè shì Xiǎohóng, tā shì Zhōngguórén. Zhè shì Míngming, tā shì Àodàlìyàrén. Wǒmen dōu xué Zhōngwén.",
-         "Shàngkè le, wǒmen shuō: “Lǎoshī hǎo!” Xiàkè le, wǒmen shuō: “Lǎoshī zàijiàn! Tóngxué zàijiàn!”",
-         "Nǐ yě xué Zhōngwén? Qǐng nǐ shuō yi shuō."
+         "Wáng lǎoshī shuō: “Tóngxuémen hǎo!” Wǒmen shuō: “Lǎoshī hǎo!”",
+         "Wǒmen yě shuō: “Lǎoshī zàijiàn! Tóngxué zàijiàn!”"
         ],
         "after_tasks": [
          {
@@ -2182,6 +2159,7 @@
       "客",
       "对",
       "小",
+      "就",
       "工",
       "应",
       "很",
@@ -2220,7 +2198,6 @@
       "看",
       "称",
       "空",
-      "第",
       "系",
       "红",
       "练",
@@ -2239,7 +2216,6 @@
       "造",
       "都",
       "集",
-      "页",
       "项",
       "高"
      ]
@@ -2840,10 +2816,10 @@
        "type": "text",
        "form": "prose",
        "title_zh": "我的家",
-       "text_type": "description",
+       "text_type": "presentation",
        "setting": {
-        "zh": "明明指着家人的照片，介绍自己的家。",
-        "en": "Mingming points at photos and introduces his family."
+        "zh": "明明指着家人的照片，给同学们介绍自己的家。",
+        "en": "Mingming shows his class photos of his family and introduces them."
        },
        "paragraphs_zh": [
         "你好！我叫明明。这是我的家。",
@@ -2851,8 +2827,7 @@
         "我爸爸是中国人，我妈妈是澳大利亚人。他们都说中文。",
         "我没有姐姐，也没有妹妹。我的弟弟叫小明，他还小。",
         "这是我爷爷，这是我奶奶。他们都是中国人，也住在澳大利亚。爷爷叫我“明明”。",
-        "我们要回家了，爷爷说：“再见！”我说：“爷爷再见！奶奶再见！”",
-        "这是谁？她是我妈妈的同学，我叫她“阿姨”。",
+        "这是谁？她是我妈妈的同学，我叫她“阿姨”。阿姨来我家，我说“阿姨好”；阿姨回家，我说“阿姨再见”。",
         "你家有几口人？你有没有哥哥、姐姐？请你也说一说。"
        ],
        "paragraphs_pinyin": [
@@ -2861,8 +2836,7 @@
         "Wǒ bàba shì Zhōngguórén, wǒ māma shì Àodàlìyàrén. Tāmen dōu shuō Zhōngwén.",
         "Wǒ méiyǒu jiějie, yě méiyǒu mèimei. Wǒ de dìdi jiào Xiǎomíng, tā hái xiǎo.",
         "Zhè shì wǒ yéye, zhè shì wǒ nǎinai. Tāmen dōu shì Zhōngguórén, yě zhù zài Àodàlìyà. Yéye jiào wǒ “Míngming”.",
-        "Wǒmen yào huí jiā le, yéye shuō: “Zàijiàn!” Wǒ shuō: “Yéye zàijiàn! Nǎinai zàijiàn!”",
-        "Zhè shì shéi? Tā shì wǒ māma de tóngxué, wǒ jiào tā “āyí”.",
+        "Zhè shì shéi? Tā shì wǒ māma de tóngxué, wǒ jiào tā “āyí”. Āyí lái wǒ jiā, wǒ shuō “āyí hǎo”; āyí huí jiā, wǒ shuō “āyí zàijiàn”.",
         "Nǐ jiā yǒu jǐ kǒu rén? Nǐ yǒu méiyǒu gēge, jiějie? Qǐng nǐ yě shuō yi shuō."
        ],
        "after_tasks": [
@@ -3163,24 +3137,24 @@
         {
          "n": 10,
          "kind": "write_sentence",
-         "prompt_zh": "写一写。",
-         "prompt_en": "Write it out.",
+         "prompt_zh": "写一写：回答问题，写完整的句子。",
+         "prompt_en": "Answer each question with a whole sentence.",
          "stem_zh": [
-          "写：我家有＿＿。",
-          "写：我有＿＿，没有＿＿。",
-          "写：这是我的＿＿。"
+          "你家有谁？",
+          "你有没有哥哥？有没有弟弟？",
+          "这是谁？（指着家人的照片）"
          ],
          "answer": [
-          "我家有爸爸、妈妈，还有我。",
+          "我家有爸爸、妈妈、哥哥，还有我。",
           "我有哥哥，没有弟弟。",
           "这是我的妈妈。"
          ],
          "stream": "core",
          "answer_note": {
-          "zh": "参考答案。学生按题目写自己的情况，句子完整、用词正确即可。",
-          "en": "Sample answer only. Accept any complete, correct sentence that answers the prompt."
+          "zh": "参考答案。学生写自己的情况，句子完整、意思对就可以。",
+          "en": "Sample answers. Accept any whole, sensible sentence that answers the question about the student's own life."
          },
-         "prompt_pinyin": "Xiě yi xiě."
+         "prompt_pinyin": "Xiě yi xiě: huídá wèntí, xiě wánzhěng de jùzi."
         },
         {
          "n": 11,
@@ -3635,14 +3609,12 @@
         "paragraphs_zh": [
          "我叫小红。我家有七口人：爸爸、妈妈、姐姐、弟弟，还有爷爷、奶奶和我。",
          "我姐姐叫小文，她是学生。我弟弟不是学生，他很小。",
-         "我爷爷、奶奶也在我家，他们都对我很好。爷爷、奶奶都很喜欢我。",
-         "你家有几口人？你有没有姐姐？"
+         "我爷爷、奶奶也在我家，他们都对我很好。爷爷、奶奶都很喜欢我。"
         ],
         "paragraphs_pinyin": [
          "Wǒ jiào Xiǎohóng. Wǒ jiā yǒu qī kǒu rén: bàba, māma, jiějie, dìdi, hái yǒu yéye, nǎinai hé wǒ.",
          "Wǒ jiějie jiào Xiǎowén, tā shì xuésheng. Wǒ dìdi bú shì xuésheng, tā hěn xiǎo.",
-         "Wǒ yéye, nǎinai yě zài wǒ jiā, tāmen dōu duì wǒ hěn hǎo. Yéye, nǎinai dōu hěn xǐhuan wǒ.",
-         "Nǐ jiā yǒu jǐ kǒu rén? Nǐ yǒu méiyǒu jiějie?"
+         "Wǒ yéye, nǎinai yě zài wǒ jiā, tāmen dōu duì wǒ hěn hǎo. Yéye, nǎinai dōu hěn xǐhuan wǒ."
         ],
         "after_tasks": [
          {
@@ -3690,15 +3662,11 @@
       "孩",
       "宀",
       "实",
-      "按",
       "月",
-      "正",
       "父",
       "男",
       "白",
-      "目",
       "真",
-      "确",
       "福",
       "绍",
       "语",
@@ -4422,19 +4390,19 @@
         "en": "Mingming and Xiaohong count cards and name colours."
        },
        "paragraphs_zh": [
-        "你好！我叫明明。我会说一、二、三、四、五、六、七、八、九、十。你会不会说？",
-        "这是小红，她是我同学。小红说：“我家有七口人。”我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。",
+        "我叫明明。我会说一、二、三、四、五、六、七、八、九、十。",
+        "小红是我同学。小红说：“我家有七口人。”我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。",
         "我有十张卡片。三张是红色的，两张是黄色的，还有五张是绿色的。",
         "小红问我：“那个是什么颜色？”我说：“那个是蓝色的。”",
-        "第一张是白色的，第二张是黑色的。你想要哪一张？",
+        "第一张是白色的，第二张是黑色的。小红问我：“你想要哪一张？”我说：“我要白色的。”",
         "老师说：“数一数，你们有多少张？”我们数：一、二、三……十。我们都说对了！"
        ],
        "paragraphs_pinyin": [
-        "Nǐ hǎo! Wǒ jiào Míngming. Wǒ huì shuō yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí. Nǐ huì bu huì shuō?",
-        "Zhè shì Xiǎohóng, tā shì wǒ tóngxué. Xiǎohóng shuō: “Wǒ jiā yǒu qī kǒu rén.” Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi, hái yǒu wǒ.",
+        "Wǒ jiào Míngming. Wǒ huì shuō yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí.",
+        "Xiǎohóng shì wǒ tóngxué. Xiǎohóng shuō: “Wǒ jiā yǒu qī kǒu rén.” Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi, hái yǒu wǒ.",
         "Wǒ yǒu shí zhāng kǎpiàn. Sān zhāng shì hóngsè de, liǎng zhāng shì huángsè de, hái yǒu wǔ zhāng shì lǜsè de.",
         "Xiǎohóng wèn wǒ: “Nàge shì shénme yánsè?” Wǒ shuō: “Nàge shì lánsè de.”",
-        "Dì-yī zhāng shì báisè de, dì-èr zhāng shì hēisè de. Nǐ xiǎng yào nǎ yì zhāng?",
+        "Dì-yī zhāng shì báisè de, dì-èr zhāng shì hēisè de. Xiǎohóng wèn wǒ: “Nǐ xiǎng yào nǎ yì zhāng?” Wǒ shuō: “Wǒ yào báisè de.”",
         "Lǎoshī shuō: “Shǔ yi shǔ, nǐmen yǒu duōshao zhāng?” Wǒmen shǔ: yī, èr, sān…… shí. Wǒmen dōu shuō duì le!"
        ],
        "after_tasks": [
@@ -4803,24 +4771,24 @@
         {
          "n": 10,
          "kind": "write_sentence",
-         "prompt_zh": "写一写。",
-         "prompt_en": "Write it out.",
+         "prompt_zh": "写一写：回答问题，写完整的句子。",
+         "prompt_en": "Answer each question with a whole sentence.",
          "stem_zh": [
-          "写：我家有＿＿口人。",
-          "写：我有＿＿张卡片。",
-          "写：我喜欢＿＿。"
+          "你有几张卡片？",
+          "你喜欢什么颜色？",
+          "小红家有几口人？"
          ],
          "answer": [
-          "我家有五口人。",
           "我有十张卡片。",
-          "我喜欢红色。"
+          "我喜欢红色。",
+          "小红家有七口人。"
          ],
          "stream": "core",
          "answer_note": {
-          "zh": "参考答案。学生写自己的真实情况，句子完整可以。",
-          "en": "Sample answer only. Accept the student's own names and any complete sentence."
+          "zh": "参考答案。第一、二题写自己的情况；第三题按课文回答。",
+          "en": "Sample answers. Questions 1 and 2 are about the student; question 3 is answered from the text."
          },
-         "prompt_pinyin": "Xiě yi xiě."
+         "prompt_pinyin": "Xiě yi xiě: huídá wèntí, xiě wánzhěng de jùzi."
         },
         {
          "n": 11,
@@ -4861,11 +4829,11 @@
          "prompt_zh": "抄写：把课文里的两句话，抄在本子上。",
          "prompt_en": "Copy these two sentences from the text into your notebook, neatly.",
          "stem_zh": [
-          "我有十张卡片。三张是红色的，两张是黄色的。",
+          "我有十张卡片。三张是红色的，两张是黄色的，还有五张是绿色的。",
           "小红问我：“那个是什么颜色？”我说：“那个是蓝色的。”"
          ],
          "answer": [
-          "我有十张卡片。三张是红色的，两张是黄色的。",
+          "我有十张卡片。三张是红色的，两张是黄色的，还有五张是绿色的。",
           "小红问我：“那个是什么颜色？”我说：“那个是蓝色的。”"
          ],
          "stream": "core",
@@ -5024,8 +4992,8 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "你好！我叫明明。我会数一到十：一、二、三、四、五、六、七、八、九、十。我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。我有十张卡片：三张红色的，两张黄色的，还有五张绿色的。我最喜欢红色，我同学小红也喜欢红色。你喜欢什么颜色？",
-        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Wǒ huì shǔ yī dào shí: yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí. Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi, hái yǒu wǒ. Wǒ yǒu shí zhāng kǎpiàn: sān zhāng hóngsè de, liǎng zhāng huángsè de, hái yǒu wǔ zhāng lǜsè de. Wǒ zuì xǐhuan hóngsè, wǒ tóngxué Xiǎohóng yě xǐhuan hóngsè. Nǐ xǐhuan shénme yánsè?",
+        "zh": "你好！我叫明明。我会数一到十：一、二、三、四、五、六、七、八、九、十。我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。我有十张卡片：三张红色的，两张黄色的，还有五张绿色的。我很喜欢红色，我同学小红也喜欢红色。你喜欢什么颜色？",
+        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Wǒ huì shǔ yī dào shí: yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí. Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi, hái yǒu wǒ. Wǒ yǒu shí zhāng kǎpiàn: sān zhāng hóngsè de, liǎng zhāng huángsè de, hái yǒu wǔ zhāng lǜsè de. Wǒ hěn xǐhuan hóngsè, wǒ tóngxué Xiǎohóng yě xǐhuan hóngsè. Nǐ xǐhuan shénme yánsè?",
         "en": "Hello! My name is Mingming. I can count from one to ten: one, two, three, four, five, six, seven, eight, nine, ten. There are five of us at home: Dad, Mum, my older brother, my younger brother and me. I have ten cards — three red, two yellow and five green. Red is my favourite, and my classmate Xiaohong likes red too. What colour do you like?"
        }
       },
@@ -5340,13 +5308,13 @@
       "多",
       "封",
       "少",
-      "就",
       "山",
       "常",
       "年",
       "广",
       "怀",
       "手",
+      "按",
       "数",
       "更",
       "村",
@@ -6095,10 +6063,10 @@
        "type": "text",
        "form": "prose",
        "title_zh": "这是我",
-       "text_type": "description",
+       "text_type": "presentation",
        "setting": {
-        "zh": "明明指着自己的身体，说身体的名字。",
-        "en": "Mingming points to parts of his body and names them."
+        "zh": "明明指着自己的身体，给同学们说身体的名字。",
+        "en": "Mingming points to parts of his body and names them for the class."
        },
        "paragraphs_zh": [
         "你好！我叫明明。这是我的头，这是我的手。",
@@ -6106,7 +6074,7 @@
         "“目”就是眼睛，“足”就是脚。我的脚不大也不小。",
         "我的头发不长。小红的头发又长又黑。她说：“你的手真大！我的手小，我们不一样。”",
         "我的牙很好，我天天刷牙，也天天洗手。我能用右手刷牙，也能用左手画画。",
-        "你有几只手？你的头发长不长？你天天刷牙不刷牙？请你也说一说。"
+        "你有几只手？你的头发长不长？请你也说一说。"
        ],
        "paragraphs_pinyin": [
         "Nǐ hǎo! Wǒ jiào Míngming. Zhè shì wǒ de tóu, zhè shì wǒ de shǒu.",
@@ -6114,7 +6082,7 @@
         "“Mù” jiù shì yǎnjing, “zú” jiù shì jiǎo. Wǒ de jiǎo bú dà yě bù xiǎo.",
         "Wǒ de tóufa bù cháng. Xiǎohóng de tóufa yòu cháng yòu hēi. Tā shuō: “Nǐ de shǒu zhēn dà! Wǒ de shǒu xiǎo, wǒmen bù yíyàng.”",
         "Wǒ de yá hěn hǎo, wǒ tiāntiān shuā yá, yě tiāntiān xǐ shǒu. Wǒ néng yòng yòushǒu shuā yá, yě néng yòng zuǒshǒu huàhuà.",
-        "Nǐ yǒu jǐ zhī shǒu? Nǐ de tóufa cháng bu cháng? Nǐ tiāntiān shuāyá bu shuāyá? Qǐng nǐ yě shuō yi shuō."
+        "Nǐ yǒu jǐ zhī shǒu? Nǐ de tóufa cháng bu cháng? Qǐng nǐ yě shuō yi shuō."
        ],
        "after_tasks": [
         {
@@ -6439,24 +6407,24 @@
         {
          "n": 10,
          "kind": "write_sentence",
-         "prompt_zh": "写一写。",
-         "prompt_en": "Write it out.",
+         "prompt_zh": "写一写：回答问题，写完整的句子。",
+         "prompt_en": "Answer each question with a whole sentence.",
          "stem_zh": [
-          "写：我有两只＿＿。",
-          "写：我的头发＿＿。",
-          "写：我天天＿＿牙。"
+          "你有几只手？",
+          "你的头发长不长？",
+          "你的手大不大？"
          ],
          "answer": [
           "我有两只手。",
           "我的头发很长。",
-          "我天天刷牙。"
+          "我的手不大。"
          ],
          "stream": "core",
          "answer_note": {
-          "zh": "参考答案。学生按题目写自己的情况，句子完整、用词正确即可。",
-          "en": "Sample answer only. Accept any complete, correct sentence that answers the prompt."
+          "zh": "参考答案。学生写自己的情况，句子完整、意思对就可以。",
+          "en": "Sample answers. Accept any whole, sensible sentence that answers the question about the student's own life."
          },
-         "prompt_pinyin": "Xiě yi xiě."
+         "prompt_pinyin": "Xiě yi xiě: huídá wèntí, xiě wánzhěng de jùzi."
         },
         {
          "n": 11,
@@ -6931,13 +6899,13 @@
         "paragraphs_zh": [
          "我叫小红。我的头发很长，明明的头发不长。",
          "我的手小，明明的手大。他的脚不大也不小。",
-         "我们不一样，可是我们都有两只手、两只脚，都有一颗心。",
+         "我们不一样。我们都有两只手、两只脚，都有一颗心。",
          "我天天刷牙，明明也天天刷牙。爸爸说：“你们都会长大。”"
         ],
         "paragraphs_pinyin": [
          "Wǒ jiào Xiǎohóng. Wǒ de tóufa hěn cháng, Míngming de tóufa bù cháng.",
          "Wǒ de shǒu xiǎo, Míngming de shǒu dà. Tā de jiǎo bú dà yě bù xiǎo.",
-         "Wǒmen bù yíyàng, kěshì wǒmen dōu yǒu liǎng zhī shǒu, liǎng zhī jiǎo, dōu yǒu yì kē xīn.",
+         "Wǒmen bù yíyàng. Wǒmen dōu yǒu liǎng zhī shǒu, liǎng zhī jiǎo, dōu yǒu yì kē xīn.",
          "Wǒ tiāntiān shuāyá, Míngming yě tiāntiān shuāyá. Bàba shuō: “Nǐmen dōu huì zhǎngdà.”"
         ],
         "after_tasks": [
@@ -7762,10 +7730,10 @@
        "type": "text",
        "form": "prose",
        "title_zh": "我的动物朋友",
-       "text_type": "description",
+       "text_type": "presentation",
        "setting": {
-        "zh": "明明介绍他家和朋友家的动物。",
-        "en": "Mingming introduces the animals at his home and at his friends' homes."
+        "zh": "明明给同学们介绍他家和朋友家的动物。",
+        "en": "Mingming tells his class about the animals at his home and his friends' homes."
        },
        "paragraphs_zh": [
         "我叫明明。我家有一只猫，也有一只狗。它们是我的动物朋友。",
@@ -8134,26 +8102,26 @@
         {
          "n": 10,
          "kind": "write_sentence",
-         "prompt_zh": "写一写。",
-         "prompt_en": "Write it out.",
+         "prompt_zh": "写一写：回答问题，写完整的句子。",
+         "prompt_en": "Answer each question with a whole sentence.",
          "stem_zh": [
-          "写：我家有一只＿＿。",
-          "写：我爱＿＿。",
-          "写：它会＿＿。",
-          "写：我的＿＿很可爱。"
+          "你家有什么动物？",
+          "你爱什么动物？",
+          "鸟会做什么？",
+          "你的动物朋友可爱不可爱？"
          ],
          "answer": [
           "我家有一只猫。",
           "我爱马。",
-          "它会跑。",
+          "鸟会飞。",
           "我的猫很可爱。"
          ],
          "stream": "core",
          "answer_note": {
-          "zh": "参考答案。学生写自己的真实情况，句子完整可以。",
-          "en": "Sample answer only. Accept any complete sentence that is true for the student."
+          "zh": "参考答案。学生写自己的情况，句子完整、意思对就可以。",
+          "en": "Sample answers. Accept any whole, sensible sentence that answers the question about the student's own life."
          },
-         "prompt_pinyin": "Xiě yi xiě."
+         "prompt_pinyin": "Xiě yi xiě: huídá wèntí, xiě wánzhěng de jùzi."
         },
         {
          "n": 11,
@@ -9524,10 +9492,10 @@
          "line_pinyin": "Bú kèqi, nǐmen duō chī yìdiǎn!"
         },
         {
-         "speaker_zh": "小红",
-         "speaker_pinyin": "Xiǎohóng",
-         "line_zh": "你最爱吃什么？说一说，也画一画。",
-         "line_pinyin": "Nǐ zuì ài chī shénme? Shuō yi shuō, yě huà yi huà."
+         "speaker_zh": "明明",
+         "speaker_pinyin": "Míngming",
+         "line_zh": "好！谢谢阿姨，菜很好吃！",
+         "line_pinyin": "Hǎo! Xièxie āyí, cài hěn hǎochī!"
         }
        ],
        "after_tasks": [
@@ -9856,26 +9824,26 @@
         {
          "n": 10,
          "kind": "write_sentence",
-         "prompt_zh": "写一写。",
-         "prompt_en": "Write it out.",
+         "prompt_zh": "写一写：回答问题，写完整的句子。",
+         "prompt_en": "Answer each question with a whole sentence.",
          "stem_zh": [
-          "写：我最爱吃＿＿。",
-          "写：我喝＿＿。",
-          "写：妈妈做了＿＿。",
-          "写：我可以＿＿。"
+          "你最爱吃什么？",
+          "你喝什么？",
+          "小红的妈妈做了什么菜？",
+          "你爱吃米饭还是面？"
          ],
          "answer": [
           "我最爱吃肉。",
           "我喝水。",
-          "妈妈做了菜。",
-          "我可以吃一点。"
+          "她做了鱼、牛肉和青菜。",
+          "我爱吃米饭。"
          ],
          "stream": "core",
          "answer_note": {
-          "zh": "参考答案。学生写自己的真实情况，句子完整可以。",
-          "en": "Sample answer only. Accept any complete sentence that is true for the student."
+          "zh": "参考答案。学生写自己的情况，句子完整、意思对就可以。",
+          "en": "Sample answers. Accept any whole, sensible sentence that answers the question about the student's own life."
          },
-         "prompt_pinyin": "Xiě yi xiě."
+         "prompt_pinyin": "Xiě yi xiě: huídá wèntí, xiě wánzhěng de jùzi."
         },
         {
          "n": 11,
@@ -9923,11 +9891,11 @@
          "prompt_en": "Copy these two sentences from the text into your notebook, neatly.",
          "stem_zh": [
           "米饭很香，也很好吃。",
-          "小红最爱吃肉，我最爱吃鱼。"
+          "米饭很香，也很好吃。我吃了两碗。"
          ],
          "answer": [
           "米饭很香，也很好吃。",
-          "小红最爱吃肉，我最爱吃鱼。"
+          "米饭很香，也很好吃。我吃了两碗。"
          ],
          "stream": "core",
          "answer_note": {
@@ -10350,14 +10318,12 @@
         "paragraphs_zh": [
          "明明的爸爸会做面。他做的面很长，很香，也很好吃。",
          "明明爱吃蛋，也爱吃包子。一个鸡蛋，一个肉包子，这就是他的早饭。",
-         "面、蛋、包子、饺子，中国人都爱吃。爸爸说：“面是北方的，饭是南方的。”",
-         "你爱吃面，还是包子？"
+         "面、蛋、包子、饺子，中国人都爱吃。爸爸说：“面是北方的，饭是南方的。”"
         ],
         "paragraphs_pinyin": [
          "Míngming de bàba huì zuò miàn. Tā zuò de miàn hěn cháng, hěn xiāng, yě hěn hǎochī.",
          "Míngming ài chī dàn, yě ài chī bāozi. Yí gè jīdàn, yí gè ròubāozi, zhè jiù shì tā de zǎofàn.",
-         "Miàn, dàn, bāozi, jiǎozi, Zhōngguórén dōu ài chī. Bàba shuō: “Miàn shì běifāng de, fàn shì nánfāng de.”",
-         "Nǐ ài chī miàn, háishi bāozi?"
+         "Miàn, dàn, bāozi, jiǎozi, Zhōngguórén dōu ài chī. Bàba shuō: “Miàn shì běifāng de, fàn shì nánfāng de.”"
         ],
         "after_tasks": [
          {
@@ -10465,6 +10431,7 @@
         "同学",
         "学生",
         "我们",
+        "你们",
         "他们",
         "什么",
         "谁",
@@ -10532,6 +10499,7 @@
         "面",
         "蛋",
         "最",
+        "就",
         "今天",
         "一起"
        ],
@@ -10544,6 +10512,7 @@
         "tóngxué",
         "xuésheng",
         "wǒmen",
+        "nǐmen",
         "tāmen",
         "shénme",
         "shéi",
@@ -10611,6 +10580,7 @@
         "miàn",
         "dàn",
         "zuì",
+        "jiù",
         "jīntiān",
         "yìqǐ"
        ]
@@ -11186,19 +11156,17 @@
         "这是我们的教室。教室不大，也不小，前面是黑板，后面是门。",
         "老师在前面，我们坐在后面。我坐在小红的前面，小红坐在我的后面。",
         "我的书包里有三本中文书，一个笔记本，还有笔和纸。",
-        "上课了，老师说：“同学们好，请坐好，把书打开。”",
+        "上课了，老师说：“同学们好，请坐好，打开书。”",
         "我们看书，也写字。老师问，我们回答。我回答对了，老师笑了，说：“很好！”",
-        "下课了，我们到外面去。小红说：“下个星期见！”我说：“好，下个星期见！”",
-        "你的教室里有什么？说一说，也画一画。"
+        "下课了，我们到外面去。小红说：“下个星期见！”我说：“好，下个星期见！”"
        ],
        "paragraphs_pinyin": [
         "Zhè shì wǒmen de jiàoshì. Jiàoshì bú dà, yě bù xiǎo, qiánmiàn shì hēibǎn, hòumiàn shì mén.",
         "Lǎoshī zài qiánmiàn, wǒmen zuò zài hòumiàn. Wǒ zuò zài Xiǎohóng de qiánmiàn, Xiǎohóng zuò zài wǒ de hòumiàn.",
         "Wǒ de shūbāo lǐ yǒu sān běn Zhōngwén shū, yí gè bǐjìběn, hái yǒu bǐ hé zhǐ.",
-        "Shàngkè le, lǎoshī shuō: “Tóngxuémen hǎo, qǐng zuò hǎo, bǎ shū dǎkāi.”",
+        "Shàngkè le, lǎoshī shuō: “Tóngxuémen hǎo, qǐng zuò hǎo, dǎkāi shū.”",
         "Wǒmen kàn shū, yě xiě zì. Lǎoshī wèn, wǒmen huídá. Wǒ huídá duì le, lǎoshī xiào le, shuō: “Hěn hǎo!”",
-        "Xiàkè le, wǒmen dào wàimiàn qù. Xiǎohóng shuō: “Xià ge xīngqī jiàn!” Wǒ shuō: “Hǎo, xià ge xīngqī jiàn!”",
-        "Nǐ de jiàoshì lǐ yǒu shénme? Shuō yi shuō, yě huà yi huà."
+        "Xiàkè le, wǒmen dào wàimiàn qù. Xiǎohóng shuō: “Xià ge xīngqī jiàn!” Wǒ shuō: “Hǎo, xià ge xīngqī jiàn!”"
        ],
        "after_tasks": [
         {
@@ -11525,24 +11493,24 @@
         {
          "n": 10,
          "kind": "write_sentence",
-         "prompt_zh": "写一写。",
-         "prompt_en": "Write it out.",
+         "prompt_zh": "写一写：回答问题，写完整的句子。",
+         "prompt_en": "Answer each question with a whole sentence.",
          "stem_zh": [
-          "写：我的书包里有＿＿。",
-          "写：我坐在＿＿的前面。",
-          "写：上课了，我们＿＿。"
+          "你的书包里有什么？",
+          "你坐在谁的前面？",
+          "上课了，你们做什么？"
          ],
          "answer": [
-          "我的书包里有书。",
+          "我的书包里有书和笔。",
           "我坐在明明的前面。",
-          "上课了，我们看书。"
+          "上课了，我们看书，也写字。"
          ],
          "stream": "core",
          "answer_note": {
-          "zh": "参考答案。学生写自己的真实情况，句子完整可以。",
-          "en": "Sample answer only. Accept any complete sentence that is true for the student."
+          "zh": "参考答案。学生写自己的情况，句子完整、意思对就可以。",
+          "en": "Sample answers. Accept any whole, sensible sentence that answers the question about the student's own life."
          },
-         "prompt_pinyin": "Xiě yi xiě."
+         "prompt_pinyin": "Xiě yi xiě: huídá wèntí, xiě wánzhěng de jùzi."
         },
         {
          "n": 11,
@@ -11550,7 +11518,7 @@
          "prompt_zh": "读一读下面的话，用英文说一说。",
          "prompt_en": "Read each sentence, then say it in English.",
          "stem_zh": [
-          "请坐好，把书打开。",
+          "请坐好，打开书。",
           "我坐在小红的前面。",
           "老师问，我们回答。",
           "下课了，我们去外面。"
@@ -11564,7 +11532,7 @@
          "stream": "L",
          "prompt_pinyin": "Dú yi dú xiàmiàn de huà, yòng Yīngwén shuō yi shuō.",
          "stem_pinyin": [
-          "Qǐng zuò hǎo, bǎ shū dǎkāi.",
+          "Qǐng zuò hǎo, dǎkāi shū.",
           "Wǒ zuò zài Xiǎohóng de qiánmiàn.",
           "Lǎoshī wèn, wǒmen huídá.",
           "Xiàkè le, wǒmen qù wàimiàn."
@@ -11753,8 +11721,8 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "你好！我叫明明。这是我们的教室。教室不大，黑板在前面。老师在前面，我们坐在后面。我的书包里有三本中文书、一本笔记本，还有笔和纸。上课了，老师说：“请坐好，把书打开。”我们看书，也写字。老师问，我们回答。下课了，我们去外面。你的教室里有什么？",
-        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Zhè shì wǒmen de jiàoshì. Jiàoshì bú dà, hēibǎn zài qiánmiàn. Lǎoshī zài qiánmiàn, wǒmen zuò zài hòumiàn. Wǒ de shūbāo lǐ yǒu sān běn Zhōngwén shū, yì běn bǐjìběn, hái yǒu bǐ hé zhǐ. Shàngkè le, lǎoshī shuō: “Qǐng zuò hǎo, bǎ shū dǎkāi.” Wǒmen kàn shū, yě xiě zì. Lǎoshī wèn, wǒmen huídá. Xiàkè le, wǒmen qù wàimiàn. Nǐ de jiàoshì lǐ yǒu shénme?",
+        "zh": "你好！我叫明明。这是我们的教室。教室不大，黑板在前面。老师在前面，我们坐在后面。我的书包里有三本中文书、一本笔记本，还有笔和纸。上课了，老师说：“请坐好，打开书。”我们看书，也写字。老师问，我们回答。下课了，我们去外面。你的教室里有什么？",
+        "pinyin": "Nǐ hǎo! Wǒ jiào Míngming. Zhè shì wǒmen de jiàoshì. Jiàoshì bú dà, hēibǎn zài qiánmiàn. Lǎoshī zài qiánmiàn, wǒmen zuò zài hòumiàn. Wǒ de shūbāo lǐ yǒu sān běn Zhōngwén shū, yì běn bǐjìběn, hái yǒu bǐ hé zhǐ. Shàngkè le, lǎoshī shuō: “Qǐng zuò hǎo, dǎkāi shū.” Wǒmen kàn shū, yě xiě zì. Lǎoshī wèn, wǒmen huídá. Xiàkè le, wǒmen qù wàimiàn. Nǐ de jiàoshì lǐ yǒu shénme?",
         "en": "Hello! My name is Mingming. This is our classroom. It isn't big, and the blackboard is at the front. The teacher is at the front and we sit behind. In my schoolbag there are three Chinese books, a notebook, and pens and paper. When the lesson starts the teacher says: sit up straight, open your books. We read and we write. The teacher asks and we answer. When the lesson ends we go outside. What is in your classroom?"
        }
       },
@@ -12018,14 +11986,12 @@
         "paragraphs_zh": [
          "明明的书包里有什么？有三本中文书，一个笔记本，还有笔和纸。",
          "书在下面，笔记本在上面。他写字用笔，画画也用笔，笔很好用。",
-         "下课了，他坐在门口看书。小红说：“你的书包里，中文书最多。”",
-         "你的书包里有什么？"
+         "下课了，他坐在门口看书。小红说：“你的书包里，中文书最多。”"
         ],
         "paragraphs_pinyin": [
          "Míngming de shūbāo lǐ yǒu shénme? Yǒu sān běn Zhōngwén shū, yí gè bǐjìběn, hái yǒu bǐ hé zhǐ.",
          "Shū zài xiàmiàn, bǐjìběn zài shàngmiàn. Tā xiě zì yòng bǐ, huàhuà yě yòng bǐ, bǐ hěn hǎo yòng.",
-         "Xiàkè le, tā zuò zài ménkǒu kàn shū. Xiǎohóng shuō: “Nǐ de shūbāo lǐ, Zhōngwén shū zuì duō.”",
-         "Nǐ de shūbāo lǐ yǒu shénme?"
+         "Xiàkè le, tā zuò zài ménkǒu kàn shū. Xiǎohóng shuō: “Nǐ de shūbāo lǐ, Zhōngwén shū zuì duō.”"
         ],
         "after_tasks": [
          {
@@ -12936,22 +12902,20 @@
         "en": "Mingming's diary entry on New Year's Eve."
        },
        "paragraphs_zh": [
-        "你好！我叫明明。今天是除夕。明天就是春节。我们一家人都到爷爷奶奶家过年。",
+        "今天是除夕。明天就是春节。我们一家人都到爷爷奶奶家过年。",
         "门上有红春联，门口有两个大红灯笼，家里很热闹。",
         "奶奶和妈妈在做年夜饭。我们一起包饺子，我包了九个，小红包了十个。",
         "吃了年夜饭，爷爷给我一个红包。我说：“爷爷，新年好！”爷爷也很高兴。",
         "外面有烟花，火红的、黄的，很好看。哥哥说：“你看，那个最大！”妈妈说：“明天学校有舞龙。”",
-        "我今年九岁了。新的一年，我要多写中文字。",
-        "你家过不过春节？你家过年做什么？说一说，也画一画。"
+        "我今年九岁了。新的一年，我要多写中文字。"
        ],
        "paragraphs_pinyin": [
-        "Nǐ hǎo! Wǒ jiào Míngming. Jīntiān shì Chúxī. Míngtiān jiù shì Chūnjié. Wǒmen yìjiā rén dōu dào yéye nǎinai jiā guònián.",
+        "Jīntiān shì Chúxī. Míngtiān jiù shì Chūnjié. Wǒmen yìjiā rén dōu dào yéye nǎinai jiā guònián.",
         "Mén shàng yǒu hóng chūnlián, ménkǒu yǒu liǎng gè dà hóng dēnglong, jiā lǐ hěn rènao.",
         "Nǎinai hé māma zài zuò niányèfàn. Wǒmen yìqǐ bāo jiǎozi, wǒ bāo le jiǔ gè, Xiǎohóng bāo le shí gè.",
         "Chī le niányèfàn, yéye gěi wǒ yí gè hóngbāo. Wǒ shuō: “Yéye, xīnnián hǎo!” Yéye yě hěn gāoxìng.",
         "Wàimiàn yǒu yānhuā, huǒhóng de, huáng de, hěn hǎokàn. Gēge shuō: “Nǐ kàn, nàge zuì dà!” Māma shuō: “Míngtiān xuéxiào yǒu wǔlóng.”",
-        "Wǒ jīnnián jiǔ suì le. Xīn de yì nián, wǒ yào duō xiě Zhōngwén zì.",
-        "Nǐ jiā guò bu guò Chūnjié? Nǐ jiā guònián zuò shénme? Shuō yi shuō, yě huà yi huà."
+        "Wǒ jīnnián jiǔ suì le. Xīn de yì nián, wǒ yào duō xiě Zhōngwén zì."
        ],
        "after_tasks": [
         {
@@ -13375,24 +13339,24 @@
         {
          "n": 10,
          "kind": "write_sentence",
-         "prompt_zh": "写一写。",
-         "prompt_en": "Write it out.",
+         "prompt_zh": "写一写：回答问题，写完整的句子。",
+         "prompt_en": "Answer each question with a whole sentence.",
          "stem_zh": [
-          "写：新年＿＿！",
-          "写：今年是＿＿年。",
-          "写：爷爷给我一个＿＿包。"
+          "过年，你说什么？",
+          "今年是什么年？",
+          "过年，爷爷奶奶给你什么？"
          ],
          "answer": [
-          "新年快乐！",
-          "今年是＿＿年。（今年的生肖是哪一个，就写哪一个。）",
-          "爷爷给我一个红包。"
+          "我说：“新年快乐！”",
+          "今年是＿＿年。（写今年的生肖。）",
+          "爷爷奶奶给我红包。"
          ],
          "stream": "core",
          "answer_note": {
-          "zh": "参考答案。学生写自己的真实情况，句子完整可以。第二小题，今年的生肖是哪一个，就写哪一个。",
-          "en": "Sample answer only. Accept any complete sentence that is true for the student. In item 2 accept this year's zodiac animal, whatever it is."
+          "zh": "参考答案。学生写自己的情况，句子完整、意思对就可以。",
+          "en": "Sample answers. Accept any whole, sensible sentence that answers the question about the student's own life."
          },
-         "prompt_pinyin": "Xiě yi xiě."
+         "prompt_pinyin": "Xiě yi xiě: huídá wèntí, xiě wánzhěng de jùzi."
         },
         {
          "n": 11,
@@ -13872,14 +13836,12 @@
         "paragraphs_zh": [
          "每年春节，明明的学校都有舞龙，很热闹。",
          "十个同学一起舞：一个人拿龙头，九个人拿龙身和龙尾。龙很长，红红的，龙头上有两只大眼睛。",
-         "大家一起走，一起看，一起说：“新年快乐！”人人都很高兴。",
-         "你会不会舞龙？"
+         "大家一起走，一起看，一起说：“新年快乐！”人人都很高兴。"
         ],
         "paragraphs_pinyin": [
          "Měi nián Chūnjié, Míngming de xuéxiào dōu yǒu wǔlóng, hěn rènao.",
          "Shí gè tóngxué yìqǐ wǔ: yí gè rén ná lóngtóu, jiǔ gè rén ná lóngshēn hé lóngwěi. Lóng hěn cháng, hónghóng de, lóngtóu shàng yǒu liǎng zhī dà yǎnjing.",
-         "Dàjiā yìqǐ zǒu, yìqǐ kàn, yìqǐ shuō: “Xīnnián kuàilè!” Rén rén dōu hěn gāoxìng.",
-         "Nǐ huì bu huì wǔlóng?"
+         "Dàjiā yìqǐ zǒu, yìqǐ kàn, yìqǐ shuō: “Xīnnián kuàilè!” Rén rén dōu hěn gāoxìng."
         ],
         "after_tasks": [
          {
@@ -13927,6 +13889,7 @@
       "放",
       "斤",
       "框",
+      "正",
       "洲",
       "炮",
       "烟",
@@ -18338,6 +18301,7 @@
         "客",
         "对",
         "小",
+        "就",
         "工",
         "应",
         "很",
@@ -18376,7 +18340,6 @@
         "看",
         "称",
         "空",
-        "第",
         "系",
         "红",
         "练",
@@ -18395,7 +18358,6 @@
         "造",
         "都",
         "集",
-        "页",
         "项",
         "高"
        ],
@@ -18442,6 +18404,7 @@
         "kè",
         "duì",
         "xiǎo",
+        "jiù",
         "gōng",
         "yīng / yìng",
         "hěn",
@@ -18480,7 +18443,6 @@
         "kàn",
         "chēng",
         "kōng / kòng",
-        "dì",
         "xì",
         "hóng",
         "liàn",
@@ -18499,7 +18461,6 @@
         "zào",
         "dōu",
         "jí",
-        "yè",
         "xiàng",
         "gāo"
        ]
@@ -18526,15 +18487,11 @@
         "孩",
         "宀",
         "实",
-        "按",
         "月",
-        "正",
         "父",
         "男",
         "白",
-        "目",
         "真",
-        "确",
         "福",
         "绍",
         "语",
@@ -18561,15 +18518,11 @@
         "hái",
         "mián",
         "shí",
-        "àn",
         "yuè",
-        "zhèng",
         "fù",
         "nán",
         "bái",
-        "mù",
         "zhēn",
-        "què",
         "fú",
         "shào",
         "yǔ",
@@ -18599,13 +18552,13 @@
         "多",
         "封",
         "少",
-        "就",
         "山",
         "常",
         "年",
         "广",
         "怀",
         "手",
+        "按",
         "数",
         "更",
         "村",
@@ -18645,13 +18598,13 @@
         "duō",
         "fēng",
         "shǎo",
-        "jiù",
         "shān",
         "cháng",
         "nián",
         "guǎng",
         "huái",
         "shǒu",
+        "àn",
         "shǔ",
         "gèng",
         "cūn",
@@ -18933,6 +18886,7 @@
         "放",
         "斤",
         "框",
+        "正",
         "洲",
         "炮",
         "烟",
@@ -18969,6 +18923,7 @@
         "fàng",
         "jīn",
         "kuāng",
+        "zhèng",
         "zhōu",
         "pào",
         "yān",
@@ -18995,7 +18950,7 @@
       "recognise_R": 64,
       "vocabulary_rows": 313,
       "distinct_W_cumulative_end_of_band": 80,
-      "s_support_declared": 319
+      "s_support_declared": 315
      }
     },
     "review": {

@@ -201,7 +201,8 @@ for _k, _v in list(d['s_tier_policy'].items()):
 
 # ---------- unit review rows (generated, R5 P5 + P2) ----------
 # read_chars: every character the previous unit taught (core + extension).
-# Book boundaries carry over (B2U1 reviews B1U8); B1U1 keeps what was signed.
+# Book boundaries carry over (B2U1 reviews B1U8). B1U1 has no review block at all
+# (Oracle D14, 2026-12-19: the first unit of the series has nothing to review).
 # recycle_words: every word an earlier unit of this book taught and this unit
 # prints again, in the order it was first taught. These are the words a unit
 # recycles; they no longer get a second row in vocabulary.rows.
@@ -223,20 +224,21 @@ if bn > 1:
 _taught = {}
 _pyof = {}
 for _u in units:
-    _rv = blk(_u, 'review')
-    if _prev is not None:
-        _rv['read_chars'] = list(_prev)
+    _rv = next((b for b in _u['blocks'] if b['type'] == 'review'), None)
+    if _rv is not None:  # None only for B1U1 (D14)
+        if _prev is not None:
+            _rv['read_chars'] = list(_prev)
+        _str = ''.join(strict_strings(_u))
+        _rv['recycle_words'] = sorted((w for w in _taught if w in _str),
+                                      key=lambda w: _taught[w])
+        # Round 6: a recycled word prints with its reading wherever the book still
+        # supports it - always in Books 1-2, and in Books 3-4 whenever the word has a
+        # character that is not yet W or R. (The list used to print bare characters.)
+        _Wn, _Rn = cum_WR(prog, _prior, units, _u['unit_number'], bn)
+        _rv['recycle_pinyin'] = [
+            _pyof.get(w, '') if (bn <= 2 or any(c not in _Wn | _Rn for c in hlist(w))) else ''
+            for w in _rv['recycle_words']]
     _prev = _cx(_u)
-    _str = ''.join(strict_strings(_u))
-    _rv['recycle_words'] = sorted((w for w in _taught if w in _str),
-                                  key=lambda w: _taught[w])
-    # Round 6: a recycled word prints with its reading wherever the book still
-    # supports it - always in Books 1-2, and in Books 3-4 whenever the word has a
-    # character that is not yet W or R. (The list used to print bare characters.)
-    _Wn, _Rn = cum_WR(prog, _prior, units, _u['unit_number'], bn)
-    _rv['recycle_pinyin'] = [
-        _pyof.get(w, '') if (bn <= 2 or any(c not in _Wn | _Rn for c in hlist(w))) else ''
-        for w in _rv['recycle_words']]
     for _r in blk(_u, 'vocabulary')['rows']:
         _taught.setdefault(_r['word'], _u['unit_number'])
         _pyof.setdefault(_r['word'], _r['pinyin'])

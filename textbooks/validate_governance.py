@@ -82,9 +82,9 @@ def strict_strings(u):
     out = [u['title_zh']]
     b = {x['type']: x for x in u['blocks']}
 
-    r = b['review']
-    out += r['read_chars']
-    out += [p['zh'] for p in r['say_prompts']]
+    r = b.get('review') or {}  # Book 1 Unit 1 has no review (D14: nothing comes before it)
+    out += r.get('read_chars', [])
+    out += [p['zh'] for p in r.get('say_prompts', [])]
     out += r.get('recycle_words', [])
 
     def cards(cs):
@@ -268,9 +268,12 @@ def main():
             tag = f"B{bn}U{n}"
             b = {x['type']: x for x in u['blocks']}
 
-            # 1 block order
-            if [x['type'] for x in u['blocks']] != CANON:
-                errs.append(f"{tag}: block order/presence != canonical")
+            # 1 block order. Oracle D14: the first unit of the series (B1U1) has
+            # nothing before it, so it carries no review block; every other unit must.
+            want = CANON[1:] if (bn == 1 and n == 1) else CANON
+            if [x['type'] for x in u['blocks']] != want:
+                errs.append(f"{tag}: block order/presence != canonical"
+                            + (" (B1U1 must have no review block, D14)" if bn == 1 and n == 1 else ""))
 
             # 2 progression match
             core = [c['character'] for c in b['characters_core']['cards']]
@@ -314,7 +317,7 @@ def main():
             # Round 5 P2: a word is taught once. A unit whose rows no longer
             # repeat an earlier unit's word still carries that word in
             # review.recycle_words, and the vocab density floor counts both.
-            rv = b['review']
+            rv = b.get('review') or {}
             recy = rv.get('recycle_words') or []
             nv = len(b['vocabulary']['rows']) + len(recy)
             if nv < E['vocab']:

@@ -1,0 +1,22 @@
+{
+ "run": "run 2 (pedagogy reviewer)",
+ "date": "2026-12-19",
+ "agents": [
+  {
+   "role": "author + pedagogy reviewer + structure checks",
+   "model": "claude-opus-5-5 (this task's session; no subagents)",
+   "independent": false
+  }
+ ],
+ "subagents": [],
+ "why_no_subagents": "Subagents in this environment run on Opus or Fable only; John's standing rule forbids either for a subagent unless he names it in the chat.",
+ "changed_strings": 132,
+ "by_language_status": {
+  "no new Chinese": 39,
+  "language-unreviewed": 69,
+  "instruction (pinyin + English)": 8,
+  "instruction": 8,
+  "teacher key": 8
+ },
+ "baseline": "_run2/baseline/ (content files and hashes at HEAD 313ec85)"
+}

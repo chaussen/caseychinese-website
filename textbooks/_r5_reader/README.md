@@ -25,6 +25,8 @@ Rebuild them after any content change and commit again; a PDF older than its
 predated the student/teacher split and printed every answer under its item.
 `book4*.pdf` is a draft until LEDGER-0320 is lifted.
 
+**Run 2 (2026-12-19):** the committed PDFs were rebuilt from the run-2 content with WeasyPrint (Chromium was not available in that session), so page layout differs slightly from a Chromium print. They are review copies: no book is publishable until the language agent and an independent pedagogy reader confirm (`CFCS_R6_Gate_Status.json`).
+
 The edition is deliberately plain: serif body, pinyin under Chinese lines,
 tables for vocabulary and appendix, no JavaScript, no images. It is for
 reading, not for classroom projection.

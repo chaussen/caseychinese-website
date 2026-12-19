@@ -270,3 +270,20 @@ Read `CFCS_Upgrade_Review_Packet.md` first. In short:
 ### Update 2026-12-19: delegation and applied proposals
 
 John's instruction: he reads and signs only the final product; every decision in between is made by the structure side. Under that, `CFCS_Rule_Proposals_Ladder_v1.md` P1–P8 are applied (Oracle D3 note and D11–D13, Workflow amounts and pacing, Schema v2.2 `text_type`/`setting`, `validate_governance.py --ladder`). The stale entries in `CFCS_R6_Gate_Status.json` were removed at John's instruction (`books` is now empty: nothing publishable until fresh verdicts exist). The ledger is untouched; the ledger holds only John's own rulings.
+
+## Run 2 — pedagogy reviewer (2026-12-19, UNSIGNED, under John's delegation)
+
+John asked for a new reviewer for text form (checked against VCAA) and level, and for Lesson 1's revision content to be fixed with it. Rule-file changes applied under that delegation, each listed here for his signature (AGENTS.md rule 7):
+
+| # | File | Change |
+|---|---|---|
+| Q1 | `CFCS_Pedagogy_Reviewer.md` (new) | The third reviewer: owns Oracle D11 (form), D13 (level, both directions), D14 (sequence). VCAA-derived text types per band. Never signs off its own author's work. |
+| Q2 | `CFCS_QA_Oracle_v1_3.md` | D11 and D13 get an owner; D13 also runs from texts to level; D3 register is two-way; new D14 sequence logic (no review in the first unit). |
+| Q3 | `CFCS_R6_Joint_Gate_Proposal.md` §9 | Third gate side, `pedagogy`; a self-review does not make a book publishable. |
+| Q4 | `Content_Schema_v2_1.md` | B1U1 has no `review` block; `text_type` gains `presentation`. |
+| Q5 | `validate_governance.py`, `r5_check.py`, `build_backmatter.py`, `r6_structure_check.py` | Enforce and tolerate "no review in B1U1"; `r5_check.py` no longer skips unit 1 and checks recognise characters. |
+| Q6 | `pedagogy_check.py`, `pedagogy_waivers.json` (new) | Locate-only checks for D11/D13/D14 and copy tasks; reader verdicts recorded as waivers. |
+| Q7 | `grammar_sequence.json` | Book 1 per-unit order; 把 for 拓展阅读 from B2; 但是 and 如果…就 to B2. |
+| Q8 | `AGENTS.md` | Rule 10 (John's observations logged the same day in `CFCS_John_Observations.md`), rule 11 (three lanes). |
+
+Content: 132 field changes in `_run2/changed_strings.jsonl` (51 with new Chinese for the language agent). Decisions with alternatives and cost to reverse: `_run2/DECISION_LOG.md`. Packet: `CFCS_Run2_Review_Packet.md`. The ledger was not touched; LEDGER-0204 and LEDGER-0206 (B1U1 review and text, "confirmed as it stands") now disagree with the content and need John's ruling.

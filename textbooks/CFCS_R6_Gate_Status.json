@@ -1,10 +1,10 @@
 {
- "_about": "Created 2026-12-18 after John signed the joint gate proposal. A book may go to PDF only when language.verdict and structure.verdict are both PASS or PASS_WITH_WAIVERS on the same content_sha256 and reader_sha256. Null or mismatched hash = not publishable. B4 is a retained draft (LEDGER-0320) and is never published as part of the series. Any edit to content_bN.json invalidates both verdicts (proposal section 2); a stale verdict may be carried forward only by delta confirmation (section 8).",
+ "_about": "Created 2026-12-18 after John signed the joint gate proposal. A book may go to PDF only when language.verdict and structure.verdict are both PASS or PASS_WITH_WAIVERS on the same content_sha256 and reader_sha256. Null or mismatched hash = not publishable. B4 is a retained draft (LEDGER-0320) and is never published as part of the series. Any edit to content_bN.json invalidates both verdicts (proposal section 2); a stale verdict may be carried forward only by delta confirmation (section 8). Run 2 (2026-12-19) added a third side, `pedagogy` (Joint Gate §9): a book is publishable only when language, structure and pedagogy all pass on the same hash, and the pedagogy verdict is independent of the author.",
  "signed_by_john": "2026-12-18",
  "books": [
   {
    "book": "b1",
-   "content_sha256": "3a2b0416860346922cfb3d3ddd94d921bf41033a2fc808617352c9e0587c22e6",
+   "content_sha256": "3b96d3bee80f34cad0d140f1a40658df1f5f6017d59ca425ba5fb9d465e5c5dc",
    "language": {
     "content_sha256": "3a2b0416860346922cfb3d3ddd94d921bf41033a2fc808617352c9e0587c22e6",
     "reviewed_content_sha256": "64e09fd84a0fb3934a43adedf9e9640badf339d8856f8d528df04f2fca7ee0fb",
@@ -13,27 +13,42 @@
     "open_C": 0,
     "reviewer": "language agent",
     "date": "2026-12-19",
-    "verdict": "PASS",
+    "verdict": "STALE",
     "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true.",
-    "confirmed": "2026-12-19: language agent confirmed PASS on this exact hash after verifying all patch strings verbatim."
+    "confirmed": "2026-12-19: language agent confirmed PASS on this exact hash after verifying all patch strings verbatim.",
+    "verdict_before_run2": "PASS",
+    "note_run2": "Run 2 (2026-12-19) changed the content from 3a2b0416… to 3b96d3be…. New Chinese in this book: yes. The language agent has not seen the new hash. Strings: textbooks/_run2/changed_strings.jsonl; brief: textbooks/CFCS_Language_Agent_Brief_Run2.md. Until it confirms (full review where new Chinese was written, delta confirmation under §8.2 otherwise), this side blocks publication."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "3a2b0416860346922cfb3d3ddd94d921bf41033a2fc808617352c9e0587c22e6",
-    "reader_sha256": "efaaca99f5916883fcfe02eb65e2c66d44b80546f90d290563fd621cc3a770ed",
-    "teacher_key_sha256": "2e4e132a8f68ecb138a7cb82afa4caeca368e295f5456a2e9c46a4e214196d93",
+    "content_sha256": "3b96d3bee80f34cad0d140f1a40658df1f5f6017d59ca425ba5fb9d465e5c5dc",
+    "reader_sha256": "7355522c4191c6fb45667c079c6ce71afb657c165affc1bfbfd60dd32ae0e997",
+    "teacher_key_sha256": "7d7de694bc50afb8089f51c728f27836577cb8fe9976b12be9f3ffca6aac06bf",
     "open_S_A": 0,
     "waivers": [],
     "advisory_S_C": [],
-    "reviewer": "structure agent",
+    "reviewer": "run-2 session (machine checks; not independent of the author)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent."
+    "note": "validate_governance 0/0, r5_check 0 (now with D14), r6_structure_check 0/0 with pypinyin, pinyin_sync 0 sandhi / 0 drift, cfcs_ladder_check 0 FAIL, build_backmatter idempotent, render_r5 student+teacher idempotent."
    },
-   "publishable": true
+   "publishable": false,
+   "pedagogy": {
+    "verdict": "PASS",
+    "content_sha256": "3b96d3bee80f34cad0d140f1a40658df1f5f6017d59ca425ba5fb9d465e5c5dc",
+    "open_P_A": 0,
+    "open_P_B": 0,
+    "open_P_C": 0,
+    "waivers": "pedagogy_waivers.json (10 reader verdicts: not defects)",
+    "independent": false,
+    "reviewer": "pedagogy reviewer, run-2 session (same session as the author: self-review)",
+    "date": "2026-12-19",
+    "note": "pedagogy_check.py 0 unwaived locations. Self-review is recorded but does not make a book publishable (gate §9): an independent pedagogy read is still required."
+   },
+   "publishable_note": "Not publishable: the language side is stale after run 2 and the pedagogy verdict is a self-review. Both need an independent confirmation on this hash."
   },
   {
    "book": "b2",
-   "content_sha256": "9d3b5d3b297258344216858ce25682294d31248b808e1e92851c332cba5db678",
+   "content_sha256": "47d12a56725c79f96552d773ab87a81be62348916f3088c0be4608dc9ce94180",
    "language": {
     "content_sha256": "9d3b5d3b297258344216858ce25682294d31248b808e1e92851c332cba5db678",
     "reviewed_content_sha256": "9d3b5d3b297258344216858ce25682294d31248b808e1e92851c332cba5db678",
@@ -42,26 +57,41 @@
     "open_C": 0,
     "reviewer": "language agent",
     "date": "2026-12-19",
-    "verdict": "PASS",
-    "note": "PASS with no patches for B2; reviewed hash equals the current content hash."
+    "verdict": "STALE",
+    "note": "PASS with no patches for B2; reviewed hash equals the current content hash.",
+    "verdict_before_run2": "PASS",
+    "note_run2": "Run 2 (2026-12-19) changed the content from 9d3b5d3b… to 47d12a56…. New Chinese in this book: yes. The language agent has not seen the new hash. Strings: textbooks/_run2/changed_strings.jsonl; brief: textbooks/CFCS_Language_Agent_Brief_Run2.md. Until it confirms (full review where new Chinese was written, delta confirmation under §8.2 otherwise), this side blocks publication."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "9d3b5d3b297258344216858ce25682294d31248b808e1e92851c332cba5db678",
-    "reader_sha256": "67f0cac40b55606c84438e45a01e9985f2fe5fbd2357c63c240c28f04aca1d20",
-    "teacher_key_sha256": "3ce830c07a4ac3e652d88d71492b3a35467a48dcf0e7d4748a3d2005799efb19",
+    "content_sha256": "47d12a56725c79f96552d773ab87a81be62348916f3088c0be4608dc9ce94180",
+    "reader_sha256": "15303c74243b122da7ca79113ccf15848d2962daa5b1f3dc8a1e29558a1425cd",
+    "teacher_key_sha256": "e2dde23c78fd6483272f497289897892e370283f8181c712693e11eb099b7798",
     "open_S_A": 0,
     "waivers": [],
     "advisory_S_C": [],
-    "reviewer": "structure agent",
+    "reviewer": "run-2 session (machine checks; not independent of the author)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent."
+    "note": "validate_governance 0/0, r5_check 0 (now with D14), r6_structure_check 0/0 with pypinyin, pinyin_sync 0 sandhi / 0 drift, cfcs_ladder_check 0 FAIL, build_backmatter idempotent, render_r5 student+teacher idempotent."
    },
-   "publishable": true
+   "publishable": false,
+   "pedagogy": {
+    "verdict": "PASS",
+    "content_sha256": "47d12a56725c79f96552d773ab87a81be62348916f3088c0be4608dc9ce94180",
+    "open_P_A": 0,
+    "open_P_B": 0,
+    "open_P_C": 0,
+    "waivers": "pedagogy_waivers.json (10 reader verdicts: not defects)",
+    "independent": false,
+    "reviewer": "pedagogy reviewer, run-2 session (same session as the author: self-review)",
+    "date": "2026-12-19",
+    "note": "pedagogy_check.py 0 unwaived locations. Self-review is recorded but does not make a book publishable (gate §9): an independent pedagogy read is still required."
+   },
+   "publishable_note": "Not publishable: the language side is stale after run 2 and the pedagogy verdict is a self-review. Both need an independent confirmation on this hash."
   },
   {
    "book": "b3",
-   "content_sha256": "569ccc289e88622e09108c561440ec8c6c3360a5c5bffe64746d42fbb5a6a9d6",
+   "content_sha256": "3d7c25170858c9fedd7c51894f4b6c694bd6df646b0fd642391e9514a14f6a70",
    "language": {
     "content_sha256": "569ccc289e88622e09108c561440ec8c6c3360a5c5bffe64746d42fbb5a6a9d6",
     "reviewed_content_sha256": "91cf514d45955b4e66ddd50d4bd17407da0ecc43af9852e82e4f4160b538eb69",
@@ -70,27 +100,42 @@
     "open_C": 0,
     "reviewer": "language agent",
     "date": "2026-12-19",
-    "verdict": "PASS",
+    "verdict": "STALE",
     "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true.",
-    "confirmed": "2026-12-19: language agent confirmed PASS on this exact hash after verifying all patch strings verbatim."
+    "confirmed": "2026-12-19: language agent confirmed PASS on this exact hash after verifying all patch strings verbatim.",
+    "verdict_before_run2": "PASS",
+    "note_run2": "Run 2 (2026-12-19) changed the content from 569ccc28… to 3d7c2517…. New Chinese in this book: no (one closing question deleted from the B3U1 拓展阅读; no Chinese added). The language agent has not seen the new hash. Strings: textbooks/_run2/changed_strings.jsonl; brief: textbooks/CFCS_Language_Agent_Brief_Run2.md. Until it confirms (full review where new Chinese was written, delta confirmation under §8.2 otherwise), this side blocks publication."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "569ccc289e88622e09108c561440ec8c6c3360a5c5bffe64746d42fbb5a6a9d6",
-    "reader_sha256": "974ce85d0679bf2324a1bb911d0c37d3b4f49c55404eeff419b2350fe3c734e3",
-    "teacher_key_sha256": "30f93bd369ff7916eece2b317d45856b817405b00ee062caece8f4c52a5a013d",
+    "content_sha256": "3d7c25170858c9fedd7c51894f4b6c694bd6df646b0fd642391e9514a14f6a70",
+    "reader_sha256": "2107a3dbce4bfb9fe028b70822b48b6e4f87b6a3cf49f401d464e6fafc51be83",
+    "teacher_key_sha256": "d0899bbe433e02f4b76fff7a38ef30d9df099c78010ad96f98aec23cb70be029",
     "open_S_A": 0,
     "waivers": [],
     "advisory_S_C": [],
-    "reviewer": "structure agent",
+    "reviewer": "run-2 session (machine checks; not independent of the author)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent."
+    "note": "validate_governance 0/0, r5_check 0 (now with D14), r6_structure_check 0/0 with pypinyin, pinyin_sync 0 sandhi / 0 drift, cfcs_ladder_check 0 FAIL, build_backmatter idempotent, render_r5 student+teacher idempotent."
    },
-   "publishable": true
+   "publishable": false,
+   "pedagogy": {
+    "verdict": "PASS",
+    "content_sha256": "3d7c25170858c9fedd7c51894f4b6c694bd6df646b0fd642391e9514a14f6a70",
+    "open_P_A": 0,
+    "open_P_B": 0,
+    "open_P_C": 0,
+    "waivers": "pedagogy_waivers.json (10 reader verdicts: not defects)",
+    "independent": false,
+    "reviewer": "pedagogy reviewer, run-2 session (same session as the author: self-review)",
+    "date": "2026-12-19",
+    "note": "pedagogy_check.py 0 unwaived locations. Self-review is recorded but does not make a book publishable (gate §9): an independent pedagogy read is still required."
+   },
+   "publishable_note": "Not publishable: the language side is stale after run 2 and the pedagogy verdict is a self-review. Both need an independent confirmation on this hash."
   },
   {
    "book": "b4",
-   "content_sha256": "c34ea4970e0ccdc3c2f606b825bb5866dc6be6a374493c0bfdeba9fcec56a51d",
+   "content_sha256": "4cfae83f2beb429c8dec964e928a2ec5b319c5b4759492408173845e5a9ab0c0",
    "language": {
     "content_sha256": "c34ea4970e0ccdc3c2f606b825bb5866dc6be6a374493c0bfdeba9fcec56a51d",
     "reviewed_content_sha256": "f03a22a1d4300d404917e4273faeb8aca7d7ce670596215834ce3c60b5c960bf",
@@ -99,24 +144,38 @@
     "open_C": 0,
     "reviewer": "language agent",
     "date": "2026-12-19",
-    "verdict": "PASS",
+    "verdict": "STALE",
     "note": "PASS on the pre-patch hash with 15 field patches (B1 4+1, B3 2, B4 8; see _run/changed_strings.jsonl, reason 'language agent field patch 2026-12-19'). Patches were applied verbatim by the structure agent. The patched hash has not been seen by the language agent: the delta band (section 8.2: at most 5 strings in 2 units) is exceeded, so a fresh confirmation on content_sha256 is required before publishable can be true.",
-    "confirmed": "2026-12-19: language agent confirmed PASS on this exact hash after verifying all patch strings verbatim."
+    "confirmed": "2026-12-19: language agent confirmed PASS on this exact hash after verifying all patch strings verbatim.",
+    "verdict_before_run2": "PASS",
+    "note_run2": "Run 2 (2026-12-19) changed the content from c34ea497… to 4cfae83f…. New Chinese in this book: no (three pairs of same-speaker turns merged in B4U1 and B4U3; no words changed). The language agent has not seen the new hash. Strings: textbooks/_run2/changed_strings.jsonl; brief: textbooks/CFCS_Language_Agent_Brief_Run2.md. Until it confirms (full review where new Chinese was written, delta confirmation under §8.2 otherwise), this side blocks publication."
    },
    "structure": {
     "verdict": "PASS",
-    "content_sha256": "c34ea4970e0ccdc3c2f606b825bb5866dc6be6a374493c0bfdeba9fcec56a51d",
-    "reader_sha256": "84291a167bd1fc1efa647ba94fd0c89f0fda9e592b332043215ee1e6f6c0422a",
-    "teacher_key_sha256": "c72f66cd5c0b994bfffb1197673f5489ab39f2808ba8c39708c4c5fe9469fd0d",
+    "content_sha256": "4cfae83f2beb429c8dec964e928a2ec5b319c5b4759492408173845e5a9ab0c0",
+    "reader_sha256": "1354d6be929c48d80b6ac3f4d7dbdd3918e41ff94df03bef8704fad309dc724d",
+    "teacher_key_sha256": "4f2e12832298fea5e30b179c1c7bafe4b7e24ddf1a032d8dd78a5d95c4b3ea0b",
     "open_S_A": 0,
     "waivers": [],
     "advisory_S_C": [],
-    "reviewer": "structure agent",
+    "reviewer": "run-2 session (machine checks; not independent of the author)",
     "date": "2026-12-19",
-    "note": "validate_governance 0/0, r5_check 0, r6_structure_check no NOTE/FAIL (with pypinyin), pinyin_sync 0 drift, cfcs_ladder_check FAIL count 0, build_backmatter idempotent. B4 remains a retained draft under LEDGER-0320 until John's final sign-off."
+    "note": "validate_governance 0/0, r5_check 0 (now with D14), r6_structure_check 0/0 with pypinyin, pinyin_sync 0 sandhi / 0 drift, cfcs_ladder_check 0 FAIL, build_backmatter idempotent, render_r5 student+teacher idempotent."
    },
    "publishable": false,
-   "publishable_note": "Both verdicts match on the current hash. Held at false only because B4 is a retained draft under LEDGER-0320, which only John can lift: his final sign-off does that."
+   "publishable_note": "Not publishable: the language side is stale after run 2 and the pedagogy verdict is a self-review. Both need an independent confirmation on this hash. B4 is also a retained draft (LEDGER-0320).",
+   "pedagogy": {
+    "verdict": "PASS",
+    "content_sha256": "4cfae83f2beb429c8dec964e928a2ec5b319c5b4759492408173845e5a9ab0c0",
+    "open_P_A": 0,
+    "open_P_B": 0,
+    "open_P_C": 0,
+    "waivers": "pedagogy_waivers.json (10 reader verdicts: not defects)",
+    "independent": false,
+    "reviewer": "pedagogy reviewer, run-2 session (same session as the author: self-review)",
+    "date": "2026-12-19",
+    "note": "pedagogy_check.py 0 unwaived locations. Self-review is recorded but does not make a book publishable (gate §9): an independent pedagogy read is still required."
+   }
   }
  ],
  "_stale_removed": "2026-12-19: the four entries from 2026-12-18 were removed; see git show 216110b:textbooks/CFCS_R6_Gate_Status.json. New entries written the same day after the language agent's PASS-with-15-patches; publishable stays false until the language agent confirms the patched hash (language.content_sha256 must equal structure.content_sha256)."
