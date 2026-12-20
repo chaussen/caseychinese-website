@@ -102,3 +102,16 @@ John (O16): page gaps, numbering and headings; character cards that sit apart fr
 | E54 | Picture slots | Every manifest entry carries `slot_mm`, `slot_px` and `slot_note`. Book 1: openers cut in Units 3, 4 and 6; insets enlarged for b1_u04_culture, b1_u05_ext_reading, b1_u06_ext_reading. Book 4: two new pictures b4_u06_ext_reading and b4_u08_ext_reading (34 in all). Prompt packs ask for every inset at 1039×780 px and keep opener figures in the central band. The Gemini sheet pack keeps its sheets (crop_sheets.py trims each panel to the slot's shape); the U3, U4 and U6 opener sheets now carry the central-band line; crop_sheets.py skips the two pictures dropped in round 2 instead of stopping | Keep round-2 slots | The planner needed fixed slot shapes to fill pages | Revert the manifests |
 | E55 | Book 4 U8 prompt | Reviewer note: b4_u08_ext_reading described teenagers seven heads tall at a teacher's desk; the scene is nine-year-olds. Now children about five heads tall on the low teaching platform | Leave | The text states the age; text wins (E48) | Edit the prompt |
 | E56 | For John (L-C, none blocking) | B1 p117 the 诵读 picture is never enlarged by the planner; B4 p141 the I-can checklist splits 6 + 3; B1 p74 placeholder labels wrap (proof only); proof uses fallback fonts; unit last pages are 65–83% full; ruby gaps up to 2.32 mm. Content files unchanged | — | — | — |
+
+## Rulings and the VCAA upgrade plan (20 Dec)
+
+John (O17, O18).
+
+| # | Point | Taken | Alternative | Why | Cost to reverse |
+|---|---|---|---|---|---|
+| E57 | 凯西中文学校 (E49) | John: approved for the textbook covers only, never as the school's English-facing name | — | John's ruling | — |
+| E58 | 小红's age in Book 4 Unit 5 (E49) | John: 15. Applied in the upgrade, where Unit 5 is rewritten anyway | Apply now | A content edit now reopens the language gate a second time | — |
+| E59 | B1U3 blue card (E44) | John: "decide for me". Taken: 明明's ten cards become 3 red, 2 yellow, 2 green, 1 blue, 1 white, 1 black, so 那个是蓝色的 points at a real card and 蓝色 stays taught. Applied in the upgrade | Change the line to a colour he has | Keeps 蓝色 in the unit's text, where the exercises and the colour song already use it | One sentence |
+| E60 | Upgrade plan | `CFCS_Upgrade_Plan_VCAA.md`: VCAA data phase, anchors (Book 1 = F–2, Book 4 = Levels 9–10 with VCE Chinese Second Language Units 1–2 task forms), skill threads across 32 units, a Unit of Work per unit in the community-language-school template, a new curriculum reviewer and progression checks. No content rewritten until John's go-ahead | Review and patch | O17: "consider it an upgrade instead of just review" | — |
+| E61 | Book 1 opener prompts | `design/book1/gemini_openers/` (8 prompts, one per unit) drafted and held: O18 puts content first, and pictures may change with it | Publish now | O18 | — |
+
