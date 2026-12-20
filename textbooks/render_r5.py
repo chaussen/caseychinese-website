@@ -338,6 +338,12 @@ def render_exercises(b):
             for s in (i['stem_en'] if isinstance(i['stem_en'], list) else [i['stem_en']]):
                 out.append(f'<p class="stem en">· {esc(s)}</p>')
                 out.append('<div class="wline"></div>')
+        for ps in i.get('passages') or []:
+            # run 4: labelled texts for a two-text reading task
+            paras = ps.get('zh') if isinstance(ps.get('zh'), list) else [ps.get('zh') or '']
+            out.append(p(f'【{esc(ps.get("label_zh") or "")}】', 'stem'))
+            for x in paras:
+                out.append(p(esc(x), 'stem'))
         if i.get('questions_zh'):
             qs = i['questions_zh'] if isinstance(i['questions_zh'], list) else [i['questions_zh']]
             qpy = i.get('questions_pinyin') or []
@@ -345,6 +351,9 @@ def render_exercises(b):
                 out.append(p('? ' + esc(q), 'stem'))
                 if k < len(qpy) and qpy[k]:
                     out.append(f'<p class="py stem">{esc(qpy[k])}</p>')
+        for q in i.get('questions_en') or []:
+            out.append(f'<p class="stem en">? {esc(q)}</p>')
+            out.append('<div class="wline"></div>')
         if i.get('options'):
             opy = i.get('options_pinyin') or []
             tiles = []

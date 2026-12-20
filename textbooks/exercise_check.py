@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exercise-design check (CFCS_Exercise_Design_Reviewer.md §5). Locate-only.
 
-Reads each unit's exercise set and reports ED1-ED7, ED11 and TH1-TH6 (fail) and ED8-ED10, ED12 and TH7 (advisory).
+Reads each unit's exercise set and reports ED1, ED2, ED5-ED7, ED11, ED13 and TH1-TH6 (fail; ED3-ED4 retired in run 4) and ED8-ED10, ED12 and TH7 (advisory).
 Advisory items with a verdict in exercise_design_waivers.json are listed as answered.
 
 Usage: python3 exercise_check.py [--book N] [--json out.json] [--quiet]
@@ -215,6 +215,7 @@ def check_book(b, waivers):
     d = json.load(open(os.path.join(HERE, f'content_b{b}.json')))
     fails, adv = [], []
     prev_lines = set()
+    prev_seqs = {}
     for ui, u in enumerate(d['bands'][0]['units'], 1):
         loc = f'B{b}U{ui}'
         ex = next((x for x in u['blocks'] if x.get('type') == 'exercises'), None)
@@ -241,31 +242,8 @@ def check_book(b, waivers):
                     fails.append((loc, i['n'], 'ED2', f'line "{ln}" already in item {seen[k]}'))
                 else:
                     seen.setdefault(k, i['n'])
-        # ED3
-        firsts, counts = {}, {}
-        for i in items:
-            p = i.get('purpose')
-            if p not in PURPOSE:
-                continue
-            counts[p] = counts.get(p, 0) + 1
-            if p in firsts:
-                if i.get('follows') not in [x['n'] for x in items if x.get('purpose') == p and x['n'] < i['n']]:
-                    fails.append((loc, i['n'], 'ED3', f'purpose {p} already used by item {firsts[p]} and no follows link'))
-            else:
-                firsts[p] = i['n']
-        for p, c in counts.items():
-            if c > 2:
-                fails.append((loc, '-', 'ED3', f'purpose {p} used {c} times (max 2)'))
-        # ED4
-        last = 0
-        for i in items:
-            p = i.get('purpose')
-            if p not in PURPOSE:
-                continue
-            st = PURPOSE[p][1]
-            if st < last:
-                fails.append((loc, i['n'], 'ED4', f'stage {st} ({p}) after stage {last}'))
-            last = max(last, st)
+        # ED3 and ED4 retired in run 4 (20 Dec 2026): one item per purpose and a fixed purpose-to-stage order were
+        # template rules; the run-4 plan (CFCS_Upgrade_Plan_VCAA.md) and the progression spine replace them.
         # ED5
         ps = [i.get('purpose') for i in items if i.get('purpose') in PURPOSE]
         stages = {PURPOSE[p][1] for p in ps}
@@ -274,7 +252,14 @@ def check_book(b, waivers):
                 ('WS/WT writing', bool({'WS', 'WT'} & set(ps))), ('SP/ME spoken production', bool({'SP', 'ME'} & set(ps)))]
         for name, ok in need:
             if not ok:
-                fails.append((loc, '-', 'ED5', f'no {name} item'))
+                # run 4: only understanding, interaction and writing are required in every unit
+                if name in ('stage 3 understanding', 'SI interaction', 'WS/WT writing'):
+                    fails.append((loc, '-', 'ED5', f'no {name} item'))
+        # ED13 (fail, run 4): the same sequence of exercise kinds as another unit of the book (a template)
+        seq = tuple(i.get('kind') for i in items)
+        if seq in prev_seqs:
+            fails.append((loc, '-', 'ED13', f'same sequence of exercise kinds as {prev_seqs[seq]}'))
+        prev_seqs.setdefault(seq, loc)
         # ED6
         n = len(items)
         ts = sum(1 for i in items if i.get('skill') == '听说')

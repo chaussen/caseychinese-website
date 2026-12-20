@@ -1645,7 +1645,8 @@ def item_is_wide(i, n):
         return len(opts) > 6
     if kind == 'read_answer':
         passage = i.get('stem_zh') if isinstance(i.get('stem_zh'), str) else ''
-        return len(as_list(i.get('questions_zh'))) > 3 or hanlen(passage) > 40
+        return (len(as_list(i.get('questions_zh'))) > 3 or hanlen(passage) > 40 or bool(i.get('passages'))
+                or bool(i.get('questions_en')))
     if kind == 'fill_blank':
         return any(isinstance(s, str) and hanlen(s) > S('narrow_stem') for s in stems)
     if kind == 'true_false':
@@ -1714,6 +1715,16 @@ def ex_body(i, n, width):
             out.append('<div class="cardstrip">' + ''.join(f'<span class="pcard">{fig(c)}</span>' for c in card_ids) + '</div>')
         else:
             out.append(opt_tiles(opts, opy, swatch=(G['BOOK'] == 1 and n == 3)))
+        if stems:      # run 4: rows the child circles in (tone rows, picture-word rows)
+            rr = []
+            for k, x in enumerate(stems):
+                x = x if isinstance(x, str) else ' '.join(x)
+                lead = '' if re.match(r'^[①-⑳]', x) else subn(k + 1)
+                if re.search(r'[\u4e00-\u9fff]', x):
+                    rr.append('<li class="si">' + zh(x, spy[k] if k < len(spy) else None, st, cls='sub', lead=lead) + '</li>')
+                else:      # pinyin-only rows (tones): printed as pinyin, not as learner Chinese
+                    rr.append(f'<li class="si"><p class="pyl stem-py sub" lang="zh-Latn-pinyin">{lead}{esc(x)}</p></li>')
+            out.append('<ol class="stems">' + ''.join(rr) + '</ol>')
     elif kind == 'listen_answer':
         qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
         qrows = [f'<li class="si">' + zh(q, qpy[k] if k < len(qpy) else None, st, cls='sub' if len(qs) > 1 else '',
@@ -1727,7 +1738,20 @@ def ex_body(i, n, width):
                 chips.append(f'<span class="ochip">{pic}<span class="oc-row"><span class="tickc"></span>{hz(o, "tile-zh", st)}</span>'
                              + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '') + '</span>')
             out.append('<div class="ochips">' + ''.join(chips) + '</div>' + PRE)
-        out.append(f'<ol class="stems{" nosub" if len(qs) < 2 else ""}">' + ''.join(qrows) + '</ol>')
+        # run 4: listening questions answered in English print in English, with ruled lines
+        if not opts and qs:      # run 4: open listening questions get room to write the answer
+            ans = as_list(i.get('answer'))
+            for k in range(len(qrows)):
+                if i.get('answer_lang') == 'en':
+                    sp = '<div class="enlines"><span></span><span></span></div>'
+                else:
+                    sp = answer_boxes((hanlen(ans[k]) if k < len(ans) and isinstance(ans[k], str) else 10) + 1, width, more)
+                qrows[k] = qrows[k][:-5] + sp + '</li>'
+        qen = as_list(i.get('questions_en'))
+        qrows += [f'<li class="si"><p class="sub enq" lang="en-AU">{subn(len(qs) + k + 1)}{esc(q)}</p>'
+                  '<div class="enlines"><span></span></div></li>' for k, q in enumerate(qen)]
+        nq = len(qs) + len(qen)
+        out.append(f'<ol class="stems{" nosub" if nq < 2 else ""}">' + ''.join(qrows) + '</ol>')
     elif kind == 'match':
         r5.CURRENT_BAND[0] = G['BOOK']
         r5.CURRENT_UNIT[0] = n
@@ -1786,7 +1810,9 @@ def ex_body(i, n, width):
                 line = zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1))
             else:
                 line = f'<p class="pyl stem-py sub" lang="zh-Latn-pinyin">{subn(k + 1)}{esc(s)}</p>'
-            rows.append(f'<li class="si">{line}{answer_boxes(nbox, width, more)}</li>')
+            sp = ('<div class="enlines"><span></span><span></span></div>' if i.get('answer_lang') == 'en'
+                  else answer_boxes(nbox, width, more))
+            rows.append(f'<li class="si">{line}{sp}</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_paragraph':
         out.append('<div class="scaffold">' + ''.join(zh(s, None, st - 1, tag='span', cls='scf') for s in stems) + '</div>')
@@ -1843,13 +1869,25 @@ def ex_body(i, n, width):
         if passage:
             out.append('<div class="passage">' + zh(passage, P(i.get('stem_pinyin') if isinstance(i.get('stem_pinyin'), str) else None),
                                                     st, cls='para') + '</div>')
+        # run 4: two or more labelled texts on one subtopic (通知, 电子邮件, 新闻 …), each in its own panel
+        for k, ps in enumerate(i.get('passages') or []):
+            lab = ps.get('label_zh') or ''
+            paras = ps.get('zh') if isinstance(ps.get('zh'), list) else [ps.get('zh') or '']
+            out.append('<div class="passage">' + (f'<p class="pslab">{hz(lab)}</p>' if lab else '')
+                       + ''.join(zh(x, None, st, cls='para') for x in paras) + '</div>')
         qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
         ans = as_list(i.get('answer'))
         rows = []
         for k, q in enumerate(qs):
             alen = hanlen(ans[k]) if k < len(ans) and isinstance(ans[k], str) else 10
+            sp = ('<div class="enlines"><span></span><span></span></div>' if i.get('answer_lang') == 'en'
+                  else answer_boxes(alen + 1, width, more))
             rows.append('<li class="si">' + zh(q, qpy[k] if k < len(qpy) else None, st, cls='sub', lead=subn(k + 1))
-                        + answer_boxes(alen + 1, width, more) + '</li>')
+                        + sp + '</li>')
+        # run 4: questions answered in English print in English with ruled lines, numbered on after the Chinese ones
+        for k, q in enumerate(as_list(i.get('questions_en'))):
+            rows.append(f'<li class="si"><p class="sub enq" lang="en-AU">{subn(len(qs) + k + 1)}{esc(q)}</p>'
+                        + '<div class="enlines"><span></span><span></span></div></li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     else:
         for k, s in enumerate(stems):
@@ -2972,6 +3010,9 @@ td.tfbox { width: 1%%; white-space: nowrap; padding-left: 1.5mm !important; }
 .ansbox { display: inline-block; width: 9mm; height: 6mm; border: .75pt solid %(soft)s; border-radius: 1mm; background: #fff; vertical-align: middle; }
 .passage { background: %(paper2)s; border-radius: 2mm; padding: 1.5mm 2.5mm; margin: 0 0 1.5mm; }
 .passage .para { margin: 0; }
+.passage .pslab { margin: 0 0 0.8mm; font-weight: 600; color: %(ac)s; }
+.enq { margin: 0.6mm 0 0; }
+.enlines span { display: block; border-bottom: 0.25mm solid %(rule)s; height: 7mm; }
 
 /* activity */
 .act-band { background: %(ac)s; color: #fff; border-radius: 2.5mm 2.5mm 0 0; margin: -%(pad)smm -%(pad)smm 2mm; padding: 1.2mm %(pad)smm; }

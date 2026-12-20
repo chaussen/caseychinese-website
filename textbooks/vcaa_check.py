@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""Curriculum checks for the VCAA upgrade (run 4, 20 Dec 2026). Locate-only: it finds, the reviewer judges.
+
+usage: python3 vcaa_check.py [--book N ...]      (default: the books that have unit records in vcaa/units/)
+
+Teacher-side data lives in vcaa/ and never prints in the student book (John, 20 Dec 2026: "textbooks
+shouldn't show those vcaa codes anywhere. in fact no curriculum explanation at all").
+
+  V1 fail  a student-book string carries a VCAA code or curriculum wording
+  V2 fail  a unit of a checked book has no Unit of Work record (vcaa/units/bNuMM.json)
+  V3 fail  a record cites a code that does not exist at its level, or its VCAA/VCE wording is not verbatim
+  V4 fail  the record's exercise_map does not match the unit's exercise items one to one, or an entry has no codes
+  V5 fail  book coverage: a content description of the level taught in fewer than 2 units or assessed in none;
+           an achievement-standard sentence with no culminating-task evidence
+  V6 fail  Book 4: a VCE Units 1-2 outcome type (Unit 1 or 2, AoS 1-3) is no unit's culminating task
+  V7 advisory  a builds_on reference that names no unit or step the checker can find
+"""
+import json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+V = os.path.join(HERE, 'vcaa')
+LEVEL = {1: 'F–2', 2: '3–4', 3: '5–6', 4: '9–10'}
+CURRIC = re.compile(r'VC2L[A-Z]{1,3}\d|VCAA|\bVCE\b|[Aa]chievement standard|[Cc]ontent description|[Ee]laboration|'
+                    r'[Kk]ey skills?\b|[Kk]ey knowledge|[Ll]earning intention|[Ss]uccess criteri|Victorian Curriculum|'
+                    r'课程标准|成就标准|内容描述|学习目标|评分标准')
+
+
+def strings(o, path=''):
+    if isinstance(o, str):
+        yield path, o
+    elif isinstance(o, dict):
+        for k, v in o.items():
+            yield from strings(v, f'{path}.{k}')
+    elif isinstance(o, list):
+        for k, v in enumerate(o):
+            yield from strings(v, f'{path}[{k}]')
+
+
+def norm(s):
+    return re.sub(r'\s+', ' ', (s or '').replace('’', "'").replace('‘', "'")).strip()
+
+
+def main():
+    args = sys.argv[1:]
+    books = [int(a) for a in args if a.isdigit()]
+    f10 = json.load(open(os.path.join(V, 'vc2_chinese_f10.json')))
+    el = json.load(open(os.path.join(V, 'vc2_elaborations.json')))
+    sl = json.load(open(os.path.join(V, 'vce_chinese_sl.json')))
+    if not books:
+        books = sorted({int(f[1]) for f in os.listdir(os.path.join(V, 'units')) if re.match(r'b\du\d\d\.json$', f)})
+    fails, adv = [], []
+    for b in books:
+        lv = LEVEL[b]
+        cds = {c['code']: c for c in f10['levels'][lv]['content_descriptions']}
+        ast = {a['n']: a['text'] for a in f10['levels'][lv]['achievement_standard']}
+        els = {c['code']: [norm(x) for x in c['elaborations']] for c in el['levels'][lv]['content_descriptions']}
+        d = json.load(open(os.path.join(HERE, f'content_b{b}.json')))
+        # V1: the whole book, front and back matter included
+        for path, s in strings(d):
+            if CURRIC.search(s):
+                fails.append((f'B{b}', 'V1', f'{path}: "{s[:80]}"'))
+        taught, assessed, evidenced, vce_areas, units = {}, {}, set(), set(), {}
+        for u in d['bands'][0]['units']:
+            un = u['unit_number']; loc = f'B{b}U{un}'
+            fp = os.path.join(V, 'units', f'b{b}u{un:02d}.json')
+            if not os.path.exists(fp):
+                fails.append((loc, 'V2', f'no record {os.path.relpath(fp, HERE)}'))
+                continue
+            r = json.load(open(fp)); units[un] = r
+            for a in r.get('achievement_standards', []):
+                if a['n'] not in ast or norm(a['text']) != norm(ast[a['n']]):
+                    fails.append((loc, 'V3', f'achievement standard {a["n"]} not verbatim'))
+            for c in r.get('content_descriptions', []):
+                code = c['code']
+                if code not in cds:
+                    fails.append((loc, 'V3', f'{code} is not a {lv} content description')); continue
+                if norm(c['text']) != norm(cds[code]['text']):
+                    fails.append((loc, 'V3', f'{code} wording not verbatim'))
+                for e in c.get('elaborations', []):
+                    if norm(e) not in els.get(code, []):
+                        fails.append((loc, 'V3', f'{code} elaboration not verbatim: "{e[:60]}"'))
+                (assessed if c.get('role') == 'assessed' else taught).setdefault(code, set()).add(un)
+                taught.setdefault(code, set()).add(un)
+            for x in (r.get('culminating_task') or {}).get('evidence_for', []):
+                evidenced.add(x)
+            if b == 4 and r.get('vce'):
+                m = re.match(r'Unit (\d) AoS(\d)', r['vce'].get('unit_area', ''))
+                if m:
+                    vce_areas.add((int(m.group(1)), int(m.group(2))))
+                    a = sl['units'][f'Unit {m.group(1)}']['areas_of_study'][int(m.group(2)) - 1]
+                    if r['vce'].get('outcome') and norm(r['vce']['outcome']) != norm(a['outcome']):
+                        fails.append((loc, 'V3', 'VCE outcome not verbatim'))
+                    for k in ('key_knowledge', 'key_skills'):
+                        for x in r['vce'].get(k, []):
+                            if norm(x) not in [norm(y) for y in a[k]]:
+                                fails.append((loc, 'V3', f'VCE {k} not verbatim: "{x[:60]}"'))
+            # V4
+            ex = next((x for x in u['blocks'] if x['type'] == 'exercises'), {'items': []})
+            ns = sorted(i['n'] for i in ex['items'])
+            mp = r.get('exercise_map') or []
+            if sorted(e.get('n') for e in mp) != ns:
+                fails.append((loc, 'V4', f'exercise_map n {sorted(e.get("n") for e in mp)} vs items {ns}'))
+            for e in mp:
+                if not e.get('codes'):
+                    fails.append((loc, 'V4', f'item {e.get("n")} has no codes'))
+                for code in e.get('codes', []):
+                    if code.startswith('VC2') and code not in cds:
+                        fails.append((loc, 'V3', f'item {e.get("n")}: {code} is not a {lv} content description'))
+        # V5
+        for code in cds:
+            if len(taught.get(code, ())) < 2:
+                fails.append((f'B{b}', 'V5', f'{code} taught in {len(taught.get(code, ()))} unit(s), needs 2'))
+            if not assessed.get(code):
+                fails.append((f'B{b}', 'V5', f'{code} assessed in no unit'))
+        for n in ast:
+            if n not in evidenced:
+                fails.append((f'B{b}', 'V5', f'{n} has no culminating-task evidence'))
+        # V6
+        if b == 4:
+            for u_ in (1, 2):
+                for a_ in (1, 2, 3):
+                    if (u_, a_) not in vce_areas:
+                        fails.append(('B4', 'V6', f'VCE Unit {u_} AoS{a_} is no unit\'s culminating task'))
+        # V7
+        for un, r in units.items():
+            for e in (r.get('exercise_map') or []):
+                bo = e.get('builds_on') or ''
+                for m in re.finditer(r'B(\d)U(\d)', bo):
+                    if int(m.group(1)) > b or (int(m.group(1)) == b and int(m.group(2)) > un):
+                        adv.append((f'B{b}U{un}', 'V7', f'item {e.get("n")} builds on a later unit: {bo[:60]}'))
+    for loc, code, msg in fails:
+        print(f'  FAIL {code} {loc}: {msg}')
+    for loc, code, msg in adv:
+        print(f'  ADVISORY {code} {loc}: {msg}')
+    print(f'vcaa_check: books {books}: {len(fails)} fail, {len(adv)} advisory')
+    return 1 if fails else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
