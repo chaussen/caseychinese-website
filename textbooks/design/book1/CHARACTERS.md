@@ -21,6 +21,22 @@ Art director, 19 Dec 2026. Every recurring person and animal Book 1 shows, with 
 | 小红's grandparents / Mingming's grandparents | Two different couples. 小红's live with her family (U2 extension); Mingming's live in Australia but not in his household of five (U2 课文). |
 | Pets | Mingming: one small white cat, one big dog with a long tail. 王老师: two black-and-white birds. 小红: fish and one small bug at home; rabbit, sheep and cow outside. 文文's white puppy and 小红's two cats exist only in listening scripts: never draw them. |
 
+## Ages across the series
+
+**John's ruling (19 Dec 2026).** The recurring cast ages about one year per book. Faces, hair and signature colours never change; height, proportions and clothes mature with the reader (Book 1 about five heads tall, Book 4 about seven). Each book has its own reference sheets, derived from Book 1's: attach Book 1's sheet for the same person and ask for "the same person, N years older". **Where a book's text states an age, the text wins**, even where that breaks the one-year step (Book 4's 15 is the text's). This sheet is Book 1's, the root of the others: Books 2–4 derive their sheets from it.
+
+| Book | 明明 Mingming | Where the age comes from | The rest of the cast |
+|---|---|---|---|
+| 1 · 启蒙 | 8 in Unit 1 → 9 by Unit 8 | Text: 我今年九岁了 (U8 课文, New Year's Eve) | 小红 and 文文 about the same; 哥哥 about 12; 小明 about 3 |
+| 2 · 初级 | 10 | Text: 我叫明明，今年十岁 (Book 2 课文 and speaking model) | Book 1's cast plus one year |
+| 3 · 中级 | about 12–13 | Text silent: one year a book, rounded up for a Year 5–6 reader | Book 2's cast plus one to two years |
+| 4 · 高级 | 15 | Text: 我叫明明，今年十五岁 (U5 课文, the bookshop letter) | 小红 15, in the same class (design decision, see the question below); 哥哥 about 19; 小明 about 10; adults Book 1's plus seven years |
+
+Content questions for John (the pictures change nothing until he answers):
+
+- **Book 4 Unit 5, 小红 13 or 15?** The U5 课文 has 明明 say 今年十五岁, and the cast sheet puts 小红 in his class; the U5 activity's model line has 小红 say 我叫小红，今年十三岁. By the rule above the text wins, but the text says two things. Book 4's pictures draw her at 15 for now (her descriptors say 15). If John keeps her at 15, the activity line becomes 十五岁 (a content edit, his to make); if he makes her 13, her descriptors and `ref_b4_xiaohong` are redrawn younger (no picture id or size changes).
+- **Book 1 Unit 8, 小红 10?** An extension card's example sentence says 明明今年九岁，小红今年十岁, which makes 小红 a year older than 明明; Book 1's cast sheet has her about 8–9 and a little shorter than him. The pictures keep her at 8–9 unless John says the sentence is canon.
+
 ## Quick table
 
 | id | Name | Age | Background | Signature look |
@@ -73,7 +89,7 @@ Art director, 19 Dec 2026. Every recurring person and animal Book 1 shows, with 
   - His dad makes long noodles; his breakfast is one egg and one meat bun (U6 extension).
   - Spends New Year's Eve at 爷爷奶奶's house; folded nine dumplings; 爷爷 gives him a red packet (U8 课文).
 - **Never draw:** glasses; long hair; a sister in any family picture; a Chinese or Australian flag or anything that labels his nationality (U1 asks the child).
-- **Appears in:** `ref_mingming_family`, `ref_mingming`, `b1_cover`, `b1_fm_meet_characters`, `b1_fm_dear_student`, `b1_u01_opener`, `b1_u01_recite`, `b1_avatar_mingming`, `b1_u01_text_scene`, `b1_u01_activity`, `b1_u01_ext_reading`, `b1_u02_opener`, `b1_u02_review`, `b1_u02_text_scene`, `b1_u03_opener`, `b1_u03_text_scene`, `b1_u03_activity`, `b1_u03_ext_reading`, `b1_u04_opener`, `b1_u04_vocab_body`, `b1_u04_text_scene`, `b1_u04_culture`, `b1_u04_activity`, `b1_u04_ext_reading`, `b1_u05_opener`, `b1_u05_text_scene`, `b1_u05_activity`, `b1_u06_opener`, `b1_u06_text_scene`, `b1_u06_activity`, `b1_u06_ext_reading`, `b1_u07_opener`, `b1_u07_recite`, `b1_u07_text_scene`, `b1_u07_activity`, `b1_u07_ext_reading`, `b1_u08_opener`, `b1_u08_text_scene`, `b1_u08_activity`, `b1_u08_ext_reading`, `b1_bm_review`
+- **Appears in:** `ref_mingming`, `ref_mingming_family`, `b1_cover`, `b1_fm_meet_characters`, `b1_fm_dear_student`, `b1_u01_opener`, `b1_u01_recite`, `b1_avatar_mingming`, `b1_u01_text_scene`, `b1_u01_activity`, `b1_u01_ext_reading`, `b1_u02_opener`, `b1_u02_review`, `b1_u02_text_scene`, `b1_u03_opener`, `b1_u03_text_scene`, `b1_u03_activity`, `b1_u03_ext_reading`, `b1_u04_opener`, `b1_u04_vocab_body`, `b1_u04_text_scene`, `b1_u04_culture`, `b1_u04_activity`, `b1_u04_ext_reading`, `b1_u05_opener`, `b1_u05_text_scene`, `b1_u05_activity`, `b1_u06_opener`, `b1_u06_text_scene`, `b1_u06_activity`, `b1_u06_ext_reading`, `b1_u07_opener`, `b1_u07_recite`, `b1_u07_text_scene`, `b1_u07_activity`, `b1_u07_ext_reading`, `b1_u08_opener`, `b1_u08_text_scene`, `b1_u08_activity`, `b1_u08_ext_reading`, `b1_bm_review`
 
 **Descriptor (paste into every prompt that shows this character):**
 
@@ -105,7 +121,7 @@ Mingming, a 9-year-old Australian boy of mixed Chinese and Anglo-Australian heri
   - Loves meat most; drinks milk (U6 课文).
   - Sits behind Mingming in class (U7 课文).
 - **Never draw:** short hair; a brother older than her; a cat (the two cats come only from 文文's listening script, U5 item 2); a flag or anything labelling her nationality.
-- **Appears in:** `ref_xiaohong_family`, `ref_xiaohong`, `b1_cover`, `b1_fm_meet_characters`, `b1_fm_dear_student`, `b1_u01_opener`, `b1_u01_recite`, `b1_avatar_xiaohong`, `b1_u01_text_scene`, `b1_u01_culture`, `b1_u01_activity`, `b1_u01_ext_reading`, `b1_u02_activity`, `b1_u02_ext_reading`, `b1_u03_opener`, `b1_u03_text_scene`, `b1_u03_ext_reading`, `b1_u04_opener`, `b1_u04_text_scene`, `b1_u04_activity`, `b1_u04_ext_reading`, `b1_u05_text_spot_fish_bug`, `b1_u05_activity`, `b1_u05_ext_reading`, `b1_u06_opener`, `b1_u06_text_scene`, `b1_u06_activity`, `b1_u07_opener`, `b1_u07_recite`, `b1_u07_text_scene`, `b1_u07_activity`, `b1_u07_ext_reading`, `b1_u08_opener`, `b1_u08_culture`, `b1_u08_activity`, `b1_u08_ext_reading`, `b1_bm_review`
+- **Appears in:** `ref_xiaohong`, `ref_xiaohong_family`, `b1_fm_meet_characters`, `b1_fm_dear_student`, `b1_u01_opener`, `b1_u01_recite`, `b1_avatar_xiaohong`, `b1_u01_text_scene`, `b1_u01_culture`, `b1_u01_activity`, `b1_u01_ext_reading`, `b1_u02_activity`, `b1_u02_ext_reading`, `b1_u03_opener`, `b1_u03_text_scene`, `b1_u03_ext_reading`, `b1_u04_opener`, `b1_u04_text_scene`, `b1_u04_activity`, `b1_u04_ext_reading`, `b1_u05_activity`, `b1_u05_ext_reading`, `b1_u06_opener`, `b1_u06_text_scene`, `b1_u06_activity`, `b1_u07_opener`, `b1_u07_recite`, `b1_u07_text_scene`, `b1_u07_activity`, `b1_u07_ext_reading`, `b1_u08_opener`, `b1_u08_culture`, `b1_u08_activity`, `b1_u08_ext_reading`, `b1_bm_review`
 
 **Descriptor (paste into every prompt that shows this character):**
 
@@ -132,7 +148,7 @@ Xiaohong, a 9-year-old Chinese girl, light-golden skin, very long straight black
   - Family of three: 爸爸, 妈妈 and her; no siblings (U2 item 2).
   - Everything else about her comes from listening scripts, which the child must hear, not see: eight cards and likes blue (U3), long black hair, eyes not big, writes and draws with her left hand (U4), a small white puppy with big ears and a long tail (U5), noodles, chicken and greens at home (U6), sits in front of 明明 (U7), red packet from 外公 (U8).
 - **Never draw:** her hair hanging loose (its length is a U4 listening answer; the bun keeps it true but hidden); blue clothes (U3 listening answer); writing or drawing, or holding a pen in either hand (U4 handedness answer); a dog or puppy (U5); coloured cards (U3); her family or grandparents (U2, U8).
-- **Appears in:** `ref_wenwen`, `b1_cover`, `b1_fm_meet_characters`, `b1_avatar_wenwen`, `b1_bm_review`
+- **Appears in:** `ref_wenwen`, `b1_fm_meet_characters`, `b1_avatar_wenwen`, `b1_bm_review`
 
 **Descriptor (paste into every prompt that shows this character):**
 
@@ -155,7 +171,7 @@ Wenwen, an 8-year-old Australian girl of Chinese heritage, light-golden skin, bl
   - Surname 王; the children call her 王老师 (U1 课文).
   - Has two little birds with black-and-white feathers; they sing and fly (U5 课文).
 - **Never draw:** glasses (keeps her distinct from 文文); writing on the blackboard or on her lanyard card.
-- **Appears in:** `ref_wang_laoshi`, `b1_cover`, `b1_fm_meet_characters`, `b1_fm_dear_student`, `b1_u01_opener`, `b1_u01_recite`, `b1_avatar_wang_laoshi`, `b1_u01_text_scene`, `b1_u01_ext_reading`, `b1_u03_text_scene`, `b1_u04_opener`, `b1_u04_activity`, `b1_u05_text_spot_birds`, `b1_u05_activity`, `b1_u06_opener`, `b1_u07_opener`, `b1_u07_recite`, `b1_u07_text_scene`
+- **Appears in:** `ref_wang_laoshi`, `b1_fm_meet_characters`, `b1_fm_dear_student`, `b1_u01_opener`, `b1_u01_recite`, `b1_avatar_wang_laoshi`, `b1_u01_text_scene`, `b1_u01_ext_reading`, `b1_u03_text_scene`, `b1_u04_opener`, `b1_u04_activity`, `b1_u05_activity`, `b1_u06_opener`, `b1_u07_opener`, `b1_u07_recite`, `b1_u07_text_scene`
 
 **Descriptor (paste into every prompt that shows this character):**
 
@@ -544,14 +560,14 @@ Mingming's dog, a big friendly golden-tan dog with floppy ears, a long feathery 
 
 ### 王老师的小鸟 — Ms Wang's two birds · id `wang_birds`
 
-- **Role:** U5 课文 spot.
+- **Role:** Was the U5 课文 spot (`b1_u05_text_spot_birds`), which round 2 dropped for the denser layout (manifest `dropped_in_v2`). The birds are not drawn in Book 1 now; the entry stays in case the spot comes back.
 - **Age:** 
 - **Look:** Two small sparrow-sized pet birds, black wings and head, white chest and belly.
 - **Colours:** Black and white
 - **Facts from the text:**
   - 王老师家有两只小鸟 … 会叫，也会飞，羽毛是黑白的 (U5 课文).
 - **Never draw:** any colour other than black and white on the birds; a third bird.
-- **Appears in:** `ref_animals`, `b1_u05_text_spot_birds`
+- **Appears in:** `ref_animals`
 
 **Descriptor (paste into every prompt that shows this character):**
 

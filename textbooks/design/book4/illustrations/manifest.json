@@ -1,0 +1,1523 @@
+{
+ "book": 4,
+ "title_zh": "中文课本 第四册 高级",
+ "title_en": "Chinese Textbook Book 4 · Senior",
+ "manifest_version": "2.0",
+ "date": "2026-12-19",
+ "source_content": "textbooks/content_b4.json",
+ "image_dir": "textbooks/design/book4/images/",
+ "file_rule": "images/<id>.png, PNG, sRGB, at least pixel_size; the layout scales to the printed box",
+ "dpi": 300,
+ "global_style": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy.",
+ "photo_style": "Documentary editorial photograph for a senior secondary Chinese-language textbook: natural daylight, true colours, accurate real-world detail, 35 mm lens look, calm composition with one clear focus, nothing staged or glossy.",
+ "no_text_clause": "Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+ "global_negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+ "style_negative": "soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look",
+ "style_change_2026_12_19": "John, 19 Dec 2026: the earlier picture-book/editorial gouache style read as too 'AI'. Every illustration now uses one minimalist style: a mainland Chinese primary-school textbook look with the quiet feel of ink-and-wash painting (global_style). global_style replaces the old style text in every prompt; style_negative replaces the old style terms in every negative prompt. Ids, sizes and aspects are unchanged. The two photo-style items (b4_u04_opener, b4_u04_culture) keep photo_style: a licensed real photograph is still preferred for them.",
+ "photo_negative_prompt": "illustration, painting, drawing, cartoon, oversaturated, HDR, text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, 3D render, CGI, anime, manga, chibi, oversized eyes, childish cartoon style, toddler proportions, cutesy, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, glossy advertising look, neon colours, cluttered background, snow",
+ "placements": {
+  "cover": {
+   "print_size_mm": [
+    136,
+    136
+   ],
+   "pixel_size": [
+    1606,
+    1606
+   ],
+   "aspect": "1:1",
+   "framing": "Square illustration for the arch-topped picture window on a solid aubergine (deep plum-purple) book cover: one teenager only, three-quarter or full length, centred, head in the upper middle of the square; the top-left and top-right corners are cut away by the round arch, so keep them plain open sky; light, simple background so the figure stands out from the purple cover around the window; keep large areas of purple and plum out of the picture.",
+   "where": "Front cover only: arch-topped window, centred, between the school/pigment row and the title block.",
+   "print_size_mm_note": "The window is 136 × 136 mm with a semicircular top (radius 68 mm); the cover page itself (216 × 303 mm with bleed) is built in HTML/CSS in the band colour (黛 aubergine #833A7B → deep #5D2255)."
+  },
+  "opener": {
+   "print_size_mm": [
+    216,
+    108
+   ],
+   "pixel_size": [
+    2551,
+    1276
+   ],
+   "aspect": "2:1",
+   "framing": "Wide 2:1 landscape image, edge to edge (it bleeds off the top, left and right of the page), a calm, spacious scene with one clear focus; keep the bottom sixth simple (ground, floor or water) because the unit title band sits just below it; keep faces at least 15 mm (about 180 px) in from the top, left and right edges.",
+   "where": "Top of the unit opener page, bleeding top, left and right; 108 mm of the 297 mm page."
+  },
+  "scene": {
+   "print_size_mm": [
+    88,
+    66
+   ],
+   "pixel_size": [
+    1039,
+    780
+   ],
+   "aspect": "4:3",
+   "framing": "4:3 landscape image that prints one column wide (about 9 cm): one clear moment, figures large in the frame, simple background, nothing important in small detail.",
+   "where": "One column (88 mm) at the top of the outside column of its block; text runs in the other column."
+  },
+  "inset": {
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "aspect": "4:3",
+   "framing": "Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges.",
+   "where": "One third of the text width (57 mm), at the right of its block (culture, recite, 拓展阅读); text runs in the other two thirds."
+  },
+  "wide": {
+   "print_size_mm": [
+    180,
+    80
+   ],
+   "pixel_size": [
+    2126,
+    945
+   ],
+   "aspect": "9:4",
+   "framing": "Not used in Book 4.",
+   "where": "Not used in Book 4 (kept for the series table)."
+  }
+ },
+ "gen_batches": {
+  "A": "reference sheets (not printed)",
+  "B": "cover and 课文 scenes (the recurring cast, settle consistency here)",
+  "C": "unit openers, recite and extension-reading insets",
+  "D": "culture pictures (history, places, customs; mostly no recurring cast)"
+ },
+ "answer_safety_rule": "Pictures never show answers whose source is not the printed text beside them (listening scripts, pair-work or personal answers, fill-blank/choose items). 课文 and extension scenes illustrate their text faithfully; where that makes a text-stated answer visible it is listed under answer_exposure.",
+ "count": 32,
+ "reference_sheets": [
+  {
+   "id": "ref_b4_mingming",
+   "file": "images/reference/ref_b4_mingming.png",
+   "size": "2048x1536",
+   "characters": [
+    "mingming"
+   ],
+   "purpose": "Reference only (not printed): generate first and use as the character/style reference for every image that lists these characters.",
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Character model sheet for an illustrated senior secondary textbook, plain rice-paper white background, in exactly the style described above, full-length views from the front, three-quarter and side, plus three head close-ups (neutral, talking, thinking), even lighting, no props unless listed. Model sheet for Mingming at fifteen. Add three extra full-length views: summer clothes (mustard-yellow T-shirt, navy shorts); plain day-school uniform (white shirt, navy V-neck jumper, grey trousers); sports-day green house polo and navy shorts. Same face as Book 1's Mingming, seven years older. Characters: Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a mustard-yellow crew-neck T-shirt under an open navy zip hoodie, dark-blue jeans and white sneakers, with a well-worn green backpack. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow, inconsistent outfits, multiple styles"
+  },
+  {
+   "id": "ref_b4_xiaohong",
+   "file": "images/reference/ref_b4_xiaohong.png",
+   "size": "2048x1536",
+   "characters": [
+    "xiaohong"
+   ],
+   "purpose": "Reference only (not printed): generate first and use as the character/style reference for every image that lists these characters.",
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Character model sheet for an illustrated senior secondary textbook, plain rice-paper white background, in exactly the style described above, full-length views from the front, three-quarter and side, plus three head close-ups (neutral, talking, thinking), even lighting, no props unless listed. Model sheet for Xiaohong at fifteen. Show the red hair clip above her left ear in every view and the long ponytail from the back. Add two extra full-length views: summer clothes (red short-sleeved top, denim shorts); plain day-school uniform (white shirt, navy V-neck jumper, navy trousers). Same face as Book 1's Xiaohong, seven years older. Characters: Xiaohong, a 15-year-old Chinese-Australian girl born in Beijing, light-golden skin, long straight black hair to the middle of her back tied in a low ponytail, one small red hair clip above her left ear, dark-brown eyes, round face with a calm, confident smile, slim and athletic (a runner), a little shorter than Mingming, wearing a brick-red zip-up jacket over a white T-shirt, dark jeans and white running shoes. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow, inconsistent outfits, multiple styles"
+  },
+  {
+   "id": "ref_b4_wang_laoshi",
+   "file": "images/reference/ref_b4_wang_laoshi.png",
+   "size": "2048x1536",
+   "characters": [
+    "wang_laoshi"
+   ],
+   "purpose": "Reference only (not printed): generate first and use as the character/style reference for every image that lists these characters.",
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Character model sheet for an illustrated senior secondary textbook, plain rice-paper white background, in exactly the style described above, full-length views from the front, three-quarter and side, plus three head close-ups (neutral, talking, thinking), even lighting, no props unless listed. Model sheet for Ms Wang at about fifty. Add one extra full-length view at home in a jade-green knitted jumper without the lanyard. Same face as Book 1's Ms Wang, about eight years older. No glasses. Characters: Ms Wang, the class's Chinese teacher, a Chinese-Australian woman of about fifty, light-golden skin, chin-length straight black bob with a side parting and a few silver strands, warm, steady smile, small pearl stud earrings, wearing a jade-green cardigan over a cream blouse, charcoal trousers and flat black shoes, with a lanyard holding a blank card. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow, inconsistent outfits, multiple styles"
+  },
+  {
+   "id": "ref_b4_mingming_family",
+   "file": "images/reference/ref_b4_mingming_family.png",
+   "size": "2048x1536",
+   "characters": [
+    "mm_baba",
+    "mm_mama",
+    "mm_gege",
+    "mingming",
+    "mm_didi"
+   ],
+   "purpose": "Reference only (not printed): generate first and use as the character/style reference for every image that lists these characters.",
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Character model sheet for an illustrated senior secondary textbook, plain rice-paper white background, in exactly the style described above, full-length views from the front, three-quarter and side, plus three head close-ups (neutral, talking, thinking), even lighting, no props unless listed. Group model sheet for Mingming's family in summer clothes, standing in a row by height, then each one in three-quarter view. Mingming in his summer clothes (mustard-yellow T-shirt, navy shorts). Heights: dad tallest, older brother half a head taller than Mingming, Xiaoming (10) reaches Mingming's shoulder. Characters: Mingming's dad, a Chinese-Australian man in his late forties whose family comes from Guangdong, light-golden skin, short neat black hair greying at the temples, rectangular dark-framed glasses, clean-shaven, tall and slim, wearing a navy polo shirt and beige chinos; Mingming's mum, an Anglo-Australian woman in her late forties, fair skin with light freckles, shoulder-length wavy light-brown hair with a little grey, worn in a low loose ponytail, grey-green eyes, warm smile, wearing a coral-pink short-sleeved linen top, blue jeans and a thin gold necklace; Mingming's older brother, a 19-year-old young man of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, slightly wavy dark-brown hair, half a head taller than Mingming, a short neat beard line, wearing a plain grey T-shirt and black shorts (summer); Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a mustard-yellow crew-neck T-shirt under an open navy zip hoodie, dark-blue jeans and white sneakers, with a well-worn green backpack; Xiaoming, Mingming's little brother, a 10-year-old boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, round cheeks, soft straight dark-brown hair with a fringe, wearing a plain orange T-shirt and green shorts. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow, inconsistent outfits, multiple styles"
+  },
+  {
+   "id": "ref_b4_supporting",
+   "file": "images/reference/ref_b4_supporting.png",
+   "size": "2048x1536",
+   "characters": [
+    "xh_mama",
+    "classmate_a",
+    "classmate_c",
+    "classmate_d",
+    "schoolmate"
+   ],
+   "purpose": "Reference only (not printed): generate first and use as the character/style reference for every image that lists these characters.",
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Character model sheet for an illustrated senior secondary textbook, plain rice-paper white background, in exactly the style described above, full-length views from the front, three-quarter and side, plus three head close-ups (neutral, talking, thinking), even lighting, no props unless listed. Group model sheet for the supporting cast, each full length from the front and in three-quarter view, standing apart, plus a head close-up of each. Characters: Xiaohong's mum, a Chinese woman in her late forties, light-golden skin, black hair in a low bun with a few grey strands, gentle smile, wearing a soft rose-pink blouse and black trousers under a plain cream baker's apron (no writing on it); a 14-year-old classmate boy of Chinese heritage, light-golden skin, short black hair, round black-framed glasses, wearing a grey crew-neck jumper with a thin red stripe across the chest and blue jeans; a 15-year-old classmate boy of South Asian heritage, warm brown skin, short curly black hair, wearing an orange polo shirt and khaki trousers; a 14-year-old classmate girl of Anglo-Australian heritage, fair skin, freckles, red-blonde curly hair in a high ponytail, wearing a lilac jumper and jeans; a 15-year-old schoolmate boy with light olive skin, short wavy brown hair and an easy-going face, wearing a plain blue sports-house polo shirt, navy sports shorts and running shoes (no number bib, no logo). Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow, inconsistent outfits, multiple styles"
+  }
+ ],
+ "images": [
+  {
+   "id": "b4_cover",
+   "file": "images/b4_cover.png",
+   "unit": 0,
+   "block": "cover",
+   "anchor": "front cover · band cover child (arch window)",
+   "placement": "cover",
+   "aspect": "1:1",
+   "print_size_mm": [
+    136,
+    136
+   ],
+   "pixel_size": [
+    1606,
+    1606
+   ],
+   "size": "1606x1606",
+   "gen_batch": "B",
+   "style": "illustration",
+   "alt_zh": "明明坐在学校门口的台阶上，膝上放着画本，抬起头来看着前方。",
+   "alt_en": "Mingming sits on the school steps with a sketchbook on his knee and looks up.",
+   "purpose": "The band's one cover child. Book 4 · 高级 Senior shows Mingming at fifteen: the boy on Book 1's cover grown up, so the series opens and closes on the same child. The sketchbook points to his own goal in the book (drawing and animation, U1 课文, U8 课文). The cover itself (aubergine ground, 黛 pigment mark, title 高级, series line, Year 9 – 10) is built in HTML/CSS around this picture.",
+   "must_show": [
+    "Mingming alone, full length, seated on wide steps outside a red-brick school building, centred",
+    "an open sketchbook on his knee with a loose pencil sketch of a bird (no writing), a pencil in his hand",
+    "his face turned up toward the viewer, a calm half-smile (a teenager, not a waving child)",
+    "his green backpack beside him; mustard-yellow T-shirt and open navy hoodie (his signature colours)",
+    "plain open pale sky in the top-left and top-right corners (cut away by the arch)"
+   ],
+   "must_not_show": [
+    "any text, sign, letters or school name",
+    "any other person (the cover has one child)",
+    "glasses or long hair on Mingming",
+    "a flag or anything that labels his nationality",
+    "large areas of purple or plum (the cover around the window is aubergine)",
+    "a phone or screen",
+    "snow or winter coats"
+   ],
+   "characters": [
+    "mingming"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Square illustration for the arch-topped picture window on a solid aubergine (deep plum-purple) book cover: one teenager only, three-quarter or full length, centred, head in the upper middle of the square; the top-left and top-right corners are cut away by the round arch, so keep them plain open sky; light, simple background so the figure stands out from the purple cover around the window; keep large areas of purple and plum out of the picture. Characters (draw exactly as described): Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a mustard-yellow crew-neck T-shirt under an open navy zip hoodie, dark-blue jeans and white sneakers, with a well-worn green backpack. Scene: Mingming alone on the broad front steps of a red-brick school building on a clear Saturday morning in Melbourne, sitting on the second step with one knee raised, an open sketchbook resting on it showing a loose pencil drawing of a magpie, a pencil in his right hand; he has just looked up from drawing toward the viewer with a calm half-smile; his green backpack leans against the step beside him; a gum tree's branches at one side; wide pale-blue sky above him filling the top corners. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow, other people, crowd, glasses, long hair, flag, purple background, phone",
+   "order": 1,
+   "position": "Front cover only: arch-topped window, centred, between the school/pigment row and the title block."
+  },
+  {
+   "id": "b4_u01_opener",
+   "file": "images/b4_u01_opener.png",
+   "unit": 1,
+   "block": "opener",
+   "anchor": "unit 1 opener",
+   "placement": "opener",
+   "aspect": "2:1",
+   "print_size_mm": [
+    216,
+    108
+   ],
+   "pixel_size": [
+    2551,
+    1276
+   ],
+   "size": "2551x1276",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "清晨，明明和小红站在山顶上，看着远处的城市和脚下的云。",
+   "alt_en": "At dawn Mingming and Xiaohong stand on a hilltop, looking out over the clouds below to the city far away.",
+   "purpose": "Sets the unit's theme, the future, and echoes its poem 登飞来峰 (from high ground the clouds cannot block the view) without illustrating the poem itself.",
+   "must_show": [
+    "Mingming and Xiaohong side by side on a rocky hilltop lookout, seen three-quarters from behind, faces in profile, looking into the distance",
+    "a sea of low morning cloud and mist below them, the towers of a city small and far away on the horizon",
+    "sunrise light, open sky"
+   ],
+   "must_not_show": [
+    "any text or sign",
+    "jobs, uniforms or tools of any profession (U1 listening: the brother wants to be a doctor)",
+    "Xiaohong's little brother",
+    "money",
+    "a pagoda (the poem's tower is not drawn here)",
+    "snow"
+   ],
+   "characters": [
+    "mingming",
+    "xiaohong"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Wide 2:1 landscape image, edge to edge (it bleeds off the top, left and right of the page), a calm, spacious scene with one clear focus; keep the bottom sixth simple (ground, floor or water) because the unit title band sits just below it; keep faces at least 15 mm (about 180 px) in from the top, left and right edges. Characters (draw exactly as described): Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a mustard-yellow crew-neck T-shirt under an open navy zip hoodie, dark-blue jeans and white sneakers, with a well-worn green backpack; Xiaohong, a 15-year-old Chinese-Australian girl born in Beijing, light-golden skin, long straight black hair to the middle of her back tied in a low ponytail, one small red hair clip above her left ear, dark-brown eyes, round face with a calm, confident smile, slim and athletic (a runner), a little shorter than Mingming, wearing a brick-red zip-up jacket over a white T-shirt, dark jeans and white running shoes. Scene: Early morning on a granite lookout in the hills east of Melbourne: Mingming and Xiaohong stand side by side near the edge with their backs half to the viewer, faces in profile, looking out; Xiaohong points gently toward the horizon; below them a soft sea of white cloud fills the valleys, and far away on the horizon the city's towers rise small and blue-grey above it; the sun is just up, warm gold on their faces; tall mountain ash trees frame the left edge; calm, hopeful mood. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 2,
+   "position": "Top of the unit opener page, bleeding top, left and right; 216 × 108 mm, above the unit title band."
+  },
+  {
+   "id": "b4_u01_text_scene",
+   "file": "images/b4_u01_text_scene.png",
+   "unit": 1,
+   "block": "text",
+   "anchor": "课文 我们的将来",
+   "placement": "scene",
+   "aspect": "4:3",
+   "print_size_mm": [
+    88,
+    66
+   ],
+   "pixel_size": [
+    1039,
+    780
+   ],
+   "size": "1039x780",
+   "gen_batch": "B",
+   "style": "illustration",
+   "alt_zh": "星期六上午的中文课。王老师在听；明明看着自己的画本想事情，小红已经写好了。",
+   "alt_en": "Saturday morning Chinese class: Ms Wang listens; Mingming looks at his sketchbook, thinking, while Xiaohong has finished her list.",
+   "purpose": "Puts faces to the three speakers of the dialogue at its opening moment: Ms Wang's question, Mingming unsure, Xiaohong ready.",
+   "must_show": [
+    "Ms Wang standing near the front, leaning on a desk, listening with a warm, patient face",
+    "Mingming at a desk, chin on one hand, looking at an open sketchbook with pencil sketches of animals (a dog, a bird), unsure",
+    "Xiaohong at the next desk holding up a sheet of paper toward Ms Wang, ready to speak (the paper shows only faint grey lines)"
+   ],
+   "must_not_show": [
+    "any writing on the papers, board or sketchbook",
+    "a computer screen showing animation (that is Ms Wang's later suggestion)",
+    "a count of drawings",
+    "Xiaohong's little brother",
+    "a doctor or anything medical",
+    "money"
+   ],
+   "characters": [
+    "wang_laoshi",
+    "mingming",
+    "xiaohong"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. 4:3 landscape image that prints one column wide (about 9 cm): one clear moment, figures large in the frame, simple background, nothing important in small detail. Characters (draw exactly as described): Ms Wang, the class's Chinese teacher, a Chinese-Australian woman of about fifty, light-golden skin, chin-length straight black bob with a side parting and a few silver strands, warm, steady smile, small pearl stud earrings, wearing a jade-green cardigan over a cream blouse, charcoal trousers and flat black shoes, with a lanyard holding a blank card; Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a mustard-yellow crew-neck T-shirt under an open navy zip hoodie, dark-blue jeans and white sneakers, with a well-worn green backpack; Xiaohong, a 15-year-old Chinese-Australian girl born in Beijing, light-golden skin, long straight black hair to the middle of her back tied in a low ponytail, one small red hair clip above her left ear, dark-brown eyes, round face with a calm, confident smile, slim and athletic (a runner), a little shorter than Mingming, wearing a brick-red zip-up jacket over a white T-shirt, dark jeans and white running shoes. Scene: A bright Saturday-morning classroom in a borrowed primary-school building: Ms Wang stands near the front, half sitting on the edge of a desk, listening; at a desk in the foreground Mingming rests his chin on one hand and looks down at his open sketchbook, which shows loose pencil sketches of a dog and a bird; beside him Xiaohong sits upright and holds up a sheet of paper toward Ms Wang, about to read her list; a plain whiteboard (blank) behind; soft daylight from the windows. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 3,
+   "position": "One column (88 mm) at the top of the outside column of the 课文; title, setting and the first lines run beside it.",
+   "answer_exposure": [
+    "Shows that Mingming draws animals, which the 课文 states (after-task 4, true/false item 7 sentence 4 concern how his interests fit together; the picture stops before Ms Wang's answer)."
+   ]
+  },
+  {
+   "id": "b4_u01_culture",
+   "file": "images/b4_u01_culture.png",
+   "unit": 1,
+   "block": "culture",
+   "anchor": "culture: 望子成龙 and choosing a name",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "D",
+   "style": "illustration",
+   "alt_zh": "一家三代人坐在一起，看着奶奶怀里的小宝宝，商量给孩子起名字。",
+   "alt_en": "Three generations sit together around a newborn in the grandmother's arms, talking over the baby's name.",
+   "purpose": "Shows the culture text's point that naming a child is a family affair, talked over for a long time, sometimes by a grandmother.",
+   "must_show": [
+    "a Chinese family of three generations around a table at home: a grandmother holding a newborn wrapped in a red blanket, the young parents leaning in, a grandfather listening",
+    "cups of tea on the table; warm lamplight; everyone looking at the baby, thoughtful and happy"
+   ],
+   "must_not_show": [
+    "any writing, paper with characters, dictionary pages or name lists",
+    "a dragon or dragon decoration",
+    "red envelopes with characters"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: Evening in a family living room: around a round wooden table sit a grandmother cradling a sleeping newborn in a soft red blanket, the baby's young mother and father leaning close on either side, and a grandfather in a cardigan listening with folded hands; cups of tea steam on the table; warm lamplight; the mood is quiet, serious and happy at once. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 4,
+   "position": "Right third of the culture box (57 mm); body_zh runs in the left two-thirds."
+  },
+  {
+   "id": "b4_u01_ext_reading",
+   "file": "images/b4_u01_ext_reading.png",
+   "unit": 1,
+   "block": "extension",
+   "anchor": "拓展阅读 王老师的两条路",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "王老师坐在窗前，翻看她的一大本画册：树、鸟和一条路。",
+   "alt_en": "Ms Wang sits by the window turning the pages of her big album of drawings: trees, birds and a road.",
+   "purpose": "The reading's closing image: the album Ms Wang keeps, 'not her past but half of her future'.",
+   "must_show": [
+    "Ms Wang seated by a window, a large old album open on her lap",
+    "simple pencil drawings on its pages: a tree, a bird, a road leading away",
+    "afternoon light, a few books on a shelf"
+   ],
+   "must_not_show": [
+    "any writing on the pages or book spines",
+    "Ms Wang as a child",
+    "a classroom"
+   ],
+   "characters": [
+    "wang_laoshi"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Characters (draw exactly as described): Ms Wang, a Chinese-Australian woman of about fifty, light-golden skin, chin-length straight black bob with a side parting and a few silver strands, warm, steady smile, small pearl stud earrings, wearing a soft jade-green knitted jumper and charcoal trousers, at home (no lanyard). Scene: Ms Wang at home in a quiet room, seated in an armchair by a window in late-afternoon light, a big, worn picture album open on her lap; on its pages are simple pencil drawings of a tree, a small bird and a road running away toward hills; she smiles at them; a shelf of books with plain spines behind her. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 5,
+   "position": "Right third of the 拓展阅读 (57 mm), beside its first paragraphs, inside the ink-framed extension panel.",
+   "answer_exposure": [
+    "Shows that Ms Wang drew (after-task 1: she wanted to be a painter at eight); stated in the reading."
+   ]
+  },
+  {
+   "id": "b4_u02_opener",
+   "file": "images/b4_u02_opener.png",
+   "unit": 2,
+   "block": "opener",
+   "anchor": "unit 2 opener",
+   "placement": "opener",
+   "aspect": "2:1",
+   "print_size_mm": [
+    216,
+    108
+   ],
+   "pixel_size": [
+    2551,
+    1276
+   ],
+   "size": "2551x1276",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "早上的火车上，每个人都在看自己的东西：手机、平板，还有一张报纸。",
+   "alt_en": "On the morning train everyone is looking at something: phones, a tablet, and one paper newspaper.",
+   "purpose": "Sets the unit's theme, the media people use every day, old and new side by side.",
+   "must_show": [
+    "the inside of a Melbourne suburban train carriage in the morning",
+    "Mingming looking at his phone, Xiaohong beside him with one earbud in, both in school uniform",
+    "across the aisle an older man reading a folded paper newspaper and a woman watching something on a tablet",
+    "suburbs passing in the windows"
+   ],
+   "must_not_show": [
+    "any legible text, headline, advertisement or logo (screens show only soft colour shapes; newspaper columns are grey blocks)",
+    "a news desk, microphone or TV studio (U2 listening and activity: 小小电视台)",
+    "a celebrity's real likeness"
+   ],
+   "characters": [
+    "mingming",
+    "xiaohong"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Wide 2:1 landscape image, edge to edge (it bleeds off the top, left and right of the page), a calm, spacious scene with one clear focus; keep the bottom sixth simple (ground, floor or water) because the unit title band sits just below it; keep faces at least 15 mm (about 180 px) in from the top, left and right edges. Characters (draw exactly as described): Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper, grey trousers and black school shoes (no crest, no badge); Xiaohong, a 15-year-old Chinese-Australian girl born in Beijing, light-golden skin, long straight black hair to the middle of her back tied in a low ponytail, one small red hair clip above her left ear, dark-brown eyes, round face with a calm, confident smile, slim and athletic, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper, navy school trousers and black school shoes (no crest, no badge). Scene: Morning inside a Melbourne suburban train: Mingming and Xiaohong sit side by side in school uniform, Mingming absorbed in his phone, Xiaohong with one earbud in, glancing at his screen; across the aisle an older man reads a folded paper newspaper whose columns are plain grey blocks, and a woman in a work jacket watches something on a tablet; through the windows red-roofed suburbs and gum trees blur past; the phone and tablet screens show only soft coloured shapes. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 6,
+   "position": "Top of the unit opener page, bleeding top, left and right; 216 × 108 mm, above the unit title band."
+  },
+  {
+   "id": "b4_u02_recite",
+   "file": "images/b4_u02_recite.png",
+   "unit": 2,
+   "block": "recite",
+   "anchor": "recite 题西林壁",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "庐山：横着看是一道长长的山岭，侧着看是一座高峰。诗人走在山里。",
+   "alt_en": "Mount Lu: seen side-on it is a long ridge, seen end-on a high peak. The poet walks inside the mountain.",
+   "purpose": "Helps students see the poem's idea (a ridge from one side, a peak from another; you cannot see the whole while you are inside it), which the 课文 reuses: 一个人只能看见山的一面.",
+   "must_show": [
+    "layered misty mountains: one long ridge and, beside it, the same range rising to a sharp peak",
+    "a small figure of a Song-dynasty scholar in a plain robe and soft cap on a path among the slopes, half hidden in mist"
+   ],
+   "must_not_show": [
+    "any writing or inscription",
+    "a temple sign",
+    "modern objects",
+    "Japanese elements"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: A Song-dynasty-style landscape of Mount Lu in soft ink-and-wash colours: layer upon layer of misty ridges; on the left the range runs as one long level ridge, on the right it rises into a sharp peak; on a narrow path among the lower slopes walks a small figure of a scholar in a plain grey robe and soft black cap, looking up, the mist around him; pines on the rocks. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 7,
+   "position": "Right third of the recite panel (57 mm), above gloss_en and the appreciation prompt; the poem's lines run in the left two-thirds."
+  },
+  {
+   "id": "b4_u02_text_scene",
+   "file": "images/b4_u02_text_scene.png",
+   "unit": 2,
+   "block": "text",
+   "anchor": "课文 真的还是假的",
+   "placement": "scene",
+   "aspect": "4:3",
+   "print_size_mm": [
+    88,
+    66
+   ],
+   "pixel_size": [
+    1039,
+    780
+   ],
+   "size": "1039x780",
+   "gen_batch": "B",
+   "style": "illustration",
+   "alt_zh": "星期一早上，明明把手机上的新闻给小红看。小红问：“是谁写的？”",
+   "alt_en": "Monday morning: Mingming shows Xiaohong the news on his phone. She asks who wrote it.",
+   "purpose": "Illustrates the article's opening moment, the question the whole text turns on.",
+   "must_show": [
+    "Mingming in school uniform holding his phone out to Xiaohong, eager",
+    "the phone screen showing a bright digital painting as abstract colour shapes, nothing readable",
+    "Xiaohong looking at it with one eyebrow raised, questioning, not unkind",
+    "a school corridor with lockers in the morning"
+   ],
+   "must_not_show": [
+    "any text, headline, like counts or numbers on the screen",
+    "a real person's likeness",
+    "a TV or TV station",
+    "a man selling computers (the text's later discovery)"
+   ],
+   "characters": [
+    "mingming",
+    "xiaohong"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. 4:3 landscape image that prints one column wide (about 9 cm): one clear moment, figures large in the frame, simple background, nothing important in small detail. Characters (draw exactly as described): Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper, grey trousers and black school shoes (no crest, no badge); Xiaohong, a 15-year-old Chinese-Australian girl born in Beijing, light-golden skin, long straight black hair to the middle of her back tied in a low ponytail, one small red hair clip above her left ear, dark-brown eyes, round face with a calm, confident smile, slim and athletic, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper, navy school trousers and black school shoes (no crest, no badge). Scene: Monday morning in a school corridor lined with lockers: Mingming, in uniform with his green backpack on one shoulder, holds his phone out toward Xiaohong with an eager face; the screen glows with a bright digital painting shown only as swirls of colour; Xiaohong, also in uniform, leans in, one eyebrow raised, about to ask a question; morning light along the corridor. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 8,
+   "position": "One column (88 mm) at the top of the outside column of the 课文; title, setting and the first lines run beside it.",
+   "answer_exposure": [
+    "Shows the news is on a phone, not TV (after-task 1; true/false item 7 sentence 1); stated in the 课文."
+   ]
+  },
+  {
+   "id": "b4_u02_culture",
+   "file": "images/b4_u02_culture.png",
+   "unit": 2,
+   "block": "culture",
+   "anchor": "culture: 春晚 the Spring Festival Gala",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "D",
+   "style": "illustration",
+   "alt_zh": "除夕晚上，一家人一边看春晚，一边包饺子。",
+   "alt_en": "New Year's Eve: a family folds dumplings while the Spring Festival Gala plays on the television.",
+   "purpose": "Shows the custom the culture text describes: the whole family in front of the TV on 除夕, folding dumplings, someone on a phone.",
+   "must_show": [
+    "a family of three generations at a table folding dumplings, flour and a tray of dumplings",
+    "a television in the background showing a stage with dancers in red (no writing)",
+    "a teenager glancing at a phone",
+    "winter indoors in northern China: sweaters, frost on the window"
+   ],
+   "must_not_show": [
+    "any writing, couplet characters, 福 character, logo, channel badge or clock numbers",
+    "snow falling indoors or a Melbourne setting"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: New Year's Eve in a family flat in northern China in winter: grandparents, parents and a teenage grandson sit around a table folding dumplings, flour on the board and a tray of neat dumplings in front of them; behind them a television shows a bright stage with dancers in red costumes; the teenager glances at his phone while his grandmother laughs at the show; frost on the dark window; plain red paper decorations with no writing; warm light. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 9,
+   "position": "Right third of the culture box (57 mm); body_zh runs in the left two-thirds."
+  },
+  {
+   "id": "b4_u02_ext_reading",
+   "file": "images/b4_u02_ext_reading.png",
+   "unit": 2,
+   "block": "extension",
+   "anchor": "拓展阅读 我家的三个人",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "一家三个人，看的东西都不一样：爷爷看电视新闻，妈妈看手机上的电视剧，“我”看短视频。",
+   "alt_en": "Three people in one family, three different screens: grandpa watches the TV news, mum a drama on her phone, the narrator short videos.",
+   "purpose": "Lets students see the reading's contrast at a glance: three generations, three ways of taking in media.",
+   "must_show": [
+    "an evening living room: a grandfather of about seventy in an armchair facing a TV",
+    "a mother on the sofa watching her phone",
+    "a teenager (the unnamed narrator) lying on the rug scrolling, seen from behind so the face is not shown"
+   ],
+   "must_not_show": [
+    "any text or numbers on screens",
+    "the narrator's face (the narrator is unnamed and is not Mingming)",
+    "a celebrity likeness"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: An ordinary living room in the evening: a grandfather of about seventy sits upright in an armchair watching the TV news (the screen shows only a newsreader's shape); a mother of about forty-five curls on the sofa watching a drama on her phone; in the foreground a teenager lies on the rug, seen from behind, scrolling short videos; three separate pools of screen light. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 10,
+   "position": "Right third of the 拓展阅读 (57 mm), beside its first paragraphs, inside the ink-framed extension panel."
+  },
+  {
+   "id": "b4_u03_opener",
+   "file": "images/b4_u03_opener.png",
+   "unit": 3,
+   "block": "opener",
+   "anchor": "unit 3 opener",
+   "placement": "opener",
+   "aspect": "2:1",
+   "print_size_mm": [
+    216,
+    108
+   ],
+   "pixel_size": [
+    2551,
+    1276
+   ],
+   "size": "2551x1276",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "星期六早上，社区里的人一起在小河边种树，明明和小红也来了。",
+   "alt_en": "Saturday morning: people from the neighbourhood plant trees along a creek together; Mingming and Xiaohong are there too.",
+   "purpose": "Sets the unit's theme, people taking responsibility for their community, without showing the 课文's own solution.",
+   "must_show": [
+    "a community planting day along a creek in a Melbourne park: people of many ages and backgrounds",
+    "Mingming and Xiaohong in gardening gloves carrying native seedlings in tubes",
+    "an older volunteer showing how to plant; spades, a wheelbarrow of mulch"
+   ],
+   "must_not_show": [
+    "any text, sign, banner or logo",
+    "picking up rubbish at a school gate (the 课文's own ending)",
+    "bins with paper notes on them (U3 listening answer)",
+    "protest signs or flags"
+   ],
+   "characters": [
+    "mingming",
+    "xiaohong"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Wide 2:1 landscape image, edge to edge (it bleeds off the top, left and right of the page), a calm, spacious scene with one clear focus; keep the bottom sixth simple (ground, floor or water) because the unit title band sits just below it; keep faces at least 15 mm (about 180 px) in from the top, left and right edges. Characters (draw exactly as described): Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a mustard-yellow crew-neck T-shirt under an open navy zip hoodie, dark-blue jeans and white sneakers, with a well-worn green backpack; Xiaohong, a 15-year-old Chinese-Australian girl born in Beijing, light-golden skin, long straight black hair to the middle of her back tied in a low ponytail, one small red hair clip above her left ear, dark-brown eyes, round face with a calm, confident smile, slim and athletic (a runner), a little shorter than Mingming, wearing a brick-red zip-up jacket over a white T-shirt, dark jeans and white running shoes. Scene: A bright Saturday morning on the grassy bank of a creek in a Melbourne park: a community planting day; people of many ages and backgrounds kneel and dig among rows of new native seedlings; in the middle Mingming and Xiaohong, in gardening gloves, carry trays of seedlings in tubes while an older volunteer in a broad hat shows them how deep to plant; a wheelbarrow of mulch, spades, river red gums along the water. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 11,
+   "position": "Top of the unit opener page, bleeding top, left and right; 216 × 108 mm, above the unit title band."
+  },
+  {
+   "id": "b4_u03_text_scene",
+   "file": "images/b4_u03_text_scene.png",
+   "unit": 3,
+   "block": "text",
+   "anchor": "课文 这是谁的责任",
+   "placement": "scene",
+   "aspect": "4:3",
+   "print_size_mm": [
+    88,
+    66
+   ],
+   "pixel_size": [
+    1039,
+    780
+   ],
+   "size": "1039x780",
+   "gen_batch": "B",
+   "style": "illustration",
+   "alt_zh": "讨论的时候，明明和小红看法不一样。王老师举起手说：“请等一下。”",
+   "alt_en": "During the discussion Mingming and Xiaohong disagree. Ms Wang raises a hand: 'Wait a moment, please.'",
+   "purpose": "Shows the 课文's turning point: a disagreement kept respectful, and Ms Wang's first rule of discussion.",
+   "must_show": [
+    "Mingming leaning forward mid-sentence, Xiaohong turned toward him, firm but calm",
+    "Ms Wang at the front with one hand gently raised to pause them",
+    "two classmates listening",
+    "a large blank sheet pinned to the board"
+   ],
+   "must_not_show": [
+    "anger, shouting or finger-pointing",
+    "any writing on the sheet or board",
+    "rubbish or bins in the classroom"
+   ],
+   "characters": [
+    "wang_laoshi",
+    "mingming",
+    "xiaohong",
+    "classmate_a",
+    "classmate_d"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. 4:3 landscape image that prints one column wide (about 9 cm): one clear moment, figures large in the frame, simple background, nothing important in small detail. Characters (draw exactly as described): Ms Wang, the class's Chinese teacher, a Chinese-Australian woman of about fifty, light-golden skin, chin-length straight black bob with a side parting and a few silver strands, warm, steady smile, small pearl stud earrings, wearing a jade-green cardigan over a cream blouse, charcoal trousers and flat black shoes, with a lanyard holding a blank card; Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a mustard-yellow crew-neck T-shirt under an open navy zip hoodie, dark-blue jeans and white sneakers, with a well-worn green backpack; Xiaohong, a 15-year-old Chinese-Australian girl born in Beijing, light-golden skin, long straight black hair to the middle of her back tied in a low ponytail, one small red hair clip above her left ear, dark-brown eyes, round face with a calm, confident smile, slim and athletic (a runner), a little shorter than Mingming, wearing a brick-red zip-up jacket over a white T-shirt, dark jeans and white running shoes; a 14-year-old classmate boy of Chinese heritage, light-golden skin, short black hair, round black-framed glasses, wearing a grey crew-neck jumper with a thin red stripe across the chest and blue jeans; a 14-year-old classmate girl of Anglo-Australian heritage, fair skin, freckles, red-blonde curly hair in a high ponytail, wearing a lilac jumper and jeans. Scene: A Saturday Chinese class with desks pushed into a circle: Mingming leans forward, one hand open, mid-sentence; across from him Xiaohong has turned in her chair, arms folded, calm and firm; Ms Wang stands by the board with one hand gently raised, palm out, smiling, to pause them; two classmates watch with interest; a large blank sheet of paper is pinned to the board. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 12,
+   "position": "One column (88 mm) at the top of the outside column of the 课文; title, setting and the first lines run beside it."
+  },
+  {
+   "id": "b4_u03_culture",
+   "file": "images/b4_u03_culture.png",
+   "unit": 3,
+   "block": "culture",
+   "anchor": "culture: 垃圾分类 rubbish sorting in Shanghai",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "D",
+   "style": "illustration",
+   "alt_zh": "上海的小区里，四个垃圾桶放在一起，志愿者在旁边教一位老人怎么分。",
+   "alt_en": "In a Shanghai housing estate four bins stand together, and a volunteer shows an older resident how to sort.",
+   "purpose": "Shows the four-bin system and the volunteers who stood by the bins teaching residents, as the culture text describes.",
+   "must_show": [
+    "four bins side by side in Shanghai's colours: brown (wet waste), blue (recyclables), red (hazardous), black (dry waste)",
+    "a volunteer in a plain vest beside them guiding an older resident who holds a bag of food scraps toward the brown bin",
+    "apartment blocks of a residential estate behind, morning"
+   ],
+   "must_not_show": [
+    "any text, label, icon or symbol on the bins or vest",
+    "paper notes taped to bins (U3 listening answer)",
+    "Australian wheelie bins in this picture"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: Morning at the bin station of a Shanghai residential estate: four sturdy bins stand in a row, coloured brown, blue, red and black, with no writing on them; a young volunteer in a plain green vest stands beside them and gestures toward the brown bin, smiling, while an older woman holding a small bag of vegetable peelings listens; mid-rise apartment blocks and plane trees behind. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 13,
+   "position": "Right third of the culture box (57 mm); body_zh runs in the left two-thirds."
+  },
+  {
+   "id": "b4_u03_ext_reading",
+   "file": "images/b4_u03_ext_reading.png",
+   "unit": 3,
+   "block": "extension",
+   "anchor": "拓展阅读 星期六的食物银行",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "冬天的星期六早上，在食物银行，“我”把米和面一袋一袋放好；一位老人说谢谢。",
+   "alt_en": "A winter Saturday at the food bank: the narrator packs rice and flour bag by bag; an older man says thank you.",
+   "purpose": "Makes the reading's setting concrete for students who have never been to a food bank, and its key moment: looking someone in the eye.",
+   "must_show": [
+    "a long table in a community hall with sacks of rice and flour and paper bags",
+    "a teenage volunteer (the unnamed narrator) seen three-quarters from behind, handing a filled bag across the table",
+    "an older man receiving it and meeting the teenager's eyes with a nod of thanks; winter coats"
+   ],
+   "must_not_show": [
+    "any text or logo on sacks and bags",
+    "the narrator's face (unnamed; not Mingming or Xiaohong)",
+    "anything that makes the visitors look pitiful or ashamed",
+    "snow"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: A Melbourne community hall on a cold winter Saturday morning: a long trestle table stacked with sacks of rice and flour and rows of filled paper bags; a teenage volunteer, seen three-quarters from behind, holds out a heavy bag across the table; an older man in a wool coat takes it and meets the teenager's eyes with a quiet nod; a mother volunteer packs bags further along; warm light through tall windows, breath faintly visible. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 14,
+   "position": "Right third of the 拓展阅读 (57 mm), beside its first paragraphs, inside the ink-framed extension panel."
+  },
+  {
+   "id": "b4_u04_opener",
+   "file": "images/b4_u04_opener.png",
+   "unit": 4,
+   "block": "opener",
+   "anchor": "unit 4 opener",
+   "placement": "opener",
+   "aspect": "2:1",
+   "print_size_mm": [
+    216,
+    108
+   ],
+   "pixel_size": [
+    2551,
+    1276
+   ],
+   "size": "2551x1276",
+   "gen_batch": "C",
+   "style": "photo",
+   "alt_zh": "秋天的长城，在山上一直走到很远的地方。",
+   "alt_en": "The Great Wall in autumn, running along the mountain ridges into the distance.",
+   "purpose": "Sets the unit's theme, Chinese history that can still be seen and walked; the Great Wall is used in item 6 (长城不但……而且……).",
+   "must_show": [
+    "the Great Wall winding along steep mountain ridges in autumn colours",
+    "watchtowers",
+    "soft morning light, haze in the far valleys",
+    "at most a few tiny visitors far away"
+   ],
+   "must_not_show": [
+    "any text, sign or graffiti",
+    "crowds or people close up",
+    "cable cars or modern buildings"
+   ],
+   "characters": [],
+   "prompt": "Documentary editorial photograph for a senior secondary Chinese-language textbook: natural daylight, true colours, accurate real-world detail, 35 mm lens look, calm composition with one clear focus, nothing staged or glossy. Wide 2:1 landscape image, edge to edge (it bleeds off the top, left and right of the page), a calm, spacious scene with one clear focus; keep the bottom sixth simple (ground, floor or water) because the unit title band sits just below it; keep faces at least 15 mm (about 180 px) in from the top, left and right edges. Scene: The Great Wall at Mutianyu in mid-autumn, seen from a high point: the wall and its square watchtowers follow the crest of steep ridges into the far distance, the hillsides red, orange and gold; soft morning light, haze in the valleys; two or three tiny visitors far along the wall for scale. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "illustration, painting, drawing, cartoon, oversaturated, HDR, text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, 3D render, CGI, anime, manga, chibi, oversized eyes, childish cartoon style, toddler proportions, cutesy, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, glossy advertising look, neon colours, cluttered background, snow",
+   "order": 15,
+   "position": "Top of the unit opener page, bleeding top, left and right; 216 × 108 mm, above the unit title band.",
+   "source_note": "A licensed real photograph of this site (with credit in the imprint) is better than a generated one; the prompt is here if you generate it. Never present a generated picture of a real place as a photograph in a caption."
+  },
+  {
+   "id": "b4_u04_text_scene",
+   "file": "images/b4_u04_text_scene.png",
+   "unit": 4,
+   "block": "text",
+   "anchor": "课文 我们为什么要学历史",
+   "placement": "scene",
+   "aspect": "4:3",
+   "print_size_mm": [
+    88,
+    66
+   ],
+   "pixel_size": [
+    1039,
+    780
+   ],
+   "size": "1039x780",
+   "gen_batch": "B",
+   "style": "illustration",
+   "alt_zh": "唐朝的长安：从西边来的商人牵着骆驼，带着丝绸走在街上。",
+   "alt_en": "Tang-dynasty Chang'an: merchants from the west lead camels laden with silk along the street.",
+   "purpose": "Helps students picture what Ms Wang describes: the Silk Road reaching Chang'an, a city with many foreigners in its streets.",
+   "must_show": [
+    "a Tang-dynasty Chang'an market street",
+    "two Bactrian camels laden with bolts of silk led by Central Asian (Sogdian) merchants in pointed felt caps and belted kaftans",
+    "Tang townspeople in round-collared robes and soft black futou caps; a woman in a high-waisted Tang dress",
+    "wooden shopfronts with plain cloth banners; a musician with a pipa"
+   ],
+   "must_not_show": [
+    "any writing on banners or shopfronts",
+    "Ming or Qing clothing, queues",
+    "Japanese or Korean dress or buildings",
+    "terracotta warriors (they belong to the Qin, not the Tang)"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. 4:3 landscape image that prints one column wide (about 9 cm): one clear moment, figures large in the frame, simple background, nothing important in small detail. Scene: A busy, sunlit market street in Tang-dynasty Chang'an: two Bactrian camels heavy with bolts of coloured silk are led by bearded Central Asian merchants in pointed felt caps and belted kaftans; Tang townspeople in round-collared robes and soft black futou caps turn to look; a woman in a high-waisted Tang dress and shawl buys cloth; a musician plays a pipa by a wooden shopfront hung with plain cloth banners; tiled roofs and a city wall beyond. Historical reconstruction, accurate Tang detail. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 16,
+   "position": "One column (88 mm) at the top of the outside column of the 课文; title, setting and the first lines run beside it.",
+   "answer_exposure": [
+    "Shows foreigners in Tang Chang'an's streets: true/false item 7 sentence 6 (唐朝的长安，街上没有外国人 ✗) and after-task 3; both stated in the 课文."
+   ]
+  },
+  {
+   "id": "b4_u04_culture",
+   "file": "images/b4_u04_culture.png",
+   "unit": 4,
+   "block": "culture",
+   "anchor": "culture: 兵马俑 the Terracotta Army",
+   "placement": "scene",
+   "aspect": "4:3",
+   "print_size_mm": [
+    88,
+    66
+   ],
+   "pixel_size": [
+    1039,
+    780
+   ],
+   "size": "1039x780",
+   "gen_batch": "D",
+   "style": "photo",
+   "alt_zh": "兵马俑：一排一排的兵站在一起，每一个的脸都不一样。",
+   "alt_en": "The Terracotta Army: rank upon rank of soldiers, and no two faces alike.",
+   "purpose": "Shows what the culture text says is most remarkable: eight thousand figures, no two alike.",
+   "must_show": [
+    "the ranks of terracotta warriors in Pit 1 near Xi'an, grey-brown clay",
+    "three or four figures in the foreground close enough to see different faces, moustaches and hair knots",
+    "the earthen partition walls of the pit"
+   ],
+   "must_not_show": [
+    "any visitors (U4 listening: a child and father at the museum)",
+    "text, signs or barriers",
+    "bright repainted colours"
+   ],
+   "characters": [],
+   "prompt": "Documentary editorial photograph for a senior secondary Chinese-language textbook: natural daylight, true colours, accurate real-world detail, 35 mm lens look, calm composition with one clear focus, nothing staged or glossy. 4:3 landscape image that prints one column wide (about 9 cm): one clear moment, figures large in the frame, simple background, nothing important in small detail. Scene: Inside Pit 1 of the Terracotta Army near Xi'an: long ranks of grey-brown clay soldiers stand in earthen corridors, receding into the distance; in the foreground three or four warriors are close enough to show that each face is different: one with a moustache, one young and round-faced, one with his hair in a side topknot; soft, even light from the hall roof; no people. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "illustration, painting, drawing, cartoon, oversaturated, HDR, text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, 3D render, CGI, anime, manga, chibi, oversized eyes, childish cartoon style, toddler proportions, cutesy, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, glossy advertising look, neon colours, cluttered background, snow",
+   "order": 17,
+   "position": "One column (88 mm) beside the culture text; body_zh runs in the other column.",
+   "source_note": "A licensed real photograph of this site (with credit in the imprint) is better than a generated one; the prompt is here if you generate it. Never present a generated picture of a real place as a photograph in a caption."
+  },
+  {
+   "id": "b4_u04_ext_reading",
+   "file": "images/b4_u04_ext_reading.png",
+   "unit": 4,
+   "block": "extension",
+   "anchor": "拓展阅读 奶奶的一块丝绸",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "奶奶的手里拿着一块旧的红绸子，上面有几个小口子。",
+   "alt_en": "Grandma's hands holding an old piece of red silk with a few small tears.",
+   "purpose": "The reading turns on one object; the picture shows it, small, worn and precious, in a grandmother's hands.",
+   "must_show": [
+    "close-up of an older woman's hands holding a small, faded red silk cloth with a few small tears",
+    "a small cloth pouch open on a wooden table",
+    "soft window light"
+   ],
+   "must_not_show": [
+    "faces",
+    "any writing or embroidered characters",
+    "a museum display case"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: Close-up on a wooden table by a window: an older woman's hands, lined and gentle, hold up a small square of faded red silk with a few small tears near one edge; a little cloth pouch it was kept in lies open beside it; soft daylight brings out the sheen of the silk; only the hands and the sleeve cuffs of a cardigan are visible. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 18,
+   "position": "Right third of the 拓展阅读 (57 mm), beside its first paragraphs, inside the ink-framed extension panel."
+  },
+  {
+   "id": "b4_u05_opener",
+   "file": "images/b4_u05_opener.png",
+   "unit": 5,
+   "block": "opener",
+   "anchor": "unit 5 opener",
+   "placement": "opener",
+   "aspect": "2:1",
+   "print_size_mm": [
+    216,
+    108
+   ],
+   "pixel_size": [
+    2551,
+    1276
+   ],
+   "size": "2551x1276",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "学校的职业日：同学们在问各种工作的人，明明在看动画，小红在和一位老师说话。",
+   "alt_en": "Careers day at school: students question people from many jobs; Mingming looks at animation, Xiaohong talks to a teacher.",
+   "purpose": "Sets the unit's theme, study and work, and the different roads to a job (university or a trade, U1 课文 and U5 culture).",
+   "must_show": [
+    "a school gym set up for a careers day with simple stalls",
+    "a nurse in scrubs, a young electrician apprentice at a wiring board, a chef in whites, a university student with a laptop",
+    "Mingming leaning in to watch an animator draw on a tablet",
+    "Xiaohong talking with a teacher beside a table of children's books"
+   ],
+   "must_not_show": [
+    "any text, banner, logo, price or sign",
+    "a job interview with a panel or three candidates (U5 listening)",
+    "a bakery counter (the extension reading)",
+    "a bookshop (the 课文)"
+   ],
+   "characters": [
+    "mingming",
+    "xiaohong"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Wide 2:1 landscape image, edge to edge (it bleeds off the top, left and right of the page), a calm, spacious scene with one clear focus; keep the bottom sixth simple (ground, floor or water) because the unit title band sits just below it; keep faces at least 15 mm (about 180 px) in from the top, left and right edges. Characters (draw exactly as described): Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper, grey trousers and black school shoes (no crest, no badge); Xiaohong, a 15-year-old Chinese-Australian girl born in Beijing, light-golden skin, long straight black hair to the middle of her back tied in a low ponytail, one small red hair clip above her left ear, dark-brown eyes, round face with a calm, confident smile, slim and athletic, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper, navy school trousers and black school shoes (no crest, no badge). Scene: A school gym set up for careers day, students in uniform moving between simple stalls with plain coloured tablecloths and blank banners: a nurse in scrubs shows a stethoscope, a young apprentice electrician in work clothes demonstrates a wiring board, a chef in whites talks with his hands; in the centre Mingming leans in to watch a young animator sketching on a drawing tablet; to the right Xiaohong talks with a smiling primary-school teacher beside a table of picture books. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 19,
+   "position": "Top of the unit opener page, bleeding top, left and right; 216 × 108 mm, above the unit title band."
+  },
+  {
+   "id": "b4_u05_text_scene",
+   "file": "images/b4_u05_text_scene.png",
+   "unit": 5,
+   "block": "text",
+   "anchor": "课文 这份工作适合谁",
+   "placement": "scene",
+   "aspect": "4:3",
+   "print_size_mm": [
+    88,
+    66
+   ],
+   "pixel_size": [
+    1039,
+    780
+   ],
+   "size": "1039x780",
+   "gen_batch": "B",
+   "style": "illustration",
+   "alt_zh": "明明站在书店门口，手里拿着他的申请信，在看窗上的招聘启事。",
+   "alt_en": "Mingming stands at the bookshop door with his application letter, reading the notice in the window.",
+   "purpose": "Shows the situation the letter comes from: a weekend job notice in a local bookshop window and a fifteen-year-old deciding to apply.",
+   "must_show": [
+    "Mingming in summer clothes outside a small independent bookshop on a suburban shopping strip",
+    "an envelope in his hand",
+    "a sheet of paper taped inside the shop window (blank, faint grey lines only)",
+    "books displayed in the window with plain coloured covers"
+   ],
+   "must_not_show": [
+    "any text on the notice, envelope, shop sign or book covers",
+    "the shop owner or an interview",
+    "prices or money"
+   ],
+   "characters": [
+    "mingming"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. 4:3 landscape image that prints one column wide (about 9 cm): one clear moment, figures large in the frame, simple background, nothing important in small detail. Characters (draw exactly as described): Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a mustard-yellow T-shirt, navy shorts and white sneakers (summer, no hoodie). Scene: A summer Saturday on a suburban shopping strip in Melbourne: Mingming, in his mustard-yellow T-shirt and navy shorts, stands outside a small independent bookshop with a green-painted shopfront, holding a white envelope in one hand; he reads a sheet of paper taped inside the window, which shows only faint grey lines; the window display is stacked with books in plain coloured covers; a striped awning casts shade; bright light on the footpath. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 20,
+   "position": "One column (88 mm) at the top of the outside column of the 课文; title, setting and the first lines run beside it."
+  },
+  {
+   "id": "b4_u05_culture",
+   "file": "images/b4_u05_culture.png",
+   "unit": 5,
+   "block": "culture",
+   "anchor": "culture: 科举 the imperial examinations",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "D",
+   "style": "illustration",
+   "alt_zh": "古代的考场：一间一间的小号房里，考生都在写文章。",
+   "alt_en": "An imperial examination hall: in row upon row of tiny cells, candidates write their essays.",
+   "purpose": "Lets students picture 科举 and 十年寒窗 as the culture text describes them: one great examination, and men sitting it alone in tiny cells.",
+   "must_show": [
+    "a Ming-dynasty examination compound: a long lane between rows of narrow open-fronted brick cells",
+    "in each cell one candidate in a long robe and square scholar's cap writing at a plank desk",
+    "an examiner in a dark official robe walking the lane"
+   ],
+   "must_not_show": [
+    "any writing that can be read, plaques or banners with characters",
+    "Qing queues or Qing hats",
+    "women candidates (historically women were barred, as the text says)",
+    "Japanese or Korean elements"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: Inside a Ming-dynasty provincial examination compound: a long, narrow lane runs between two rows of tiny open-fronted brick cells under tiled eaves; in each cell sits one candidate in a long blue-grey robe and square black scholar's cap, bent over a plank desk, brush in hand, an ink stone and a water jar beside him; an examiner in a dark official robe and winged cap walks slowly down the lane; muted daylight; historical reconstruction, accurate Ming detail. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 21,
+   "position": "Right third of the culture box (57 mm); body_zh runs in the left two-thirds."
+  },
+  {
+   "id": "b4_u05_ext_reading",
+   "file": "images/b4_u05_ext_reading.png",
+   "unit": 5,
+   "block": "extension",
+   "anchor": "拓展阅读 第一天上班",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "星期六上午的面包店里，新来的店员把面包递给客人，小红的妈妈在一旁看着。",
+   "alt_en": "Saturday morning in the bakery: the new shop assistant hands a customer her bread while Xiaohong's mum looks on.",
+   "purpose": "Makes the narrator's first job concrete: a small local bakery, a customer, and a kind owner watching.",
+   "must_show": [
+    "a small suburban bakery counter with shelves of loaves",
+    "a teenage assistant (the unnamed narrator) seen three-quarters from behind, handing a paper bag of bread to an older customer",
+    "Xiaohong's mum, the owner, in an apron near the shelves, watching kindly"
+   ],
+   "must_not_show": [
+    "any text, prices or logos",
+    "the narrator's face (unnamed)",
+    "Xiaohong (she is not in the reading)",
+    "money being counted"
+   ],
+   "characters": [
+    "xh_mama"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Characters (draw exactly as described): Xiaohong's mum, a Chinese woman in her late forties, light-golden skin, black hair in a low bun with a few grey strands, gentle smile, wearing a soft rose-pink blouse and black trousers under a plain cream baker's apron (no writing on it). Scene: A small, warm suburban bakery on a Saturday morning: wooden shelves of crusty loaves and buns; behind the counter a teenage shop assistant in an apron, seen three-quarters from behind, hands a paper bag of bread across to an older woman customer; by the shelves Xiaohong's mum, the owner, watches with an encouraging half-smile, arms loosely folded. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 22,
+   "position": "Right third of the 拓展阅读 (57 mm), beside its first paragraphs, inside the ink-framed extension panel."
+  },
+  {
+   "id": "b4_u06_opener",
+   "file": "images/b4_u06_opener.png",
+   "unit": 6,
+   "block": "opener",
+   "anchor": "unit 6 opener",
+   "placement": "opener",
+   "aspect": "2:1",
+   "print_size_mm": [
+    216,
+    108
+   ],
+   "pixel_size": [
+    2551,
+    1276
+   ],
+   "size": "2551x1276",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "夏天，明明一家在公园的大树下野餐，桌布上有饺子，也有三明治和西瓜。",
+   "alt_en": "Summer: Mingming's family picnics under a great old tree in the park, with dumplings, sandwiches and watermelon on the rug.",
+   "purpose": "Sets the unit's theme, identity made of two sides, and the 课文's image of roots: a family of mixed heritage under a tree whose roots show.",
+   "must_show": [
+    "a huge old Moreton Bay fig in a Melbourne park with great roots spreading over the ground",
+    "Mingming's family on a picnic rug in its shade: dad, mum, older brother, Xiaoming (10) and Mingming",
+    "on the rug: dumplings in a bamboo steamer beside sandwiches, watermelon and a pavlova"
+   ],
+   "must_not_show": [
+    "any text",
+    "flags",
+    "Mingming's grandparents (they live in China, U8)",
+    "Xiaohong's family",
+    "snow"
+   ],
+   "characters": [
+    "mm_baba",
+    "mm_mama",
+    "mm_gege",
+    "mingming",
+    "mm_didi"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Wide 2:1 landscape image, edge to edge (it bleeds off the top, left and right of the page), a calm, spacious scene with one clear focus; keep the bottom sixth simple (ground, floor or water) because the unit title band sits just below it; keep faces at least 15 mm (about 180 px) in from the top, left and right edges. Characters (draw exactly as described): Mingming's dad, a Chinese-Australian man in his late forties whose family comes from Guangdong, light-golden skin, short neat black hair greying at the temples, rectangular dark-framed glasses, clean-shaven, tall and slim, wearing a navy polo shirt and beige chinos; Mingming's mum, an Anglo-Australian woman in her late forties, fair skin with light freckles, shoulder-length wavy light-brown hair with a little grey, worn in a low loose ponytail, grey-green eyes, warm smile, wearing a coral-pink short-sleeved linen top, blue jeans and a thin gold necklace; Mingming's older brother, a 19-year-old young man of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, slightly wavy dark-brown hair, half a head taller than Mingming, a short neat beard line, wearing a plain grey T-shirt and black shorts (summer); Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a mustard-yellow T-shirt, navy shorts and white sneakers (summer, no hoodie); Xiaoming, Mingming's little brother, a 10-year-old boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, round cheeks, soft straight dark-brown hair with a fringe, wearing a plain orange T-shirt and green shorts. Scene: A hot summer afternoon in a Melbourne park: under the wide canopy of an enormous old Moreton Bay fig, whose great roots spread over the ground like rivers, Mingming's family sits on a picnic rug; his dad lifts the lid of a bamboo steamer of dumplings, his mum cuts a pavlova, his older brother hands out watermelon, Xiaoming sits on a root with a sandwich, and Mingming leans back on his hands laughing; dappled light, lawns and other picnickers far behind. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 23,
+   "position": "Top of the unit opener page, bleeding top, left and right; 216 × 108 mm, above the unit title band."
+  },
+  {
+   "id": "b4_u06_recite",
+   "file": "images/b4_u06_recite.png",
+   "unit": 6,
+   "block": "recite",
+   "anchor": "recite 九月九日忆山东兄弟",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "重阳节，兄弟们登上高处，每个人都插着茱萸，可是少了一个人。",
+   "alt_en": "Double Ninth: the brothers climb the heights, each wearing a sprig of zhuyu, but one is missing.",
+   "purpose": "Shows the custom the poem depends on (climbing high on the Double Ninth wearing zhuyu sprigs), which Melbourne students will not have seen, and the gap in the line.",
+   "must_show": [
+    "three brothers in Tang-dynasty dress on a hilltop path in autumn",
+    "each wearing a sprig of zhuyu (small clusters of red berries) in his hair or at his belt",
+    "a clear gap in their line, as if one person is missing",
+    "chrysanthemums by the path, hills beyond"
+   ],
+   "must_not_show": [
+    "any writing",
+    "a fourth brother",
+    "Japanese or Korean dress",
+    "the poet himself among them (he is far away)"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: A Tang-dynasty autumn hillside on the Double Ninth festival: three brothers in round-collared robes climb a path toward the summit, each with a sprig of zhuyu, small clusters of bright red berries, tucked in his hair or at his belt; one looks back down the path; there is an empty space in their line where a fourth person would walk; yellow chrysanthemums by the path, layered blue hills beyond; soft ink-and-colour style. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 24,
+   "position": "Right third of the recite panel (57 mm), above gloss_en and the appreciation prompt; the poem's lines run in the left two-thirds."
+  },
+  {
+   "id": "b4_u06_text_scene",
+   "file": "images/b4_u06_text_scene.png",
+   "unit": 6,
+   "block": "text",
+   "anchor": "课文 你是哪里人",
+   "placement": "scene",
+   "aspect": "4:3",
+   "print_size_mm": [
+    88,
+    66
+   ],
+   "pixel_size": [
+    1039,
+    780
+   ],
+   "size": "1039x780",
+   "gen_batch": "B",
+   "style": "illustration",
+   "alt_zh": "学校运动会上，旁边的同学问明明：“你是哪里人？”明明一下子说不出话来。",
+   "alt_en": "At the school sports carnival a schoolmate asks Mingming, 'Where are you from?' and Mingming cannot find the words.",
+   "purpose": "Shows the moment the essay starts from: an ordinary, friendly question that leaves Mingming lost for words.",
+   "must_show": [
+    "the edge of a school athletics track on carnival day",
+    "Mingming in his green house polo waiting for his race, turned toward a schoolmate",
+    "the schoolmate (blue house polo) asking casually, friendly and curious",
+    "Mingming's mouth slightly open, lost for words",
+    "other students warming up in the background"
+   ],
+   "must_not_show": [
+    "hostility, mockery or anyone laughing at him",
+    "flags or anything that labels nationality",
+    "race bibs, numbers or any text",
+    "Xiaohong (she is not at this event in the text)"
+   ],
+   "characters": [
+    "mingming",
+    "schoolmate"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. 4:3 landscape image that prints one column wide (about 9 cm): one clear moment, figures large in the frame, simple background, nothing important in small detail. Characters (draw exactly as described): Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a plain green sports-house polo shirt, navy sports shorts and running shoes (no number bib, no logo); a 15-year-old schoolmate boy with light olive skin, short wavy brown hair and an easy-going face, wearing a plain blue sports-house polo shirt, navy sports shorts and running shoes (no number bib, no logo). Scene: A sunny school sports carnival on a grass athletics oval: at the edge of the white-lined track Mingming, in a green house polo and navy shorts, stretches one arm while he waits for his race; a schoolmate in a blue house polo, standing beside him, has just asked him something in a casual, curious way; Mingming has turned toward him, mouth slightly open, searching for words; other students jog and stretch behind them; a plain marquee in the distance. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 25,
+   "position": "One column (88 mm) at the top of the outside column of the 课文; title, setting and the first lines run beside it.",
+   "answer_exposure": [
+    "Shows the question was asked at the sports carnival (after-task 1; true/false item 7 sentence 1); stated in the 课文."
+   ]
+  },
+  {
+   "id": "b4_u06_culture",
+   "file": "images/b4_u06_culture.png",
+   "unit": 6,
+   "block": "culture",
+   "anchor": "culture: 新金山 the walk from Robe to the goldfields",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "D",
+   "style": "illustration",
+   "alt_zh": "一八五〇年代，从中国来的人在罗布上岸，走四百多公里路去金矿。",
+   "alt_en": "In the 1850s Chinese gold-seekers landed at Robe and walked more than four hundred kilometres to the goldfields.",
+   "purpose": "Shows the culture text's history: Guangdong men who, to avoid Victoria's poll tax, landed at Robe and walked to the goldfields.",
+   "must_show": [
+    "a line of Chinese gold-seekers walking single file along a sandy track through South Australian coastal scrub",
+    "belongings and rolled bedding carried on bamboo shoulder poles",
+    "period dress as in 1850s goldfields sketches: loose dark cotton jackets and trousers, cloth shoes, some broad woven hats, hair in the Qing-era queue that the law then required",
+    "faces drawn plainly and with dignity: tired, determined",
+    "a wide, empty landscape and big sky"
+   ],
+   "must_not_show": [
+    "caricature, exaggerated features or comic poses",
+    "chains, whips or overseers",
+    "any text",
+    "gold nuggets or mining scenes (this is the journey)"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: A documentary-style historical painting, 1857: a long line of Chinese gold-seekers from Guangdong walks single file along a pale sandy track through low coastal scrub, saltbush and she-oaks in South Australia, heading inland; each man carries his belongings and a rolled bedding bundle hung from a bamboo shoulder pole; they wear loose dark cotton jackets and trousers and cloth shoes, some with broad woven hats against the sun, their hair in the long braided queue of the Qing era; the nearest faces are clear, tired and determined; a vast pale sky and distant low hills; dignified, accurate, never caricatured. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 26,
+   "position": "Right third of the culture box (57 mm); body_zh runs in the left two-thirds."
+  },
+  {
+   "id": "b4_u07_opener",
+   "file": "images/b4_u07_opener.png",
+   "unit": 7,
+   "block": "opener",
+   "anchor": "unit 7 opener",
+   "placement": "opener",
+   "aspect": "2:1",
+   "print_size_mm": [
+    216,
+    108
+   ],
+   "pixel_size": [
+    2551,
+    1276
+   ],
+   "size": "2551x1276",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "一个安静的下午，同学们各做各的：读诗、画画、弹吉他、拿起毛笔。",
+   "alt_en": "A quiet afternoon: the students each do their own thing: reading poems, sketching, playing guitar, lifting a brush.",
+   "purpose": "Sets the unit's theme, literature and the arts as things students make and read themselves (poems, song lyrics, drawing, calligraphy).",
+   "must_show": [
+    "a sunlit classroom in the afternoon",
+    "Xiaohong reading a slim book by the window",
+    "Mingming sketching",
+    "a classmate tuning an acoustic guitar",
+    "a classmate holding a calligraphy brush above a blank sheet of rice paper, an ink stone beside it"
+   ],
+   "must_not_show": [
+    "any legible text, characters or brushwork on the paper",
+    "a rainy train station or anyone waiting in the rain (U7 listening)",
+    "an old man practising calligraphy (item 8)"
+   ],
+   "characters": [
+    "xiaohong",
+    "mingming",
+    "classmate_c",
+    "classmate_d"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Wide 2:1 landscape image, edge to edge (it bleeds off the top, left and right of the page), a calm, spacious scene with one clear focus; keep the bottom sixth simple (ground, floor or water) because the unit title band sits just below it; keep faces at least 15 mm (about 180 px) in from the top, left and right edges. Characters (draw exactly as described): Xiaohong, a 15-year-old Chinese-Australian girl born in Beijing, light-golden skin, long straight black hair to the middle of her back tied in a low ponytail, one small red hair clip above her left ear, dark-brown eyes, round face with a calm, confident smile, slim and athletic (a runner), a little shorter than Mingming, wearing a brick-red zip-up jacket over a white T-shirt, dark jeans and white running shoes; Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a mustard-yellow crew-neck T-shirt under an open navy zip hoodie, dark-blue jeans and white sneakers, with a well-worn green backpack; a 15-year-old classmate boy of South Asian heritage, warm brown skin, short curly black hair, wearing an orange polo shirt and khaki trousers; a 14-year-old classmate girl of Anglo-Australian heritage, fair skin, freckles, red-blonde curly hair in a high ponytail, wearing a lilac jumper and jeans. Scene: A quiet, sunlit classroom on an afternoon: by the tall window Xiaohong sits on the sill reading a slim book of poems; at a table Mingming sketches in his sketchbook; a classmate of South Asian heritage tunes an acoustic guitar on a chair turned backwards; a red-haired classmate holds a calligraphy brush poised above a blank sheet of rice paper weighed down at the corners, an ink stone beside it; dust in the slanting light; unhurried, absorbed mood. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 27,
+   "position": "Top of the unit opener page, bleeding top, left and right; 216 × 108 mm, above the unit title band."
+  },
+  {
+   "id": "b4_u07_culture",
+   "file": "images/b4_u07_culture.png",
+   "unit": 7,
+   "block": "culture",
+   "anchor": "culture: 山水画, 留白 and 书法",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "D",
+   "style": "illustration",
+   "alt_zh": "一幅山水画：山在一边，水在一边，中间空着很大的一块。画前放着毛笔和砚台。",
+   "alt_en": "A landscape painting: mountain on one side, water on the other, a wide empty space between. A brush and inkstone lie in front.",
+   "purpose": "Shows 留白, the deliberately empty space the culture text explains, and the soft brush used for both painting and calligraphy.",
+   "must_show": [
+    "a hanging scroll of a Chinese ink landscape: a mountain at the upper left, a little water and a small boat at the lower right, a wide empty misty space between",
+    "on a table in front: a writing brush on a brush rest, an ink stone with a little ink, a blank sheet of paper"
+   ],
+   "must_not_show": [
+    "any inscription, poem, signature or seal on the painting",
+    "characters on the blank sheet",
+    "Japanese-style painting"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: A painted still life in a quiet room: on a plain wall hangs a scroll with a Chinese ink landscape in the Song manner: a steep mountain rises at the upper left, a strip of shore and a tiny boat sit at the lower right, and between them a wide empty space of pale paper reads as mist and water; on a dark wooden table in front, a soft writing brush rests on a ceramic brush rest beside an ink stone with a little black ink and a blank sheet of rice paper; soft side light. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 28,
+   "position": "Right third of the culture box (57 mm); body_zh runs in the left two-thirds."
+  },
+  {
+   "id": "b4_u07_ext_reading",
+   "file": "images/b4_u07_ext_reading.png",
+   "unit": 7,
+   "block": "extension",
+   "anchor": "拓展阅读 我写的第一首诗",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "奶奶的手在冷水里洗菜，比水还红；手背上有一道长长的白。",
+   "alt_en": "Grandma's hands in the cold water, redder than the water; a long white line across the back of one hand.",
+   "purpose": "The reading's poem is about one thing seen for a long time; the picture shows that thing, so students can test the four lines against it.",
+   "must_show": [
+    "close-up of an older woman's hands in cold water at a kitchen sink, washing green vegetables",
+    "the hands reddened by the cold",
+    "a long thin pale scar across the back of one hand"
+   ],
+   "must_not_show": [
+    "faces",
+    "any text",
+    "steam (the water is cold)",
+    "an old man writing calligraphy (item 8)"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: Close-up at a kitchen sink: an older woman's hands rinse a bunch of green bok choy under cold running water; the skin of her hands is reddened by the cold; across the back of her left hand runs a long, thin, pale old scar; the cuffs of a soft cardigan are pushed up; daylight from a window above the sink catches the water; quiet, intimate. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 29,
+   "position": "Right third of the 拓展阅读 (57 mm), beside its first paragraphs, inside the ink-framed extension panel."
+  },
+  {
+   "id": "b4_u08_opener",
+   "file": "images/b4_u08_opener.png",
+   "unit": 8,
+   "block": "opener",
+   "anchor": "unit 8 opener",
+   "placement": "opener",
+   "aspect": "2:1",
+   "print_size_mm": [
+    216,
+    108
+   ],
+   "pixel_size": [
+    2551,
+    1276
+   ],
+   "size": "2551x1276",
+   "gen_batch": "C",
+   "style": "illustration",
+   "alt_zh": "演讲比赛开始以前，同学们在台边等着上台；王老师在旁边鼓励他们。",
+   "alt_en": "Before the speech competition the students wait in the wings; Ms Wang encourages them quietly.",
+   "purpose": "Sets the unit's theme, speaking to an audience, at the moment the unit's texts care about: the nerves before you go on.",
+   "must_show": [
+    "the dim wings beside a school-hall stage, the lit stage glimpsed through a gap in the curtain",
+    "Xiaohong holding a single page, eyes closed, breathing slowly",
+    "Mingming beside her looking out at the stage",
+    "two other students waiting",
+    "Ms Wang giving a quiet thumbs-up"
+   ],
+   "must_not_show": [
+    "any text on pages, banners or signs",
+    "trophies or prize ribbons",
+    "Mingming reading his speech aloud to Xiaohong (U8 listening)"
+   ],
+   "characters": [
+    "xiaohong",
+    "mingming",
+    "classmate_a",
+    "classmate_d",
+    "wang_laoshi"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Wide 2:1 landscape image, edge to edge (it bleeds off the top, left and right of the page), a calm, spacious scene with one clear focus; keep the bottom sixth simple (ground, floor or water) because the unit title band sits just below it; keep faces at least 15 mm (about 180 px) in from the top, left and right edges. Characters (draw exactly as described): Xiaohong, a 15-year-old Chinese-Australian girl born in Beijing, light-golden skin, long straight black hair to the middle of her back tied in a low ponytail, one small red hair clip above her left ear, dark-brown eyes, round face with a calm, confident smile, slim and athletic, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper, navy school trousers and black school shoes (no crest, no badge); Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper, grey trousers and black school shoes (no crest, no badge); a 14-year-old boy of Chinese heritage, light-golden skin, short black hair, round black-framed glasses, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper and grey trousers; a 14-year-old girl of Anglo-Australian heritage, fair skin, freckles, red-blonde curly hair in a high ponytail, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper and navy school trousers; Ms Wang, the class's Chinese teacher, a Chinese-Australian woman of about fifty, light-golden skin, chin-length straight black bob with a side parting and a few silver strands, warm, steady smile, small pearl stud earrings, wearing a jade-green cardigan over a cream blouse, charcoal trousers and flat black shoes, with a lanyard holding a blank card. Scene: The dim wings beside the stage of a school hall just before a speech competition: through a gap in the heavy curtain the bright stage and a wooden lectern are visible; Xiaohong, in school uniform, holds a single page to her chest with her eyes closed, breathing slowly; Mingming stands beside her peering out at the stage; two other students wait on a bench, one jiggling a knee; Ms Wang, crouching slightly, gives them a quiet thumbs-up and a warm smile. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 30,
+   "position": "Top of the unit opener page, bleeding top, left and right; 216 × 108 mm, above the unit title band."
+  },
+  {
+   "id": "b4_u08_text_scene",
+   "file": "images/b4_u08_text_scene.png",
+   "unit": 8,
+   "block": "text",
+   "anchor": "课文 三分钟",
+   "placement": "scene",
+   "aspect": "4:3",
+   "print_size_mm": [
+    88,
+    66
+   ],
+   "pixel_size": [
+    1039,
+    780
+   ],
+   "size": "1039x780",
+   "gen_batch": "B",
+   "style": "illustration",
+   "alt_zh": "明明站在台上，面前只有一页演讲稿。他停一下，看着下面的人。",
+   "alt_en": "Mingming on stage with a single page in front of him. He pauses and looks out at the audience.",
+   "purpose": "Shows the speech as a speech: one page, a pause, eyes on the listeners (the 课文 marks every pause).",
+   "must_show": [
+    "Mingming at a wooden lectern on a school-hall stage, one page on the lectern",
+    "his eyes up, looking at the audience during a pause",
+    "rows of students and teachers listening, seen from behind and the side",
+    "warm stage light"
+   ],
+   "must_not_show": [
+    "any text on the page, lectern, banner or backdrop",
+    "trophies",
+    "a hospital or his grandmother (the anecdote is told, not shown)",
+    "a microphone stand blocking his face"
+   ],
+   "characters": [
+    "mingming"
+   ],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. 4:3 landscape image that prints one column wide (about 9 cm): one clear moment, figures large in the frame, simple background, nothing important in small detail. Characters (draw exactly as described): Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, tall and lanky, friendly open face with a thoughtful look, wearing a plain day-school uniform: white short-sleeved shirt, navy V-neck jumper, grey trousers and black school shoes (no crest, no badge). Scene: A school hall during a speech competition, seen from the side of the audience: Mingming, in uniform, stands at a wooden lectern on the stage with a single sheet of paper in front of him; he has paused and looks out at the room, calm, hands resting on the lectern's edge; in the foreground the backs and profiles of seated students and teachers, listening; warm light on the stage, the hall dimmer. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 31,
+   "position": "One column (88 mm) at the top of the outside column of the 课文; title, setting and the first lines run beside it."
+  },
+  {
+   "id": "b4_u08_culture",
+   "file": "images/b4_u08_culture.png",
+   "unit": 8,
+   "block": "culture",
+   "anchor": "culture: 说书 storytelling in the teahouse",
+   "placement": "inset",
+   "aspect": "4:3",
+   "print_size_mm": [
+    57,
+    43
+   ],
+   "pixel_size": [
+    673,
+    508
+   ],
+   "size": "673x508",
+   "gen_batch": "D",
+   "style": "illustration",
+   "alt_zh": "茶馆里，说书的人坐在小桌子后面讲故事，大家一边喝茶一边听。",
+   "alt_en": "In a teahouse a storyteller sits behind a little table telling a story while the audience drinks tea and listens.",
+   "purpose": "Shows the culture text's 说书: one performer holding a room of listeners, which the unit compares to a three-minute speech.",
+   "must_show": [
+    "a traditional teahouse with wooden lattice windows",
+    "a storyteller in a long blue gown seated behind a small cloth-draped table, a folding fan in one hand and a small wooden block (xingmu) on the table",
+    "listeners at square wooden tables with lidded teacups, leaning in; one laughing"
+   ],
+   "must_not_show": [
+    "any text, scrolls or signs with characters",
+    "microphones or speakers",
+    "Qing queues",
+    "Japanese elements"
+   ],
+   "characters": [],
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: Inside a traditional wooden teahouse: on a low platform a storyteller in a long blue cotton gown sits behind a small table draped in dark cloth, one hand lifting a folded fan mid-gesture, a small wooden clapper block resting on the table; around him men and women of different ages sit at square wooden tables with lidded porcelain teacups, leaning forward to listen; one older man laughs; warm light through lattice windows; steam from the teacups. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no seals, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, written calligraphy, captions, speech bubbles, labels, signage, logo, brand name, watermark, signature, seal stamp, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, snow",
+   "order": 32,
+   "position": "Right third of the culture box (57 mm); body_zh runs in the left two-thirds."
+  }
+ ],
+ "design_system": "textbooks/design/DESIGN_SYSTEM.md (series design system, round 2; §9 size classes, §12 style rules)",
+ "characters_file": "textbooks/design/book4/CHARACTERS.md",
+ "not_illustrated": [
+  {
+   "where": "recite, Units 1, 3, 4, 5, 7, 8",
+   "reason": "Book 4 pictures a poem only where its meaning hangs on something a Melbourne teenager has not seen (Unit 2: a ridge that is also a peak; Unit 6: the zhuyu sprigs of the Double Ninth). The others are read for their language; Unit 1's opener already echoes 登飞来峰."
+  },
+  {
+   "where": "课文, Unit 7 (好在哪儿)",
+   "reason": "The text is about letting the reader see for themselves (描写, 留白). A picture would do that work for them, so the page leaves the white on purpose; the culture box shows 留白."
+  },
+  {
+   "where": "拓展阅读, Units 6 and 8",
+   "reason": "我有两个名字 turns on the sound of a name and 我不敢的那一年 on a feeling; neither is helped by a picture, and both units already show the people and setting."
+  },
+  {
+   "where": "exercises, activity, speaking, I can, take home (all units)",
+   "reason": "No exercise or activity in Book 4 refers to a printed picture (checked: 看图, 图, 照片, 画面 and English picture/photo/image). The U4 item 12 line 'Is this an old photo of Chinatown?' is a sentence to translate, not a picture. Activity boxes have no picture in Book 4 (DESIGN_SYSTEM §8)."
+  },
+  {
+   "where": "front and back matter",
+   "reason": "Book 4 has no meet-the-characters line-up, no pinyin page and no dear-student or book-review picture (DESIGN_SYSTEM §11: omitted unless the manifest has one)."
+  }
+ ],
+ "decisions": [
+  "Cover child: Mingming at fifteen, the boy on Book 1's cover grown up, so the two ends of the series show the same child (John asked to compare the two ends). Books 2 and 3 should use another child (suggested: Xiaohong in Book 2, a classmate in Book 3).",
+  "Two picture registers: the book's editorial gouache-and-pencil illustration for people and history, and a documentary photo style only for the Great Wall and the Terracotta Army. For those two, a licensed real photograph is preferred to a generated one (source_note).",
+  "Historical pictures are reconstructions in the period's own dress: Tang (U4 课文, U6 recite), Song (U2 recite), Ming (U5 culture). The 1850s goldfields walk (U6 culture) shows the Qing-era queue and broad woven hats because the men wore them then (period sketches show both); they are drawn plainly and with dignity, so 'queue hairstyle' and 'conical straw hat' are removed from that one negative prompt.",
+  "Unnamed first-person narrators of the extension readings (U2, U3, U5) are not drawn as Mingming or Xiaohong: they are seen from behind or three-quarters from behind; U4 and U7 show only a grandmother's hands.",
+  "Mingming's grandparents live in China in Book 4 (U8 课文), following the series canon (Book 1 in Australia, moved back in Book 3 Unit 3), which awaits John's sign-off (D8). No Book 4 picture shows them, so nothing has to change if D8 changes.",
+  "Exercise answers: listening scripts are never pictured (U1 brother's doctor dream, U2 Xiaohong as news anchor, U3 notes on bins, U4 child and father at the museum, U5 three-candidate interview, U7 the rainy station, U8 practising a speech to Xiaohong). 课文 scenes show only what the 课文 states; each text-stated answer a picture makes visible is listed under answer_exposure."
+ ]
+}

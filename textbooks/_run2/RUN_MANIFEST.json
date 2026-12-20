@@ -221,5 +221,39 @@
   "no_fable": true,
   "image_generation": "not run: no image-generation model or service in the workspace",
   "reports": "_run2/design_b1/"
+ },
+ "design_round_2": {
+  "date": "2026-12-20",
+  "instruction": "John, 19 Dec 2026 (O13); style and ages 19–20 Dec",
+  "subagents": [
+   {
+    "role": "art director: series design system, Book 1 manifest resize",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "art director: Book 4 characters, manifest, prompt package",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "layout engineer: render engine, Book 1 and Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent reviewer against John's six points",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "fix engineer: review fixes, ink-and-wash style, ages",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent checker of the fixes",
+    "model": "claude-opus-5-5"
+   }
+  ],
+  "no_fable": true,
+  "fonts_installed": "apt: fonts-arphic-ukai (AR PL UKai CN, used for learner Chinese), fonts-lxgw-wenkai (installed, not used)",
+  "stroke_data": "npm: hanzi-writer-data 2.0.1 (Make Me a Hanzi; Arphic Public License)",
+  "reports": "_run2/design_r2/"
  }
 }
