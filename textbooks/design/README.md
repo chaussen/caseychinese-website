@@ -1,4 +1,4 @@
-# textbooks/design — designed student editions (series design system v2.0)
+# textbooks/design — designed student editions (series design system v2.3)
 
 The designed student editions of the 中文课本 series, built from `textbooks/content_bN.json` and the series design system. One script renders any book that has a content file and an illustration manifest; Books 1 (启蒙 Foundation) and 4 (高级 Senior) are rendered now, Books 2 and 3 later from the same system. Pictures are labelled placeholders until their PNGs exist.
 
@@ -6,14 +6,16 @@ The designed student editions of the 中文课本 series, built from `textbooks/
 
 | Path | What it is |
 |---|---|
-| `DESIGN_SYSTEM.md` | The series design system (round 2): band colours, covers, the Kaiti rule, the rainbow stroke cell, dense grids, size classes, page budgets. `book1/DESIGN_SYSTEM.md` now only points here. |
+| `DESIGN_SYSTEM.md` | The series design system (round 2, layout round 3 and its fix rounds 2 and 3: §0a, §0b, §0c): band colours, covers, the Kaiti rule, the rainbow stroke cell, dense grids, size classes, page budgets. `book1/DESIGN_SYSTEM.md` now only points here. |
 | `render_design.py` | The layout script. Reads the content, the book's manifest and the stroke data; writes the book's HTML and PDF. Imports helpers from `../render_r5.py` and `../pinyin_align.py` (never changes them). |
 | `strokes/stroke-data.json` | Stroke outlines and medians for every card character in the four books (Make Me a Hanzi via hanzi-writer-data, Arphic Public License, `strokes/ARPHICPL.TXT`). |
 | `reference_original/` | The original design (covers, `assets/stroke-cell.js`, `assets/textbook.css`): reference only. |
 | `bookN/CHARACTERS.md` | Cast sheet for the illustrators of Book N. |
 | `bookN/PROMPT_PACKAGE.md` | How to make Book N's pictures and drop them in. |
-| `bookN/illustrations/manifest.json` | Every picture of Book N: id, anchor, size class, prompt. Source of truth for ids. `prompts.csv` holds the same prompts for batch tools. |
+| `bookN/illustrations/manifest.json` | Every picture of Book N: id, anchor, size class, prompt; `slot_mm` / `slot_px` / `slot_note` where the fill planner changed a printed slot (a cut opener, an inset one size up). Source of truth for ids. `prompts.csv` holds the same prompts for batch tools. |
 | `bookN/images/` | Finished pictures go here as `<id>.png` (reference sheets in `images/reference/`, not printed). |
+| `bookN/layout_plan.json` | The fill planner's decisions for Book N (which items go full width or may break, where a picture moves, an opener picture's cut, grown cards, grids and drawing boxes, vertical justification). Written by a full render, read by `--html-only`. |
+| `LAYOUT_REVIEWER.md` | The publication-layout reviewer's contract; `review_shots_o16/` holds John's round-2 screenshots. |
 | `bookN/bookN_design.html` | One self-contained HTML file (CSS inline, stroke cells inline SVG; pictures referenced as `images/<id>.png`). |
 | `bookN/bookN_design.pdf` | A4 print PDF, 3 mm bleed (page box 216 × 303 mm with an A4 TrimBox). |
 
@@ -24,9 +26,10 @@ Student edition only: no answers, answer notes, listening scripts, exercise purp
 From the repository root (`--book` defaults to 1):
 
 ```bash
-/home/user/venv-py/bin/python textbooks/design/render_design.py --book 1              # HTML + PDF (about 4 min)
-/home/user/venv-py/bin/python textbooks/design/render_design.py --book 4              # HTML + PDF (about 2.5 min)
-/home/user/venv-py/bin/python textbooks/design/render_design.py --book 4 --html-only  # HTML only (about 45 s: the character cards are measured first)
+/home/user/venv-py/bin/python textbooks/design/render_design.py --book 1              # fill planner + HTML + PDF (about 10 min)
+/home/user/venv-py/bin/python textbooks/design/render_design.py --book 4              # fill planner + HTML + PDF (about 7 min)
+/home/user/venv-py/bin/python textbooks/design/render_design.py --book 4 --html-only  # HTML only from the saved plan (about 1 min: cards, items and boxes are measured first)
+/home/user/venv-py/bin/python textbooks/design/render_design.py --book 1 --from-plan  # HTML + PDF from the saved plan, no planner run (about 3 min; e.g. after a new picture)
 /home/user/venv-py/bin/python textbooks/design/render_design.py --book 1 --status     # which pictures exist
 ```
 
@@ -38,7 +41,14 @@ Each run prints:
 - **headings left at a page foot**: any block header, activity band, sub-header or section title with under 20 mm of its own content (in its own column) below it, when its block goes on to the next page (DESIGN_SYSTEM §4.2);
 - any line or picture past the bottom margin;
 - **sideways overflow**: any line wider than its box by more than 1 mm, with the page and the start of its text;
-- the tallest character card and every card over the book's limit (82 mm Book 1, 75 mm Book 4; a report, not an error: §7.2 explains the heights).
+- the tallest character card and every card over the book's limit (82 mm Book 1, 75 mm Book 4; a report, not an error: §7.2 explains the heights), the card heights used;
+- **ruby word spaces** (layout review 2): how many word boundaries needed space, the widest space between two words and how many exceed 1.5 mm (printed as CHECK FAILS when any do; the PDF is still written);
+- **doubled brackets** (layout review 4): every （（ or ）） in the printed text; the count must be 0, otherwise the script exits with status 1 (CHECK FAILS);
+- **inline answer boxes** (layout review 2): every one-character blank's box is checked against the text before it on its line; the count drawn over the text must be 0;
+- the **page fill** (layout round 3): the blank depth at the foot of every unit page, the count of pages ending more than 30 mm short, and for each such page what the next page starts with; then (layout review 3) every page but a unit's last whose **white in total** (foot plus vertical justification) is over 30 mm;
+- **slots the fill planner resized** (layout review 3): the openers it cut and the insets it printed one size up, with their printed slot in pixels, and a warning when the manifest's `slot_px` does not match (update the manifest and the prompt package, then the picture pack).
+
+**Fill planner (layout round 3).** Before the PDF, a full run lays each unit out alone (four at a time), finds every page that ends more than 26 mm short (4 mm inside the 30 mm rule, since a measure of the ink finds a page 1–3 mm shorter than the box tree) and makes the smallest in-order change that fills it (DESIGN_SYSTEM §4.2: steps 0–7, from cutting the opener picture to growing the unit's last writing grid), repeating until nothing changes. The decisions are written to `bookN/layout_plan.json`; `--html-only` reads that file, so the HTML is byte-identical with or without a PDF run, and twice in a row. `--units` skips the planner.
 
 The HTML is deterministic: rendering twice gives byte-identical HTML. `--units 1,4` renders only those units (a proofing aid; the output is then partial, so re-run without it before handing a book on).
 
@@ -53,9 +63,9 @@ Install these before a print render; otherwise the PDF falls back to whatever th
 | All learnable Chinese (课文, cards, vocabulary, exercises, culture, take-home …) | **方正楷体简体 FZKai-Z03S** (licensed for print; or 华文楷体 STKaiti) | AR PL UKai CN (`fonts-arphic-ukai`). Never LXGW WenKai: its forms follow a Japanese base in places. |
 | Chinese titles and headings (cover title, unit titles, block tabs, section titles) | Source Han Serif SC Heavy / Bold | WenQuanYi Zen Hei |
 | Chinese labels (pills, chips, table heads) | Source Han Sans SC Medium | WenQuanYi Zen Hei |
-| Pinyin | Andika | Inter, then DejaVu Sans |
-| English headings, labels, numbers | Nunito ExtraBold / Bold | Inter |
-| English body | Books 1–2 Andika; Books 3–4 Source Serif 4 | DejaVu Sans / DejaVu Serif |
+| Pinyin | Andika | Andika (installed 20 Dec 2026, embedded in the proofs) |
+| English headings, labels, numbers | Nunito ExtraBold / Bold | Inter (block-header English in spaced capitals, so nothing is synthesised) |
+| English body | Books 1–2 Andika; Books 3–4 Source Serif 4 | Andika / DejaVu Serif |
 | Stroke-order numerals | Schibsted Grotesk 800 | Inter ExtraBold |
 
 ## Swap a picture in
@@ -66,7 +76,61 @@ Install these before a print render; otherwise the PDF falls back to whatever th
 
 Pictures may be added a few at a time; nothing else needs to change. Placeholders show the id, the pixel size and the size class; boxes under 40 mm show only the id and size, and the 11 mm thumbnails only a picture glyph (the brief is in the tooltip).
 
-## Status (20 Dec 2026, design round 2 after the independent review)
+## Status (20 Dec 2026, layout round 3, fix round 4)
+
+Layout review 4 (2 L-A, 11 L-B, 9 L-C) was answered in the engine (DESIGN_SYSTEM §0d): one bracket pair around a choose blank (and a render check that fails on （（ or ））); two new Book 4 拓展阅读 pictures at the scene size (`b4_u06_ext_reading`, `b4_u08_ext_reading`; manifest, `prompts.csv` and PROMPT_PACKAGE updated), so every 拓展阅读 has one; before an item that cannot break is pushed, narrow items above it pair again and a picture-card strip is set smaller (18 mm floor), each kept only if the item comes up; odd last review prompts span both columns; separator dots stay with the word before them; appendix tables keep their first and last two rows together; placeholder ids break only at underscores; no running head over the book review's and the appendix's own titles; a pushed 拓展写作 task first takes back an enlarged inset on its page. Notes against every finding: `/home/user/run3/design/layout_fixes4.md`. The next independent review comes next.
+
+| | Book 1 · 启蒙 | Book 4 · 高级 |
+|---|---|---|
+| PDF pages | 143: front 7 · units 14, 16, 15, 15, 16, 16, 16, 18 · back 10 | 150: front 5 · units 15, 16, 16, 17, 17, 17, 17, 18 · back 12 |
+| Pages of bare grid | none | none |
+| White bands of 16 mm or more inside a page (ink) | none | none |
+| Mid-unit pages over 30 mm at the foot (box tree) | p28 36.6 (mid-练习: the 9-pair 连一连 does not fit even with items 2 and 3 paired); p82 40.1, p98 56.0 (the 拓展写作 task opens the unit's last page); p27 44.7, p80 32.1, p117 45.6, p129 31.5 (a block or section opens the next page) | p137 32.5 (the U8 拓展写作 task opens the unit's last page); p37 31.8, p66 31.6 (a block or section opens the next page) |
+| Slots resized | openers U3, U4, U6 (2551 × 1122 px); insets `b1_u04_culture`, `b1_u05_ext_reading`, `b1_u06_ext_reading` (1039 × 780 px); card strips U5, U6, U8 item 1 (20.5, 18.1, 20.5 mm; art unchanged) | opener U1 (2551 × 1039 px); insets `b4_u02_ext_reading`, `b4_u07_ext_reading` (1039 × 780 px); new scene-size `b4_u06_ext_reading`, `b4_u08_ext_reading` |
+| Manifest ids placed | 113 of 113 (0 PNGs yet) | 34 of 34 (0 PNGs yet) |
+| Kaiti scan / doubled brackets / inline boxes over text / overflow | 0 / 0 / 0 of 49 / none | 0 / 0 / 0 of 32 / none |
+| HTML | byte-identical: `--html-only` twice, and against the full render | same |
+
+## Status (20 Dec 2026, layout round 3, fix round 3)
+
+Layout review 3 (1 L-A, 19 L-B, 6 L-C) was answered in the engine (DESIGN_SYSTEM §0c): the unit-end 拓展写作 task, frame and first rows are one keep unit and the grid's total rows are capped wherever they lie, so no page of bare grid remains; hidden slack is counted (foot plus justification), with levers first (grids by whole rows, drawing boxes, insets one size up) and justification capped at 8 mm (Book 1) / 6 mm (Book 4) a gap; Book 1 culture glossaries of 8+ entries in three columns and 连一连 rows at 6.2 mm; a full-width 连一连 that does not fit tries half width beside the item before it; a 连一连 whose meanings would wrap in a half column goes full width; cut openers and enlarged insets labelled with their real slot (and recorded in the manifests and prompt packages); a tick-box icon for 这一课我会; ▍block（续） on back-matter pages; the closing line under Book 1 grids too. Notes against every finding: `/home/user/run3/design/layout_fixes3.md`. The next independent review comes next.
+
+| | Book 1 · 启蒙 | Book 4 · 高级 |
+|---|---|---|
+| PDF pages | 143: front 7 · units 14, 16, 15, 15, 16, 16, 16, 18 · back 10 | 150: front 5 · units 15, 16, 16, 17, 17, 17, 17, 18 · back 12 |
+| Pages of bare grid | none | none |
+| White bands of 16 mm or more inside a page (ink) | none | none |
+| Mid-unit pages over 30 mm at the foot (box tree) | 6: p27, 28, 74, 90 (40–45 mm), p117, 123 (31–32 mm), each before an item or block that cannot break and does not fit | 3: p37, 66 (32 mm), p137 (66 mm: the U8 writing task with its first rows, 75 mm, does not fit) |
+| Slots resized | openers U2, U3, U6 (2551 × 1122 px); insets `b1_u04_activity`, `b1_u05_activity`, `b1_u05_culture_panda` (1039 × 780 px) | opener U1 (2551 × 1039 px); insets `b4_u02_ext_reading`, `b4_u07_ext_reading` (1039 × 780 px) |
+| Kaiti scan / inline boxes over text / overflow | 0 / 0 of 49 / none | 0 / 0 of 32 / none |
+| HTML | byte-identical: `--html-only` twice, and against `--from-plan` | same |
+
+## Status (20 Dec 2026, layout round 3, fix round 2)
+
+The independent re-review (layout review 2: 20 L-A, 38 L-B, 7 L-C) was answered in the engine: inline answer boxes no longer drawn over the text, 连一连 and table rows never split, a compact opener review band, ruby spaces spread over the words, three-character last lines, grids on one right edge, trace rows at the card foot with cards grown instead of gaps, the tags and the key-character anchor in the front-matter key (DESIGN_SYSTEM §0b). Notes against every finding: `/home/user/run3/design/layout_fixes2.md`. The next independent review comes next.
+
+| | Book 1 · 启蒙 | Book 4 · 高级 |
+|---|---|---|
+| PDF pages | 145: front 7 · units 14, 16, 15, 17, 16, 16, 16, 18 · back 10 | 150: front 5 · units 15, 16, 16, 17, 17, 17, 17, 18 · back 12 |
+| Page fill (unit pages, box tree / ink) | mean blank at the foot 15.2 / 16.3 mm; one mid-unit page over 30 mm (p59, 42–46 mm: an unbreakable 连一连 that does not fit); four unit last pages 63–80 % full; none mid-unit over 60 mm | 11.1 / 12.8 mm; one mid-unit page over 30 mm (p77, 39–44 mm, same cause); three unit last pages 66–83 % full |
+| Inline answer boxes over text / Kaiti scan / overflow | 0 of 49 / 0 outside Kai or headings / none | 0 of 32 / 0 / none |
+| Ruby word spaces (HTML) | widest 2.32 mm; 6 over 1.5 mm (was 4.64 mm, 666) | no ruby |
+| Card heights | 58.6–78 mm a block, grown up to 82 mm on a page | 41.3–65.5 mm, grown up to 69.7 mm |
+| HTML | byte-identical: `--html-only` twice, and against the full render | same |
+
+## Status (20 Dec 2026, layout round 3, before review 2)
+
+John's layout notes and the publication-layout review (`LAYOUT_REVIEWER.md`; review 1, 143 findings) were answered in the engine: one item head, one numbering style per level, no generated titles or cross-reference chips, one card anatomy per book with one height per block, no frames on multi-page sections and closed edges on long boxes, per-word ruby, larger Chinese inside English, continued labels in the running head, and the fill planner (DESIGN_SYSTEM §0a, §4.2). The engineer's notes against every finding are in `/home/user/run3/design/layout_fixes1.md`; the independent re-review comes next.
+
+| | Book 1 · 启蒙 | Book 4 · 高级 |
+|---|---|---|
+| PDF pages | 145: front 7 · units 14, 16, 15, 15, 16, 17, 17, 18 · back 10 | 151: front 5 · units 16, 16, 16, 17, 17, 17, 17, 18 · back 12 |
+| Page fill (unit pages) | mean blank at the foot 12.8 mm; 2 pages 30–42 mm short; none over 60 mm | 11.7 mm; 2 pages 30–46 mm short; none over 60 mm |
+| Kaiti scan / headings at a page foot / overflow | 0 outside Kai or headings / none / none | 0 / none / none |
+| Card heights (one a block) | 58.6–78 mm | 41.3–65.5 mm |
+| HTML | byte-identical: `--html-only` twice, and `--html-only` against the full render | same |
+
+## Status before layout round 3 (20 Dec 2026, design round 2 after the independent review)
 
 | | Book 1 · 启蒙 | Book 4 · 高级 |
 |---|---|---|

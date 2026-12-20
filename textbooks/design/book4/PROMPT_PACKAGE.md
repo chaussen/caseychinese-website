@@ -7,12 +7,12 @@ For John. Everything needed to make the pictures for Book 4 (中文课本 第四
 | File | What it is |
 |---|---|
 | `illustrations/manifest.json` | The master list: every image in reading order, with id, file name, unit, block, anchor, placement, printed and pixel size, alt text, purpose, `must_show`, `must_not_show`, characters, the full prompt and the negative prompt; plus `not_illustrated` (what has no picture, and why) and `decisions`. **This is the source of truth.** |
-| `illustrations/prompts.csv` | `id, size, prompt, negative_prompt` for batch tools: 5 reference sheets first, then the 32 book images. Generated from the manifest. |
+| `illustrations/prompts.csv` | `id, size, prompt, negative_prompt` for batch tools: 5 reference sheets first, then the 34 book images. Generated from the manifest. |
 | `CHARACTERS.md` | The cast at fifteen: facts from the text, look carried over from Book 1, clothes, colours, a "never draw" list and the fixed descriptor string for every recurring person. |
 | `../DESIGN_SYSTEM.md` | The series design system (round 2): band 4 colour 黛 aubergine, type, page grid, picture size classes (§9) and the illustration style rules (§12). |
 | `images/` | Put finished PNGs here, named `<id>.png`. Reference sheets go in `images/reference/` (not printed). |
 
-Counts: **32 book images** (1 cover child, 8 unit openers, 8 scenes, 15 insets) plus **5 reference sheets**. Book 1 has 113: Book 4 has no picture cards, no avatars, no icons, no spots and no front-matter pictures.
+Counts: **34 book images** (1 cover child, 8 unit openers, 10 scenes, 15 insets) plus **5 reference sheets**. Two were added in layout review 4 (20 Dec 2026): `b4_u06_ext_reading` and `b4_u08_ext_reading`, so every 拓展阅读 now has a picture; both print at the scene size, 88 × 66 mm. Book 1 has 113: Book 4 has no picture cards, no avatars, no icons, no spots and no front-matter pictures.
 
 What gets a picture, unit by unit:
 
@@ -23,9 +23,9 @@ What gets a picture, unit by unit:
 | 3 社会议题 | community planting day | the discussion and its first rule | Shanghai's four bins | — | the food bank |
 | 4 历史和文化 | the Great Wall (photo) | Tang Chang'an and the Silk Road | 兵马俑 (photo, scene size) | — | grandma's red silk |
 | 5 学习和工作 | careers day | the bookshop notice | 科举 examination cells | — | first day at the bakery |
-| 6 跨文化身份 | family picnic under a fig's roots | the sports-carnival question | the walk from Robe, 1857 | 九月九日: the zhuyu sprigs | — |
+| 6 跨文化身份 | family picnic under a fig's roots | the sports-carnival question | the walk from Robe, 1857 | 九月九日: the zhuyu sprigs | grandfather says the name (scene size) |
 | 7 文学和艺术 | an afternoon of reading, music, art | — (left white on purpose) | 山水画, 留白, the brush | — | grandma's hand in cold water |
-| 8 演讲和表达 | waiting in the wings | Mingming at the lectern | the teahouse storyteller | — | — |
+| 8 演讲和表达 | waiting in the wings | Mingming at the lectern | the teahouse storyteller | — | one page at the front of the class (scene size) |
 
 ## 2. The global style prompt
 
@@ -33,7 +33,7 @@ What gets a picture, unit by unit:
 
 Every book prompt already starts with the style and ends with the no-text clause. If your tool has a separate style field, put the style there and keep the rest.
 
-Illustration style (30 of the 32 images):
+Illustration style (32 of the 34 images):
 
 ```text
 Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Teenagers drawn simply and naturally, about seven heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy.
@@ -105,7 +105,7 @@ Seed log (fill in as you go):
 |---|---|---|
 | A | 5 reference sheets | Fix every face, outfit and the style before anything else |
 | B | Cover and the 7 课文 scenes | The pictures students look at most, with the main cast; settle consistency and style here |
-| C | 8 openers, 2 recite insets, 6 extension-reading insets | Same cast with a stable look, plus the two poem pictures |
+| C | 8 openers, 2 recite insets, 8 extension-reading pictures (6 insets, 2 at the scene size) | Same cast with a stable look, plus the two poem pictures |
 | D | 8 culture pictures | History, places and customs; mostly no recurring cast; the two photo-style images can be licensed photographs instead |
 
 Within each batch, work unit by unit (manifest `order`). Approve the cover and the Unit 1 pictures before the rest: a style change later means redoing everything. Put the Book 1 and Book 4 covers side by side when you approve the Book 4 cover: same boy, seven years on.
@@ -116,12 +116,15 @@ Within each batch, work unit by unit (manifest `order`). Approve the cover and t
 - **Format:** PNG, sRGB. No text, no frame, no border.
 - **Size:** at least the pixel size below (300 dpi at the printed size). Generate in the right aspect, then upscale (2× or 4×) to at least the pixel size. Larger is fine; smaller prints soft.
 - **Crop:** openers bleed off the top, left and right page edges (3 mm); keep faces at least 15 mm in from those edges and keep the bottom sixth simple (the unit title band sits under it). The cover child sits in an arch-topped window: the top-left and top-right corners are cut away, so keep them plain sky, and keep purple out of the picture (the cover around it is aubergine).
+- **Openers: keep every figure in the central band (layout review 3, 20 Dec 2026).** Compose every opener for the full 2551 × 1276 px, but keep all figures, faces and anything that matters inside the **central 2551 × 1039 px band**: the layout may cut an opener by up to 20 mm (10 mm, 118 px, from the top and the bottom equally) so that the unit's review fits on the opener page. It does so now for `b4_u01_opener` (printed slot 216 × 88 mm, 2551 × 1039 px; its placeholder says so). The other seven print whole, but a later layout may cut them too, so compose all eight the same way. Keep the top and bottom 118 px to sky, ground or wall (the bottom sixth stays simple as before).
+- **Insets printed one size up (layout review 3).** To fill a page, the layout prints two 拓展阅读 insets at the scene size, 88 × 66 mm, the same 4:3 shape: `b4_u02_ext_reading` and `b4_u07_ext_reading`. Make these two at least **1039 × 780 px** (prompt and composition unchanged). The manifest gives each its printed slot as `slot_mm` / `slot_px`. Which insets the layout enlarges can change from one render to the next (Book 1's set changed in layout review 4), so the safe course is to make every culture, recite and 拓展阅读 inset at least 1039 × 780 px.
+- **Two new 拓展阅读 pictures (layout review 4, 20 Dec 2026).** `b4_u06_ext_reading` (我有两个名字: the grandfather says the name, one character at a time) and `b4_u08_ext_reading` (我不敢的那一年: one page at the front of the class) are scene-size pictures from the start: 88 × 66 mm, **1039 × 780 px**, 4:3, batch C. Neither shows a recurring character (both narrators are unnamed and seen three-quarters from behind), so no reference sheet is needed. Their `must_not_show` lists keep two answers off the page (U6 after-task 3, the meaning of the name; U8 after-task 2, what the talk was about).
 
 | Placement | Printed (mm) | Minimum pixels | Aspect | Midjourney `--ar` | Used for in Book 4 |
 |---|---|---|---|---|---|
 | `cover` | 136 × 136 (arch window) | 1606 × 1606 | 1:1 | `--ar 1:1` | the one cover child (Mingming at fifteen) |
 | `opener` | 216 × 108 | 2551 × 1276 | 2:1 | `--ar 2:1` | the 8 unit openers (top of the page, bleed) |
-| `scene` | 88 × 66 | 1039 × 780 | 4:3 | `--ar 4:3` | the 7 课文 scenes; the Unit 4 Terracotta Army |
+| `scene` | 88 × 66 | 1039 × 780 | 4:3 | `--ar 4:3` | the 7 课文 scenes; the Unit 4 Terracotta Army; 拓展阅读 Units 6 and 8 |
 | `inset` | 57 × 43 | 673 × 508 | 4:3 | `--ar 4:3` | culture (7), recite (2), 拓展阅读 (6) |
 
 No `wide`, `spot`, `card`, `icon` or `avatar` pictures in Book 4.
@@ -169,7 +172,7 @@ Long prompts: the family picnic (`b4_u06_opener`) and the backstage opener (`b4_
 - Cover child: Mingming at fifteen, the boy on Book 1's cover grown up, so the two ends of the series show the same child (John asked to compare the two ends). Books 2 and 3 should use another child (suggested: Xiaohong in Book 2, a classmate in Book 3).
 - Two picture registers: the book's minimalist ink-and-wash illustration for people and history (style changed 19 Dec 2026), and a documentary photo style only for the Great Wall and the Terracotta Army. For those two, a licensed real photograph is preferred to a generated one (source_note).
 - Historical pictures are reconstructions in the period's own dress: Tang (U4 课文, U6 recite), Song (U2 recite), Ming (U5 culture). The 1850s goldfields walk (U6 culture) shows the Qing-era queue and broad woven hats because the men wore them then (period sketches show both); they are drawn plainly and with dignity, so 'queue hairstyle' and 'conical straw hat' are removed from that one negative prompt.
-- Unnamed first-person narrators of the extension readings (U2, U3, U5) are not drawn as Mingming or Xiaohong: they are seen from behind or three-quarters from behind; U4 and U7 show only a grandmother's hands.
+- Unnamed first-person narrators of the extension readings (U2, U3, U5, U6, U8) are not drawn as Mingming or Xiaohong: they are seen from behind or three-quarters from behind; U4 and U7 show only a grandmother's hands. U6 and U8 were added in layout review 4 (20 Dec 2026), so every 拓展阅读 has a picture; both print at the scene size.
 - Mingming's grandparents live in China in Book 4 (U8 课文), following the series canon (Book 1 in Australia, moved back in Book 3 Unit 3), which awaits John's sign-off (D8). No Book 4 picture shows them, so nothing has to change if D8 changes.
 - Exercise answers: listening scripts are never pictured (U1 brother's doctor dream, U2 Xiaohong as news anchor, U3 notes on bins, U4 child and father at the museum, U5 three-candidate interview, U7 the rainy station, U8 practising a speech to Xiaohong). 课文 scenes show only what the 课文 states; each text-stated answer a picture makes visible is listed under answer_exposure.
 
@@ -177,7 +180,6 @@ What has no picture, and why:
 
 - **recite, Units 1, 3, 4, 5, 7, 8:** Book 4 pictures a poem only where its meaning hangs on something a Melbourne teenager has not seen (Unit 2: a ridge that is also a peak; Unit 6: the zhuyu sprigs of the Double Ninth). The others are read for their language; Unit 1's opener already echoes 登飞来峰.
 - **课文, Unit 7 (好在哪儿):** The text is about letting the reader see for themselves (描写, 留白). A picture would do that work for them, so the page leaves the white on purpose; the culture box shows 留白.
-- **拓展阅读, Units 6 and 8:** 我有两个名字 turns on the sound of a name and 我不敢的那一年 on a feeling; neither is helped by a picture, and both units already show the people and setting.
 - **exercises, activity, speaking, I can, take home (all units):** No exercise or activity in Book 4 refers to a printed picture (checked: 看图, 图, 照片, 画面 and English picture/photo/image). The U4 item 12 line 'Is this an old photo of Chinatown?' is a sentence to translate, not a picture. Activity boxes have no picture in Book 4 (DESIGN_SYSTEM §8).
 - **front and back matter:** Book 4 has no meet-the-characters line-up, no pinyin page and no dear-student or book-review picture (DESIGN_SYSTEM §11: omitted unless the manifest has one).
 
@@ -188,7 +190,7 @@ Reading order. Size is the minimum pixels; placement is the size class in §5. B
 | # | id | size | placement | sits next to | brief |
 |---|---|---|---|---|---|
 | 1 | `b4_cover` | 1606x1606 | cover | front · front cover · band cover child (arch window) | Mingming sits on the school steps with a sketchbook on his knee and looks up. |
-| 2 | `b4_u01_opener` | 2551x1276 | opener | U1 · unit 1 opener | At dawn Mingming and Xiaohong stand on a hilltop, looking out over the clouds below to the city far away. |
+| 2 | `b4_u01_opener` | 2551x1276 (slot 2551x1039: central band) | opener | U1 · unit 1 opener | At dawn Mingming and Xiaohong stand on a hilltop, looking out over the clouds below to the city far away. |
 | 3 | `b4_u01_text_scene` | 1039x780 | scene | U1 · 课文 我们的将来 | Saturday morning Chinese class: Ms Wang listens; Mingming looks at his sketchbook, thinking, while Xiaohong has finished her list. |
 | 4 | `b4_u01_culture` | 673x508 | inset | U1 · culture: 望子成龙 and choosing a name | Three generations sit together around a newborn in the grandmother's arms, talking over the baby's name. |
 | 5 | `b4_u01_ext_reading` | 673x508 | inset | U1 · 拓展阅读 王老师的两条路 | Ms Wang sits by the window turning the pages of her big album of drawings: trees, birds and a road. |
@@ -196,7 +198,7 @@ Reading order. Size is the minimum pixels; placement is the size class in §5. B
 | 7 | `b4_u02_recite` | 673x508 | inset | U2 · recite 题西林壁 | Mount Lu: seen side-on it is a long ridge, seen end-on a high peak. The poet walks inside the mountain. |
 | 8 | `b4_u02_text_scene` | 1039x780 | scene | U2 · 课文 真的还是假的 | Monday morning: Mingming shows Xiaohong the news on his phone. She asks who wrote it. |
 | 9 | `b4_u02_culture` | 673x508 | inset | U2 · culture: 春晚 the Spring Festival Gala | New Year's Eve: a family folds dumplings while the Spring Festival Gala plays on the television. |
-| 10 | `b4_u02_ext_reading` | 673x508 | inset | U2 · 拓展阅读 我家的三个人 | Three people in one family, three different screens: grandpa watches the TV news, mum a drama on her phone, the narrator short videos. |
+| 10 | `b4_u02_ext_reading` | 1039x780 (inset printed one size up) | inset | U2 · 拓展阅读 我家的三个人 | Three people in one family, three different screens: grandpa watches the TV news, mum a drama on her phone, the narrator short videos. |
 | 11 | `b4_u03_opener` | 2551x1276 | opener | U3 · unit 3 opener | Saturday morning: people from the neighbourhood plant trees along a creek together; Mingming and Xiaohong are there too. |
 | 12 | `b4_u03_text_scene` | 1039x780 | scene | U3 · 课文 这是谁的责任 | During the discussion Mingming and Xiaohong disagree. Ms Wang raises a hand: 'Wait a moment, please.' |
 | 13 | `b4_u03_culture` | 673x508 | inset | U3 · culture: 垃圾分类 rubbish sorting in Shanghai | In a Shanghai housing estate four bins stand together, and a volunteer shows an older resident how to sort. |
@@ -213,12 +215,14 @@ Reading order. Size is the minimum pixels; placement is the size class in §5. B
 | 24 | `b4_u06_recite` | 673x508 | inset | U6 · recite 九月九日忆山东兄弟 | Double Ninth: the brothers climb the heights, each wearing a sprig of zhuyu, but one is missing. |
 | 25 | `b4_u06_text_scene` | 1039x780 | scene | U6 · 课文 你是哪里人 | At the school sports carnival a schoolmate asks Mingming, 'Where are you from?' and Mingming cannot find the words. |
 | 26 | `b4_u06_culture` | 673x508 | inset | U6 · culture: 新金山 the walk from Robe to the goldfields | In the 1850s Chinese gold-seekers landed at Robe and walked more than four hundred kilometres to the goldfields. |
-| 27 | `b4_u07_opener` | 2551x1276 | opener | U7 · unit 7 opener | A quiet afternoon: the students each do their own thing: reading poems, sketching, playing guitar, lifting a brush. |
-| 28 | `b4_u07_culture` | 673x508 | inset | U7 · culture: 山水画, 留白 and 书法 | A landscape painting: mountain on one side, water on the other, a wide empty space between. A brush and inkstone lie in front. |
-| 29 | `b4_u07_ext_reading` | 673x508 | inset | U7 · 拓展阅读 我写的第一首诗 | Grandma's hands in the cold water, redder than the water; a long white line across the back of one hand. |
-| 30 | `b4_u08_opener` | 2551x1276 | opener | U8 · unit 8 opener | Before the speech competition the students wait in the wings; Ms Wang encourages them quietly. |
-| 31 | `b4_u08_text_scene` | 1039x780 | scene | U8 · 课文 三分钟 | Mingming on stage with a single page in front of him. He pauses and looks out at the audience. |
-| 32 | `b4_u08_culture` | 673x508 | inset | U8 · culture: 说书 storytelling in the teahouse | In a teahouse a storyteller sits behind a little table telling a story while the audience drinks tea and listens. |
+| 27 | `b4_u06_ext_reading` | 1039x780 | scene | U6 · 拓展阅读 我有两个名字 | One evening the grandfather says the writer's Chinese name to them slowly, one character at a time. |
+| 28 | `b4_u07_opener` | 2551x1276 | opener | U7 · unit 7 opener | A quiet afternoon: the students each do their own thing: reading poems, sketching, playing guitar, lifting a brush. |
+| 29 | `b4_u07_culture` | 673x508 | inset | U7 · culture: 山水画, 留白 and 书法 | A landscape painting: mountain on one side, water on the other, a wide empty space between. A brush and inkstone lie in front. |
+| 30 | `b4_u07_ext_reading` | 1039x780 (inset printed one size up) | inset | U7 · 拓展阅读 我写的第一首诗 | Grandma's hands in the cold water, redder than the water; a long white line across the back of one hand. |
+| 31 | `b4_u08_opener` | 2551x1276 | opener | U8 · unit 8 opener | Before the speech competition the students wait in the wings; Ms Wang encourages them quietly. |
+| 32 | `b4_u08_text_scene` | 1039x780 | scene | U8 · 课文 三分钟 | Mingming on stage with a single page in front of him. He pauses and looks out at the audience. |
+| 33 | `b4_u08_culture` | 673x508 | inset | U8 · culture: 说书 storytelling in the teahouse | In a teahouse a storyteller sits behind a little table telling a story while the audience drinks tea and listens. |
+| 34 | `b4_u08_ext_reading` | 1039x780 | scene | U8 · 拓展阅读 我不敢的那一年 | The writer stands at the front of the class with one page in hand; the classmates listen, and some of them smile. |
 
 Reference sheets (batch A, not printed):
 
@@ -237,3 +241,5 @@ Text-stated answers a picture makes visible (`answer_exposure`; recompose any of
 - `b4_u02_text_scene`: Shows the news is on a phone, not TV (after-task 1; true/false item 7 sentence 1); stated in the 课文.
 - `b4_u04_text_scene`: Shows foreigners in Tang Chang'an's streets: true/false item 7 sentence 6 (唐朝的长安，街上没有外国人 ✗) and after-task 3; both stated in the 课文.
 - `b4_u06_text_scene`: Shows the question was asked at the sports carnival (after-task 1; true/false item 7 sentence 1); stated in the 课文.
+- `b4_u06_ext_reading`: Shows the grandfather saying the Chinese name to the writer (after-task 1: the Chinese name came from the grandfather); stated in the reading.
+- `b4_u08_ext_reading`: Shows the classmates smiling while the writer speaks (after-task 3 says that they laughed); stated in the reading.

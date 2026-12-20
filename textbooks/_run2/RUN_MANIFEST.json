@@ -255,5 +255,61 @@
   "fonts_installed": "apt: fonts-arphic-ukai (AR PL UKai CN, used for learner Chinese), fonts-lxgw-wenkai (installed, not used)",
   "stroke_data": "npm: hanzi-writer-data 2.0.1 (Make Me a Hanzi; Arphic Public License)",
   "reports": "_run2/design_r2/"
+ },
+ "design_round_3": {
+  "date": "2026-12-20",
+  "instruction": "John, 20 Dec 2026 (O16): layout round, new publication-layout reviewer",
+  "subagents": [
+   {
+    "role": "publication-layout reviewer: contract (LAYOUT_REVIEWER.md, L1–L21) and review 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "layout engineer: fix round 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent layout review 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "layout engineer: fix round 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent layout review 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "layout engineer: fix round 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent layout review 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "layout engineer: fix round 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "independent layout review 5 (signed: 0 L-A)",
+    "model": "claude-opus-5-5"
+   }
+  ],
+  "no_fable": true,
+  "results": {
+   "review1": "108 L-A, 27 L-B, 8 L-C",
+   "review2": "20 L-A, 38 L-B",
+   "review3": "1 L-A, 19 L-B",
+   "review4": "2 L-A, 11 L-B",
+   "review5": "0 L-A, 11 L-B accepted by run lead, 12 L-C"
+  },
+  "pages": {
+   "book1": 143,
+   "book4": 150
+  },
+  "content_changed": false,
+  "reports": "_run2/design_r3/"
  }
 }

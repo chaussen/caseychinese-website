@@ -1,6 +1,6 @@
-# CFCS 中文课本 · Series Design System v2.0 (Books 1–4)
+# CFCS 中文课本 · Series Design System v2.4 (Books 1–4)
 
-Art director, design round 2, 19 Dec 2026. One system for all four books. Books 1 and 4 are rendered from it now; Books 2 and 3 later, from the same rules. It replaces `book1/DESIGN_SYSTEM.md` (round 1), whose rules that still hold are carried into this file.
+Art director, design round 2, 19 Dec 2026; layout round 3 (§0a), 20 Dec 2026; layout round 3 fix round 2 (§0b, after layout review 2), 20 Dec 2026; fix round 3 (§0c, after layout review 3), 20 Dec 2026; fix round 4 (§0d, after layout review 4), 20 Dec 2026. One system for all four books. Books 1 and 4 are rendered from it now; Books 2 and 3 later, from the same rules. It replaces `book1/DESIGN_SYSTEM.md` (round 1), whose rules that still hold are carried into this file.
 
 Sources: John's round-2 notes (19 Dec 2026, in `/home/user/run3/design/DESIGN2_BRIEF.md`), the original design in `reference_original/` (covers, band colours, `assets/stroke-cell.js`), and the round-1 design (numbering, headings, tags, illustration rules).
 
@@ -16,6 +16,84 @@ Sources: John's round-2 notes (19 Dec 2026, in `/home/user/run3/design/DESIGN2_B
 | 4. Rainbow stroke order on all character cards, as in the original | Empty numbered boxes ("to come") | Every core and extension card carries the original rainbow stroke cell, generated as static SVG in Python from `strokes/stroke-data.json`, exactly as `stroke-cell.js` draws it (§7). |
 | 5. Pages too sparse, poster-like; organise for more content, smaller pictures | One column, 20 pt body, cards 2.5 pages, exercises 8+ pages, forced verso openers with blank pages; about 30 pages a unit, 265 in the book | Two-column grid, cards two to a row with the rainbow cell (Book 4 trace boxes under the cell), vocabulary in two or three columns, exercises paired in two columns, culture text beside its picture, take-home as one compact table; smaller picture classes (opener ≤ 120 mm high, 课文 scene one column); no blank padding pages. Measured: Book 1 15–20 pages a unit, Book 4 15–18 (§10 gives the numbers and why the first targets of 12–14 and 10–12 are not met). |
 | 6. Render Book 1 and Book 4 to compare the two ends | — | Sizes, card grids, picture classes and page targets are specified for both ends (§3.3, §8, §9, §10). |
+
+---
+
+## 0a. Layout round 3 (20 Dec 2026): what changed, and why
+
+John looked at the round-2 render and wrote that the layout looked like "poor html page printing": large blank page bottoms, 拓展 boxes cut open at page breaks, character cards that "take whole page" and feel "disconnected", item numbers sometimes alone and sometimes on a line with a title, a red 听一听 nobody asked for, a "see question 2" chip nobody understood. A publication-layout reviewer (`LAYOUT_REVIEWER.md`, review 1: 143 findings, systemic causes S1–S12) confirmed and extended the list. This round changes the engine, not the content; this file now says what the render does.
+
+| Cause (review 1) | Round 2 | Round 3 (the render now) |
+|---|---|---|
+| S1 whole-block keeps leave page bottoms blank | Headers kept with 24–70 mm; recite, culture, card rows, exercise pairs pushed whole | A header keeps only its first breakable unit; boxes over 120 mm may break; a **fill planner** (§4.2) lays each unit out, finds every page that ends more than 30 mm short and makes the smallest in-order change that fills it; the unit's last page is filled with its 拓展写作 grid. The render measures and prints the blank at the foot of every page. |
+| S2 card anatomies and heights vary | Two cards a row, five variants chosen per card, 82–121 mm | One anatomy per book, one card a row across the full width, **one height for every card of a block**, chosen so that a page of cards holds a whole number of rows and ends within 30 mm of the foot (§7.2). |
+| S3 frames on multi-page sections | 拓展 one 1.5 pt ink frame over 2–3 pages; tints run off the page foot | No frame on 拓展: the ink section bar opens it and the running head marks every later page. Boxes under 120 mm never break; longer ones close at the foot and reopen with their own edge (`box-decoration-break: clone`). I-can and 读后 are unframed lists. |
+| S4 Speaking + I-can grid | Two columns, I-can starting beside an empty column | Side by side only when both fit a column within 30 mm of each other; otherwise stacked full width, in content order. |
+| S5 exercise flow | Column flow mixed with pairs | Rows in reading order: two narrow items side by side (heights within 30 mm, measured), otherwise one item full width. |
+| S6 generated titles | `KIND_LABEL` printed 听一听, 说一说 / 读一读 … on some items | No item titles at all (all-or-none rule, §5.3). |
+| S7 item head | Number alone on a line, pill at the far margin | Number circle and instruction on one line, hanging indent, tag after the number (§5.3). |
+| S8 cross-reference chips | ← 第2题, ← 3 | None printed. |
+| S9 per-character ruby | Each character as wide as its pinyin (中 国人) | One ruby per word, natural character spacing, pinyin condensed or overhanging first, space only at word boundaries (§3.3). |
+| S10 tags | Three weights, two ends of the head, "Stream L" | 听说 and 读写 one outlined shape; 拓展 a dashed, unfilled ink mark; no jargon. |
+| S11 Chinese inside English | At the English size | One step larger: Book 1 at least 10 pt, Book 4 at least 9 pt. |
+| S12 near-empty unit ends | The end of the 拓展 panel alone | The 拓展写作 grid fills the last page. |
+| Continued pages (L15) | Anonymous | The inside corner of the running head names the block: ▍写一写 · 认一认（续） Write It · Know It by Sight, continued. |
+
+## 0b. Layout round 3, fix round 2 (20 Dec 2026): what changed after layout review 2
+
+The independent re-review (`/home/user/run3/design/layout_review2.md`: 20 L-A, 38 L-B, 7 L-C) confirmed the round's fixes and found three faults any reader sees and a list a typesetter would fix. All changes are in the engine; the engineer's notes against every finding are in `/home/user/run3/design/layout_fixes2.md`.
+
+| Finding (review 2) | Before | Now |
+|---|---|---|
+| A1 inline answer boxes over the text | The box wrapper inherited the paragraph's hanging `text-indent`, so the 田字格/方格 was drawn one indent to the left, over the character before it | Wrapper and boxes reset `text-indent`; .6 mm clear each side. The render checks every inline answer box against the text before it and prints the count (must be 0). |
+| A2 连一连 split over a page turn | A match could break between rows (the planner asked for it) | A match never breaks; at full width it spans the measure, the meanings starting at the right column; rows .9 mm tighter. |
+| A3 review 诵读 table row split | Rows could split | Appendix/back-review index rows never split; the last row keeps the one before it. |
+| B1 short pages | Planner aimed at 30 mm by the box tree | It aims at 26 mm (the ink measure finds pages 1–3 mm shorter); a drawing box may shrink from 45 to 35 mm; the 拓展阅读 picture may float beside its second paragraph; the opener picture may be cut (§4.2 step 0); the recite panel may break between its parts. |
+| B2 opener reviews broke, label alone, stretched tint | One tinted box holding words, prompts and task | A compact **review band** (§8): one tinted panel (characters to read, the cumulative words as compact tiles, the picture) that never breaks; then the 听说 prompts and the 读写 task unframed, the 听说 label kept with its first row. |
+| B3 lone 这一课我会 statement | The closing line kept only the last row | The closing line keeps the last row, and a last row of one statement keeps the row before it. |
+| B4 keeps | Options at a page foot, sentences overleaf; a vocabulary row alone overleaf | An item that may break keeps its shared options and one sub-item with its head; vocabulary is a grid of rows (no CSS columns) whose last row keeps the one before it. |
+| B5 solo 连一连 at 55 % | Narrow table at full width | Spans the measure (A2). |
+| B6 ruby word gaps (up to 4.6 mm; 339 over 2 mm) | Space only at the boundary | Condense, overhang, off-centre pinyin (≤ 1.2 mm), then space spread over both words' character gaps (§3.3). Book 1 now (HTML): 646 boundaries carry space, 65 over 1 mm, 6 over 1.5 mm, widest 2.32 mm (was 3,716 / 1,370 / 666 / 4.64 mm); the six are runs of one-character words whose pinyin is nearly twice their width (书上找, 门框上). |
+| B7 short last lines, split words | Breaks anywhere between words; plain Kai anywhere between characters | The last line of learner Chinese keeps at least three characters; a quoted or bracketed phrase of up to four characters never breaks; in plain Kai the book's own words never split; a true/false item whose statements would wrap in a half column takes the full width. |
+| B8 grid edges, lone boxes | Grids from the sub-item indent; rows filled then a remainder | Every answer grid starts at the item body's indent, so grids in a column end on one right edge; a count that needs two rows is set in equal rows. |
+| B9 card slack | Slack below the trace row; justification gaps between cards | The trace row sits at the card's foot (Book 4: under the stroke-cell column), slack between text and trace; the planner grows the cards of a page equally instead of adding gaps between them. |
+| B10 tags and star unexplained | Key explained only 拓展 | The front-matter key adds 听说, 读写 (with the pill graphics), the key-character anchor and the must-know star. The anchor card now carries an anchor mark, not a star. |
+| B11 nested speech box | The sample-speech bubble could break | Never breaks. |
+| B12 back-review picture | Floated across the review header | Inside the review box. |
+| L-C | Unit-end grid grew to a whole page; take-home head wrapped | A writing grid lying wholly on the unit's last page grows to at most 10 rows (Book 1) / 14 (Book 4); the 读写 head reads "Read & Write · if asked, or for more". |
+
+## 0c. Layout round 3, fix round 3 (20 Dec 2026): what changed after layout review 3
+
+Layout review 3 (`/home/user/run3/design/layout_review3.md`: 1 L-A, 19 L-B, 6 L-C) confirmed every fix of §0b and found one new fault any reader sees (two pages of bare 田字格 at the end of Book 1 Unit 4) and one larger cause behind most L-B findings (white moved into one mid-page gap). The engineer's notes against every finding: `/home/user/run3/design/layout_fixes3.md`.
+
+| Finding (review 3) | Before | Now |
+|---|---|---|
+| A1 / B1 unit-end grid over whole pages; task separated from its grid | Rows added to fill the unit's last page even when the grid ran over from the page before | The 拓展写作 task, its frame and the first grid rows (Book 1 2, Book 4 3) are one keep unit, so the grid always starts under its task. The grid's **total** rows (`u{n}-wrows`) are capped (Book 1 10, Book 4 14) wherever they lie, and rows are added only on the page where that unit ends, only as many as fit: growth never starts a page (§4.2 step 7). |
+| B2 hidden slack (20–31 mm in one gap) | Justification up to 24 mm after a block, 14 mm after a row | Slack is counted as foot **plus** justification. Levers first (§4.2 step 5): writing grids by whole rows (an answer grid one row more for each sentence), drawing boxes, then an inset picture one size up (to the scene size, 88 × 66 mm). Then justification at most **8 mm** (Book 1) / **6 mm** (Book 4) a gap, spread over every block, row and item gap that ends on the page; the rest stays at the foot and the render names every page whose total white is over 30 mm. |
+| B3 unfitted 连一连 (B1 p59, B4 p77) | The match was pushed whole | Book 1 culture glossaries of 8 or more entries go in three columns; Book 1 match rows 7.0 → 6.2 mm. A full-width 连一连 that does not fit tries half width beside the item before it (fitted left column, 12 mm gap) before it is pushed (§4.2 step 2). |
+| B4 cut openers kept the uncut size | Placeholder said 2551 × 1417 / 1276 | The placeholder gives the printed slot ("slot 2551 × 1122 px · cropped from 2551 × 1417: keep figures in the central band"); `object-position: 50% 50%`; the manifests record `slot_mm`, `slot_px`, `slot_note` for every slot the planner changed (cut openers, insets one size up), the render checks them, and both prompt packages tell John to keep every opener's figures inside the central band. |
+| B5 ☆ meant two things | Star for 这一课我会 and for must-know words | 这一课我会 has a **tick-box** icon (tab and key row); the star means must-know only. |
+| B6 half-column 连一连 with wrapping meanings | Paired at half width | A match whose meanings would wrap in a half column goes full width (one line each). |
+| B7 back-matter continued pages | No marker | ▍block（续） in the running head of every back-review page a block runs onto (§4.2b). |
+| L-C Book 1 grids lack the closing line | Book 4 only | Both books print 写不完的，写在练习本上。 Finish in your exercise book if you need more room. under the unit-end grid (in Book 1 as an English note with the Chinese quoted in Kai, like Book 1's other notes; it is a direction, not text to read aloud, so it has no ruby). |
+
+## 0d. Layout round 3, fix round 4 (20 Dec 2026): what changed after layout review 4
+
+Layout review 4 (`/home/user/run3/design/layout_review4.md`: 2 L-A, 11 L-B, 9 L-C) confirmed every fix of §0c. The engineer's notes against every finding: `/home/user/run3/design/layout_fixes4.md`.
+
+| Finding (review 4) | Before | Now |
+|---|---|---|
+| A2 doubled brackets （（　）） (B4 U8 item 8) | A choose stem that already wrote （＿＿） got the paren blank's own pair too | A paren blank that sits inside the stem's own （ ） or ( ) takes their place, so one pair prints. The render fails (exit 1, CHECK FAILS) on any （（ or ）） in the printed text. |
+| A1 B4 p137 67.5 mm (the U8 writing task cannot start) | U6 and U8 拓展阅读 had no picture | Two new pictures, `b4_u06_ext_reading` and `b4_u08_ext_reading`, at the scene size (88 × 66 mm, 1039 × 780 px), floated beside the reading like the other 拓展阅读 pictures; every 拓展阅读 in Book 4 now has one. B4 p137 now ends 32.5 mm short (the task's keep unit still does not fit; for John). |
+| B1 an unbreakable item pushed while two narrow items above it stand one under the other (B1 p28) | Items set apart by an earlier pass stayed apart | Before such an item is pushed, the planner pairs the two narrow items above it again (§4.2 step 2), and keeps the pair only if the pushed item then comes up. On B1 p28 it does not (the 连一连 needs about 80 mm, 66 mm are free once paired), so p28 keeps its layout. |
+| B2 picture-card strips at full size while the next item is pushed (B1 pp. 74, 90, 123) | 26 mm cards, six to a row | Before such an item is pushed, a picture-card strip on the page is set smaller, by just enough (26 mm down to an 18 mm floor), its rows balanced (5 + 4, 5 + 5, or one row of 9) with 1.5 mm gaps (1 mm when only that keeps one row above the floor), and kept only if the item comes up (§4.2 step 2). The art and its pixel size do not change. Now: B1 U5, U6, U8 item 1. |
+| B3 odd count of review prompts | The last prompt alone in the left column | The last prompt of an odd count spans both columns (opener reviews and the book review). Numbered 读后 lists keep their order and are exempt. |
+| B4 separator dot at a line start | 他 · 她 · 我 · / · 您 | The 间隔号 of an option list binds to the word before it (no-break space before ·), so a line breaks after the dot, never before it. |
+| B5 appendix table row alone on the book's last page | 7 + 1 | Appendix tables keep their first two and their last two rows together. |
+| L-C icon placeholder ids broken mid-word | `b1_u05_ex / 02_icon_ca / t` | Placeholder ids break only after an underscore, and are set small enough that their longest part fits a narrow slot. |
+| L-C running head over the book review's title | 第四册 复习 twice on B4 p139 | The first page of the book review and of the appendix carries no running head (as on unit openers). |
+| L-C 认一认 strip order | Leads the block in B1 U4 and U7 | Tried: the strip never above the first card. It left B1 p101 61 mm short (L-A), so the strip may still come up before the first card where it fills the opener run-on page (now only B1 U7). Advisory. |
+| New: the 拓展写作 keep unit pushed to the unit's last page | No lever | An inset on that page set one size up goes back to its own size when that brings the task up (tried, and set one size up again if not); then the extension cards take their own tallest height (§4.2 step 3). |
 
 ---
 
@@ -117,7 +195,20 @@ No faux bold on Kai (UKai has one weight). Emphasis in Kai is colour (deep) or s
 | ENB — English body | Books 1–2 Andika; Books 3–4 Source Serif 4 (the original's body face, more mature for teens) | B1–2 `"Andika", "DejaVu Sans", sans-serif`; B3–4 `"Source Serif 4", "DejaVu Serif", "Liberation Serif", serif` |
 | NUM — stroke-order numerals in the stroke cell | Schibsted Grotesk 800 (as `stroke-cell.js`) | `"Schibsted Grotesk", "Inter", sans-serif` (Inter ExtraBold is installed) |
 
-`AR PL UKai CN` gives standard mainland forms and is the proof Kai. **Never use LXGW WenKai for learnable Chinese**: its forms follow a Japanese base in places. Only WenQuanYi Zen Hei is installed as a non-Kai CJK face, so proofs show headings in Hei; that is acceptable for headings only.
+`AR PL UKai CN` gives standard mainland forms and is the proof Kai. **Never use LXGW WenKai for learnable Chinese**: its forms follow a Japanese base in places.
+
+**What the proof machine has (20 Dec 2026), and so what the proof PDF embeds.** The production faces in the table stay the specification for print; the proof uses the first installed face of each stack, honestly, without faking a style it lacks:
+
+| Role | Proof face (installed) |
+|---|---|
+| KAI | AR PL UKai CN |
+| SONG, HEI | WenQuanYi Zen Hei (headings and labels only) |
+| PY pinyin | **Andika** (installed for round 3; single-storey ɑ ɡ) |
+| ENH | Inter (Nunito is not installed). Block-header English is set in capitals with letter-spacing, not `small-caps`, so no small capitals are synthesised. |
+| ENB | Books 1–2 Andika; Books 3–4 DejaVu Serif (Source Serif 4 is not installed) |
+| NUM | Inter ExtraBold |
+
+Pinyin widths for ruby and table columns are measured with Andika's own metrics.
 
 Chinese punctuation is full-width and obeys 标点禁则 (no 。，、；：？！” at line start, no “ at line end). `＿＿` renders as a 3-character underline, or as one 田字格 box where the answer is one character (Book 1).
 
@@ -149,10 +240,14 @@ Books 2 and 3 are provisional: Book 2 takes Book 1's sizes less about 1 pt for K
 | Take-home task zh / pinyin / en | Kai 13 pt / 8.5 pt / 8 pt | Kai 11 pt / — / 8 pt |
 | English body (front matter, glosses) | 9.5 pt, leading 13 pt | 9 pt, leading 12 pt |
 | Labels, pills, chips | 8.5 pt | 7.5 pt |
-| Writing boxes | 田字格 14 mm | 方格 9 mm (稿纸), 20 to a row |
+| Writing boxes | 田字格 14 mm (cards and exercises alike): 12 to an item's full-width row, 5 in a column, 13 across the 拓展写作 width; boxes share a .75 pt border | 方格 9 mm (稿纸): 19 to an item's full-width row, 20 across the 拓展写作 width |
 | Minimum anywhere | 8 pt (pinyin over learnable text ≥ 8.5 pt) | 7.5 pt |
 
-Ruby is one syllable per character, styled as an inline table (round-1 implementation, kept, §12). Pinyin appears only where content supplies a pinyin field; Book 4's pinyin withdrawal is the content's, not the layout's.
+**Ruby (layout round 3, L10).** One ruby per pinyin word, as the content's own pinyin spaces mark words (中国 Zhōngguó is one word; 床 前 明 月 光 in a poem is five). The word's characters keep their natural set width, 1 em each, with no space between them; its pinyin is centred over the whole word. Where a word's pinyin is wider than its characters it is first condensed (letter-spacing −.02 then −.04 em, then the size down by .5 and 1 pt, never under 8 pt in Books 1–2), then allowed to overhang into the room its neighbours leave (their own narrower pinyin, or punctuation, which carries none); a pinyin word at least .7 of its word's width may also sit up to 1.2 mm off the word's centre, towards the side with room (layout review 2). Only where two neighbouring pinyin words would still come within .2 em of each other is space added, and then not at the boundary alone: it is spread evenly over every character gap of the two words and the boundary between them (`t = need × 2 / (characters of both words)`), so the setting opens evenly rather than showing a hole between two words. Where a boundary would still take more than about 1.2 mm, the two pinyin words go down to 7.5 pt first. Each run prints the widest word space and how many exceed 1.5 mm (Book 1: 2.32 mm; six spaces in the HTML over 1.5 mm, all in runs of one-character words whose pinyin is nearly twice their width; the run's own counter counts a few paragraphs twice). Recite lines (one syllable a word) take the largest such space at every boundary, so a poem line is evenly open rather than gapped here and there.
+
+**Line breaking (L19, layout review 2).** A paragraph of learner Chinese never ends with a line of one or two characters: its last three characters (with their punctuation; a blank counts as two) go to the last line together. A quoted or bracketed phrase of up to four characters (“不对”) never breaks. A word never splits: in ruby text the content's pinyin marks the words; in plain Kai (no pinyin; all of Book 4) every word of the book's own lists (vocabulary, card compounds, culture terms; two to four characters) is set unbreakable, so a line never breaks inside 中文 or 老师. Punctuation stays with the word before it; an English gloss after a ruby sentence starts on its own line. Each run prints how many word boundaries needed space. Pinyin appears only where content supplies a pinyin field; Book 4's pinyin withdrawal is the content's, not the layout's.
+
+**Chinese inside English (L11).** A Chinese run quoted inside an English line (glosses, notes, `prompt_en`, card notes) is set in Kai one step larger than the English: 1.25 em in Books 1–2 (never under 10 pt), 1.2 em in Books 3–4 (never under 9 pt), on the English baseline.
 
 ---
 
@@ -170,30 +265,58 @@ Ruby is one syllable per character, styled as an inline table (round-1 implement
 | Running head | 7 mm from the top trim, 8.5 pt Hei. Verso: 第一册 · 启蒙 Foundation (ink-soft). Recto: 第 N 课 · `title_zh` `title_en` (deep) |
 | Folio | Bottom outside corner, 9 pt Nunito ExtraBold in a 7 mm tint circle, 7 mm above the bottom trim |
 
-### 4.2 Pagination
+### 4.2 Pagination (layout round 3)
 
 - A unit starts on a fresh page, either side. **No forced verso, no blank padding page** inside the book. If the total is not a multiple of 4 for printing, blank pages go at the very end only.
-- A heading (block header, activity band, 拓展阅读 / 写一写 sub-header, section title) is never left at a page foot: it keeps at least 24 mm of its own content under it, and more where the next thing cannot break (the height of a floated picture plus 14 mm, a recite poem, a first card row, a first exercise item or pair, 70 mm for Book 1's take-home table). The render checks this on every run: any heading with under 20 mm of its own content below it, whose block goes on to the next page, is listed.
-- How (WeasyPrint ignores `break-after: avoid` before tinted boxes, tables and floats): the heading and a spacer of that height sit in one `break-inside: avoid` group; the spacer's equal negative bottom margin then lets the content run up under the heading. Where the first content cannot break (a card row, a recite poem, an exercise item), heading and content are one group.
-- Breaks are allowed between card rows, vocabulary rows (columns keep flowing), exercise items or item pairs, culture paragraphs, take-home day rows, appendix rows. Never inside a card, an exercise item, a dialogue turn, a recite poem, a take-home row or a writing-box row.
-- Fill pages: a block that fits in the space left starts there; do not push it to a new page to look tidy. Where a two-column row of items would leave one column empty at a page foot, the next narrow item fills it.
+- **Keeps.** A heading keeps only its first breakable unit: one card row, one exercise row or item head, one table row, about three lines (a 24–45 mm keep group: the heading and a spacer that must fit on the page together, whose negative margin then lets the content run up under the heading; WeasyPrint ignores `break-after: avoid` before tables, floats and tinted boxes). A first exercise item that may break carries the 练习 header inside its own head, which never breaks.
+- **Breaks** are allowed between card rows, vocabulary grid rows, dialogue turns and prose paragraphs, exercise rows, sub-items of a full-width item (and rows of a picture-card strip, when the planner asks), take-home day rows, I-can rows, 读后 rows, review prompt rows, writing-grid rows, appendix rows, the three parts of the recite panel (poem · appreciation prompt · follow-along steps); and inside any box of 120 mm or more (§4.2a). Never inside a card, a two-item exercise row, a sub-item, a 连一连 (match) item, a recite poem, a take-home row, a writing-grid row, a table row, or a box under 120 mm. A table never leaves its last row alone; the closing line of 这一课我会 keeps its last row (two rows when the last holds one statement); an item that may break keeps its shared options and its first sub-item with its head.
+- **Fill (L1).** No body page inside a unit ends more than 30 mm above the text-block foot; a unit's last page ends at least half full. The **fill planner** (`fill_plan()` in the render) does this without ever moving a block out of its content order. It lays every unit out alone (four at a time), finds each page that ends more than 26 mm short (its own target, 4 mm inside the 30 mm rule, since a measure of the ink finds a page 1–3 mm shorter than the box tree does) and, from the first such page on, makes the smallest change that helps, then lays the unit out again, until nothing changes:
+  0. the opener page (layout review 2): when the review runs over to the next page, or the block after it is pushed and leaves the opener page short, the opener picture is cut by up to 25 mm (Book 1) / 20 mm (Book 4), cropped equally top and bottom (`object-fit: cover`; keep a picture's subject in its middle band). The cut is kept only if the review then fits, or the pushed block then starts, on the opener page; otherwise it is taken back;
+  1. a two-item row pushed to the next page: its items go full width, one under the other;
+  2. a full-width item pushed whole: it may break between its sub-items (or rows of picture cards; never a 连一连); a drawing item's box may shrink from 45 to 35 mm when that keeps it on the page; a full-width 连一连 (which never breaks) first tries half width beside the item before it, in reading order, when its meanings fit a half column on one line each (review 3; taken back if that row does not fit either). Then (review 4), before an item that cannot break is pushed: two narrow items above it on the page that an earlier pass set one under the other share a row again; and a picture-card strip on the page is set smaller, by just enough to bring the item up (26 mm down to an 18 mm floor, rows balanced, gaps only between cards). Each is kept only if the pushed item then ends on that page; otherwise it is taken back and the page is listed for John;
+  3. the 课文 picture pushed, or holding the text back: it moves down the text to after the last turn that fits (a figure floated to the top of the next page); the culture or activity picture moves below the box's first text; the 拓展阅读 picture floats beside the reading's second paragraph; the 拓展写作 task (its keep unit) pushed to the unit's last page: an inset on the page that an earlier pass set one size up goes back to its own size (kept only if the task comes up), then the extension cards take their own tallest height (review 4);
+  4. a card row pushed: the block's cards take their own tallest height; then the 认一认 panel (or the radical corner) moves up into the space before that card, inside its own block;
+  5. levers, before any justification (review 3): planned matter that ends on the short page grows into the space, from the last item up: a paragraph grid up to 4 rows more, an answer grid (造句, 排一排, 读后回答 at full width) one row more for every sentence, a drawing box up to 60 mm more; then an `inset` picture wholly on the page (culture, activity, 拓展阅读) is printed one size up, at the scene size 88 × 66 mm (same 4:3), when 34 mm or more is free (kept only if everything that ended on the page still does);
+  6. on a card page, the cards on the page grow, equally, up to 14 mm each (never over 82 mm in Book 1, 75 mm in Book 4), the slack going between their text and their trace row; then vertical justification, spread over every block, row and item gap that ends on the page, at most **8 mm a gap in Book 1, 6 mm in Book 4** (never after the element that ends the page, never after an item inside a two-item row); what is left stays at the foot;
+  7. a unit's last page: the 拓展写作 task, frame and first rows (Book 1 2, Book 4 3) are one keep unit; the grid's total rows are capped at 10 (Book 1) / 14 (Book 4) wherever they lie, and rows are added only on the page where that unit ends, as many as fit, so growth never starts a page; the closing line 写不完的，写在练习本上 follows the last row.
+  A structural change (0–4) takes back every space added on that page and the later pages of the unit (justification, grown cards, grids and boxes), which the next pass decides again.
+  The decisions are saved in `bookN/layout_plan.json`; `--html-only` (and `--from-plan`, which also writes the PDF) reads that file, so the HTML is the same with or without a PDF run. Every full render prints the blank depth at the foot of every unit page and lists each page still more than 30 mm short with what the next page starts with, and (review 3) every page but a unit's last whose white in total, foot plus justification, is over 30 mm.
+
+### 4.2a Boxes across page breaks (L4)
+
+- A tinted or framed box under 120 mm (about half the 268 mm text block) never breaks: it moves whole, with its header.
+- A box of 120 mm or more may break between its parts. Each part is closed at the page foot (bottom edge and radius) and the next opens with its own top edge (`box-decoration-break: clone`); the running head of that page says 续 (§4.4).
+- A section that runs over pages is never drawn as one box: 拓展 is opened by its ink section bar and marked on every later page by the running head. I-can, 读后 and a full-width speaking model are unframed (a rule, not a box), so they may run on freely.
+- The opener **review band** (layout review 2): only its word panel is tinted, and that panel never breaks; the 听说 prompts (tinted chips) and the 读写 task follow unframed, so the review runs over a page only between whole prompt rows.
+- The **recite panel** is one tinted box in three parts that never split (poem with picture and gloss · appreciation prompt · follow-along steps); it may break between parts, each piece closed at the foot and reopened at the head.
+- WeasyPrint extends a box that breaks to the page foot (CSS fragmentation), so a breaking box shows empty tint below its last part on that page; breaks are therefore only allowed between parts that leave little room below them.
+
+### 4.2b Continued pages (L15)
+
+The inside corner of the running-head line names the block that runs on to the page: ▍写一写 · 认一认（续） Write It · Know It by Sight, continued (Hei bold 8.5 pt, accent). It is CSS `string(cont, start)`: every block resets the string, a marker after its header sets it, and a marker at its end clears it, so a page that opens with a new block shows nothing and a page that opens inside one shows that block. 拓展 pages carry ▍拓展（续） Going Further, continued as their running marker. The back-matter review uses the same pattern (layout review 3): ▍诵读（续） Read Aloud, continued, ▍词语（续） Words, continued and so on, on the inside corner of every back-review page a block runs onto.
 
 ### 4.3 Implementation notes for WeasyPrint
 
-- Card rows, picture-beside-text and paired exercise rows: CSS grid (`grid-template-columns: 1fr 1fr` or `repeat(3, 1fr)`, gap 4 mm) with `break-inside: avoid` on each cell, so rows break cleanly between pages.
-- Long lists (vocabulary, appendix): `column-count: 2` (Book 1) or `3` (Book 4), `column-gap: 4mm`, `break-inside: avoid` on each row.
+- Card rows are one block each; paired exercise rows, say-prompts, 读后 and I-can rows are tables of two cells with `break-inside: avoid` on each row, so a page breaks between rows. WeasyPrint does not fragment CSS grid or multi-column boxes well across pages, so neither is used for anything that may break.
+- Vocabulary: a table of grid rows, two words a row (Book 1) or three (Book 4), reading left to right, the tint every other grid row; a page breaks only between rows and the last row keeps the one before it (layout review 2: CSS columns left one row alone overleaf). Appendix lists: `column-count: 2`, `column-gap: 4mm`, `break-inside: avoid` on each row.
 - Pictures beside text: grid cells (fixed picture column) rather than floats where the text holds ruby; a float is fine for the 课文 scene in prose.
 
 ---
 
-## 5. Numbering, headings and tags (round 1, kept and recoloured)
+## 5. Numbering, headings and tags (layout round 3: one style per level)
 
-### 5.1 Unit numbering
-- Opener: unit number as 第一课 … 第八课, Song 900 white, 13 pt, in a 20 mm accent circle (Book 4: 18 mm); unit `title_zh` and `title_en` beside it.
-- Running heads and folios as §4.1. Contents rows open with the same circle at 9 mm.
+### 5.1 One numbering style per level (L6, layout round 3)
+
+| Level | Form | Where it sits |
+|---|---|---|
+| Unit | 第N课 in the 20 mm accent opener roundel (Book 4 18 mm); in the contents and back matter a plain bold accent numeral (Inter 13 pt), no circle | Opener band, contents, running head |
+| Block | No number: the block tab (icon + Song + English in spaced capitals) | Block start |
+| Exercise item | **7 mm filled accent circle** (Book 4 6 mm), white numeral: the only filled circle in the book | First line of the instruction, hanging indent |
+| Sub-item | (1) (2), Inter bold 9 pt, deep | Inline on the first Chinese baseline of its line, 6.5 mm hanging indent; never alone on a line |
+| Steps (activity, recite follow-along) and 读后 questions | Plain bold numeral with a full stop (1. 2.), Inter ExtraBold, deep | Inline on the first Chinese baseline, hanging indent |
 
 ### 5.2 Block headers
-Header tab: rounded-top tab (radius 2.5 mm, 7 mm high) in the accent, holding a 5 mm white icon and the Chinese header (Song, white); the English header beside the tab (Nunito bold small caps, ink-soft); a 1 pt accent rule under the whole width of the block (or its column, when two blocks share a row). Fixed words:
+Header tab: rounded-top tab (radius 2.5 mm, 7 mm high) in the accent, holding a 5 mm white icon and the Chinese header (Song, white); the English header beside the tab (Inter/Nunito bold, capitals with .08 em tracking, ink-soft; no synthesised small caps); a 1 pt accent rule under the whole width of the block. Fixed words:
 
 | `type` | zh | en | icon |
 |---|---|---|---|
@@ -206,19 +329,23 @@ Header tab: rounded-top tab (radius 2.5 mm, 7 mm high) in the accent, holding a 
 | `exercises` | 练习 | Exercises | pencil |
 | `activity` | 活动 | Activity | two figures |
 | `speaking` | 说一说 | Speaking | speech |
-| `i_can` | 这一课我会 | What I Can Do Now | star |
+| `i_can` | 这一课我会 | What I Can Do Now | tick box (layout review 3; was a star) |
 | `take_home` | 带回家 | Take Home | house |
 | `extension` | 拓展 | Going Further | stair (white on the ink bar) |
 
-The extension header is the original's dark **ink** header bar (full width, white text), not an accent tab, so the whole extension reads as the optional end-of-unit section.
+The extension header is the original's dark **ink** section bar (full width, white text). It opens the section; it is not the top of a frame (§4.2a). Inside 拓展 the sub-heads are 拓展阅读 Reading and 拓展写作 Writing (never 写一写, which is the characters block: L20).
 
-### 5.3 Tags and numbers
-- **Exercise number:** 7 mm accent circle, white Nunito ExtraBold 10 pt (Book 4: 6 mm, 9 pt).
-- **Skill pills** at the right of the item's number row: 听说 (tint2 ground, deep text, ear icon), 读写 (deep ground, white text, pencil icon). Hei 8.5 pt (B4 7.5 pt), radius 2.5 mm.
-- **拓展 badge:** ink ground, white Hei, stair icon; on `stream: "L"` items beside the number, on `tier: "L"` vocabulary rows at the row end, on the take-home 读写 column head.
-- **Follow chip:** `← 第N题`, ring outline, deep text, for `follows` items.
-- **Card chips:** `N画` and `部首 X` on tint2, Hei 8.5 pt. `字源` (documented etymology, seal icon) or `记一记` (mnemonic, bulb icon) label: never one for the other.
-- **Anchor star:** small accent star at the top-left of the anchor card.
+### 5.3 The item head and the tags (L7, L8, L9)
+
+- **One item head for every exercise:** [number circle][skill tag][拓展 mark, optional items only][instruction] on one line; the instruction, its English line and the whole body hang under the instruction (indent = circle + 2 mm), never under the number. A long instruction wraps under itself.
+- **No item titles.** Content gives `label_zh` on only about a third of the items, and every one of them is repeated by the instruction itself (听一听，选一选 / 抄写 / 造句 in Book 1; the grammar pattern quoted in the instruction in Book 4). The all-or-none rule therefore gives none: no title line on any item, and never one generated from the exercise kind.
+- **No cross-reference chips** (← 第2题, ← 3 are gone): the instruction already names the item it builds on (再听一遍第二题); the take-home `follows` is not printed.
+- **Skill tags** 听说 and 读写: one outlined shape (white ground, .6 pt deep outline, deep text, radius 2.5 mm, Hei), told apart by the icon (ear, pencil), right after the number. Equal weight: no tag looks heavier than another. Keyed in the front matter (怎么用这本书) with the same graphics: 听说 "Listen and speak", 读写 "Read and write" (layout review 2).
+- **拓展 mark:** ink text and stair icon in a square-cornered box with a dashed ink outline, unfilled; on `stream: "L"` items (once, after the skill tag), `tier: "L"` vocabulary rows, and the appendix word index. Explained in the front-matter key with the same graphic. No "Stream L" on any student page: the take-home 读写 column head reads "Read & Write · if asked, or for more" (one line, as the 听说 head).
+- **Answer boxes** (对/不对, tick boxes): at the right edge of the column, reached by a dotted leader from the statement (L13).
+- **Card chips:** `N画` and `部首 X` on tint2, Hei 8.5 pt. `字源` (documented etymology, seal icon) or `记一记` (mnemonic, bulb icon): never one for the other.
+- **Key-character mark:** a small accent anchor at the top-left of the unit's anchor card (the character the unit is built around), keyed in the front matter. Not a star: the star means "must know" (vocabulary) and nothing else; 这一课我会 has a tick-box icon, like the boxes of its own statements (layout review 3). Both are keyed in 怎么用这本书.
+- **Inline answer boxes** (one-character blanks, the closing line's three boxes): in the text flow after the character before them, .6 mm clear each side; never over a character or a sub-item number (checked on every render).
 
 ### 5.4 Icons
 Simple two-tone line icons drawn as vector by the layout (never generated), 5 mm in tabs, 4 mm inline, stroke 1 pt, rounded joins, in deep (or white on a filled tab). No icon contains a letter or a character. Tick boxes: 4.5 mm rounded squares, .75 pt ink-soft.
@@ -329,26 +456,18 @@ def stroke_cell_svg(ch, data, cell_mm, min_pt):
 
 Cell: square, paper ground, 1 pt accent border, 1.5 mm radius, the 田 cross dashed in ring (no diagonals); the SVG fills the cell above the cross. Every card character is in `stroke-data.json` (464 characters); if one is ever missing, the cell shows the Kai glyph in ink and the build warns.
 
-### 7.2 Card anatomy
+### 7.2 Card anatomy (layout round 3, L12)
 
-Shell: paper-2 ground, .75 pt rule border, 2.5 mm radius, padding 2.5 mm (Book 1) / 2.2 mm (Book 4).
+**One anatomy per book; one card to a row, the full 180 mm width; every card of a block at one height.**
 
-**Both books: two cards to a row, 86 mm wide.** (Round 2's first proof put Book 4 three to a row in this document but rendered two: Book 4's etymologies run 3–4 lines, and a 57 mm card made rows about 120 mm high. Two to a row is the decision; this section now says what the render does.)
+- Shell: paper-2 ground (extension cards white), .75 pt rule border, 2.5 mm radius, padding 2.5 mm (Book 1) / 2.2 mm (Book 4).
+- Left: the rainbow stroke cell (Book 1 27 mm, Book 4 24 mm). Book 3–4: one faded trace box and one empty 9 mm 方格 under the cell.
+- Right: the text in balanced columns (Books 1–2 two, Books 3–4 three, 5 mm gap): pinyin and meaning with the `N画` · `部首` chips, the 字源/记一记 label and `etymology.zh`, the English note, 组词 (Kai with pinyin and English), 例句 (Kai with ruby in Book 1; English on its own line under it). Longer text flows into the next column instead of making the card taller.
+- Books 1–2: a full row of 田字格 across the foot of the card at the book's one writing-box size (14 mm): two faded trace glyphs, then empty boxes to the width (12 boxes). The trace row sits at the card's foot (Books 3–4: the trace and empty box at the foot of the stroke-cell column), so a card taller than its content keeps the slack between its text and its trace row, never below the trace row (layout review 2).
+- **Height.** `measure()` lays every card out alone. A block's cards all take one height: at least its tallest card, and enough that the most rows a page can hold fill the page to within 30 mm (a page of cards holds a whole number of rows and ends full). The fill planner may set a block back to its tallest card when that lets the next row fit, and on a page that would end short it grows the cards of that page equally (up to 14 mm each) rather than adding gaps between them, so a page's cards stay one height. Each run prints the heights used. A card's variation is absorbed by its text columns, never by a different trace layout.
+- The 认一认 recognise panel follows the last card row full width (or, where the planner moves it, sits in the space before a card inside the same block); the radical corner follows the extension cards on the same fixed sub-grid (picture 34 mm · radical circle 24 mm · explanation and the family chips four to a row, 27 mm each).
 
-At the top left the rainbow stroke cell (Book 1 27 mm, Book 4 24 mm); beside it pinyin (Andika bold, deep: B1 13 pt, B4 10.5 pt) + `meaning_en`, the chips `N画` · `部首 X` (the radical itself in Kai, the label in Hei), the 字源/记一记 label and `etymology.zh` (Kai: B1 10.5 pt, B4 9.5 pt). The rest is placed by **one of a few fixed variants, chosen per card by measurement** (`measure_cards()` lays every card out in each variant its book allows and prints the shortest; deterministic):
-
-| Variant | Trace boxes | Beside the cell (under 字源) | Full width below |
-|---|---|---|---|
-| `row` (Book 1 only) | one row at the foot: two trace glyphs + four empty 12 mm 田字格 | — or `etymology.en` | `etymology.en`, 组词, 例句 |
-| `under` | under the stroke cell, two a line (Book 1: two trace glyphs + four empty 12 mm 田字格 in three lines; Book 4: one trace glyph + one empty 10 mm 方格) | `etymology.en`, and 组词 and 例句 when that makes the card shorter | whatever is not beside the cell |
-
-- 组词: Kai (B1 13 pt, B4 11 pt) with pinyin and English after each word, label inline. 例句: label inline with the sentence (Kai with ruby in Book 1, B4 Kai 11 pt), the English after the sentence on the same line where it fits.
-- Measured heights (20 Dec 2026 render): Book 1 82–121 mm (three rows a page in Units 1–4, two in Units 5–8, whose etymologies and sentences are longer); Book 4 55–94 mm, most under 77 mm (three or four rows a page). The render prints the tallest card and every card over its book's limit (82 mm Book 1, 75 mm Book 4) on each run.
-- Seven core cards = four rows (the last row: one card beside the recognise panel). Thirteen core cards in Book 4 = seven rows (the last row one card + the recognise panel).
-
-**Extension cards** use the same card at the same size, inside the extension panel. No separate compact table (as the original: one shape, not two).
-
-**Recognise row** (认一认): paper-2 strip with a dashed ring border, eye icon and label; the eight R characters in circles (B1 13 mm, Kai 24 pt; B4 10 mm, Kai 16 pt) with pinyin under each (sourced as round 1: from the book's own aligned vocabulary, compound and 课文 pinyin). No writing boxes.
+**Extension cards** use the same card at the same anatomy.
 
 No pictures on character cards.
 
@@ -361,17 +480,17 @@ Default: two columns. "Full" = full text width (180 mm); "col" = one 88 mm colum
 | Block | Book 1 layout | Book 4 layout | Typical height B1 / B4 |
 |---|---|---|---|
 | **Opener** | `opener` picture 216 × 120 mm bleeding top/left/right; under it a 26 mm band: number circle, `title_zh` (Song 30 pt), `title_en`; then a 12 mm strip: the seven core characters as Kai chips (9 mm tint squares, Kai 18 pt), recite title and 课文 title (Kai). The unit's first blocks follow on the same page. | `opener` 216 × 108 mm; band 22 mm; strip lists core characters (Kai 13 pt chips) and the 课文 and recite titles. | 158 mm / 138 mm (the rest of the page holds content) |
-| **复习 Review** | Tint box, full: left two-thirds = `read_chars` circles (12 mm, Kai 22 pt), `recycle_words` chip strip, `say_prompts` as chips in two columns, `find_task` line with its pill; right = the `spot` person picture (Units 2–3) or nothing. | Same box, no picture; Kai 12 pt; say-prompts in two columns. | 45–55 / 30–40 mm |
-| **诵读 Recite** | Tint panel, ring border. Left two-thirds: title (Kai 18 pt, ruby), author · dynasty, lines centred (Kai 20 pt, ruby 10, a thin accent rule at the left for `kind: classical`). Right third: `inset` picture, under it `gloss_en` (8.5 pt italic) and `follow_along` as three numbered steps. | Same split: lines Kai 15 pt left; right third: `gloss_en`, `appreciation_prompt` (Kai 11.5), follow-along; an `inset` picture only if Book 4's manifest has one. | 95 / 70 mm |
-| **写一写 · 认一认 Characters** | Cards two to a row (§7.2), recognise row. | Cards two to a row (§7.2: trace boxes under the cell), recognise row. | 2–2.5 pages / 1.7–2 pages (measured) |
-| **词语 Vocabulary** | Two columns (`column-count: 2`); row = [11 mm card thumbnail when a picture card exists (Units 5–8)] word (Kai 15) · pinyin · English; zebra tint; ★ for `must_know`; 拓展 badge and ink-soft text for `tier: "L"`; `note_en` as a 7.5 pt line under its row. Unit 4: the `scene` body figure sits at the top of the right column; rows flow around it. | Three columns; Kai 11.5 · pinyin 8 · English 8; row about 6 mm. | 43 rows ≈ 0.85 page / 50 rows ≈ 0.45 page |
+| **复习 Review** | A compact band (layout review 2). Tint panel, full width, never breaks: `read_chars` circles (12 mm, Kai 22 pt), the cumulative `recycle_words` as compact tiles (Kai 13 pt over pinyin 7.5 pt), the review picture at the right. Under it, unframed: the 听说 label with `say_prompts` as tint chips two to a row (the label kept with the first row; an odd last prompt spans both columns, review 4), then the 读写 `find_task` line. It fits the opener page where the planner can make room (§4.2 step 0); a long cumulative list runs on between whole prompt rows. | Same band; tiles Kai 11 / pinyin 7 pt. | Book 1 75–150 mm (grows with the cumulative list) / 50–80 mm |
+| **诵读 Recite** | Tint panel, ring border, in three parts that never split and between which it may break (§4.2a). Poem: left two-thirds title (Kai 18 pt, ruby), author · dynasty, lines centred (Kai 20 pt, ruby 10, a thin accent rule at the left for `kind: classical`); right third `inset` picture, under it `gloss_en` (8.5 pt italic). Then the appreciation prompt (white chip), then `follow_along` as three numbered steps in a row. | Same split: lines Kai 15 pt left; right third: `gloss_en`, `appreciation_prompt` (Kai 11.5), follow-along; an `inset` picture only if Book 4's manifest has one. | 95 / 70 mm |
+| **写一写 · 认一认 Characters** | One card a row, full width, one height for the block (§7.2); the 认一认 strip full width after the last row (the planner may bring it up between card rows to fill a page; review 4 tried never above the first card and kept the pull-up, §0d). | Same; three text columns, trace boxes under the cell. | 1.7–2.3 pages / 2.5–2.8 pages |
+| **词语 Vocabulary** | Grid rows of two words, reading left to right (§4.3); word = [11 mm card thumbnail when a picture card exists (Units 5–8)] word (Kai 15) · pinyin · English; tint every other grid row; ★ for `must_know`; 拓展 badge and ink-soft text for `tier: "L"`; `note_en` as a 7.5 pt line under its word. Unit 4: the `scene` body figure sits at the top of the right column; the first words run beside it in one column. | Grid rows of three; Kai 11.5 · pinyin 8 · English 8; row about 6 mm. | 43 rows ≈ 0.85 page / 50 rows ≈ 0.45 page |
 | **课文 Text** | `scene` picture (88 × 66 mm) at the top of the outside column (a busy scene is `wide`, full width above the text, §9); title, setting zh/en and the first lines beside it. Dialogue: rows of [avatar 13 mm + speaker name, 22 mm] [line Kai 16 pt with ruby, in a speech-bubble ground: speaker 1 tint, speaker 2 paper-2, speaker 3 tint2 at 50 %, teacher paper-2 with ring border]. Prose: Kai 16 with ruby, 2-character indent, full width under the scene. `after_tasks` as a "读后" panel, questions in two columns. | `scene` at the top of the outside column (Book 4 may use a photo-style picture); dialogue as the original script: name column 16 mm (Kai 10.5, deep) | speech Kai 12, rows separated by a soft rule, no bubbles; prose Kai 12 with 2-character indent; 读后 questions in two columns. | 1.1 pages / 1.2 pages |
-| **文化 Culture** | Tint box, 2 mm accent left edge. Text (body_zh Kai 14 with ruby, then body_en) in two-thirds; `inset` picture in the right third, or — when the picture is a `scene` (U2 family tree, U3 hand counting, U5 zodiac) — text and picture in two equal columns. `terms` and `glossed` as a two-column mini-glossary under the body. U5: two pictures in the right column, stacked. | Two-thirds body_zh (Kai 11.5) + right-third `inset`; body_en in two columns under it; terms as a 3-column table. | 0.6 / 0.55 page |
-| **练习 Exercises** | Items flow in **pairs**: consecutive *narrow* items sit side by side (left, right, in item order); *wide* items span both columns. Narrow: `listen_answer` (≤ 4 options), `match` (≤ 6 pairs), `choose`, `true_false`, `ask_answer`, `translate`, `speak`, `read_answer` (≤ 3 questions), `fill_blank` with stems ≤ 12 characters. Wide: `listen_point` (picture cards 26 mm, six to a row; word tiles four to a row in a column if words), `reorder`, `write_sentence`, `write_paragraph`, `draw_label` (drawing box 180 × 45 mm), `find_radical`, long `fill_blank`, any item with a `wide` picture. Each item: top rule, number circle, label + pills on the number row, prompt (zh + en), body. 田字格 14 mm, 12 to a row in full width, 6 in a column. | Same pairing. Writing in 9 mm 方格 (20 to a row, full width; 9 in a column); `write_paragraph` 6 rows (120 cells) unless the item gives a length. Options and stems Kai 11.5. | 18 items ≈ 3.3 pages / 16 items ≈ 2.6 pages |
-| **活动 Activity** | Tint box: title band (Kai 15 `title_zh` + en); left two-thirds = numbered steps (Kai 14 + en) and the `say_model` bubble; right third = `inset` picture; `minimum` as a strip across the foot (check icon, 每人都要说 as given). | Same box without a picture; steps in two columns. | 85 / 55 mm |
-| **说一说 + 这一课我会** | **Side by side**: speaking card (paper-2, accent dot label; avatar 13 mm, model Kai 14 with ruby, en) in the left column; I-can checklist (tint, tick boxes, statements Kai 14 + pinyin + en, closing line with its 田字格 strip) in the right. If either is taller than 120 mm, they stack. | Side by side; Kai 11.5. | 75 / 55 mm |
-| **带回家 Take home** | One compact table, full width: columns Day (9 mm, sun marker with the number) · 听说 (83 mm) · 读写 (83 mm, 拓展 badge in its head), header bars in accent (听说) and deep (读写) as the original tracks; each cell `task_zh` (Kai 13 with pinyin 8.5) + `task_en` (8 pt) + a 4.5 mm tick box at the cell's right; the five "我做了" ticks are the cells' own boxes (no extra strip). Rows separated by rule; never split. | Same table; Kai 11, English 8. | 0.55 / 0.35 page |
-| **拓展 Extension** | Ink-framed panel (1.5 pt ink, 3 mm radius) with the ink header bar inside the frame, kept with the first card row. Inside: (1) extension cards, same as core, two to a row; (2) radical corner (Books 1–3) as one compact row: `spot` picture 30 mm · radical 36 pt Kai in an 18 mm ring circle · `explain_zh` (Kai 12) + `explain_en` · `family` chips (4, Kai 16 + pinyin + gloss); (3) 拓展阅读: text two-thirds (Kai 16 with ruby) + `inset` right third (U8: `wide` picture above the text); after_tasks in two columns; (4) writing task: prompt, scaffold (Kai 13, ink-soft), three rows of 12 田字格. | Ink panel (the ink header bar inside the frame): six cards two to a row (§7.2); no radical corner; 拓展阅读 Kai 12 in two-thirds + optional `inset`; writing task with 10 rows of 9 mm 方格 (200 cells) unless the task gives a length. | 1.5 pages / 1.6 pages |
+| **文化 Culture** | Tint box, 2 mm accent left edge; text in two-thirds, `inset` picture in the right third (or two equal columns for a `scene`, or an inset the planner prints one size up). Glossary in two columns, three when it has 8 or more entries (layout review 3). A box under 120 mm never breaks; a longer one closes at the foot and reopens (§4.2a); the planner may set the picture below the Chinese text so the box can start on a short page. | Same; body_en in two columns; terms in three. | 0.5–1.1 page |
+| **练习 Exercises** | Rows in reading order (§5.3): two narrow items side by side when their measured heights are within 30 mm, otherwise one item full width; wide items full width. Each item: top rule, the one item head (number, tag, instruction on one line, hanging indent), body hanging under the instruction. Picture cards 26 mm, six to a row; the planner may set one strip smaller (18 mm floor, rows balanced) so the next item fits (review 4). Option lists in an instruction keep each separator dot with the word before it (他 · 她 · 我). 田字格 14 mm, 12 to a row full width, 5 in a column. Full-width items with three or more sub-items may break between sub-items. | Same. 方格 9 mm, 19 to a row full width. | 3–4.5 pages |
+| **活动 Activity** | Tint box: title band; numbered steps (plain numerals) with the `inset` picture at the right; `say_model` bubble; `minimum` strip. Breaks only if 120 mm or more (§4.2a). | Same; steps in two columns. | 0.4–0.55 page |
+| **说一说 + 这一课我会** | Side by side only when both fit a column and their measured heights are within 30 mm; otherwise stacked full width in content order: the speaking model unframed (avatar, model Kai with ruby, English), then the I-can checklist unframed, statements two to a row (left, right), the closing line with its 田字格 strip under them. | Same. | 0.6–0.9 page |
+| **带回家 Take home** | One table, full width: Day (sun with the number) · 听说 · 读写, header bars in accent and deep; each cell `task_zh` + `task_en` + a tick box; ring rules between rows, no outer frame; rows never split; the header row repeats on a new page. No cross-reference chip. | Same. | 0.6–0.9 page |
+| **拓展 Extension** | No frame. The ink section bar, then: extension cards (same anatomy as core), the radical corner panel (§7.2), 拓展阅读 Reading (text two-thirds + `inset`; 读后 unframed, two questions a row), 拓展写作 Writing (task, scaffold and the first two rows of 12 田字格 kept together; up to 10 rows in all where the planner fills the unit's last page; then 写不完的，写在练习本上 as an English note with the Chinese quoted in Kai). Every later page: ▍拓展（续） in the running head. | Same, no radical corner; every 拓展阅读 has a picture (U6 and U8 at the scene size, 88 × 66 mm, review 4); task, scaffold and the first three rows of 方格 kept together; up to 14 rows of 20 in all where the planner fills the last page; then the line about the exercise book. | 2–3 pages |
 
 Kind-specific exercise layouts from round 1 still apply inside these boxes (listen-point tiles, match shuffle from `render_r5.student_pairs`, fill-blank 田字格 for one-character answers, choose with （　　）, true/false 对/不对 boxes, `listen_answer` avatars and icons, `find_radical` tiles + writing row, `translate` with a speech icon and no line in Book 1); see §12.
 
@@ -394,6 +513,7 @@ All at 300 dpi (1 mm = 11.811 px). Pixel sizes are minimums; generate in the rig
 | `avatar` | 13 mm circle | 154 × 154 | 1:1 | Dialogue speaker column; name options | Book 4 dialogue uses names only; avatars optional |
 
 Rules:
+- **Slots the fill planner changes** (layout review 3): an opener may be cut by up to 25 mm (Book 1) / 20 mm (Book 4), equally top and bottom, so every opener is composed with its figures inside the central band (Book 1 2551 × 1122 px, Book 4 2551 × 1039 px); an `inset` may be printed one size up at 88 × 66 mm (generate at least 1039 × 780 px). Which slots change can differ from render to render (review 4 moved Book 1's enlarged insets), so the prompt packages ask for every culture, activity, recite and 拓展阅读 inset at 1039 × 780 px. A picture-card strip may print smaller (down to 18 mm, review 4); its art stays 307 × 307 px. Each such slot is recorded in the manifest (`slot_mm`, `slot_px`, `slot_note`) and on its placeholder; the render prints the list and warns when the manifest is out of date.
 - Every picture an exercise depends on stays (cards, the U2 family picture, review people, option icons, avatars).
 - Decorative pictures may be dropped where the denser page has no room; the manifest lists what was dropped (`dropped_in_v2`).
 - **Book 4:** fewer, more mature pictures — cover teen, eight openers, a `scene` per 课文 only where it helps (in the series' ink-and-wash style, §12; a licensed photograph only for the two real sites in Unit 4), culture pictures (`inset` or `scene`), optional recite and 拓展阅读 insets; no picture cards, no avatars by default. Its own manifest, cast sheet and prompt package in `book4/`, same placeholder and swap mechanism.
@@ -409,7 +529,7 @@ Rules:
 | Book 1 · 启蒙 | 6 | 15, 16, 17, 17, 18, 18, 19, 20 | 10 | 156 (round 1: 265; first round-2 proof: 152, whose cards ran up to 130 mm) |
 | Book 4 · 高级 | 5 | 15, 15, 16, 16, 16, 16, 18, 17 | 13 | 147 (first round-2 proof: 151) |
 
-**Revised targets: 15–18 pages a unit in both books. Measured on the final round-2 render (20 Dec 2026): Book 1 150 pages (front 6; units 15, 17, 16, 17, 16, 17, 18, 18), Book 4 145 (front 5; units 15, 15, 16, 16, 16, 16, 17, 17).** The main content cost is the writing space a learner needs (about 4.5 pages a unit); later Book 1 units also carry longer etymologies, compounds and example sentences. Two layout bugs found by the final check (ruby text could not wrap beside a picture; WeasyPrint's default list rule kept recite steps on the poem's page) are fixed. Remaining levers, for John: smaller writing boxes, fewer boxes per item, or shorter card etymologies. The render prints the counts on every run.
+**Revised targets: 15–18 pages a unit in both books.** Measured on the round-2 render: Book 1 150 pages, Book 4 145. **Layout round 3 (20 Dec 2026, every page filled, §4.2): Book 1 145 pages (front 7; units 14, 16, 15, 15, 16, 17, 17, 18; back 10), Book 4 151 (front 5; units 16, 16, 16, 17, 17, 17, 17, 18; back 12).** Mean blank at the foot of a unit page: Book 1 12.8 mm, Book 4 11.7 mm; no unit page more than 60 mm short; two pages in each book between 30 and 42 mm (Book 1: the 拓展阅读 picture held with its sub-head, a drawing box that cannot break; Book 4: a recite poem panel on the Unit 1 opener page, and the cards after the long Unit 8 recite). Book 4 grew by six pages: one card a row puts its 19 cards a unit on about 2.7 pages (every card a full row, three to six rows a page), and each unit's last page is now a full 拓展写作 grid rather than the end of a framed panel.
 
 Where a unit's pages go (measured, Unit 4 of each book, in pages):
 
@@ -438,11 +558,11 @@ To go lower, these are the remaining levers, each a decision for John, not for d
 
 ## 11. Front and back matter, placeholders
 
-**Front matter** (compact; same order as round 1; after the imprint the sections flow on without forced page breaks, headings kept with their content: Book 1 6 pages, Book 4 5; the dear-student Kai is set in two columns with its picture beside the English note, not wrapped into the Kai): cover (§6) · imprint · 认识一下 Meet the children (`wide` line-up, names in Kai under each figure) with 亲爱的同学 Dear student on the same spread (`inset` picture; paragraphs Kai 14 with ruby in Book 1) · 怎么用这本书 Conventions (two-column table: icon · zh · pinyin · en) · 拼音和声调 Pinyin and tones (Book 1; four `card` tone pictures in a row plus the neutral-tone cell, tone marks drawn as 20 × 10 mm strokes) · 题目里的字 instruction characters (Kai in a 12-column grid of 13 mm cells, pinyin under each) · 目录 Contents (one row per unit: number circle, titles, core characters as Kai chips). Book 4 omits the pinyin page and the line-up unless its manifest has one.
+**Front matter** (layout round 3: the contents is a page of its own straight after the imprint and never splits; then the sections flow, headings kept with their content, the pinyin page before the instruction characters so the pages pack whole: Book 1 7 pages, Book 4 5; the dear-student Kai is set in two columns with its picture beside the English note, not wrapped into the Kai): cover (§6) · imprint · 认识一下 Meet the children (`wide` line-up, names in Kai under each figure) with 亲爱的同学 Dear student on the same spread (`inset` picture; paragraphs Kai 14 with ruby in Book 1) · 怎么用这本书 Conventions (table: icon · zh · pinyin · en; after the content's own rows, four key rows the layout adds for its own marks: the 听说 and 读写 tags with their pill graphics, the key-character anchor and the must-know star) · 拼音和声调 Pinyin and tones (Book 1; four `card` tone pictures in a row plus the neutral-tone cell, tone marks drawn as 20 × 10 mm strokes) · 题目里的字 instruction characters (Kai in a 12-column grid of 13 mm cells, pinyin under each) · 目录 Contents (one row per unit: number circle, titles, core characters as Kai chips). Book 4 omits the pinyin page and the line-up unless its manifest has one.
 
-**Back matter:** 复习 Book review (`inset` picture at the head; read_chars grid, recite index, character recall, vocabulary review, I-can), then 附录 Appendix (`build_backmatter.py` tables: core, extension, recognise characters, vocabulary index, poems, radical corners, totals) in compact two-column tables, Kai 12 (B4 10.5), headers Hei on tint2. `s_support_index` is not printed.
+**Back matter:** 复习 Book review (`inset` picture inside the review box, at its right; read_chars grid, recite index, character recall, vocabulary review, I-can), then 附录 Appendix (`build_backmatter.py` tables: core, extension, recognise characters, vocabulary index, poems, radical corners, totals) in compact two-column tables, Kai 12 (B4 10.5), headers Hei on tint2. `s_support_index` is not printed.
 
-**Placeholders and image swap** (round 1, kept): the renderer looks for `bookN/images/<id>.png`. Found: placed in its box (`object-fit: cover` for cover, opener, wide, scene, inset; `contain` for spot, card, icon, avatar); `alt` = `alt_zh / alt_en`. Missing or unreadable: a box of the exact printed size, tint ground, 1 pt dashed deep border, picture glyph, and the id, pixel size and one-line brief (8 pt; boxes under 40 mm show id and size at 6 pt, the brief in the HTML tooltip). In the HTML an `onerror` swaps in the same placeholder. Reused images (avatars, cards, thumbnails) are one file each.
+**Placeholders and image swap** (round 1, kept): the renderer looks for `bookN/images/<id>.png`. Found: placed in its box (`object-fit: cover` for cover, opener, wide, scene, inset; `contain` for spot, card, icon, avatar); `alt` = `alt_zh / alt_en`. Missing or unreadable: a box of the exact printed size, tint ground, 1 pt dashed deep border, picture glyph, and the id, pixel size and one-line brief (8 pt; boxes under 40 mm show id and size at 6 pt, the brief in the HTML tooltip). The id breaks only after an underscore, and in a narrow box is set small enough (not under 3.6 pt) that its longest part fits (review 4). The appendix tables keep their first two and last two rows together; the first page of the book review and of the appendix has no running head (review 4). In the HTML an `onerror` swaps in the same placeholder. Reused images (avatars, cards, thumbnails) are one file each.
 
 ---
 
@@ -474,22 +594,23 @@ To go lower, these are the remaining levers, each a decision for John, not for d
 11. Consistency: recurring people use the fixed descriptors in `bookN/CHARACTERS.md`, generated from reference sheets first.
 
 **Implementation notes from round 1 that still hold** (layout engineer):
-1. Ruby: WeasyPrint has no ruby layout; `<ruby><rb>字</rb><rt>zì</rt></ruby>` is an inline table with `rt` as the header row, .1 em side margins; pinyin split one syllable per character with `textbooks/pinyin_align.py`.
+1. Ruby (layout round 3): WeasyPrint has no ruby layout. One pinyin word is an inline-block (`span.rw`) of two blocks: the pinyin (`span.rt`, condensed in its own style attribute where needed, negative side margins equal to its overhang so it never widens the word) over the characters (`span.rb`, natural width). Space between words, where neighbouring pinyin would touch, is an empty inline-block `span.rgap` at the word boundary. Words are found from the content's pinyin with `textbooks/pinyin_align.py`; widths from Andika's metrics (§3.3).
 2. Match items use `render_r5.student_pairs` order so every student page agrees.
 3. `fill_blank` draws one 田字格 for a one-character answer (answer read for length only, never printed), otherwise a 3-character underline.
 4. `find_radical` has no typed radical field, so options print as character tiles with a writing row.
-5. A kind's default label prints only when the prompt does not already open with its verb.
+5. No item titles (§5.3): `KIND_LABEL` is gone; `label_zh` is not printed as a title line.
 6. Recite lines never wrap; size steps with the longest line.
-7. Exercise prompts never end a page; listen-point, match and draw-label items are kept whole.
+7. An item's head (number, tags, instruction, English) never ends a page. Listen-point, match and draw-label items are kept whole unless the fill planner allows a break (between rows of picture cards or match rows; a match table never leaves its last row alone).
 8. Top-position radicals (艹 ⺮ 宀 亠 冖) are lowered .3 em in the radical-corner circle.
 9. The paper colour is for screen only; print relies on the stock.
 10. Renders are deterministic (byte-identical HTML on a re-run).
 11. Line breaks (round 2 fixes, 19 Dec 2026): a closing quote followed by an opening quote or a Chinese character gets a zero-width space after it, so “春”“门” can break there (UAX 14 gives no break around quotation marks) and the quote stays at the line end. In ruby text the characters of one pinyin word (the spaces in the content's own pinyin) stay on one line, with .08 em between words (plus the .03 em each ruby already has), so 中/文 never splits and neighbouring pinyin never runs together.
 12. Vocabulary columns are sized from the content: the word column from the longest word (1 em a character) plus star and swatch, the pinyin column from the longest pinyin (measured), wrapping at its spaces so the English keeps at least 26 mm.
-13. Character cards are chosen among the fixed variants of §7.2 by measuring each in WeasyPrint once per render.
+13. `measure()` lays out, once per render, every card, every narrow exercise item, the culture, activity, review, speaking and I-can boxes and the recognise and radical panels; the numbers decide card heights, item pairing, box break rules and the planner's moves. Deterministic.
 14. The opener's title cell is fixed-width and never wraps; the title steps down from its §3.3 size only when its characters would not fit. The core-character chips wrap under it.
-15. Recite: the poem panel never breaks and its header stays with it; the follow-along steps may go to the next page. Review say-prompts and follow-along steps are CSS grids, not multi-column boxes (WeasyPrint fragments those badly).
-16. Each run checks the PDF and prints: pages per unit; headings left at a page foot (§4.2); lines or pictures past the bottom margin; lines wider than their box by more than 1 mm (sideways overflow); the tallest character card and every card over its book's limit.
+15. Recite: the poem panel never breaks and its header stays with it; the follow-along steps may go to the next page. Anything that may break across pages (review say-prompts, 读后, I-can rows, exercise rows) is a table of two cells a row, never a CSS grid or multi-column box (WeasyPrint fragments those badly).
+16. Each run checks the PDF and prints: pages per unit; headings left at a page foot (§4.2); lines or pictures past the bottom margin; lines wider than their box by more than 1 mm (sideways overflow); the tallest character card and every card over its book's limit; card heights and ruby statistics; and the **page fill**: the blank depth at the foot of every unit page, with each page still more than 30 mm short and what the next page starts with.
+17. The fill planner (§4.2) runs before every full render and writes `bookN/layout_plan.json`. `--units` skips it (proofing aid).
 
 **Accessibility and print:** contrast as §2; information never by colour alone (except U3 colour words, which also carry the word); `lang="zh-Hans"` on Chinese, `lang="zh-Latn-pinyin"` on pinyin, `lang="en-AU"` on English. CMYK conversion at the printer; 300 dpi images; uncoated 120 gsm warm white inside pages; cover on coated stock with the gradient printed full bleed.
 

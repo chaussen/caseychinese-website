@@ -42,6 +42,7 @@ for s in sheets:
     ys = bands(a.mean(axis=1), rows); xs = bands(a.mean(axis=0), cols)
     for k, i in enumerate(s['ids']):
         y0, y1 = ys[k // cols]; x0, x1 = xs[k % cols]
+        if i not in px: print(s['sheet'], '->', i, 'skipped: no longer in the book'); continue
         p = im.crop((x0, y0, x1, y1)); W, H = px[i]; tr = W / H; w, h = p.size
         if w / h > tr: nw = round(h * tr); p = p.crop(((w-nw)//2, 0, (w-nw)//2 + nw, h))
         else: nh = round(w / tr); p = p.crop((0, (h-nh)//2, w, (h-nh)//2 + nh))

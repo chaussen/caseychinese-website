@@ -9,7 +9,7 @@ Art director, design round 2, 19 Dec 2026. Every recurring person Book 4 (中文
 - **Setting.** Saturday classes at the Chinese school in a borrowed school building in Melbourne's south-east; the same teenagers also go to an ordinary day school (U2 Monday morning, U6 sports carnival, U8 speech competition). Day-school scenes use a plain uniform with no crest or badge.
 - **Signature colours** carry over from Book 1, in teenage clothes: 明明 mustard yellow and navy, 小红 brick red, 王老师 jade green.
 - **Listening scripts are not picture sources.** Facts that only a listening script gives (U1 Xiaohong's brother is ten and wants to be a doctor; U2 Xiaohong as a news anchor; U3 notes on bins; U4 a child and father at the museum; U5 a three-candidate interview; U6 new classmate 小月; U7 the rainy station; U8 practising a speech to Xiaohong) are never drawn.
-- **Unnamed narrators.** The first-person "我" of the extension readings in U2, U3, U4, U5 and U7 is not named. They are never drawn as Mingming or Xiaohong: seen from behind or three-quarters from behind (U2, U3, U5), or only a grandmother's hands (U4, U7).
+- **Unnamed narrators.** The first-person "我" of the extension readings in U2, U3, U4, U5, U6, U7 and U8 is not named. They are never drawn as Mingming or Xiaohong: seen from behind or three-quarters from behind (U2, U3, U5, U6, U8; U8 shows the narrator as a primary-school child), or only a grandmother's hands (U4, U7). U6 and U8 were added in layout review 4 (20 Dec 2026).
 
 ## Do not confuse
 

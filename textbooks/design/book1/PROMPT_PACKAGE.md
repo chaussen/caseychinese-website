@@ -96,6 +96,9 @@ Within each batch, work unit by unit (manifest `order`). Approve the Unit 1 scen
 - **Format:** PNG, sRGB, no transparency needed (cards on warm off-white are fine; the layout places them on paper). No text, no frame, no border.
 - **Size:** at least the pixel size below (300 dpi at the printed size). Most tools generate around 1024–2048 px: generate in the right aspect, then upscale (2× or 4× with any upscaler) to at least the pixel size. Larger is fine; smaller prints soft.
 - **Crop:** openers bleed off the top, left and right page edges (3 mm); keep faces and important detail at least 15 mm in from those edges. The cover child sits in an arch-topped window: the top-left and top-right corners are cut away, so keep them plain sky. Avatars are printed in a circle; keep the whole head inside the central circle. Picture cards are also printed as 11 mm thumbnails in the vocabulary table, so the subject must read at that size.
+- **Openers: keep every figure in the central band (layout review 3, 20 Dec 2026).** Compose every opener for the full 2551 × 1417 px, but keep all figures, faces and anything that matters inside the **central 2551 × 1122 px band**: the layout may cut an opener by up to 25 mm (12.5 mm, 148 px, from the top and the bottom equally) so that the unit's review fits on the opener page. It does so now (render after layout review 4, 20 Dec 2026) for `b1_u03_opener`, `b1_u04_opener` and `b1_u06_opener` (printed slot 216 × 95 mm, 2551 × 1122 px; their placeholders say so); after layout review 3 it was U2, U3 and U6. Which openers are cut changes from render to render, so compose all eight the same way. Keep the top and bottom 148 px to sky, ground or wall.
+- **Insets printed one size up (layout reviews 3 and 4).** To fill a page, the layout prints some insets at the scene size, 88 × 66 mm, the same 4:3 shape. Now (render after layout review 4, 20 Dec 2026): `b1_u04_culture`, `b1_u05_ext_reading` and `b1_u06_ext_reading`; after layout review 3 it was `b1_u04_activity`, `b1_u05_activity` and `b1_u05_culture_panda`. Which insets are enlarged changes from render to render, so **make every culture, activity and 拓展阅读 inset at least 1039 × 780 px** (the prompt and the composition do not change; only the pixel size does); then any of them prints sharp at either size. The manifest gives the ones enlarged now their printed slot as `slot_mm` / `slot_px`.
+- **Picture cards may print smaller (layout review 4).** Where a picture-card strip would push the next exercise to the next page, the layout sets that strip's cards smaller (down to 18 mm, rows rebalanced): now Unit 5 item 1 (20.5 mm, rows of 5 + 4), Unit 6 item 1 (18.1 mm, one row of 9) and Unit 8 item 1 (20.5 mm, 5 + 5). The art does not change: make every card at 307 × 307 px as before, and keep its one subject large and centred so it reads at 18 mm.
 
 | Placement | Printed (mm) | Minimum pixels | Aspect | Midjourney `--ar` | Used for |
 |---|---|---|---|---|---|
@@ -191,7 +194,7 @@ Reading order. Size is the minimum pixels; placement is the size class in §5. B
 | 25 | `b1_u02_activity` | 673x508 | inset | U2 · activity 我的全家福 | Children show cards with drawings of their family to a partner. |
 | 26 | `b1_u02_radical` | 354x354 | spot | U2 · radical corner 女 | A woman in ancient dress kneels with her hands folded in front of her. |
 | 27 | `b1_u02_ext_reading` | 673x508 | inset | U2 · 拓展阅读 小红的家 | Xiaohong's family of seven: Dad, Mum, her older sister Xiaowen, her little brother, Grandpa, Grandma and Xiaohong. |
-| 28 | `b1_u03_opener` | 2551x1417 | opener | U3 · unit 3 opener | In the playground, children count on their fingers and hold things in red, yellow, blue, green, white and black. |
+| 28 | `b1_u03_opener` | 2551x1417 (slot 2551x1122: central band) | opener | U3 · unit 3 opener | In the playground, children count on their fingers and hold things in red, yellow, blue, green, white and black. |
 | 29 | `b1_u03_review` | 354x354 | spot | U3 · review say_prompts: 这是谁？他是不是你哥哥？ | A twelve-year-old boy with a backpack, smiling and waving. |
 | 30 | `b1_u03_recite` | 673x508 | inset | U3 · recite 山村咏怀 | A path leads into the distance; a village of four or five houses with cooking smoke, six or seven pavilions on the hills, and eight, nine, ten sprays of blossom. |
 | 31 | `b1_u03_text_scene` | 1039x780 | scene | U3 · 课文 数一数 | Mingming shows ten cards: three red, two yellow, three green, one white and one black. Xiaohong looks on. |
@@ -199,11 +202,11 @@ Reading order. Size is the minimum pixels; placement is the size class in §5. B
 | 33 | `b1_u03_activity` | 673x508 | inset | U3 · activity 数一数，说颜色 | Four children count piles of red, yellow, green, white and black cards on a table. |
 | 34 | `b1_u03_radical` | 354x354 | spot | U3 · radical corner 一 | Three small counting sticks lying flat, one above another. |
 | 35 | `b1_u03_ext_reading` | 673x508 | inset | U3 · 拓展阅读 小红的卡片 | Xiaohong hands Mingming one red card. |
-| 36 | `b1_u04_opener` | 2551x1417 | opener | U4 · unit 4 opener | Children play an action game in the school yard: touching heads, raising hands, hopping. |
+| 36 | `b1_u04_opener` | 2551x1417 (slot 2551x1122: central band) | opener | U4 · unit 4 opener | Children play an action game in the school yard: touching heads, raising hands, hopping. |
 | 37 | `b1_u04_recite` | 673x508 | inset | U4 · recite 身体歌 | Four children act out the Body Chant: looking front and back, holding up both hands, walking, brushing teeth. |
 | 38 | `b1_u04_vocab_body` | 1039x780 | scene | U4 · vocabulary rows 头 … 脚 | Mingming stands with both hands open, smiling so his teeth show. |
 | 39 | `b1_u04_text_scene` | 1039x780 | scene | U4 · 课文 这是我 | Mingming and Xiaohong press their palms together: his hand is bigger, hers smaller. Xiaohong's hair is long and black. |
-| 40 | `b1_u04_culture` | 673x508 | inset | U4 · culture: 手足 = brothers | Mingming and his older brother walk along hand in hand. |
+| 40 | `b1_u04_culture` | 1039x780 (inset printed one size up) | inset | U4 · culture: 手足 = brothers | Mingming and his older brother walk along hand in hand. |
 | 41 | `b1_u04_activity` | 673x508 | inset | U4 · activity 我的头，我的手 | Ms Wang calls out 手 and everyone holds up both hands. |
 | 42 | `b1_u04_radical` | 354x354 | spot | U4 · radical corner 口 | A child cups her hands around her mouth and calls out. |
 | 43 | `b1_u04_ext_reading` | 673x508 | inset | U4 · 拓展阅读 我们不一样 | Xiaohong and Mingming stand side by side: long hair and short hair, small hands and big hands. Xiaohong's dad smiles at them. |
@@ -226,8 +229,8 @@ Reading order. Size is the minimum pixels; placement is the size class in §5. B
 | 60 | `b1_u05_ex02_icon_fish` | 189x189 | icon | U5 · exercises item 2 option 一条鱼 | Line drawing of a fish. |
 | 61 | `b1_u05_activity` | 673x508 | inset | U5 · activity 学一学动物 | Children move like animals: flying like birds, running like horses, walking like cats. |
 | 62 | `b1_u05_radical` | 354x354 | spot | U5 · radical corner 犭 | A dog standing side-on. |
-| 63 | `b1_u05_ext_reading` | 673x508 | inset | U5 · 拓展阅读 小红的三个朋友 | Outside Xiaohong's house: a long-eared rabbit eating grass, a woolly white sheep eating grass, and a cow. Xiaohong smiles at the fence. |
-| 64 | `b1_u06_opener` | 2551x1417 | opener | U6 · unit 6 opener | A shared lunch at the Chinese school: noodles, rice, steamed buns, dumplings and fruit; children eat with chopsticks. |
+| 63 | `b1_u05_ext_reading` | 1039x780 (inset printed one size up) | inset | U5 · 拓展阅读 小红的三个朋友 | Outside Xiaohong's house: a long-eared rabbit eating grass, a woolly white sheep eating grass, and a cow. Xiaohong smiles at the fence. |
+| 64 | `b1_u06_opener` | 2551x1417 (slot 2551x1122: central band) | opener | U6 · unit 6 opener | A shared lunch at the Chinese school: noodles, rice, steamed buns, dumplings and fruit; children eat with chopsticks. |
 | 65 | `b1_u06_recite` | 673x508 | inset | U6 · recite 悯农（其二） | At noon under a hot sun, a farmer hoes the young grain; his sweat drips onto the soil. |
 | 66 | `b1_avatar_xh_mama` | 154x154 | avatar | U6 · text speaker chip 小红妈妈 | Xiaohong's mum |
 | 67 | `b1_u06_text_scene` | 1039x780 | scene | U6 · 课文 今天在小红家 | Dinner at Xiaohong's: fish, beef and green vegetables with rice. Mingming drinks water, Xiaohong drinks milk; Xiaohong's mum serves. |
@@ -243,7 +246,7 @@ Reading order. Size is the minimum pixels; placement is the size class in §5. B
 | 77 | `b1_u06_card_niunai_milk` | 307x307 | card | U6 · exercises item 1 option 牛奶 | A glass of milk. |
 | 78 | `b1_u06_activity` | 673x508 | inset | U6 · activity 我们的一个菜 | Four children put their food drawing cards together to make one dish. |
 | 79 | `b1_u06_radical` | 354x354 | spot | U6 · radical corner 艹 | Two little grass sprouts growing from the soil. |
-| 80 | `b1_u06_ext_reading` | 673x508 | inset | U6 · 拓展阅读 爸爸做的面 | Mingming's dad pulls long noodles in the kitchen; Mingming's breakfast is one egg and one meat bun. |
+| 80 | `b1_u06_ext_reading` | 1039x780 (inset printed one size up) | inset | U6 · 拓展阅读 爸爸做的面 | Mingming's dad pulls long noodles in the kitchen; Mingming's breakfast is one egg and one meat bun. |
 | 81 | `b1_u07_opener` | 2551x1417 | opener | U7 · unit 7 opener | Before class, children come into the classroom and put down their bags. Ms Wang stands by the blackboard. |
 | 82 | `b1_u07_recite` | 673x508 | inset | U7 · recite 上课歌 | The door opens and Ms Wang walks in; the children sit up, books open and pencils ready, and everyone smiles. |
 | 83 | `b1_u07_text_scene` | 1039x780 | scene | U7 · 课文 我们的教室 | The blackboard is at the front of the room and the door at the back. Ms Wang is at the front; Mingming sits in front of Xiaohong and puts up his hand to answer. |
