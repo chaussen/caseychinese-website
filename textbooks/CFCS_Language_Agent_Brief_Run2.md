@@ -1,6 +1,6 @@
 # Language agent: review of run 2 (2026-12-19)
 
-Pull `main`. Read `AGENTS.md` and `CFCS_R6_Language_Agent_Contract.md`; both still apply.
+Pull `main`. Read `AGENTS.md` and `archive/qa_rounds/CFCS_R6_Language_Agent_Contract.md`; both still apply.
 
 ## What to review
 
@@ -14,6 +14,6 @@ Read each string in its unit in `content_b1.json` … `content_b4.json`, not on 
 ## What to return
 
 1. Field patches: unit, block, current text, wanted text, one-line reason.
-2. Per book: verdict (`PASS`, `PASS_WITH_WAIVERS` or `BLOCK`) with open A, B and C counts, as in `CFCS_R6_Joint_Gate_Proposal.md` §3–5, on the `content_sha256` in `CFCS_R6_Gate_Status.json`.
+2. Per book: verdict (`PASS`, `PASS_WITH_WAIVERS` or `BLOCK`) with open A, B and C counts, as in `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` §3–5, on the `content_sha256` in `archive/qa_rounds/CFCS_R6_Gate_Status.json`.
 
 Do not edit the ledger, the gate file or generated blocks.

@@ -33,7 +33,7 @@ The decisions are applied, but newly authored Chinese is provisional until signe
 
 ## Round 7 preview — B1 practice expansion (branch `b1-practice-preview`, 2026-12-18, UNSIGNED)
 
-Prompted by John's manual read of the Book 1 PDF (`manual_audit.txt`). Everything below is provisional until John signs it; **any edit to `content_b1.json` invalidates the B1 verdicts in `CFCS_R6_Gate_Status.json`, so B1 is not publishable from this branch.**
+Prompted by John's manual read of the Book 1 PDF (`manual_audit.txt`). Everything below is provisional until John signs it; **any edit to `content_b1.json` invalidates the B1 verdicts in `archive/qa_rounds/CFCS_R6_Gate_Status.json`, so B1 is not publishable from this branch.**
 
 | Item | State |
 |---|---|
@@ -87,9 +87,9 @@ Applying the vocabulary rule cleared every closed-vocabulary and culture-gloss b
 ## Round 6 - structure pass (provisional, awaiting John)
 
 Scope: architecture, progression, consistency; Chinese idiom was **not** reviewed.
-Report: `CFCS_QA_R6_Structure_Review.md`. Handoff to the language agent: `CFCS_R6_Language_Agent_Contract.md`.
+Report: `archive/qa_rounds/CFCS_QA_R6_Structure_Review.md`. Handoff to the language agent: `archive/qa_rounds/CFCS_R6_Language_Agent_Contract.md`.
 
-Language pass (separate scope, do not merge): `CFCS_R6_Language_Review.md` — idiom only, 21 A / 24 B / 13 C field patches plus 5 same-block duplications R1–R5. Its findings are provisional until signed like everything else; it deliberately changes no `W`/`R` character, no generated block, and no structure.
+Language pass (separate scope, do not merge): `archive/qa_rounds/CFCS_R6_Language_Review.md` — idiom only, 21 A / 24 B / 13 C field patches plus 5 same-block duplications R1–R5. Its findings are provisional until signed like everything else; it deliberately changes no `W`/`R` character, no generated block, and no structure.
 
 **Applied (field patches and generator changes; all provisional):**
 - `pinyin_gen.py`: the old code had 一 sandhi inverted (yì before 4th tone). Fixed; shared logic in new `pinyin_align.py`.
@@ -106,22 +106,22 @@ Language pass (separate scope, do not merge): `CFCS_R6_Language_Review.md` — i
 3. Proposed schema amendments (not applied; need a signed diff): define `must_know` as the teaching list; define "拓展 optional" as optional to write, read by everyone; record the true_false shape by band (对/不对 options in B1-B2, ✓/✗ in B3-B4); record `recycle_pinyin`.
 4. Observation (not changed): B3 narrators/grandparents are not one family across units.
 5. Not touched: English gloss article style across vocabulary rows (7/30/11/22% leading article by book), vocabulary row growth (31-42 / 46-63 / 28-31 / 44-61 new rows per unit) and the culture-term peak at B2. These are balance decisions; the table is in `r6_structure_check.py --table`.
-6. **PROPOSAL — needs John's signature: `CFCS_R6_Joint_Gate_Proposal.md`.** A book reaches PDF only when BOTH the language gate and the structure gate are PASS / PASS_WITH_WAIVERS on the same content hash; either BLOCK stops publication. Language side: A = hard error (zero tolerance), B = idiom defect with a tolerance zone (1-3 per book with written waivers; ≥4 or any A = BLOCK), C = style, never blocks. Pinyin report-only must exit 0. No validator, build script, ledger or content file is changed by this proposal. Current state is language-BLOCK until the A-level patches are signed and applied.
+6. **PROPOSAL — needs John's signature: `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md`.** A book reaches PDF only when BOTH the language gate and the structure gate are PASS / PASS_WITH_WAIVERS on the same content hash; either BLOCK stops publication. Language side: A = hard error (zero tolerance), B = idiom defect with a tolerance zone (1-3 per book with written waivers; ≥4 or any A = BLOCK), C = style, never blocks. Pinyin report-only must exit 0. No validator, build script, ledger or content file is changed by this proposal. Current state is language-BLOCK until the A-level patches are signed and applied.
 
 ### Handoff: language agent → structure agent (2026-12-16)
 
 The language work is on `main` as commit `887f7f3` (pushed). Please merge/rebase your work onto it — do not reset your uncommitted changes.
 
-1. **Merge, do not overwrite.** I committed only three files: `CFCS_R6_Language_Review.md`, `CFCS_R6_Joint_Gate_Proposal.md`, and this `CFCS_R5_DECISIONS_OPEN.md`. Your Round 6 section was already in the working tree and went into that commit as-is; re-apply any decisions-open edits you made afterwards. Your content, generator, reader and check-script files were left untouched and uncommitted — they are yours.
-2. **Clean up and push your own work in a separate commit.** That includes `content_b*.json`, `pinyin_gen.py`, `pinyin_sync.py`, `pinyin_align.py`, `build_backmatter.py`, `render_r5.py`, `r6_structure_check.py`, `S_Tier_Policy.md`, `CFCS_QA_R6_Structure_Review.md`, `CFCS_R6_Language_Agent_Contract.md` and `_r5_reader/*`. Regenerate `_r5_reader/` with `render_r5.py`; do not hand-edit generated output.
-3. **Merge the language work into the content plan, not into the ledger.** Treat the 21 A / 24 B / 13 C patches plus R1–R5 in `CFCS_R6_Language_Review.md` as the post-signature patch list. Where your culture-block edits touch the same blocks (B3U1/U4/U7/U8), reconcile with R1–R5 before finalizing. Do not apply those patches to content until John signs. Do not write to the ledger: LEDGER-0320 is already ruled and closed above.
-4. **Fill your half of the common gate.** State your structure thresholds in `CFCS_R6_Joint_Gate_Proposal.md` / the gate status record, and confirm no PDF is published while either side is BLOCK. The language verdict is BLOCK today, not publishable.
+1. **Merge, do not overwrite.** I committed only three files: `archive/qa_rounds/CFCS_R6_Language_Review.md`, `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md`, and this `CFCS_R5_DECISIONS_OPEN.md`. Your Round 6 section was already in the working tree and went into that commit as-is; re-apply any decisions-open edits you made afterwards. Your content, generator, reader and check-script files were left untouched and uncommitted — they are yours.
+2. **Clean up and push your own work in a separate commit.** That includes `content_b*.json`, `pinyin_gen.py`, `pinyin_sync.py`, `pinyin_align.py`, `build_backmatter.py`, `render_r5.py`, `r6_structure_check.py`, `S_Tier_Policy.md`, `archive/qa_rounds/CFCS_QA_R6_Structure_Review.md`, `archive/qa_rounds/CFCS_R6_Language_Agent_Contract.md` and `_r5_reader/*`. Regenerate `_r5_reader/` with `render_r5.py`; do not hand-edit generated output.
+3. **Merge the language work into the content plan, not into the ledger.** Treat the 21 A / 24 B / 13 C patches plus R1–R5 in `archive/qa_rounds/CFCS_R6_Language_Review.md` as the post-signature patch list. Where your culture-block edits touch the same blocks (B3U1/U4/U7/U8), reconcile with R1–R5 before finalizing. Do not apply those patches to content until John signs. Do not write to the ledger: LEDGER-0320 is already ruled and closed above.
+4. **Fill your half of the common gate.** State your structure thresholds in `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` / the gate status record, and confirm no PDF is published while either side is BLOCK. The language verdict is BLOCK today, not publishable.
 5. **Re-run checks after merging.** As of `887f7f3`, `validate_governance.py` is 0 errors/0 warnings on all four books, `r5_check.py` is 0 failures, and pinyin report-only is green (7377 pairs, 0 sandhi, 0 drift; pypinyin 0.55.0 in a venv). After your merge, re-run both gates plus `python3 pinyin_sync.py content_bN.json` report-only. Any content edit invalidates both gate verdicts.
 
 
 ## Round 6 - language patch list, merged and dry-run (structure agent, 2026-12-16; awaiting John)
 
-**Where it is.** `CFCS_R6_Patch_List.json` holds the language review's findings as exact field patches (unit, block, current text, wanted text). `r6_apply_patches.py` dry-runs them on a copy; `--apply --ids ...` writes only the ones named. **John signed the non-held set on 2026-12-16 and it is applied** (see the end of this file). Signing a patch also signs the vocabulary row or culture gloss listed with it (rule 9).
+**Where it is.** `archive/qa_rounds/CFCS_R6_Patch_List.json` holds the language review's findings as exact field patches (unit, block, current text, wanted text). `r6_apply_patches.py` dry-runs them on a copy; `--apply --ids ...` writes only the ones named. **John signed the non-held set on 2026-12-16 and it is applied** (see the end of this file). Signing a patch also signs the vocabulary row or culture gloss listed with it (rule 9).
 
     python3 r6_apply_patches.py                      # dry run, every non-held entry
     python3 r6_apply_patches.py --ids L04,L08 --apply
@@ -146,7 +146,7 @@ R5 (two-pass culture bodies in B3U1, U2, U3, U7) is not a patch: those blocks ar
 
 **Pinyin defects the four gates passed (applied, provisional).** Book 1, from the Round 5 pinyin pass: 12 wrong readings (measure-word 只 `zhǐ` -> `zhī` x10, 认为 `wèi` -> `wéi`, 正月 `zhèng` -> `zhēng`) and 279 pinyin strings with Chinese full-width punctuation or lowercase sentence starts. No Chinese changed. `r6_structure_check.py` now fails on both; `pinyin_sync.py` no longer rebuilds 这只 as `zhǐ`. The check covers only these known heteronyms: other wrong readings can still pass, because the sync tool accepts any reading a character can have.
 
-**Gate.** The structure half is written into `CFCS_R6_Joint_Gate_Proposal.md` section 7 (still a proposal).
+**Gate.** The structure half is written into `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` section 7 (still a proposal).
 
 
 ## Round 6 - signed patches applied; handoff (structure agent, 2026-12-16)
@@ -159,7 +159,7 @@ R5 (two-pass culture bodies in B3U1, U2, U3, U7) is not a patch: those blocks ar
 
 From the structure agent, 2026-12-16. This replaces any earlier copy. John approved the non-held patches; they are applied and pushed to main.
 
-1. **Pull first.** 73 patch entries are in `content_b1..b4.json`. Do not re-apply your review by hand; `CFCS_R6_Patch_List.json` shows the status of every entry.
+1. **Pull first.** 73 patch entries are in `content_b1..b4.json`. Do not re-apply your review by hand; `archive/qa_rounds/CFCS_R6_Patch_List.json` shows the status of every entry.
 2. **Division of work (John).** Anything about idiomatic language is yours; everything else is the structure side's. This covers exercises: their Chinese wording and register are yours; whether keys are right, unique, leaked or worth asking is structure.
 3. **中文字 remains in 17 places** (B1 3, B2 14). Your L05 and L18 fixed one instance each. List the rest as patches, or say they are acceptable.
 4. **New wording needed from you:** R3, R4, R5 (deleting the repeats drops B3 culture text under the 230-character floor) and L46, L47 (B4U1 课文 is at its limit). L07 waits for John.
@@ -167,14 +167,14 @@ From the structure agent, 2026-12-16. This replaces any earlier copy. John appro
 6. B3U7 exercise 6 still says 「一个塑料袋很快就不见了」, the 不见 that L24 removed from the text.
 7. B4 units 1, 2, 5, 6, 7 and 8 still have core characters missing from their own reading (see your contract). B4 is a retained draft, so this blocks nothing.
 8. **Re-count and give your gate verdict** on the new content. Your review's totals were 19 A / 27 B / 14 C, not 21 / 24 / 13.
-9. **After any edit** run `CFCS_R6_Language_Agent_Contract.md` section 3, which now includes `pinyin_gen.py --support`. Read the rebuilt pinyin: the gates accept any reading a character can have. Send changes as field patches for John to sign; do not write to the ledger.
-10. **The exercise audit has not been run.** A new structure session will do it (`CFCS_R6_Exercise_Audit_Plan.md`), so do not assume keys are checked. If you reword an exercise, say which item.
+9. **After any edit** run `archive/qa_rounds/CFCS_R6_Language_Agent_Contract.md` section 3, which now includes `pinyin_gen.py --support`. Read the rebuilt pinyin: the gates accept any reading a character can have. Send changes as field patches for John to sign; do not write to the ledger.
+10. **The exercise audit has not been run.** A new structure session will do it (`archive/qa_rounds/CFCS_R6_Exercise_Audit_Plan.md`), so do not assume keys are checked. If you reword an exercise, say which item.
 
 ## Round 6 - division of work and exercise audit (John, 2026-12-16)
 
 **Principle, given by John in chat:** anything about idiomatic language is left to the language agent; everything else ("structure") is the structure agent's. Exercises follow the same line: answers, leaks and validity are structure; exercise language is the language agent's. No ledger entry written.
 
-**Exercise audit:** planned for a later session in `CFCS_R6_Exercise_Audit_Plan.md`. Not run.
+**Exercise audit:** planned for a later session in `archive/qa_rounds/CFCS_R6_Exercise_Audit_Plan.md`. Not run.
 
 **One book (John):** the student has one book with the text and the questions together; there is no separate student copy (settled as "workbook-in-textbook", `CFCS_QA_Oracle_v1_3.md`).
 
@@ -182,16 +182,16 @@ From the structure agent, 2026-12-16. This replaces any earlier copy. John appro
 
 John leaves all remaining work to a new session. Start here.
 
-1. Run the exercise audit: `CFCS_R6_Exercise_Audit_Plan.md`.
+1. Run the exercise audit: `archive/qa_rounds/CFCS_R6_Exercise_Audit_Plan.md`.
 2. `render_r5.py` prints the answer and listening script under every item, and `match` pairs in answer order. The PDF is to be printed from that reader, so the one book would give its answers away. John has not said whether or where answers appear; get that, then fix the renderer.
 3. When the language agent sends wording: take it to John for signature, apply, run the contract's section 3 sequence, and check paired English and exercises that quote the changed sentence.
 4. Fill the structure gate table after the audit. The gate proposal is unsigned.
 
-**Waiting on John:** where answers go; L07 (which classroom); signature on the gate proposal and on the Book 1 pinyin fix (`194acf3`); M1 and M4 in `CFCS_QA_R6_Structure_Review.md`; whether to remove the public `_r5_reader/*_R5v1.pdf` files.
+**Waiting on John:** where answers go; L07 (which classroom); signature on the gate proposal and on the Book 1 pinyin fix (`194acf3`); M1 and M4 in `archive/qa_rounds/CFCS_QA_R6_Structure_Review.md`; whether to remove the public `_r5_reader/*_R5v1.pdf` files.
 
 ## Round 6 - delegated decisions applied by the follow-up structure session (2026-12-16)
 
-The session owner delegated all remaining decisions in chat ("you can make all decisions and fix all issues until ready to hand off to the other agent"). These are **structure-side decisions under that delegation**, not John's signature on a rule change. No ledger entry was written, no schema or validator was changed, and `CFCS_R6_Joint_Gate_Proposal.md` remains a proposal awaiting John's signature.
+The session owner delegated all remaining decisions in chat ("you can make all decisions and fix all issues until ready to hand off to the other agent"). These are **structure-side decisions under that delegation**, not John's signature on a rule change. No ledger entry was written, no schema or validator was changed, and `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` remains a proposal awaiting John's signature.
 
 | Item | Decision | Where it landed |
 |---|---|---|
@@ -200,12 +200,12 @@ The session owner delegated all remaining decisions in chat ("you can make all d
 | L07 (which classroom) | **Keep** 前面是门，后面是黑板. The sentence is C-level style, not a hard error; the current key of B1U7#7 and the teaching blocks' 老师在前面，黑板在后面 are consistent with it. Swapping board and door would flip that key and desynchronise the reading/speaking models. Closed as not adopted. | no content change; rationale here |
 | M1 (what 拓展 is optional) | Optional **to write**. Every student still READS the extension card and the day-4 拓展 reading; the characters remain in the cumulative W set. This preserves the progression and removes the student-facing contradiction without adding support to later units. | recorded here; wording change for the language agent, not applied |
 | M4 (which list teaches) | `must_know` is the teaching list. The remaining `vocabulary.rows` are gloss/legalisation rows that make strict contexts readable (rule 9). The schema note is a **proposal for John**, not a silent schema edit. | recorded here; no `Content_Schema_v2_1.md` change |
-| Exercise audit | Run in full: 384 items, cold answers committed at `983edb5` before reveal, eight hot-pass files, `CFCS_R6_Exercise_Findings.md`. All raw S-A findings fixed or recoded as OPEN with a marking guide; **0 open S-A**, 2 waived S-B (B2) and 2 advisory S-C (B2). | `CFCS_R6_Exercise_Findings.md`, 18 field patches applied through `r6_apply_exercise_patches.py` |
-| Gate table | Filled from the audit: B1 PASS, B2 PASS_WITH_WAIVERS, B3 PASS, B4 no verdict (retained draft). Structure side only; language side owes its re-count on the same hashes. | `CFCS_R6_Joint_Gate_Proposal.md` section 7 |
+| Exercise audit | Run in full: 384 items, cold answers committed at `983edb5` before reveal, eight hot-pass files, `archive/qa_rounds/CFCS_R6_Exercise_Findings.md`. All raw S-A findings fixed or recoded as OPEN with a marking guide; **0 open S-A**, 2 waived S-B (B2) and 2 advisory S-C (B2). | `archive/qa_rounds/CFCS_R6_Exercise_Findings.md`, 18 field patches applied through `r6_apply_exercise_patches.py` |
+| Gate table | Filled from the audit: B1 PASS, B2 PASS_WITH_WAIVERS, B3 PASS, B4 no verdict (retained draft). Structure side only; language side owes its re-count on the same hashes. | `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` section 7 |
 
 **Content patches applied in this session (provisional until John signs).** All are field patches with quoted locators; no Chinese stem or prompt was rewritten. B1: `answer_note` on the eight `listen_point` items; task-matched notes on U2#10/U4#10 and U4#3. B2: `answer_note` on U4#8. B3: U8#3 answer gained 福; U1/U2/U4#1 option banks made script-faithful. B4: `answer_note` on U3#7 and U4#6. After `pinyin_gen.py --support`, `build_backmatter.py`, `validate_governance.py`, `r5_check.py`, `r6_structure_check.py`, `pinyin_sync.py` and `render_r5.py`, all machine checks are at zero for all four books. The reader and support-pinyin artifacts were regenerated, not hand-edited.
 
-**Open for the other (language) agent:** re-count A/B/C and sign the language half on the hashes in `CFCS_R6_Exercise_Findings.md`; supply wording for the still-held R3/R4/R5 and L46/L47; check B2U3#9's stem, B2U5#10 / B2U7#10 reuse statements, and M1/M4 wording in the student-facing text. Nothing in this session authorises a PDF publication while either half is unsigned.
+**Open for the other (language) agent:** re-count A/B/C and sign the language half on the hashes in `archive/qa_rounds/CFCS_R6_Exercise_Findings.md`; supply wording for the still-held R3/R4/R5 and L46/L47; check B2U3#9's stem, B2U5#10 / B2U7#10 reuse statements, and M1/M4 wording in the student-facing text. Nothing in this session authorises a PDF publication while either half is unsigned.
 
 ## Round 6 — language-session wording applied (language agent, 2026-12-17)
 
@@ -222,9 +222,9 @@ The language agent completed the held wording and the language observations from
 | L07 / L07b | Closed as not adopted (structure decision 2026-12-16): keep 前面是门，后面是黑板. | patch list |
 | L03 / L03b | Marked superseded by the applied S02/S02d. | patch list |
 
-**Language gate re-count on the current content:** B1–B4 each 0 open A, 0 open B; B4 has one accepted C (L07). Pinyin report 0 sandhi / 0 drift; all student-visible blocks reviewed. **Language verdict: PASS** on the hashes in `CFCS_R6_Language_Review.md`.
+**Language gate re-count on the current content:** B1–B4 each 0 open A, 0 open B; B4 has one accepted C (L07). Pinyin report 0 sandhi / 0 drift; all student-visible blocks reviewed. **Language verdict: PASS** on the hashes in `archive/qa_rounds/CFCS_R6_Language_Review.md`.
 
-**Hand-off to the structural agent:** `CFCS_R6_STRUCTURE_AGENT_PROMPT.md`. The structure verdicts in `CFCS_R6_Joint_Gate_Proposal.md` predate these edits and must be re-verified and re-signed on the same hashes before any PDF publication.
+**Hand-off to the structural agent:** `archive/qa_rounds/CFCS_R6_STRUCTURE_AGENT_PROMPT.md`. The structure verdicts in `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` predate these edits and must be re-verified and re-signed on the same hashes before any PDF publication.
 
 ## Round 6 — structure re-verification and hand-off (structure agent, 2026-12-18)
 
@@ -236,40 +236,40 @@ The structure agent re-ran the whole contract sequence on the language session's
 | Limits on the new text | B4 课文 <= 550 Han (max 550, B4U1); B4 拓展阅读 363-418 Han; B3/B4 culture bodies >= 230 Han (230-344); culture terms 6-7; every B4 core character is in its unit's 课文 or 拓展阅读 |
 | B2U6 radical | 宀; all 16 radical corners in B1-B2 are distinct |
 | M1 / M4 | M1 wording present in all four books (everyone reads the 拓展 card and reading; writing is optional). M4 stays a recorded decision; `Content_Schema_v2_1.md` is unchanged |
-| Exercise keys | none changed by the language edits; **one new S-A** in B2U3#10 stem 3 found and fixed by a one-field patch (`秋天风不大` -> `春天风很大`); see `CFCS_R6_Exercise_Findings.md` |
+| Exercise keys | none changed by the language edits; **one new S-A** in B2U3#10 stem 3 found and fixed by a one-field patch (`秋天风不大` -> `春天风很大`); see `archive/qa_rounds/CFCS_R6_Exercise_Findings.md` |
 | Structure verdicts | B1 `PASS`; B2 `PASS_WITH_WAIVERS` (the two written S-B waivers, 1 advisory S-C); B3 `PASS`; B4 retained draft, no verdict (LEDGER-0320) |
 
 **What John must sign before anything is published**
 
-1. `CFCS_R6_Joint_Gate_Proposal.md` (a proposal until signed). Until then `CFCS_R6_Gate_Status.json` stays absent.
+1. `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` (a proposal until signed). Until then `archive/qa_rounds/CFCS_R6_Gate_Status.json` stays absent.
 2. The provisional language edits (`r6_language_patches.py`; listed in the language-session section above).
 3. The provisional structure patches: the 18 exercise field patches from the audit and this session's single B2U3#10 stem patch.
 4. The two B2 S-B waivers (B2U7 `过节`; B2U8 `老朋友/小朋友/友好/很高/长高/很矮/我和你`).
 5. Still open from earlier: the Book 1 pinyin fix `194acf3`; the M4 schema note (a proposal, not an edit).
 
-**Stale on one book.** B2 content changed after the language `PASS` was signed (`f6f0b8d5...` -> `66a8b699...`). The language side owes a re-confirmation of the single stem on the new hash; B1, B3 and B4 hashes are unchanged, so their language `PASS` stands. Hashes for both sides are in `CFCS_R6_Joint_Gate_Proposal.md` section 7.
+**Stale on one book.** B2 content changed after the language `PASS` was signed (`f6f0b8d5...` -> `66a8b699...`). The language side owes a re-confirmation of the single stem on the new hash; B1, B3 and B4 hashes are unchanged, so their language `PASS` stands. Hashes for both sides are in `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` section 7.
 
 **No PDF is built or published** while either side is unsigned or stale. None exists in `_r5_reader/`.
 
 
-**Convergence rule (structure agent proposal, 2026-12-18).** `CFCS_R6_Joint_Gate_Proposal.md` section 8 now bounds the "who signs last" loop: only a hard break (S-A / A) reopens a verdict; a stale verdict can be carried forward by a delta confirmation of the changed strings (small diffs only); structure patches may recombine already-printed Chinese but write no new Chinese; language edits to exercise items carry a structure-impact line; at most two delta rounds, then John rules. It is part of item 1 above (the gate proposal) and needs the same signature. The proposed delta band (at most 5 strings in at most 2 units) is John's to set.
+**Convergence rule (structure agent proposal, 2026-12-18).** `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` section 8 now bounds the "who signs last" loop: only a hard break (S-A / A) reopens a verdict; a stale verdict can be carried forward by a delta confirmation of the changed strings (small diffs only); structure patches may recombine already-printed Chinese but write no new Chinese; language edits to exercise items carry a structure-impact line; at most two delta rounds, then John rules. It is part of item 1 above (the gate proposal) and needs the same signature. The proposed delta band (at most 5 strings in at most 2 units) is John's to set.
 
 **Delta request to the language side (B2, round 1).** B2U3 `exercises` item 10, stem 3: `春天风很大，＿＿不太冷。` (was `秋天风不大，＿＿不太冷。`; both clauses are in the printed B2U3 课文). Key `因为 / 所以 / 但是 / 非常` unchanged. Please confirm it is not an A-level defect. If it is not, the B2 language `PASS` carries to `66a8b699…`; B/C remarks are recorded, not patched. Do not edit the stem further without the structure-impact line.
 
-**Signed by John, 2026-12-18 (in session).** John signed all five hand-off items: (1) the joint gate proposal including the section 8 convergence rule and its diff band; (2) the provisional language edits; (3) the structure patches, including B2U3#10; (4) the two B2 S-B waivers; (5) the Book 1 pinyin fix `194acf3` and the M4 note. `CFCS_R6_Gate_Status.json` was created the same day. B1 and B3 are publishable on matching hashes (language PASS, structure PASS). B2 was not publishable until the language side recorded the delta confirmation; **that delta was confirmed the same day (language PASS on `66a8b699…`, B2U3#10 stem 3, no A-level defect), so B1, B2 and B3 are all publishable** (joint gate proposal 8.7). B4 stays a retained draft (LEDGER-0320). The ledger was not touched (entries there are John's to write).
+**Signed by John, 2026-12-18 (in session).** John signed all five hand-off items: (1) the joint gate proposal including the section 8 convergence rule and its diff band; (2) the provisional language edits; (3) the structure patches, including B2U3#10; (4) the two B2 S-B waivers; (5) the Book 1 pinyin fix `194acf3` and the M4 note. `archive/qa_rounds/CFCS_R6_Gate_Status.json` was created the same day. B1 and B3 are publishable on matching hashes (language PASS, structure PASS). B2 was not publishable until the language side recorded the delta confirmation; **that delta was confirmed the same day (language PASS on `66a8b699…`, B2U3#10 stem 3, no A-level defect), so B1, B2 and B3 are all publishable** (joint gate proposal 8.7). B4 stays a retained draft (LEDGER-0320). The ledger was not touched (entries there are John's to write).
 
 ## Ladder v1 run — proposals and unsigned content (2026-12-19, UNSIGNED)
 
-Read `CFCS_Upgrade_Review_Packet.md` first. In short:
+Read `archive/qa_rounds/CFCS_Upgrade_Review_Packet.md` first. In short:
 - `CFCS_Can_Do_Ladder_v1.md` — the can-do ladder (John's rulings J1–J8 applied). Operative for the run only.
-- `CFCS_Rule_Proposals_Ladder_v1.md` — P1–P8, rule-file diffs, none applied. Needs John's signature.
+- `archive/qa_rounds/CFCS_Rule_Proposals_Ladder_v1.md` — P1–P8, rule-file diffs, none applied. Needs John's signature.
 - `cfcs_ladder_check.py`, `grammar_sequence.json` — count-only checks and the pattern registry (new files, not governing).
-- Content changes in `content_b1`–`b4.json`: every changed or new Chinese string is in `_run/changed_strings.jsonl`, status `unsigned`, `language-unreviewed`. No agent reviewed any of it.
-- `CFCS_R6_Gate_Status.json` is stale for all four books (hashes changed). The ledger was not touched.
+- Content changes in `content_b1`–`b4.json`: every changed or new Chinese string is in `archive/run1/changed_strings.jsonl`, status `unsigned`, `language-unreviewed`. No agent reviewed any of it.
+- `archive/qa_rounds/CFCS_R6_Gate_Status.json` is stale for all four books (hashes changed). The ledger was not touched.
 
 ### Update 2026-12-19: delegation and applied proposals
 
-John's instruction: he reads and signs only the final product; every decision in between is made by the structure side. Under that, `CFCS_Rule_Proposals_Ladder_v1.md` P1–P8 are applied (Oracle D3 note and D11–D13, Workflow amounts and pacing, Schema v2.2 `text_type`/`setting`, `validate_governance.py --ladder`). The stale entries in `CFCS_R6_Gate_Status.json` were removed at John's instruction (`books` is now empty: nothing publishable until fresh verdicts exist). The ledger is untouched; the ledger holds only John's own rulings.
+John's instruction: he reads and signs only the final product; every decision in between is made by the structure side. Under that, `archive/qa_rounds/CFCS_Rule_Proposals_Ladder_v1.md` P1–P8 are applied (Oracle D3 note and D11–D13, Workflow amounts and pacing, Schema v2.2 `text_type`/`setting`, `validate_governance.py --ladder`). The stale entries in `archive/qa_rounds/CFCS_R6_Gate_Status.json` were removed at John's instruction (`books` is now empty: nothing publishable until fresh verdicts exist). The ledger is untouched; the ledger holds only John's own rulings.
 
 ## Run 2 — pedagogy reviewer (2026-12-19, UNSIGNED, under John's delegation)
 
@@ -279,15 +279,15 @@ John asked for a new reviewer for text form (checked against VCAA) and level, an
 |---|---|---|
 | Q1 | `CFCS_Pedagogy_Reviewer.md` (new) | The third reviewer: owns Oracle D11 (form), D13 (level, both directions), D14 (sequence). VCAA-derived text types per band. Never signs off its own author's work. |
 | Q2 | `CFCS_QA_Oracle_v1_3.md` | D11 and D13 get an owner; D13 also runs from texts to level; D3 register is two-way; new D14 sequence logic (no review in the first unit). |
-| Q3 | `CFCS_R6_Joint_Gate_Proposal.md` §9 | Third gate side, `pedagogy`; a self-review does not make a book publishable. |
+| Q3 | `archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` §9 | Third gate side, `pedagogy`; a self-review does not make a book publishable. |
 | Q4 | `Content_Schema_v2_1.md` | B1U1 has no `review` block; `text_type` gains `presentation`. |
 | Q5 | `validate_governance.py`, `r5_check.py`, `build_backmatter.py`, `r6_structure_check.py` | Enforce and tolerate "no review in B1U1"; `r5_check.py` no longer skips unit 1 and checks recognise characters. |
 | Q6 | `pedagogy_check.py`, `pedagogy_waivers.json` (new) | Locate-only checks for D11/D13/D14 and copy tasks; reader verdicts recorded as waivers. |
 | Q7 | `grammar_sequence.json` | Book 1 per-unit order; 把 for 拓展阅读 from B2; 但是 and 如果…就 to B2. |
 | Q8 | `AGENTS.md` | Rule 10 (John's observations logged the same day in `CFCS_John_Observations.md`), rule 11 (three lanes). |
 
-Content: 132 field changes in `_run2/changed_strings.jsonl` (51 with new Chinese). The language agent reviews `_run2/language_review_strings.jsonl` (locator, before, after only) under the short brief `CFCS_Language_Agent_Brief_Run2.md`. Decisions with alternatives and cost to reverse: `_run2/DECISION_LOG.md`. Packet: `CFCS_Run2_Review_Packet.md`. The ledger was not touched; LEDGER-0204 and LEDGER-0206 (B1U1 review and text, "confirmed as it stands") now disagree with the content and need John's ruling.
+Content: 132 field changes in `_run2/changed_strings.jsonl` (51 with new Chinese). The language agent reviews `_run2/language_review_strings.jsonl` (locator, before, after only) under the short brief `CFCS_Language_Agent_Brief_Run2.md`. Decisions with alternatives and cost to reverse: `_run2/DECISION_LOG.md`. Packet: `archive/qa_rounds/CFCS_Run2_Review_Packet.md`. The ledger was not touched; LEDGER-0204 and LEDGER-0206 (B1U1 review and text, "confirmed as it stands") now disagree with the content and need John's ruling.
 
 ### Run 2b (2026-12-19, UNSIGNED)
 
-Q9: `pedagogy_check.py` gains M10 (must-know words read or practised in their unit), D14-B (review prompt uses a character the unit introduces), D14-C (find_task must point at 上一课), and back-reference wording in take-home. Q10: `pedagogy_waivers.json` now holds 12 reader verdicts, all agreed by a second independent reader. Content: see `_run2/DECISION_LOG.md` E23–E30 and `CFCS_Run2_Review_Packet.md` §8. Gate: B1–B3 publishable; B4 retained draft (LEDGER-0320).
+Q9: `pedagogy_check.py` gains M10 (must-know words read or practised in their unit), D14-B (review prompt uses a character the unit introduces), D14-C (find_task must point at 上一课), and back-reference wording in take-home. Q10: `pedagogy_waivers.json` now holds 12 reader verdicts, all agreed by a second independent reader. Content: see `_run2/DECISION_LOG.md` E23–E30 and `archive/qa_rounds/CFCS_Run2_Review_Packet.md` §8. Gate: B1–B3 publishable; B4 retained draft (LEDGER-0320).

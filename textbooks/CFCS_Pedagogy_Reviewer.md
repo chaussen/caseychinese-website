@@ -10,7 +10,7 @@ Before this role, three questions belonged to nobody:
 2. **Is this language right for this unit?** Not "are the characters taught" (the validators answer that), but "would a learner at this point be expected to handle this structure or function?"
 3. **Does the sequence make sense?** Can a unit review, recycle or assume something that has not been taught yet? The worst case is Book 1 Unit 1, which had a 复习 / Review block when nothing comes before it.
 
-The language agent reads idiom one sentence at a time. The structure agent runs machine checks. Validators count characters. Each passed the B1U1 text that John flagged twice (18 and 19 Dec). This role owns the three questions above, and its verdict is the third side of the publish gate (`CFCS_R6_Joint_Gate_Proposal.md` §9).
+The language agent reads idiom one sentence at a time. The structure agent runs machine checks. Validators count characters. Each passed the B1U1 text that John flagged twice (18 and 19 Dec). This role owns the three questions above, and its verdict is the third side of the publish gate (`archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` §9).
 
 ## 2. Who may run it
 
@@ -74,7 +74,7 @@ python3 cfcs_ladder_check.py       # counts (interaction share, ramp, exercise p
 2. Read every place `pedagogy_check.py` prints. For each, give a verdict: **defect** (with a field patch) or **not a defect** (add it to `pedagogy_waivers.json` with the reason).
 3. Read the rest of each unit for D13 and D14 beyond what the script can see.
 4. Fixes are field patches (AGENTS.md rule 3). Prefer the smallest change that removes the defect: move a reader prompt to `after_tasks`, merge two turns by one speaker, relabel `text_type` when the text is coherent and only the label is wrong. Rewrite only when the form cannot be repaired. New Chinese goes to the language agent before the book is publishable.
-5. Write the verdict per book into `CFCS_R6_Gate_Status.json` under `pedagogy`, on the content hash reviewed.
+5. Write the verdict per book into `archive/qa_rounds/CFCS_R6_Gate_Status.json` under `pedagogy`, on the content hash reviewed.
 
 ## 5. Severity and verdict
 

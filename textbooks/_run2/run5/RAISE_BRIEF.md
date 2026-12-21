@@ -1,0 +1,18 @@
+# Run 5 · raise Book 1 and Book 4 to John's exercise counts, plus Book 4 rulings
+
+John, 21 Dec 2026 (O20): "yes padding them. whenever there are options for lower or higher amount of questions, always go higher". His per-unit floors (J3): **Book 1 at least 18 exercise items per unit; Book 4 at least 16.** Book 1 now has 12–14, Book 4 12–13.
+
+Read /home/user/run4/AUTHOR_BRIEF.md: its rules, workspace limits, language rules and checks all apply, except: work in **/home/user/run5/work_bN/textbooks/** and write to **/home/user/run5/out_bN/**. Also read the unit records (`vcaa/units/bNuMM.json` in your copy), the spine (`vcaa/CFCS_Progression_Spine.md`), and the run-4 review files the design reviewers wrote about practice gaps: /home/user/run4/review1/design_bN.md (Book 1: §on count; Book 4: §7), /home/user/run4/confirm1/confirm_bN.md.
+
+## Adding items
+- Add real practice, not filler: more steps where a unit's path is thin (more listening and speaking practice, more reading of the unit's own language in new short texts, more guided writing, more interaction), each with one clear purpose, checkable, building toward the unit's culminating task. "Padding" in John's sense means more practice; it never means duplicates, near-duplicates or trivial items. No repeats inside a unit (ED2, ED8, ED11), no two units with the same kind sequence (ED13). Insert items where they belong in the unit's climb and renumber; fix every 第N题 reference (ED7) and every `follows`.
+- Keep the open-share and other ladder rows passing (`cfcs_ladder_check.py`; the items row now requires ≥ 18 for Book 1 and ≥ 16 for Book 4). Where there is a choice, go higher.
+- Update each unit's record: `exercise_map` for every item (codes that the item really serves), `builds_on`.
+- Book 1: every new item carries the pinyin fields as before; the new items need pictures only where a 5–8-year-old cannot do the task without one: add those to `design/book1/illustrations/manifest.json` in your copy (same fields and style as neighbours; no text in pictures).
+
+## Book 4 only: two rulings to apply
+1. **Acknowledgement of Country (B4U4 item 13, B4U8 item 6, and anywhere else).** Use the City of Melbourne's own Chinese names (its Chinese-language heat-safety brochure, 2024): 库林国（Kulin Nation）的沃伦哲利乌依沃伦（Wurundjeri Woi-wurrung）、布努隆/布恩沃伦（Bunurong / Boon Wurrung）原住民族; it pays respect to 过去与现在的长老. For the Chinatown leaflet (central Melbourne): 我们向这片土地的传统主人——库林国（Kulin Nation）的沃伦哲利乌依沃伦（Wurundjeri Woi-wurrung）人和布努隆（Bunurong）人致敬，也向他们过去和现在的长老致敬。 For a talk at the school in Casey (Bunurong Country): 我们向这片土地的传统主人布努隆（Bunurong）人致敬，也向他们过去和现在的长老致敬。 Adjust answers and notes to match.
+2. **华侨 (B4U6: 课文 paragraph 3, the 侨 card, item answers and notes, i_can).** Research shows John's earlier ruling (LEDGER-0191: 华侨 regardless of citizenship) is the everyday sense, but the official definition (国务院侨务办公室《关于界定华侨外籍华人归侨侨眷身份的规定》; 中国侨网 2021) is: 华侨 = 定居在国外的中国公民 (still Chinese nationality; students abroad and people posted abroad are not 华侨); 外籍华人 = 加入外国国籍的原中国公民及其外国籍后裔; 华裔 = 有中国血统、国籍不是中国的人. Teach the standard sense and name the everyday one. Wanted 课文 sentence for 华侨 (adapt minimally to the paragraph): “华侨”是定居在外国、还是中国国籍的中国人；加入了外国国籍，就是“外籍华人”。不过，生活里很多人说“老华侨”，说的是很早就来到这里、住了很久的中国人。来读几年书就回去的留学生，不算华侨。 Make the card, items, answers, notes and i_can consistent with it. John has to rule again; flag it in your report.
+
+## Checks and return
+All checks of AUTHOR_BRIEF.md clean for your book (in your copy), build_backmatter twice. Return /home/user/run5/out_bN/raise_report.md (per unit: the added items, one line each: n · kind · purpose · skill · what it adds · codes; the Book 4 rulings applied with locators; check results) and /home/user/run5/out_bN/changed_raise.jsonl. Final reply under 150 words.

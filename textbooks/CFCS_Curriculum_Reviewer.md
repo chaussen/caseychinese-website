@@ -57,7 +57,7 @@ Machine checks find; the reviewer judges. Run them in the copy that holds the bo
 
 ## 6. Gate
 
-The curriculum side signs `PASS` for a book when C1–C6 and C8 report 0 fails for it in its own copy, no A finding is open, and every B finding is fixed or answered in writing by John. Findings go to `curriculum.jsonl` as `{"locator","severity","issue","current","wanted"}`; the verdict is recorded in `CFCS_R6_Gate_Status.json` under `curriculum`.
+The curriculum side signs `PASS` for a book when C1–C6 and C8 report 0 fails for it in its own copy, no A finding is open, and every B finding is fixed or answered in writing by John. Findings go to `curriculum.jsonl` as `{"locator","severity","issue","current","wanted"}`; the verdict is recorded in `archive/qa_rounds/CFCS_R6_Gate_Status.json` under `curriculum`.
 
 ## 7. Prompt for a reader
 

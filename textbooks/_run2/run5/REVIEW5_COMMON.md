@@ -1,0 +1,8 @@
+# Run 5 · independent review (common part)
+
+Context: read /home/user/run4/REVIEW_COMMON.md (series, John's aims, severity A/B/C, read-only rules). This run:
+- Books 2 and 3 were rewritten from new Unit of Work records (spine: textbooks/vcaa/CFCS_Progression_Spine_B2_B3.md; anchor spine textbooks/vcaa/CFCS_Progression_Spine.md); 18 items per unit.
+- Books 1 and 4 were raised to John's exercise counts (Book 1 18 a unit, Book 4 16–17), with John's words: "whenever there are options for lower or higher amount of questions, always go higher" (more real practice, never duplicates). Book 4 Unit 6 now teaches the official sense of 华侨; Book 4 Units 4 and 8 use the City of Melbourne's Chinese names in the Acknowledgement of Country.
+- John will order a separate language review of all four books later: do not review idiom or naturalness line by line now; flag only Chinese that is plainly wrong (a wrong answer key, a factual error, a sentence a teacher could not use).
+- All books are now in the repo: /home/user/caseychinese-website/textbooks/content_b1.json … content_b4.json; records in textbooks/vcaa/units/. Author reports: /home/user/run5/out_b2/report.md, /home/user/run5/out_b3/report.md, /home/user/run5/out_b1/raise_report.md, /home/user/run5/out_b4/raise_report.md (with changed*.jsonl beside them).
+Output files go to /home/user/run5/review/. Each finding: {"locator","severity","issue","current","wanted"} with exact wanted text. Read-only: never edit anything in the repo, run no git, call no mcp__hearthbot__ tool. Reply under 150 words: counts by severity and the three most important findings.

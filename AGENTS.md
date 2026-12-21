@@ -19,7 +19,8 @@ Whoever you are — a chat session, Claude Code, a design agent, a person — th
 | Settled rulings | `textbooks/CFCS_QA_Decisions_Ledger.json` — **only John (or someone he delegates to in writing) writes entries** |
 | What is decided but not yet applied | `textbooks/CFCS_R5_DECISIONS_OPEN.md` — read this before starting work |
 | How the rules were reconciled | `textbooks/CFCS_R5_Rule_Library_Consolidation.md` |
-| Reader edition | `textbooks/_r5_reader/` — generated, never edited by hand |
+| Reader edition | `textbooks/_r5_reader/` — generated, never edited by hand; `render_r5.py` for HTML, `reader_pdf.py` for PDFs |
+| Folder guide (what lives where, archive, reference) | `textbooks/README.md` |
 | Disposition of the externally packaged rules | `textbooks/CFCS_R5_DECISIONS_OPEN.md` — the package folder was deleted after consolidation |
 
 ## The rules that stop sessions drifting
@@ -29,7 +30,7 @@ Whoever you are — a chat session, Claude Code, a design agent, a person — th
 3. **Fix requests are field patches.** Quote unit, block, current text, wanted text. No global find-and-replace. Everything a fix touches is provisional until John signs it.
 4. **Generated blocks are generated.** `front_matter.contents`, `back_matter.appendix`, `back_matter.review` and `unit.s_support` come from `build_backmatter.py`; run it, never patch them by hand. It is idempotent — run twice and diff.
 5. **Never edit the ledger to match the content.** The ledger records what was decided; the content records what is printed. A disagreement between them is a finding to report, not a patch to apply.
-6. **The reader is output.** `render_r5.py` rebuilds `_r5_reader/`; PDFs are ignored build artifacts.
+6. **The reader is output.** `render_r5.py` rebuilds `_r5_reader/`; `reader_pdf.py` prints the PDFs, which are committed only when a run hands them to John.
 7. **Proposals, not overrides.** A new or different version of any rule file (validator, schema, progression) must be brought here as a diff against the current file, listed in `CFCS_R5_DECISIONS_OPEN.md`, and signed. Never overwrite a governing file silently, and never let a chat memory outrank a file.
 8. **Read the ledger first.** `CFCS_QA_Decisions_Ledger.json` `_about.how_a_reviewer_uses_it` governs what may be reopened: a ruled locator comes back only as an observation with new evidence.
 9. **Vocabulary follows content (ruled by John, 14 Dec 2026).** When options conflict, expand the vocabulary rather than simplify or drop correct content: add an `L`-tier vocabulary row with pinyin and English, or a glossed culture entry. Do not rewrite a correct sentence to fit a smaller word list, and do not stop using a correct word because it is not yet taught.
@@ -44,7 +45,7 @@ python3 validate_governance.py content_b1.json   # governance engine
 python3 r5_check.py                             # Round 5 decisions + D14, all books
 python3 pedagogy_check.py                       # form, level, sequence: locates for the pedagogy reviewer
 python3 exercise_check.py                       # exercise design: repeats, strand balance, no template (ED13) (locate-only)
-python3 vcaa_check.py 1 4                       # curriculum: codes verbatim, coverage, no curriculum wording on student pages
+python3 vcaa_check.py 1 2 3 4                   # curriculum: codes verbatim, coverage, no curriculum wording on student pages
 python3 build_backmatter.py content_b1.json     # regenerate, then re-run both
 python3 render_r5.py                            # reader HTML
 ```

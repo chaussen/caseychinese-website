@@ -32,7 +32,7 @@ TEACHER = [False]
 def student_pairs(item):
     """Match right column, rotated by a fixed seed so row alignment is no key.
 
-    The rotation is identical to r6_exercise_blind.py: the offline audit sheet
+    The rotation is the one the retired r6_exercise_blind.py used (see git history): the offline audit sheet
     and the printed student page show the same order.
     """
     pairs = item.get('pairs') or []
@@ -139,9 +139,9 @@ def render_front(fm):
     if ip:
         out.append(h('h2', esc(ip.get('title_zh','')) + ' / ' + esc(ip.get('title_en',''))))
         if ip.get('note_zh'):
-            out.append(p(esc(ip['note_zh']), 'small'))
+            out.append(p(ip['note_zh'], 'small'))
         if ip.get('note_en'):
-            out.append(p(esc(ip['note_en']), 'en'))
+            out.append(p(ip['note_en'], 'en'))
         rows = [[esc(x.get('zh','')), esc(x.get('pinyin',''))] for x in ip.get('rows', [])]
         half = (len(rows) + 1) // 2
         grid = [a + b for a, b in zip(rows, rows[half:] + [['', '']] * (len(rows) - half))]
@@ -193,7 +193,41 @@ def render_recite(b):
         out.append(zh_block(line.get('zh',''), line.get('pinyin')))
     if b.get('gloss_en'):
         out.append(p(b['gloss_en'], 'en'))
+    if b.get('follow_along'):
+        out.append(h('h3', '跟着读 / Read along'))
+        out.extend(zh_en_list(b['follow_along']))
+    ap = b.get('appreciation_prompt')
+    if ap:
+        out.append(h('h3', '想一想 / Think about it'))
+        out.extend(zh_en_list([ap] if isinstance(ap, dict) else ap))
     return '\n'.join(out)
+
+def card_detail(c):
+    """Etymology, compounds and example sentence of a character card (both languages)."""
+    out = []
+    et = c.get('etymology') or {}
+    if et.get('zh'):
+        out.append(p(et['zh'], 'small'))
+    if et.get('en'):
+        out.append(p(et['en'], 'en small'))
+    comps = c.get('compounds', [])
+    if comps:
+        out.append('<div class="small">' + '<br>'.join(f'{esc(x.get("word",""))} {esc(x.get("pinyin",""))} {esc(x.get("meaning_en",""))}' for x in comps) + '</div>')
+    ex = c.get('example_sentence') or {}
+    if ex.get('zh'):
+        out.append(p(ex['zh'], 'example') + pyline(ex.get('pinyin')))
+    if ex.get('en'):
+        out.append(p(ex['en'], 'en'))
+    return out
+
+def zh_en_list(items):
+    out = []
+    for x in items or []:
+        if isinstance(x, dict):
+            out.append(zh_block(x.get('zh',''), x.get('pinyin')) + (p(x['en'], 'en') if x.get('en') else ''))
+        else:
+            out.append(p(x))
+    return out
 
 def render_chars(b):
     out = [h('h2', '写字 / Characters')]
@@ -205,15 +239,7 @@ def render_chars(b):
         out.append(f'<div class="pinyin">{esc(c.get("pinyin",""))}</div>')
         out.append(f'<div>{esc(c.get("meaning_en",""))}</div>')
         out.append(f'<div class="meta">{esc(c.get("stroke_count",""))}画 · 部首 {esc(c.get("radical",""))}</div>')
-        et = c.get('etymology', {})
-        if et.get('zh'):
-            out.append(p(et['zh'], 'small'))
-        comps = c.get('compounds', [])
-        if comps:
-            out.append('<div class="small">' + '<br>'.join(f'{esc(x.get("word",""))} {esc(x.get("pinyin",""))} {esc(x.get("meaning_en",""))}' for x in comps) + '</div>')
-        ex = c.get('example_sentence', {})
-        if ex.get('zh'):
-            out.append(p(ex['zh'], 'example') + pyline(ex.get('pinyin')))
+        out.extend(card_detail(c))
         out.append('</div>')
     out.append('</div>')
     if b.get('recognise_row'):
@@ -343,7 +369,7 @@ def render_exercises(b):
             paras = ps.get('zh') if isinstance(ps.get('zh'), list) else [ps.get('zh') or '']
             out.append(p(f'【{esc(ps.get("label_zh") or "")}】', 'stem'))
             for x in paras:
-                out.append(p(esc(x), 'stem'))
+                out.append(p(x, 'stem'))
         if i.get('questions_zh'):
             qs = i['questions_zh'] if isinstance(i['questions_zh'], list) else [i['questions_zh']]
             qpy = i.get('questions_pinyin') or []
@@ -385,16 +411,16 @@ def render_answer_key(band_no, units):
                 out.append(f'<div class="ex"><div class="exhead">{esc(i.get("n",""))}. {esc(KIND_ZH.get(i.get("kind",""), i.get("kind","")))}</div>')
                 out.append(purpose_line(i))
                 if i.get('answer') is not None:
-                    out.append(p('答案：' + fmt_answer(i.get('answer')), 'ans'))
+                    out.append(h('p', '答案：' + fmt_answer(i.get('answer')), 'ans'))
                 if i.get('answer_note'):
-                    out.append(p('说明：' + fmt_answer(i.get('answer_note')), 'small'))
+                    out.append(h('p', '说明：' + fmt_answer(i.get('answer_note')), 'small'))
                 if i.get('note_en'):
-                    out.append(p(esc(i['note_en']), 'small'))
+                    out.append(p(i['note_en'], 'small'))
                 if i.get('script_zh'):
                     sc = i['script_zh'] if isinstance(i['script_zh'], list) else [i['script_zh']]
-                    out.append(p('听力材料：' + ' / '.join(esc(x) for x in sc), 'small'))
+                    out.append(h('p', '听力材料：' + ' / '.join(esc(x) for x in sc), 'small'))
                 if i.get('script_en'):
-                    out.append(p(esc(i['script_en']), 'small'))
+                    out.append(p(i['script_en'], 'small'))
                 if i.get('pairs'):
                     out.append(table(['', ''], [[esc(x.get('left','')), esc(x.get('right',''))] for x in i['pairs']]))
                 out.append('</div>')
@@ -413,8 +439,12 @@ def render_activity(b):
     if sm:
         out.append(h('h3', '说一说'))
         out.append(zh_block(sm.get('zh',''), sm.get('pinyin')) + p(sm.get('en',''), 'en'))
-    if b.get('minimum'):
-        out.append(p('最低要求：' + fmt_answer(b['minimum']), 'small'))
+    mn = b.get('minimum')
+    if mn:
+        if isinstance(mn, dict):
+            out.append(p('最低要求：' + mn.get('zh',''), 'small') + (p('Minimum: ' + mn['en'], 'en small') if mn.get('en') else ''))
+        else:
+            out.append(h('p', '最低要求：' + fmt_answer(mn), 'small'))
     return '\n'.join(out)
 
 def render_speaking(b):
@@ -454,7 +484,9 @@ def render_extension(b):
     if cards:
         out.append('<div class="cards">')
         for c in cards:
-            out.append(f'<div class="card small"><div class="char">{esc(c.get("character",""))}</div><div class="pinyin">{esc(c.get("pinyin",""))}</div><div>{esc(c.get("meaning_en",""))}</div></div>')
+            out.append(f'<div class="card small"><div class="char">{esc(c.get("character",""))}</div><div class="pinyin">{esc(c.get("pinyin",""))}</div><div>{esc(c.get("meaning_en",""))}</div>')
+            out.extend(card_detail(c))
+            out.append('</div>')
         out.append('</div>')
     rc = b.get('radical_corner')
     if rc:
@@ -475,8 +507,9 @@ def render_extension(b):
             out.append(h('h3', '阅读问题 / Questions about the reading'))
         for i, q in enumerate(rd.get('after_tasks', []), 1):
             out.append(zh_block(f'{i}. {q.get("zh","")}', None) + p(q.get('en',''), 'en'))
-        if rd.get('notes'):
-            out.append(p(fmt_answer(rd['notes']), 'small'))
+        nt = rd.get('notes')
+        if nt:
+            out.extend(zh_en_list(nt if isinstance(nt, list) else [nt]))
     wt = b.get('writing_task')
     if wt:
         out.append(h('h3', '写一写 / Writing'))
@@ -672,7 +705,7 @@ def main():
         body = ([f'<div class="draftbanner">{esc(os.environ["R5_DRAFT_BANNER"])}</div>'] if os.environ.get('R5_DRAFT_BANNER') else [])
         body += [f'<div class="front"><div class="unitno">CFCS Chinese · Book {b}</div>',
                 f'<h1>{esc(bd.get("band_name_zh",""))} <span class="en">{esc(bd.get("band_name_en",""))}</span></h1>',
-                p(esc(d.get('series_title_zh','CFCS Chinese')), 'en')]
+                p(d.get('series_title_zh','CFCS Chinese'), 'en')]
         units = bd.get('units', [])
         body.append('<div class="toc"><h2>目录</h2><ol>')
         for u in units:

@@ -1,7 +1,7 @@
 # CFCS can-do ladder, v1 (operative for the run; unsigned)
 
 Date: 2026-12-19. Status: **operative for the upgrade run, unsigned** (AGENTS.md rule 7). John's rulings J1–J8 (2026-12-19) are applied in §7. This file edits no book, no rule file, no ledger entry.
-Baseline: `main` at `d9d9244`, as it stands. B1 at 18 items per unit and the language-agent wording are part of the baseline (John, 2026-12-19). Counts come from `cfcs_band_profile.py` and `CFCS_Diagnostic_Band_Profile_2026-12-19.md`. A count is a count; "natural", "adequate" and "appropriate" are not claimed anywhere below.
+Baseline: `main` at `d9d9244`, as it stands. B1 at 18 items per unit and the language-agent wording are part of the baseline (John, 2026-12-19). Counts come from `cfcs_band_profile.py` and `archive/qa_rounds/CFCS_Diagnostic_Band_Profile_2026-12-19.md`. A count is a count; "natural", "adequate" and "appropriate" are not claimed anywhere below.
 
 Band map: B1 = F–2, B2 = 3–5, B3 = 6–8, B4 = 9–10 (J1: B4 is Years 9–10, not VCE). **Overlap rule (J4):** neighbouring books may overlap by up to one VCAA level and must never leave a gap; a book may reach into the adjacent level. Applied: B1 reaches into L3 in its last units; B2 covers L3–4 and the first half of L5–6; B3 covers the second half of L5–6 and L7–8; B4 covers L9–10 and reaches back into L8 in its first units. Leading document: the VCAA **F–10 Sequence (v2.0)** (J7); the 7–10 Sequence is a secondary cross-check only.
 
@@ -117,7 +117,7 @@ Baseline, counted, mean 汉字 per sentence by unit:
 | # | Ruling | Applied how |
 |---|---|---|
 | J1 | B4 = 9–10 | Band map; R1 now removes the VCE register assumption from Oracle D3 and Workflow (proposal). VCE bridge is out of the core. |
-| J2 | Everything reopened, no locks | Ledger-ruled locators may be edited by this run, and every such edit is logged in `_run/changed_strings.jsonl` for John's packet. The ledger itself is not edited (AGENTS.md rule 5, only John writes it). |
+| J2 | Everything reopened, no locks | Ledger-ruled locators may be edited by this run, and every such edit is logged in `archive/run1/changed_strings.jsonl` for John's packet. The ledger itself is not edited (AGENTS.md rule 5, only John writes it). |
 | J3 | More exercises as needed, not B1's content | Amounts B2 15, B3 15, B4 16 (§2). New items are written for each band. |
 | J4 | Claude decides; overlap yes, gaps no | Overlap rule in §0. |
 | J5 | `ask_answer` is open | Used in the open-share counts. |

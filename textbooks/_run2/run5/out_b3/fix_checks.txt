@@ -1,0 +1,39 @@
+== exercise_check
+Book 3: 0 fail, 0 advisory (0 without a verdict)
+TOTAL: 0 fail, 0 advisory without a verdict
+== vcaa
+vcaa_check: books [3]: 0 fail, 0 advisory
+== gov
+unit    core ext   R   词语   练习   课文   拓展 recyc sSup     S%
+B3U1      11   5   8   30   18  340  203    59  137   9.8%
+B3U2      11   5   8   39   18  293  238    52  117  11.8%
+B3U3      11   5   8   48   18  336  217    64   75   8.7%
+B3U4      11   5   8   50   18  376  236    61   79  11.7%
+B3U5      11   5   8   57   18  343  219    52   61  10.5%
+B3U6      11   5   8   67   18  360  238    74   39   9.6%
+B3U7      11   5   8   78   18  374  273    82   64  10.5%
+B3U8      11   5   8   89   18  385  244    77   38   7.5%
+
+0 error(s), 0 warning(s)
+== r5
+0 failure(s)
+== ladder
+| B3 items per unit ≥ 15 (J3, floor) | PASS | per unit: 18,18,18,18,18,18,18,18 |
+| B3 open share ≥ 33% | PASS | 46% (66 of 144) |
+| B3 interaction share ≥ 50% | PASS | 50% dialogue texts |
+| B3 largest text_type ≤ 50% | PASS | {'dialogue': 4, 'narrative': 2, 'essay': 1, 'report': 1} |
+| B3 sentence ramp (U6–8 minus U1–3) ≥ 1.0 | PASS | +3.0 |
+| B3 culture block marks a comparison (count) 8 of 8 | PASS | 8 of 8 |
+| B3 prose texts carry `setting` (proposed R3) | PASS | all present |
+| B2U8 to B3U1 mean sentence drop ≤ 1.0 | PASS | 11.2 → 11.3 |
+| B3U8 to B4U1 mean sentence drop ≤ 1.0 | PASS | 15.4 → 14.7 |
+| open share non-decreasing B1→B4 | PASS | 33% → 39% → 46% → 50% |
+| exercises rely only on patterns an earlier or same-unit 课文 contains | PASS | 0 item(s) |
+FAIL count: 0
+== pedagogy
+
+0 location(s) for the pedagogy reviewer (10 waived by a reader verdict in pedagogy_waivers.json)
+== r6
+0 failure(s), 0 note(s)
+== pinyin
+content_b3.json: 1674 pairs, 0 sandhi change(s), 0 drifted string(s)

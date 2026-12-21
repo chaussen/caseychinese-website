@@ -2,7 +2,7 @@
 
 Plan, 20 December 2026. John said go the same day (O19): no curriculum wording in student books, light teacher-side material, Books 1 and 4 first.
 
-**Status, 21 December 2026:** phases 0–5 done for Books 1 and 4 (run 4; DECISION_LOG E62–E70). Books 2 and 3 are next; then phase 6 (pictures).
+**Status, 21 December 2026:** phases 0–5 done for all four books: Books 1 and 4 in run 4 (DECISION_LOG E62–E70), Books 2 and 3 in run 5 with John's higher counts on all four (E71–E80). The cross-book language review waits for John's word; then phase 6 (pictures).
 
 John (O17): "reopen everything and redesign exercises. must use VCAA as references. must consider progression, so later exercises are built on earlier ones while still sticking to requirements … standardized templates are NOT applicable any more … plan out what the best way for this round. consider it an upgrade instead of just review."
 John (O18): "priority is content as images may change. book 1 and 4 are 'anchor' from lowest to highest, so we can plan progression accordingly. also there are lots of data to pull."
@@ -18,7 +18,7 @@ Measured on main at d2d903c.
 | Book 4's exercise kinds are Book 1's kinds | Book 4 uses match, fill_blank, choose, reorder, true_false, translate, ask_answer, write_sentence: the same drill kinds as Book 1. New characters meet the learner mostly as words to fill in or choose, not in reading and writing for a purpose |
 | Book 4 text types are narrow for VCE | B4 texts: dialogue 2, narrative 2, article 1, letter 1, essay 1, speech 1. The VCE Chinese Second Language study design lists 21 text types and 5 writing styles (§3) |
 | Book 4 characters and the VCE list overlap little | Of Book 4's 152 new characters, 54 are on the VCE Second Language character list. Across the series, 281 of the 464 characters are on it, and 224 list characters are never taught. `character_progression_v2.json` is byte-exact; changing it is John's ruling (§9) |
-| The unit planning frame that accreditation uses is missing | The community-language-school Unit of Work template (`CLS_Template_VCL_UnitPlanner_2025.docx`) asks for numbered achievement standards, content descriptions with codes copied word for word, key language, learning intentions and assessment. No unit records any of this |
+| The unit planning frame that accreditation uses is missing | The community-language-school Unit of Work template (`reference/CLS_Template_VCL_UnitPlanner_2025.docx`) asks for numbered achievement standards, content descriptions with codes copied word for word, key language, learning intentions and assessment. No unit records any of this |
 
 ## 2. What "done" means
 
@@ -37,7 +37,7 @@ Everything goes into `textbooks/vcaa/` as structured JSON: verbatim wording, cod
 
 | Source | What it gives | Status |
 |---|---|---|
-| Victorian Curriculum F–10 v2.0, Chinese, Second Language Learner F–10 Sequence | Achievement standards and content descriptions, F–2 to 9–10 | In the repo as a text copy (`Chinese_F_10_Sequence__Foundation_Level_10.docx`); to be parsed |
+| Victorian Curriculum F–10 v2.0, Chinese, Second Language Learner F–10 Sequence | Achievement standards and content descriptions, F–2 to 9–10 | In the repo as a text copy (`reference/Chinese_F_10_Sequence__Foundation_Level_10.docx`); to be parsed |
 | Same curriculum, **elaborations** for every content description | The worked examples John says were lost | Not in the repo. The official site shows them only inside page sections; a helper reads them from the site with the browser, level by level (about 70 content descriptions, 3–8 elaborations each) |
 | Same curriculum, band descriptions | What each level is about, text types and contexts | On the site; pulled with the elaborations |
 | Chinese 7–10 Sequence | For comparison only (our learners follow the F–10 sequence) | In the repo |

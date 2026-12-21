@@ -10,7 +10,7 @@ Each unit's 练习 / Exercises block was built by appending items until a count 
 - the structure agent counts items, kinds, streams and the open share;
 - the pedagogy reviewer reads texts for form, level and sequence.
 
-Nobody read the **set**. So B1U1 item 16 asked the same three questions as item 10, and B2 units asked the same question in items 9 and 14 (O7, O9). This role owns the exercise set as a design: what each item is for, how the items build on each other, and whether the set as a whole trains listening, speaking, reading and writing in a sensible order. Its verdict is the fourth side of the publish gate (`CFCS_R6_Joint_Gate_Proposal.md` §10).
+Nobody read the **set**. So B1U1 item 16 asked the same three questions as item 10, and B2 units asked the same question in items 9 and 14 (O7, O9). This role owns the exercise set as a design: what each item is for, how the items build on each other, and whether the set as a whole trains listening, speaking, reading and writing in a sensible order. Its verdict is the fourth side of the publish gate (`archive/qa_rounds/CFCS_R6_Joint_Gate_Proposal.md` §10).
 
 ## 2. Who may run it
 
@@ -95,7 +95,7 @@ Beyond the machine checks, the reviewer reads each unit's set as a teacher would
 
 ## 7. Gate
 
-The exercise-design side signs `PASS` for a book when `exercise_check.py` reports 0 fails for it, every ED8, ED9, ED10 and ED12 item has a reader verdict, and an independent reader has recorded no open `E-A` or `E-B` finding. Verdicts are recorded in `CFCS_R6_Gate_Status.json` under `exercise_design`.
+The exercise-design side signs `PASS` for a book when `exercise_check.py` reports 0 fails for it, every ED8, ED9, ED10 and ED12 item has a reader verdict, and an independent reader has recorded no open `E-A` or `E-B` finding. Verdicts are recorded in `archive/qa_rounds/CFCS_R6_Gate_Status.json` under `exercise_design`.
 
 ## 8. Prompt for a reader
 

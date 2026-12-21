@@ -397,5 +397,85 @@
   "reports": "_run2/run4/",
   "plan": "CFCS_Upgrade_Plan_VCAA.md",
   "spine": "vcaa/CFCS_Progression_Spine.md"
+ },
+ "run_5": {
+  "date": "2026-12-21",
+  "instruction": "John O20 (higher counts; acknowledgement names; 华侨 research; 有 横 first; Books 2–3 content only; reading PDFs; tidy; push)",
+  "subagents": [
+   {
+    "role": "spine: Books 2–3 progression spine and 16 unit records",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "raise: Book 1 to 18 items a unit",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "raise: Book 4 to 16–17 items a unit",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "author, Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "author, Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "design reviewer, Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "design reviewer, Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "added-items reviewer, Books 1 and 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "curriculum and progression reviewer, all four books",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "fix session, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "fix session, Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "fix session, Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "fix session, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "confirm reader, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "confirm reader, Book 2",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "confirm reader, Book 3",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "confirm reader, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "second fix pass, all four books",
+    "model": "claude-opus-5-5"
+   }
+  ],
+  "artefacts": "_run2/run5/",
+  "language_lane": "not run; John orders it later"
  }
 }
