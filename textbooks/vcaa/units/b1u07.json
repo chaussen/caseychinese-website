@@ -336,6 +336,86 @@
     "VC2LC2C01"
    ],
    "builds_on": "this unit steps 4, 5 and 9"
+  },
+  {
+   "step": 11,
+   "stage": "notice",
+   "what_students_do": "Hear 把笔放在书上面 and similar instructions and place real objects, then point to 上面, 下面, 里面, 前面 or 后面.",
+   "suggested_kind": "listen_point",
+   "purpose": "RL",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2E03/e2",
+    "VC2LC2C04/e5"
+   ],
+   "builds_on": "this unit item 1 (classroom instructions acted; now instructions with place words)",
+   "added_run5": true
+  },
+  {
+   "step": 12,
+   "stage": "practise",
+   "what_students_do": "Choose the classroom verb for four lesson moments (请坐下, 打开书, 关门, 看书) and act them.",
+   "suggested_kind": "choose",
+   "purpose": "FW",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2C01/e1",
+    "VC2LC2U05/e2"
+   ],
+   "builds_on": "this unit item 1 (the instructions heard and acted; now read and chosen)",
+   "added_run5": true
+  },
+  {
+   "step": 13,
+   "stage": "practise",
+   "what_students_do": "Write five words from their Pinyin (书包, 上面, 下面, 看书, 中文书), the words the labelled classroom drawing will need.",
+   "suggested_kind": "write_sentence",
+   "purpose": "WP",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2U04/e2"
+   ],
+   "builds_on": "this unit item 8 (书, 上, 下, 中 written in the 田字格; now whole words from their Pinyin)",
+   "added_run5": true
+  },
+  {
+   "step": 14,
+   "stage": "understand",
+   "what_students_do": "Read 小红's note to 明明 about where his book and pen are and answer where each thing is and who wrote to whom.",
+   "suggested_kind": "read_answer",
+   "purpose": "UR",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2C03/e2"
+   ],
+   "builds_on": "this unit item 10 (the 课文 classroom plan; now a new text type, a note, with the same place words)",
+   "added_run5": true
+  },
+  {
+   "step": 15,
+   "stage": "guided use",
+   "what_students_do": "Hide-and-seek in pairs: guess where a hidden toy is with 它是不是在……？ and say where it is (它在书的后面).",
+   "suggested_kind": "ask_answer",
+   "purpose": "SI",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2C01/e7"
+   ],
+   "builds_on": "this unit items 2 and 6 (place words heard and chosen); B1U5 item 15 (是不是 guessing)",
+   "added_run5": true
+  },
+  {
+   "step": 16,
+   "stage": "guided use",
+   "what_students_do": "Copy a model and write three sentences about where one's own things are now (我的笔在桌子上面); a partner checks against the desk.",
+   "suggested_kind": "write_sentence",
+   "purpose": "WS",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2U04/e6"
+   ],
+   "builds_on": "this unit items 13 and 14 (where things are, said aloud; now written about one's own desk)",
+   "added_run5": true
   }
  ],
  "text_changes": [],
@@ -362,6 +442,19 @@
   },
   {
    "n": 2,
+   "step": 11,
+   "codes": [
+    "VC2LC2E03",
+    "VC2LC2C04"
+   ],
+   "elaborations": [
+    "VC2LC2E03/e2",
+    "VC2LC2C04/e5"
+   ],
+   "builds_on": "this unit item 1 (classroom instructions acted; now instructions with place words)"
+  },
+  {
+   "n": 3,
    "step": 2,
    "codes": [
     "VC2LC2U03"
@@ -372,7 +465,7 @@
    "builds_on": "B1U6 item 3 (⺮ in 筷)"
   },
   {
-   "n": 3,
+   "n": 4,
    "step": 3,
    "codes": [
     "VC2LC2U02"
@@ -383,7 +476,20 @@
    "builds_on": "B1U6 item 4 (the parts of 牛肉 and 水果)"
   },
   {
-   "n": 4,
+   "n": 5,
+   "step": 12,
+   "codes": [
+    "VC2LC2C01",
+    "VC2LC2U05"
+   ],
+   "elaborations": [
+    "VC2LC2C01/e1",
+    "VC2LC2U05/e2"
+   ],
+   "builds_on": "this unit item 1 (the instructions heard and acted; now read and chosen)"
+  },
+  {
+   "n": 6,
    "step": 4,
    "codes": [
     "VC2LC2U04"
@@ -393,7 +499,7 @@
    "elaboration_note": "No elaboration fits this item; it is cited against the content description only."
   },
   {
-   "n": 5,
+   "n": 7,
    "step": 4,
    "codes": [
     "VC2LC2C03",
@@ -402,10 +508,10 @@
    "elaborations": [
     "VC2LC2C03/e3"
    ],
-   "builds_on": "this unit item 4 (place words, now heard in two sentences); B1U4 item 9 (choose the picture from a short description)"
+   "builds_on": "this unit item 6 (place words, now heard in two sentences); B1U4 item 15 (choose the picture from a short description)"
   },
   {
-   "n": 6,
+   "n": 8,
    "step": 5,
    "codes": [
     "VC2LC2U04"
@@ -413,10 +519,22 @@
    "elaborations": [
     "VC2LC2U04/e2"
    ],
-   "builds_on": "B1U6 item 5 (trace one, write two; now one character to a box, not too big and not too small)"
+   "builds_on": "B1U6 item 6 (trace one, write two; now one character to a box, not too big and not too small)"
   },
   {
-   "n": 7,
+   "n": 9,
+   "step": 13,
+   "codes": [
+    "VC2LC2U01",
+    "VC2LC2U04"
+   ],
+   "elaborations": [
+    "VC2LC2U04/e2"
+   ],
+   "builds_on": "this unit item 8 (书, 上, 下, 中 written in the 田字格; now whole words from their Pinyin)"
+  },
+  {
+   "n": 10,
    "step": 6,
    "codes": [
     "VC2LC2C03"
@@ -425,10 +543,21 @@
     "VC2LC2C03/e2",
     "VC2LC2C03/e6"
    ],
-   "builds_on": "B1U6 item 7 (questions on a dialogue; now a text mapped onto a seating plan)"
+   "builds_on": "B1U6 item 10 (questions on a dialogue; now a text mapped onto a seating plan)"
   },
   {
-   "n": 8,
+   "n": 11,
+   "step": 14,
+   "codes": [
+    "VC2LC2C03"
+   ],
+   "elaborations": [
+    "VC2LC2C03/e2"
+   ],
+   "builds_on": "this unit item 10 (the 课文 classroom plan; now a new text type, a note, with the same place words)"
+  },
+  {
+   "n": 12,
    "step": 7,
    "codes": [
     "VC2LC2U05"
@@ -437,10 +566,22 @@
     "VC2LC2U05/e2",
     "VC2LC2U05/e1"
    ],
-   "builds_on": "B1U3 item 8 (culture lines said in English; now two classroom routines compared)"
+   "builds_on": "B1U3 item 12 (culture lines said in English; now two classroom routines compared)"
   },
   {
-   "n": 9,
+   "n": 13,
+   "step": 15,
+   "codes": [
+    "VC2LC2C01",
+    "VC2LC2C02"
+   ],
+   "elaborations": [
+    "VC2LC2C01/e7"
+   ],
+   "builds_on": "this unit items 2 and 6 (place words heard and chosen); B1U5 item 15 (是不是 guessing)"
+  },
+  {
+   "n": 14,
    "step": 8,
    "codes": [
     "VC2LC2E03",
@@ -449,10 +590,22 @@
    "elaborations": [
     "VC2LC2E03/e3"
    ],
-   "builds_on": "B1U6 item 10 (asking a partner; now about things and where they are)"
+   "builds_on": "B1U6 item 14 (asking a partner; now about things and where they are)"
   },
   {
-   "n": 10,
+   "n": 15,
+   "step": 16,
+   "codes": [
+    "VC2LC2C05",
+    "VC2LC2U04"
+   ],
+   "elaborations": [
+    "VC2LC2U04/e6"
+   ],
+   "builds_on": "this unit items 13 and 14 (where things are, said aloud; now written about one's own desk)"
+  },
+  {
+   "n": 16,
    "step": 9,
    "codes": [
     "VC2LC2C05",
@@ -462,10 +615,10 @@
     "VC2LC2C05/e1",
     "VC2LC2U04/e6"
    ],
-   "builds_on": "B1U4 items 10–11 (draw and label, then copy-and-change frames); now the learner chooses both the thing and the place word, on the drawing itself"
+   "builds_on": "B1U4 items 16–17 (draw and label, then copy-and-change frames); now the learner chooses both the thing and the place word, on the drawing itself"
   },
   {
-   "n": 11,
+   "n": 17,
    "step": 9,
    "codes": [
     "VC2LC2C03",
@@ -474,10 +627,10 @@
    "elaborations": [
     "VC2LC2C03/e2"
    ],
-   "builds_on": "this unit item 10 (the partner's sentences are the text); this unit item 7 (a text checked against a plan)"
+   "builds_on": "this unit item 16 (the partner's sentences are the text); this unit item 10 (a text checked against a plan)"
   },
   {
-   "n": 12,
+   "n": 18,
    "step": 10,
    "codes": [
     "VC2LC2C03",
@@ -487,7 +640,7 @@
    "elaborations": [
     "VC2LC2C03/e3"
    ],
-   "builds_on": "this unit items 4, 5, 6 and 10; B1U4 item 12 (describe and draw; now place words, and a new partner who has not seen the drawing places stickers)"
+   "builds_on": "this unit items 6, 7, 8 and 16; B1U4 item 18 (describe and draw; now place words, and a new partner who has not seen the drawing places stickers)"
   }
  ],
  "fix1_changes_run4": [
@@ -499,5 +652,14 @@
  "fix2_changes_run4": [
   "Item 12 is done with a new partner (换一个同学), so the information gap is real after item 11's peer check (confirm B2).",
   "Item 5 retitled 听一听，选一选 (item 4 keeps 在哪里)."
+ ],
+ "raise_changes_run5": [
+  "John, 21 Dec 2026 (O20): at least 18 items a unit in Book 1, and the higher count where there is a choice. The unit was raised from 12 to 18 items; the new items are real practice steps placed where the unit's climb was thin. Existing items were renumbered and every item reference (第N题, follows, item N) updated.",
+  "item 2 (listen_point, RL): Hear 把笔放在书上面 and similar instructions and place real objects, then point to 上面, 下面, 里面, 前面 or 后面.",
+  "item 5 (choose, FW): Choose the classroom verb for four lesson moments (请坐下, 打开书, 关门, 看书) and act them.",
+  "item 9 (write_sentence, WP): Write five words from their Pinyin (书包, 上面, 下面, 看书, 中文书), the words the labelled classroom drawing will need.",
+  "item 11 (read_answer, UR): Read 小红's note to 明明 about where his book and pen are and answer where each thing is and who wrote to whom.",
+  "item 13 (ask_answer, SI): Hide-and-seek in pairs: guess where a hidden toy is with 它是不是在……？ and say where it is (它在书的后面).",
+  "item 15 (write_sentence, WS): Copy a model and write three sentences about where one's own things are now (我的笔在桌子上面); a partner checks against the desk."
  ]
 }

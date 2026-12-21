@@ -352,6 +352,88 @@
     "VC2LC2C05/e5"
    ],
    "builds_on": "this unit steps 3, 8 and 9"
+  },
+  {
+   "step": 11,
+   "stage": "notice",
+   "what_students_do": "Hear 四 or 十 (then 十四 and 四十) and hold up the matching card: tone and tongue position tell them apart.",
+   "suggested_kind": "listen_answer",
+   "purpose": "RL",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2U01/e3",
+    "VC2LC2E02/e3"
+   ],
+   "builds_on": "this unit item 1 (numbers heard and signed; now the pair that sounds most alike)",
+   "added_run5": true
+  },
+  {
+   "step": 12,
+   "stage": "notice",
+   "what_students_do": "Hear 文文 describe her eight cards (numbers + 张 + colours) and write how many there are of each and which she likes.",
+   "suggested_kind": "listen_answer",
+   "purpose": "UL",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2C03/e7",
+    "VC2LC2C01/e2"
+   ],
+   "builds_on": "this unit items 1 and 4 (numbers and colours heard as words, now in three connected sentences)",
+   "added_run5": true
+  },
+  {
+   "step": 13,
+   "stage": "practise",
+   "what_students_do": "Five sums in Chinese (一加一是＿＿); the answers are written in the number characters just traced.",
+   "suggested_kind": "fill_blank",
+   "purpose": "FC",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2U04/e2"
+   ],
+   "builds_on": "this unit item 6 (the number characters traced, now written as answers)",
+   "added_run5": true
+  },
+  {
+   "step": 14,
+   "stage": "practise",
+   "what_students_do": "Order cards into three 课文 sentences with colour + 的 (两张是黄色的, 我要白色的, 那个是什么颜色？).",
+   "suggested_kind": "reorder",
+   "purpose": "FG",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2U04/e4"
+   ],
+   "builds_on": "this unit items 8 and 9 (两 and the measure words), sentences of the 课文",
+   "added_run5": true
+  },
+  {
+   "step": 15,
+   "stage": "guided use",
+   "what_students_do": "Card-shop role-play: 你要什么颜色的？ 你要几张？ answered with colour + 的 and a number shown with one hand; 谢谢 on receiving.",
+   "suggested_kind": "ask_answer",
+   "purpose": "SI",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2E04/e2",
+    "VC2LC2C02/e2"
+   ],
+   "builds_on": "this unit items 1 and 10 (hand signs; colour + 的); B1U1 item 7 (谢谢)",
+   "added_run5": true
+  },
+  {
+   "step": 16,
+   "stage": "understand",
+   "what_students_do": "Read another class's colour-survey report and answer how many were asked and how many like each colour; it is the model for the learner's own report.",
+   "suggested_kind": "read_answer",
+   "purpose": "UR",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2C03/e2",
+    "VC2LC2C02/e4"
+   ],
+   "builds_on": "this unit item 15 (the survey taken); it models the write-up and report of items 17 and 18",
+   "added_run5": true
   }
  ],
  "text_changes": [
@@ -382,6 +464,19 @@
   },
   {
    "n": 2,
+   "step": 11,
+   "codes": [
+    "VC2LC2U01",
+    "VC2LC2E02"
+   ],
+   "elaborations": [
+    "VC2LC2U01/e3",
+    "VC2LC2E02/e3"
+   ],
+   "builds_on": "this unit item 1 (numbers heard and signed; now the pair that sounds most alike)"
+  },
+  {
+   "n": 3,
    "step": 2,
    "codes": [
     "VC2LC2U03"
@@ -392,7 +487,7 @@
    "builds_on": "this unit item 1 (numbers heard and signed, now read: a character stands for a meaning)"
   },
   {
-   "n": 3,
+   "n": 4,
    "step": 3,
    "codes": [
     "VC2LC2U01",
@@ -405,7 +500,20 @@
    "builds_on": "B1U1 item 2 (tones) and B1U2 item 2 (sounds in family words)"
   },
   {
-   "n": 4,
+   "n": 5,
+   "step": 12,
+   "codes": [
+    "VC2LC2C03",
+    "VC2LC2C01"
+   ],
+   "elaborations": [
+    "VC2LC2C03/e7",
+    "VC2LC2C01/e2"
+   ],
+   "builds_on": "this unit items 1 and 4 (numbers and colours heard as words, now in three connected sentences)"
+  },
+  {
+   "n": 6,
    "step": 4,
    "codes": [
     "VC2LC2U04",
@@ -415,30 +523,53 @@
     "VC2LC2U04/e2",
     "VC2LC2U03/e3"
    ],
-   "builds_on": "B1U1 item 6 and B1U2 item 5 (trace with stroke-order arrows; now count the strokes and build the characters with sticks)"
-  },
-  {
-   "n": 5,
-   "step": 5,
-   "codes": [
-    "VC2LC2U04"
-   ],
-   "elaborations": [],
-   "builds_on": "B1U2 items 6–7 (choose 有 or 没有; now choose a word for the grammar: 两 or 二)",
-   "elaboration_note": "No elaboration fits this item; it is cited against the content description only."
-  },
-  {
-   "n": 6,
-   "step": 5,
-   "codes": [
-    "VC2LC2U04"
-   ],
-   "elaborations": [],
-   "builds_on": "this unit item 5 (两 before a measure word); B1U2 text (五口人): now which measure word",
-   "elaboration_note": "No elaboration fits this item; it is cited against the content description only."
+   "builds_on": "B1U1 item 8 and B1U2 item 8 (trace with stroke-order arrows; now count the strokes and build the characters with sticks)"
   },
   {
    "n": 7,
+   "step": 13,
+   "codes": [
+    "VC2LC2U04",
+    "VC2LC2U03"
+   ],
+   "elaborations": [
+    "VC2LC2U04/e2"
+   ],
+   "builds_on": "this unit item 6 (the number characters traced, now written as answers)"
+  },
+  {
+   "n": 8,
+   "step": 5,
+   "codes": [
+    "VC2LC2U04"
+   ],
+   "elaborations": [],
+   "builds_on": "B1U2 items 10–11 (choose 有 or 没有; now choose a word for the grammar: 两 or 二)",
+   "elaboration_note": "No elaboration fits this item; it is cited against the content description only."
+  },
+  {
+   "n": 9,
+   "step": 5,
+   "codes": [
+    "VC2LC2U04"
+   ],
+   "elaborations": [],
+   "builds_on": "this unit item 8 (两 before a measure word); B1U2 text (五口人): now which measure word",
+   "elaboration_note": "No elaboration fits this item; it is cited against the content description only."
+  },
+  {
+   "n": 10,
+   "step": 14,
+   "codes": [
+    "VC2LC2U04"
+   ],
+   "elaborations": [
+    "VC2LC2U04/e4"
+   ],
+   "builds_on": "this unit items 8 and 9 (两 and the measure words), sentences of the 课文"
+  },
+  {
+   "n": 11,
    "step": 6,
    "codes": [
     "VC2LC2C03"
@@ -446,10 +577,10 @@
    "elaborations": [
     "VC2LC2C03/e2"
    ],
-   "builds_on": "B1U2 item 8 (key facts from two texts into a table; now one text into a chart)"
+   "builds_on": "B1U2 item 13 (key facts from two texts into a table; now one text into a chart)"
   },
   {
-   "n": 8,
+   "n": 12,
    "step": 7,
    "codes": [
     "VC2LC2E04",
@@ -458,10 +589,10 @@
    "elaborations": [
     "VC2LC2E04/e7"
    ],
-   "builds_on": "B1U1 item 9 (saying in English what is different)"
+   "builds_on": "B1U1 item 14 (saying in English what is different)"
   },
   {
-   "n": 9,
+   "n": 13,
    "step": 7,
    "codes": [
     "VC2LC2E04",
@@ -471,10 +602,23 @@
     "VC2LC2E04/e7",
     "VC2LC2U05/e7"
    ],
-   "builds_on": "this unit item 8 (step 7 split: the culture lines in English, then the learner's own colours compared, in Chinese, and the colours of the Aboriginal and Torres Strait Islander flags named)"
+   "builds_on": "this unit item 12 (step 7 split: the culture lines in English, then the learner's own colours compared, in Chinese, and the colours of the Aboriginal and Torres Strait Islander flags named)"
   },
   {
-   "n": 10,
+   "n": 14,
+   "step": 15,
+   "codes": [
+    "VC2LC2E04",
+    "VC2LC2C02"
+   ],
+   "elaborations": [
+    "VC2LC2E04/e2",
+    "VC2LC2C02/e2"
+   ],
+   "builds_on": "this unit items 1 and 10 (hand signs; colour + 的); B1U1 item 7 (谢谢)"
+  },
+  {
+   "n": 15,
    "step": 8,
    "codes": [
     "VC2LC2C02",
@@ -484,10 +628,23 @@
     "VC2LC2C02/e4",
     "VC2LC2C01/e9"
    ],
-   "builds_on": "B1U2 item 9 (three questions to one partner; now one question to many)"
+   "builds_on": "B1U2 item 14 (three questions to one partner; now one question to many)"
   },
   {
-   "n": 11,
+   "n": 16,
+   "step": 16,
+   "codes": [
+    "VC2LC2C03",
+    "VC2LC2C02"
+   ],
+   "elaborations": [
+    "VC2LC2C03/e2",
+    "VC2LC2C02/e4"
+   ],
+   "builds_on": "this unit item 15 (the survey taken); it models the write-up and report of items 17 and 18"
+  },
+  {
+   "n": 17,
    "step": 9,
    "codes": [
     "VC2LC2U04"
@@ -496,10 +653,10 @@
     "VC2LC2U04/e4",
     "VC2LC2U04/e6"
    ],
-   "builds_on": "this unit item 10; B1U2 item 11 (copy and change)"
+   "builds_on": "this unit item 15; B1U2 item 17 (copy and change)"
   },
   {
-   "n": 12,
+   "n": 18,
    "step": 10,
    "codes": [
     "VC2LC2C02",
@@ -509,7 +666,7 @@
     "VC2LC2C02/e4",
     "VC2LC2C05/e5"
    ],
-   "builds_on": "this unit items 3, 10 and 11; B1U2 item 12 (show and tell)"
+   "builds_on": "this unit items 4, 15 and 17; B1U2 item 18 (show and tell)"
   }
  ],
  "fix1_changes_run4": [
@@ -518,5 +675,14 @@
   "Item 3 question now asks which two colours sound alike; the false phonetics in the key are gone (language A, design B14).",
   "Item 9 talks about the uniform colours and names the colours of the Aboriginal and Torres Strait Islander flags (language B, curriculum B6).",
   "Survey sentences say 喜欢红色的有＿个 (language B). The sound-alike step stays in item 12 because it carries the only assessment of E02, U01 and AS1 in this unit."
+ ],
+ "raise_changes_run5": [
+  "John, 21 Dec 2026 (O20): at least 18 items a unit in Book 1, and the higher count where there is a choice. The unit was raised from 12 to 18 items; the new items are real practice steps placed where the unit's climb was thin. Existing items were renumbered and every item reference (第N题, follows, item N) updated.",
+  "item 2 (listen_answer, RL): Hear 四 or 十 (then 十四 and 四十) and hold up the matching card: tone and tongue position tell them apart.",
+  "item 5 (listen_answer, UL): Hear 文文 describe her eight cards (numbers + 张 + colours) and write how many there are of each and which she likes.",
+  "item 7 (fill_blank, FC): Five sums in Chinese (一加一是＿＿); the answers are written in the number characters just traced.",
+  "item 10 (reorder, FG): Order cards into three 课文 sentences with colour + 的 (两张是黄色的, 我要白色的, 那个是什么颜色？).",
+  "item 14 (ask_answer, SI): Card-shop role-play: 你要什么颜色的？ 你要几张？ answered with colour + 的 and a number shown with one hand; 谢谢 on receiving.",
+  "item 16 (read_answer, UR): Read another class's colour-survey report and answer how many were asked and how many like each colour; it is the model for the learner's own report."
  ]
 }

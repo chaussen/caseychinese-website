@@ -20,7 +20,11 @@ import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 V = os.path.join(HERE, 'vcaa')
-LEVEL = {1: 'F–2', 2: '3–4', 3: '5–6', 4: '9–10'}
+LEVEL = {1: 'F–2', 2: '3–4', 3: '7–8', 4: '9–10'}      # the level whose standards the book must evidence in full
+# Codes a book may cite (CFCS_Can_Do_Ladder_v1.md band map: B2 = Years 3–5, B3 = 6–8; VCAA levels come in pairs)
+LEVELS = {1: ['F–2'], 2: ['3–4', '5–6'], 3: ['5–6', '7–8'], 4: ['9–10']}
+# Content descriptions the book must teach in two units and assess in one (B3 completes Level 6 and covers Level 8)
+REQUIRED = {1: ['F–2'], 2: ['3–4'], 3: ['5–6', '7–8'], 4: ['9–10']}
 CURRIC = re.compile(r'VC2L[A-Z]{1,3}\d|VCAA|\bVCE\b|[Aa]chievement standard|[Cc]ontent description|[Ee]laboration|'
                     r'[Kk]ey skills?\b|[Kk]ey knowledge|[Ll]earning intention|[Ss]uccess criteri|Victorian Curriculum|'
                     r'课程标准|成就标准|内容描述|学习目标|评分标准')
@@ -52,9 +56,10 @@ def main():
     fails, adv = [], []
     for b in books:
         lv = LEVEL[b]
-        cds = {c['code']: c for c in f10['levels'][lv]['content_descriptions']}
+        cds = {c['code']: c for L_ in LEVELS[b] for c in f10['levels'][L_]['content_descriptions']}
+        need = [c['code'] for L_ in REQUIRED[b] for c in f10['levels'][L_]['content_descriptions']]
         ast = {a['n']: a['text'] for a in f10['levels'][lv]['achievement_standard']}
-        els = {c['code']: [norm(x) for x in c['elaborations']] for c in el['levels'][lv]['content_descriptions']}
+        els = {c['code']: [norm(x) for x in c['elaborations']] for L_ in LEVELS[b] for c in el['levels'][L_]['content_descriptions']}
         d = json.load(open(os.path.join(HERE, f'content_b{b}.json')))
         # V1: the whole book, front and back matter included
         for path, s in strings(d):
@@ -81,7 +86,7 @@ def main():
             for c in r.get('content_descriptions', []):
                 code = c['code']
                 if code not in cds:
-                    fails.append((loc, 'V3', f'{code} is not a {lv} content description')); continue
+                    fails.append((loc, 'V3', f'{code} is not a content description of {"/".join(LEVELS[b])}')); continue
                 if norm(c['text']) != norm(cds[code]['text']):
                     fails.append((loc, 'V3', f'{code} wording not verbatim'))
                 for e in c.get('elaborations', []):
@@ -113,9 +118,9 @@ def main():
                     fails.append((loc, 'V4', f'item {e.get("n")} has no codes'))
                 for code in e.get('codes', []):
                     if code.startswith('VC2') and code not in cds:
-                        fails.append((loc, 'V3', f'item {e.get("n")}: {code} is not a {lv} content description'))
+                        fails.append((loc, 'V3', f'item {e.get("n")}: {code} is not a content description of {"/".join(LEVELS[b])}'))
         # V5
-        for code in cds:
+        for code in need:
             if len(taught.get(code, ())) < 2:
                 fails.append((f'B{b}', 'V5', f'{code} taught in {len(taught.get(code, ()))} unit(s), needs 2'))
             if not assessed.get(code):

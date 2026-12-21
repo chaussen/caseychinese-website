@@ -360,6 +360,72 @@
     "VC2LC2C03"
    ],
    "builds_on": "this unit steps 2, 5 and 7"
+  },
+  {
+   "step": 11,
+   "stage": "notice",
+   "what_students_do": "Hear 小红 describe her breakfast, lunch and dinner and mark each food or drink with the meal it belongs to; one food is a distractor.",
+   "suggested_kind": "listen_answer",
+   "purpose": "UL",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2C03/e3",
+    "VC2LC2C01/e2"
+   ],
+   "builds_on": "this unit item 1 (the foods as words, now in three connected sentences about meals)",
+   "added_run5": true
+  },
+  {
+   "step": 12,
+   "stage": "practise",
+   "what_students_do": "Choose 碗, 个 or 点 in sentences from the 课文 and the café (两碗米饭, 一个大苹果, 吃一点, 四个菜包子, 一碗牛肉面).",
+   "suggested_kind": "choose",
+   "purpose": "FG",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2U04"
+   ],
+   "builds_on": "this unit item 4 (吃 / 喝 with each food); B1U3 item 9 (张, 个, 口)",
+   "added_run5": true
+  },
+  {
+   "step": 13,
+   "stage": "practise",
+   "what_students_do": "Pairs offer food with V不V questions (你吃不吃苹果？) and accept or decline politely (不喝，谢谢。请给我两个，谢谢。).",
+   "suggested_kind": "ask_answer",
+   "purpose": "SI",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2C02/e2"
+   ],
+   "builds_on": "this unit item 8 (谢谢, 我不要, 请给我 written; now said when food is offered)",
+   "added_run5": true
+  },
+  {
+   "step": 14,
+   "stage": "understand",
+   "what_students_do": "Read 明明's short recount of lunch at Grandma's and answer what she made and how many each ate; explain 我吃好了 in English.",
+   "suggested_kind": "read_answer",
+   "purpose": "UR",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2C03/e2"
+   ],
+   "builds_on": "this unit item 10 (the 课文 dialogue read; now a short recount with the same food and courtesy language)",
+   "added_run5": true
+  },
+  {
+   "step": 15,
+   "stage": "practise",
+   "what_students_do": "Order word cards into three café requests (我要两个包子, 请给我一碗面, 我不喝茶) before writing one's own order.",
+   "suggested_kind": "reorder",
+   "purpose": "FG",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2U04/e4"
+   ],
+   "builds_on": "this unit item 15 (an order heard; now its sentences built); it prepares the written order of item 17",
+   "added_run5": true
   }
  ],
  "text_changes": [
@@ -420,10 +486,23 @@
    "elaborations": [
     "VC2LC2U02/e3"
    ],
-   "builds_on": "B1U4 item 3 (two-syllable words and their parts)"
+   "builds_on": "B1U4 item 5 (two-syllable words and their parts)"
   },
   {
    "n": 5,
+   "step": 11,
+   "codes": [
+    "VC2LC2C03",
+    "VC2LC2C01"
+   ],
+   "elaborations": [
+    "VC2LC2C03/e3",
+    "VC2LC2C01/e2"
+   ],
+   "builds_on": "this unit item 1 (the foods as words, now in three connected sentences about meals)"
+  },
+  {
+   "n": 6,
    "step": 4,
    "codes": [
     "VC2LC2U04"
@@ -431,10 +510,20 @@
    "elaborations": [
     "VC2LC2U04/e2"
    ],
-   "builds_on": "B1U5 item 4 (马 鸟 鱼 in the 田字格); now 吃 喝 菜, which the order in item 12 uses"
+   "builds_on": "B1U5 item 4 (马 鸟 鱼 in the 田字格); now 吃 喝 菜, which the order in item 17 uses"
   },
   {
-   "n": 6,
+   "n": 7,
+   "step": 12,
+   "codes": [
+    "VC2LC2U04"
+   ],
+   "elaborations": [],
+   "builds_on": "this unit item 4 (吃 / 喝 with each food); B1U3 item 9 (张, 个, 口)",
+   "elaboration_note": "No elaboration names measure words; the item is cited against the content description only."
+  },
+  {
+   "n": 8,
    "step": 5,
    "codes": [
     "VC2LC2C02",
@@ -443,10 +532,22 @@
    "elaborations": [
     "VC2LC2C02/e2"
    ],
-   "builds_on": "B1U1 item 5 (你好 or 您好: words for the situation)"
+   "builds_on": "B1U1 item 6 (你好 or 您好: words for the situation)"
   },
   {
-   "n": 7,
+   "n": 9,
+   "step": 13,
+   "codes": [
+    "VC2LC2C02",
+    "VC2LC2U05"
+   ],
+   "elaborations": [
+    "VC2LC2C02/e2"
+   ],
+   "builds_on": "this unit item 8 (谢谢, 我不要, 请给我 written; now said when food is offered)"
+  },
+  {
+   "n": 10,
    "step": 6,
    "codes": [
     "VC2LC2C03"
@@ -454,10 +555,22 @@
    "elaborations": [
     "VC2LC2C03/e2"
    ],
-   "builds_on": "B1U5 item 8 (key facts from a text; now a dialogue read in three parts)"
+   "builds_on": "B1U5 item 10 (key facts from a text; now a dialogue read in three parts)"
   },
   {
-   "n": 8,
+   "n": 11,
+   "step": 14,
+   "codes": [
+    "VC2LC2C03",
+    "VC2LC2U05"
+   ],
+   "elaborations": [
+    "VC2LC2C03/e2"
+   ],
+   "builds_on": "this unit item 10 (the 课文 dialogue read; now a short recount with the same food and courtesy language)"
+  },
+  {
+   "n": 12,
    "step": 7,
    "codes": [
     "VC2LC2C03",
@@ -468,10 +581,10 @@
     "VC2LC2U06/e2",
     "VC2LC2U06/e4"
    ],
-   "builds_on": "this unit item 7 (now a text that is not a story)"
+   "builds_on": "this unit item 10 (now a text that is not a story)"
   },
   {
-   "n": 9,
+   "n": 13,
    "step": 8,
    "codes": [
     "VC2LC2U05",
@@ -480,10 +593,10 @@
    "elaborations": [
     "VC2LC2C01/e8"
    ],
-   "builds_on": "B1U1 item 5 and B1U3 item 8 (a greeting chosen for the person; a culture line said in English); now answered in a role-play (kind ask_answer)"
+   "builds_on": "B1U1 item 6 and B1U3 item 12 (a greeting chosen for the person; a culture line said in English); now answered in a role-play (kind ask_answer)"
   },
   {
-   "n": 10,
+   "n": 14,
    "step": 9,
    "codes": [
     "VC2LC2C02",
@@ -493,10 +606,10 @@
     "VC2LC2C02/e1",
     "VC2LC2C01/e9"
    ],
-   "builds_on": "B1U5 item 11 (asking a partner about pets; now about food)"
+   "builds_on": "B1U5 item 14 (asking a partner about pets; now about food)"
   },
   {
-   "n": 11,
+   "n": 15,
    "step": 10,
    "codes": [
     "VC2LC2C04",
@@ -506,10 +619,22 @@
     "VC2LC2C04/e2",
     "VC2LC2C03/e3"
    ],
-   "builds_on": "this unit items 2 and 8 (loan words; the menu); B1U4 item 9 (a short heard description; now an order)"
+   "builds_on": "this unit items 2 and 12 (loan words; the menu); B1U4 item 15 (a short heard description; now an order)"
   },
   {
-   "n": 12,
+   "n": 16,
+   "step": 15,
+   "codes": [
+    "VC2LC2U04",
+    "VC2LC2C04"
+   ],
+   "elaborations": [
+    "VC2LC2U04/e4"
+   ],
+   "builds_on": "this unit item 15 (an order heard; now its sentences built); it prepares the written order of item 17"
+  },
+  {
+   "n": 17,
    "step": 10,
    "codes": [
     "VC2LC2C05",
@@ -518,10 +643,10 @@
    "elaborations": [
     "VC2LC2C05/e5"
    ],
-   "builds_on": "this unit items 6, 8 and 11. Added (writing before the role-play): the record had no writing step; the order slip is copy-and-change writing"
+   "builds_on": "this unit items 8, 12 and 15. Added (writing before the role-play): the record had no writing step; the order slip is copy-and-change writing"
   },
   {
-   "n": 13,
+   "n": 18,
    "step": 10,
    "codes": [
     "VC2LC2C02",
@@ -532,7 +657,7 @@
     "VC2LC2C02/e2",
     "VC2LC2C04/e2"
    ],
-   "builds_on": "this unit items 2, 6, 8, 11 and 12; B1U5 item 14"
+   "builds_on": "this unit items 2, 8, 12, 15 and 17; B1U5 item 18"
   }
  ],
  "fix1_changes_run4": [
@@ -544,5 +669,13 @@
  "fix2_changes_run4": [
   "Item 9 relabelled ask_answer / SI: it is a role-play (confirm B1). The ladder row 'open share non-decreasing B1→B4' now fails (B1 34 of 99 = 34.3% against B2 40 of 120 = 33.3%); left for the run lead (rule, not label).",
   "Item 8: the placeholder text （图） after kělè removed; the cola picture is a manifest entry (b1_u06_ex08_kele_cola) (confirm B5)."
+ ],
+ "raise_changes_run5": [
+  "John, 21 Dec 2026 (O20): at least 18 items a unit in Book 1, and the higher count where there is a choice. The unit was raised from 13 to 18 items; the new items are real practice steps placed where the unit's climb was thin. Existing items were renumbered and every item reference (第N题, follows, item N) updated.",
+  "item 5 (listen_answer, UL): Hear 小红 describe her breakfast, lunch and dinner and mark each food or drink with the meal it belongs to; one food is a distractor.",
+  "item 7 (choose, FG): Choose 碗, 个 or 点 in sentences from the 课文 and the café (两碗米饭, 一个大苹果, 吃一点, 四个菜包子, 一碗牛肉面).",
+  "item 9 (ask_answer, SI): Pairs offer food with V不V questions (你吃不吃苹果？) and accept or decline politely (不喝，谢谢。请给我两个，谢谢。).",
+  "item 11 (read_answer, UR): Read 明明's short recount of lunch at Grandma's and answer what she made and how many each ate; explain 我吃好了 in English.",
+  "item 16 (reorder, FG): Order word cards into three café requests (我要两个包子, 请给我一碗面, 我不喝茶) before writing one's own order."
  ]
 }

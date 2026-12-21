@@ -363,6 +363,89 @@
     "VC2LC2C01/e4"
    ],
    "builds_on": "this unit steps 4, 8 and 9"
+  },
+  {
+   "step": 11,
+   "stage": "notice",
+   "what_students_do": "Books closed, children hear single lines of the 课文 and point to the speaker in the text picture (王老师, 明明, 小红); 不是中国人 / 是中国人 is the pair to listen for.",
+   "suggested_kind": "listen_point",
+   "purpose": "UL",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2C03/e3",
+    "VC2LC2E03/e5"
+   ],
+   "builds_on": "this unit item 1 (the 课文 heard once, now line by line, matched to the speaker)",
+   "added_run5": true
+  },
+  {
+   "step": 12,
+   "stage": "practise",
+   "what_students_do": "Pairs act out the courtesies with props: handing over a pencil (请 → 谢谢 → 不客气) and a gentle bump (对不起 → 没关系); then swap.",
+   "suggested_kind": "ask_answer",
+   "purpose": "SI",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2C02/e2",
+    "VC2LC2E03/e6"
+   ],
+   "builds_on": "this unit item 6 (the right greeting for the person, now the courtesies of the culture box said to a partner)",
+   "added_run5": true
+  },
+  {
+   "step": 13,
+   "stage": "practise",
+   "what_students_do": "Trace 人, 叫, 是 and 再 in stroke order and write each once; notice 口 in 叫 (calling is done with the mouth).",
+   "suggested_kind": "write_sentence",
+   "purpose": "WC",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2U04/e2",
+    "VC2LC2U03/e2"
+   ],
+   "builds_on": "this unit item 8 (the same tracing, now the other four characters of the unit)",
+   "added_run5": true
+  },
+  {
+   "step": 14,
+   "stage": "practise",
+   "what_students_do": "Order word cards into 我是学生, 我不是中国人 and 他叫明明, and read them aloud; notice where 不 goes.",
+   "suggested_kind": "reorder",
+   "purpose": "FG",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2U04/e4",
+    "VC2LC2U04/e5"
+   ],
+   "builds_on": "this unit item 9 (是 and 叫 traced; now ordered in 课文 sentences: 我是学生, 我不是中国人)",
+   "added_run5": true
+  },
+  {
+   "step": 15,
+   "stage": "understand",
+   "what_students_do": "Read a new short self-introduction (文文 introduces herself and 王老师) with the teacher and answer who studies what and who is Chinese or Australian.",
+   "suggested_kind": "read_answer",
+   "purpose": "UR",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2C03/e2"
+   ],
+   "builds_on": "this unit item 12 (the 课文 checked; now the same language in a new self-introduction)",
+   "added_run5": true
+  },
+  {
+   "step": 16,
+   "stage": "guided use",
+   "what_students_do": "Using a name learned in the name survey, the child introduces a classmate to the teacher (这是……。他/她是我同学) and answers 他是不是学生？; the classmate greets the teacher.",
+   "suggested_kind": "ask_answer",
+   "purpose": "SI",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2C01/e8",
+    "VC2LC2C02/e1"
+   ],
+   "builds_on": "this unit item 15 (the names asked, now used to introduce a classmate, as 明明 introduces 小红 in the 课文)",
+   "added_run5": true
   }
  ],
  "text_changes": [],
@@ -406,6 +489,19 @@
   },
   {
    "n": 3,
+   "step": 11,
+   "codes": [
+    "VC2LC2C03",
+    "VC2LC2E03"
+   ],
+   "elaborations": [
+    "VC2LC2C03/e3",
+    "VC2LC2E03/e5"
+   ],
+   "builds_on": "this unit item 1 (the 课文 heard once, now line by line, matched to the speaker)"
+  },
+  {
+   "n": 4,
    "step": 3,
    "codes": [
     "VC2LC2E01",
@@ -417,7 +513,7 @@
    "builds_on": "this unit item 2 (the syllables heard, now seen in Hanzi and Pinyin)"
   },
   {
-   "n": 4,
+   "n": 5,
    "step": 3,
    "codes": [
     "VC2LC2E01",
@@ -426,10 +522,10 @@
    "elaborations": [
     "VC2LC2E01/e8"
    ],
-   "builds_on": "this unit item 3 (step 3 split: matching, then sorting into three scripts)"
+   "builds_on": "this unit item 4 (step 3 split: matching, then sorting into three scripts)"
   },
   {
-   "n": 5,
+   "n": 6,
    "step": 4,
    "codes": [
     "VC2LC2U05"
@@ -442,7 +538,20 @@
    "builds_on": "this unit item 1 (the greetings heard, now chosen for the person)"
   },
   {
-   "n": 6,
+   "n": 7,
+   "step": 12,
+   "codes": [
+    "VC2LC2C02",
+    "VC2LC2E03"
+   ],
+   "elaborations": [
+    "VC2LC2C02/e2",
+    "VC2LC2E03/e6"
+   ],
+   "builds_on": "this unit item 6 (the right greeting for the person, now the courtesies of the culture box said to a partner)"
+  },
+  {
+   "n": 8,
    "step": 5,
    "codes": [
     "VC2LC2U04",
@@ -451,21 +560,46 @@
    "elaborations": [
     "VC2LC2U04/e2"
    ],
-   "builds_on": "this unit item 4 (Hanzi are made of strokes)"
+   "builds_on": "this unit item 5 (Hanzi are made of strokes)"
   },
   {
-   "n": 7,
+   "n": 9,
+   "step": 13,
+   "codes": [
+    "VC2LC2U04",
+    "VC2LC2U03"
+   ],
+   "elaborations": [
+    "VC2LC2U04/e2",
+    "VC2LC2U03/e2"
+   ],
+   "builds_on": "this unit item 8 (the same tracing, now the other four characters of the unit)"
+  },
+  {
+   "n": 10,
+   "step": 14,
+   "codes": [
+    "VC2LC2U04"
+   ],
+   "elaborations": [
+    "VC2LC2U04/e4",
+    "VC2LC2U04/e5"
+   ],
+   "builds_on": "this unit item 9 (是 and 叫 traced; now ordered in 课文 sentences: 我是学生, 我不是中国人)"
+  },
+  {
+   "n": 11,
    "step": 5,
    "codes": [
     "VC2LC2C05",
     "VC2LC2U04"
    ],
    "elaborations": [],
-   "builds_on": "this unit item 6 (step 5 split: trace, then copy 我叫 and change the name)",
+   "builds_on": "this unit item 8 (step 5 split: trace, then copy 我叫 and change the name)",
    "elaboration_note": "No elaboration fits this item; it is cited against the content description only."
   },
   {
-   "n": 8,
+   "n": 12,
    "step": 6,
    "codes": [
     "VC2LC2C03"
@@ -476,7 +610,18 @@
    "builds_on": "this unit item 1 (the text heard first, now read)"
   },
   {
-   "n": 9,
+   "n": 13,
+   "step": 15,
+   "codes": [
+    "VC2LC2C03"
+   ],
+   "elaborations": [
+    "VC2LC2C03/e2"
+   ],
+   "builds_on": "this unit item 12 (the 课文 checked; now the same language in a new self-introduction)"
+  },
+  {
+   "n": 14,
    "step": 7,
    "codes": [
     "VC2LC2U05",
@@ -487,10 +632,10 @@
     "VC2LC2U05/e4",
     "VC2LC2U04/e3"
    ],
-   "builds_on": "this unit item 8 (王老师 in the text)"
+   "builds_on": "this unit item 12 (王老师 in the text)"
   },
   {
-   "n": 10,
+   "n": 15,
    "step": 8,
    "codes": [
     "VC2LC2C01",
@@ -501,10 +646,23 @@
     "VC2LC2C01/e8",
     "VC2LC2C02/e1"
    ],
-   "builds_on": "this unit items 1, 5 and 7"
+   "builds_on": "this unit items 1, 6 and 11"
   },
   {
-   "n": 11,
+   "n": 16,
+   "step": 16,
+   "codes": [
+    "VC2LC2C01",
+    "VC2LC2C02"
+   ],
+   "elaborations": [
+    "VC2LC2C01/e8",
+    "VC2LC2C02/e1"
+   ],
+   "builds_on": "this unit item 15 (the names asked, now used to introduce a classmate, as 明明 introduces 小红 in the 课文)"
+  },
+  {
+   "n": 17,
    "step": 9,
    "codes": [
     "VC2LC2C05",
@@ -514,10 +672,10 @@
     "VC2LC2C05/e1",
     "VC2LC2U05/e4"
    ],
-   "builds_on": "this unit item 7 (its sentence goes on the card)"
+   "builds_on": "this unit item 11 (its sentence goes on the card)"
   },
   {
-   "n": 12,
+   "n": 18,
    "step": 10,
    "codes": [
     "VC2LC2C05",
@@ -531,7 +689,7 @@
     "VC2LC2U05/e3",
     "VC2LC2E01/e1"
    ],
-   "builds_on": "this unit items 5, 10 and 11"
+   "builds_on": "this unit items 6, 15 and 17"
   }
  ],
  "fix1_changes_run4": [
@@ -540,5 +698,14 @@
   "Item 8: the false statement is now 小红是澳大利亚人 (language B). Item 1 and item 4 options print out of answer order.",
   "Activity: the card game where the greeting is chosen for the person (老师好/您好/你好/早上好), so it no longer repeats item 10's name exchange (design B10).",
   "Item 12 elaborations E03/e1 and C01/e4 dropped (curriculum B6); take-home read-write day 3 now reads the extension text (design B11)."
+ ],
+ "raise_changes_run5": [
+  "John, 21 Dec 2026 (O20): at least 18 items a unit in Book 1, and the higher count where there is a choice. The unit was raised from 12 to 18 items; the new items are real practice steps placed where the unit's climb was thin. Existing items were renumbered and every item reference (第N题, follows, item N) updated.",
+  "item 3 (listen_point, UL): Books closed, children hear single lines of the 课文 and point to the speaker in the text picture (王老师, 明明, 小红); 不是中国人 / 是中国人 is the pair to listen for.",
+  "item 7 (ask_answer, SI): Pairs act out the courtesies with props: handing over a pencil (请 → 谢谢 → 不客气) and a gentle bump (对不起 → 没关系); then swap.",
+  "item 9 (write_sentence, WC): Trace 人, 叫, 是 and 再 in stroke order and write each once; notice 口 in 叫 (calling is done with the mouth).",
+  "item 10 (reorder, FG): Order word cards into 我是学生, 我不是中国人 and 他叫明明, and read them aloud; notice where 不 goes.",
+  "item 13 (read_answer, UR): Read a new short self-introduction (文文 introduces herself and 王老师) with the teacher and answer who studies what and who is Chinese or Australian.",
+  "item 16 (ask_answer, SI): Using a name learned in the name survey, the child introduces a classmate to the teacher (这是……。他/她是我同学) and answers 他是不是学生？; the classmate greets the teacher."
  ]
 }

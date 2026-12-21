@@ -55,9 +55,9 @@ def main():
     out.append("| check | result | detail |\n|---|---|---|")
     for b in (1,2,3,4):
         r=m[b]
-        # Run 4 (20 Dec 2026): counts follow each unit's outcomes (John: "standardized templates are NOT applicable
-        # any more"). The J3 count is reported, not enforced, until John rules; the governance floor of 12 still holds.
-        row(f"B{b} items per unit ≥ 12 (J3 target {T['items'][b]} reported, run 4)", all(x['n']>=12 for x in r),
+        # John, 21 Dec 2026 (O20): "whenever there are options for lower or higher amount of questions, always go
+        # higher". The J3 count is a floor: a unit may have more, never fewer.
+        row(f"B{b} items per unit ≥ {T['items'][b]} (J3, floor)", all(x['n']>=T['items'][b] for x in r),
             'per unit: '+','.join(str(x['n']) for x in r))
         sh=sum(x['open'] for x in r)/sum(x['n'] for x in r)
         row(f"B{b} open share ≥ {T['open_share'][b]:.0%}", sh+1e-9>=T['open_share'][b], f"{sh:.0%} ({sum(x['open'] for x in r)} of {sum(x['n'] for x in r)})")
