@@ -311,5 +311,91 @@
   },
   "content_changed": false,
   "reports": "_run2/design_r3/"
+ },
+ "run_4": {
+  "date": "2026-12-20/21",
+  "instruction": "John O17–O19 (VCAA upgrade; Books 1 and 4 first; no curriculum wording in student books)",
+  "subagents": [
+   {
+    "role": "data: VCAA elaborations harvested from the VCAA site",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "data: VCE Second Language task forms from the study design and exams",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "curriculum architect: progression spine and 16 unit records",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "author, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "author, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "language reviewer round 1, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "language reviewer round 1, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "exercise-design and pedagogy reviewer round 1, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "exercise-design and pedagogy reviewer round 1, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "curriculum and progression reviewer (contract + review), Books 1 and 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "fix round 1, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "fix round 1, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "confirm reader, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "confirm reader, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "fix round 2, Book 1",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "fix round 2, Book 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "delta reader, Books 1 and 4",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "layout engineer",
+    "model": "claude-opus-5-5"
+   },
+   {
+    "role": "layout reviewer (re-sign)",
+    "model": "claude-opus-5-5"
+   }
+  ],
+  "no_fable": true,
+  "reports": "_run2/run4/",
+  "plan": "CFCS_Upgrade_Plan_VCAA.md",
+  "spine": "vcaa/CFCS_Progression_Spine.md"
  }
 }

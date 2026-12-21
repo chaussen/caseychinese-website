@@ -6,7 +6,8 @@ usage: python3 vcaa_check.py [--book N ...]      (default: the books that have u
 Teacher-side data lives in vcaa/ and never prints in the student book (John, 20 Dec 2026: "textbooks
 shouldn't show those vcaa codes anywhere. in fact no curriculum explanation at all").
 
-  V1 fail  a student-book string carries a VCAA code or curriculum wording
+  V1 fail  a student-book string carries a VCAA code or curriculum wording (content file, and the rendered
+           design HTML when it exists, so cover and imprint furniture are caught too)
   V2 fail  a unit of a checked book has no Unit of Work record (vcaa/units/bNuMM.json)
   V3 fail  a record cites a code that does not exist at its level, or its VCAA/VCE wording is not verbatim
   V4 fail  the record's exercise_map does not match the unit's exercise items one to one, or an entry has no codes
@@ -59,6 +60,13 @@ def main():
         for path, s in strings(d):
             if CURRIC.search(s):
                 fails.append((f'B{b}', 'V1', f'{path}: "{s[:80]}"'))
+        hp = os.path.join(HERE, 'design', f'book{b}', f'book{b}_design.html')
+        if os.path.exists(hp):
+            h = open(hp, encoding='utf-8').read()
+            h = re.sub(r'<style.*?</style>|<script.*?</script>', ' ', h, flags=re.S)
+            h = re.sub(r'<[^>]+>', ' ', h)
+            for m in CURRIC.finditer(h):
+                fails.append((f'B{b}', 'V1', f'rendered page text: "…{h[max(0, m.start() - 40):m.end() + 40].strip()}…"'))
         taught, assessed, evidenced, vce_areas, units = {}, {}, set(), set(), {}
         for u in d['bands'][0]['units']:
             un = u['unit_number']; loc = f'B{b}U{un}'

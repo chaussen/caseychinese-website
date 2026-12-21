@@ -13,6 +13,7 @@ Whoever you are — a chat session, Claude Code, a design agent, a person — th
 | Review procedure and severity | `textbooks/CFCS_QA_Oracle_v1_3.md` |
 | Text form, level and sequence (the third reviewer) | `textbooks/CFCS_Pedagogy_Reviewer.md`, run with `textbooks/pedagogy_check.py` |
 | Exercise-set design (the fourth reviewer) | `textbooks/CFCS_Exercise_Design_Reviewer.md`, run with `textbooks/exercise_check.py` |
+| Curriculum alignment and progression (the fifth reviewer, run 4) | `textbooks/CFCS_Curriculum_Reviewer.md`, run with `textbooks/vcaa_check.py`; teacher-side data and the Unit of Work records in `textbooks/vcaa/` (never printed in a student book) |
 | John's observations, logged the same day | `textbooks/CFCS_John_Observations.md` — read before any review |
 | Authoring loop and budgets | `textbooks/Rebuild_Workflow_v4.md` |
 | Settled rulings | `textbooks/CFCS_QA_Decisions_Ledger.json` — **only John (or someone he delegates to in writing) writes entries** |
@@ -33,7 +34,7 @@ Whoever you are — a chat session, Claude Code, a design agent, a person — th
 8. **Read the ledger first.** `CFCS_QA_Decisions_Ledger.json` `_about.how_a_reviewer_uses_it` governs what may be reopened: a ruled locator comes back only as an observation with new evidence.
 9. **Vocabulary follows content (ruled by John, 14 Dec 2026).** When options conflict, expand the vocabulary rather than simplify or drop correct content: add an `L`-tier vocabulary row with pinyin and English, or a glossed culture entry. Do not rewrite a correct sentence to fit a smaller word list, and do not stop using a correct word because it is not yet taught.
 10. **John's observations go into the repo the day he makes them** (run 2, 19 Dec 2026). Whatever John says about the books, in any chat, is written into `CFCS_John_Observations.md` with a locator and a status before anyone works on it. A report that lives only in a chat is how the B1U1 problem survived two runs.
-11. **Four reviewers, four lanes.** The language agent owns idiom and naturalness (it outranks the others on wording). The structure agent owns architecture, counts and generated blocks. The pedagogy reviewer owns text form, level and sequence (Oracle D11, D13, D14). The exercise-design reviewer (run 3, `textbooks/CFCS_Exercise_Design_Reviewer.md`) owns each unit's exercise set as a design: purpose, order, strand balance and no repeated task anywhere in the unit. No reviewer signs off its own author's work.
+11. **Four reviewers, four lanes.** The language agent owns idiom and naturalness (it outranks the others on wording). The structure agent owns architecture, counts and generated blocks. The pedagogy reviewer owns text form, level and sequence (Oracle D11, D13, D14). The exercise-design reviewer (run 3, `textbooks/CFCS_Exercise_Design_Reviewer.md`) owns each unit's exercise set as a design: purpose, order, strand balance and no repeated task anywhere in the unit. No reviewer signs off its own author's work. Run 4 (20 Dec 2026) added a fifth lane: the curriculum and progression reviewer (`CFCS_Curriculum_Reviewer.md`) owns alignment with the VCAA documents, coverage and progression across units and books; student books carry no curriculum wording (John, 20 Dec 2026).
 
 ## Checks in one line
 
@@ -42,7 +43,8 @@ cd textbooks
 python3 validate_governance.py content_b1.json   # governance engine
 python3 r5_check.py                             # Round 5 decisions + D14, all books
 python3 pedagogy_check.py                       # form, level, sequence: locates for the pedagogy reviewer
-python3 exercise_check.py                       # exercise design: repeats, order, strand balance (locate-only)
+python3 exercise_check.py                       # exercise design: repeats, strand balance, no template (ED13) (locate-only)
+python3 vcaa_check.py 1 4                       # curriculum: codes verbatim, coverage, no curriculum wording on student pages
 python3 build_backmatter.py content_b1.json     # regenerate, then re-run both
 python3 render_r5.py                            # reader HTML
 ```

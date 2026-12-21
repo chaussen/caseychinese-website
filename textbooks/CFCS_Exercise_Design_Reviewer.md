@@ -57,6 +57,8 @@ A unit's set moves from noticing, to controlled practice, to understanding, to g
 
 `ME` may be `读写` when the item asks for a written answer (翻译成中文, 写出来).
 
+**Run 4 changes (20 Dec 2026, VCAA upgrade).** John: "standardized templates are NOT applicable any more." ED3 (one item per purpose) and ED4 (fixed purpose-to-stage order) are retired: they were template rules. ED5 now requires only an understanding item, spoken interaction (`SI`) and written production (`WS`/`WT`). New ED13 (fail): a unit whose sequence of exercise kinds equals another unit's in the same book. Item counts follow each unit's outcomes (governance floor 12; John's J3 per-book counts are reported by `cfcs_ladder_check.py`, not enforced, until he rules). The purpose codes in §4 still label items; the order of a unit comes from its Unit of Work record (`vcaa/units/`).
+
 ## 5. What it checks
 
 Machine checks are run by `exercise_check.py` (locate-only: it finds, the reviewer judges). Codes:

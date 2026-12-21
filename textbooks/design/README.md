@@ -1,4 +1,4 @@
-# textbooks/design — designed student editions (series design system v2.3)
+# textbooks/design — designed student editions (series design system v2.5)
 
 The designed student editions of the 中文课本 series, built from `textbooks/content_bN.json` and the series design system. One script renders any book that has a content file and an illustration manifest; Books 1 (启蒙 Foundation) and 4 (高级 Senior) are rendered now, Books 2 and 3 later from the same system. Pictures are labelled placeholders until their PNGs exist.
 
@@ -44,6 +44,8 @@ Each run prints:
 - the tallest character card and every card over the book's limit (82 mm Book 1, 75 mm Book 4; a report, not an error: §7.2 explains the heights), the card heights used;
 - **ruby word spaces** (layout review 2): how many word boundaries needed space, the widest space between two words and how many exceed 1.5 mm (printed as CHECK FAILS when any do; the PDF is still written);
 - **doubled brackets** (layout review 4): every （（ or ）） in the printed text; the count must be 0, otherwise the script exits with status 1 (CHECK FAILS);
+- **text lines over a picture** (run 4): every text line on a page is checked against every picture on it (a line inside a picture's own placeholder apart); the count must be 0 (printed as CHECK FAILS otherwise);
+- **pictures dropped in run 4** (`dropped_run4: true` in the manifest): kept in the manifest for the record, never printed; counted apart from the placed ids, and the line fails if one prints;
 - **inline answer boxes** (layout review 2): every one-character blank's box is checked against the text before it on its line; the count drawn over the text must be 0;
 - the **page fill** (layout round 3): the blank depth at the foot of every unit page, the count of pages ending more than 30 mm short, and for each such page what the next page starts with; then (layout review 3) every page but a unit's last whose **white in total** (foot plus vertical justification) is over 30 mm;
 - **slots the fill planner resized** (layout review 3): the openers it cut and the insets it printed one size up, with their printed slot in pixels, and a warning when the manifest's `slot_px` does not match (update the manifest and the prompt package, then the picture pack).
@@ -75,6 +77,23 @@ Install these before a print render; otherwise the PDF falls back to whatever th
 3. A file that is missing, unreadable or not a PNG is drawn as the placeholder (the script prints a warning). In the HTML, an image that fails to load in the browser also falls back to its placeholder.
 
 Pictures may be added a few at a time; nothing else needs to change. Placeholders show the id, the pixel size and the size class; boxes under 40 mm show only the id and size, and the 11 mm thumbnails only a picture glyph (the brief is in the tooltip).
+
+## Status (21 Dec 2026, run 4: layout pass on the upgraded content)
+
+The exercises of Books 1 and 4 were rewritten against the VCAA documents (run 4: new task forms, labelled text panels, English questions with ruled lines, open listening questions, tone rows, new exercise pictures). This pass makes the new content meet the publication-layout contract again (DESIGN_SYSTEM §0e): English questions and text panels count as parts an item may break between (B4 p81, 109 mm short, and p98 now fill); text panels never break and their labels are Kai in deep; ruled answer lines one visible weight; a scene or inset exercise picture stands beside its item's body instead of alone at half width; short tone-row and tile items pair with their neighbour; framed speaking models and two-row grids never split; Book 4's two-column culture English and Book 1's three-column glossaries no longer run under a floated picture (a new render check counts text lines over a picture); ruby word space spread along runs of wide pinyin; three new planner levers (an exercise picture back above its body, a split item kept whole on a short page, a box's inset on the page before one size up); drawing boxes framed solid. Manifests (`slot_mm` / `slot_px` / `slot_note`) and both prompt packages give the slots of this render. Notes against every issue, with before and after figures: `/home/user/run4/layout_fixes_r4.md`. The independent re-sign comes next.
+
+| | Book 1 · 启蒙 | Book 4 · 高级 |
+|---|---|---|
+| PDF pages | 138: front 7 · units 13, 15, 14, 16, 15, 15, 16, 17 · back 10 | 154: front 5 · units 15, 16, 17, 17, 18, 18, 18, 18 · back 12 |
+| Mid-unit pages over 60 mm at the foot | none (was p117, 60.5 mm) | none (was p81, 109 mm) |
+| Mid-unit pages 30–60 mm (box tree), each before a block or item that cannot break | 11: p16 48.7, p26 44.7, p27 33.4, p43 49.2, p62 30.3, p64 43.4, p73 37.6, p103 52.2, p113 45.6, p119 41.7, p125 46.1 | 7: p27 32.4, p37 31.8, p67 30.9, p99 41.9, p113 33.4, p118 33.6, p121 32.9 |
+| Unit last pages | all at least 65 % full | all at least 63 % full |
+| White bands of 16 mm or more inside a unit page (ink, 40 dpi) | none | none |
+| Slots resized | openers U3, U4, U6 (2551 × 1122 px); insets `b1_u01_activity`, `b1_u03_activity`, `b1_u04_culture`, `b1_u04_ext_reading`, `b1_u05_culture_panda`, `b1_u07_activity`, `b1_u07_culture`, `b1_u08_culture` (1039 × 780 px) | opener U1 (2551 × 1039 px); insets `b4_u02_culture`, `b4_u02_ext_reading`, `b4_u03_culture`, `b4_u07_culture` (1039 × 780 px) |
+| Manifest ids placed | 141 of 141 (4 dropped in run 4, not printed; 0 PNGs yet) | 34 of 34 (0 PNGs yet) |
+| Kaiti scan / doubled brackets / text over a picture / inline boxes over text / overflow | 0 / 0 / 0 / 0 of 28 / none | 0 / 0 / 0 / 0 of 5 / none |
+| Ruby word spaces | widest 1.11 mm, 0 over 1.5 mm (was 2.32 mm, 3 over) | no ruby |
+| HTML | byte-identical: `--html-only` against the full render | same |
 
 ## Status (20 Dec 2026, layout round 3, fix round 4)
 

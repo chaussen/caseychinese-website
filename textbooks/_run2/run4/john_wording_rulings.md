@@ -1,0 +1,53 @@
+# John's own wording rulings from the ledger (standing rules for new items)
+
+Each line: ledger id, where it was, John's words. Apply the principle to every new string, not only the original item.
+
+- LEDGER-0037 (B1U3 › culture › body_en): the expression "白色不用在好日子" itself is a very awkward chinese line. it sounds like a direct translation from english. need to fix it.
+- LEDGER-0039 (B1U4 › exercises › items[12] › stem_zh[0]): "谁的手大？谁的脚小？". there is only one person to draw. nothing to compare big and small. fix it.
+- LEDGER-0050 (B1U5 › extension › reading › paragraphs_zh[3]): 几个动物 -> 几只动物
+- LEDGER-0052 (B1U7 › exercises › items[12] › stem_zh[0]): 画你的教室 is typical english sentence order. should be 把你的教室画出来
+- LEDGER-0055 (B1U7 › culture › body_zh): "同学们都要站好" is misleading. "同学们都要起立" is the correct expression.
+- LEDGER-0073 (B2U2 › exercises › items[8] › questions_zh[0]): 几班 is wrong. should be 哪个班
+- LEDGER-0093 (B2U5 › culture › body_zh): 出门就是海边 is not correct knowledge. there is a bit distance between residential area and seaside
+- LEDGER-0099 (B2U6 › culture › body_zh): “毛” is 10 cents. there is no equivalent in australia. use "分" instead
+- LEDGER-0105 (B2U7 › extension › reading › paragraphs_zh[3]): "他的国没有了" is weird expression. 他的国家没有了 or 灭亡了 or 他没有了国家
+- LEDGER-0107 (B2U7 › characters_core › cards[0] › compounds[1]): 在澳洲是什么天？ (RED FLAG) direct english translation. should be 在澳洲是哪一天/几月几号？ even that is awkward. the 八月十五 is lunar calender. it doesn't matter whether in australia or china, but that is a relatively minor issue.
+- LEDGER-0113 (B3 › front_matter › dear_student[2]): neither 一首要读出声的老诗 nor 还有一首要读出声的诗或者儿歌 is idiomatic. usual expression is 古诗朗读 or 儿歌朗读
+- LEDGER-0121 (B3U1 › exercises › items[8] › answer): the whole line 够好的回答：说出一个地方，加一句为什么 is bad chinese. just give short instructions. this is textbook
+- LEDGER-0126 (B3U2 › exercises › items[9] › stem_zh): 大海 is ocean, not good for person's name. change the name
+- LEDGER-0133 (B3U3 › vocabulary › rows): 一张卡就可以坐. is confusing. should be 有票就能坐
+- LEDGER-0135 (B3U4 › characters_core › cards[6] › etymology › zh): (RED FLAG) this is a typical made-up materia to just fill the gap
+- LEDGER-0136 (B3U4 › text › turns[3] › line_zh): 上海一个城市的人，就跟整个澳洲差不多 is wrong collocation, with no word indicating population. should be 人口。
+- LEDGER-0140 (B3U5 › exercises › items[6] › stem_zh[0]): “织云” → 英语“weaves clouds”直译，中文说“织云彩”
+- LEDGER-0141 (B3U5 › exercises › items[5]): awkward explanation. i need more idiomatic expression. also it is very hard to differentiate 神话 / 传说. even it can, it will use words, sentences beyond this level. consider excluding this from exercise
+- LEDGER-0145 (B3U5 › recite › follow_along[2]): "最后的字都差不多" very ambiguous. should point out their sounds are similar.
+- LEDGER-0146 (B3U5 › extension › reading › title_zh): (RED FLAG) "叶公好龙" reveals a big gap: 叶 is a surname with pinyin shè. so if it is meant to be Yè and the content is around it, then the whole text is invalid.
+- LEDGER-0147 (B3U5 › culture › body_zh): 一个四个字的成语，后面常常有一个很老很老的故事 is awkward expression. we don't use 后面 for 故事
+- LEDGER-0149 (B3U6 › recite › lines[3]): "用得久了要走开" does not make any sense in chinese. fix it
+- LEDGER-0152 (B3U7 › activity › say_model): "面包的那一个不好办。" does not make sense on its own. check if it fits the context.
+- LEDGER-0153 (B3U7 › culture › body_zh): (RED FLAG) wrong knowledge. in australia only three - general, recycle and gardening. 一个放草和吃的 is not natural chinese. also "桶" means 垃圾桶。垃圾 cannot be omitted just for the sake of vocabulary limitation. content always rules.
+- LEDGER-0154 (B3U7 › text › paragraphs_zh[4]): "天上没有从前那么黑" bad chinese. fix it
+- LEDGER-0156 (B3U8 › characters_core › recognise_row): "庙会上有香" does not make sense. is it food, smell or something?
+- LEDGER-0157 (B3U8 › extension › reading › paragraphs_zh[3]): 火里的东西一下一下地响 sounds very informal. check the context of the text.
+- LEDGER-0159 (B3U8 › culture › body_zh): the "第一个月" means lunar calendar 农历. important difference
+- LEDGER-0164 (B4U1 › exercises › items[9] › questions_zh[2]): 他毕业以后为什么先在别人的地方做事？ awkward question to ask. usually ask 为什么先给别人打工？
+- LEDGER-0166 (B4U1 › text › paragraphs_zh[2]): 做老师要很努力，也不一定有钱。wrong connection word 也 between two clauses. 也 is used for even though. 做老师要很努力，但不一定有钱
+- LEDGER-0168 (B4U1 › vocabulary › rows): "那是第一次真的自己选。", "才有后面的路", "有的人先去学一样手上的本事。" - not natural oral language.
+- LEDGER-0172 (B4U2 › vocabulary › rows): "「粉丝」是从英文的 fans 来的——听起来像" not idiomatic. we don't use 从。。。来的，we don't use punctuation of —— in this case.
+- LEDGER-0175 (B4U2 › characters_core › cards[11] › etymology): wrong knowledge. there is no “目” in the middle of 真. if the character looks like it has a “目”, it must be a variant due to the computer font. this character has three horizontal strokes in the middle. it originates from an utensil.
+- LEDGER-0179 (B4U3 › culture › body_zh): bad chinese - "用完了会伤人的东西（电池、药）". again it is wrong knowledge. in culture and facts, it is ok to use special names. 食物，回收 etc. do some research on it. as long as there is pinyin and english, it is fine to show them because characters in culture and facts are meant to be out of scope. also this "头一年，很多人手里拿着一个东西，不知道它是第三个还是第四个" is weird chinese. "头一年" refer to the first of a period of time in the cont
+- LEDGER-0180 (B4U4 › activity › say_model › zh): "它是" is redundant in chinese. 已经六十多年了 has no context. should be 已经用了六十多年了。
+- LEDGER-0182 (B4U4 › exercises › items[9] › stem_zh): (RED FLAG) syntax, meaning, vocabulary are all correct. however, consider this is book 4 for students as high as year 12. the language level is still too low even for second language learner. at least something like 明清两朝的皇帝的住处
+- LEDGER-0183 (B4U4 › text › paragraphs_zh[2]): not idiomatic. 在相当长一段时间里，丝绸只有中国能制作
+- LEDGER-0188 (B4U5 › culture › body_zh): (RED FLAG) very bad chinese 最后有一个数，学校看这个数收人 - should be 最后得到一个分数，学校根据分数招收学生。手上的本事 again is awkward. 手艺 is the suitable one at book 4
+- LEDGER-0189 (B4U5 › culture › body_zh): (RED FLAG) 它不问你家里有没有钱 - 不管你家里有没有钱。一个在地里做工的人家 - 在田里干活的人家。可是它问男女 - wrong chinese 可是 is informal language only. just directly say 但是不允许女性考，整整一千多年的时间里没有女性参加过
+- LEDGER-0190 (B4U6 › exercises › items[5] › stem_zh[1]): 父母来自中国。
+- LEDGER-0191 (B4U6 › characters_core › cards[12] › etymology › zh): wrong knowledge. 华侨 usually refers to overseas chinese with foreign citizenships (doesn't matter whether they still have chinese citizenship). e.g. 留学生 is definitely NOT 华侨
+- LEDGER-0192 (B4U6 › culture › body_zh): very awkward "你们家里来的那一个人". rephrase the whole thing in more idiomatic way
+- LEDGER-0193 (B4U6 › culture › body_zh): rephrase the whole sentence.
+- LEDGER-0194 (B4U6 › activity › steps[1]): rephrase the whole sentence. check relevant chinese materials before writing
+- LEDGER-0197 (B4U8 › exercises › items[3]): this exercise is a bit too low for book 4 unit 8
+- LEDGER-0199 (B4U8 › extension › radical_corner › explain_zh): 话勾成的 does not make sense
+- LEDGER-0200 (B4U8 › culture › body_zh): rephrase language
+- LEDGER-0266 (B1U7 › speaking › model): → 两本中文书、一本笔记本 (measure word 本 also disambiguates notebook from laptop, per John's instruction).
+- LEDGER-0285 (B4U4 › culture › body_zh + glossed): 打水 → 打井; 打井 added to glossed. Per John's instruction, the closing clause also made redundant (…是用土做的人头, repeating 人头 rather than eliding it) — Chinese prefers this redundancy where English would not.

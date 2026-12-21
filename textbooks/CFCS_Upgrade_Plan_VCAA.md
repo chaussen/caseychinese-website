@@ -1,6 +1,8 @@
 # CFCS textbook upgrade: exercises redesigned against VCAA
 
-Plan, 20 December 2026. Nothing in the books changes until John says go.
+Plan, 20 December 2026. John said go the same day (O19): no curriculum wording in student books, light teacher-side material, Books 1 and 4 first.
+
+**Status, 21 December 2026:** phases 0–5 done for Books 1 and 4 (run 4; DECISION_LOG E62–E70). Books 2 and 3 are next; then phase 6 (pictures).
 
 John (O17): "reopen everything and redesign exercises. must use VCAA as references. must consider progression, so later exercises are built on earlier ones while still sticking to requirements … standardized templates are NOT applicable any more … plan out what the best way for this round. consider it an upgrade instead of just review."
 John (O18): "priority is content as images may change. book 1 and 4 are 'anchor' from lowest to highest, so we can plan progression accordingly. also there are lots of data to pull."
