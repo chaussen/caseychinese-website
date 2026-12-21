@@ -54,7 +54,7 @@ From the anchor spine §1: formulaic greetings and questions (是不是, 有没�
 | "Book 3 question forms (吗, V不V, 呢)" | B2U7 steps 4, 6, 8 (吗 against V不V); B3U3 step 11 (有没有 and 吗 compared at a ticket window) |
 | "Book 3 text-type conventions" | B3U1 notice, B3U2 recipe, B3U4 email, B3U6 blog, B3U7 letter (§5) |
 | "Books 2–3 (modelled, then sustained exchanges with reasons)" | B2U4, U6, U8 (modelled) → B3U1 (sustained, unexpected questions) → B3U8 (cue-card conversation, recorded and reviewed) |
-| B4U1 step 12: listen to your own recording and write how to say it more naturally | B3U8 step 17 (the same move, one book earlier) |
+| B4U1 item 16: transcribe your own stalls word for word, repair each with a taught move and record it again | B3U8 item 17 (listen back and write down the exchange where meaning was checked; one step below) |
 | B4U1 step 3: predict a new character's meaning from its parts | B3U5 step 3 (the first guess-then-check step) |
 
 ## 2. Skill threads, anchor to anchor
@@ -386,7 +386,7 @@ A first draft of these records passed ED13 (no two kind sequences equal) but kep
 - a cloze of the unit's characters appears in no unit; the four `fill_blank` steps in Book 2 and three in Book 3 are each a different move (clock times, weather words built from parts, a measure-word picture, a receipt; a comparison paragraph, story connectives, the 电 family);
 - a true/false on the 课文 appears in two Book 2 units (U3, U7) and one Book 3 unit (U4); elsewhere the 课文 is checked by drawing clock hands, filling a chart, a Venn diagram, finding proof sentences, paragraph headings, a report's structure or a here-and-there table, or by listening;
 - `find_radical` is the kind in three units per book; the component thread runs through match, choose, draw_label and read_answer steps in the others;
-- a culture item answered in English is a `translate` step only in B2U1 and B2U6 (Book 3's `translate` steps are about language: signs, untranslatable words, a machine translation); elsewhere the comparison is acted (B2U4 park photos, B2U8 praise and gifts, B3U3 a seat on the train), drawn (B2U3 two calendars), matched (B3U7 word origins) or read (B2U5 the languages map);
+- a culture item answered in English is a `read_answer` step only in B2U5 (the languages map) and B2U7 (the poem gloss); Book 3's `translate` steps are about language (signs, untranslatable words, a machine translation); elsewhere the comparison is acted (B2U2 old and new schools, B2U8 praise and gifts, B3U3 a seat on the train), drawn (B2U3 two calendars) or matched (B3U7 word origins);
 - openings vary (listening, viewing old pictures, a component story, a song, a paragraph match), and Book 2 moves from hearing the 课文 first (U1, U2, U3, U5) to reading it first (U4, U6–U8), as the band ramp asks.
 
 ### 6.2 Kind sequences
@@ -394,9 +394,9 @@ A first draft of these records passed ED13 (no two kind sequences equal) but kep
 | Unit | Items | 听说 | Kind sequence |
 |---|---|---|---|
 | B2U1 | 18 | 7 | listen_point → listen_answer → match → find_radical → listen_point → fill_blank → choose → reorder → read_answer → read_answer → listen_answer → translate → ask_answer → write_sentence → draw_label → write_paragraph → ask_answer → speak |
-| B2U2 | 18 | 8 | listen_point → listen_answer → match → listen_point → reorder → write_sentence → write_sentence → read_answer → read_answer → listen_answer → ask_answer → ask_answer → ask_answer → write_sentence → write_sentence → write_paragraph → speak → read_answer |
+| B2U2 | 18 | 8 | listen_point → listen_answer → match → listen_point → reorder → write_sentence → write_sentence → read_answer → read_answer → listen_point → ask_answer → ask_answer → ask_answer → write_sentence → write_sentence → write_paragraph → speak → read_answer |
 | B2U3 | 18 | 7 | match → listen_point → find_radical → listen_answer → listen_point → fill_blank → write_sentence → choose → true_false → read_answer → read_answer → draw_label → listen_answer → ask_answer → ask_answer → write_sentence → write_paragraph → speak |
-| B2U4 | 18 | 9 | listen_point → match → draw_label → listen_point → listen_answer → listen_point → choose → reorder → read_answer → read_answer → ask_answer → write_sentence → ask_answer → ask_answer → write_sentence → ask_answer → write_paragraph → speak |
+| B2U4 | 18 | 9 | listen_point → match → draw_label → listen_point → listen_point → listen_answer → choose → reorder → read_answer → read_answer → ask_answer → write_sentence → ask_answer → ask_answer → write_sentence → ask_answer → write_paragraph → speak |
 | B2U5 | 18 | 9 | listen_point → match → choose → listen_answer → listen_point → fill_blank → write_sentence → listen_answer → read_answer → read_answer → read_answer → ask_answer → ask_answer → translate → draw_label → write_paragraph → speak → listen_answer |
 | B2U6 | 18 | 7 | find_radical → listen_point → match → listen_answer → choose → reorder → write_sentence → fill_blank → read_answer → translate → listen_answer → ask_answer → ask_answer → draw_label → write_sentence → speak → speak → write_paragraph |
 | B2U7 | 18 | 8 | listen_answer → listen_point → draw_label → listen_point → match → write_sentence → choose → listen_answer → true_false → read_answer → read_answer → ask_answer → ask_answer → speak → write_sentence → draw_label → ask_answer → write_paragraph |
@@ -404,14 +404,14 @@ A first draft of these records passed ED13 (no two kind sequences equal) but kep
 
 | Unit | Items | 听说 | Kind sequence |
 |---|---|---|---|
-| B3U1 | 18 | 8 | listen_answer → find_radical → match → listen_point → choose → reorder → write_sentence → listen_answer → read_answer → listen_answer → ask_answer → ask_answer → translate → write_sentence → write_sentence → draw_label → write_paragraph → speak |
-| B3U2 | 18 | 8 | match → find_radical → listen_answer → listen_point → write_sentence → match → read_answer → read_answer → listen_answer → read_answer → ask_answer → ask_answer → ask_answer → reorder → ask_answer → write_paragraph → speak → write_paragraph |
-| B3U3 | 18 | 8 | listen_point → listen_answer → match → choose → reorder → write_sentence → read_answer → read_answer → read_answer → draw_label → ask_answer → ask_answer → ask_answer → write_sentence → ask_answer → ask_answer → write_paragraph → speak |
-| B3U4 | 18 | 7 | listen_answer → listen_point → match → choose → fill_blank → write_sentence → true_false → read_answer → listen_answer → read_answer → translate → ask_answer → translate → write_sentence → ask_answer → write_paragraph → write_sentence → speak |
-| B3U5 | 18 | 8 | listen_answer → listen_point → read_answer → match → fill_blank → choose → reorder → read_answer → listen_answer → read_answer → ask_answer → write_sentence → ask_answer → write_sentence → ask_answer → write_paragraph → ask_answer → speak |
-| B3U6 | 18 | 6 | match → fill_blank → draw_label → listen_point → choose → write_sentence → read_answer → translate → read_answer → listen_answer → ask_answer → ask_answer → write_sentence → write_sentence → write_paragraph → ask_answer → write_sentence → speak |
-| B3U7 | 18 | 7 | listen_answer → match → choose → listen_point → write_sentence → reorder → read_answer → read_answer → match → read_answer → ask_answer → ask_answer → listen_answer → write_sentence → write_sentence → ask_answer → write_paragraph → speak |
-| B3U8 | 18 | 7 | listen_answer → listen_point → find_radical → match → choose → write_sentence → read_answer → read_answer → read_answer → listen_answer → ask_answer → write_sentence → write_sentence → ask_answer → ask_answer → ask_answer → write_sentence → write_paragraph |
+| B3U1 | 18 | 8 | listen_answer → find_radical → match → listen_answer → choose → reorder → write_sentence → listen_answer → read_answer → listen_answer → ask_answer → ask_answer → translate → write_sentence → write_sentence → draw_label → write_paragraph → speak |
+| B3U2 | 18 | 8 | match → find_radical → listen_answer → listen_answer → write_sentence → match → read_answer → read_answer → listen_answer → read_answer → ask_answer → ask_answer → ask_answer → reorder → ask_answer → write_paragraph → speak → write_paragraph |
+| B3U3 | 18 | 7 | listen_answer → read_answer → match → choose → reorder → read_answer → write_sentence → read_answer → read_answer → draw_label → ask_answer → ask_answer → ask_answer → write_sentence → ask_answer → ask_answer → write_paragraph → speak |
+| B3U4 | 18 | 7 | listen_answer → listen_answer → match → choose → fill_blank → true_false → write_sentence → read_answer → listen_answer → read_answer → translate → ask_answer → translate → write_sentence → ask_answer → write_paragraph → write_sentence → speak |
+| B3U5 | 18 | 8 | listen_answer → listen_answer → read_answer → match → fill_blank → choose → reorder → ask_answer → read_answer → listen_answer → read_answer → write_sentence → ask_answer → write_sentence → ask_answer → write_paragraph → ask_answer → speak |
+| B3U6 | 18 | 6 | choose → fill_blank → draw_label → listen_answer → choose → write_sentence → read_answer → translate → read_answer → listen_answer → ask_answer → ask_answer → write_sentence → write_sentence → write_paragraph → ask_answer → write_sentence → speak |
+| B3U7 | 18 | 7 | read_answer → listen_answer → match → choose → listen_answer → read_answer → write_sentence → write_sentence → match → read_answer → ask_answer → ask_answer → listen_answer → write_sentence → write_sentence → ask_answer → write_paragraph → speak |
+| B3U8 | 18 | 7 | listen_answer → listen_answer → find_radical → match → choose → read_answer → read_answer → read_answer → write_sentence → listen_answer → ask_answer → write_sentence → write_sentence → ask_answer → ask_answer → ask_answer → write_sentence → write_paragraph |
 
 No two units of a book share a kind sequence. `template_check.py` still finds a few kind trigrams in three or four units of a book (for example listen_answer → ask_answer → ask_answer at the turn from understanding to guided use, and ask_answer → write_paragraph → speak before a spoken culminating task); with fifteen kinds this is unavoidable, and in each case the moves behind the kinds differ (a forecast information gap is not a haggle). The curriculum reviewer should read C16 on moves, as its contract says.
 

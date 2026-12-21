@@ -1948,6 +1948,12 @@ def ex_body_core(i, n, width, skip=False):
             nrows = 6
         nrows += plan(f'grow-x{n}-{i["n"]}')          # rows the fill planner adds (L1)
         out.append(boxes(nrows * per, width))
+    elif kind == 'draw_label' and ex_pics(i, n):
+        # run 5: the item has its own picture to work on: its steps print as numbered lines with their
+        # pinyin, with no empty drawing box and no writing row
+        out.append('<ol class="stems">' + ''.join('<li class="si">' + zh(s, spy[k] if k < len(spy) else None, st, cls='sub',
+                                                                         lead=subn(k + 1)) + '</li>'
+                                                  for k, s in enumerate(stems)) + '</ol>')
     elif kind == 'draw_label':
         dh = 45 + plan(f'grow-x{n}-{i["n"]}')          # mm the fill planner adds (L1)
         out.append(f'<div class="drawbox" style="height:{dh}mm">' + ''.join(zh(s, None, st - 1) for s in stems) + '</div>')
@@ -3873,7 +3879,7 @@ def plan_unit(n, pages, plan, notes):
                 return _structural(plan, here, later, n)
             # a drawing item cannot break: its drawing box may shrink from 45 to 35 mm when that keeps
             # the item on the page (layout review 2)
-            if i.get('kind') == 'draw_label' and not plan.get('grow-' + item) and mh(item) and mh(item) - 10 <= f['gap'] - 3:
+            if i.get('kind') == 'draw_label' and not ex_pics(i, n) and not plan.get('grow-' + item) and mh(item) and mh(item) - 10 <= f['gap'] - 3:
                 plan['grow-' + item] = -10
                 return _structural(plan, here, later, n)
             # layout review 4 (B1 p28): before an item that cannot break is pushed, two narrow items above it
@@ -3975,7 +3981,7 @@ def plan_unit(n, pages, plan, notes):
                 break
             kind = items[x].get('kind')
             have = plan.get('grow-' + x, 0)
-            if kind == 'draw_label' and have < 60:
+            if kind == 'draw_label' and have < 60 and not ex_pics(items[x], n):
                 add = min(60 - have, int(gap - 8))
                 if add >= 3:
                     plan['grow-' + x] = have + add
@@ -4026,7 +4032,7 @@ def plan_unit(n, pages, plan, notes):
                 prevp = pages[k - 1]
                 cont = [x for x in pages[k]['chain'] if x in items and x in prevp['ids'] and plan.get('nosplit-' + x) is None]
                 grow = [y for y in prevp['ids'] if y in items and y not in here and
-                        ((items[y].get('kind') == 'draw_label' and plan.get('grow-' + y, 0) < 60) or
+                        ((items[y].get('kind') == 'draw_label' and not ex_pics(items[y], n) and plan.get('grow-' + y, 0) < 60) or
                          (items[y].get('kind') == 'write_paragraph' and plan.get('grow-' + y, 0) < 4))]
                 if cont and grow and prevp['span'].get(cont[0], 999) <= f['gap'] - 6:
                     plan['nosplit-' + cont[0]] = 1
