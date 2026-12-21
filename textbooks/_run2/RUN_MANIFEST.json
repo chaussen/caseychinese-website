@@ -477,5 +477,38 @@
   ],
   "artefacts": "_run2/run5/",
   "language_lane": "not run; John orders it later"
+ },
+ "run_6": {
+  "date": "2026-12-21",
+  "instruction": "John (21 Dec): all exercises rebuilt against VCAA, treat every unit as new text; language review of all four books; make the decisions and fix the problems, then push",
+  "subagents": [
+   {
+    "role": "language reviewer, exercise items, Book 1",
+    "model": "this session's model"
+   },
+   {
+    "role": "language reviewer, exercise items, Book 2",
+    "model": "this session's model"
+   },
+   {
+    "role": "language reviewer, exercise items, Book 3",
+    "model": "this session's model"
+   },
+   {
+    "role": "language reviewer, exercise items, Book 4",
+    "model": "this session's model"
+   }
+  ],
+  "prose_read": "run lead read every printed prose string in all four books (front matter, 诵读, 课文, 文化, speaking models)",
+  "fixes_applied": {
+   "Book 1": 21,
+   "Book 2": 28,
+   "Book 3": 33,
+   "Book 4": 27
+  },
+  "rejected_findings": 9,
+  "artefacts": "_run2/run6/language_review.md",
+  "ledger": "not edited (AGENTS.md rule 5)",
+  "checks": "validate_governance / r5_check / r6_structure_check / pedagogy_check / exercise_check / vcaa_check / pinyin_sync all at zero; build_backmatter idempotent; reader HTML and PDFs rebuilt"
  }
 }
