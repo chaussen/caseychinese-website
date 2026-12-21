@@ -208,8 +208,7 @@
    "AS6",
    "AS7",
    "AS8",
-   "AS9",
-   "AS10"
+   "AS9"
   ]
  },
  "exercise_path": [
@@ -223,7 +222,8 @@
    "stream": "core",
    "codes": [
     "VC2LC8C03/e2",
-    "VC2LC6U01/e3"
+    "VC2LC8C03",
+    "VC2LC6U01"
    ],
    "builds_on": "B2U6 step 2 (prices); now ten-thousands and hundred-millions",
    "spine_step": 1
@@ -237,7 +237,8 @@
    "skill": "听说",
    "stream": "core",
    "codes": [
-    "VC2LC8C04/e4"
+    "VC2LC8C04/e4",
+    "VC2LC8C04"
    ],
    "builds_on": "B1U8 step 2 (where the festival is kept); now where the language is spoken and what it is called",
    "spine_step": 2
@@ -252,7 +253,9 @@
    "stream": "core",
    "codes": [
     "VC2LC6U02/e4",
-    "VC2LC8U02/e4"
+    "VC2LC8U02/e4",
+    "VC2LC6U02",
+    "VC2LC8U02"
    ],
    "builds_on": "B2U6 step 1 (買 and 賣)",
    "spine_step": 3
@@ -280,27 +283,14 @@
    "skill": "读写",
    "stream": "core",
    "codes": [
-    "VC2LC6U02/e9"
+    "VC2LC8C02/e3",
+    "VC2LC8C02"
    ],
-   "builds_on": "B3U3 item 6 (比 and 没有……那么)",
+   "builds_on": "B3U3 item 7 (比 and 没有……那么)",
    "spine_step": 5
   },
   {
    "step": 6,
-   "stage": "practise",
-   "what_students_do": "Complete the sentences with 越……越……. Then say why sentences 1 and 2 are exact opposites.",
-   "kind": "write_sentence",
-   "purpose": "FG",
-   "skill": "读写",
-   "stream": "core",
-   "codes": [
-    "VC2LC6U03/e3"
-   ],
-   "builds_on": "B2U3 step 12 (two calendars)",
-   "spine_step": 6
-  },
-  {
-   "step": 7,
    "stage": "understand",
    "what_students_do": "Read the text. Tick if true, cross if false. Then choose three false statements and correct them.",
    "kind": "true_false",
@@ -314,6 +304,21 @@
    "spine_step": 7
   },
   {
+   "step": 7,
+   "stage": "practise",
+   "what_students_do": "Complete the sentences with 越……越……. Then say sentence 4 in English: which words does English repeat (the more … the more …), and where does each language put them? Finally, say why sentences 1 and 2 are exact opposites.",
+   "kind": "write_sentence",
+   "purpose": "FG",
+   "skill": "读写",
+   "stream": "core",
+   "codes": [
+    "VC2LC6U03/e3",
+    "VC2LC6U03"
+   ],
+   "builds_on": "B3U3 item 7 (比 and 没有……那么 from figures); now 越……越 for a change that grows, compared with English 'the more …, the more …'",
+   "spine_step": 6
+  },
+  {
    "step": 8,
    "stage": "understand",
    "what_students_do": "Read the table and write five comparison sentences from its figures, one for each row.",
@@ -322,15 +327,16 @@
    "skill": "读写",
    "stream": "core",
    "codes": [
+    "VC2LC8C03/e1",
     "VC2LC6C03",
-    "VC2LC8C03/e1"
+    "VC2LC8C03"
    ],
    "builds_on": "B2U3 step 10 (a weather chart); now a table of five rows",
    "spine_step": 8
   },
   {
    "step": 9,
-   "stage": "understand",
+   "stage": "notice",
    "what_students_do": "Two winters. Your teacher reads what Xiaobing in Harbin and Xiaoyang in Guangzhou say, twice. Fill in the table: temperature, clothes, food, and what they do after school. Finally: whose winter is most like Melbourne's?",
    "kind": "listen_answer",
    "purpose": "UL",
@@ -338,6 +344,7 @@
    "stream": "core",
    "codes": [
     "VC2LC8C03/e2",
+    "VC2LC8C03",
     "VC2LC6C03"
    ],
    "builds_on": "this unit item 8",
@@ -354,7 +361,10 @@
    "codes": [
     "VC2LC6C05/e4",
     "VC2LC8U02/e1",
-    "VC2LC6U02/e8"
+    "VC2LC6U02/e8",
+    "VC2LC6C05",
+    "VC2LC8U02",
+    "VC2LC6U02"
    ],
    "builds_on": "B2U2 step 8 (a note's parts); now an email with paragraphs",
    "spine_step": 10
@@ -368,7 +378,8 @@
    "skill": "读写",
    "stream": "L",
    "codes": [
-    "VC2LC8C04/e1"
+    "VC2LC8C04/e1",
+    "VC2LC8C04"
    ],
    "builds_on": "this unit item 10",
    "spine_step": 11
@@ -382,7 +393,8 @@
    "skill": "听说",
    "stream": "core",
    "codes": [
-    "VC2LC8C01/e2"
+    "VC2LC8C01/e2",
+    "VC2LC8C01"
    ],
    "builds_on": "B3U3 item 15 (polite disagreement)",
    "spine_step": 12
@@ -390,16 +402,17 @@
   {
    "step": 13,
    "stage": "guided use",
-   "what_students_do": "Explain it in Chinese. Your partner plays Li Wen. Choose one thing and describe it to her in three Chinese sentences without saying its English name. Your partner draws what she understands and shows you: did she get it?",
+   "what_students_do": "Explain it in Chinese. Your partner plays Li Wen. Choose one of the three things below (if you did item 11, you may choose one of your own) and describe it to her in three Chinese sentences without saying its English name. Your partner draws what she understands and shows you: did she get it?",
    "kind": "translate",
    "purpose": "ME",
    "skill": "听说",
    "stream": "core",
    "codes": [
     "VC2LC8C04/e1",
+    "VC2LC8C04",
     "VC2LC6C04"
    ],
-   "builds_on": "this unit item 11; B3U1 item 13 (a sign told in Chinese)",
+   "builds_on": "B3U1 item 13 (a sign told in Chinese); this unit item 11 where the class did it",
    "spine_step": 13
   },
   {
@@ -411,7 +424,8 @@
    "skill": "读写",
    "stream": "core",
    "codes": [
-    "VC2LC6U02/e8"
+    "VC2LC6U02/e8",
+    "VC2LC6U02"
    ],
    "builds_on": "B2U2 step 7 (one mark per square); now a paragraph modelled on the email",
    "spine_step": 14
@@ -426,7 +440,9 @@
    "stream": "L",
    "codes": [
     "VC2LC6C01/e2",
-    "VC2LC8U04/e7"
+    "VC2LC8U04/e7",
+    "VC2LC6C01",
+    "VC2LC8U04"
    ],
    "builds_on": "B2U8 step 15 (language portrait)",
    "spine_step": 15
@@ -442,21 +458,25 @@
    "codes": [
     "VC2LC6C05/e4",
     "VC2LC8U02/e1",
-    "VC2LC8C04/e1"
+    "VC2LC8C04/e1",
+    "VC2LC6C05",
+    "VC2LC8U02",
+    "VC2LC8C04"
    ],
    "builds_on": "this unit items 8, 10, 13 and 14",
    "spine_step": 16
   },
   {
    "step": 17,
-   "stage": "freer use",
+   "stage": "guided use",
    "what_students_do": "You are Li Wen. Swap emails with a classmate, read the email they wrote to Li Wen, pick one question it asks her and write a two-sentence answer as Li Wen.",
    "kind": "write_sentence",
    "purpose": "WS",
    "skill": "读写",
    "stream": "L",
    "codes": [
-    "VC2LC8U02/e6"
+    "VC2LC8U02/e6",
+    "VC2LC8U02"
    ],
    "builds_on": "this unit item 16",
    "spine_step": 17
@@ -471,7 +491,9 @@
    "stream": "core",
    "codes": [
     "VC2LC6U01/e3",
-    "VC2LC6C01/e5"
+    "VC2LC6C01/e5",
+    "VC2LC6U01",
+    "VC2LC6C01"
    ],
    "builds_on": "this unit item 16",
    "spine_step": 18
@@ -723,8 +745,7 @@
     "VC2LC6U01"
    ],
    "elaborations": [
-    "VC2LC8C03/e2",
-    "VC2LC6U01/e3"
+    "VC2LC8C03/e2"
    ],
    "builds_on": "B2U6 step 2 (prices); now ten-thousands and hundred-millions"
   },
@@ -769,16 +790,26 @@
    "step": 5,
    "spine_step": 5,
    "codes": [
-    "VC2LC6U02"
+    "VC2LC8C02"
    ],
    "elaborations": [
-    "VC2LC6U02/e9"
+    "VC2LC8C02/e3"
    ],
-   "builds_on": "B3U3 item 6 (比 and 没有……那么)"
+   "builds_on": "B3U3 item 7 (比 and 没有……那么)"
   },
   {
    "n": 6,
    "step": 6,
+   "spine_step": 7,
+   "codes": [
+    "VC2LC6C03"
+   ],
+   "elaborations": [],
+   "builds_on": "this unit item 4"
+  },
+  {
+   "n": 7,
+   "step": 7,
    "spine_step": 6,
    "codes": [
     "VC2LC6U03"
@@ -786,17 +817,7 @@
    "elaborations": [
     "VC2LC6U03/e3"
    ],
-   "builds_on": "B2U3 step 12 (two calendars)"
-  },
-  {
-   "n": 7,
-   "step": 7,
-   "spine_step": 7,
-   "codes": [
-    "VC2LC6C03"
-   ],
-   "elaborations": [],
-   "builds_on": "this unit item 4"
+   "builds_on": "B3U3 item 7 (比 and 没有……那么 from figures); now 越……越 for a change that grows, compared with English 'the more …, the more …'"
   },
   {
    "n": 8,
@@ -875,7 +896,7 @@
    "elaborations": [
     "VC2LC8C04/e1"
    ],
-   "builds_on": "this unit item 11; B3U1 item 13 (a sign told in Chinese)"
+   "builds_on": "B3U1 item 13 (a sign told in Chinese); this unit item 11 where the class did it"
   },
   {
    "n": 14,
@@ -953,11 +974,13 @@
   "Item 14 asks for a new paragraph about the learner's own place, modelled on the email's second paragraph and written in squares, instead of a copy of the email: the punctuation-in-squares point is kept, and no copying task quotes a text that is not the 课文.",
   "Item 15 lets a learner keep family details private (这是我的事); no one has to state origins.",
   "Activity rebuilt as 寄到北京的信封 (address order big-to-small against English, linked to date order); the old activity repeated the comparison items.",
-  "Speaking model rewritten as a spoken letter to Li Wen (comparison, one Australian thing explained, a question back); the old model repeated two sentences."
+  "Speaking model rewritten as a spoken letter to Li Wen (comparison, one Australian thing explained, a question back); the old model repeated two sentences.",
+  "Run 5 fix: one 比 clause added to the 课文 (中国的人口比澳洲多得多); items 6 and 7 swapped (true/false on the 课文 before 越……越); 越……越 item now compares with English; true/false stems 3 and 5 no longer re-ask the 课文 questions; item 13 no longer depends on stream-L item 11; read-write day 5 is a new message, not retyping; AS10 claim moved to B3U5; item 4 options no longer in answer order."
  ],
  "text_changes_done": [
   "Li Wen's email from Beijing (about 150 characters: greeting line, three paragraphs, three questions, 祝你新年快乐！, name, date) as the passage of item 10, addressed 新朋友 so every learner can reply.",
   "Melbourne–Beijing table (population, winter and summer temperatures, school hours, lunch; rounded figures marked 左右) as the passage of item 8.",
-  "Harbin and Guangzhou winter monologues (about 130 characters) in item 9 script_zh; five lines naming the language in item 2 script_zh; six big-number facts in item 1 script_zh. The extension reading 中国的南方和北方 stays extension."
+  "Harbin and Guangzhou winter monologues (about 130 characters) in item 9 script_zh; five lines naming the language in item 2 script_zh; six big-number facts in item 1 script_zh. The extension reading 中国的南方和北方 stays extension.",
+  "Run 5 fix: turn 2 now reads 中国的人口比澳洲多得多：中国有十四亿人，澳洲只有两千多万。 so the comparison 课文 contains 比."
  ]
 }

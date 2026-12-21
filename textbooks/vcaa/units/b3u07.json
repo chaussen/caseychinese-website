@@ -193,7 +193,7 @@
  ],
  "culminating_task": {
   "form": "Planning meeting, then a proposal letter to the principal (180–220 characters), presented with questions",
-  "description": "Groups of four hold a recorded meeting (six to eight minutes) with a chair, a note-taker and a timekeeper: they choose one project (a no-plastic week, a clean-up, sorting bins in every room), decide what, when, who and what is needed, using suggestion, agreement, disagreement and summing-up moves. Each member then writes the proposal letter to the principal: 尊敬的……校长 greeting; the problem with one piece of evidence (from the step 8 summary or the step 11 audit); the plan in order (先……再……); what the school needs to do; thanks; name and date. One member reads the group's best letter to the teacher playing the principal, who asks two questions the group answers. Checklist: the meeting reaches a plan with jobs shared; every member contributes; the letter's parts and respectful register; evidence used; the plan clear and realistic; questions answered.",
+  "description": "Groups of four hold a recorded meeting (six to eight minutes) with a chair, a note-taker and a timekeeper: they choose one project (a no-plastic week, a clean-up, sorting bins in every room), decide what, when, who and what is needed, using suggestion, agreement, disagreement and summing-up moves. Each member then writes the proposal letter to the principal: 尊敬的……校长 greeting; the problem with one piece of evidence (from the item 6 summary or the item 11 audit); the plan in order (先……再……); what the school needs to do; thanks; name and date. One member reads the group's best letter to the teacher playing the principal, who asks two questions the group answers. Checklist: the meeting reaches a plan with jobs shared; every member contributes; the letter's parts and respectful register; evidence used; the plan clear and realistic; questions answered.",
   "evidence_for": [
    "AS2",
    "AS3",
@@ -208,6 +208,22 @@
  "exercise_path": [
   {
    "step": 1,
+   "stage": "understand",
+   "what_students_do": "How is a report built? The text is a short report by Mingming in seven paragraphs. Read it and answer the questions.",
+   "kind": "read_answer",
+   "purpose": "UT",
+   "skill": "读写",
+   "stream": "core",
+   "codes": [
+    "VC2LC8U02/e1",
+    "VC2LC6C03",
+    "VC2LC8U02"
+   ],
+   "builds_on": "B3U6 item 1 (paragraph headings); now a report's structure and its evidence",
+   "spine_step": 7
+  },
+  {
+   "step": 2,
    "stage": "notice",
    "what_students_do": "Listen to an interview. A reporter talks to a panda keeper at a zoo; your teacher reads it twice. Take notes: what do pandas eat, how long do they eat each day, and what threatens them most?",
    "kind": "listen_answer",
@@ -216,13 +232,15 @@
    "stream": "core",
    "codes": [
     "VC2LC8C03/e4",
-    "VC2LC6C03/e3"
+    "VC2LC6C03/e3",
+    "VC2LC8C03",
+    "VC2LC6C03"
    ],
    "builds_on": "B3U6 item 10 (a radio phone-in); now an interview noted for later use",
    "spine_step": 1
   },
   {
-   "step": 2,
+   "step": 3,
    "stage": "notice",
    "what_students_do": "Where does it go? First match each item to its English. Then beside each word write which bin it goes in in Shanghai (A food waste, B recyclable, C hazardous, D other) and which in Melbourne. Which items are sorted differently in the two cities?",
    "kind": "match",
@@ -231,43 +249,65 @@
    "stream": "core",
    "codes": [
     "VC2LC8U02/e9",
-    "VC2LC6U04/e3"
+    "VC2LC8U02",
+    "VC2LC6U04"
    ],
    "builds_on": "B3U2 item 1 (a healthy plate sorted)",
    "spine_step": 2
   },
   {
-   "step": 3,
+   "step": 4,
    "stage": "notice",
-   "what_students_do": "Earth, water or ice? Is the meaning part of each character 土, 氵 or 冫? Choose one. Then say how 氵 and 冫 differ.",
+   "what_students_do": "Earth, water or ice? Is the left-hand part of each character 土, 氵 or 冫? Choose one. Then say how 氵 and 冫 differ, and which character's 冫 has nothing to do with ice.",
    "kind": "choose",
    "purpose": "RC",
    "skill": "读写",
    "stream": "core",
    "codes": [
     "VC2LC8U02/e3",
-    "VC2LC8U01/e5"
+    "VC2LC8U01/e5",
+    "VC2LC8U02",
+    "VC2LC8U01"
    ],
    "builds_on": "B2U3 step 3 (冫 in 冷); B3U6 item 3 (a family of characters); simplified forms (B3U4 item 3)",
    "spine_step": 3
   },
   {
-   "step": 4,
+   "step": 5,
    "stage": "notice",
-   "what_students_do": "One language, several places. Your teacher reads six sentences said by people from different places. Where is each word usually said? Choose from the box.",
+   "what_students_do": "One language, several places. Your teacher reads six sentences in mixed order, each twice. Which two sentences say the same thing? Write their numbers and the word that differs. Finally choose from the box where each word is usually said.",
    "kind": "listen_answer",
    "purpose": "RL",
    "skill": "听说",
    "stream": "L",
    "codes": [
     "VC2LC8C04/e4",
-    "VC2LC6U01/e4"
+    "VC2LC6U01/e4",
+    "VC2LC8C04",
+    "VC2LC6U01"
    ],
    "builds_on": "B3U4 item 2 (普通话, 国语, 华语)",
    "spine_step": 4
   },
   {
-   "step": 5,
+   "step": 6,
+   "stage": "understand",
+   "what_students_do": "An article and an interview. Read this short article on protecting pandas and look again at your notes from item 2. Put the two sources together in a table, then write one sentence that uses both.",
+   "kind": "read_answer",
+   "purpose": "UR",
+   "skill": "读写",
+   "stream": "core",
+   "codes": [
+    "VC2LC8C03/e4",
+    "VC2LC6C03/e3",
+    "VC2LC8C03",
+    "VC2LC6C03"
+   ],
+   "builds_on": "B3U3 item 9 and B3U6 item 7; now a written and a spoken source combined; this unit item 2",
+   "spine_step": 8
+  },
+  {
+   "step": 7,
    "stage": "practise",
    "what_students_do": "Look at the five pictures and write five sentences with 把 about what we do to things. Then say in English how 把 changes the word order.",
    "kind": "write_sentence",
@@ -275,54 +315,26 @@
    "skill": "读写",
    "stream": "core",
    "codes": [
-    "VC2LC8U02/e6"
+    "VC2LC8U02/e6",
+    "VC2LC8U02"
    ],
    "builds_on": "B3U6 item 6; first written practice of 把, met in the B3U5 and B3U7 课文",
    "spine_step": 5
   },
   {
-   "step": 6,
+   "step": 8,
    "stage": "practise",
-   "what_students_do": "Clean-up day. These are the five steps of our class clean-up, out of order. Use 先, 再, 然后, 最后 and the meaning to put them in order.",
-   "kind": "reorder",
+   "what_students_do": "Clean-up day. These five steps are in order, but three do not use 把. Rewrite the three starred steps with 把, then read all five aloud.",
+   "kind": "write_sentence",
    "purpose": "FG",
    "skill": "读写",
    "stream": "core",
    "codes": [
-    "VC2LC8U02/e7"
+    "VC2LC8U02/e7",
+    "VC2LC8U02"
    ],
-   "builds_on": "B3U2 item 14 (sequence in a recipe); now ordered by the sequence words themselves",
+   "builds_on": "B3U2 item 14 (sequence words added to a recipe); this unit item 7 (first 把 sentences); now 把 inside a procedure",
    "spine_step": 6
-  },
-  {
-   "step": 7,
-   "stage": "understand",
-   "what_students_do": "How is a report built? The text is a short report by Mingming in seven paragraphs. Read it and answer the questions.",
-   "kind": "read_answer",
-   "purpose": "UT",
-   "skill": "读写",
-   "stream": "core",
-   "codes": [
-    "VC2LC6C03",
-    "VC2LC8U02/e1"
-   ],
-   "builds_on": "B3U6 item 1 (paragraph headings); now a report's structure and its evidence",
-   "spine_step": 7
-  },
-  {
-   "step": 8,
-   "stage": "understand",
-   "what_students_do": "An article and an interview. Read this short article on protecting pandas and look again at your notes from item 1. Put the two sources together in a table, then write one sentence that uses both.",
-   "kind": "read_answer",
-   "purpose": "UR",
-   "skill": "读写",
-   "stream": "core",
-   "codes": [
-    "VC2LC8C03/e4",
-    "VC2LC6C03/e3"
-   ],
-   "builds_on": "B3U3 item 9 and B3U6 item 7; now a written and a spoken source combined; this unit item 1",
-   "spine_step": 8
   },
   {
    "step": 9,
@@ -334,7 +346,9 @@
    "stream": "L",
    "codes": [
     "VC2LC6U04/e3",
-    "VC2LC8C03/e3"
+    "VC2LC8C03/e3",
+    "VC2LC6U04",
+    "VC2LC8C03"
    ],
    "builds_on": "B2U5 step 11 (the Country we live on); B3U6 item 4 (loan words by sound or meaning)",
    "spine_step": 9
@@ -349,23 +363,25 @@
    "stream": "core",
    "codes": [
     "VC2LC8C03/e2",
-    "VC2LC6U04/e3"
+    "VC2LC8C03",
+    "VC2LC6U04"
    ],
-   "builds_on": "this unit item 8",
+   "builds_on": "this unit item 6",
    "spine_step": 10
   },
   {
    "step": 11,
    "stage": "guided use",
-   "what_students_do": "Rubbish audit. In pairs, go through a bag of rubbish picture cards one by one, following the rules in item 2: which bin does each go in? Give reasons for the hard ones; when you disagree, say 不对吧，…….",
+   "what_students_do": "Rubbish audit. In pairs, go through a bag of rubbish picture cards one by one, following the rules in item 3: which bin does each go in? Give reasons for the hard ones; when you disagree, say 不对吧，…….",
    "kind": "ask_answer",
    "purpose": "SI",
    "skill": "听说",
    "stream": "core",
    "codes": [
-    "VC2LC6C02/e4"
+    "VC2LC6C02/e4",
+    "VC2LC6C02"
    ],
-   "builds_on": "this unit item 2; B3U6 item 12 (debate moves)",
+   "builds_on": "this unit item 3; B3U6 item 12 (debate moves)",
    "spine_step": 11
   },
   {
@@ -378,14 +394,16 @@
    "stream": "core",
    "codes": [
     "VC2LC8C02/e1",
-    "VC2LC8C01/e3"
+    "VC2LC8C01/e3",
+    "VC2LC8C02",
+    "VC2LC8C01"
    ],
    "builds_on": "B3U3 item 15 (polite disagreement); B3U2 item 15 (sharing jobs)",
    "spine_step": 12
   },
   {
    "step": 13,
-   "stage": "guided use",
+   "stage": "notice",
    "what_students_do": "Take the minutes. Your teacher reads a group meeting with four speakers, twice. Write the decisions in four lines, as the chair summed up in item 12.",
    "kind": "listen_answer",
    "purpose": "UL",
@@ -393,6 +411,7 @@
    "stream": "core",
    "codes": [
     "VC2LC8C03/e2",
+    "VC2LC8C03",
     "VC2LC8C05"
    ],
    "builds_on": "this unit item 12",
@@ -409,7 +428,7 @@
    "codes": [
     "VC2LC8C05"
    ],
-   "builds_on": "this unit item 7 (evidence in a report)",
+   "builds_on": "this unit item 1 (evidence in a report)",
    "spine_step": 14
   },
   {
@@ -421,23 +440,27 @@
    "skill": "读写",
    "stream": "core",
    "codes": [
-    "VC2LC8U02/e8",
-    "VC2LC6U02/e1"
+    "VC2LC8C04/e2",
+    "VC2LC6U02/e1",
+    "VC2LC8U02",
+    "VC2LC6U02",
+    "VC2LC8C04"
    ],
    "builds_on": "B3U4 item 10 (an email's parts); now a change of register",
    "spine_step": 15
   },
   {
    "step": 16,
-   "stage": "freer use",
+   "stage": "guided use",
    "what_students_do": "The meeting (six to eight minutes, recorded). In fours: a chair, a note-taker, a timekeeper and a member. Choose one project (a no-plastic-bag week, a clean-up day, sorting bins in every classroom) and decide what, when, who and what is needed. Use the meeting moves from item 12; the note-taker writes the minutes as in item 13.",
    "kind": "ask_answer",
    "purpose": "SI",
    "skill": "听说",
    "stream": "core",
    "codes": [
+    "VC2LC6C02/e4",
     "VC2LC8C02",
-    "VC2LC6C02/e4"
+    "VC2LC6C02"
    ],
    "builds_on": "this unit items 11, 12 and 13",
    "spine_step": 16
@@ -445,17 +468,19 @@
   {
    "step": 17,
    "stage": "freer use",
-   "what_students_do": "Write a proposal letter to the principal (180 to 220 characters), using the decision from the meeting in item 16, evidence from item 8 or item 14, and the respectful language from item 15. Include: greeting line, hello, the problem with one piece of evidence, your plan (先……再……), what you hope the school will do, thanks, name and date.",
+   "what_students_do": "Write a proposal letter to the principal (180 to 220 characters), using the decision from the meeting in item 16, evidence from item 6 or item 14, and the respectful language from item 15. Include: greeting line, hello, the problem with one piece of evidence, your plan (先……再……), what you hope the school will do, thanks, name and date.",
    "kind": "write_paragraph",
    "purpose": "WT",
    "skill": "读写",
    "stream": "core",
    "codes": [
+    "VC2LC8C04/e2",
+    "VC2LC8U02/e1",
     "VC2LC8C05",
-    "VC2LC8U02/e8",
-    "VC2LC8U02/e1"
+    "VC2LC8U02",
+    "VC2LC8C04"
    ],
-   "builds_on": "B3U4 item 16 (parts of a letter); this unit items 8, 14, 15 and 16",
+   "builds_on": "B3U4 item 16 (parts of a letter); this unit items 6, 14, 15 and 16",
    "spine_step": 17
   },
   {
@@ -715,6 +740,19 @@
   {
    "n": 1,
    "step": 1,
+   "spine_step": 7,
+   "codes": [
+    "VC2LC6C03",
+    "VC2LC8U02"
+   ],
+   "elaborations": [
+    "VC2LC8U02/e1"
+   ],
+   "builds_on": "B3U6 item 1 (paragraph headings); now a report's structure and its evidence"
+  },
+  {
+   "n": 2,
+   "step": 2,
    "spine_step": 1,
    "codes": [
     "VC2LC8C03",
@@ -727,22 +765,21 @@
    "builds_on": "B3U6 item 10 (a radio phone-in); now an interview noted for later use"
   },
   {
-   "n": 2,
-   "step": 2,
+   "n": 3,
+   "step": 3,
    "spine_step": 2,
    "codes": [
     "VC2LC8U02",
     "VC2LC6U04"
    ],
    "elaborations": [
-    "VC2LC8U02/e9",
-    "VC2LC6U04/e3"
+    "VC2LC8U02/e9"
    ],
    "builds_on": "B3U2 item 1 (a healthy plate sorted)"
   },
   {
-   "n": 3,
-   "step": 3,
+   "n": 4,
+   "step": 4,
    "spine_step": 3,
    "codes": [
     "VC2LC8U02",
@@ -755,8 +792,8 @@
    "builds_on": "B2U3 step 3 (冫 in 冷); B3U6 item 3 (a family of characters); simplified forms (B3U4 item 3)"
   },
   {
-   "n": 4,
-   "step": 4,
+   "n": 5,
+   "step": 5,
    "spine_step": 4,
    "codes": [
     "VC2LC8C04",
@@ -769,8 +806,22 @@
    "builds_on": "B3U4 item 2 (普通话, 国语, 华语)"
   },
   {
-   "n": 5,
-   "step": 5,
+   "n": 6,
+   "step": 6,
+   "spine_step": 8,
+   "codes": [
+    "VC2LC8C03",
+    "VC2LC6C03"
+   ],
+   "elaborations": [
+    "VC2LC8C03/e4",
+    "VC2LC6C03/e3"
+   ],
+   "builds_on": "B3U3 item 9 and B3U6 item 7; now a written and a spoken source combined; this unit item 2"
+  },
+  {
+   "n": 7,
+   "step": 7,
    "spine_step": 5,
    "codes": [
     "VC2LC8U02"
@@ -781,8 +832,8 @@
    "builds_on": "B3U6 item 6; first written practice of 把, met in the B3U5 and B3U7 课文"
   },
   {
-   "n": 6,
-   "step": 6,
+   "n": 8,
+   "step": 8,
    "spine_step": 6,
    "codes": [
     "VC2LC8U02"
@@ -790,34 +841,7 @@
    "elaborations": [
     "VC2LC8U02/e7"
    ],
-   "builds_on": "B3U2 item 14 (sequence in a recipe); now ordered by the sequence words themselves"
-  },
-  {
-   "n": 7,
-   "step": 7,
-   "spine_step": 7,
-   "codes": [
-    "VC2LC6C03",
-    "VC2LC8U02"
-   ],
-   "elaborations": [
-    "VC2LC8U02/e1"
-   ],
-   "builds_on": "B3U6 item 1 (paragraph headings); now a report's structure and its evidence"
-  },
-  {
-   "n": 8,
-   "step": 8,
-   "spine_step": 8,
-   "codes": [
-    "VC2LC8C03",
-    "VC2LC6C03"
-   ],
-   "elaborations": [
-    "VC2LC8C03/e4",
-    "VC2LC6C03/e3"
-   ],
-   "builds_on": "B3U3 item 9 and B3U6 item 7; now a written and a spoken source combined; this unit item 1"
+   "builds_on": "B3U2 item 14 (sequence words added to a recipe); this unit item 7 (first 把 sentences); now 把 inside a procedure"
   },
   {
    "n": 9,
@@ -842,10 +866,9 @@
     "VC2LC6U04"
    ],
    "elaborations": [
-    "VC2LC8C03/e2",
-    "VC2LC6U04/e3"
+    "VC2LC8C03/e2"
    ],
-   "builds_on": "this unit item 8"
+   "builds_on": "this unit item 6"
   },
   {
    "n": 11,
@@ -857,7 +880,7 @@
    "elaborations": [
     "VC2LC6C02/e4"
    ],
-   "builds_on": "this unit item 2; B3U6 item 12 (debate moves)"
+   "builds_on": "this unit item 3; B3U6 item 12 (debate moves)"
   },
   {
    "n": 12,
@@ -894,7 +917,7 @@
     "VC2LC8C05"
    ],
    "elaborations": [],
-   "builds_on": "this unit item 7 (evidence in a report)"
+   "builds_on": "this unit item 1 (evidence in a report)"
   },
   {
    "n": 15,
@@ -902,10 +925,11 @@
    "spine_step": 15,
    "codes": [
     "VC2LC8U02",
-    "VC2LC6U02"
+    "VC2LC6U02",
+    "VC2LC8C04"
    ],
    "elaborations": [
-    "VC2LC8U02/e8",
+    "VC2LC8C04/e2",
     "VC2LC6U02/e1"
    ],
    "builds_on": "B3U4 item 10 (an email's parts); now a change of register"
@@ -929,13 +953,14 @@
    "spine_step": 17,
    "codes": [
     "VC2LC8C05",
-    "VC2LC8U02"
+    "VC2LC8U02",
+    "VC2LC8C04"
    ],
    "elaborations": [
-    "VC2LC8U02/e8",
+    "VC2LC8C04/e2",
     "VC2LC8U02/e1"
    ],
-   "builds_on": "B3U4 item 16 (parts of a letter); this unit items 8, 14, 15 and 16"
+   "builds_on": "B3U4 item 16 (parts of a letter); this unit items 6, 14, 15 and 16"
   },
   {
    "n": 18,
@@ -957,7 +982,8 @@
   "Item 9 adds 袋熊 (wombat) and 回旋镖 (boomerang) so the item has five pairs; answer note names the Wurundjeri Woi-wurrung of the Kulin Nation with the City of Melbourne's Chinese forms, and Birrarung in English only.",
   "Item 16 (the meeting) opens with an Acknowledgement of Country for the school in Casey: 我们向这片土地的传统主人布努隆（Bunurong）人致敬，也向他们过去和现在的长老致敬。",
   "Activity 一个星期，不要塑料袋 kept; one step reworded (也听他的三样 → 也听一听同桌的三样: no gender is guessed for a partner).",
-  "Speaking model rewritten as a chair summing up a meeting (decision, who does what, closing), the move the culminating meeting needs; the old model retold the 课文."
+  "Speaking model rewritten as a chair summing up a meeting (decision, who does what, closing), the move the culminating meeting needs; the old model retold the 课文.",
+  "Run 5 fix: unit now opens from the 课文 (old item 7 → item 1) and the two 把 practice items follow the combined reading (order: old 7,1,2,3,4,8,5,6,9-18); 把 procedure item (now 8) rewrites three steps with 把 instead of ordering cards; region item (now 5) pairs sentences heard; meaning-part item (now 4) asks for the left-hand part and the 净 exception; plastic-bag item 10 Q1 has a new job; model letter signed by Year 6; i-can line on 氵/冫 replaces the stream-L loanword line; take-home varied."
  ],
  "text_changes_done": [
   "Article on panda protection (about 120 characters: provinces, logging and roads, reserves, more than 1,800 wild pandas) as the passage of item 8; panda keeper interview (about 110 characters) in item 1 script_zh.",

@@ -422,7 +422,8 @@
    "purpose": "FG",
    "skill": "读写",
    "codes": [
-    "VC2LC2U04/e4"
+    "VC2LC2U04/e4",
+    "VC2LC2C02/e2"
    ],
    "builds_on": "this unit item 15 (an order heard; now its sentences built); it prepares the written order of item 17",
    "added_run5": true
@@ -626,10 +627,11 @@
    "step": 15,
    "codes": [
     "VC2LC2U04",
-    "VC2LC2C04"
+    "VC2LC2C02"
    ],
    "elaborations": [
-    "VC2LC2U04/e4"
+    "VC2LC2U04/e4",
+    "VC2LC2C02/e2"
    ],
    "builds_on": "this unit item 15 (an order heard; now its sentences built); it prepares the written order of item 17"
   },
@@ -677,5 +679,8 @@
   "item 9 (ask_answer, SI): Pairs offer food with V不V questions (你吃不吃苹果？) and accept or decline politely (不喝，谢谢。请给我两个，谢谢。).",
   "item 11 (read_answer, UR): Read 明明's short recount of lunch at Grandma's and answer what she made and how many each ate; explain 我吃好了 in English.",
   "item 16 (reorder, FG): Order word cards into three café requests (我要两个包子, 请给我一碗面, 我不喝茶) before writing one's own order."
+ ],
+ "fix5_changes_run5": [
+  "Run 5 fix round (review C): item 16 coded C02 (guided activities, shop scenario, e2) in place of C04."
  ]
 }

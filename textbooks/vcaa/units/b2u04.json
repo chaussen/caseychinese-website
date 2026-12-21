@@ -263,6 +263,19 @@
   {
    "step": 5,
    "stage": "notice",
+   "what_students_do": "Phone numbers the Chinese way: hear numbers said as phone numbers, where 一 becomes yāo (幺); write the numbers, then say your own made-up number fast.",
+   "suggested_kind": "listen_point",
+   "purpose": "RL",
+   "skill": "听说",
+   "codes": [
+    "VC2LC4C03/e3",
+    "VC2LC4C02/e3"
+   ],
+   "builds_on": "B2U1 step 1 (numbers and times by ear)"
+  },
+  {
+   "step": 6,
+   "stage": "notice",
    "what_students_do": "Voicemail (teacher-read, about 50 characters): Xiaohong leaves a message; write her name, phone number, the day, the time and the sport.",
    "suggested_kind": "listen_answer",
    "purpose": "UL",
@@ -270,19 +283,7 @@
    "codes": [
     "VC2LC4C03/e3"
    ],
-   "builds_on": "B2U1 step 11 (a phone call with a time)"
-  },
-  {
-   "step": 6,
-   "stage": "notice",
-   "what_students_do": "Phone numbers the Chinese way: hear numbers said as phone numbers, where 一 becomes yāo (幺); write the numbers, then say your own made-up number fast.",
-   "suggested_kind": "listen_point",
-   "purpose": "RL",
-   "skill": "听说",
-   "codes": [
-    "VC2LC4C04/e4"
-   ],
-   "builds_on": "this unit step 5"
+   "builds_on": "this unit step 5 (phone numbers with yāo); B2U1 step 11 (a phone call with a time)"
   },
   {
    "step": 7,
@@ -451,7 +452,9 @@
   "Step 6 prints the three numbers to write; answers are written as numerals after 电话, so that no line starts with a digit.",
   "Step 7 combines three A/B pairs and three picture completions in one choose item, as the record describes; the answer note adds that 不 goes after 得 (跳得不高).",
   "Step 12's race results (50 metres; 8, 9, 10 and 11 seconds) are printed in the item.",
-  "The activity is a relay with 加油 and 该你了, so that 得 and 比 are used in play; the speaking model is the arranging dialogue the culminating task asks for."
+  "The activity is a relay with 加油 and 该你了, so that 得 and 比 are used in play; the speaking model is the arranging dialogue the culminating task asks for.",
+  "Run 5 fix: item 4 prints the rhyme in Pinyin, so the claim U01/e1 (reading lyrics in Pinyin) is met on the page.",
+  "Run 5 fix: items 5 and 6 swapped: the phone-number drill (now item 5) comes before the voicemail (now item 6); item 13 follows item 6. Item 5's claim moved from C04/e4 (属/岁) to C03/e3 and C02/e3."
  ],
  "exercise_map": [
   {
@@ -506,23 +509,25 @@
    "n": 5,
    "step": 5,
    "codes": [
-    "VC2LC4C03"
+    "VC2LC4C03",
+    "VC2LC4C02"
    ],
    "elaborations": [
-    "VC2LC4C03/e3"
+    "VC2LC4C03/e3",
+    "VC2LC4C02/e3"
    ],
-   "builds_on": "B2U1 item 11 (a phone call with a time)"
+   "builds_on": "B2U1 item 1 (numbers and times by ear); now phone numbers with yāo"
   },
   {
    "n": 6,
    "step": 6,
    "codes": [
-    "VC2LC4C04"
+    "VC2LC4C03"
    ],
    "elaborations": [
-    "VC2LC4C04/e4"
+    "VC2LC4C03/e3"
    ],
-   "builds_on": "this unit item 5"
+   "builds_on": "this unit item 5 (phone numbers with yāo); B2U1 item 11 (a phone call with a time)"
   },
   {
    "n": 7,

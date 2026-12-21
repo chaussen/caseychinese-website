@@ -216,23 +216,25 @@
    "stream": "core",
    "codes": [
     "VC2LC8U01/e3",
-    "VC2LC8C03/e2"
+    "VC2LC8C03/e2",
+    "VC2LC8U01",
+    "VC2LC8C03"
    ],
    "builds_on": "B3U1 item 10 (a voicemail); now unfamiliar voices at station speed",
    "spine_step": 1
   },
   {
    "step": 2,
-   "stage": "notice",
-   "what_students_do": "Books closed. Listen to the text. In order, write each part of the family's trip: from where to where, how they travelled and how long it took.",
-   "kind": "listen_answer",
-   "purpose": "UL",
-   "skill": "听说",
+   "stage": "understand",
+   "what_students_do": "Read the text on your own. On the map, draw each part of the family's trip in order and write on each line how they travelled and how long it took.",
+   "kind": "read_answer",
+   "purpose": "UT",
+   "skill": "读写",
    "stream": "core",
    "codes": [
     "VC2LC6C03"
    ],
-   "builds_on": "B3U1 item 1 (a route heard and drawn); now a whole journey in stages with times",
+   "builds_on": "B3U1 item 1 (a route heard and drawn); now a whole journey read and mapped in stages with times",
    "spine_step": 2
   },
   {
@@ -244,7 +246,8 @@
    "skill": "读写",
    "stream": "core",
    "codes": [
-    "VC2LC6U02/e5"
+    "VC2LC6U02/e5",
+    "VC2LC6U02"
    ],
    "builds_on": "B2U4 step 2 (打 or 踢); now verbs of travel",
    "spine_step": 3
@@ -259,7 +262,9 @@
    "stream": "core",
    "codes": [
     "VC2LC8U01/e5",
-    "VC2LC8U02/e3"
+    "VC2LC8U02/e3",
+    "VC2LC8U01",
+    "VC2LC8U02"
    ],
    "builds_on": "B3U2 item 2 (meaning part and sound part); now the meaning part guessed in a sentence",
    "spine_step": 4
@@ -273,27 +278,14 @@
    "skill": "读写",
    "stream": "core",
    "codes": [
-    "VC2LC8U03/e1"
+    "VC2LC8U03/e1",
+    "VC2LC8U03"
    ],
    "builds_on": "B2U4 step 8 (time and company before the action); now time, means and place against English",
    "spine_step": 5
   },
   {
    "step": 6,
-   "stage": "practise",
-   "what_students_do": "Four ways from Shanghai to Hangzhou — fast train: 1 hour, 75 yuan; ordinary train: 2.5 hours, 30 yuan; coach: 3 hours, 60 yuan; car: 2.5 hours, about 200 yuan. Use these figures to write four comparisons with 比 and 没有……那么…….",
-   "kind": "write_sentence",
-   "purpose": "FG",
-   "skill": "读写",
-   "stream": "core",
-   "codes": [
-    "VC2LC6U02/e9"
-   ],
-   "builds_on": "B2U8 step 5 (比 with a describing word); now 没有……那么 from figures",
-   "spine_step": 6
-  },
-  {
-   "step": 7,
    "stage": "understand",
    "what_students_do": "Find the proof. Are these five statements about the text right or wrong? Copy the sentence from the text that shows it.",
    "kind": "read_answer",
@@ -303,8 +295,23 @@
    "codes": [
     "VC2LC6C03"
    ],
-   "builds_on": "this unit item 2 (the 课文 heard); now read for proof",
+   "builds_on": "this unit item 2 (the trip read and mapped); now read again for proof",
    "spine_step": 7
+  },
+  {
+   "step": 7,
+   "stage": "practise",
+   "what_students_do": "Four ways from Shanghai to Hangzhou — fast train: 1 hour, 75 yuan; ordinary train: 2.5 hours, 30 yuan; coach: 3 hours, 60 yuan; car: 2.5 hours, about 200 yuan. Use these figures to write four comparisons with 比 and 没有……那么…….",
+   "kind": "write_sentence",
+   "purpose": "FG",
+   "skill": "读写",
+   "stream": "core",
+   "codes": [
+    "VC2LC8C02/e3",
+    "VC2LC8C02"
+   ],
+   "builds_on": "B2U8 step 5 (比 with a describing word); now 没有……那么 from figures",
+   "spine_step": 6
   },
   {
    "step": 8,
@@ -315,7 +322,8 @@
    "skill": "读写",
    "stream": "core",
    "codes": [
-    "VC2LC8U02/e5"
+    "VC2LC8U02/e5",
+    "VC2LC8U02"
    ],
    "builds_on": "B3U2 item 18 (diary with 了); now 了 and 过 compared",
    "spine_step": 8
@@ -330,7 +338,8 @@
    "stream": "core",
    "codes": [
     "VC2LC8C03/e9",
-    "VC2LC8C03/e6"
+    "VC2LC8C03/e6",
+    "VC2LC8C03"
    ],
    "builds_on": "B2U1 step 10 and B3U1 item 9; first use of two different texts to answer one question",
    "spine_step": 9
@@ -345,7 +354,9 @@
    "stream": "L",
    "codes": [
     "VC2LC8C03/e2",
-    "VC2LC6U04/e4"
+    "VC2LC6C02/e3",
+    "VC2LC8C03",
+    "VC2LC6C02"
    ],
    "builds_on": "this unit item 9 (a timetable read); now a metro map with a change",
    "spine_step": 10
@@ -360,7 +371,9 @@
    "stream": "core",
    "codes": [
     "VC2LC8C01/e3",
-    "VC2LC6C02/e6"
+    "VC2LC6C02/e6",
+    "VC2LC8C01",
+    "VC2LC6C02"
    ],
    "builds_on": "B2U6 culminating (market); this unit item 9 (the timetable)",
    "spine_step": 11
@@ -368,14 +381,16 @@
   {
    "step": 12,
    "stage": "guided use",
-   "what_students_do": "A crowded train. In pairs, act it out: an older person gets on the metro and there are no seats, so you stand and offer yours. Act it first in Chinese, then once in English as it might happen on a Melbourne train or tram. Afterwards say what was the same and what was different.",
+   "what_students_do": "A crowded train. In pairs, act it out: an older person gets on the metro and there are no seats, so you stand and offer yours. Only the first line is given; make up the older person's reply and your answer. Act it first in Chinese, then once in English as it might happen on a Melbourne train or tram. Afterwards say what was the same and what was different.",
    "kind": "ask_answer",
    "purpose": "SI",
    "skill": "听说",
    "stream": "core",
    "codes": [
     "VC2LC6U04/e4",
-    "VC2LC6U02/e1"
+    "VC2LC6U02/e1",
+    "VC2LC6U04",
+    "VC2LC6U02"
    ],
    "builds_on": "B3U1 item 5 (addressing neighbours); culture box (metro)",
    "spine_step": 12
@@ -390,7 +405,9 @@
    "stream": "core",
    "codes": [
     "VC2LC8C01/e4",
-    "VC2LC8U02/e5"
+    "VC2LC8U02/e5",
+    "VC2LC8C01",
+    "VC2LC8U02"
    ],
    "builds_on": "this unit item 8 (过)",
    "spine_step": 13
@@ -405,7 +422,9 @@
    "stream": "L",
    "codes": [
     "VC2LC8C03/e9",
-    "VC2LC8U02/e1"
+    "VC2LC8U02/e1",
+    "VC2LC8C03",
+    "VC2LC8U02"
    ],
    "builds_on": "this unit items 8 and 9 (journal and brochure)",
    "spine_step": 14
@@ -420,14 +439,16 @@
    "stream": "core",
    "codes": [
     "VC2LC8C02/e1",
-    "VC2LC6C02/e4"
+    "VC2LC6C02/e4",
+    "VC2LC8C02",
+    "VC2LC6C02"
    ],
    "builds_on": "B3U2 item 15 (agreeing jobs); now opposing wishes",
    "spine_step": 15
   },
   {
    "step": 16,
-   "stage": "freer use",
+   "stage": "guided use",
    "what_students_do": "Plan a three-day trip together. In pairs, starting from Shanghai, plan three days in Hangzhou and Suzhou. Read the brochure and timetable below; each of you also takes a role card saying what you most want to do. You want different things, so negotiate: disagree politely at least once and agree on a plan you both accept, within the budget. Use the polite ways of saying no from item 15.",
    "kind": "ask_answer",
    "purpose": "SI",
@@ -436,7 +457,10 @@
    "codes": [
     "VC2LC8C02/e1",
     "VC2LC6C02/e6",
-    "VC2LC8C03/e6"
+    "VC2LC8C03/e6",
+    "VC2LC8C02",
+    "VC2LC6C02",
+    "VC2LC8C03"
    ],
    "builds_on": "this unit items 9, 11 and 15",
    "spine_step": 16
@@ -451,7 +475,9 @@
    "stream": "core",
    "codes": [
     "VC2LC8C03/e6",
-    "VC2LC8C05/e7"
+    "VC2LC8C05/e7",
+    "VC2LC8C03",
+    "VC2LC8C05"
    ],
    "builds_on": "this unit item 16",
    "spine_step": 17
@@ -466,7 +492,9 @@
    "stream": "core",
    "codes": [
     "VC2LC8C05/e7",
-    "VC2LC8C01/e2"
+    "VC2LC8C01/e2",
+    "VC2LC8C05",
+    "VC2LC8C01"
    ],
    "builds_on": "this unit item 17",
    "spine_step": 18
@@ -731,7 +759,7 @@
     "VC2LC6C03"
    ],
    "elaborations": [],
-   "builds_on": "B3U1 item 1 (a route heard and drawn); now a whole journey in stages with times"
+   "builds_on": "B3U1 item 1 (a route heard and drawn); now a whole journey read and mapped in stages with times"
   },
   {
    "n": 3,
@@ -774,24 +802,24 @@
   {
    "n": 6,
    "step": 6,
-   "spine_step": 6,
-   "codes": [
-    "VC2LC6U02"
-   ],
-   "elaborations": [
-    "VC2LC6U02/e9"
-   ],
-   "builds_on": "B2U8 step 5 (比 with a describing word); now 没有……那么 from figures"
-  },
-  {
-   "n": 7,
-   "step": 7,
    "spine_step": 7,
    "codes": [
     "VC2LC6C03"
    ],
    "elaborations": [],
-   "builds_on": "this unit item 2 (the 课文 heard); now read for proof"
+   "builds_on": "this unit item 2 (the trip read and mapped); now read again for proof"
+  },
+  {
+   "n": 7,
+   "step": 7,
+   "spine_step": 6,
+   "codes": [
+    "VC2LC8C02"
+   ],
+   "elaborations": [
+    "VC2LC8C02/e3"
+   ],
+   "builds_on": "B2U8 step 5 (比 with a describing word); now 没有……那么 from figures"
   },
   {
    "n": 8,
@@ -824,11 +852,11 @@
    "spine_step": 10,
    "codes": [
     "VC2LC8C03",
-    "VC2LC6U04"
+    "VC2LC6C02"
    ],
    "elaborations": [
     "VC2LC8C03/e2",
-    "VC2LC6U04/e4"
+    "VC2LC6C02/e3"
    ],
    "builds_on": "this unit item 9 (a timetable read); now a metro map with a change"
   },
@@ -953,7 +981,8 @@
   "Item 9 prints both texts of the practice set (Beijing brochure and Shanghai–Beijing timetable); item 11 (ticket window) uses the same timetable, so it follows item 9.",
   "Item 10 (metro map) and item 14 (postcard, now from Beijing, the practice set) are stream L.",
   "Item 16 prints the culminating brochure and timetable (Hangzhou, Suzhou) as its lines, since ask_answer items print stems as lines; the role cards stay with the teacher (answer note).",
-  "Activity 出发！ kept (airport role-play: it does not repeat an exercise). Speaking model rewritten as a one-minute pitch for the Beijing practice trip, so it models item 18 without giving away the Hangzhou–Suzhou plan."
+  "Activity 出发！ kept (airport role-play: it does not repeat an exercise). Speaking model rewritten as a one-minute pitch for the Beijing practice trip, so it models item 18 without giving away the Hangzhou–Suzhou plan.",
+  "Run 5 fix: item 2 is now read on one's own and mapped (UT), so the unit no longer opens with the 课文 heard; items 6 and 7 swapped (find the proof before the 比 practice); item 12 prints only the first line; speaking-model total corrected to 670 yuan; recite day varied; listen-speak day 3 now HS with 过."
  ],
  "text_changes_done": [
   "明明的旅行日记 (one dated entry, about 120 characters, with 了 and 过) as the passage of item 8.",

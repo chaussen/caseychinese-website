@@ -197,7 +197,7 @@
  ],
  "culminating_task": {
   "form": "Class blog: a blog post with a view and reasons, comments exchanged with classmates, and a one-minute vlog version",
-  "description": "Each student (1) publishes on the class blog (paper or a class page) a post of 150–180 characters on 小学生能不能带手机上学？ or 每天上网多长时间最好？: a title, their view in the first lines, two reasons each with an example (比如……), one 可是 that admits the other side, and a question to readers; (2) reads two classmates' posts, responds aloud to each writer (我同意你说的……，可是……) and then writes a comment of 40–60 characters on each that names the writer's point and agrees or disagrees with a reason; (3) records a one-minute vlog of the post, speaking to camera, not reading. Checklist: post has its parts and stays on one view; reasons supported; the comments show the other post was understood (its point named correctly); typed characters correct (no homophone slips); the vlog is clear and fluent.",
+  "description": "Each student (1) publishes on the class blog (paper or a class page) a post of 150–180 characters on 小学生能不能带手机上学？ or 每天上网多长时间最好？: a title, their view in the first lines, two reasons each with an example (比如……), one 可是 that admits the other side, and a question to readers; (2) reads two classmates' posts, responds aloud to each writer (我同意你说的……，可是……) and then writes a comment of 40–60 characters on each that names the writer's point and agrees or disagrees with a reason; (3) records a one-minute vlog of the post, speaking to camera, not reading. Checklist: post has its parts and stays on one view; reasons supported; the comments show the other post was understood (its point named correctly); typed characters correct (no homophone slips), and, asked about one character in the post that shares a sound part with others (请/清/情/晴, 他/她/它), the writer names the part that gives the meaning and the part that gives the sound; the vlog is clear and fluent.",
   "evidence_for": [
    "AS3",
    "AS5",
@@ -206,36 +206,38 @@
    "VC2LC8C01/e2",
    "VC2LC8C03",
    "VC2LC8C05/e4",
-   "VC2LC8U02/e5"
+   "VC2LC8U02"
   ],
   "builds_on": "B3U4 email (writing to one reader and answering her questions); now writing for many readers who answer back, and answering their views in turn."
  },
  "exercise_path": [
   {
    "step": 1,
-   "stage": "notice",
-   "what_students_do": "What is each paragraph about? The text has seven paragraphs. Read it through, then match each paragraph to a heading.",
-   "kind": "match",
+   "stage": "understand",
+   "what_students_do": "What is each paragraph about? The text has seven paragraphs. Read it through, then write the paragraph number after each heading.",
+   "kind": "choose",
    "purpose": "UT",
    "skill": "读写",
    "stream": "core",
    "codes": [
+    "VC2LC8U02/e1",
     "VC2LC6C03",
-    "VC2LC8U02/e1"
+    "VC2LC8U02"
    ],
-   "builds_on": "B3U4 item 7 (true or false on the 课文); first reading of a 课文 by its structure",
+   "builds_on": "B3U4 item 6 (true or false on the 课文); first reading of a 课文 by its structure",
    "spine_step": 1
   },
   {
    "step": 2,
-   "stage": "notice",
-   "what_students_do": "The 电 family. Look at the six pictures and complete each word after 电 with 脑, 视, 话, 影, 车 or 子邮件. Then say what 电 adds to each word, and what the second part means on its own.",
+   "stage": "practise",
+   "what_students_do": "The 电 family. Look at the six pictures and complete each word after 电 with 话, 车, 子邮件, 脑, 影 or 视. Then say what 电 adds to each word, and what the second part means on its own.",
    "kind": "fill_blank",
    "purpose": "FW",
    "skill": "读写",
    "stream": "core",
    "codes": [
-    "VC2LC6U02/e7"
+    "VC2LC6U02/e7",
+    "VC2LC6U02"
    ],
    "builds_on": "B2U3 step 6 (weather words built from parts)",
    "spine_step": 2
@@ -250,7 +252,9 @@
    "stream": "core",
    "codes": [
     "VC2LC8U01/e4",
-    "VC2LC8U02/e3"
+    "VC2LC8U02/e3",
+    "VC2LC8U01",
+    "VC2LC8U02"
    ],
    "builds_on": "B3U2 item 2 (饣 with 反 for sound); B3U5 item 3 (guess, then check); now one sound part across six characters",
    "spine_step": 3
@@ -258,13 +262,14 @@
   {
    "step": 4,
    "stage": "notice",
-   "what_students_do": "Words from other languages. Your teacher reads six words. Say what each is in English, then choose: does the Chinese copy the sound (音), the meaning (意), or both (音＋意)?",
+   "what_students_do": "Words from other languages. Your teacher reads six words, each twice. Write what each is in English, then choose: does the Chinese copy the sound (音), the meaning (意), or both (音＋意)? Afterwards check against the characters your teacher writes up.",
    "kind": "listen_answer",
    "purpose": "RL",
    "skill": "听说",
    "stream": "L",
    "codes": [
-    "VC2LC8U03/e4"
+    "VC2LC8U03/e4",
+    "VC2LC8U03"
    ],
    "builds_on": "B1U6 step 2 (咖啡, 可乐); now names and foods, sorted by how they were borrowed",
    "spine_step": 4
@@ -279,7 +284,9 @@
    "stream": "core",
    "codes": [
     "VC2LC6U02/e5",
-    "VC2LC6C02/e1"
+    "VC2LC6C02/e1",
+    "VC2LC6U02",
+    "VC2LC6C02"
    ],
    "builds_on": "B2U8 step 6 (会 and 不会)",
    "spine_step": 5
@@ -287,13 +294,14 @@
   {
    "step": 6,
    "stage": "practise",
-   "what_students_do": "Look at a picture of a family in the living room one evening and write six sentences: three with 有的……，有的…… and three with ……的时候，…….",
+   "what_students_do": "Look at a picture of a family in the living room one evening and write six sentences: three with 有的……，有的…… and three with 一边……，一边…….",
    "kind": "write_sentence",
    "purpose": "FG",
    "skill": "读写",
    "stream": "core",
    "codes": [
-    "VC2LC8U02/e7"
+    "VC2LC8U02/e7",
+    "VC2LC8U02"
    ],
    "builds_on": "B3U5 item 5 (story connectives)",
    "spine_step": 6
@@ -308,7 +316,7 @@
    "stream": "core",
    "codes": [
     "VC2LC8C03/e4",
-    "VC2LC8U02/e5"
+    "VC2LC8C03"
    ],
    "builds_on": "B3U3 item 9 (two texts for one question); now two opinions",
    "spine_step": 7
@@ -322,7 +330,8 @@
    "skill": "读写",
    "stream": "L",
    "codes": [
-    "VC2LC6C04/e1"
+    "VC2LC6C04/e1",
+    "VC2LC6C04"
    ],
    "builds_on": "B3U4 item 11 (words that do not translate)",
    "spine_step": 8
@@ -337,14 +346,16 @@
    "stream": "core",
    "codes": [
     "VC2LC8U04/e2",
-    "VC2LC8U02/e6"
+    "VC2LC8U02/e6",
+    "VC2LC8U04",
+    "VC2LC8U02"
    ],
    "builds_on": "this unit item 7 (writing for readers); B3U2 item 12 (您 to an elder)",
    "spine_step": 9
   },
   {
    "step": 10,
-   "stage": "understand",
+   "stage": "notice",
    "what_students_do": "A radio phone-in on how long primary students should be online each day. Your teacher reads three callers, twice. Write down each caller's view and one reason. Then say whose view is close to Xiaodong's blog in item 7, and whose to Wenwen's.",
    "kind": "listen_answer",
    "purpose": "UL",
@@ -352,7 +363,8 @@
    "stream": "core",
    "codes": [
     "VC2LC8C03/e2",
-    "VC2LC8C03/e4"
+    "VC2LC8C03/e4",
+    "VC2LC8C03"
    ],
    "builds_on": "this unit item 7",
    "spine_step": 10
@@ -366,7 +378,8 @@
    "skill": "听说",
    "stream": "core",
    "codes": [
-    "VC2LC8C01/e1"
+    "VC2LC8C01/e1",
+    "VC2LC8C01"
    ],
    "builds_on": "B2U3 step 15 (season survey); now with a judgement",
    "spine_step": 11
@@ -381,23 +394,28 @@
    "stream": "core",
    "codes": [
     "VC2LC6C02/e4",
-    "VC2LC8C01/e2"
+    "VC2LC8C01/e2",
+    "VC2LC6C02",
+    "VC2LC8C01"
    ],
    "builds_on": "B3U4 item 12 (where would you rather live)",
    "spine_step": 12
   },
   {
    "step": 13,
-   "stage": "guided use",
+   "stage": "practise",
    "what_students_do": "Type it. On a computer or phone, type the four sentences below with a pinyin keyboard, then write them in your book. When you type tā, do you choose 他, 她 or 它? Why does speech not need to choose? Fix any wrong homophone the keyboard offers.",
    "kind": "write_sentence",
-   "purpose": "WS",
+   "purpose": "WP",
    "skill": "读写",
    "stream": "core",
    "codes": [
     "VC2LC6U02/e10",
     "VC2LC8U02/e2",
-    "VC2LC8U04/e4"
+    "VC2LC8U04/e4",
+    "VC2LC6U02",
+    "VC2LC8U02",
+    "VC2LC8U04"
    ],
    "builds_on": "B3U4 item 14 (squares and marks by hand); now the keyboard",
    "spine_step": 13
@@ -412,7 +430,9 @@
    "stream": "core",
    "codes": [
     "VC2LC8C01/e2",
-    "VC2LC8U02/e1"
+    "VC2LC8U02/e1",
+    "VC2LC8C01",
+    "VC2LC8U02"
    ],
    "builds_on": "this unit item 7",
    "spine_step": 14
@@ -427,15 +447,17 @@
    "stream": "core",
    "codes": [
     "VC2LC8C05/e4",
-    "VC2LC8U02/e5",
-    "VC2LC6U02/e10"
+    "VC2LC6U02/e10",
+    "VC2LC8C05",
+    "VC2LC8U02",
+    "VC2LC6U02"
    ],
    "builds_on": "this unit items 13 and 14",
    "spine_step": 15
   },
   {
    "step": 16,
-   "stage": "freer use",
+   "stage": "guided use",
    "what_students_do": "Read classmates' posts. Read two posts written for item 15, then find each writer and tell them your response face to face: say their point back to them first, then whether you agree and why.",
    "kind": "ask_answer",
    "purpose": "SI",
@@ -443,6 +465,7 @@
    "stream": "core",
    "codes": [
     "VC2LC8C01/e2",
+    "VC2LC8C01",
     "VC2LC8C03"
    ],
    "builds_on": "this unit items 7 and 12",
@@ -450,7 +473,7 @@
   },
   {
    "step": 17,
-   "stage": "freer use",
+   "stage": "guided use",
    "what_students_do": "Write comments. Write a comment of 40 to 60 characters on each of the two posts you read in item 16: name the writer's point, say whether you agree, and why.",
    "kind": "write_sentence",
    "purpose": "WS",
@@ -458,7 +481,9 @@
    "stream": "core",
    "codes": [
     "VC2LC8C01/e2",
-    "VC2LC8U02/e6"
+    "VC2LC8U02/e6",
+    "VC2LC8C01",
+    "VC2LC8U02"
    ],
    "builds_on": "this unit item 16",
    "spine_step": 17
@@ -473,7 +498,9 @@
    "stream": "core",
    "codes": [
     "VC2LC8C05/e4",
-    "VC2LC6U01/e6"
+    "VC2LC6U01/e6",
+    "VC2LC8C05",
+    "VC2LC6U01"
    ],
    "builds_on": "this unit item 15",
    "spine_step": 18
@@ -730,7 +757,7 @@
    "elaborations": [
     "VC2LC8U02/e1"
    ],
-   "builds_on": "B3U4 item 7 (true or false on the 课文); first reading of a 课文 by its structure"
+   "builds_on": "B3U4 item 6 (true or false on the 课文); first reading of a 课文 by its structure"
   },
   {
    "n": 2,
@@ -801,12 +828,10 @@
    "step": 7,
    "spine_step": 7,
    "codes": [
-    "VC2LC8C03",
-    "VC2LC8U02"
+    "VC2LC8C03"
    ],
    "elaborations": [
-    "VC2LC8C03/e4",
-    "VC2LC8U02/e5"
+    "VC2LC8C03/e4"
    ],
    "builds_on": "B3U3 item 9 (two texts for one question); now two opinions"
   },
@@ -916,7 +941,6 @@
    ],
    "elaborations": [
     "VC2LC8C05/e4",
-    "VC2LC8U02/e5",
     "VC2LC6U02/e10"
    ],
    "builds_on": "this unit items 13 and 14"
@@ -970,11 +994,13 @@
   "Item 8 (machine translation) is stream L and runs on the teacher's computer only (no student accounts), as the record's note asks.",
   "Item 9 uses the WeChat text code [微笑] for the emoji, which prints in any font.",
   "Activity rebuilt as 网上的话可信吗？ (the 课文's two questions applied to six claims); the old activity repeated the survey in item 11.",
-  "Speaking model rewritten as a one-minute vlog on the other blog topic, with reasons, examples, a 可是 and a question to viewers."
+  "Speaking model rewritten as a one-minute vlog on the other blog topic, with reasons, examples, a 可是 and a question to viewers.",
+  "Run 5 fix: 课文 paragraph 3 gains 一边看视频，一边学写字 and item 6 practises 一边……一边 in place of ……的时候 (flag for John: one-clause 课文 change); item 1 is a choose item with headings out of order; item 4 prints no words (write the English heard, then check the characters); item 5 says 您的电脑; item 13 relabelled WP; speaking model reasons no longer copy item 7; item 2 box out of answer order; take-home recite, HD and character days varied; checklist now records character components."
  ],
  "text_changes_done": [
   "Two blog posts on screen time (about 120 characters each, opposite views, two reasons and an example each, a concession and a question to readers) as the passages of item 7.",
   "Group chat of eight lines (88, 3Q, 哈哈, OK, [微笑]) as the passage of item 9.",
-  "Radio phone-in (a host and three callers, about 150 characters) in item 10 script_zh."
+  "Radio phone-in (a host and three callers, about 150 characters) in item 10 script_zh.",
+  "Run 5 fix: paragraph 3 now reads 上网搜中文的故事，一边看视频，一边学写字，有时候跟老师聊一聊。 (one clause, proposed by the author and asked for by the reviewer; John to confirm)."
  ]
 }

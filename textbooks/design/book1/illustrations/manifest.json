@@ -142,7 +142,7 @@
   "E": "cards, icons and spots (no recurring characters)"
  },
  "answer_safety_rule": "Pictures never show answers whose source is not the printed text beside them (listening scripts, pair-work or personal answers, fill-blank/choose items, listen-and-point labels). 课文 and extension scenes illustrate their text faithfully; where that makes a text-stated answer visible it is listed under answer_exposure.",
- "count": 145,
+ "count": 146,
  "reference_sheets": [
   {
    "id": "ref_mingming",
@@ -1130,7 +1130,7 @@
    "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Wide 9:4 panoramic landscape illustration that prints across the full text width (18 cm) but only 8 cm high: every figure in one row or two shallow rows, each face large and clear enough for a child to point at, plain simple background. Characters (draw exactly as described): Mingming, an 8-year-old Australian boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, slim build, friendly open face, wearing a sunny-yellow crew-neck T-shirt, an open navy zip hoodie, navy shorts and white sneakers, with a green backpack; Mingming's dad, a Chinese man about forty, light-golden skin, short neat black hair, rectangular dark-framed glasses, clean-shaven, tall and slim, wearing a navy polo shirt and beige chinos; Mingming's mum, an Anglo-Australian woman about forty, fair skin with light freckles, shoulder-length wavy light-brown hair in a low loose ponytail, grey-green eyes, warm smile, wearing a coral-pink linen shirt, blue jeans and a thin gold necklace; Mingming's older brother, a 12-year-old boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, slightly wavy dark-brown hair, a head taller than Mingming, wearing a grey hoodie and black track pants; Xiaoming, Mingming's little brother, a 3-year-old boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, chubby cheeks, soft straight dark-brown hair with a fringe, wearing a plain orange T-shirt and green shorts; Mingming's grandpa, a Chinese man about seventy, short silver-grey hair, kind lined face, light-golden skin, wearing a brown knitted cardigan over a light-blue collared shirt and grey trousers; Mingming's grandma, a Chinese woman in her late sixties, short permed grey-black hair, light-golden skin, round friendly face, wearing a plum-purple floral blouse and dark trousers; Auntie, Mingming's mum's old classmate, a woman about forty with warm brown skin and shoulder-length curly black hair, gold hoop earrings, wearing a rust-orange scarf and a teal dress; a 7-year-old classmate boy of Chinese heritage, light-golden skin, buzz-cut black hair, round black-framed glasses, wearing a grey T-shirt with a red chest stripe and blue jeans; a 6-year-old classmate girl of Chinese heritage, light-golden skin, black hair in two short pigtails with yellow bobbles, wearing a pink hoodie and black leggings. Scene: At the front of the classroom Mingming proudly points at three large photos pinned to a corkboard. The biggest photo shows his family of five standing together: Dad, Mum, his older brother, Mingming himself and little Xiaoming. The second photo shows Grandpa and Grandma side by side. The third shows Auntie, smiling. Two classmates sit at desks in the foreground, seen from behind, listening. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow",
    "answer_exposure": [
-    "after_tasks 1–2 and exercise 11 item 1: the family photo shows five people and no sister, as the 课文 says."
+    "after_tasks 1–2 and exercise item 12: the family photo shows five people and no sister, as the 课文 says; item 12 asks the child to find those five in its own line drawing."
    ],
    "order": 22,
    "position": "Full text width (both columns), at most 80 mm high: exercise pictures to point at, big group scenes, the front-matter line-up. (课文 scene with many people to find: full width above the text, at most 80 mm high.)"
@@ -5354,6 +5354,65 @@
    ]
   },
   {
+   "id": "b1_u02_ex12_colour_family",
+   "file": "images/b1_u02_ex12_colour_family.png",
+   "unit": 2,
+   "block": "exercises",
+   "anchor": "exercises item 12 (涂一涂，画一画，连一连)",
+   "placement": "wide",
+   "aspect": "9:4",
+   "print_size_mm": [
+    180,
+    80
+   ],
+   "pixel_size": [
+    2126,
+    945
+   ],
+   "size": "2126x945",
+   "gen_batch": "D",
+   "alt_zh": "白描线条画：明明家的人和阿姨站成一排，一共八个人，没有涂颜色。",
+   "alt_en": "Uncoloured line drawing: eight people from Mingming's 课文 stand in one row, in mixed order: Grandma, his older brother, Auntie, Dad, little Xiaoming, Grandpa, Mum and Mingming.",
+   "purpose": "The picture for item 12: after reading 《我的家》 the child colours the five people in Mingming's home, puts a star next to each person the 课文 says is Chinese (Dad, Grandpa, Grandma) and draws a line from Auntie to Mum. Line art only, so the child can colour it; the people stand in mixed order so the picture does not group the answers.",
+   "must_show": [
+    "exactly eight people in one row, full length or head to knee, the same people as the 课文 picture b1_u02_text_scene",
+    "left to right: Grandma, the older brother, Auntie, Dad, little Xiaoming, Grandpa, Mum, Mingming",
+    "each person recognisable by shape alone (Dad's glasses, Grandpa's short grey hair and cardigan, Grandma's short permed hair, Mum's low ponytail, Auntie's curly hair and hoop earrings, the brothers' heights)",
+    "clear outlines with open white areas to colour in",
+    "a little white space beside each person for a star"
+   ],
+   "must_not_show": [
+    "any colour fill, wash or shading",
+    "labels, numbers, stars, arrows or lines between people",
+    "family groupings (no one stands apart from the others)",
+    "a sister"
+   ],
+   "characters": [
+    "mm_yeye",
+    "mm_nainai",
+    "mm_baba",
+    "mm_mama",
+    "mm_gege",
+    "mingming",
+    "mm_didi",
+    "mm_ayi"
+   ],
+   "prompt": "Clean black-ink line drawing for a children's colouring page, in the 白描 outline style of a mainland Chinese primary-school textbook: confident brush-ink outlines that vary slightly in thickness, very few details, simple rounded shapes, NO colour, NO wash, NO shading, plain white background, every figure left white inside so a child can colour it. Wide 9:4 panoramic landscape that prints across the full text width but only 8 cm high: eight people standing in one row, evenly spaced with a little white space between each, each face large and clear enough for a child to point at, no background. Characters (draw exactly as described): Mingming, an 8-year-old Australian boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, slim build, friendly open face, wearing a sunny-yellow crew-neck T-shirt, an open navy zip hoodie, navy shorts and white sneakers, with a green backpack; Mingming's dad, a Chinese man about forty, light-golden skin, short neat black hair, rectangular dark-framed glasses, clean-shaven, tall and slim, wearing a navy polo shirt and beige chinos; Mingming's mum, an Anglo-Australian woman about forty, fair skin with light freckles, shoulder-length wavy light-brown hair in a low loose ponytail, grey-green eyes, warm smile, wearing a coral-pink linen shirt, blue jeans and a thin gold necklace; Mingming's older brother, a 12-year-old boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, slightly wavy dark-brown hair, a head taller than Mingming, wearing a grey hoodie and black track pants; Xiaoming, Mingming's little brother, a 3-year-old boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, chubby cheeks, soft straight dark-brown hair with a fringe, wearing a plain orange T-shirt and green shorts; Mingming's grandpa, a Chinese man about seventy, short silver-grey hair, kind lined face, light-golden skin, wearing a brown knitted cardigan over a light-blue collared shirt and grey trousers; Mingming's grandma, a Chinese woman in her late sixties, short permed grey-black hair, light-golden skin, round friendly face, wearing a plum-purple floral blouse and dark trousers; Auntie, Mingming's mum's old classmate, a woman about forty with warm brown skin and shoulder-length curly black hair, gold hoop earrings, wearing a rust-orange scarf and a teal dress. Scene: the eight people stand side by side facing the viewer and smiling, in this order from left to right: Grandma, the older brother, Auntie, Dad, little Xiaoming, Grandpa, Mum, Mingming. Keep each person recognisable by outline alone (glasses, hair, clothing shapes, height). Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow, colour fill, watercolour wash, shading, grey tones, stars, arrows, connecting lines",
+   "order": 146,
+   "position": "Full text width (both columns), at most 80 mm high: exercise pictures to point at, big group scenes, the front-matter line-up.",
+   "slot_mm": [
+    171.0,
+    76.0
+   ],
+   "slot_px": [
+    2020,
+    898
+   ],
+   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px.",
+   "added_run5_fix": true
+  },
+  {
    "id": "b1_u03_ex07_bar_chart",
    "file": "images/b1_u03_ex07_bar_chart.png",
    "unit": 3,
@@ -6084,6 +6143,7 @@
  "changes_v2": "Round 2 (dense layout): placements renamed and shrunk to the series size classes (full-width → scene 88 × 66 or wide 180 × 80; half → inset 57 × 43, or scene for the U4 body figure; quarter → inset or spot; opener 216 × 162 → 216 × 120; spot 40 → 30; card 38 → 26; icon 30 → 16; avatar 24 → 13 mm); the framing sentence in every prompt is replaced to match; b1_cover rewritten as the one band cover child; two decorative 课文 spots dropped. Every picture an exercise uses is kept.",
  "changes_run4": "Run 4 (fix round 2, 21 Dec 2026): every exercise-anchored entry checked against the rebuilt exercises. Entries for new picture items added (added_run4); cards whose exercise option is gone kept as vocabulary-row thumbnails; entries whose item is gone marked dropped_run4 (anchor changed so the renderer does not place them); activity and 拓展阅读 pictures rewritten where the activity or reading was replaced (changed_run4; old anchor in anchor_before_run4).",
  "changes_run5": [
-  "Run 5 raise (21 Dec 2026): Book 1 units now have 18 exercise items. Exercise anchors and purposes renumbered to the new item numbers. No new picture is needed: the two new listening items that a non-reader cannot do from words alone (B1U6 item 5, B1U8 item 3) reuse the existing food and New Year cards through reused_at ('unit N exercises item M option X'), so no extra image has to be generated."
+  "Run 5 raise (21 Dec 2026): Book 1 units now have 18 exercise items. Exercise anchors and purposes renumbered to the new item numbers. No new picture is needed: the two new listening items that a non-reader cannot do from words alone (B1U6 item 5, B1U8 item 3) reuse the existing food and New Year cards through reused_at ('unit N exercises item M option X'), so no extra image has to be generated.",
+  "Run 5 fix round (21 Dec 2026): B1U2 item 12 is now a picture task on the 课文 (colour the five people in Mingming's home, star those the 课文 says are Chinese, link Auntie to Mum). One new picture, b1_u02_ex12_colour_family: an uncoloured 白描 line drawing of the eight 课文 people in mixed order, to be coloured in the book. prompts.csv is not regenerated in this round; generate from this entry."
  ]
 }

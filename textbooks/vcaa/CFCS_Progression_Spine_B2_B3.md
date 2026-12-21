@@ -1,5 +1,7 @@
 # CFCS progression spine: Books 2 and 3, fitted between the anchors
 
+> Run 5 fix round (21 Dec 2026): Book 3 reordered items in U3, U4, U5, U7 and U8. Item and step numbers quoted in §6 and §7 below are from before that round; the unit records in `vcaa/units/` hold the current numbers.
+
 Run 5, curriculum architect, 21 December 2026. Teacher-side planning document. Nothing here prints in a student book: no code, standard or curriculum explanation goes on a student page (John, 20 Dec 2026: "textbooks shouldn't show those vcaa codes anywhere. in fact no curriculum explanation at all").
 
 This document extends `vcaa/CFCS_Progression_Spine.md` (the anchor spine for Books 1 and 4) and uses its notation. `VC2LC4C02/e3` is the third elaboration of that content description in VCAA site order; `AS4` is the fourth sentence of the level's achievement standard as split in `vc2_chinese_f10.json`. Codes in thread tables drop the `VC2LC` prefix (`4C02/e3`).
@@ -322,7 +324,7 @@ All eighteen content descriptions meet the rule. The thinnest are VC2LC6C01, VC2
 | AS7 | They use conventions appropriate to text type. | B3U2, B3U4 |
 | AS8 | They use familiar Hanzi and/or Pinyin appropriate to context. | B2U7, B3U4 |
 | AS9 | They apply rules for pronunciation and intonation in spoken language, and apply conventions of script and punctuation in written language. | B3U4 |
-| AS10 | They compare language structures and features in Chinese and English, using familiar metalanguage. | B2U8, B3U4 |
+| AS10 | They compare language structures and features in Chinese and English, using familiar metalanguage. | B2U8, B3U5 |
 | AS11 | They show understanding of how language and culture are interconnected and consider how this is reflected in their own language(s), culture(s) and identity. | B2U7, B3U8 |
 
 **Level 8 (Book 3).**
