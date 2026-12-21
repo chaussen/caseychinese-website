@@ -177,6 +177,17 @@
     "应该"
    ],
    "proposed_first_band": 4
+  },
+  {
+   "pattern": "对……来说",
+   "match": [
+    "对",
+    "来说"
+   ],
+   "regex": "对[^，。！？；]{1,10}来说",
+   "proposed_first_band": 4,
+   "proposed_first_unit": 1,
+   "note": "Run 5 (21 Dec 2026): first met in the B4U1 课文; used again in U2, U5–U8. 即使……也, 无论……都, 尽管……还是 and 随着 are not in any 课文, so they are not registered."
   }
  ]
 }

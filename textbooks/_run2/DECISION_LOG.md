@@ -150,3 +150,16 @@ John (O20): pad the exercise counts and always take the higher count; find offic
 | E80 | Folder tidy | Removed working snapshots (`_r4_*`, `_r5_content_*`), worklists, unit digests, R6 audit sheets, one-off patch and metric scripts, old review screenshots; moved QA rounds 3–6 and earlier packets to `archive/qa_rounds/`, the run-1 log to `archive/run1/`, VCAA source documents to `reference/`, school documents to `school_admin/`; references in live documents updated; `textbooks/README.md` is the folder guide. Every check runs clean afterwards | Leave as is | O20 | All in git history |
 
 For John: the 华侨/华裔 wording (E73); B3U6 一边……一边 clause (E76); B2: LEDGER-0107, the festival dates, the skipping-rhyme version, and B2U2 item 9, B2U3 item 15, B2U6 item 10 written by the fix session (for the language review); the pinyin_sync verb list (描一描/算一算/放一放 reworded because it forces the wrong tone on 一); ⺮ in a B1 pinyin line; Band 4 grammar list; the B4 VCE character-list overlap; one new Book 1 picture to generate.
+
+## Run 5 follow-up (21 Dec 2026): John's answers and the open items decided
+
+John (O21): keep the official 华侨/华裔 wording and the City of Melbourne names ("knowledge must be accurate"); keep the B3U6 一边……一边 line (video watching is accepted in Books 3 and 4); for LEDGER-0107 and the older open items, "the principle is that you make all the decisions", then show him.
+
+| # | Point | Taken | Alternative | Why | Cost to reverse |
+|---|---|---|---|---|---|
+| E81 | LEDGER-0107 | B2U7 课文 after-task 3 (说一说：中秋节是农历八月十五，在澳洲是几月几号？, which John called awkward) is now 说一说：中秋节的时候，你会给谁打电话？说什么？ Item 5 already matches the lunar dates to this year's calendar, so the date question was also a repeat | Keep 几月几号 | John's ruling; no repeat in the unit | One string |
+| E82 | Festival dates | Checked against a 2027 calendar: 春节 6 Feb, 元宵节 20 Feb, 端午节 9 Jun, 中秋节 15 Sep (Wednesday); every "date + weekday" in the four books matches 2027. No change | — | Facts before print | — |
+| E83 | Skipping rhyme | B2U4 keeps 小皮球，香蕉梨，马兰开花二十一…… (the most widely sung version; every word is common) | 架脚踢 / 马莲 | One version, consistent in the book | One line |
+| E84 | Pinyin checker | `pinyin_align.py` REDUP_VERBS gains 描算放涂摸拍闻摆拼洗剪贴量抄擦搭摇等, so 描一描 etc. take neutral yi like 说一说. The Book 1 items reworded around it stay as they are (reviewed, natural) | Keep rewording around the tool | A tool should not force wording | Remove the characters |
+| E85 | Band 4 grammar list | `grammar_sequence.json` gains 对……来说 (first met in the B4U1 课文). B3U8 item 18 no longer scaffolds 对……来说 (这个节日为什么对你很重要 / 这个节日对我很重要，因为……), since no Book 3 课文 teaches it. 即使……也, 无论……都, 尽管……还是, 随着 are in no 课文 and are not registered | Register patterns the books never teach | Registry follows the 课文 | One pattern, one item |
+| E86 | ⺮ and the VCE list | ⺮ stays printed beside zhúzìtóu in the Pinyin line: it is a symbol, as the radical is shown on the page, not a syllable. VCE list: 281 of 505 characters are write-taught, 213 more already appear in the books, 11 never appear (丰姑富挺旦泽漂蒋订邓酒); `character_progression_v2.json` stays as it is; the list is in `vcaa/vce_character_coverage.md` for the teacher book | Change the progression | The progression is byte-exact and every book rests on it; Book 4 bridges into VCE Units 1–2 | — |

@@ -112,7 +112,8 @@ def align(zh, py):
 
 # Verbs that take the V一V (try-it) reduplication. 一X一X with a measure word
 # (一步一步, 一本一本) is NOT this pattern and takes ordinary sandhi.
-REDUP_VERBS = set('说找选写答问听填想读连画看数排指走动比圈跑跳打聊搜拜唱换尝试查记刷游踢笑改聚歇念认背练猜讲演')
+REDUP_VERBS = set('说找选写答问听填想读连画看数排指走动比圈跑跳打聊搜拜唱换尝试查记刷游踢笑改聚歇念认背练猜讲演'
+                  '描算放涂摸拍闻摆拼洗剪贴量抄擦搭摇等')  # run 5: 描一描, 算一算, 放一放, 涂一涂 …
 
 
 def _with_tone(base, tone, cap):
