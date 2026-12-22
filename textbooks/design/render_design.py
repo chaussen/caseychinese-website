@@ -363,6 +363,11 @@ def fig(img_id, cls='', size=None, shrunk=False):
             out.append(f'<span class="ph-px">slot {pw} × {sh} px · {esc(pl)} · cropped from {pw} × {ph}: '
                        f'keep figures in the central band</span>')
             RESIZED[img_id] = ([w, h], [sw, sh], 'cropped')
+        elif (sw, sh) != (pw, ph) and w < e['print_size_mm'][0] - .05:
+            # a picture printed smaller than its class (a wide picture fitted to an item's body, or set beside
+            # its sub-items by the fill planner, run 6): same aspect, the art's own size is more than enough
+            out.append(f'<span class="ph-px">{sw} × {sh} px · {esc(pl)} printed at {w} × {h} mm</span>')
+            RESIZED[img_id] = ([w, h], [sw, sh], 'printed smaller')
         elif (sw, sh) != (pw, ph):
             # an inset the fill planner prints one size up (layout review 3): same aspect, more pixels
             out.append(f'<span class="ph-px">{sw} × {sh} px · {esc(pl)} printed one size up ({w} × {h} mm)</span>')
@@ -1135,7 +1140,10 @@ def char_card(c, anchor=False, height=None):
     ch = c['character']
     et = c.get('etymology') or {}
     hs = f' style="height:{height}mm"' if height else ''
-    out = [f'<div class="ccard{" cc-tb" if G["BOOK"] <= 2 else ""}" data-card="{esc(ch)}"{hs}>']
+    # run 6: a card whose content is taller than the book's card limit lets its 字源 text and English note
+    # run on from one text column into the next (cc-flow), so it keeps the block's height (L12)
+    flow = ' cc-flow' if (r5.CURRENT_UNIT[0], ch) in G.get('CARD_FLOW', ()) else ''
+    out = [f'<div class="ccard{" cc-tb" if G["BOOK"] <= 2 else ""}{flow}" data-card="{esc(ch)}"{hs}>']
     if anchor:
         # the unit's key character (L9, layout review 2): its own mark, keyed in the front matter; the star
         # means 'must know' only, and 这一课我会 has a tick box (layout review 3)
@@ -1172,6 +1180,8 @@ def char_card(c, anchor=False, height=None):
 
 
 TEXT_H = 268.0        # mm: the text block
+CARD_LIMIT = {1: 82, 2: 82, 3: 75, 4: 75}       # mm: the tallest card a book should need (§7.2)
+CARD_OF = {}
 ROW_GAP = 2.0         # mm between card rows
 
 
@@ -1184,6 +1194,8 @@ def measure():
     import logging
     logging.getLogger('weasyprint').setLevel(logging.ERROR)
     G['MH'], G['CARD_H'], G['CARD_KEYS'], G['CARD_HB'] = {}, None, {}, {}
+    G['CARD_FLOW'] = set()
+    CARD_OF.clear()
     G['CARD_NEEDB'] = {}
     # measured without the fill planner's decisions, so --html-only (plan loaded first) and a full run
     # (plan made after measuring) measure the same boxes and write the same HTML
@@ -1201,6 +1213,7 @@ def measure():
             t = b['type']
             if t in ('characters_core', 'extension'):
                 for c in b.get('cards') or []:
+                    CARD_OF[f'card{k}'] = c
                     add(f'card{k}', W('full'), char_card(c))
                     G['CARD_KEYS'].setdefault((n, t), []).append(f'card{k}')
                     k += 1
@@ -1222,30 +1235,68 @@ def measure():
             add(f'spk{n}c', W('col'), speak_card(B['speaking'], u, f'spk{n}c'))
             add(f'ican{n}c', W('col'), ican_box(B['i_can'], f'ican{n}c'))
             add(f'ican{n}', W('full'), ican_box(B['i_can'], f'ican{n}'))
-    doc = HTML(string=f'<html><head><style>{css()}\n{kai_css()}\n@page {{ size: 230mm 3000mm; margin: 0 }}'
-                      '.mwrap { break-inside: avoid; }</style></head><body>' + ''.join(parts) + '</body></html>',
-               base_url=G['DIR'] + os.sep).render()
     px = 96 / 25.4
-    h = {}
 
-    def walk(box):
-        el = getattr(box, 'element', None)
-        if el is not None:
-            i = el.get('id') or ''
-            if i.startswith('m-') and i[2:] not in h:
-                h[i[2:]] = box.border_height() / px
-            elif i.startswith('w-') and (el.get('class') or '') == 'mwrap' and i[2:] not in h:
-                h[i[2:]] = box.height / px
-        for ch in getattr(box, 'children', []) or []:
-            walk(ch)
-    for pg in doc.pages:
-        walk(pg._page_box)
+    def lay(parts):
+        doc = HTML(string=f'<html><head><style>{css()}\n{kai_css()}\n@page {{ size: 230mm 3000mm; margin: 0 }}'
+                          '.mwrap { break-inside: avoid; }</style></head><body>' + ''.join(parts) + '</body></html>',
+                   base_url=G['DIR'] + os.sep).render()
+        h = {}
+
+        def walk(box):
+            el = getattr(box, 'element', None)
+            if el is not None:
+                i = el.get('id') or ''
+                if i.startswith('m-') and i[2:] not in h:
+                    h[i[2:]] = box.border_height() / px
+                elif i.startswith('w-') and (el.get('class') or '') == 'mwrap' and i[2:] not in h:
+                    h[i[2:]] = box.height / px
+            for ch in getattr(box, 'children', []) or []:
+                walk(ch)
+        for pg in doc.pages:
+            walk(pg._page_box)
+        return h
+    h = lay(parts)
+    # run 6: a card taller than the book's limit (CARD_LIMIT) is laid out again with its text flowing
+    # from column to column (cc-flow); the flowing height is kept when it is lower
+    lim = CARD_LIMIT[G['BOOK']]
+    over = [(key, n, c) for (n, t), keys in G['CARD_KEYS'].items() for key in keys
+            for c in [CARD_OF[key]] if h.get(key, 0) > lim]
+    if over:
+        G['CARD_FLOW'] = {(n, c['character']) for key, n, c in over}
+        parts2 = []
+        for key, n, c in over:
+            r5.CURRENT_UNIT[0] = n
+            parts2.append(f'<div class="mwrap" id="w-{key}" style="width:{W("full")}mm">{char_card(c)}</div>')
+        h2 = lay(parts2)
+        for key, n, c in over:
+            if h2.get(key, 1e9) < h[key] - .5:
+                h[key] = h2[key]
+            else:
+                G['CARD_FLOW'].discard((n, c['character']))
     G['PLAN'] = saved_plan
     G['MH'] = {key: round(v, 1) for key, v in sorted(h.items())}
-    G['CARD_NEEDB'] = {}
+    G['CARD_NEEDB'], G['CARD_OWN'] = {}, {}
     for bk, keys in G['CARD_KEYS'].items():
-        G['CARD_NEEDB'][bk] = math.ceil(max(G['MH'][x] for x in keys) * 10) / 10
-        G['CARD_HB'][bk] = card_rows_height(max(G['MH'][x] for x in keys))
+        # run 6: a card that stood over the book's limit and flows its text (cc-flow) takes its own height
+        # when the rest of its block is lower; the rest keep their own one height, as long as a page of
+        # cards that holds it still holds as many rows (L1, L12)
+        flowed = [x for x in keys if (bk[0], CARD_OF[x]['character']) in G['CARD_FLOW']]
+        rest = [x for x in keys if x not in flowed] or keys
+        need = max(G['MH'][x] for x in rest)
+        hb = card_rows_height(need)
+        rows = int((TEXT_H + ROW_GAP) // (hb + ROW_GAP))
+        for x in flowed:
+            own = math.ceil(G['MH'][x] * 10) / 10
+            if x in rest or own <= hb:
+                continue
+            if (rows - 1) * (hb + ROW_GAP) + own <= TEXT_H - 12:
+                G['CARD_OWN'][(bk[0], CARD_OF[x]['character'])] = own
+            else:
+                need = max(need, G['MH'][x])
+                hb = card_rows_height(need)
+        G['CARD_NEEDB'][bk] = math.ceil(need * 10) / 10
+        G['CARD_HB'][bk] = hb
     cards = [v for key, v in G['MH'].items() if key.startswith('card')]
     if cards:
         G['CARD_NEED'] = round(max(cards), 1)
@@ -1276,7 +1327,9 @@ def card_grid(cards, anchor=None, head='', cls='', bkey=None, extra=''):
             rows.append(extra)          # the 认一认 panel / radical corner moved up into a gap (L1)
             extra = ''
         cid = f'cr{bkey[0] if bkey else 0}-{c["character"]}'
-        h = round(H + plan('cg-' + cid), 1) if H else H        # the fill planner grows the cards of a page (L12)
+        if H:
+            H1 = max(H, G.get('CARD_OWN', {}).get((bkey[0] if bkey else 0, c['character']), 0), plan('ch-' + cid) or 0)
+        h = round(H1 + plan('cg-' + cid), 1) if H else H        # the fill planner grows the cards of a page (L12)
         rows.append(f'<div class="cgrow {cls}" id="{esc(cid)}">{char_card(c, c["character"] == anchor, h)}</div>')
     if head and rows:
         rows[0] = f'<div class="keepgrp">{head}{rows[0]}</div>'
@@ -1469,7 +1522,9 @@ def after_tasks(tasks, title_zh='读后'):
         cells.append('<div class="aq">' + zh(t.get('zh'), P(t.get('pinyin')), S('body'), cls='sub', lead=stepn(k) + p)
                      + en(t.get('en'), 'en-s') + '</div>')
     return (f'<div class="after"><div class="keepgrp"><div class="after-h"><span class="lbl" lang="zh-Hans">{esc(title_zh)}</span>'
-            f'<span class="lbl-en" lang="en-AU">After reading</span></div>{pair_rows(cells[:2])}</div>{pair_rows(cells[2:])}</div>')
+            f'<span class="lbl-en" lang="en-AU">After reading</span></div>{pair_rows(cells[:2])}'
+            # run 6 (B1 p87/88, L3): two rows never split, so the last question never stands alone overleaf
+            + (f'{pair_rows(cells[2:])}</div>' if len(cells) <= 4 else f'</div>{pair_rows(cells[2:])}') + '</div>')
 
 
 def pair_rows(cells, cls='prow'):
@@ -1770,11 +1825,23 @@ def ex_body(i, n, width):
     sub-items that reach about the picture's height stand beside it; the rest follow at the full width."""
     side = ([p for p in ex_pics(i, n) if G['IMAGES'][p]['placement'] in ('scene', 'inset')]
             if width > 100 and plan(f'noside-x{n}-{i["n"]}') != 1 else [])
+    size = {p: tuple(G['IMAGES'][p]['print_size_mm']) for p in side}
+    # run 6 (B1 p80): the fill planner may set an item's one wide picture at two-thirds of the measure
+    # beside its short sub-items (wside), same aspect, when that brings the item up onto a short page
+    wpics = [p for p in ex_pics(i, n) if G['IMAGES'][p]['placement'] == 'wide']
+    if width > 100 and not side and len(wpics) == 1 and len(ex_pics(i, n)) == 1 and plan(f'wside-x{n}-{i["n"]}') == 1:
+        p = wpics[0]
+        w0, h0 = G['IMAGES'][p]['print_size_mm']
+        wv = round(W('two3') - hang(), 1)
+        if reorder_tiles_only(i):
+            wv = 100.0          # run 6: a 排一排's tiles need about 67 mm beside the picture (3-4 rows)
+        side, size = [p], {p: (wv, round(h0 * wv / w0, 1))}
+    wv_side = bool(side) and side[0] in wpics
     if not side:
         return ex_body_core(i, n, width)
     tops = ''.join(fig(p, 'ex-wide') for p in ex_pics(i, n) if p not in side)
-    pw = max(G['IMAGES'][p]['print_size_mm'][0] for p in side)
-    ph = sum(G['IMAGES'][p]['print_size_mm'][1] + 2 for p in side)
+    pw = max(size[p][0] for p in side)
+    ph = sum(size[p][1] + 2 for p in side)
     wc = round(width - pw - 4, 1)
     narrow = ex_body_core(i, n, wc, skip=True).replace(PRE, '')
     below = ''
@@ -1787,6 +1854,17 @@ def ex_body(i, n, width):
             return h[:a], [x for x in re.split(r'(?=<li class="si">)', h[b:e]) if x], h[e + 5:]
         pre_n, lis_n, tail_n = parts(narrow)
         _, lis_f, tail_f = parts(full)
+        if wv_side and reorder_tiles_only(i) and len(lis_n) == 1 and '<div class="rtiles' in lis_n[0]:
+            # run 6: the tiles stand beside the picture; the answer grid follows at the full width
+            def cut(li):
+                a = li.index('<div class="rtiles')
+                b = li.index('</div>', a) + 6
+                return li[:b], li[b:]
+            tl, _ = cut(lis_n[0])
+            _, gr = cut(lis_f[0])
+            return (f'<table class="exside"><tr><td class="exs-b">{pre_n}<ol class="stems nosub">{tl}</li></ol></td>'
+                    f'<td class="exs-p" style="width:{pw}mm">' + ''.join(fig(p, size=size[p]) for p in side)
+                    + f'</td></tr></table><ol class="stems nosub"><li class="si">{gr}</ol>{tail_f}')
         used = _li_mm(pre_n, wc) if pre_n else 0
         k = 0
         while k < len(lis_n) and (k == 0 or used + _li_mm(lis_n[k], wc) <= ph + 6):
@@ -1797,8 +1875,10 @@ def ex_body(i, n, width):
             below = '<ol class="stems">' + ''.join(lis_f[k:]) + '</ol>' + tail_f
         else:
             narrow += tail_n
-    pics = ''.join(fig(p) for p in side)
-    return (tops + f'<table class="exside"><tr><td class="exs-b">{narrow}</td>'
+    pics = ''.join(fig(p, size=size[p] if size[p] != tuple(G['IMAGES'][p]['print_size_mm']) else None) for p in side)
+    # run 6 (B1 U8 item 2): a wide picture above a picture-beside-body row is a part of its own; an item the
+    # fill planner lets break keeps that picture with its head (PRE) and may break before the row
+    return (tops + (PRE if tops else '') + f'<table class="exside"><tr><td class="exs-b">{narrow}</td>'
             f'<td class="exs-p" style="width:{pw}mm">{pics}</td></tr></table>' + below)
 
 
@@ -1811,6 +1891,16 @@ def ex_body_core(i, n, width, skip=False):
     st = S('stem')
     out = []
     more = max(0, plan(f'grow-x{n}-{i["n"]}')) if kind in GRID_KINDS else 0      # a row more a sentence (layout review 3)
+    # run 6: the fill planner may give only the last gl sub-items a row (or a ruled line) more, when a row more
+    # for every sub-item does not fit the space at the page foot
+    gl = max(0, plan(f'growl-x{n}-{i["n"]}') or 0)
+
+    def mk(k, tot):
+        return more + (1 if tot - k <= gl else 0)
+
+    def enl(k, tot, base):
+        return '<div class="enlines">' + '<span></span>' * (base + (1 if tot - k <= gl else 0)) + '</div>'
+
     # a card-size picture of a read_answer with labelled panels stands in a panel (below), not alone above it
     inpanel = [p for p in ex_pics(i, n) if kind == 'read_answer' and i.get('passages')
                and G['IMAGES'][p]['placement'] in ('card', 'avatar')]
@@ -1853,25 +1943,45 @@ def ex_body_core(i, n, width, skip=False):
                                           lead=subn(k + 1) if len(qs) > 1 else '') + '</li>' for k, q in enumerate(qs)]
         if opts:      # the options serve every question, so they sit between the instruction and (1) (L7)
             chips = []
+            pics = [G['OPT_IMG'].get((n, i['n'], o)) for o in opts]
+            # run 6 (L18, B1 U8 item 3): picture chips that do not fit one row at the usual 3.5 mm gap first
+            # close up to 1.5 mm; if they still do not fit, the rows are balanced (3 + 3, not 5 + 1)
+            per, gap = len(opts), None
+            if any(pics):
+                cw = max(G['IMAGES'][x]['print_size_mm'][0] for x in pics if x)
+                A = width - 1
+                if len(opts) * cw + (len(opts) - 1) * 3.5 > A:
+                    if len(opts) * cw + (len(opts) - 1) * 1.5 <= A:
+                        gap = 1.5
+                    else:
+                        fit = max(1, int((A + 3.5) // (cw + 3.5)))
+                        per = math.ceil(len(opts) / math.ceil(len(opts) / fit))
             for k, o in enumerate(opts):
-                iid = G['OPT_IMG'].get((n, i['n'], o))
+                iid = pics[k]
                 pic = fig(iid) if iid else ''
                 p = opy[k] if k < len(opy) else ''
-                chips.append(f'<span class="ochip">{pic}<span class="oc-row"><span class="tickc"></span>{hz(o, "tile-zh", st)}</span>'
+                st_ = f' style="margin-right:{gap}mm"' if gap is not None else ''
+                if gap is not None and k == len(opts) - 1:
+                    st_ = ' style="margin-right:0"'
+                chips.append(f'<span class="ochip"{st_}>{pic}<span class="oc-row"><span class="tickc"></span>{hz(o, "tile-zh", st)}</span>'
                              + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '') + '</span>')
+            if per < len(opts):
+                chips = [''.join(chips[k:k + per]) + '<br>' for k in range(0, len(chips), per)]
+                chips[-1] = chips[-1][:-4]
             out.append('<div class="ochips">' + ''.join(chips) + '</div>' + PRE)
         # run 4: listening questions answered in English print in English, with ruled lines
+        qen = as_list(i.get('questions_en'))
+        tot = len(qs) + len(qen)
         if not opts and qs:      # run 4: open listening questions get room to write the answer
             ans = as_list(i.get('answer'))
             for k in range(len(qrows)):
                 if i.get('answer_lang') == 'en':
-                    sp = '<div class="enlines"><span></span><span></span></div>'
+                    sp = enl(k, tot, 2)
                 else:
-                    sp = answer_boxes((hanlen(ans[k]) if k < len(ans) and isinstance(ans[k], str) else 10) + 1, width, more)
+                    sp = answer_boxes((hanlen(ans[k]) if k < len(ans) and isinstance(ans[k], str) else 10) + 1, width, mk(k, tot))
                 qrows[k] = qrows[k][:-5] + sp + '</li>'
-        qen = as_list(i.get('questions_en'))
         qrows += [f'<li class="si"><p class="sub enq" lang="en-AU">{subn(len(qs) + k + 1)}{esc(q)}</p>'
-                  '<div class="enlines"><span></span></div></li>' for k, q in enumerate(qen)]
+                  + enl(len(qs) + k, tot, 1) + '</li>' for k, q in enumerate(qen)]
         nq = len(qs) + len(qen)
         out.append(f'<ol class="stems{" nosub" if nq < 2 else ""}">' + ''.join(qrows) + '</ol>')
     elif kind == 'match':
@@ -1920,7 +2030,7 @@ def ex_body_core(i, n, width, skip=False):
                 nbox = max(nbox, hanlen(ans[k]))
             rows.append(f'<li class="si"><div class="rtiles sub">{subn(k + 1)}'
                         + ''.join(f'<span class="rtile">{hz(t, "", st)}</span>' for t in toks) + '</div>'
-                        + answer_boxes(nbox - 1, width, more) + '</li>')
+                        + answer_boxes(nbox - 1, width, mk(k, len(stems))) + '</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_sentence':
         ans = as_list(i.get('answer'))
@@ -1932,8 +2042,8 @@ def ex_body_core(i, n, width, skip=False):
                 line = zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1))
             else:
                 line = f'<p class="pyl stem-py sub" lang="zh-Latn-pinyin">{subn(k + 1)}{esc(s)}</p>'
-            sp = ('<div class="enlines"><span></span><span></span></div>' if i.get('answer_lang') == 'en'
-                  else answer_boxes(nbox, width, more))
+            sp = (enl(k, len(stems), 2) if i.get('answer_lang') == 'en'
+                  else answer_boxes(nbox, width, mk(k, len(stems))))
             rows.append(f'<li class="si">{line}{sp}</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_paragraph':
@@ -2016,16 +2126,17 @@ def ex_body_core(i, n, width, skip=False):
         qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
         ans = as_list(i.get('answer'))
         rows = []
+        tot = len(qs) + len(as_list(i.get('questions_en')))
         for k, q in enumerate(qs):
             alen = hanlen(ans[k]) if k < len(ans) and isinstance(ans[k], str) else 10
-            sp = ('<div class="enlines"><span></span><span></span></div>' if i.get('answer_lang') == 'en'
-                  else answer_boxes(alen + 1, width, more))
+            sp = (enl(k, tot, 2) if i.get('answer_lang') == 'en'
+                  else answer_boxes(alen + 1, width, mk(k, tot)))
             rows.append('<li class="si">' + zh(q, qpy[k] if k < len(qpy) else None, st, cls='sub', lead=subn(k + 1))
                         + sp + '</li>')
         # run 4: questions answered in English print in English with ruled lines, numbered on after the Chinese ones
         for k, q in enumerate(as_list(i.get('questions_en'))):
             rows.append(f'<li class="si"><p class="sub enq" lang="en-AU">{subn(len(qs) + k + 1)}{esc(q)}</p>'
-                        + '<div class="enlines"><span></span><span></span></div></li>')
+                        + enl(len(qs) + k, tot, 2) + '</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     else:
         for k, s in enumerate(stems):
@@ -2047,6 +2158,15 @@ SUBIND = 6.5          # mm: the hanging indent of a sub-item, (1) in the margin 
 def hang():
     """The item's hanging indent: the number circle and a 2 mm gap."""
     return S('ncirc') + 2
+
+
+def reorder_tiles_only(i):
+    """run 6 (B1 U8 item 11): a 排一排 with one row of tiles (at most six, 24 characters in all) under a wide
+    picture: the planner may set the picture beside the tiles (100 mm wide, same aspect), the answer grid below
+    at full width."""
+    st = as_list(i.get('stem_zh'))
+    return (i.get('kind') == 'reorder' and len(st) == 1 and isinstance(st[0], list) and len(st[0]) <= 6
+            and sum(hanlen(t) for t in st[0]) <= 24)
 
 
 def n_parts(i):
@@ -2076,6 +2196,7 @@ def ex_item(i, n, width, wide=False, top=''):
     nsub = n_parts(i)
     split = wide and ((kind in SPLIT_KINDS and nsub >= 3) or kind == 'write_paragraph' or plan(f'split-x{n}-{i.get("n")}'))
     split = split and plan(f'nosplit-x{n}-{i.get("n")}') != 1      # run 4: the fill planner keeps it whole
+    tcls = ''
     head = (zh(i.get('prompt_zh') or '', P(i.get('prompt_pinyin')), S('prompt'), cls='prompt hang', lead=lead)
             + (f'<p class="prompt-en" lang="en-AU">{esc(i.get("prompt_en"))}</p>' if i.get('prompt_en') else ''))
     body = ex_body(i, n, width - hang())
@@ -2085,11 +2206,16 @@ def ex_item(i, n, width, wide=False, top=''):
         pre, _, body = body.rpartition(PRE)
         if pre:
             head += f'<div class="ex-b ex-pre">{pre}</div>'
-        sp = 14 if S('ruby') else 10
-        head += f'<div class="kwn" style="height:{sp}mm;margin-bottom:-{sp}mm"></div>'
+        if '<figure' in pre and '<table class="exside">' in body[:40]:
+            # run 6: the head holds the item's wide picture, a part of its own; the picture-beside-body row
+            # may start the next page
+            tcls = ' ex-top-free'
+        else:
+            sp = 14 if S('ruby') else 10
+            head += f'<div class="kwn" style="height:{sp}mm;margin-bottom:-{sp}mm"></div>'
     body = body.replace(PRE, '')
     return (f'<div class="ex kind-{esc(kind)}{" ex-split" if split else ""}" id="x{n}-{esc(i.get("n"))}">'
-            f'<div class="ex-top">{top}{head}</div><div class="ex-b">' + body + '</div></div>')
+            f'<div class="ex-top{tcls}">{top}{head}</div><div class="ex-b">' + body + '</div></div>')
 
 
 def b_exercises(b, u):
@@ -2277,8 +2403,13 @@ def b_extension(b, u):
                f'<span class="sub-en" lang="en-AU">Reading</span></div>')
         fr = [p for p in pics if p not in wide]
         late = plan(f'rpic-{n}') and fr and not wide
-        if wide:
+        # run 6 (B1 p140): a wide 拓展阅读 picture that holds the reading back goes after the reading and its
+        # 读后 questions, so the reading opens with its text on the page before
+        wlate = bool(plan(f'rpic-{n}') and wide)
+        if wide and not wlate:
             out.append('<div class="keepgrp">' + sub + ''.join(fig(p, 'wide-pic') for p in wide) + KWN + '</div>')
+        elif wlate:
+            out.append(keep(sub, 30))
         elif late:
             out.append(keep(sub, 30))         # the fill planner: the reading opens with its text (L1)
         else:
@@ -2293,7 +2424,8 @@ def b_extension(b, u):
         out += paras
         if rd.get('notes'):
             out.append(en(r5.fmt_answer(rd['notes']), 'en-s'))
-        out.append('<div class="clear"></div>' + after_tasks(rd.get('after_tasks')) + '</div>')
+        out.append('<div class="clear"></div>' + after_tasks(rd.get('after_tasks'))
+                   + (''.join(fig(p, 'wide-pic wide-late') for p in wide) if wlate else '') + '</div>')
     wt = b.get('writing_task')
     if wt:
         sc = wt.get('scaffold_zh') or []
@@ -2854,6 +2986,7 @@ ol.stems > li > .tzrows.tz-out { margin-left: -%(subind)smm; }
 .fr { float: right; margin: 0 0 2.5mm 4mm; }
 .fl { float: left; margin: 0 3mm 1.5mm 0; }
 .wide-pic { margin: 0 0 3mm; }
+.wide-pic.wide-late { margin: 3mm 0 0; }
 .scene-r { border-left: 4mm solid #fff; border-bottom: 2mm solid #fff; margin: 0; box-sizing: content-box; }
 
 /* --- block headers (§5.2) --- */
@@ -2993,6 +3126,7 @@ td.cc-cellw { width: %(cellw)smm; padding-right: 3mm; }
 .scell-g { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-size: 60pt; line-height: %(cellmm)smm; z-index: 1; }
 .cc-cols { column-count: %(cc_cols)s; column-gap: 5mm; }
 .cc-cols > div, .cc-cols > p { break-inside: avoid; }
+.cc-flow .cc-cols > .ety, .cc-flow .cc-cols > .ety-en { break-inside: auto; orphans: 2; widows: 2; }
 .cc-py { font: bold %(card_py)spt %(PY)s; color: %(ad)s; }
 .cc-mean { font: bold %(card_en)spt %(ENB)s; color: %(ink)s; margin-right: 1.5mm; }
 .cc-id { margin-bottom: .8mm; line-height: 1.35; }
@@ -3097,6 +3231,7 @@ td.exc + td.exc { padding-right: 0; padding-left: 3mm; }
 .ex { border-top: .6pt solid %(rule)s; padding: 1.6mm 0 2mm; break-inside: avoid; page-break-inside: avoid; }
 .ex-split { break-inside: auto; page-break-inside: auto; }
 .ex-top { break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+.ex-top.ex-top-free { break-after: auto; page-break-after: auto; }
 /* one item head (L7): number circle and instruction on one line, the text hanging under the instruction */
 .hang { padding-left: %(hang)smm; text-indent: -%(hang)smm; }
 .hang .ncirc { text-indent: 0; margin-right: 2mm; vertical-align: %(ncirc_va)s; }
@@ -3610,8 +3745,18 @@ def page_facts(doc):
             if not vis and n in ('BlockBox', 'TableBox', 'TableCellBox'):
                 st = b.style
                 vis = (st['background_color'].alpha > 0 or st['border_bottom_width'] > 0 or st['border_top_width'] > 0)
+            # a picture (or its placeholder, whose tinted panel is positioned absolutely inside it) is visible
+            # to its full height
+            fig_ = n == 'BlockBox' and el is not None and el.tag == 'figure'
+            vis = vis or fig_
+            # run 6 (B1 p130): a box drawn only by its top rule (an exercise item's separator) shows only that
+            # rule; the fragment of a split item WeasyPrint stretches to the page foot hid a short page
+            rule_only = (n != 'LineBox' and vis and not fig_ and b.style['background_color'].alpha == 0
+                         and b.style['border_bottom_width'] == 0 and b.style['border_left_width'] == 0
+                         and b.style['border_right_width'] == 0)
             if vis and b.height:
                 y2 = (b.position_y + b.height if n == 'LineBox'
+                      else b.position_y + b.margin_top + b.border_top_width if rule_only
                       else b.position_y + b.margin_height() - b.margin_bottom - b.margin_top)
                 last[0] = max(last[0], y2)
                 y1 = b.position_y if n == 'LineBox' else b.position_y + b.margin_top
@@ -3664,9 +3809,10 @@ def card_base(n, cid, pl):
     u = next(x for x in G['BD']['units'] if x['unit_number'] == n)
     bt = next((b['type'] for b in u['blocks'] if b['type'] in ('characters_core', 'extension')
                and any(c['character'] == ch for c in b.get('cards') or [])), 'characters_core')
+    own = max(G.get('CARD_OWN', {}).get((n, ch), 0), pl.get('ch-' + cid, 0) or 0)
     if pl.get(f'cardfit-{n}-{bt}'):
-        return G['CARD_NEEDB'].get((n, bt), 0)
-    return G['CARD_HB'].get((n, bt), 0)
+        return max(own, G['CARD_NEEDB'].get((n, bt), 0))
+    return max(own, G['CARD_HB'].get((n, bt), 0))
 
 
 def _structural(plan, here, later=(), n=None):
@@ -3743,7 +3889,9 @@ def plan_unit(n, pages, plan, notes):
         here, there = set(pages[0]['ids']), set(pages[1]['ids'])
         if n in tries:
             blk, whole = tries.pop(n)
-            if not (blk in here and (blk not in there or not whole)):
+            # run 6 (B1 U5): a review that still runs over keeps the cut when the opener page now ends within
+            # the 30 mm rule (more of the review's prompt rows came up)
+            if not (blk in here and (blk not in there or not whole or pages[0]['gap'] <= FILL_MM - 4)):
                 plan[f'opart-{n}'] = -1
                 return _structural(plan, here, [i for f in pages for i in f['ids']], n)
         elif not plan.get(f'opart-{n}'):
@@ -3781,8 +3929,18 @@ def plan_unit(n, pages, plan, notes):
     if n in ns:
         x, before = ns.pop(n)
         k = max((k for k, f in enumerate(pages) if x in f['ids']), default=None)
-        if k is None or not all(y in pages[k]['ids'] and (k + 1 == len(pages) or y not in pages[k + 1]['ids']) for y in before):
+        # run 6: and only if the page then ends less than 60 mm short; a picture above its body leaves blank
+        # beside it (L2), not worth it on a page that stays a third empty
+        if (k is None or not all(y in pages[k]['ids'] and (k + 1 == len(pages) or y not in pages[k + 1]['ids']) for y in before)
+                or (k + 1 < len(pages) and pages[k]['gap'] > 60)):
             plan['noside-' + x] = -1
+            return _structural(plan, [i for f in pages for i in f['ids']], (), n)
+    ws = G.setdefault('WSTRY', {})
+    if n in ws:
+        x, k0 = ws.pop(n)
+        on = [k for k, f in enumerate(pages) if x in f['ids']]
+        if on != [k0]:
+            plan['wside-' + x] = -1
             return _structural(plan, [i for f in pages for i in f['ids']], (), n)
     nw = G.setdefault('NWTRY', {})
     if n in nw:
@@ -3812,6 +3970,41 @@ def plan_unit(n, pages, plan, notes):
         if k is None or want not in pages[k]['ids'] or (k + 1 < len(pages) and want in pages[k + 1]['ids']):
             plan['pcs-' + sid] = -1
             return _structural(plan, [i for f in pages for i in f['ids']], (), n)
+    # run 6 (B4 p101, L12): a card at its own height (CARD_OWN: its text flows through the columns and is
+    # still taller than its block's one height) makes the other cards of its block on its page as tall,
+    # so the rows of a card page stay equal; taken back if the card then moves to another page
+    own = {f'cr{n}-{c}': v for (m, c), v in G.get('CARD_OWN', {}).items() if m == n}
+    for cid, v in own.items():
+        k = next((k for k, f in enumerate(pages) if cid in f['ids']), None)
+        mates = plan.get(f'cardeq-{cid}')
+        if mates == -1 or k is None:
+            continue
+        if isinstance(mates, list) and mates:
+            if all(x in pages[k]['ids'] for x in mates):
+                continue
+            # the page changed under it: the old mates go back to the block's height, and the cards now on
+            # the card's page are tried (three tries in all), else nothing is kept
+            for x in mates:
+                plan.pop('ch-' + x, None)
+            tries_ = plan.get(f'cardeqn-{cid}', 1)
+            if tries_ >= 3:
+                plan[f'cardeq-{cid}'] = -1
+                return _structural(plan, [i for f in pages for i in f['ids']], (), n)
+            plan[f'cardeqn-{cid}'] = tries_ + 1
+        blk = cid.split('-', 1)[1]
+        bt = next((b['type'] for u in G['BD']['units'] if u['unit_number'] == n for b in u['blocks']
+                   if b['type'] in ('characters_core', 'extension') and any(c['character'] == blk for c in b.get('cards') or [])), None)
+        same = {f'cr{n}-' + c['character'] for u in G['BD']['units'] if u['unit_number'] == n for b in u['blocks']
+                if b['type'] == bt for c in b.get('cards') or []}
+        mates = sorted(x for x in pages[k]['ids'] if x in same and x != cid)
+        if (len(mates) + 1) * (v + ROW_GAP) > TEXT_H - 12:
+            mates = []          # the page cannot hold that many cards at this height: not now
+        was = plan.get(f'cardeq-{cid}')
+        plan[f'cardeq-{cid}'] = mates
+        for x in mates:
+            plan['ch-' + x] = v
+        if mates or was:
+            return _structural(plan, [i for f in pages[k:] for i in f['ids']], (), n)
     for k, f in enumerate(pages):
         last = k == len(pages) - 1
         if f['gap'] <= PLAN_MM:
@@ -3861,6 +4054,10 @@ def plan_unit(n, pages, plan, notes):
             i = items[item]
             nsub = max(n_parts(i),
                        math.ceil(len(i.get('options') or []) / 6) if i.get('kind') == 'listen_point' else 0)
+            # run 6: a wide picture above a picture-beside-body row: two parts (the item breaks between them)
+            if (plan.get('noside-' + item) != 1 and any(G['IMAGES'][p]['placement'] == 'wide' for p in ex_pics(i, n))
+                    and any(G['IMAGES'][p]['placement'] in ('scene', 'inset') for p in ex_pics(i, n))):
+                nsub = max(nsub, 2)
             if i.get('kind') == 'match':
                 nsub = 0            # a 连一连 never splits (L3)
                 # layout review 3 (B4 p77): a full-width 连一连 that does not fit tries half width beside the
@@ -3896,6 +4093,26 @@ def plan_unit(n, pages, plan, notes):
                     plan['repair-' + a] = 1
                     G.setdefault('RPTRY', {})[n] = (a, item)
                     return _structural(plan, here, later, n)
+            # run 6 (B1 p80): an item whose one wide picture stands above short sub-items sets the picture at
+            # two-thirds of the measure beside them; kept only if the item then comes up onto this page
+            wp = [p for p in ex_pics(i, n) if G['IMAGES'][p]['placement'] == 'wide']
+            stems_ = [x for x in as_list(i.get('stem_zh')) if isinstance(x, str)]
+            qs_ = [x for x in as_list(i.get('questions_zh')) if isinstance(x, str)]
+            wsf = G.setdefault('WSFAIL', {})
+            if (len(wp) == 1 and len(ex_pics(i, n)) == 1
+                    and (plan.get('wside-' + item) is None
+                         or (plan.get('wside-' + item) == -1 and f['gap'] > wsf.get(item, 1e9) + 3))
+                    and full_width(item, items, plan) and len(stems_) <= 6 and len(qs_) <= 2
+                    and not i.get('questions_en') and not card_strip_ids(n, i)
+                    and ((i.get('kind') in ('choose', 'fill_blank', 'true_false', 'listen_point', 'listen_answer')
+                          and (stems_ or i.get('kind') in ('listen_point', 'listen_answer'))
+                          and max([hanlen(x) for x in stems_ + qs_] + [0]) <= 12
+                          and sum(hanlen(o) for o in i.get('options') or []) <= 10)
+                         or reorder_tiles_only(i))):
+                plan['wside-' + item] = 1
+                G.setdefault('WSTRY', {})[n] = (item, k)
+                wsf[item] = f['gap']        # tried with this much space: tried again only with more (run 6)
+                return _structural(plan, here, later, n)
             # layout review 4 (B2, B1 pp. 74, 90, 123): ... and a picture-card strip on this page is set
             # smaller (26 mm down to an 18 mm floor, rows rebalanced), by just enough to bring the item up
             ih = nxt.get('span', {}).get(item)
@@ -3993,11 +4210,31 @@ def plan_unit(n, pages, plan, notes):
                     plan['grow-' + x] = have + add
                     gap -= add * row_mm
                     changed = True
-            elif kind in GRID_KINDS and have < 1 and full_width(x, items, plan):
+            elif kind in GRID_KINDS and have < 1 and full_width(x, items, plan) and (
+                    len(as_list(items[x].get('questions_zh') if kind == 'read_answer' else items[x].get('stem_zh')))
+                    * row_mm <= gap - 8) and len(as_list(items[x].get('questions_zh') if kind == 'read_answer' else items[x].get('stem_zh'))):
                 nsub = len(as_list(items[x].get('questions_zh') if kind == 'read_answer' else items[x].get('stem_zh')))
-                if nsub and nsub * row_mm <= gap - 8:
-                    plan['grow-' + x] = 1
-                    gap -= nsub * row_mm
+                plan['grow-' + x] = 1
+                gap -= nsub * row_mm
+                changed = True
+            elif plan.get('growl-' + x) is None and full_width(x, items, plan) and not (kind in GRID_KINDS and have >= 1):
+                # run 6 (B4 pp. 15, 16, 143, 146): a row (or ruled line) more for every sub-item does not fit, so
+                # only the last sub-items of the item get one, as many as fit, from the last up
+                it = items[x]
+                qz, qe = as_list(it.get('questions_zh')), as_list(it.get('questions_en'))
+                if kind in ('read_answer', 'listen_answer'):
+                    open_ = kind == 'read_answer' or not it.get('options')
+                    nsub = (len(qz) + len(qe)) if open_ else 0
+                    unit = row_mm if (qz and it.get('answer_lang') != 'en') else 7.0
+                elif kind in ('write_sentence', 'reorder'):
+                    nsub = len(as_list(it.get('stem_zh')))
+                    unit = 7.0 if it.get('answer_lang') == 'en' else row_mm
+                else:
+                    nsub = 0
+                m = min(nsub, int((gap - 8) // (unit if nsub else 1)))
+                if nsub >= 2 and m >= 1:
+                    plan['growl-' + x] = m
+                    gap -= m * unit
                     changed = True
         if gap <= PLAN_MM:
             continue
@@ -4170,7 +4407,7 @@ def layout_report(doc):
             leaves(c, out)
         return out
     card_h = []
-    limit = {1: 82, 2: 82, 3: 75, 4: 75}[G['BOOK']]
+    limit = CARD_LIMIT[G['BOOK']]
     for pg, page in enumerate(doc.pages, 1):
         pb = page._page_box
         els = set()
@@ -4368,7 +4605,10 @@ def main(argv):
         print('   NOT KAI:', t, ctx)
     dbl = bracket_scan(html)
     print(f'doubled brackets （（ or ）） in the text: {len(dbl)}' + ('' if not dbl else ' (CHECK FAILS): ' + ' | '.join(dbl[:8])))
+    own = ', '.join(f'U{n} {c} {v} mm' for (n, c), v in sorted(G.get('CARD_OWN', {}).items()))
     print(f'character cards: one anatomy, {G.get("CARD_H")} mm a card (tallest content {G.get("CARD_NEED")} mm); '
+          f'text flowing through the columns: {", ".join(f"U{n} {c}" for n, c in sorted(G.get("CARD_FLOW", ()))) or "none"}'
+          f'{"; at their own height: " + own if own else ""}; '
           f'ruby words: {RUBY_STATS["words"]}, pinyin condensed in {RUBY_STATS["condensed"]}, '
           f'space added at {RUBY_STATS["spaced"]} boundaries (spread over both words\' character gaps in {RUBY_STATS["tracked"]} words); '
           f'widest word space {RUBY_GAP["max"]} mm, {RUBY_GAP["over"]} over {RUBY_GAP_CAP} mm'

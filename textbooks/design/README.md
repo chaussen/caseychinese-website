@@ -1,4 +1,4 @@
-# textbooks/design — designed student editions (series design system v2.5)
+# textbooks/design — designed student editions (series design system v2.6)
 
 The designed student editions of the 中文课本 series, built from `textbooks/content_bN.json` and the series design system. One script renders any book that has a content file and an illustration manifest; Books 1 (启蒙 Foundation) and 4 (高级 Senior) are rendered now, Books 2 and 3 later from the same system. Pictures are labelled placeholders until their PNGs exist.
 
@@ -6,7 +6,7 @@ The designed student editions of the 中文课本 series, built from `textbooks/
 
 | Path | What it is |
 |---|---|
-| `DESIGN_SYSTEM.md` | The series design system (round 2, layout round 3 and its fix rounds 2 and 3: §0a, §0b, §0c): band colours, covers, the Kaiti rule, the rainbow stroke cell, dense grids, size classes, page budgets. `book1/DESIGN_SYSTEM.md` now only points here. |
+| `DESIGN_SYSTEM.md` | The series design system (round 2, layout round 3 and its fix rounds: §0a–§0d, run 4: §0e, run 6: §0f): band colours, covers, the Kaiti rule, the rainbow stroke cell, dense grids, size classes, page budgets. `book1/DESIGN_SYSTEM.md` now only points here. |
 | `render_design.py` | The layout script. Reads the content, the book's manifest and the stroke data; writes the book's HTML and PDF. Imports helpers from `../render_r5.py` and `../pinyin_align.py` (never changes them). |
 | `strokes/stroke-data.json` | Stroke outlines and medians for every card character in the four books (Make Me a Hanzi via hanzi-writer-data, Arphic Public License, `strokes/ARPHICPL.TXT`). |
 | `reference_original/` | The original design (covers, `assets/stroke-cell.js`, `assets/textbook.css`): reference only. |
@@ -41,7 +41,7 @@ Each run prints:
 - **headings left at a page foot**: any block header, activity band, sub-header or section title with under 20 mm of its own content (in its own column) below it, when its block goes on to the next page (DESIGN_SYSTEM §4.2);
 - any line or picture past the bottom margin;
 - **sideways overflow**: any line wider than its box by more than 1 mm, with the page and the start of its text;
-- the tallest character card and every card over the book's limit (82 mm Book 1, 75 mm Book 4; a report, not an error: §7.2 explains the heights), the card heights used;
+- the tallest character card and every card over the book's limit (82 mm Book 1, 75 mm Book 4; a report, not an error: §7.2 explains the heights), the card heights used, and (run 6) any card whose text flows through its columns or that stands at its own height (§7.2);
 - **ruby word spaces** (layout review 2): how many word boundaries needed space, the widest space between two words and how many exceed 1.5 mm (printed as CHECK FAILS when any do; the PDF is still written);
 - **doubled brackets** (layout review 4): every （（ or ）） in the printed text; the count must be 0, otherwise the script exits with status 1 (CHECK FAILS);
 - **text lines over a picture** (run 4): every text line on a page is checked against every picture on it (a line inside a picture's own placeholder apart); the count must be 0 (printed as CHECK FAILS otherwise);
@@ -77,6 +77,21 @@ Install these before a print render; otherwise the PDF falls back to whatever th
 3. A file that is missing, unreadable or not a PNG is drawn as the placeholder (the script prints a warning). In the HTML, an image that fails to load in the browser also falls back to its placeholder.
 
 Pictures may be added a few at a time; nothing else needs to change. Placeholders show the id, the pixel size and the size class; boxes under 40 mm show only the id and size, and the 11 mm thumbnails only a picture glyph (the brief is in the tooltip).
+
+## Status (22 Dec 2026, run 6: layout pass after the run 5 content and the language review)
+
+Run 5 added exercise items (Book 1 18 a unit, Book 4 16–17) and a new Book 1 picture with a colouring-task layout (B1 U2 item 12); run 6 changed wording. This pass brings both books back to the contract (DESIGN_SYSTEM §0f): the page measure now sees pages that a split item's stretched box or a picture placeholder hid (B1 p130); a card over the book's card limit flows its text through its columns and its page-mates take its height (Book 4 U6: cards 118 mm before, 67.7 mm now, U6 22 → 20 pages); new planner levers set a wide exercise picture beside short sub-items or a 排一排's tiles (`wside`), give only the last sub-items a row or ruled line more (`growl`), let a wide 拓展阅读 picture follow its reading, and let an item break between a wide picture and a picture-beside-body row; 读后 rows of up to four questions never split; picture option chips close up or balance their rows. Manifests (`slot_mm` / `slot_px` / `slot_note`) give the slots of this render. Notes with before and after figures: `/home/user/run6/layout_fixes_r6.md`. The independent re-sign comes next.
+
+| | Book 1 · 启蒙 | Book 4 · 高级 |
+|---|---|---|
+| PDF pages | 150 (was 151): front 7 · units 14, 17, 16, 17, 17, 17, 17, 18 · back 10 | 167 (was 169): front 5 · units 18, 17, 19, 18, 19, 20, 19, 20 · back 12 |
+| Mid-unit pages over 60 mm at the foot | none (was 3: p80, p131, p140; 92–105 mm by ink) | none (was 4: U6 card pages p100–p103, 86 mm) |
+| Mid-unit pages 30–60 mm (ink), each before a block or item that cannot break | 2: p27 44.7, p69 30.1 | 7: p24 30.7 and p41 30.1 (opener pages, 29.7 / 28.9 by the box tree), p30 32.6, p58 52.9, p107 33.9, p123 33.3, p147 34.5 |
+| Unit last pages | all at least 65 % full | all at least 63 % full |
+| White bands of 16 mm or more inside a unit page (ink, 40 dpi) | none | none |
+| Character cards | one height a block, tallest 78 mm | tallest 67.7 mm (U6: 侨 flows its text; 籍 and 华 on its page at the same height) |
+| Kaiti scan / doubled brackets / text over a picture / overflow | 0 / 0 / 0 / none | 0 / 0 / 0 / none |
+| Ruby word spaces | widest 1.11 mm, 0 over 1.5 mm | no ruby |
 
 ## Status (21 Dec 2026, run 4: layout pass on the upgraded content)
 
