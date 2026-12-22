@@ -1239,11 +1239,15 @@ def measure():
 
     def lay(parts):
         doc = HTML(string=f'<html><head><style>{css()}\n{kai_css()}\n@page {{ size: 230mm 3000mm; margin: 0 }}'
-                          '.mwrap { break-inside: avoid; }</style></head><body>' + ''.join(parts) + '</body></html>',
+                          '.mwrap { break-inside: avoid; }</style></head><body>'
+                          # run 6b: measured as printed, with Chinese inside English and Latin inside Chinese
+                          # set in their own faces (kai_wrap): the English notes of B1 cards measured
+                          # about 1.5 mm short without it, so their last line ran onto the trace row
+                          + kai_wrap(''.join(parts))[0] + '</body></html>',
                    base_url=G['DIR'] + os.sep).render()
         h = {}
 
-        def walk(box):
+        def walk(box, key=None):
             el = getattr(box, 'element', None)
             if el is not None:
                 i = el.get('id') or ''
@@ -1251,19 +1255,43 @@ def measure():
                     h[i[2:]] = box.border_height() / px
                 elif i.startswith('w-') and (el.get('class') or '') == 'mwrap' and i[2:] not in h:
                     h[i[2:]] = box.height / px
+                if i.startswith('w-'):
+                    key = i[2:]
+                c = (el.get('class') or '').split()
+                if key and ('cc-id' in c or 'ety' in c) and (key, c[0]) not in ETYX:
+                    ETYX[(key, 'ety' if 'ety' in c else 'cc-id')] = box.position_x / px
             for ch in getattr(box, 'children', []) or []:
-                walk(ch)
+                walk(ch, key)
         for pg in doc.pages:
             walk(pg._page_box)
         return h
+    ETYX = {}
     h = lay(parts)
+    # run 6b (L12): the 字源/记一记 block starts in the first text column under the card head. A card whose
+    # balanced columns pushed it whole into the next column (B4 娱, 绸, 适, 简) lets it break instead
+    # (cc-flow: kept with the head, two lines kept at a column break) and is measured again
+    etyk = [key for key in CARD_OF if (key, 'ety') in ETYX and (key, 'cc-id') in ETYX
+            and ETYX[(key, 'ety')] > ETYX[(key, 'cc-id')] + 5]
+    ety_flow = set()
+    if etyk:
+        ety_flow = {(n, CARD_OF[key]['character']) for (n, t), keys in G['CARD_KEYS'].items() for key in keys if key in etyk}
+        G['CARD_FLOW'] = set(ety_flow)
+        parts2 = []
+        for (n, t), keys in G['CARD_KEYS'].items():
+            for key in keys:
+                if key in etyk:
+                    r5.CURRENT_UNIT[0] = n
+                    parts2.append(f'<div class="mwrap" id="w-{key}" style="width:{W("full")}mm">{char_card(CARD_OF[key])}</div>')
+        h.update(lay(parts2))
+    G['ETY_FLOW'] = sorted(ety_flow)
     # run 6: a card taller than the book's limit (CARD_LIMIT) is laid out again with its text flowing
     # from column to column (cc-flow); the flowing height is kept when it is lower
     lim = CARD_LIMIT[G['BOOK']]
+    over_keys = set()
     over = [(key, n, c) for (n, t), keys in G['CARD_KEYS'].items() for key in keys
             for c in [CARD_OF[key]] if h.get(key, 0) > lim]
     if over:
-        G['CARD_FLOW'] = {(n, c['character']) for key, n, c in over}
+        G['CARD_FLOW'] = ety_flow | {(n, c['character']) for key, n, c in over}
         parts2 = []
         for key, n, c in over:
             r5.CURRENT_UNIT[0] = n
@@ -1272,16 +1300,19 @@ def measure():
         for key, n, c in over:
             if h2.get(key, 1e9) < h[key] - .5:
                 h[key] = h2[key]
-            else:
+                over_keys.add(key)
+            elif (n, c['character']) not in ety_flow:
                 G['CARD_FLOW'].discard((n, c['character']))
     G['PLAN'] = saved_plan
-    G['MH'] = {key: round(v, 1) for key, v in sorted(h.items())}
+    # a card's height is rounded up (run 6b): rounded to the nearest 0.1 mm its text could come 0.04 mm
+    # inside the 1.5 mm kept above the trace row
+    G['MH'] = {key: (math.ceil(v * 10 - 1e-6) / 10 if key.startswith('card') else round(v, 1)) for key, v in sorted(h.items())}
     G['CARD_NEEDB'], G['CARD_OWN'] = {}, {}
     for bk, keys in G['CARD_KEYS'].items():
         # run 6: a card that stood over the book's limit and flows its text (cc-flow) takes its own height
         # when the rest of its block is lower; the rest keep their own one height, as long as a page of
         # cards that holds it still holds as many rows (L1, L12)
-        flowed = [x for x in keys if (bk[0], CARD_OF[x]['character']) in G['CARD_FLOW']]
+        flowed = [x for x in keys if x in over_keys]
         rest = [x for x in keys if x not in flowed] or keys
         need = max(G['MH'][x] for x in rest)
         hb = card_rows_height(need)
@@ -1693,14 +1724,65 @@ def b_culture(b, u):
 
 
 # --- exercises ------------------------------------------------------------
-def opt_tiles(opts, pys, swatch=False, cls=''):
-    tiles = []
+def label_mm(s, pt):
+    """The printed width of a label in learner Chinese: Kai characters (and full-width punctuation) at one
+    em each, a Latin run in the pinyin or English face at its size inside Kai (.kpy .8 em, .ken .85 em;
+    kai_wrap)."""
+    w = 0.0
+    for m in re.finditer(r"(" + _LAT + r"[^\u3000-\uffff]*)|(.)", _html.unescape(s or '')):
+        if m.group(1):
+            run = m.group(1).rstrip()
+            w += py_mm(run, pt * (.8 if _TONED.search(run) else .85)) + (pt * .3528 * .3 if run != m.group(1) else 0)
+        elif m.group(2) >= '\u2e80':
+            w += pt * 0.3528
+        else:
+            w += pt * 0.3528 * .5
+    return w
+
+
+def balanced_rows(ws, avail):
+    """run 6b (L18): how a set of tiles, chips or picture cards (outer widths ws, margins included) splits
+    into rows within avail mm: one row when it fits; else the fewest rows of equal count (the last row may
+    hold one fewer), so that no tile, chip or card stands alone on a row (5 + 5, not 9 + 1; 4 + 3, not
+    6 + 1; 2 + 2, not 3 + 1). Returns the lists of indices a row."""
+    n = len(ws)
+    rows, cur = 1, 0.0
+    for w in ws:
+        if cur and cur + w > avail:
+            rows, cur = rows + 1, 0.0
+        cur += w
+    if rows <= 1:
+        return [list(range(n))]
+    for r in range(rows, n + 1):
+        sizes = [n // r + (1 if k < n % r else 0) for k in range(r)]
+        ch, k0 = [], 0
+        for z in sizes:
+            ch.append(list(range(k0, k0 + z)))
+            k0 += z
+        if all(sum(ws[j] for j in c) <= avail for c in ch):
+            return ch
+    return [[k] for k in range(n)]
+
+
+def join_rows(parts, ch):
+    return '<br>'.join(''.join(parts[j] for j in c) for c in ch)
+
+
+def opt_tiles(opts, pys, swatch=False, cls='', avail=None):
+    tiles, ws = [], []
+    st = S('stem')
     for k, o in enumerate(opts):
         sw = f'<span class="sw" style="background:{SWATCH[o]}"></span>' if swatch and o in SWATCH else ''
         p = pys[k] if k < len(pys) else ''
-        tiles.append(f'<span class="tile {cls}">{sw}{hz(o, "tile-zh", S("stem"))}'
+        tiles.append(f'<span class="tile {cls}">{sw}{hz(o, "tile-zh", st)}'
                      + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '') + '</span>')
-    return '<div class="tiles">' + ''.join(tiles) + '</div>'
+        # a tile: its content (at least 14 mm, WeasyPrint sets min-width on the content), padding 3 mm,
+        # border .42 mm, margin 1.5 mm
+        cw = max(label_mm(o, st) + (4.5 if sw else 0), py_mm(p, 8.5) if p else 0)
+        ws.append(max(14 if 'ctile' not in cls else 11, cw + .5) + 3.42 + 1.5)
+    if avail is None:
+        avail = W('full') - hang() - 1
+    return '<div class="tiles">' + join_rows(tiles, balanced_rows(ws, avail)) + '</div>'
 
 
 def card_strip_ids(n, i):
@@ -1922,9 +2004,12 @@ def ex_body_core(i, n, width, skip=False):
                     f'{fig(c, size=(sz, sz), shrunk=True)}</span>' for k, c in enumerate(r)) + '</div>'
                 for r in rows) + '</div>')
         elif card_ids:
-            out.append('<div class="cardstrip">' + ''.join(f'<span class="pcard">{fig(c)}</span>' for c in card_ids) + '</div>')
+            # run 6b (L18): rows of picture cards balanced (4 + 3, not 6 + 1)
+            ws = [G['IMAGES'][c]['print_size_mm'][0] + CARD_GAP for c in card_ids]
+            out.append('<div class="cardstrip">' + join_rows([f'<span class="pcard">{fig(c)}</span>' for c in card_ids],
+                                                             balanced_rows(ws, width - hang() - 1)) + '</div>')
         elif opts:
-            out.append(opt_tiles(opts, opy, swatch=(G['BOOK'] == 1 and n == 3)))
+            out.append(opt_tiles(opts, opy, swatch=(G['BOOK'] == 1 and n == 3), avail=width - hang() - 1))
         if stems:      # run 4: rows the child circles in (tone rows, picture-word rows)
             rr = []
             for k, x in enumerate(stems):
@@ -1946,16 +2031,20 @@ def ex_body_core(i, n, width, skip=False):
             pics = [G['OPT_IMG'].get((n, i['n'], o)) for o in opts]
             # run 6 (L18, B1 U8 item 3): picture chips that do not fit one row at the usual 3.5 mm gap first
             # close up to 1.5 mm; if they still do not fit, the rows are balanced (3 + 3, not 5 + 1)
-            per, gap = len(opts), None
-            if any(pics):
-                cw = max(G['IMAGES'][x]['print_size_mm'][0] for x in pics if x)
-                A = width - 1
-                if len(opts) * cw + (len(opts) - 1) * 3.5 > A:
-                    if len(opts) * cw + (len(opts) - 1) * 1.5 <= A:
-                        gap = 1.5
-                    else:
-                        fit = max(1, int((A + 3.5) // (cw + 3.5)))
-                        per = math.ceil(len(opts) / math.ceil(len(opts) / fit))
+            # run 6b: the chip's width is its picture's or its label's (tick circle, label), whichever is
+            # wider, and rows are balanced for every option set (balanced_rows), plain or with pictures
+            gap, ch = None, None
+            A = width - hang() - 1
+            cws = []
+            for k, o in enumerate(opts):
+                lw = 5.8 + label_mm(o, st) + .5
+                p = opy[k] if k < len(opy) else ''
+                cws.append(max(G['IMAGES'][pics[k]]['print_size_mm'][0] if pics[k] else 0, lw, py_mm(p, 8.5) if p else 0))
+            if sum(cws) + 3.5 * len(opts) > A:
+                if any(pics) and sum(cws) + 1.5 * len(opts) <= A:
+                    gap = 1.5
+                else:
+                    ch = balanced_rows([w + 3.5 for w in cws], A)
             for k, o in enumerate(opts):
                 iid = pics[k]
                 pic = fig(iid) if iid else ''
@@ -1965,10 +2054,7 @@ def ex_body_core(i, n, width, skip=False):
                     st_ = ' style="margin-right:0"'
                 chips.append(f'<span class="ochip"{st_}>{pic}<span class="oc-row"><span class="tickc"></span>{hz(o, "tile-zh", st)}</span>'
                              + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '') + '</span>')
-            if per < len(opts):
-                chips = [''.join(chips[k:k + per]) + '<br>' for k in range(0, len(chips), per)]
-                chips[-1] = chips[-1][:-4]
-            out.append('<div class="ochips">' + ''.join(chips) + '</div>' + PRE)
+            out.append('<div class="ochips">' + (join_rows(chips, ch) if ch else ''.join(chips)) + '</div>' + PRE)
         # run 4: listening questions answered in English print in English, with ruled lines
         qen = as_list(i.get('questions_en'))
         tot = len(qs) + len(qen)
@@ -2016,7 +2102,7 @@ def ex_body_core(i, n, width, skip=False):
         out.append(stem_list(rows, stems, width))
     elif kind == 'choose':
         if opts:
-            out.append(opt_tiles(opts, opy) + PRE)
+            out.append(opt_tiles(opts, opy, avail=width - hang() - 1) + PRE)
         rows = ['<li class="si">' + zh(s, spy[k] if k < len(spy) else None, st, blank='paren', cls='sub', lead=subn(k + 1)) + '</li>'
                 for k, s in enumerate(stems)]
         out.append(stem_list(rows, stems, width))
@@ -2725,10 +2811,15 @@ def back_review(rv):
                        + f'<table class="recall"><thead><tr><th></th><th></th><th>{icon("tian", "ic-s")}</th><th>{ext_badge()}</th></tr></thead>{rows}</table><div class="cend"></div></div>')
         elif t == 'vocabulary_review':
             st = b.get('say_task') or {}
+            def vr_chips(ws_):
+                # run 6b (L18): the word chips of a unit in balanced rows, none alone on a row (B1 p142)
+                parts = [f'<span class="chip">{hz(w.get("word"))}<span class="chip-py" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</span></span>'
+                         for w in ws_]
+                wd = [max(label_mm(w.get('word'), 11), py_mm(w.get('pinyin') or '', S('voc_py'))) + 3.4 + 1 for w in ws_]
+                return join_rows(parts, balanced_rows(wd, (W('full') - 5) / 2 - 1))
             units = ''.join(f'<div class="vr-unit"><div class="vr-h"><span class="ucirc">{esc(x.get("unit"))}</span>'
                             f'{hz(x.get("title_zh"))}</div><div class="chips">'
-                            + ''.join(f'<span class="chip">{hz(w.get("word"))}<span class="chip-py" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</span></span>'
-                                      for w in x.get('words') or []) + '</div></div>' for x in b.get('units') or [])
+                            + vr_chips(x.get('words') or []) + '</div></div>' for x in b.get('units') or [])
             out.append('<div class="block"><div class="cstart"></div>' + header('vocabulary') + note
                        + ('<div class="find">' + pill('听说') + zh(st.get('zh'), P(st.get('pinyin')), S('body'), cls='inl') + en(st.get('en'), 'en-s') + '</div>' if st else '')
                        + f'<div class="vr-units">{units}</div><div class="cend"></div></div>')
@@ -2828,7 +2919,9 @@ def page_css():
     # back matter (layout review 3, L15): the same ▍block（续） label on every page a review block continues onto
     out.append(f'@page back:left {{ @top-left {{ content: "{verso}"; color: {NEUTRAL["soft"]}; {head} }}'
                f' @top-right {{ {cont} text-align: right; }} @bottom-left {{ {folio} }} }}')
-    out.append(f'@page back:right {{ @top-right {{ content: string(backhead); color: {c["ad"]}; {head} }}'
+    # run 6b (L14, B4 p159): the recto head names the section the page opens with (start), not one that
+    # begins lower on the page
+    out.append(f'@page back:right {{ @top-right {{ content: string(backhead, start); color: {c["ad"]}; {head} }}'
                f' @top-left {{ {cont} text-align: left; }} @bottom-right {{ {folio} }} }}')
     # the first page of the book review and of the appendix carries its own title: no running head above it
     # (layout review 4, L14), as on unit openers
@@ -2932,7 +3025,11 @@ table { border-collapse: collapse; } td, th { vertical-align: top; padding: 0; }
 .rp .rt { display: block; font-family: %(PY)s; color: %(soft)s; line-height: 1.2; white-space: nowrap; text-indent: 0; padding: 0 .15em; }
 .rp .rb { display: block; font-family: %(KAI)s; white-space: nowrap; line-height: 1.2; text-indent: 0; }
 .nw { white-space: nowrap; }
-.hzi { font-size: %(hzi)s; }
+.hzi { font-size: %(hzi)s; line-height: 1; }      /* run 6b: a larger Kai run inside English does not open its line (even leading; card text as measured) */
+/* run 6b (L10/L11): Latin inside learner Chinese never prints in Kai's own Latin: pinyin in the pinyin face,
+   English in the English face, each at about the Kai characters' x-height */
+.kpy { font-family: %(PY)s; font-size: .8em; }
+.ken { font-family: %(ENB)s; font-size: .85em; }
 .vnote .hzi, .fc-en .hzi, .ph .hzi, .cmp-en .hzi, .en-xs .hzi { font-size: %(hzi_min)spt; }
 .zh, .hz { overflow-wrap: break-word; }
 .inl { display: inline; }
@@ -3127,13 +3224,14 @@ td.cc-cellw { width: %(cellw)smm; padding-right: 3mm; }
 .cc-cols { column-count: %(cc_cols)s; column-gap: 5mm; }
 .cc-cols > div, .cc-cols > p { break-inside: avoid; }
 .cc-flow .cc-cols > .ety, .cc-flow .cc-cols > .ety-en { break-inside: auto; orphans: 2; widows: 2; }
+.cc-flow .cc-cols > .ety { break-before: avoid; }
 .cc-py { font: bold %(card_py)spt %(PY)s; color: %(ad)s; }
 .cc-mean { font: bold %(card_en)spt %(ENB)s; color: %(ink)s; margin-right: 1.5mm; }
 .cc-id { margin-bottom: .8mm; line-height: 1.35; }
 .ety { line-height: 1.4; margin-top: .3mm; }
 .ety-lab, .ex-lab { display: inline-block; font: %(label)spt/1.45 %(HEI)s; color: %(ad)s; background: %(at)s; border-radius: 1.5mm; padding: 0 1.2mm; margin-right: 1.2mm; white-space: nowrap; text-indent: 0; vertical-align: .3mm; }
 .ety-lab .ic-s { width: 3mm; height: 3mm; }
-.ety-en { font-size: %(ety_en)spt; line-height: 1.3; margin: .6mm 0 0; }
+.ety-en { font-size: %(ety_en)spt; line-height: 1.3; margin: .3mm 0 0; }
 .cc-row { margin: 1mm 0 0; line-height: 1.35; }
 .cmp { margin: 0 1.5mm 0 0; }
 .cmp-w, .cmp-py { white-space: nowrap; }
@@ -3591,10 +3689,43 @@ _CJK_RUN = re.compile(r'[\u2e80-\u2fdf\u3005\u3007\u3008-\u3011\u3021-\u3029\u34
 _TAG = re.compile(r'(<[^>]*>)')
 
 
+_LAT = r"[A-Za-z\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u024f]"
+_LAT_RUN = re.compile(r"(&#?[A-Za-z0-9]+;)|(" + _LAT + r"(?:(?:" + _LAT + r"|[0-9'\u2019@._\- ]|&#x27;|&#39;|&apos;|&amp;)*"
+                      + _LAT + r")?)")
+_TONED = re.compile(r'[\u0101\u00e1\u01ce\u00e0\u0113\u00e9\u011b\u00e8\u012b\u00ed\u01d0\u00ec\u014d\u00f3\u01d2\u00f2'
+                    r'\u016b\u00fa\u01d4\u00f9\u01d6\u01d8\u01da\u01dc\u00fc\u0100\u00c1\u01cd\u00c0\u0112\u00c9\u011a\u00c8'
+                    r'\u012a\u00cd\u01cf\u00cc\u014c\u00d3\u01d1\u00d2\u016a\u00da\u01d3\u00d9]')
+
+
+# a lower-case run of toneless pinyin syllables (de, le, ma): pinyin, not English
+_TONELESS_PY = re.compile(r"^(?:(?:[bpmfdtnlgkhjqxrzcsyw]|zh|ch|sh)?(?:iang|iong|uang|ueng|ang|eng|ing|ong|ian|iao|uai|uan|"
+                          r"ai|ei|ao|ou|an|en|er|in|un|ia|ie|iu|ua|uo|ui|a|o|e|i|u|v)[ \-]?)+$")
+
+
+def _latin_in_kai(tok):
+    """run 6b (L10/L11): a Latin run inside learner Chinese (a word bank, a menu line, a pinyin or English
+    option tile) takes the pinyin face (PY) when it carries a tone mark, else the English face (ENB);
+    the Kai face's own Latin is never printed. Entities pass through untouched."""
+    k = [0]
+
+    def rep(m):
+        if m.group(1):
+            return m.group(1)
+        k[0] += 1
+        run = m.group(2)
+        if _TONED.search(_html.unescape(run)) or (len(run) <= 4 and _TONELESS_PY.match(run)):
+            return f'<span class="kpy" lang="zh-Latn-pinyin">{run}</span>'
+        return f'<span class="ken" lang="en-AU">{run}</span>'
+    return _LAT_RUN.sub(rep, tok), k[0]
+
+
 def kai_wrap(html):
     """Chinese quoted inside English (glosses, notes, placeholders) is wrapped in Kai, so that no
-    learnable character falls back to a non-Kai face. Returns the HTML and the number of runs wrapped."""
+    learnable character falls back to a non-Kai face; and (run 6b) a Latin run inside learner Chinese is
+    set in the pinyin or English face (_latin_in_kai). Returns the HTML and the number of Chinese runs
+    wrapped; G['LATIN_IN_KAI'] counts the Latin runs."""
     stack, out, n = [], [], 0
+    G['LATIN_IN_KAI'] = 0
     for tok in _TAG.split(html):
         if tok.startswith('<'):
             out.append(tok)
@@ -3612,14 +3743,32 @@ def kai_wrap(html):
             else:
                 cm = re.search(r'class="([^"]*)"', attrs)
                 cls = set(cm.group(1).split()) if cm else set()
+                lm = re.search(r'lang="([^"]*)"', attrs)
                 skip = tag in ('style', 'title', 'svg', 'script', 'head') or 'screen-note' in cls
-                stack.append((tag, cls, skip))
+                stack.append((tag, cls, skip, lm.group(1) if lm else ''))
             continue
-        if any(x[2] for x in stack) or not _CJK_RUN.search(tok):
+        if any(x[2] for x in stack):
+            out.append(tok)
+            continue
+        # a Latin run whose nearest language is learner Chinese (Kai), not ruby, pinyin or English
+        if re.search(_LAT, _html.unescape(tok)):
+            lat = False
+            for tag, cls, _, lang in reversed(stack):
+                if tag in ('rt', 'rp') or lang.startswith(('zh-Latn', 'en')) or 'rt' in cls:
+                    break
+                if cls & KAI_CLASSES:
+                    lat = True
+                    break
+                if any(c in FURNITURE_CLASSES for c in cls) or tag == 'th':
+                    break
+            if lat:
+                tok, k = _latin_in_kai(tok)
+                G['LATIN_IN_KAI'] += k
+        if not _CJK_RUN.search(tok):
             out.append(tok)
             continue
         ctx = None
-        for tag, cls, _ in reversed(stack):
+        for tag, cls, _, _l in reversed(stack):
             if cls & KAI_CLASSES:
                 ctx = 'kai'
                 break

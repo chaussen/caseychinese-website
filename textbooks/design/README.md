@@ -78,6 +78,21 @@ Install these before a print render; otherwise the PDF falls back to whatever th
 
 Pictures may be added a few at a time; nothing else needs to change. Placeholders show the id, the pixel size and the size class; boxes under 40 mm show only the id and size, and the 11 mm thumbnails only a picture glyph (the brief is in the tooltip).
 
+## Status (22 Dec 2026, run 6 fix round 2, after layout review r6)
+
+Layout review r6 (`/home/user/run6/layout_review_r6.md`) did not sign: 20 findings outside the run-lead rule, from four causes. Each is now fixed once in the engine (DESIGN_SYSTEM §0g): the measure lays elements out as printed (the Kai wrap included), so a Book 1 card's last line ends at least 1.5 mm above its trace row; a Book 4 card whose 字源 the columns pushed into column 2 lets it break instead, so 字源 starts under the head on every card; every tile, chip, picture-card and word-chip set balances its rows; Latin inside learner Chinese prints in the pinyin or English face, never Kai's own Latin. The back-matter recto head names the section the page opens with. Notes: `/home/user/run6/layout_fixes_r6b.md`. The re-sign comes next.
+
+| | Book 1 · 启蒙 | Book 4 · 高级 |
+|---|---|---|
+| PDF pages | 150: front 7 · units 14, 17, 16, 17, 17, 17, 17, 18 · back 10 | 166 (was 167): front 5 · units 18, 17, 19, 18, 19, 19, 19, 20 · back 12 |
+| Mid-unit pages over 60 mm at the foot | none | none |
+| Mid-unit pages 30–60 mm (ink), each before a block or item that cannot break | 2: p27 46.0, p69 33.3 | 6: p24 30.7 and p41 30.1 (opener pages), p30 32.6, p58 52.9, p131 32.6, p146 35.2 |
+| Unit last pages | all at least 64 % full | all at least 62 % full |
+| White bands of 16 mm or more inside a unit page (ink, 40 dpi) | none | none |
+| Character cards | text to trace row at least 1.51 mm on all 80 cards; 字源 under the head on all | no text clipped on 152 cards; 字源 under the head on all; 7 cards flow 字源 through their columns (将, 娱, 绸, 迹, 简, 适, 侨); 侨 and its page-mates 68.4 mm |
+| Latin printed in Kai / Kaiti scan / doubled brackets / text over a picture / overflow | 0 / 0 / 0 / 0 / none | 0 / 0 / 0 / 0 / none |
+| Ruby word spaces | widest 1.11 mm, 0 over 1.5 mm | no ruby |
+
 ## Status (22 Dec 2026, run 6: layout pass after the run 5 content and the language review)
 
 Run 5 added exercise items (Book 1 18 a unit, Book 4 16–17) and a new Book 1 picture with a colouring-task layout (B1 U2 item 12); run 6 changed wording. This pass brings both books back to the contract (DESIGN_SYSTEM §0f): the page measure now sees pages that a split item's stretched box or a picture placeholder hid (B1 p130); a card over the book's card limit flows its text through its columns and its page-mates take its height (Book 4 U6: cards 118 mm before, 67.7 mm now, U6 22 → 20 pages); new planner levers set a wide exercise picture beside short sub-items or a 排一排's tiles (`wside`), give only the last sub-items a row or ruled line more (`growl`), let a wide 拓展阅读 picture follow its reading, and let an item break between a wide picture and a picture-beside-body row; 读后 rows of up to four questions never split; picture option chips close up or balance their rows. Manifests (`slot_mm` / `slot_px` / `slot_note`) give the slots of this render. Notes with before and after figures: `/home/user/run6/layout_fixes_r6.md`. The independent re-sign comes next.
