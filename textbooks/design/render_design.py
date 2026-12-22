@@ -510,11 +510,18 @@ def _rb(base, top):
 # A closing quote followed by an opening quote or a Chinese character has no line-break opportunity
 # under UAX 14 (QU), so “春”“门”“新” ran out of its box (DB-01). A zero-width space after the closing
 # quote allows the break there and keeps the quote at the line end (标点禁则 still hold).
-_QBREAK = re.compile(r'([”’」』])(?=[“‘「『\u3400-\u9fff])')
+_QBREAK = re.compile(r'([”’」』])(?=[“‘「『（\u3400-\u9fff])')   # run 6: also before （
+
+
+# Run 6 (layout review r6b): an opening quote after a Chinese character or Chinese punctuation is also QU, so
+# a line could not break before “ and card lines stopped two or three characters short. A zero-width space
+# before the opening quote allows the break there; the quote still opens the next line (标点禁则 hold).
+_QOPEN = re.compile(r'(?<=[\u3400-\u9fff，。、；：！？）])([“‘「『])')
 
 
 def qbreak(text):
-    return _QBREAK.sub('\\1\u200b', '' if text is None else str(text))
+    t = _QBREAK.sub('\\1\u200b', '' if text is None else str(text))
+    return _QOPEN.sub('\u200b\\1', t)
 
 
 def _word_gap(gap):
