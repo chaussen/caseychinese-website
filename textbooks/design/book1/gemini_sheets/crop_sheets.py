@@ -4,8 +4,7 @@ SHEET_DIR holds one image per sheet, named <sheet>.png/.jpg (e.g. half_03.png).
 Panels are found from the white gutters; if that fails the grid is split evenly.
 Each panel is centre-cropped to its placement's aspect and resized up to at least
 the manifest's pixel size (Lanczos); --native keeps each panel's own pixels (no upscaling: smaller files, same print). Output: OUT_DIR/<id>.png, reference sheets in OUT_DIR/reference/.
-A sheet entry may carry "inset": a share (e.g. 0.02) shaved off each side of every panel, for panels with
-drawn frames. Later sheets in the list overwrite earlier ones (fix sheets come last)."""
+A sheet entry may carry "deframe": true, for panels with a drawn frame line: each panel is cut inside the line. Later sheets in the list overwrite earlier ones (fix sheets come last)."""
 import json, sys, os, glob
 from PIL import Image
 import numpy as np
@@ -36,6 +35,19 @@ def bands(profile, n):
         w = white[a:b]; nz = np.where(~w)[0]
         out.append((a + nz[0], a + nz[-1] + 1) if len(nz) else (a, b))
     return out
+def deframe(a, x0, y0, x1, y1):
+    """move each edge inward past any dark straight line (a drawn frame) in its outer 8%, plus a small margin"""
+    def edge(prof, rev):
+        idx = range(len(prof) - 1, -1, -1) if rev else range(len(prof))
+        last = None
+        for k, i in enumerate(idx):
+            if k > len(prof) * .08: break
+            if prof[i] < .80: last = k
+        return 0 if last is None else last + 6
+    p = a[y0:y1, x0:x1]
+    t, b = edge(p.mean(axis=1), False), edge(p.mean(axis=1), True)
+    l, r = edge(p.mean(axis=0), False), edge(p.mean(axis=0), True)
+    return x0 + l, y0 + t, x1 - r, y1 - b
 for s in sheets:
     f = [p for p in glob.glob(os.path.join(src, s['sheet'] + '.*'))]
     if not f: print('missing sheet', s['sheet']); continue
@@ -45,8 +57,8 @@ for s in sheets:
     for k, i in enumerate(s['ids']):
         y0, y1 = ys[k // cols]; x0, x1 = xs[k % cols]
         if i not in px: print(s['sheet'], '->', i, 'skipped: no longer in the book'); continue
-        ins = s.get('inset', 0)   # a sheet whose panels have drawn frames: shave that share off each side
-        if ins: dx, dy = round((x1-x0)*ins), round((y1-y0)*ins); x0, x1, y0, y1 = x0+dx, x1-dx, y0+dy, y1-dy
+        if s.get('deframe'):      # panels with a drawn frame line: cut inside it on every side
+            x0, y0, x1, y1 = deframe(a, x0, y0, x1, y1)
         p = im.crop((x0, y0, x1, y1)); W, H = px[i]; tr = W / H; w, h = p.size
         if w / h > tr: nw = round(h * tr); p = p.crop(((w-nw)//2, 0, (w-nw)//2 + nw, h))
         else: nh = round(w / tr); p = p.crop((0, (h-nh)//2, w, (h-nh)//2 + nh))
