@@ -1,14 +1,16 @@
 """Cut Gemini sheets into the book's picture files.
-usage: python3 crop_sheets.py sheets.json manifest.json SHEET_DIR OUT_DIR
+usage: python3 crop_sheets.py sheets.json manifest.json SHEET_DIR OUT_DIR [--native]
 SHEET_DIR holds one image per sheet, named <sheet>.png/.jpg (e.g. half_03.png).
 Panels are found from the white gutters; if that fails the grid is split evenly.
 Each panel is centre-cropped to its placement's aspect and resized up to at least
-the manifest's pixel size (Lanczos). Output: OUT_DIR/<id>.png, reference sheets in OUT_DIR/reference/."""
+the manifest's pixel size (Lanczos); --native keeps each panel's own pixels (no upscaling: smaller files, same print). Output: OUT_DIR/<id>.png, reference sheets in OUT_DIR/reference/.
+A sheet entry may carry "inset": a share (e.g. 0.02) shaved off each side of every panel, for panels with
+drawn frames. Later sheets in the list overwrite earlier ones (fix sheets come last)."""
 import json, sys, os, glob
 from PIL import Image
 import numpy as np
 sheets = json.load(open(sys.argv[1]))['sheets']; man = json.load(open(sys.argv[2]))
-src, out = sys.argv[3], sys.argv[4]; os.makedirs(out + '/reference', exist_ok=True)
+src, out = sys.argv[3], sys.argv[4]; NATIVE = '--native' in sys.argv; os.makedirs(out + '/reference', exist_ok=True)
 px = {x['id']: x['pixel_size'] for x in man['images']}
 for r in man['reference_sheets']: px[r['id']] = [int(v) for v in r['size'].split('x')]
 def bands(profile, n):
@@ -43,9 +45,11 @@ for s in sheets:
     for k, i in enumerate(s['ids']):
         y0, y1 = ys[k // cols]; x0, x1 = xs[k % cols]
         if i not in px: print(s['sheet'], '->', i, 'skipped: no longer in the book'); continue
+        ins = s.get('inset', 0)   # a sheet whose panels have drawn frames: shave that share off each side
+        if ins: dx, dy = round((x1-x0)*ins), round((y1-y0)*ins); x0, x1, y0, y1 = x0+dx, x1-dx, y0+dy, y1-dy
         p = im.crop((x0, y0, x1, y1)); W, H = px[i]; tr = W / H; w, h = p.size
         if w / h > tr: nw = round(h * tr); p = p.crop(((w-nw)//2, 0, (w-nw)//2 + nw, h))
         else: nh = round(w / tr); p = p.crop((0, (h-nh)//2, w, (h-nh)//2 + nh))
-        if p.size[0] < W: p = p.resize((W, H), Image.LANCZOS)
+        if p.size[0] < W and not NATIVE: p = p.resize((W, H), Image.LANCZOS)
         dst = os.path.join(out, 'reference' if i.startswith('ref_') else '', i + '.png')
         p.save(dst); print(s['sheet'], '->', i, p.size)
