@@ -1,5 +1,7 @@
 # Book 1 · picture fixes, round 2 (23 Dec 2026)
 
+Page with copy buttons: https://claude.ai/artifact/NZWNUb42PDoewQq5o5bfho
+
 Review of the `_v2` and `fix_0N_v1` files in the Drive folder Book1-Chinese-Textbook-Illustrations, against `../illustrations/manifest.json` and `../CHARACTERS.md`. Nothing here goes into the rendered book until John signs off the current rendering and content.
 
 ## Verdict

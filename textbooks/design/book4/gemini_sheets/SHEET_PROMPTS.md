@@ -1,5 +1,8 @@
 # Book 4 · Gemini sheet prompts (Nano Banana Pro) · ageing test
 
+Page with copy buttons: https://claude.ai/artifact/57fdtRVPcLySq3SwnAtsW4
+
+
 22 prompts: 5 reference sheets aged from Book 1, 1 age ladder, then 34 book pictures (cover, 8 openers, 25 scenes and insets on 6 sheets of four and 1 single).
 
 1. **Purpose:** test how the cast ages across the series. Book 1 (age 8) is the youngest look, Book 4 (age 15) the oldest; Books 2 and 3 will sit between them.
