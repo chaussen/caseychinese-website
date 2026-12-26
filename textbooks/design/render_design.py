@@ -125,7 +125,7 @@ TOTAL_LABEL = {
     'vocabulary_rows': ('词语', 'Words'),
     'distinct_W_cumulative_end_of_band': ('学完这一本，会写的字', 'Characters you can write by the end of the book'),
 }
-TOP_RADICALS = '艹⺮宀亠冖'   # radicals that sit high in the em box: lowered .3 em in the radical circle
+TOP_RADICALS = '艹⺮宀亠冖'   # radicals that sit high in the em box: kept at natural top position (no downward shift)
 
 
 def cn_num(n):
@@ -1134,13 +1134,32 @@ def W(name):
 # rather than making the card taller. Trace boxes: Book 1–2 a full row of 田字格 under the card at the
 # book's writing-box size (two faded trace glyphs, then empty boxes); Book 3–4 one trace box and one
 # empty 方格 under the stroke cell.
-def trace_strip(ch):
+def trace_strip(ch, width_mm=None, trace_count=2):
     b = S('box')
     if G['BOOK'] <= 2:
-        n = int((W('full') - 2 * S('card_pad') - 1) // b)
-        cells = [tz(ch, 'tz-trace') for _ in range(2)] + [tz('', 'tz-tr') for _ in range(n - 2)]
+        avail = width_mm if width_mm is not None else (W('full') - 2 * S('card_pad') - 1)
+        n = max(trace_count, int(avail // b))
+        cells = [tz(ch, 'tz-trace') for _ in range(trace_count)] + [tz('', 'tz-tr') for _ in range(max(0, n - trace_count))]
         return '<div class="trace">' + ''.join(cells) + '</div>'
     return '<div class="trace trace-u">' + tz(ch, 'tz-trace') + tz('', 'tz-tr') + '</div>'
+
+
+def trace_boxes(text, width_mm, pad_empty=True):
+    """Render faded 30% Kai trace glyphs (田字格 in Books 1–2, 方格 in Books 3–4) for every
+    Han character in text, wrapped cleanly to width_mm rows for exercises with response_ui=='trace'."""
+    chars = [c for c in (text or '') if '\u4e00' <= c <= '\u9fff']
+    if not chars:
+        return boxes(per_row(width_mm), width_mm, wrap='tz-out')
+    per = per_row(width_mm)
+    grid_cls = 'tz-trace' if G['BOOK'] <= 2 else 'tz-trace gz'
+    empty_cls = 'tz-tr' if G['BOOK'] <= 2 else 'tz-tr gz'
+    cells = [tz(c, grid_cls) for c in chars]
+    if pad_empty and len(cells) < per:
+        cells += [tz('', empty_cls) for _ in range(per - len(cells))]
+    rows = []
+    for k in range(0, len(cells), per):
+        rows.append('<div class="tzrow">' + ''.join(cells[k:k + per]) + '</div>')
+    return '<div class="tzrows trace-ex tz-out">' + ''.join(rows) + '</div>'
 
 
 def char_card(c, anchor=False, height=None):
@@ -1467,8 +1486,12 @@ def b_recite(b, u):
     key = f'recA{n}'
     poem = (f'<table class="recite" id="m-{key}"><tr><td class="rec-l">{left}</td>'
             f'<td class="rec-r">{"".join(side)}</td></tr></table>')
-    return (keep(header('recite', kept=False), (mh(key) or 60) + 1) + f'<div class="recite-p bx-break" id="rc-{n}">{poem}'
-            + (f'<div class="rp-mid">{mid}</div>' if mid else '') + (f'<div class="rp-foot">{foot}</div>' if foot else '') + '</div>')
+    return ('<div class="recite-section">'
+            + keep(header('recite', kept=False), (mh(key) or 60) + 1)
+            + f'<div class="recite-p bx-break" id="rc-{n}">{poem}'
+            + (f'<div class="rp-mid">{mid}</div>' if mid else '')
+            + (f'<div class="rp-foot">{foot}</div>' if foot else '')
+            + '</div></div>')
 
 
 def recog_panel(rec, n=0):
@@ -1581,8 +1604,9 @@ def speaker_grounds(turns):
         if sp not in order:
             order.append(sp)
     cfg = G['CFG']
-    mid = _mix(cfg['at2'], '#ffffff', .5)
-    grounds = [(cfg['at'], 'none'), (NEUTRAL['paper2'], 'none'), (mid, 'none'), (cfg['at'], 'none')]
+    # Clean two-tone alternation with uniform subtle border across all speakers;
+    # teacher lines use neutral paper2 with the band's accent ring for clear distinction.
+    grounds = [(cfg['at'], NEUTRAL['rule']), (NEUTRAL['paper2'], NEUTRAL['rule'])]
     out, k = {}, 0
     for sp in order:
         if '老师' in sp:
@@ -1634,7 +1658,7 @@ def b_text(b, u):
             if S('ruby'):
                 av = G['SPEAKER_IMG'].get(sp)
                 chip = fig(av) if av else ''
-                bg, ring = gr.get(sp, (NEUTRAL['paper2'], 'none'))
+                bg, ring = gr.get(sp, (NEUTRAL['paper2'], NEUTRAL['rule']))
                 bord = f';border:.75pt solid {ring}' if ring != 'none' else ''
                 name = zh(sp, t.get('speaker_pinyin'), S('speaker'), cls='spk-zh', tag='div')
                 rows.append(f'<div class="turn" id="t{n}-{tk}"><div class="spk">{chip}{name}</div>'
@@ -1907,6 +1931,19 @@ def _li_mm(h, w):
     return nl * line + h.count('class="tzrow"') * (S('box') + 0.27) + h.count('<span></span>') * 7 * (h.count('enlines') > 0) + 2.4
 
 
+VALID_RESPONSE_UI = ('none', 'blank', 'trace', 'grid')
+
+
+def resolve_response_ui(item, default='grid'):
+    """Return explicit optional response_ui ('none'|'blank'|'trace'|'grid') or safe default."""
+    raw = (item.get('response_ui') or '').strip().lower()
+    if raw in VALID_RESPONSE_UI:
+        return raw
+    if item.get('answer_lang') == 'en' and default == 'grid':
+        return 'blank'
+    return default
+
+
 def ex_body(i, n, width):
     """The body of an exercise item. Run 4: in a full-width item, a picture of the scene or inset size stands
     at the right of the body (a two-cell row), not alone at half width with blank paper beside it; the body
@@ -2065,13 +2102,17 @@ def ex_body_core(i, n, width, skip=False):
         # run 4: listening questions answered in English print in English, with ruled lines
         qen = as_list(i.get('questions_en'))
         tot = len(qs) + len(qen)
-        if not opts and qs:      # run 4: open listening questions get room to write the answer
+        ui = resolve_response_ui(i, default='none' if opts else 'grid')
+        if not opts and qs and ui != 'none':
             ans = as_list(i.get('answer'))
             for k in range(len(qrows)):
-                if i.get('answer_lang') == 'en':
+                a = ans[k] if k < len(ans) and isinstance(ans[k], str) else ''
+                if ui == 'blank' or i.get('answer_lang') == 'en':
                     sp = enl(k, tot, 2)
+                elif ui == 'trace':
+                    sp = trace_boxes(a or qs[k], width)
                 else:
-                    sp = answer_boxes((hanlen(ans[k]) if k < len(ans) and isinstance(ans[k], str) else 10) + 1, width, mk(k, tot))
+                    sp = answer_boxes((hanlen(a) if a else 10) + 1, width, mk(k, tot))
                 qrows[k] = qrows[k][:-5] + sp + '</li>'
         qrows += [f'<li class="si"><p class="sub enq" lang="en-AU">{subn(len(qs) + k + 1)}{esc(q)}</p>'
                   + enl(len(qs) + k, tot, 1) + '</li>' for k, q in enumerate(qen)]
@@ -2115,18 +2156,29 @@ def ex_body_core(i, n, width, skip=False):
         out.append(stem_list(rows, stems, width))
     elif kind == 'reorder':
         ans = as_list(i.get('answer'))
+        ui = resolve_response_ui(i, default='grid')
         rows = []
         for k, s in enumerate(stems):
             toks = s if isinstance(s, list) else [s]
+            a = ans[k] if k < len(ans) and isinstance(ans[k], str) else ''.join(toks)
             nbox = sum(hanlen(t) for t in toks) + 1
             if k < len(ans) and isinstance(ans[k], str):
                 nbox = max(nbox, hanlen(ans[k]))
+            if ui == 'none':
+                sp = ''
+            elif ui == 'blank':
+                sp = enl(k, len(stems), 2)
+            elif ui == 'trace':
+                sp = trace_boxes(a, width)
+            else:
+                sp = answer_boxes(nbox - 1, width, mk(k, len(stems)))
             rows.append(f'<li class="si"><div class="rtiles sub">{subn(k + 1)}'
                         + ''.join(f'<span class="rtile">{hz(t, "", st)}</span>' for t in toks) + '</div>'
-                        + answer_boxes(nbox - 1, width, mk(k, len(stems))) + '</li>')
+                        + sp + '</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_sentence':
         ans = as_list(i.get('answer'))
+        ui = resolve_response_ui(i, default='grid')
         rows = []
         for k, s in enumerate(stems):
             a = ans[k] if k < len(ans) and isinstance(ans[k], str) else s
@@ -2135,22 +2187,38 @@ def ex_body_core(i, n, width, skip=False):
                 line = zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1))
             else:
                 line = f'<p class="pyl stem-py sub" lang="zh-Latn-pinyin">{subn(k + 1)}{esc(s)}</p>'
-            sp = (enl(k, len(stems), 2) if i.get('answer_lang') == 'en'
-                  else answer_boxes(nbox, width, mk(k, len(stems))))
+            if ui == 'none':
+                sp = ''
+            elif ui == 'blank' or i.get('answer_lang') == 'en':
+                sp = enl(k, len(stems), 2)
+            elif ui == 'trace':
+                sp = trace_boxes(a or s, width)
+            else:
+                sp = answer_boxes(nbox, width, mk(k, len(stems)))
             rows.append(f'<li class="si">{line}{sp}</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_paragraph':
         out.append('<div class="scaffold">' + ''.join(zh(s, None, st - 1, tag='span', cls='scf') for s in stems) + '</div>')
-        if S('ruby'):
+        ui = resolve_response_ui(i, default='grid')
+        if ui == 'none':
+            pass
+        elif ui == 'blank':
+            out.append(enl(0, 1, 4))
+        elif ui == 'trace':
             ans = as_list(i.get('answer'))
-            per = per_row(width)
-            alen = max((hanlen(a) for a in ans if isinstance(a, str)), default=0)
-            nrows = max(3, math.ceil((alen + 6) / per))
+            txt = ''.join(a for a in ans if isinstance(a, str)) or ''.join(s for s in stems if isinstance(s, str))
+            out.append(trace_boxes(txt, width))
         else:
-            per = per_row(width)
-            nrows = 6
-        nrows += plan(f'grow-x{n}-{i["n"]}')          # rows the fill planner adds (L1)
-        out.append(boxes(nrows * per, width))
+            if S('ruby'):
+                ans = as_list(i.get('answer'))
+                per = per_row(width)
+                alen = max((hanlen(a) for a in ans if isinstance(a, str)), default=0)
+                nrows = max(3, math.ceil((alen + 6) / per))
+            else:
+                per = per_row(width)
+                nrows = 6
+            nrows += plan(f'grow-x{n}-{i["n"]}')          # rows the fill planner adds (L1)
+            out.append(boxes(nrows * per, width))
     elif kind == 'draw_label' and ex_pics(i, n):
         # run 5: the item has its own picture to work on: its steps print as numbered lines with their
         # pinyin, with no empty drawing box and no writing row
@@ -2160,7 +2228,13 @@ def ex_body_core(i, n, width, skip=False):
     elif kind == 'draw_label':
         dh = 45 + plan(f'grow-x{n}-{i["n"]}')          # mm the fill planner adds (L1)
         out.append(f'<div class="drawbox" style="height:{dh}mm">' + ''.join(zh(s, None, st - 1) for s in stems) + '</div>')
-        out.append(boxes(per_row(width), width))
+        ui = resolve_response_ui(i, default='grid')
+        if ui == 'grid':
+            out.append(boxes(per_row(width), width))
+        elif ui == 'blank':
+            out.append(enl(0, 1, 2))
+        elif ui == 'trace':
+            out.append(trace_boxes(''.join(s for s in stems if isinstance(s, str)), width))
     elif kind == 'translate':
         rows = []
         stems_en = as_list(i.get('stem_en'))
@@ -2182,7 +2256,13 @@ def ex_body_core(i, n, width, skip=False):
     elif kind == 'find_radical':
         out.append('<div class="tiles chars">' + ''.join(
             f'<span class="tile ctile">{hz(o, "", S("stem") + 5)}</span>' for o in opts) + '</div>')
-        out.append(boxes(len(opts) if opts else 6, width))
+        ui = resolve_response_ui(i, default='grid')
+        if ui == 'grid':
+            out.append(boxes(len(opts) if opts else 6, width))
+        elif ui == 'blank':
+            out.append(enl(0, 1, 1))
+        elif ui == 'trace':
+            out.append(trace_boxes(''.join(opts), width))
     elif kind == 'true_false':
         # answer boxes at a fixed tab: the column's right edge, reached by a dotted leader (L13)
         labels = opts if len(opts) == 2 else None
@@ -2220,10 +2300,18 @@ def ex_body_core(i, n, width, skip=False):
         ans = as_list(i.get('answer'))
         rows = []
         tot = len(qs) + len(as_list(i.get('questions_en')))
+        ui = resolve_response_ui(i, default='grid')
         for k, q in enumerate(qs):
-            alen = hanlen(ans[k]) if k < len(ans) and isinstance(ans[k], str) else 10
-            sp = (enl(k, tot, 2) if i.get('answer_lang') == 'en'
-                  else answer_boxes(alen + 1, width, mk(k, tot)))
+            a = ans[k] if k < len(ans) and isinstance(ans[k], str) else ''
+            alen = hanlen(a) if a else 10
+            if ui == 'none':
+                sp = ''
+            elif ui == 'blank' or i.get('answer_lang') == 'en':
+                sp = enl(k, tot, 2)
+            elif ui == 'trace':
+                sp = trace_boxes(a or q, width)
+            else:
+                sp = answer_boxes(alen + 1, width, mk(k, tot))
             rows.append('<li class="si">' + zh(q, qpy[k] if k < len(qpy) else None, st, cls='sub', lead=subn(k + 1))
                         + sp + '</li>')
         # run 4: questions answered in English print in English with ruled lines, numbered on after the Chinese ones
@@ -2890,12 +2978,34 @@ def appendix(ap):
 # --------------------------------------------------------------------------
 # CSS
 # --------------------------------------------------------------------------
-KAI = '"FZKai-Z03S", "FZKai-Z03", "STKaiti", "KaiTi", "AR PL UKai CN", serif'
+# Local Simplified Kai font bundled in textbooks/design/fonts/ (preferred),
+# falling back to mainland GB/SC fonts rather than AR PL UKai CN (which renders
+# traditional-looking strokes for characters such as 填). Never use base LXGW WenKai.
+KAI = '"CFCSKai", "FZKai-Z03S", "FZKai-Z03", "STKaiti", "KaiTi", "LXGW WenKai GB", "Source Han Serif SC", "Noto Serif CJK SC", serif'
 SONG = '"Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "WenQuanYi Zen Hei", serif'
 HEI = '"Source Han Sans SC", "Noto Sans CJK SC", "WenQuanYi Zen Hei", sans-serif'
 PY = '"Andika", "Andika New Basic", "Inter", "DejaVu Sans", sans-serif'
 ENH = '"Nunito", "Inter", "DejaVu Sans", sans-serif'
 NUM = '"Schibsted Grotesk", "Inter", sans-serif'
+
+
+def kai_font_face_css():
+    """Emit @font-face for a locally bundled Simplified Chinese Kai font if present."""
+    fonts_dir = os.path.join(HERE, 'fonts')
+    candidates = [
+        ('FZKai-Z03S.ttf', 'truetype'),
+        ('FZKai-Z03.ttf', 'truetype'),
+        ('KaiTi.ttf', 'truetype'),
+        ('simkai.ttf', 'truetype'),
+        ('LXGWWenKaiGB-Regular.ttf', 'truetype'),
+    ]
+    for fname, fmt in candidates:
+        fpath = os.path.join(fonts_dir, fname)
+        if os.path.isfile(fpath):
+            url = 'file://' + fpath.replace('\\', '/')
+            return (f'@font-face {{ font-family: "CFCSKai"; src: url("{url}") format("{fmt}"); '
+                    f'font-weight: normal; font-style: normal; }}\n')
+    return ''
 
 
 def enb():
@@ -2997,7 +3107,7 @@ def css():
     d['card_trace'] = round(s['card_pad'] + 1.5 + s['box'], 2)       # room for the trace row at a card's foot
     d['trace_sp'] = round(1.5 + s['box'], 2)
     d['match_lh'] = 1.0 if s['ruby'] else 1.15       # Book 1 连一连 rows 7.0 → 6.2 mm (layout review 3, B1 p59)
-    return CSS_TEMPLATE % d
+    return kai_font_face_css() + CSS_TEMPLATE % d
 
 
 CSS_TEMPLATE = """
@@ -3045,7 +3155,7 @@ table { border-collapse: collapse; } td, th { vertical-align: top; padding: 0; }
 .bl-line { display: inline-block; width: 3em; border-bottom: .8pt solid %(ink)s; height: 1em; vertical-align: baseline; }
 .bl-paren { white-space: nowrap; }
 .bl-gap { display: inline-block; width: 2.2em; }
-.bl-box { display: inline-block; white-space: nowrap; vertical-align: -0.3em; text-indent: 0; margin: 0 .6mm; }
+.bl-box { display: inline-block; white-space: nowrap; vertical-align: middle; line-height: 0; text-indent: 0; margin: 0 .6mm; }
 /* L21 (layout review 2): an inline-block inherits the paragraph's text-indent for its own first line, so in a
    hanging .sub/.hang paragraph the box was drawn one indent to the left, over the character before it */
 
@@ -3190,6 +3300,7 @@ table.say-t td.sp2 { width: 100%%; padding: 0; }
           break-inside: avoid; page-break-inside: avoid; }
 
 /* recite */
+.recite-section { break-before: page; page-break-before: always; }
 .recite-p { background: %(at)s; border: .75pt solid %(ar)s; border-radius: 2.5mm; break-inside: auto; }
 .rp-mid { padding: 0 %(pad)smm %(pad)smm; break-inside: avoid; page-break-inside: avoid; }
 .rp-mid .apprec { margin: 0; }
@@ -3206,7 +3317,7 @@ td.rec-r .fig { margin: 0 0 2mm; }
 .rec-meta { color: %(soft)s; font-size: %(body_en)spt; font-size: 10pt; margin: 0 0 1.5mm; }
 .rec-lines { text-align: center; padding: 1mm 0; }
 .rec-classical { border-left: 1.2pt solid %(ac)s; }
-.rline { white-space: nowrap; margin: 0 0 .8mm; }
+.rline { white-space: normal; overflow-wrap: break-word; margin: 0 0 .8mm; }
 .gloss { font-size: %(body_en)spt; font-style: italic; line-height: 1.3; margin: 0 0 1.5mm; }
 .apprec { background: #fff; border-radius: 2mm; padding: 1.5mm 2mm; margin: 1.5mm 0 0; text-align: left; }
 ol.steps li { margin: 0 0 1.5mm; padding-left: %(subind)smm; break-inside: avoid; }
@@ -3252,8 +3363,10 @@ td.cc-cellw { width: %(cellw)smm; padding-right: 3mm; }
 .trace-sp { height: %(trace_sp)smm; }
 .trace-u { margin-top: 1.5mm; height: auto; }
 .trace .tz { width: %(box)smm; height: %(box)smm; }
+.tz-tr { background: #fff; }
 .tz-trace .g { color: %(ink)s; opacity: .3; }
-.trace .tz-trace .g { display: block; font-size: %(box)smm; line-height: %(box)smm; transform: scale(.82); }
+.trace .tz-trace .g, .trace-ex .tz-trace .g { display: block; font-size: %(box)smm; line-height: %(box)smm; transform: scale(.82); }
+.trace-ex { margin: 1mm 0 .5mm; }
 .recog { border: 1pt dashed %(ar)s; border-radius: 2.5mm; padding: %(pad)smm; background: %(paper2)s; break-inside: avoid; margin: 0 0 1mm; }
 .recog-h { font: bold 10pt %(HEI)s; color: %(ad)s; margin-bottom: 1.5mm; }
 .recog-en { font: %(label)spt %(ENH)s; color: %(soft)s; margin-left: 2mm; font-weight: normal; }
@@ -3477,7 +3590,7 @@ td.rc-spot { width: 34mm; } td.rc-rad { width: 24mm; text-align: center; padding
 .rc-lab span[lang="en-AU"] { font: %(label)spt %(ENH)s; color: %(soft)s; }
 .radc { display: inline-block; width: 18mm; height: 18mm; border-radius: 9mm; border: 1.2pt solid %(ar)s; background: #fff; color: %(ad)s;
         font-size: 36pt; line-height: 18mm; text-align: center; }
-.radc.top > span { position: relative; top: .3em; }
+.radc.top > span { position: relative; top: 0; }
 .fchip { display: inline-block; text-align: center; border: .5pt solid %(ar)s; border-radius: 1.5mm; padding: .5mm 1mm; margin: 0 1.5mm 1.5mm 0; background: #fff; vertical-align: top; width: 27mm; }
 .fc-g { display: block; font-size: 16pt; line-height: 1.2; } .fc-py { display: block; font: 7.5pt %(PY)s; color: %(ad)s; } .fc-en { display: block; font: 7pt/1.15 %(ENB)s; color: %(soft)s; overflow-wrap: break-word; hyphens: auto; }
 .ext-reading { margin: 0 0 3mm; }
@@ -3608,6 +3721,9 @@ table.apx-voc .badge-ext { padding: 0 1mm; margin: 0; }
 .apx-rc { display: inline-block; text-align: center; margin-right: 2mm; }
 .apx-py { display: block; font: 7pt %(PY)s; color: %(soft)s; }
 
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
 /* screen only */
 .screen-note { display: none; }
 @media screen {
