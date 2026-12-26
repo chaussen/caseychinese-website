@@ -89,3 +89,27 @@ python3 cfcs_ladder_check.py       # counts (interaction share, ramp, exercise p
 ## 6. Observations from John
 
 Any observation John makes about the books, in any chat or channel, is written into `CFCS_John_Observations.md` the same day, with a locator and a status. The pedagogy side cannot sign `PASS` while an observation in its lane is open. This closes the gap that let John's 18 Dec report live only in a chat.
+
+---
+
+## Mandatory Verification, Dedup & Core-Sentence Mastery Rules (Post-UAT)
+
+Added 2026-12-26 from `04_REVIEWER_RULES_VCAA_AND_QA_SPECS.md`.
+
+### 3.1 Eliminate Blind Delegation Without Verification
+
+- **Hard Rule P1 (No rubber-stamping upstream reviewers):** Pedagogy Reviewer may **never** assume Language, Curriculum, or Exercise Design reviewers caught an issue. Before signing off a unit, independently verify:
+  1. Every unit title promises **only** content actually taught in `characters_core` / `extension` / `vocabulary` (e.g., **B1 U3 `数字与颜色`**).
+  2. Every `review` block at the start of a unit accurately reflects the **immediately preceding taught unit** — including **B2 U1**, which must explicitly reference **Book 1 Unit 8** (not "the last unit", which does not exist in Book 2).
+  3. Every character etymology card (`write it and know it` / `etymology`) includes the **traditional form** consistently when introducing historical character origins.
+
+### 3.2 Cross-Unit Cultural Deduplication
+
+- **Hard Rule P2 (One deep dive per cultural topic per book):** Track cultural topics in a book-level registry. No two units in the same book may teach the same cultural fact as a primary explanation.
+  - Verified violation: `B1 U5` (`动物朋友`) teaches the full 12-animal zodiac; `B1 U8` (`春节`) repeats a partial zodiac.
+  - Fix: Keep the full 12-animal zodiac explanation **only in B1 U5**. In **B1 U8**, replace it with a single cross-reference sentence (e.g., `每一年都有一个生肖，我们在第五课学过。`) and devote the freed space to authentic Spring Festival traditions (`贴春联` / `拜年` / Australian summer Christmas-to-CNY contrast).
+
+### 3.3 `core_sentences` Mastery Check (Replacing "Everything Everywhere")
+
+- **Hard Rule P3 (Unit focus test):** At the end of each unit review, answer in one line: *"After this unit, what 2–4 sentences can a student actually produce?"* If the unit mixes unrelated topics without anchored patterns, flag as **FOCUS_FAIL**.
+- **Hard Rule P4 (Core character completeness):** Foundational closed sets (numbers `一` to `十`, basic pronouns, core unit-title concepts) must **never** be split awkwardly into non-compulsory `extension` tiers (e.g., move `七、八、九` into core scope or explicitly document why Book 1 uses a 7-core + 3-ext template and align the title/review expectations).

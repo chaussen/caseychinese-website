@@ -136,3 +136,37 @@ Machine checks (`exercise_check.py`):
 | TH7 | advisory | A day is close (0.5 or more) to one of those; the reader decides. |
 
 The reader also asks: can a child do each day alone in 10–15 minutes, with no Chinese-speaking adult; does each day say what to produce; does day 5 use what days 1–4 practised; does the English (`task_en`) say the same as the Chinese?
+
+---
+
+## Mandatory Exercise UI, Reference & Instruction Rules (Post-UAT)
+
+Added 2026-12-26 from `04_REVIEWER_RULES_VCAA_AND_QA_SPECS.md`.
+
+### 2.1 `描红` / `田字格` / `response_ui` Alignment
+
+- **Hard Rule E1 (`描红` requires actual trace glyphs):** If an exercise prompt (`prompt_zh`, `instruction_zh`, `stem_zh`) contains `描红`, the item **must** declare `"response_ui": "trace"` **and** supply traceable faint/stroke-order target characters in the same exercise block. If there are no faint glyphs to trace, rename the prompt to `写一写` / `抄写` (`"response_ui": "grid"`).
+- **Hard Rule E2 (No overused or mismatched writing grids):**
+  - `listen_point`, `choose`, `circle` (`圈一圈`), `match` (`连一连`), `ask_answer` (`听说`), and `name_card` items **must NOT** attach a blank copying grid (`田字格`) unless copying is an explicitly requested sub-step.
+  - Backfill explicit `response_ui` values in the current schema (`"none"`, `"blank"`, `"trace"`, `"grid"`) so the renderer never guesses and never leaks grids onto oral/choice items.
+- **Hard Rule E3 (Grid layout sanity):** Multi-character copying sentences (e.g., 4-char sentence × 3) must use line/phrase boxes or spaced rows, never crammed continuous `田字格` without spacing. Inline blank squares (e.g., `我最喜欢的字：□□□`) must sit baseline-aligned with adjacent text (render-layer check in Pack `01`).
+
+### 2.2 "Fill-in-the-Blank" vs "Write-a-Sentence" Clarity
+
+- **Hard Rule E4 (Unambiguous prompt verb):**
+  - If the student only fills 1–2 missing words into a scaffolded template containing `＿＿` / `___` / `（ ）` (e.g., `我的手＿＿，我的脚＿＿。`), the prompt **must** say `填一填` or `把句子补完整` — **never** `写一句`.
+  - Use `写一句` / `写三句话` **only** when the student writes a full sentence independently (no inline fill-in blank inside the prompt or stem).
+  - Verified violation: `B1 U4 exercises[6].items[11].stem_zh[1]` — `再写一句：我的手＿＿，我的脚＿＿。（用“大”“小”）` → `再填一填：我的手＿＿，我的脚＿＿。（用“大”“小”）`.
+
+### 2.3 Capping `follows` Cross-References
+
+- **Hard Rule E5 (`follows` adjacency cap):** An exercise item referencing an earlier item (via `follows` field or prose like `看第15题` / `接着上一题`) **must** point to an item that is either on the **same page** or within **≤ 2 item indices** (`abs(current_idx - ref_idx) <= 2`). Distant back-references must be rewritten as standalone self-contained items.
+
+### 2.4 Listening & Question Validity
+
+- **Hard Rule E6 (Audio/source clarity):** Every listening item (`听……说` / `listening` / `listen_point`) must clearly specify the source in teacher/student cues (`听老师读` vs `听录音`). Do not leave ambiguous cues like `听文文说` with no audio script or teacher-read note.
+- **Hard Rule E7 (Zero "knowledge trivia" disguised as `听说`):** A `听说` / `listening` item must test actual listening comprehension, recall, or oral response — not merely *"Do you know what homophones are?"* (`谐音` belongs in `culture`, not `exercises`).
+
+### 2.5 `core_sentences` Coverage
+
+- **Hard Rule E8 (Every unit must define & assess `core_sentences`):** Every unit in B1 and B2 must include a top-level `core_sentences` array (2–4 must-know sentence patterns per unit). At least **50% of unit exercises** (and at least 1 `ask_answer` + 1 `write_sentence`/`reorder` + 1 `i_can` statement) must explicitly practice the unit's `core_sentences`.

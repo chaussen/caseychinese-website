@@ -37,6 +37,7 @@ import json
 import os
 import re
 import sys
+from collections import defaultdict
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 HAN = re.compile(r'[\u4e00-\u9fff]')
@@ -98,6 +99,126 @@ def pattern_hits(s, p):
     return True
 
 
+# === Layer 4 Post-UAT Automated Checks (added 2026-12-26) ===
+
+def _iter_strings(obj, path=""):
+    """Yield (json_path, string_value) recursively."""
+    if isinstance(obj, str):
+        yield path, obj
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            yield from _iter_strings(v, f"{path}[{i}]")
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            yield from _iter_strings(v, f"{path}.{k}" if path else k)
+
+
+# Approved non-Chinese tokens allowed in *_zh / *.zh fields
+ALLOWED_LATIN_ZH = {
+    "pinyin", "hanzi", "english", "chinese", "hello", "goodbye",
+    "mr", "ms", "mrs", "cfcs", "vcaa", "pdf", "app", "url",
+}
+
+# Patterns that legitimately contain "，也" as an explicit taught grammar frame
+ALLOWED_YE_FRAMES = re.compile(
+    r"(不.{1,4}[，,]\s*也不|没有.{1,4}[，,]\s*也没有|会.{1,6}[，,]\s*也会|有.{1,6}[，,]\s*也有)"
+)
+
+# Cultural topic keywords to detect cross-unit duplication inside a single book
+CULTURE_TOPIC_KEYWORDS = {
+    "zodiac": ("十二生肖", "十二个生肖", "生肖", "属什么"),
+    "spring_festival": ("春联", "压岁钱", "年夜饭", "元宵节"),
+    "solar_terms": ("二十四节气", "立春", "立冬"),
+    "mid_autumn": ("中秋节", "月饼", "嫦娥"),
+    "dragon_boat": ("端午节", "粽子", "屈原", "赛龙舟"),
+}
+
+
+def check_post_uat_language_and_design(book_data, book_label="BOOK"):
+    """Post-UAT locate-only checks: 也 calques, Latin in zh, 描红 UI, distant follows, 写一句+blank."""
+    errors = []
+    warnings = []
+    units = book_data.get("bands", [{}])[0].get("units", [])
+
+    for u in units:
+        unum = u.get("unit_number", "?")
+        for bi, b in enumerate(u.get("blocks", [])):
+            bt = b.get("type", "UNKNOWN")
+            prefix = f"{book_label} U{unum}.{bt}[{bi}]"
+
+            for path, s in _iter_strings(b, prefix):
+                is_zh = path.endswith("_zh") or path.endswith(".zh")
+                if re.search(r"很多.{0,12}[，,]\s*也很多", s):
+                    errors.append(f"[LANG-YE-HENDUO] {path}: {s[:80]}")
+                if is_zh and not ALLOWED_YE_FRAMES.search(s):
+                    ye_cnt = len(re.findall(r"[，,]\s*也", s))
+                    if ye_cnt >= 2:
+                        errors.append(f"[LANG-YE-DENSE:{ye_cnt}] {path}: {s[:80]}")
+                    elif ye_cnt == 1 and len(s) < 28:
+                        warnings.append(f"[LANG-YE-CHECK] {path}: {s[:80]}")
+                if re.search(r"\bCiao\b", s, re.IGNORECASE):
+                    errors.append(f"[LANG-BANNED-CIAO] {path}: {s[:80]}")
+                elif is_zh:
+                    latin = [
+                        w for w in re.findall(r"\b[A-Za-z]{3,}\b", s)
+                        if w.lower() not in ALLOWED_LATIN_ZH
+                    ]
+                    if latin:
+                        warnings.append(f"[LANG-LATIN-IN-ZH:{','.join(latin)}] {path}: {s[:80]}")
+                if is_zh and "写一句" in s and re.search(r"_{2,}|＿＿|（\s*）", s):
+                    errors.append(f"[EX-XIEYIJU-BLANK] {path}: {s[:80]}")
+
+            if bt == "exercises" or isinstance(b.get("items"), list):
+                items = b.get("items", [])
+                id_to_idx = {
+                    it.get("n"): idx for idx, it in enumerate(items)
+                    if isinstance(it, dict) and it.get("n") is not None
+                }
+                for idx, it in enumerate(items):
+                    if not isinstance(it, dict):
+                        continue
+                    it_id = it.get("id") or it.get("n", f"idx{idx}")
+                    prompt_txt = " ".join(
+                        str(it.get(k, "")) for k in ("prompt_zh", "instruction_zh", "stem_zh", "prompt", "instruction")
+                    )
+                    if "描红" in prompt_txt and it.get("response_ui") != "trace":
+                        errors.append(
+                            f"[EX-MIAOHONG-UI] {prefix} item {it_id}: has '描红' but response_ui={it.get('response_ui')!r} (expected 'trace')"
+                        )
+                    ref = it.get("follows")
+                    if ref:
+                        ref_idx = id_to_idx.get(ref)
+                        if ref_idx is None:
+                            errors.append(f"[EX-FOLLOWS-MISSING] {prefix} item {it_id}: follows={ref!r} not found in same unit")
+                        elif abs(idx - ref_idx) > 2:
+                            errors.append(
+                                f"[EX-FOLLOWS-DISTANT] {prefix} item {it_id} (idx={idx}) follows {ref!r} (idx={ref_idx}, gap={abs(idx - ref_idx)} > 2)"
+                            )
+    return errors, warnings
+
+
+def check_culture_duplicates(book_data, book_label="BOOK"):
+    """Flag cultural topics taught as substantial blocks in more than 1 unit of the same book."""
+    errors = []
+    topic_hits = defaultdict(list)
+    units = book_data.get("bands", [{}])[0].get("units", [])
+    for u in units:
+        unum = u.get("unit_number", "?")
+        for b in u.get("blocks", []):
+            if b.get("type") != "culture":
+                continue
+            body = b.get("body_zh", "") or ""
+            for topic, kws in CULTURE_TOPIC_KEYWORDS.items():
+                matched = [kw for kw in kws if kw in body]
+                if len(matched) >= 2 or (topic == "zodiac" and "：" in body and "鼠" in body):
+                    topic_hits[topic].append((unum, matched))
+    for topic, hits in topic_hits.items():
+        if len(hits) > 1:
+            unit_list = ", ".join(f"U{unum}({','.join(kws)})" for unum, kws in hits)
+            errors.append(f"[CULTURE-DUP:{topic}] {book_label} duplicates topic across units: {unit_list}")
+    return errors
+
+
 def main():
     strict = '--strict' in sys.argv
     gs = json.load(open(os.path.join(BASE, 'grammar_sequence.json')))['patterns']
@@ -107,8 +228,16 @@ def main():
         found.append((code, where, msg))
 
     seen = set()
+    post_errors = []
+    post_warnings = []
     for b in (1, 2, 3, 4):
-        units = load(b)['bands'][0]['units']
+        book_data = load(b)
+        units = book_data['bands'][0]['units']
+        if b in (1, 2):  # post-UAT checks apply to the UAT'd books (Book 1 and Book 2)
+            pe, pw = check_post_uat_language_and_design(book_data, f'B{b}')
+            post_errors += pe
+            post_warnings += pw
+            post_errors += check_culture_duplicates(book_data, f'B{b}')
         for u in units:
             n = u['unit_number']
             w = f'B{b}U{n}'
@@ -227,13 +356,19 @@ def main():
     nw -= len(found)
     for code, where, msg in found:
         print(f'{code}  {where}: {msg}')
+    for e in post_errors:
+        print(f'ERROR: {e}')
+    for w in post_warnings:
+        print(f'WARN: {w}')
     counts = {}
     for c, _, _ in found:
         counts[c] = counts.get(c, 0) + 1
-    print(f'\n{len(found)} location(s) for the pedagogy reviewer'
+    total_found = len(found) + len(post_errors)
+    print(f'\n{total_found} location(s) for the pedagogy reviewer'
           + (': ' + ', '.join(f'{k} {v}' for k, v in sorted(counts.items())) if counts else '')
+          + (f' (+{len(post_errors)} post-UAT ERROR(s))' if post_errors else '')
           + (f' ({nw} waived by a reader verdict in pedagogy_waivers.json)' if nw else ''))
-    return 1 if (strict and found) else 0
+    return 1 if (strict and total_found) else 0
 
 
 if __name__ == '__main__':

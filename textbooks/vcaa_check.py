@@ -45,6 +45,43 @@ def norm(s):
     return re.sub(r'\s+', ' ', (s or '').replace('’', "'").replace('‘', "'")).strip()
 
 
+# === Layer 4 VCAA F-10 v2.0 & Core-Sentence Checks (added 2026-12-26) ===
+
+def check_core_sentences_and_vcaa_codes(book_data, book_label="BOOK", book_num=None):
+    """Verify every unit defines >=2 `core_sentences` (VC2LC2C05 / VC2LC4C05).
+
+    VCAA codes stay in the teacher-side records (vcaa/units/) because John's
+    standing rule forbids curriculum wording in student books (V1). This check
+    therefore looks for the codes in those records, not in the student JSON.
+    """
+    errors = []
+    warnings = []
+    band = book_data.get("bands", [{}])[0]
+    units = band.get("units", [])
+    expected_prefix = "VC2LC2" if band.get("band_number") == 1 else "VC2LC4"
+    has_any_code = False
+    for u in units:
+        unum = u.get("unit_number", "?")
+        cs = u.get("core_sentences")
+        if not cs or not isinstance(cs, list) or len(cs) < 2:
+            errors.append(
+                f"[VCAA-CORE-SENTENCES-MISSING] {book_label} U{unum} ({u.get('title_zh', '')}): "
+                f"expected >=2 entries in unit['core_sentences'], found {0 if not cs else len(cs)}"
+            )
+        if book_num is not None:
+            fp = os.path.join(V, 'units', f'b{book_num}u{int(unum):02d}.json')
+            if os.path.exists(fp):
+                rec = json.load(open(fp))
+                codes = [c.get('code', '') for c in rec.get('content_descriptions', [])]
+                if any(c.startswith(expected_prefix) for c in codes):
+                    has_any_code = True
+    if not has_any_code:
+        warnings.append(
+            f"[VCAA-CODES-MISSING] {book_label}: no '{expected_prefix}*' VCAA F-10 v2.0 codes found in vcaa/units records"
+        )
+    return errors, warnings
+
+
 def main():
     args = sys.argv[1:]
     books = [int(a) for a in args if a.isdigit()]
@@ -61,6 +98,11 @@ def main():
         ast = {a['n']: a['text'] for a in f10['levels'][lv]['achievement_standard']}
         els = {c['code']: [norm(x) for x in c['elaborations']] for L_ in LEVELS[b] for c in el['levels'][L_]['content_descriptions']}
         d = json.load(open(os.path.join(HERE, f'content_b{b}.json')))
+        cs_errs, cs_warns = check_core_sentences_and_vcaa_codes(d, f'B{b}', b)
+        for e in cs_errs:
+            fails.append((f'B{b}', 'CORE', e))
+        for w in cs_warns:
+            adv.append((f'B{b}', 'CORE', w))
         # V1: the whole book, front and back matter included
         for path, s in strings(d):
             if CURRIC.search(s):

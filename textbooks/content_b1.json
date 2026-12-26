@@ -1340,7 +1340,7 @@
       },
       {
        "type": "culture",
-       "body_zh": "在中国，人们见面说“你好”。对老师、对大人，要说“您好”。早上见面说“早上好”。中国人的名字，姓在前，名在后。老师姓王，我们叫她“王老师”，姓在前，称呼在后。在澳大利亚，我们说 Mr Smith、Ms Wang，姓在后面；在中国，我们说“王老师”，姓在前面。还有“谢谢”“请”“对不起”“没关系”，这些话，说中文的时候也要用。",
+       "body_zh": "在中国，人们见面说“你好”。对老师、对大人，要说“您好”。早上见面说“早上好”。中国人的名字，姓在前，名在后。老师姓王，我们叫她“王老师”，姓在前，称呼在后。在澳大利亚，英文里我们叫老师“先生”，姓在后面；在中文里，姓在前面，我们叫“王老师”。还有“谢谢”“请”“对不起”“没关系”，这些话，说中文的时候也要用。",
        "body_en": "In China people greet each other with 你好; to a teacher or any adult you use the polite 您好, and in the morning 早上好. In a Chinese name the family name comes first and the given name second, so a teacher surnamed Wang is 王老师 — surname plus title, never her given name. Here you call a teacher Mr Smith or Ms Wang — title first, surname last. In Chinese the surname comes first and the title after it, so the same teacher is 王老师. And the small courtesies — 谢谢, 请, 对不起, 没关系 — are used just as much in Chinese as in English.",
        "terms": [
         {
@@ -1364,7 +1364,7 @@
          "en": "Teacher Wang: surname + title"
         }
        ],
-       "body_pinyin": "Zài Zhōngguó, rénmen jiànmiàn shuō “nǐ hǎo”. Duì lǎoshī, duì dàrén, yào shuō “nín hǎo”. Zǎoshang jiànmiàn shuō “zǎoshang hǎo”. Zhōngguórén de míngzi, xìng zài qián, míng zài hòu. Lǎoshī xìng Wáng, wǒmen jiào tā “Wáng lǎoshī”, xìng zài qián, chēng hū zài hòu. Zài Àodàlìyà, wǒmen shuō Mr Smith, Ms Wang, xìng zài hòumiàn; zài Zhōngguó, wǒmen shuō “Wáng lǎoshī”, xìng zài qiánmiàn. Hái yǒu “xièxie” “qǐng” “duìbuqǐ” “méi guānxi”, zhèxiē huà, shuō Zhōngwén de shíhou yě yào yòng."
+       "body_pinyin": "Zài Zhōngguó, rénmen jiànmiàn shuō “nǐ hǎo”. Duì lǎoshī, duì dàrén, yào shuō “nín hǎo”. Zǎoshang jiànmiàn shuō “zǎoshang hǎo”. Zhōngguórén de míngzi, xìng zài qián, míng zài hòu. Lǎoshī xìng Wáng, wǒmen jiào tā “Wáng lǎoshī”, xìng zài qián, chēng hū zài hòu. Zài Àodàlìyà, Yīngwén lǐ wǒmen jiào lǎoshī “xiānsheng”, xìng zài hòumiàn; zài Zhōngwén lǐ, xìng zài qiánmiàn, wǒmen jiào “Wáng lǎoshī”. Hái yǒu “xièxie” “qǐng” “duìbuqǐ” “méi guānxi”, zhèxiē huà, shuō Zhōngwén de shíhou yě yào yòng."
       },
       {
        "type": "exercises",
@@ -1373,8 +1373,8 @@
          "n": 1,
          "kind": "listen_point",
          "label_zh": "听一听，指一指",
-         "prompt_zh": "听一听，拍拍手，指一指。",
-         "prompt_pinyin": "Tīng yi tīng, pāipai shǒu, zhǐ yi zhǐ.",
+         "prompt_zh": "听老师读，拍拍手，指一指。",
+         "prompt_pinyin": "Tīng lǎoshī dú, pāipai shǒu, zhǐ yi zhǐ.",
          "prompt_en": "Listen and clap each syllable. Then point to the picture for the greeting you hear.",
          "script_zh": [
           "老师好！",
@@ -1410,14 +1410,15 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 2,
          "kind": "listen_point",
          "label_zh": "听声调",
-         "prompt_zh": "听一听，用手画声调，再圈出声调。",
-         "prompt_pinyin": "Tīng yi tīng, yòng shǒu huà shēngdiào, zài quān chū shēngdiào.",
+         "prompt_zh": "听老师读，用手画声调，再圈出声调。",
+         "prompt_pinyin": "Tīng lǎoshī dú, yòng shǒu huà shēngdiào, zài quān chū shēngdiào.",
          "prompt_en": "Listen. Show the tone with your arms, then circle the tone mark you heard in each row.",
          "script_zh": [
           "好",
@@ -1452,14 +1453,15 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 3,
          "kind": "listen_point",
          "label_zh": "谁说的",
-         "prompt_zh": "听一听，指一指：这句话是谁说的？",
-         "prompt_pinyin": "Tīng yi tīng, zhǐ yi zhǐ: zhè jù huà shì shéi shuō de?",
+         "prompt_zh": "听老师读，指一指：这句话是谁说的？",
+         "prompt_pinyin": "Tīng lǎoshī dú, zhǐ yi zhǐ: Zhè jù huà shì shéi shuō de?",
          "prompt_en": "Books closed. Your teacher reads five lines from the text. Point to the person who said each one in the picture of the text: Ms Wang, Mingming or Xiaohong.",
          "script_zh": [
           "我是中文老师。",
@@ -1491,7 +1493,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 4,
@@ -1533,7 +1536,8 @@
          },
          "stream": "core",
          "purpose": "RM",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 5,
@@ -1574,7 +1578,8 @@
          },
          "stream": "core",
          "purpose": "RM",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 6,
@@ -1617,7 +1622,8 @@
          },
          "stream": "core",
          "purpose": "FW",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 7,
@@ -1647,7 +1653,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 8,
@@ -1672,15 +1679,16 @@
          },
          "stream": "core",
          "purpose": "WC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "trace"
         },
         {
          "n": 9,
          "kind": "write_sentence",
-         "label_zh": "描一描",
-         "prompt_zh": "看笔顺，先描“人、叫、是、再”，再把它们写在句子里。",
-         "prompt_pinyin": "Kàn bǐshùn, xiān miáo “rén, jiào, shì, zài”, zài bǎ tāmen xiě zài jùzi lǐ.",
-         "prompt_en": "Follow the stroke-order arrows and trace 人, 叫, 是 and 再. Then write each one into its sentence. Which one has 口 (mouth) on the left?",
+         "label_zh": "填一填，写一写",
+         "prompt_zh": "读句子，把“人、叫、是、再”填进句子里，再完整抄写一遍。",
+         "prompt_pinyin": "Dú jùzi, bǎ “rén, jiào, shì, zài” tián jìn jùzi lǐ, zài wánzhěng chāoxiě yí biàn.",
+         "prompt_en": "Read each sentence, fill in 人, 叫, 是 or 再, then copy the whole sentence.",
          "stem_zh": [
           "我＿小红。",
           "我＿中文老师。",
@@ -1705,7 +1713,8 @@
           "Wǒ ＿ Zhōngwén lǎoshī.",
           "Wǒ shì Àodàlìyà ＿.",
           "Wáng lǎoshī, ＿ jiàn!"
-         ]
+         ],
+         "response_ui": "grid"
         },
         {
          "n": 10,
@@ -1743,7 +1752,8 @@
          },
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 11,
@@ -1766,7 +1776,8 @@
          },
          "stream": "core",
          "purpose": "WS",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 12,
@@ -1807,7 +1818,8 @@
          },
          "stream": "core",
          "purpose": "UT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 13,
@@ -1839,7 +1851,8 @@
          },
          "stream": "core",
          "purpose": "UR",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 14,
@@ -1869,7 +1882,8 @@
          },
          "stream": "core",
          "purpose": "MZ",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 15,
@@ -1896,7 +1910,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 16,
@@ -1924,15 +1939,16 @@
          "stream": "core",
          "purpose": "SI",
          "skill": "听说",
-         "follows": 15
+         "follows": 15,
+         "response_ui": "none"
         },
         {
          "n": 17,
          "kind": "draw_label",
          "label_zh": "名字卡",
-         "prompt_zh": "用第十一题的句子，做一张名字卡。",
-         "prompt_pinyin": "Yòng dì-shíyī tí de jùzi, zuò yì zhāng míngzi kǎ.",
-         "prompt_en": "Make a name card with your sentence from item 11: draw yourself, write 我叫 and your name, and trace 你好 on the back.",
+         "prompt_zh": "做一张名字卡：写上“我叫＿＿。”",
+         "prompt_pinyin": "Zuò yì zhāng míngzi kǎ: xiě shàng “Wǒ jiào ＿＿.”",
+         "prompt_en": "Make a name card: draw yourself and write 我叫 and your name.",
          "stem_zh": [
           "我叫＿＿。"
          ],
@@ -1946,7 +1962,7 @@
          "stream": "core",
          "purpose": "DL",
          "skill": "读写",
-         "follows": 11
+         "response_ui": "none"
         },
         {
          "n": 18,
@@ -1971,7 +1987,7 @@
           "老师好！／您好！",
           "你好！我叫……。（问同学的名字，听同学回答。）",
           "再见！",
-          "Ciao 就是“你好”的意思。"
+          "hello 就是“你好”的意思。"
          ],
          "answer_note": {
           "zh": "老师看：问好的话对不对（对老师说“老师好”或“您好”）；问了名字，也回答了；“你好”“再见”的声调对不对。",
@@ -1980,7 +1996,8 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 17
+         "follows": 17,
+         "response_ui": "none"
         }
        ]
       },
@@ -2019,9 +2036,9 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "老师好！你好，我叫明明。你叫什么名字？小红，你好！再见！Ciao 就是“你好”的意思。",
-        "pinyin": "Lǎoshī hǎo! Nǐ hǎo, wǒ jiào Míngming. Nǐ jiào shénme míngzi? Xiǎohóng, nǐ hǎo! Zàijiàn! Ciao jiùshì “nǐ hǎo” de yìsi.",
-        "en": "Hello, teacher! Hello, I'm Mingming. What's your name? Hello, Xiaohong! Goodbye! Ciao means 你好."
+        "zh": "老师好！你好，我叫明明。你叫什么名字？小红，你好！再见！hello 就是“你好”的意思。",
+        "pinyin": "Lǎoshī hǎo! Nǐ hǎo, wǒ jiào Míngming. Nǐ jiào shénme míngzi? Xiǎohóng, nǐ hǎo! Zàijiàn! hello jiùshì “nǐ hǎo” de yìsi.",
+        "en": "Hello, teacher! Hello, I'm Mingming. What's your name? Hello, Xiaohong! Goodbye! hello means 你好."
        }
       },
       {
@@ -2305,6 +2322,12 @@
        }
       }
      ],
+     "core_sentences": [
+      "你好！我叫＿＿。",
+      "你叫什么名字？",
+      "我是学生。/ 我不是中国人。",
+      "这是王老师。/ 老师好！"
+     ],
      "s_support": [
       "七",
       "三",
@@ -2344,13 +2367,13 @@
       "四",
       "国",
       "图",
+      "填",
       "大",
       "头",
       "女",
       "姓",
       "子",
       "字",
-      "它",
       "完",
       "客",
       "对",
@@ -2368,6 +2391,7 @@
       "戈",
       "或",
       "手",
+      "抄",
       "拍",
       "拿",
       "指",
@@ -2380,6 +2404,7 @@
       "撇",
       "支",
       "数",
+      "整",
       "方",
       "日",
       "早",
@@ -2431,6 +2456,7 @@
       "轻",
       "边",
       "还",
+      "进",
       "连",
       "选",
       "都",
@@ -3077,7 +3103,7 @@
       },
       {
        "type": "culture",
-       "body_zh": "在中国，爸爸的爸爸是“爷爷”，爸爸的妈妈是“奶奶”；妈妈的爸爸是“外公”，妈妈的妈妈是“外婆”。哥哥、弟弟都是男的，姐姐、妹妹都是女的。哥哥、姐姐大，弟弟、妹妹小。英语里没有“哥哥”“弟弟”的分别：brother 可以是哥哥，也可以是弟弟。在中国，小孩子不叫大人的名字。爸爸的同学，我们叫他“叔叔”；妈妈的同学，我们叫她“阿姨”。",
+       "body_zh": "在中国，爸爸的爸爸是“爷爷”，爸爸的妈妈是“奶奶”；妈妈的爸爸是“外公”，妈妈的妈妈是“外婆”。哥哥、弟弟都是男的，姐姐、妹妹都是女的。哥哥、姐姐大，弟弟、妹妹小。英语里不分哥哥和弟弟：一个词可以指哥哥，也可以指弟弟。在中国，小孩子不叫大人的名字。爸爸的同学，我们叫他“叔叔”；妈妈的同学，我们叫她“阿姨”。",
        "body_en": "Chinese keeps the two sides of a family apart: your father's parents are 爷爷 and 奶奶, your mother's are 外公 and 外婆 — the 外 means 'outside'. It also refuses to lump siblings together. English 'brother' covers both; Chinese makes you say whether he is older (哥哥) or younger (弟弟), and the same for 姐姐 and 妹妹. Children never use an adult's given name. Any adult man of your parents' age is 叔叔, any adult woman 阿姨 — even a stranger in a shop.",
        "terms": [
         {
@@ -3108,7 +3134,7 @@
          "en": "can; may"
         }
        ],
-       "body_pinyin": "Zài Zhōngguó, bàba de bàba shì “yéye”, bàba de māma shì “nǎinai”; māma de bàba shì “wàigōng”, māma de māma shì “wàipó”. Gēge, dìdi dōu shì nán de, jiějie, mèimei dōu shì nǚ de. Gēge, jiějie dà, dìdi, mèimei xiǎo. Yīngyǔ lǐ méiyǒu “gēge” “dìdi” de fēn bié: brother kěyǐ shì gēge, yě kěyǐ shì dìdi. Zài Zhōngguó, xiǎohái zi bú jiào dàrén de míngzi. Bàba de tóngxué, wǒmen jiào tā “shūshu”; māma de tóngxué, wǒmen jiào tā “āyí”."
+       "body_pinyin": "Zài Zhōngguó, bàba de bàba shì “yéye”, bàba de māma shì “nǎinai”; māma de bàba shì “wàigōng”, māma de māma shì “wàipó”. Gēge, dìdi dōu shì nán de, jiějie, mèimei dōu shì nǚ de. Gēge, jiějie dà, dìdi, mèimei xiǎo. Yīngyǔ lǐ bù fēn gēge hé dìdi: yí ge cí kěyǐ zhǐ gēge, yě kěyǐ zhǐ dìdi. Zài Zhōngguó, xiǎohái zi bú jiào dàrén de míngzi. Bàba de tóngxué, wǒmen jiào tā “shūshu”; māma de tóngxué, wǒmen jiào tā “āyí”."
       },
       {
        "type": "exercises",
@@ -3166,14 +3192,15 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 2,
          "kind": "listen_answer",
          "label_zh": "听一听，拍拍手",
-         "prompt_zh": "听一听，拍拍手，选一选。",
-         "prompt_pinyin": "Tīng yi tīng, pāipai shǒu, xuǎn yi xuǎn.",
+         "prompt_zh": "听老师读，拍拍手，选一选。",
+         "prompt_pinyin": "Tīng lǎoshī dú, pāipai shǒu, xuǎn yi xuǎn.",
          "prompt_en": "Listen and clap each word. Tick the number of every word whose second syllable is light.",
          "script_zh": [
           "爸爸",
@@ -3215,14 +3242,15 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 3,
          "kind": "listen_answer",
          "label_zh": "文文家有谁",
-         "prompt_zh": "听一听，文文家有谁？打勾。",
-         "prompt_pinyin": "Tīng yi tīng, Wénwen jiā yǒu shéi? Dǎ gōu.",
+         "prompt_zh": "听老师读，文文家有谁？打勾。",
+         "prompt_pinyin": "Tīng lǎoshī dú, Wénwen jiā yǒu shéi? Dǎ gōu.",
          "prompt_en": "Wenwen talks about her family. Listen and tick everyone in her family.",
          "script_zh": [
           "我叫文文。我家有五口人：爸爸、妈妈、姐姐、妹妹，还有我。",
@@ -3263,7 +3291,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 4,
@@ -3310,7 +3339,8 @@
          },
          "stream": "core",
          "purpose": "RC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 5,
@@ -3360,14 +3390,15 @@
          },
          "stream": "core",
          "purpose": "RM",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 6,
          "kind": "listen_point",
          "label_zh": "他是谁",
-         "prompt_zh": "听一听，猜一猜：他是谁？",
-         "prompt_pinyin": "Tīng yi tīng, cāi yi cāi: tā shì shéi?",
+         "prompt_zh": "听老师读，猜一猜：他是谁？",
+         "prompt_pinyin": "Tīng lǎoshī dú, cāi yi cāi: Tā shì shéi?",
          "prompt_en": "Family riddles. Listen to each clue and point to the word: who is it? Then say it in a sentence: 他是我爷爷。",
          "script_zh": [
           "他是我爸爸的爸爸。",
@@ -3403,7 +3434,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 7,
@@ -3433,7 +3465,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 8,
@@ -3458,7 +3491,8 @@
          },
          "stream": "core",
          "purpose": "WC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 9,
@@ -3494,7 +3528,8 @@
          },
          "stream": "core",
          "purpose": "FC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 10,
@@ -3531,15 +3566,16 @@
          ],
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 11,
          "kind": "write_sentence",
          "label_zh": "写一写",
-         "prompt_zh": "照第十题的样子，写两句话，说一说你自己的家。",
-         "prompt_pinyin": "Zhào dì-shí tí de yàngzi, xiě liǎng jù huà, shuō yi shuō nǐ zìjǐ de jiā.",
-         "prompt_en": "Following item 10, write two sentences that are true for your family: one with 有 and one with 没有.",
+         "prompt_zh": "照第十题的样子，先补全句子，再完整抄写一遍，说一说你自己的家。",
+         "prompt_pinyin": "Zhào dì-shí tí de yàngzi, xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn, shuō yi shuō nǐ zìjǐ de jiā.",
+         "prompt_en": "Follow item 10: complete each sentence, then copy the whole sentence.",
          "stem_zh": [
           "我有＿＿。",
           "我没有＿＿。"
@@ -3555,7 +3591,8 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "follows": 10
+         "follows": 10,
+         "response_ui": "grid"
         },
         {
          "n": 12,
@@ -3585,7 +3622,8 @@
          },
          "stream": "core",
          "purpose": "UT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 13,
@@ -3620,7 +3658,8 @@
          },
          "stream": "core",
          "purpose": "UT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 14,
@@ -3650,7 +3689,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 15,
@@ -3671,7 +3711,8 @@
          },
          "stream": "core",
          "purpose": "DL",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 16,
@@ -3706,15 +3747,16 @@
          },
          "stream": "core",
          "purpose": "UR",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 17,
          "kind": "write_sentence",
          "label_zh": "照样子写",
-         "prompt_zh": "在第十五题的画下面，照样子写一写。",
-         "prompt_pinyin": "Zài dì-shíwǔ tí de huà xiàmiàn, zhào yàngzi xiě yi xiě.",
-         "prompt_en": "Under your drawing from item 15, copy each model sentence, then change it to fit your family.",
+         "prompt_zh": "在第十五题的画下面，先补全句子，再完整抄写一遍。",
+         "prompt_pinyin": "Zài dì-shíwǔ tí de huà xiàmiàn, xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn.",
+         "prompt_en": "Under your picture from item 15, complete each sentence and then copy it out in full.",
          "stem_zh": [
           "这是我爸爸。",
           "这是我＿＿。",
@@ -3734,15 +3776,16 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "follows": 15
+         "follows": 15,
+         "response_ui": "grid"
         },
         {
          "n": 18,
          "kind": "speak",
          "label_zh": "说一说我的家",
-         "prompt_zh": "拿着第十五题的画，说一说你的家。",
-         "prompt_pinyin": "Názhe dì-shíwǔ tí de huà, shuō yi shuō nǐ de jiā.",
-         "prompt_en": "Show and tell. Show your drawing from item 15, point to each person and talk about your family. Then answer one question from a classmate.",
+         "prompt_zh": "拿着你的全家画，说一说你的家。",
+         "prompt_pinyin": "Názhe nǐ de quánjiā huà, shuō yi shuō nǐ de jiā.",
+         "prompt_en": "Using your family picture, tell the class about your family.",
          "stem_zh": [
           "你好！我叫＿＿。这是我的家。",
           "这是我＿＿，这是我＿＿……",
@@ -3765,7 +3808,7 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 15
+         "response_ui": "none"
         }
        ]
       },
@@ -3792,9 +3835,9 @@
         }
        ],
        "say_model": {
-        "zh": "你有没有妹妹？——有，给你。",
-        "pinyin": "Nǐ yǒu méiyǒu mèimei? —— Yǒu, gěi nǐ.",
-        "en": "Do you have the younger sister? — Yes, here you are."
+        "zh": "你有没有妹妹？——有，这是妹妹。",
+        "pinyin": "Nǐ yǒu méiyǒu mèimei? —— Yǒu, zhè shì mèimei.",
+        "en": "Do you have a younger sister? — Yes, this is my younger sister."
        },
        "minimum": {
         "zh": "每人问三次：“你有没有……？”",
@@ -3870,16 +3913,16 @@
           },
           {
            "day": 4,
-           "task_zh": "用第十四题的第一个问题问家里的一个人：“你小时候，家里有几口人？”再用中文说出这个数。",
-           "task_en": "Use the first question from item 14 to ask someone at home how many people there were in their family when they were small (they can answer in English). Say the number in Chinese.",
-           "task_pinyin": "Yòng dì-shísì tí de dì-yī gè wèntí wèn jiā lǐ de yí gè rén: “Nǐ xiǎoshíhou, jiā lǐ yǒu jǐ kǒu rén?” Zài yòng Zhōngwén shuō chū zhège shù.",
+           "task_zh": "问家里的一个人：“你小时候，家里有几口人？”再用中文说出这个数。",
+           "task_en": "Ask someone at home: “When you were little, how many people were in your family?” Then say the number in Chinese.",
+           "task_pinyin": "Wèn jiālǐ de yí ge rén: “Nǐ xiǎoshíhou, jiālǐ yǒu jǐ kǒu rén?” Zài yòng Zhōngwén shuō chū zhège shù.",
            "purpose": "HQ"
           },
           {
            "day": 5,
-           "task_zh": "把第十八题的话说给家里人听，也可以录下来。",
-           "task_en": "Give your show-and-tell from item 18 to someone at home, or record it.",
-           "task_pinyin": "Bǎ dì-shíbā tí de huà shuō gěi jiā lǐ rén tīng, yě kěyǐ lù xiàlai.",
+           "task_zh": "把这课的话说给家里人听，也可以录下来。",
+           "task_en": "Tell someone at home what you practised in this unit; you may record yourself.",
+           "task_pinyin": "Bǎ zhè kè de huà shuō gěi jiālǐ rén tīng, yě kěyǐ lù xiàlai.",
            "purpose": "HP"
           }
          ]
@@ -4088,18 +4131,22 @@
        }
       }
      ],
+     "core_sentences": [
+      "你家有几口人？",
+      "我家有＿＿口人。",
+      "我有＿＿，没有＿＿。",
+      "这是我的＿＿。"
+     ],
      "s_support": [
       "丷",
       "儿",
       "全",
       "公",
-      "别",
       "勾",
       "叔",
       "右",
       "号",
       "哪",
-      "填",
       "外",
       "多",
       "夜",
@@ -4132,6 +4179,7 @@
       "福",
       "线",
       "色",
+      "补",
       "表",
       "速",
       "阿",
@@ -4889,8 +4937,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "中国人数数，一只手就能数到十：一、二、三、四、五，手指一个一个出来；六、七、八、九、十，还是这只手。中国人很喜欢八，因为“八”和“发”的音很像（广东话里更像），让人想到发财。中国人不太喜欢四，因为“四”和“死”说出来很像；有的楼没有四楼，也没有十四楼。红色是最吉利的颜色。过年的时候，家里都是红的，还有红包。白色是办丧事用的颜色，所以办喜事的时候不用白色的花，也不用白色的信封。在澳大利亚，办喜事常常用白色；在中国，办喜事用红色，不用白色。",
-       "body_en": "Chinese counts to ten on one hand: one to five, finger by finger, and six to ten on the same hand. Eight is a favourite number because the sound of 八 (bā) is close to 发 (fā) — closer still in Cantonese — and it makes people think of 发财, getting rich. Four is avoided because 四 (sì) sounds like 死 (sǐ), “to die” — some buildings have no fourth or fourteenth floor. Red is the luckiest colour: at New Year everything is red, and red packets are given. White is the colour of funerals, so it is not used for weddings — no white flowers, no white envelopes. In Australia a wedding is often white; in China a celebration is red, and white is avoided.",
+       "body_zh": "中国人数数，一只手就能数到十：一、二、三、四、五，手指一个一个出来；六、七、八、九、十，还是这只手。中国人很喜欢八，因为“八”和“发”的音很像（广东话里更像），让人想到发财。中国人不太喜欢四，因为“四”和“死”说出来很像；有的楼没有四楼，也没有十四楼。红色是最吉利的颜色。过年的时候，家里都是红的，还有红包。在中国，过年、办喜事的时候，不用白色信封，也不用白花。在澳大利亚，办喜事常常用白色；在中国，办喜事用红色，不用白色。",
+       "body_en": "Chinese counts to ten on one hand: one to five, finger by finger, and six to ten on the same hand. Eight is a favourite number because the sound of 八 (bā) is close to 发 (fā) — closer still in Cantonese — and it makes people think of 发财, getting rich. Four is avoided because 四 (sì) sounds like 死 (sǐ), “to die” — some buildings have no fourth or fourteenth floor. Red is the luckiest colour: at New Year everything is red, and red packets are given. In traditional Chinese culture, happy occasions such as New Year and weddings usually avoid white envelopes and white flowers. In Australia a wedding is often white; in China a celebration is red, and white is avoided.",
        "terms": [
         {
          "zh": "发",
@@ -4990,7 +5038,7 @@
          "en": "often"
         }
        ],
-       "body_pinyin": "Zhōngguórén shǔ shǔ, yì zhī shǒu jiù néng shǔ dào shí: Yī, èr, sān, sì, wǔ, shǒuzhǐ yí gè yí gè chūlai; liù, qī, bā, jiǔ, shí, háishi zhè zhī shǒu. Zhōngguórén hěn xǐhuan bā, yīnwèi “bā” hé “fā” de yīn hěn xiàng (Guǎngdōnghuà lǐ gèng xiàng), ràng rén xiǎngdào fācái. Zhōngguórén bú tài xǐhuan sì, yīnwèi “sì” hé “sǐ” shuō chūlai hěn xiàng; yǒude lóu méiyǒu sì lóu, yě méiyǒu shísì lóu. Hóngsè shì zuì jílì de yánsè. Guònián de shíhou, jiā lǐ dōu shì hóng de, hái yǒu hóngbāo. Báisè shì bàn sāngshì yòng de yánsè, suǒyǐ bàn xǐshì de shíhou búyòng báisè de huā, yě búyòng báisè de xìnfēng. Zài Àodàlìyà, bàn xǐshì chángcháng yòng báisè; zài Zhōngguó, bàn xǐshì yòng hóngsè, búyòng báisè."
+       "body_pinyin": "Zhōngguórén shǔ shǔ, yì zhī shǒu jiù néng shǔ dào shí: Yī, èr, sān, sì, wǔ, shǒuzhǐ yí gè yí gè chūlai; liù, qī, bā, jiǔ, shí, háishi zhè zhī shǒu. Zhōngguórén hěn xǐhuan bā, yīnwèi “bā” hé “fā” de yīn hěn xiàng (Guǎngdōnghuà lǐ gèng xiàng), ràng rén xiǎngdào fācái. Zhōngguórén bú tài xǐhuan sì, yīnwèi “sì” hé “sǐ” shuō chūlai hěn xiàng; yǒude lóu méiyǒu sì lóu, yě méiyǒu shísì lóu. Hóngsè shì zuì jílì de yánsè. Guònián de shíhou, jiā lǐ dōu shì hóng de, hái yǒu hóngbāo. Zài Zhōngguó, guònián, bàn xǐshì de shíhou, búyòng báisè xìnfēng, yě búyòng báihuā. Zài Àodàlìyà, bàn xǐshì chángcháng yòng báisè; zài Zhōngguó, bàn xǐshì yòng hóngsè, búyòng báisè."
       },
       {
        "type": "exercises",
@@ -4999,8 +5047,8 @@
          "n": 1,
          "kind": "listen_point",
          "label_zh": "听一听，比一比",
-         "prompt_zh": "听一听，用一只手比出数字。",
-         "prompt_pinyin": "Tīng yi tīng, yòng yì zhī shǒu bǐ chū shùzì.",
+         "prompt_zh": "听老师读，用一只手比出数字。",
+         "prompt_pinyin": "Tīng lǎoshī dú, yòng yì zhī shǒu bǐ chū shùzì.",
          "prompt_en": "Listen. Show each number your teacher says with one hand. Then make a group of that many children.",
          "script_zh": [
           "三",
@@ -5056,14 +5104,15 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 2,
          "kind": "listen_answer",
          "label_zh": "四还是十",
-         "prompt_zh": "听一听，举卡片：四，还是十？",
-         "prompt_pinyin": "Tīng yi tīng, jǔ kǎpiàn: sì, háishi shí?",
+         "prompt_zh": "听老师读，举卡片：四，还是十？",
+         "prompt_pinyin": "Tīng lǎoshī dú, jǔ kǎpiàn: Sì, háishi shí?",
          "prompt_en": "Listen. Hold up the 四 card or the 十 card for the number you hear. For the last two, hold up both cards in the order you hear them.",
          "script_zh": [
           "四",
@@ -5101,7 +5150,8 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 3,
@@ -5151,7 +5201,8 @@
          },
          "stream": "core",
          "purpose": "RM",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 4,
@@ -5200,15 +5251,16 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 5,
          "kind": "listen_answer",
          "label_zh": "文文的卡片",
-         "prompt_zh": "听文文说，写一写。",
-         "prompt_pinyin": "Tīng Wénwen shuō, xiě yi xiě.",
-         "prompt_en": "Wenwen talks about her cards. Listen and write the answers.",
+         "prompt_zh": "听老师读（或听录音），写一写。",
+         "prompt_pinyin": "Tīng lǎoshī dú (huò tīng lùyīn), xiě yi xiě.",
+         "prompt_en": "Listen to your teacher (or the recording) and write the answers.",
          "script_zh": [
           "我叫文文。我有八张卡片。",
           "四张是红色的，三张是绿色的，还有一张是白色的。",
@@ -5238,7 +5290,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 6,
@@ -5271,7 +5324,8 @@
          },
          "stream": "core",
          "purpose": "WC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "trace"
         },
         {
          "n": 7,
@@ -5307,7 +5361,8 @@
          },
          "stream": "core",
          "purpose": "FC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 8,
@@ -5348,7 +5403,8 @@
          },
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 9,
@@ -5391,7 +5447,8 @@
          },
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 10,
@@ -5428,7 +5485,8 @@
          },
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 11,
@@ -5461,7 +5519,8 @@
          },
          "stream": "core",
          "purpose": "UT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 12,
@@ -5487,7 +5546,8 @@
          ],
          "stream": "core",
          "purpose": "MZ",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 13,
@@ -5515,7 +5575,8 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 12
+         "follows": 12,
+         "response_ui": "none"
         },
         {
          "n": 14,
@@ -5542,7 +5603,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 15,
@@ -5566,7 +5628,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 16,
@@ -5601,15 +5664,16 @@
          },
          "stream": "core",
          "purpose": "UR",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 17,
          "kind": "write_sentence",
          "label_zh": "照样子写",
-         "prompt_zh": "用第十五题的表，照样子写一写。",
-         "prompt_pinyin": "Yòng dì-shíwǔ tí de biǎo, zhào yàngzi xiě yi xiě.",
-         "prompt_en": "Use your tally from item 15. Copy each sentence and fill in your own colours and numbers.",
+         "prompt_zh": "用第十五题的表，先补全句子，再完整抄写一遍。",
+         "prompt_pinyin": "Yòng dì-shíwǔ tí de biǎo, xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn.",
+         "prompt_en": "Use the chart in item 15: complete each sentence, then copy it out in full.",
          "stem_zh": [
           "我喜欢＿色。",
           "＿＿喜欢＿色。",
@@ -5627,7 +5691,8 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "follows": 15
+         "follows": 15,
+         "response_ui": "grid"
         },
         {
          "n": 18,
@@ -5655,7 +5720,8 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 17
+         "follows": 17,
+         "response_ui": "none"
         }
        ]
       },
@@ -5760,9 +5826,9 @@
           },
           {
            "day": 4,
-           "task_zh": "用第十五题的问题问一问家里的每个人（他们可以用英文回答），你再用中文说出他们喜欢的颜色。",
-           "task_en": "Ask everyone at home the question from item 15 (they can answer in English). Say their colours in Chinese.",
-           "task_pinyin": "Yòng dì-shíwǔ tí de wèntí wèn yi wèn jiā lǐ de měi gè rén (tāmen kěyǐ yòng Yīngwén huídá), nǐ zài yòng Zhōngwén shuō chū tāmen xǐhuan de yánsè.",
+           "task_zh": "问一问家里的每个人喜欢什么颜色（他们可以用英文回答），你再用中文说出他们喜欢的颜色。",
+           "task_en": "Ask everyone at home what colour they like (they may answer in English), then say their colours in Chinese.",
+           "task_pinyin": "Wèn yi wèn jiālǐ de měi ge rén xǐhuan shénme yánsè (tāmen kěyǐ yòng Yīngwén huídá), nǐ zài yòng Zhōngwén shuō chū tāmen xǐhuan de yánsè.",
            "purpose": "HQ"
           },
           {
@@ -5989,6 +6055,12 @@
         ]
        }
       }
+     ],
+     "core_sentences": [
+      "我会数一到十。",
+      "我有＿＿个卡片。",
+      "那个是什么颜色？",
+      "我最喜欢＿＿色。"
      ],
      "s_support": [
       "与",
@@ -6448,7 +6520,7 @@
          "radical": "大",
          "etymology": {
           "kind": "documented",
-          "zh": "“大”画的是一个人，手也开开的，脚也开开的——一个人能有多大，就这么大。",
+          "zh": "“大”画的是一个人张开双手和双脚的样子——一个人能有多大，就这么大。",
           "en": "大 is a person seen from the front with arms flung wide and legs apart: as big as one person can make themselves."
          },
          "compounds": [
@@ -6819,7 +6891,7 @@
         "我有两只手：左手和右手。我也有两只耳朵、两只眼睛，还有一个鼻子。",
         "“目”就是眼睛，“足”就是脚。我的脚不大也不小。",
         "我的头发不长。小红的头发又长又黑。她说：“你的手真大！我的手小，我们不一样。”",
-        "我的牙很好，我天天刷牙，也天天洗手。我能用右手刷牙，也能用左手画画。",
+        "我天天刷牙、洗手。我能用右手刷牙，也能用左手画画。",
         "你有几只手？你的头发长不长？请你也说一说。"
        ],
        "paragraphs_pinyin": [
@@ -6827,7 +6899,7 @@
         "Wǒ yǒu liǎng zhī shǒu: zuǒshǒu hé yòushǒu. Wǒ yě yǒu liǎng zhī ěrduo, liǎng zhī yǎnjing, hái yǒu yí gè bízi.",
         "“Mù” jiù shì yǎnjing, “zú” jiù shì jiǎo. Wǒ de jiǎo bú dà yě bù xiǎo.",
         "Wǒ de tóufa bù cháng. Xiǎohóng de tóufa yòu cháng yòu hēi. Tā shuō: “Nǐ de shǒu zhēn dà! Wǒ de shǒu xiǎo, wǒmen bù yíyàng.”",
-        "Wǒ de yá hěn hǎo, wǒ tiāntiān shuā yá, yě tiāntiān xǐ shǒu. Wǒ néng yòng yòushǒu shuā yá, yě néng yòng zuǒshǒu huàhuà.",
+        "Wǒ tiāntiān shuāyá, xǐ shǒu. Wǒ néng yòng yòushǒu shuāyá, yě néng yòng zuǒshǒu huàhuà.",
         "Nǐ yǒu jǐ zhī shǒu? Nǐ de tóufa cháng bu cháng? Qǐng nǐ yě shuō yi shuō."
        ],
        "after_tasks": [
@@ -6951,15 +7023,16 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 2,
          "kind": "match",
          "label_zh": "连一连",
-         "prompt_zh": "连一连：字和它从前的样子。",
-         "prompt_pinyin": "Lián yi lián: zì hé tā cóngqián de yàngzi.",
-         "prompt_en": "Match each character to the old drawing it came from. Then make 大 with your arms and legs stretched out, and 小 by crouching small.",
+         "prompt_zh": "看一看：这些字以前长什么样？把图片和今天的汉字连起来。",
+         "prompt_pinyin": "Kàn yi kàn: zhèxiē zì yǐqián zhǎng shénme yàng? Bǎ túpiàn hé jīntiān de Hànzì lián qǐlai.",
+         "prompt_en": "Look at the early pictures and match each one to the character it became.",
          "pairs": [
           {
            "left": "目",
@@ -6993,7 +7066,8 @@
          },
          "stream": "core",
          "purpose": "RC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 3,
@@ -7020,7 +7094,8 @@
          },
          "stream": "core",
          "purpose": "WC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 4,
@@ -7053,7 +7128,8 @@
          },
          "stream": "core",
          "purpose": "FC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 5,
@@ -7098,7 +7174,8 @@
          },
          "stream": "core",
          "purpose": "RM",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 6,
@@ -7136,7 +7213,8 @@
          },
          "stream": "core",
          "purpose": "RM",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 7,
@@ -7172,7 +7250,8 @@
          },
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 8,
@@ -7215,7 +7294,8 @@
          },
          "stream": "core",
          "purpose": "FW",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 9,
@@ -7256,7 +7336,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 10,
@@ -7288,14 +7369,15 @@
          },
          "stream": "core",
          "purpose": "UT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 11,
          "kind": "listen_point",
          "label_zh": "演一演",
-         "prompt_zh": "听一听，演一演，再用英文说一说。",
-         "prompt_pinyin": "Tīng yi tīng, yǎn yi yǎn, zài yòng Yīngwén shuō yi shuō.",
+         "prompt_zh": "听老师读，演一演，再用英文说一说。",
+         "prompt_pinyin": "Tīng lǎoshī dú, yǎn yi yǎn, zài yòng Yīngwén shuō yi shuō.",
          "prompt_en": "Your teacher acts three little scenes. Act each one, point to its picture, then say in English what the Chinese means. Which one does English say differently?",
          "script_zh": [
           "小心！小心！",
@@ -7323,7 +7405,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 12,
@@ -7353,15 +7436,16 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 13,
          "kind": "write_sentence",
          "label_zh": "比一比，写一写",
-         "prompt_zh": "照样子，把第十二题说的话写下来。",
-         "prompt_pinyin": "Zhào yàngzi, bǎ dì-shí'èr tí shuō de huà xiě xiàlai.",
-         "prompt_en": "Use what you found in item 12. Copy the model, then write two sentences comparing you and your partner.",
+         "prompt_zh": "照第十二题的样子，先补全句子，再完整抄写一遍。",
+         "prompt_pinyin": "Zhào dì-shí'èr tí de yàngzi, xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn.",
+         "prompt_en": "Follow the model: complete each sentence, then copy it out in full.",
          "stem_zh": [
           "我的手大，你的手小。",
           "我的＿＿＿，你的＿＿＿。",
@@ -7384,7 +7468,8 @@
           "Wǒ de ＿＿＿, nǐ de ＿＿＿.",
           "Wǒmen de ＿＿ yíyàng ＿＿."
          ],
-         "follows": 12
+         "follows": 12,
+         "response_ui": "grid"
         },
         {
          "n": 14,
@@ -7416,7 +7501,8 @@
          },
          "stream": "core",
          "purpose": "UR",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 15,
@@ -7444,7 +7530,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 16,
@@ -7465,15 +7552,16 @@
          },
          "stream": "core",
          "purpose": "DL",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 17,
          "kind": "write_sentence",
          "label_zh": "照样子写",
-         "prompt_zh": "照样子，写一写第十六题的小怪物。",
-         "prompt_pinyin": "Zhào yàngzi, xiě yi xiě dì-shíliù tí de xiǎo guàiwu.",
-         "prompt_en": "Copy the model and change it to describe your creature from item 16.",
+         "prompt_zh": "照第十六题的样子，先补全句子，再完整抄写一遍。",
+         "prompt_pinyin": "Zhào dì-shíliù tí de yàngzi, xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn.",
+         "prompt_en": "Follow the model: complete each sentence, then copy it out in full.",
          "stem_zh": [
           "他有六只手。",
           "他有＿只＿＿。",
@@ -7491,7 +7579,8 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "follows": 16
+         "follows": 16,
+         "response_ui": "grid"
         },
         {
          "n": 18,
@@ -7525,7 +7614,8 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 17
+         "follows": 17,
+         "response_ui": "none"
         }
        ]
       },
@@ -7666,9 +7756,9 @@
           },
           {
            "day": 4,
-           "task_zh": "照课文写一句：“我的＿＿不大也不小。”",
-           "task_en": "Following the text, write one sentence: 我的＿＿不大也不小。",
-           "task_pinyin": "Zhào kèwén xiě yí jù: “Wǒ de ＿＿ bú dà yě bù xiǎo.”",
+           "task_zh": "照课文填一填：“我的＿＿不大也不小。”",
+           "task_en": "Follow the text and fill in: 我的＿＿不大也不小。",
+           "task_pinyin": "Zhào kèwén tián yi tián: “Wǒ de ＿＿ bú dà yě bù xiǎo.”",
            "purpose": "HW"
           },
           {
@@ -7855,13 +7945,21 @@
        }
       }
      ],
+     "core_sentences": [
+      "这是我的头/手/脚。",
+      "我有两只手/一只……",
+      "我的头发不长，小红的头发很长。",
+      "我天天刷牙、洗手。"
+     ],
      "s_support": [
+      "今",
       "体",
       "健",
       "刷",
       "各",
       "嘴",
       "天",
+      "它",
       "康",
       "忘",
       "怪",
@@ -7870,7 +7968,6 @@
       "提",
       "摸",
       "放",
-      "整",
       "朵",
       "洗",
       "物",
@@ -8815,8 +8912,8 @@
          "n": 1,
          "kind": "listen_point",
          "label_zh": "听一听，猜一猜",
-         "prompt_zh": "听一听，猜一猜：这是什么动物？",
-         "prompt_pinyin": "Tīng yi tīng, cāi yi cāi: zhè shì shénme dòngwù?",
+         "prompt_zh": "听老师读，猜一猜：这是什么动物？",
+         "prompt_pinyin": "Tīng lǎoshī dú, cāi yi cāi: Zhè shì shénme dòngwù?",
          "prompt_en": "Listen to the animal sound and point to the animal. Then say what the animal says in English.",
          "script_zh": [
           "汪汪！",
@@ -8852,7 +8949,8 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 2,
@@ -8891,15 +8989,16 @@
          },
          "stream": "core",
          "purpose": "RC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 3,
          "kind": "match",
          "label_zh": "连一连",
-         "prompt_zh": "连一连：字和它从前的样子。",
-         "prompt_pinyin": "Lián yi lián: zì hé tā cóngqián de yàngzi.",
-         "prompt_en": "Match each animal character to the old drawing it came from.",
+         "prompt_zh": "看一看：这些字以前长什么样？把图片和今天的汉字连起来。",
+         "prompt_pinyin": "Kàn yi kàn: zhèxiē zì yǐqián zhǎng shénme yàng? Bǎ túpiàn hé jīntiān de Hànzì lián qǐlai.",
+         "prompt_en": "Look at the early pictures and match each one to the character it became.",
          "pairs": [
           {
            "left": "马",
@@ -8925,7 +9024,8 @@
          },
          "stream": "core",
          "purpose": "RC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 4,
@@ -8950,14 +9050,15 @@
          },
          "stream": "core",
          "purpose": "WC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 5,
          "kind": "listen_answer",
          "label_zh": "妈还是马",
-         "prompt_zh": "听一听，举卡片：妈，还是马？",
-         "prompt_pinyin": "Tīng yi tīng, jǔ kǎpiàn: mā, háishi mǎ?",
+         "prompt_zh": "听老师读，举卡片：妈，还是马？",
+         "prompt_pinyin": "Tīng lǎoshī dú, jǔ kǎpiàn: Mā, háishi mǎ?",
          "prompt_en": "Listen. Hold up the 妈 card or the 马 card for the word you hear.",
          "script_zh": [
           "妈",
@@ -8990,7 +9091,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 6,
@@ -9037,7 +9139,8 @@
          },
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 7,
@@ -9083,7 +9186,8 @@
          },
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 8,
@@ -9120,15 +9224,16 @@
          "options_pinyin": [
           "huì",
           "bú huì"
-         ]
+         ],
+         "response_ui": "none"
         },
         {
          "n": 9,
          "kind": "write_sentence",
          "label_zh": "会，不会",
-         "prompt_zh": "照第八题的样子，写一写两种动物：会什么，不会什么。",
-         "prompt_pinyin": "Zhào dì-bā tí de yàngzi, xiě yi xiě liǎng zhǒng dòngwù: huì shénme, bú huì shénme.",
-         "prompt_en": "Following item 8, write about two animals you choose: one thing each can do and one thing it cannot do.",
+         "prompt_zh": "照第八题的样子，先补全句子，再完整抄写一遍。",
+         "prompt_pinyin": "Zhào dì-bā tí de yàngzi, xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn.",
+         "prompt_en": "Follow item 8: complete each sentence, then copy it out in full.",
          "stem_zh": [
           "小狗会跑，不会飞。",
           "＿＿会＿＿，不会＿＿。",
@@ -9146,15 +9251,16 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "follows": 8
+         "follows": 8,
+         "response_ui": "grid"
         },
         {
          "n": 10,
          "kind": "read_answer",
          "label_zh": "读一读，连一连",
-         "prompt_zh": "读课文，把人和他们的动物连起来，回答问题。",
-         "prompt_pinyin": "Dú kèwén, bǎ rén hé tāmen de dòngwù lián qǐlai, huídá wèntí.",
-         "prompt_en": "Read the text. Draw a line from Mingming, Ms Wang and Xiaohong to their animals. Then answer the questions.",
+         "prompt_zh": "读课文，回答：谁家有什么动物？",
+         "prompt_pinyin": "Dú kèwén, huídá: shuí jiā yǒu shénme dòngwù?",
+         "prompt_en": "Read the text and answer: who has which animal?",
          "questions_zh": [
           "王老师家有什么动物？",
           "小红家有什么动物？",
@@ -9175,11 +9281,12 @@
          ],
          "answer_note": {
           "zh": "明明：猫、狗；王老师：小鸟；小红：鱼、虫子。",
-          "en": "Lines: Mingming to the cat and the dog; Ms Wang to the birds; Xiaohong to the fish and the little bug."
+          "en": "Mingming has a cat and a dog; Ms Wang has birds; Xiaohong has a fish and a little bug."
          },
          "stream": "core",
          "purpose": "UT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 11,
@@ -9211,7 +9318,8 @@
          },
          "stream": "core",
          "purpose": "UR",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 12,
@@ -9244,7 +9352,8 @@
          },
          "stream": "core",
          "purpose": "MZ",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 13,
@@ -9284,15 +9393,16 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "blank"
         },
         {
          "n": 14,
          "kind": "ask_answer",
          "label_zh": "问一问",
-         "prompt_zh": "问两个同学，也回答同学。",
-         "prompt_pinyin": "Wèn liǎng gè tóngxué, yě huídá tóngxué.",
-         "prompt_en": "Ask two classmates these questions, and answer theirs.",
+         "prompt_zh": "和同学互问互答。",
+         "prompt_pinyin": "Hé tóngxué hù wèn hù dá.",
+         "prompt_en": "Ask a classmate these questions and answer theirs.",
          "questions_zh": [
           "你属什么？",
           "你家有没有小动物？",
@@ -9314,7 +9424,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 15,
@@ -9347,7 +9458,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 16,
@@ -9378,7 +9490,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 17,
@@ -9402,7 +9515,8 @@
          },
          "stream": "core",
          "purpose": "WT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 18,
@@ -9430,7 +9544,8 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 17
+         "follows": 17,
+         "response_ui": "none"
         }
        ]
       },
@@ -9530,16 +9645,16 @@
           },
           {
            "day": 4,
-           "task_zh": "用第十四题的第一个问题问一问家里的每个人（他们可以用英文回答），你再用中文说出他们属什么。",
-           "task_en": "Ask everyone at home the first question from item 14 (they can answer in English). Say their zodiac animals in Chinese.",
-           "task_pinyin": "Yòng dì-shísì tí de dì-yī gè wèntí wèn yi wèn jiā lǐ de měi gè rén (tāmen kěyǐ yòng Yīngwén huídá), nǐ zài yòng Zhōngwén shuō chū tāmen shǔ shénme.",
+           "task_zh": "问一问家里的每个人属什么（他们可以用英文回答），你再用中文说出他们属什么。",
+           "task_en": "Ask everyone at home which zodiac animal they were born under (they may answer in English), then say their animals in Chinese.",
+           "task_pinyin": "Wèn yi wèn jiālǐ de měi ge rén shǔ shénme (tāmen kěyǐ yòng Yīngwén huídá), nǐ zài yòng Zhōngwén shuō chū tāmen shǔ shénme.",
            "purpose": "HQ"
           },
           {
            "day": 5,
-           "task_zh": "把第十七题的谜语读给家里人听，请他们猜一猜。",
-           "task_en": "Read your riddle from item 17 to someone at home and let them guess.",
-           "task_pinyin": "Bǎ dì-shíqī tí de míyǔ dú gěi jiā lǐ rén tīng, qǐng tāmen cāi yi cāi.",
+           "task_zh": "把你的动物谜语读给家里人听，请他们猜一猜。",
+           "task_en": "Read your animal riddle to someone at home and ask them to guess.",
+           "task_pinyin": "Bǎ nǐ de dòngwù míyǔ dú gěi jiālǐ rén tīng, qǐng tāmen cāi yi cāi.",
            "purpose": "HP"
           }
          ]
@@ -9730,14 +9845,14 @@
          "小红家的外面，有一只兔子，一只羊，还有一头牛。",
          "兔子的耳朵很长，尾巴很小，它爱吃草。",
          "羊的毛很多，白白的。羊也爱吃草。",
-         "羊常常在外面走来走去。",
+         "那头牛常常在外面慢慢走。",
          "小红说：“它们都是我的好朋友。”"
         ],
         "paragraphs_pinyin": [
          "Xiǎohóng jiā de wàimiàn, yǒu yì zhī tùzi, yì zhī yáng, hái yǒu yì tóu niú.",
          "Tùzi de ěrduo hěn cháng, wěiba hěn xiǎo, tā ài chī cǎo.",
          "Yáng de máo hěn duō, báibái de. Yáng yě ài chī cǎo.",
-         "Yáng chángcháng zài wàimiàn zǒu lái zǒu qù.",
+         "Nà tóu niú chángcháng zài wàimiàn mànmàn zǒu.",
          "Xiǎohóng shuō: “Tāmen dōu shì wǒ de hǎo péngyou.”"
         ],
         "after_tasks": [
@@ -9767,8 +9882,16 @@
        }
       }
      ],
+     "core_sentences": [
+      "你家有没有动物？",
+      "我家有一只猫/一条鱼。",
+      "它会飞/会跑/会走。",
+      "我爱我的动物朋友。"
+     ],
      "s_support": [
       "久",
+      "互",
+      "别",
       "单",
       "友",
       "叽",
@@ -9783,6 +9906,7 @@
       "属",
       "巴",
       "快",
+      "慢",
       "故",
       "朋",
       "水",
@@ -10688,8 +10812,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "中国很大，南边和北边吃的不一样：南方人爱吃米饭，北方人爱吃面。中国人吃饭用筷子，一只手就能吃。别人做了菜给你吃，你要说“谢谢”。中国人见面还会问：“你吃了没有？”这不是问你饿不饿，是在问好。在澳大利亚，我们中午常常吃面包，晚上吃米饭和菜。",
-       "body_en": "China is a big country, and the south and the north eat differently: southerners love rice, northerners love noodles. Chinese people eat with chopsticks — one hand is enough. When someone cooks for you, you say 谢谢. And when Chinese people meet, they may ask “Have you eaten?” It is not a question about hunger; it is a way of greeting. In Australia we usually have bread at midday and rice and dishes in the evening.",
+       "body_zh": "中国很大，南边和北边吃的不一样：南方人爱吃米饭，北方人爱吃面。中国人吃饭用筷子，一只手拿着筷子就能吃。别人做了菜给你吃，要说：“谢谢！”中国人见面还会问：“你吃了吗？”这不是问你饿不饿，是在问好。在澳大利亚，我们中午常常吃面包，晚上吃米饭和菜。",
+       "body_en": "China is a big country, and the south and the north eat differently: southerners love rice, northerners love noodles. Chinese people are used to eating with chopsticks — one hand holding them is enough to pick up food. When someone cooks for you, say 谢谢. And when Chinese people meet, they may ask 你吃了吗？ It is not really a question about hunger; it is a way of greeting. In Australia we usually have bread at midday and rice and dishes in the evening.",
        "terms": [
         {
          "zh": "南方",
@@ -10739,7 +10863,7 @@
          "en": "kind, sort; -shaped"
         }
        ],
-       "body_pinyin": "Zhōngguó hěn dà, nánbian hé běibian chī de bù yíyàng: Nánfāng rén ài chī mǐfàn, běifāng rén ài chī miàn. Zhōngguórén chīfàn yòng kuàizi, yì zhī shǒu jiù néng chī. Biéren zuò le cài gěi nǐ chī, nǐ yào shuō “xièxie”. Zhōngguórén jiànmiàn hái huì wèn: “Nǐ chī le méiyǒu?” Zhè bú shì wèn nǐ è bu è, shì zài wèn hǎo. Zài Àodàlìyà, wǒmen zhōngwǔ chángcháng chī miànbāo, wǎnshang chī mǐfàn hé cài."
+       "body_pinyin": "Zhōngguó hěn dà, nánbian hé běibian chī de bù yíyàng: Nánfāng rén ài chī mǐfàn, běifāng rén ài chī miàn. Zhōngguórén chīfàn yòng kuàizi, yì zhī shǒu názhe kuàizi jiù néng chī. Biéren zuò le cài gěi nǐ chī, yào shuō: “Xièxie!” Zhōngguórén jiànmiàn hái huì wèn: “Nǐ chī le ma?” Zhè bú shì wèn nǐ è bu è, shì zài wèn hǎo. Zài Àodàlìyà, wǒmen zhōngwǔ chángcháng chī miànbāo, wǎnshang chī mǐfàn hé cài."
       },
       {
        "type": "exercises",
@@ -10789,14 +10913,15 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 2,
          "kind": "listen_answer",
          "label_zh": "听一听，像什么",
-         "prompt_zh": "听一听，连一连：它像哪个英文词？",
-         "prompt_pinyin": "Tīng yi tīng, lián yi lián: tā xiàng nǎge Yīngwén cí?",
+         "prompt_zh": "听老师读，连一连：它像哪个英文词？",
+         "prompt_pinyin": "Tīng lǎoshī dú, lián yi lián: Tā xiàng nǎge Yīngwén cí?",
          "prompt_en": "Listen to each word. Match it to its picture and say which English word it sounds like. Do you know a word in another language that sounds the same?",
          "script_zh": [
           "咖啡",
@@ -10829,7 +10954,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 3,
@@ -10868,7 +10994,8 @@
          },
          "stream": "core",
          "purpose": "RC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 4,
@@ -10915,14 +11042,15 @@
          },
          "stream": "core",
          "purpose": "FW",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 5,
          "kind": "listen_answer",
          "label_zh": "小红的一天",
-         "prompt_zh": "听小红说，选一选：早饭、午饭、晚饭，她吃什么？",
-         "prompt_pinyin": "Tīng Xiǎohóng shuō, xuǎn yi xuǎn: zǎofàn, wǔfàn, wǎnfàn, tā chī shénme?",
+         "prompt_zh": "听老师读小红说的话，选一选：早饭、午饭、晚饭，她吃什么？",
+         "prompt_pinyin": "Tīng lǎoshī dú Xiǎohóng shuō de huà, xuǎn yi xuǎn: Zǎofàn, wǔfàn, wǎnfàn, tā chī shénme?",
          "prompt_en": "Xiaohong talks about what she eats in a day. Listen and write 1 (breakfast), 2 (lunch) or 3 (dinner) under each food or drink you hear.",
          "script_zh": [
           "我叫小红。早饭，我吃一个鸡蛋，喝牛奶。",
@@ -10968,7 +11096,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 6,
@@ -10993,7 +11122,8 @@
          },
          "stream": "core",
          "purpose": "WC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 7,
@@ -11039,7 +11169,8 @@
          },
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 8,
@@ -11072,7 +11203,8 @@
          },
          "stream": "core",
          "purpose": "FW",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 9,
@@ -11102,7 +11234,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 10,
@@ -11128,7 +11261,8 @@
          ],
          "stream": "core",
          "purpose": "UT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 11,
@@ -11161,7 +11295,8 @@
          },
          "stream": "core",
          "purpose": "UR",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 12,
@@ -11212,7 +11347,8 @@
          },
          "stream": "core",
          "purpose": "UR",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 13,
@@ -11239,7 +11375,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 14,
@@ -11266,14 +11403,15 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 15,
          "kind": "listen_point",
          "label_zh": "客人要什么",
-         "prompt_zh": "听一听，圈一圈：客人要什么？",
-         "prompt_pinyin": "Tīng yi tīng, quān yi quān: kèrén yào shénme?",
+         "prompt_zh": "听老师读，圈一圈：客人要什么？",
+         "prompt_pinyin": "Tīng lǎoshī dú, quān yi quān: Kè rén yào shénme?",
          "prompt_en": "At the café. A customer orders from the menu in item 12. Listen and circle the three things the customer wants.",
          "script_zh": [
           "阿姨，您好！我要一碗牛肉面，还要一份饺子。",
@@ -11306,7 +11444,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 16,
@@ -11346,15 +11485,16 @@
          },
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 17,
          "kind": "write_sentence",
          "label_zh": "写一写",
-         "prompt_zh": "看第十二题的菜单，写一写你要什么。",
-         "prompt_pinyin": "Kàn dì-shí'èr tí de càidān, xiě yi xiě nǐ yào shénme.",
-         "prompt_en": "Before the café opens: look at the menu in item 12 and write your order, as the customer in item 15 did. Copy each sentence and change the food.",
+         "prompt_zh": "先补全句子，再完整抄写一遍。",
+         "prompt_pinyin": "Xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn.",
+         "prompt_en": "Complete each sentence, then copy it out in full.",
          "stem_zh": [
           "我要＿＿。",
           "我要喝＿＿。",
@@ -11372,7 +11512,7 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "follows": 12
+         "response_ui": "grid"
         },
         {
          "n": 18,
@@ -11406,7 +11546,8 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 17
+         "follows": 17,
+         "response_ui": "none"
         }
        ]
       },
@@ -11674,7 +11815,7 @@
        ],
        "radical_corner": {
         "radical": "艹",
-        "explain_zh": "“艹”叫“草字头”，本来画的是两棵小草。带“艹”的字，很多是地里长出来的，也很多是可以吃的：菜、茶、苹（苹果）、花。看到“艹”，你可以先想一想：这个字是不是地里长的？",
+        "explain_zh": "“艹”叫“草字头”，本来画的是两棵小草。带“艹”的字，很多是地里长出来的，也有很多是可以吃的：菜、茶、苹（苹果）、花。看到“艹”，可以先想一想：这个字是不是和植物有关？",
         "explain_en": "艹 is 草字头, the 'grass top' — two small plants drawn side by side. Characters carrying it usually grow out of the ground, and a great many of them are edible: 菜, 茶, 苹 (as in 苹果), 花. When you meet a 艹, your first guess should be that the character is something that grows.",
         "family": [
          {
@@ -11739,9 +11880,14 @@
        }
       }
      ],
+     "core_sentences": [
+      "你最爱吃什么？",
+      "我最爱吃＿＿，喝＿＿。",
+      "米饭很好吃。/ 牛奶很好喝。",
+      "谢谢！请多吃一点。"
+     ],
      "s_support": [
       "乐",
-      "今",
       "份",
       "克",
       "其",
@@ -12565,7 +12711,7 @@
         "老师在前面，我们坐在后面。我坐在小红的前面，小红坐在我的后面。",
         "我的书包里有三本中文书，一本笔记本，还有笔和纸。",
         "上课了，老师说：“同学们好，请坐好，打开书。”",
-        "我们看书，也写字。老师问，我们回答。我回答对了，老师笑了，说：“很好！”",
+        "我们看书、写字。老师问，我们回答。我回答对了，老师笑着说：“很好！”",
         "下课了，我们到外面去。小红说：“下个星期见！”我说：“好，下个星期见！”"
        ],
        "paragraphs_pinyin": [
@@ -12573,7 +12719,7 @@
         "Lǎoshī zài qiánmiàn, wǒmen zuò zài hòumiàn. Wǒ zuò zài Xiǎohóng de qiánmiàn, Xiǎohóng zuò zài wǒ de hòumiàn.",
         "Wǒ de shūbāo lǐ yǒu sān běn Zhōngwén shū, yì běn bǐjìběn, hái yǒu bǐ hé zhǐ.",
         "Shàngkè le, lǎoshī shuō: “Tóngxuémen hǎo, qǐng zuò hǎo, dǎkāi shū.”",
-        "Wǒmen kàn shū, yě xiě zì. Lǎoshī wèn, wǒmen huídá. Wǒ huídá duì le, lǎoshī xiào le, shuō: “Hěn hǎo!”",
+        "Wǒmen kàn shū, xiě zì. Lǎoshī wèn, wǒmen huídá. Wǒ huídá duì le, lǎoshī xiào zhe shuō: “Hěn hǎo!”",
         "Xiàkè le, wǒmen dào wàimiàn qù. Xiǎohóng shuō: “Xià ge xīngqī jiàn!” Wǒ shuō: “Hǎo, xià ge xīngqī jiàn!”"
        ],
        "after_tasks": [
@@ -12593,8 +12739,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "在中国，上课以前，老师进教室，同学们都要起立，一起说：“老师好！”老师说：“同学们好，请坐。”下课了，还要说：“老师再见！”学写汉字，很多学校用田字格：一个字，写在一个田字格里面，不会太大，也不会太小。教室后面还有黑板报，同学们自己写，自己画，也在上面写自己的名字。在澳大利亚，老师来了，我们不用起立。",
-       "body_en": "In China, before class begins, the students stand up as the teacher comes in and say together, “Hello, teacher!” The teacher says, “Hello, everyone — please sit down.” When class ends, they say goodbye to the teacher too. For writing Chinese, many schools use a 田字格, a square divided into four: each character goes inside one square, not too big and not too small. At the back of the classroom there is a class noticeboard, written and drawn by the students themselves, with their names on it. In Australia, we do not stand up when the teacher comes in.",
+       "body_zh": "在中国，上课以前，老师进教室，同学们都要起立，一起说：“老师好！”老师说：“同学们好，请坐。”下课了，还要说：“老师再见！”写汉字时，很多学校用田字格：字写在田字格里，不大也不小。教室后面还有黑板报，同学们自己写、自己画，还会在上面写上自己的名字。在澳大利亚，老师来了，我们不用起立。",
+       "body_en": "In China, before class begins, the students stand up as the teacher comes in and say together, “Hello, teacher!” The teacher says, “Hello, everyone — please sit down.” When class ends, they say goodbye to the teacher too. When writing Chinese, many schools use a 田字格, a square divided into four: the character sits in the square, just the right size. At the back of the classroom there is a class noticeboard: the students write and draw it themselves, and add their own names. In Australia, we do not stand up when the teacher comes in.",
        "terms": [
         {
          "zh": "老师好",
@@ -12644,7 +12790,7 @@
          "en": "Chinese characters"
         }
        ],
-       "body_pinyin": "Zài Zhōngguó, shàngkè yǐqián, Lǎoshī jìn jiàoshì, tóngxuémen dōu yào qǐlì, yìqǐ shuō: “Lǎoshī hǎo!” Lǎoshī shuō: “Tóngxuémen hǎo, qǐng zuò.” Xiàkè le, hái yào shuō: “Lǎoshī zàijiàn!” Xué xiě Hànzì, hěn duō xuéxiào yòng tiánzìgé: Yí gè zì, xiě zài yí gè tiánzìgé lǐmiàn, bú huì tài dà, yě bú huì tài xiǎo. Jiàoshì hòumiàn hái yǒu hēibǎnbào, tóngxuémen zìjǐ xiě, zìjǐ huà, yě zài shàngmiàn xiě zìjǐ de míngzi. Zài Àodàlìyà, Lǎoshī lái le, wǒmen búyòng qǐlì."
+       "body_pinyin": "Zài Zhōngguó, shàngkè yǐqián, Lǎoshī jìn jiàoshì, tóngxuémen dōu yào qǐlì, yìqǐ shuō: “Lǎoshī hǎo!” Lǎoshī shuō: “Tóngxuémen hǎo, qǐng zuò.” Xiàkè le, hái yào shuō: “Lǎoshī zàijiàn!” Xiě Hànzì shí, hěn duō xuéxiào yòng tiánzìgé: zì xiě zài tiánzìgé lǐ, bú dà yě bù xiǎo. Jiàoshì hòumiàn hái yǒu hēibǎnbào, tóngxuémen zìjǐ xiě, zìjǐ huà, hái huì zài shàngmiàn xiě shàng zìjǐ de míngzi. Zài Àodàlìyà, Lǎoshī lái le, wǒmen búyòng qǐlì."
       },
       {
        "type": "exercises",
@@ -12653,8 +12799,8 @@
          "n": 1,
          "kind": "listen_point",
          "label_zh": "听一听，做一做",
-         "prompt_zh": "听一听，跟着做。",
-         "prompt_pinyin": "Tīng yi tīng, gēnzhe zuò.",
+         "prompt_zh": "听老师读，跟着做。",
+         "prompt_pinyin": "Tīng lǎoshī dú, gēnzhe zuò.",
          "prompt_en": "Classroom instructions. Do what your teacher says. Then play charades: a child mimes an instruction and the class says it.",
          "script_zh": [
           "起立！",
@@ -12694,7 +12840,8 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 2,
@@ -12737,7 +12884,8 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 3,
@@ -12776,7 +12924,8 @@
          },
          "stream": "core",
          "purpose": "RC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 4,
@@ -12814,7 +12963,8 @@
          },
          "stream": "core",
          "purpose": "RM",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 5,
@@ -12827,13 +12977,13 @@
           "上课了，老师说：“请＿＿。”",
           "请＿＿书，看第一课。",
           "下课了，请＿＿门。",
-          "我们＿＿书，也写字。"
+          "我们＿＿书、写字。"
          ],
          "stem_pinyin": [
           "Shàngkè le, lǎoshī shuō: “Qǐng ＿＿.”",
           "Qǐng ＿＿ shū, kàn dì-yī kè.",
           "Xiàkè le, qǐng ＿＿ mén.",
-          "Wǒmen ＿＿ shū, yě xiězì."
+          "Wǒmen ＿＿ shū, xiě zì."
          ],
          "options": [
           "关",
@@ -12859,7 +13009,8 @@
          },
          "stream": "core",
          "purpose": "FW",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 6,
@@ -12909,14 +13060,15 @@
          },
          "stream": "core",
          "purpose": "FG",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 7,
          "kind": "listen_point",
          "label_zh": "听一听，选一选",
-         "prompt_zh": "听一听，选一选：明明的东西在哪里？",
-         "prompt_pinyin": "Tīng yi tīng, xuǎn yi xuǎn: Míngming de dōngxi zài nǎlǐ?",
+         "prompt_zh": "听老师读，选一选：明明的东西在哪里？",
+         "prompt_pinyin": "Tīng lǎoshī dú, xuǎn yi xuǎn: Míngming de dōngxi zài nǎlǐ?",
          "prompt_en": "Your teacher says where Mingming's things are. Listen and choose the picture that matches.",
          "script_zh": [
           "明明的书包在桌子下面。",
@@ -12936,7 +13088,8 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 8,
@@ -12965,7 +13118,8 @@
          },
          "stream": "core",
          "purpose": "WC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 9,
@@ -12994,7 +13148,8 @@
          },
          "stream": "core",
          "purpose": "WP",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 10,
@@ -13020,7 +13175,8 @@
          ],
          "stream": "core",
          "purpose": "UT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 11,
@@ -13028,9 +13184,9 @@
          "label_zh": "小红的字条",
          "prompt_zh": "读一读小红写的字条，回答问题。",
          "prompt_pinyin": "Dú yi dú Xiǎohóng xiě de zìtiáo, huídá wèntí.",
-         "prompt_en": "Read Xiaohong's note to Mingming, then answer the questions.",
-         "stem_zh": "明明：你的中文书在我这里，在我的书包里面。你的笔在你的桌子下面。下个星期上课，我给你。小红",
-         "stem_pinyin": "Míngming: Nǐ de Zhōngwén shū zài wǒ zhèlǐ, zài wǒ de shūbāo lǐmiàn. Nǐ de bǐ zài nǐ de zhuōzi xiàmiàn. Xià ge xīngqī shàngkè, wǒ gěi nǐ. Xiǎohóng",
+         "prompt_en": "Read Xiaohong’s note to Mingming and answer the questions.",
+         "stem_zh": "明明：你的中文书在我的书包里，你的笔在你的桌子下面。下个星期上课，我拿给你。小红",
+         "stem_pinyin": "Míngming: Nǐ de Zhōngwén shū zài wǒ de shūbāo lǐ, nǐ de bǐ zài nǐ de zhuōzi xiàmiàn. Xià gè xīngqī shàngkè, wǒ ná gěi nǐ. Xiǎohóng",
          "questions_zh": [
           "明明的中文书在哪里？",
           "明明的笔在桌子上面，还是在桌子下面？",
@@ -13052,7 +13208,8 @@
          },
          "stream": "core",
          "purpose": "UR",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 12,
@@ -13082,7 +13239,8 @@
          },
          "stream": "core",
          "purpose": "MZ",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 13,
@@ -13112,7 +13270,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 14,
@@ -13139,15 +13298,16 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 15,
          "kind": "write_sentence",
          "label_zh": "我的东西在哪里",
-         "prompt_zh": "照样子，写一写：你的东西在哪里？",
-         "prompt_pinyin": "Zhào yàngzi, xiě yi xiě: nǐ de dōngxi zài nǎlǐ?",
-         "prompt_en": "Copy the model, then write where three of your own things are right now.",
+         "prompt_zh": "照样子，先补全句子，再完整抄写一遍。",
+         "prompt_pinyin": "Zhào yàngzi, xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn.",
+         "prompt_en": "Follow the model: complete each sentence, then copy it out in full.",
          "stem_zh": [
           "我的书在书包里面。",
           "我的＿＿在＿＿＿＿。",
@@ -13166,7 +13326,8 @@
          },
          "stream": "core",
          "purpose": "WS",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 16,
@@ -13193,7 +13354,8 @@
          },
          "stream": "core",
          "purpose": "WS",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 17,
@@ -13218,7 +13380,8 @@
          "stream": "core",
          "purpose": "UR",
          "skill": "读写",
-         "follows": 16
+         "follows": 16,
+         "response_ui": "none"
         },
         {
          "n": 18,
@@ -13252,7 +13415,8 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 16
+         "follows": 16,
+         "response_ui": "none"
         }
        ]
       },
@@ -13520,7 +13684,7 @@
        ],
        "radical_corner": {
         "radical": "⺮",
-        "explain_zh": "“⺮”叫“竹字头”，本来画的是两片竹叶，头都是低下来的。带“⺮”的字，很多和竹子有关，也很多和写字、读书有关——从前的笔是竹子做的，写字的东西也是竹子做的：笔、第、答、笑、筷。看到“⺮”，你可以先想一想：这个字，是不是和竹子有关？",
+        "explain_zh": "“⺮”叫“竹字头”，本来画的是两片竹叶，头都是低下来的。带“⺮”的字，很多和竹子有关，也有不少和写字、读书有关——从前的毛笔和书简都是竹子做的：笔、第、答、笑、筷。看到“⺮”，可以先想一想：这个字是不是和竹子有关？",
         "explain_en": "⺮ is 竹字头, the 'bamboo top' — two bamboo leaves with their tips hanging down. Characters carrying it tend to involve bamboo, and a surprising number of them involve reading and writing, because before paper the brush, the writing slips and the numbering of them were all bamboo: 笔, 第, 答, 笑, 筷. When you meet a ⺮, your first guess should be bamboo.",
         "family": [
          {
@@ -13584,6 +13748,12 @@
         ]
        }
       }
+     ],
+     "core_sentences": [
+      "我的书包里有＿＿。",
+      "我坐在＿＿的前面，＿＿坐在我的后面。",
+      "书在桌子的上面/下面。",
+      "上课了，请坐好。"
      ],
      "s_support": [
       "丨",
@@ -14476,7 +14646,7 @@
         "门上有红春联，门口有两个大红灯笼，家里很热闹。",
         "奶奶和妈妈在做年夜饭。我们一起包饺子，我包了九个，哥哥包了十个。",
         "吃了年夜饭，爷爷给我一个红包。我说：“爷爷，新年好！”爷爷也很高兴。",
-        "外面有烟花，火红的、黄的，很好看。哥哥说：“你看，那个最大！”妈妈说：“明天学校有舞龙。”",
+        "外面有烟花，红的、黄的，很好看。哥哥说：“你看，那个最大！”妈妈说：“明天学校有舞龙。”",
         "我今年九岁了。新的一年，我要多写中文字。"
        ],
        "paragraphs_pinyin": [
@@ -14484,7 +14654,7 @@
         "Mén shàng yǒu hóng chūnlián, ménkǒu yǒu liǎng gè dà hóng dēnglong, jiā lǐ hěn rènao.",
         "Nǎinai hé māma zài zuò niányèfàn. Wǒmen yìqǐ bāo jiǎozi, wǒ bāo le jiǔ gè, gēge bāo le shí gè.",
         "Chī le niányèfàn, yéye gěi wǒ yí gè hóngbāo. Wǒ shuō: “Yéye, xīnnián hǎo!” Yéye yě hěn gāoxìng.",
-        "Wàimiàn yǒu yānhuā, huǒhóng de, huáng de, hěn hǎokàn. Gēge shuō: “Nǐ kàn, nàge zuì dà!” Māma shuō: “Míngtiān xuéxiào yǒu wǔlóng.”",
+        "Wàimiàn yǒu yānhuā, hóng de, huáng de, hěn hǎokàn. Gēge shuō: “Nǐ kàn, nàge zuì dà!” Māma shuō: “Míngtiān xuéxiào yǒu wǔlóng.”",
         "Wǒ jīnnián jiǔ suì le. Xīn de yì nián, wǒ yào duō xiě Zhōngwén zì."
        ],
        "after_tasks": [
@@ -14504,8 +14674,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "春节是中国人最大的节日。过年以前，家家都要打扫，门框上要贴春联，门口要挂红灯笼——都是红的，红色最吉利。年夜饭，一家人一起吃：北方人吃饺子，南方人吃年糕。吃了年夜饭，大人给小孩红包，红包里有压岁钱。外面有鞭炮，有烟花，很热闹。过了年，人们走亲戚，见面说“新年好”，这叫拜年。中国有十二个生肖，一年一个：鼠、牛、虎、兔、龙、蛇、马、羊、猴、鸡、狗、猪。你属什么？农历正月十五是元宵节，那一天，人人看灯笼。中国的春节在春天。我们在澳洲，这个时候是夏天，学校也刚开学。",
-       "body_en": "Spring Festival is the biggest festival of the Chinese year. Before it comes, every home is cleaned, Spring Festival couplets are pasted on the door, and red lanterns are hung at the gate — all red, because red is the luckiest colour. The New Year’s Eve dinner is eaten with the whole family: northerners have dumplings, southerners have New Year cake. After dinner, adults give children red packets with New Year money inside. Outside there are firecrackers and fireworks, and everything is noisy and lively. In the days after New Year people visit relatives, greet each other with “Happy New Year”, and that is called 拜年. China has twelve zodiac animals, one for each year: rat, ox, tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog and pig. Which zodiac animal are you? The fifteenth day of the first lunar month is the Lantern Festival, when everyone goes out to see the lanterns. Spring Festival falls in spring in China — but here in Australia it lands in high summer, just as the school year is starting.",
+       "body_zh": "春节是中国人最大的节日。过年以前，家家都要打扫，门框上要贴春联，门口要挂红灯笼——都是红的，红色最吉利。年夜饭一家人一起吃：北方人吃饺子，南方人吃年糕。吃了年夜饭，大人给小孩红包，红包里有压岁钱。外面有鞭炮，有烟花，很热闹。过了年，人们走亲戚，见面说“新年好”，这叫拜年。过年的时候，有的人家把“福”字倒着贴在门上：“福倒了”听起来就是“福到了”，意思是福气到了。过年的时候，大家还会说今年的生肖——比如龙年、蛇年；新年到了，就换下一个动物。还记得第五课学过的那些动物吗？农历正月十五是元宵节，那一天大家一起看花灯。中国的春节在春天。我们在澳洲，这个时候是夏天，学校也刚开学。",
+       "body_en": "Spring Festival is the biggest festival of the Chinese year. Before it comes, every home is cleaned, Spring Festival couplets are pasted on the door, and red lanterns are hung at the gate — all red, because red is the luckiest colour. The New Year’s Eve dinner is eaten with the whole family: northerners have dumplings, southerners have New Year cake. After dinner, adults give children red packets with New Year money inside. Outside there are firecrackers and fireworks, and everything is noisy and lively. In the days after New Year people visit relatives, greet each other with “Happy New Year”, and that is called 拜年. At New Year some families hang the character 福 upside down on the door: 福倒了 sounds just like 福到了, “good fortune has arrived”. At New Year people also talk about the animal of the coming year — the Year of the Dragon, the Year of the Snake. When the new year arrives, the animal changes. You met all the animals in Unit 5. The fifteenth day of the first lunar month is the Lantern Festival, when everyone goes out to see the lanterns. Spring Festival falls in spring in China — but here in Australia it lands in high summer, just as the school year is starting.",
        "terms": [
         {
          "zh": "春联",
@@ -14650,7 +14820,7 @@
          "en": "the animal sign of the birth-year zodiac"
         }
        ],
-       "body_pinyin": "Chūnjié shì Zhōngguórén zuì dà de jiérì. Guònián yǐqián, jiā jiā dōu yào dǎsǎo, mén kuāng shàng yào tiē chūnlián, ménkǒu yào guà hóng dēnglong—— dōu shì hóng de, hóngsè zuì jílì. Niányèfàn, yìjiārén yìqǐ chī: běifāng rén chī jiǎozi, nánfāng rén chī niángāo. Chī le niányèfàn, dàrén gěi xiǎohái hóngbāo, hóngbāo lǐ yǒu yāsuìqián. Wàimiàn yǒu biānpào, yǒu yānhuā, hěn rè nào. Guò le nián, rénmen zǒu qīnqi, jiànmiàn shuō “xīnnián hǎo”, zhè jiào bàinián. Zhōngguó yǒu shí'èr gè shēngxiào, yì nián yí gè: shǔ, niú, hǔ, tù, lóng, shé, mǎ, yáng, hóu, jī, gǒu, zhū. Nǐ shǔ shénme? Nónglì zhēng yuè shíwǔ shì Yuánxiāojié, nà yì tiān, rén rén kàn dēnglong. Zhōngguó de Chūnjié zài chūntiān. Wǒmen zài Àozhōu, zhège shíhou shì xiàtiān, xuéxiào yě gāng kāixué."
+       "body_pinyin": "Chūnjié shì Zhōngguó rén zuì dà de jiérì. Guònián yǐqián, jiājiā dōu yào dǎsǎo, ménkuàng shàng yào tiē chūnlián, ménkǒu yào guà hóng dēnglong——dōu shì hóng de, hóngsè zuì jílì. Niányèfàn yì jiā rén yìqǐ chī: běifāng rén chī jiǎozi, nánfāng rén chī niángāo. Chī le niányèfàn, dàrén gěi xiǎohái hóngbāo, hóngbāo lǐ yǒu yāsuìqián. Wàimiàn yǒu biānpào, yǒu yānhuā, hěn rènao. Guò le nián, rénmen zǒu qīnqi, jiànmiàn shuō “xīnnián hǎo”, zhè jiào bàinián. Guònián de shíhou, yǒude rénjiā bǎ “fú” zì dàozhe tiē zài mén shàng: “fú dào le” tīng qǐlai jiù shì “fú dào le”, yìsi shì fúqi dào le. Guònián de shíhou, dàjiā hái huì shuō jīnnián de shēngxiào——bǐrú lóngnián, shénián; xīnnián dào le, jiù huàn xià yí ge dòngwù. Hái jìde dì-wǔ kè xué guo de nàxiē dòngwù ma? Nónglì zhēngyuè shíwǔ shì Yuánxiāojié, nà yì tiān dàjiā yìqǐ kàn huādēng. Zhōngguó de Chūnjié zài chūntiān. Wǒmen zài Àozhōu, zhège shíhou shì xiàtiān, xuéxiào yě gāng kāixué."
       },
       {
        "type": "exercises",
@@ -14699,7 +14869,8 @@
          },
          "stream": "core",
          "purpose": "RL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 2,
@@ -14732,14 +14903,15 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 3,
          "kind": "listen_answer",
          "label_zh": "小红家的春节",
-         "prompt_zh": "听小红说，选一选：她家过年有什么？",
-         "prompt_pinyin": "Tīng Xiǎohóng shuō, xuǎn yi xuǎn: tā jiā guònián yǒu shénme?",
+         "prompt_zh": "听老师读小红说的话，选一选：她家过年有什么？",
+         "prompt_pinyin": "Tīng lǎoshī dú Xiǎohóng shuō de huà, xuǎn yi xuǎn: Tā jiā guònián yǒu shénme?",
          "prompt_en": "Xiaohong talks about New Year at her home. Listen and tick the things her family has.",
          "script_zh": [
           "我家过年，门上有春联，门口有一个大灯笼。",
@@ -14781,38 +14953,39 @@
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 4,
          "kind": "listen_answer",
-         "label_zh": "福到了",
-         "prompt_zh": "听一听：“福倒了”和“福到了”，一样不一样？",
-         "prompt_pinyin": "Tīng yi tīng: “Fú dào le” hé “Fú dào le”, yíyàng bu yíyàng?",
-         "prompt_en": "Your teacher shows 福 hung upside down and says 福倒了 (the 福 is upside down) and 福到了 (good luck has arrived). Listen: do they sound the same? Why do people hang 福 upside down?",
+         "label_zh": "听一听",
+         "prompt_zh": "听老师读课文，选一选：明明家的年夜饭吃什么？",
+         "prompt_pinyin": "Tīng lǎoshī dú kèwén, xuǎn yi xuǎn: Míngming jiā de niányèfàn chī shénme?",
+         "prompt_en": "Your teacher reads the text. Listen and choose: what does Mingming's family eat for the New Year's Eve dinner?",
          "script_zh": [
-          "福倒了！",
-          "福到了！"
+          "奶奶和妈妈在做年夜饭。我们一起包饺子，我包了九个，哥哥包了十个。"
          ],
          "questions_zh": [
-          "“倒”和“到”，听起来一样不一样？",
-          "“福”为什么倒着贴？"
+          "明明家的年夜饭吃什么？",
+          "明明包了几个饺子？"
          ],
          "questions_pinyin": [
-          "“Dào” hé “dào”, tīng qǐlai yíyàng bu yíyàng?",
-          "“Fú” wèi shénme dàozhe tiē?"
+          "Míngming jiā de niányèfàn chī shénme?",
+          "Míngming bāo le jǐ ge jiǎozi?"
          ],
          "answer": [
-          "一样。",
-          "“福倒了”听起来就是“福到了”。"
+          "吃饺子。",
+          "明明包了九个。"
          ],
          "answer_note": {
-          "zh": "倒 dào、到 dào 音一样，意思不一样。“福”的拼音是 fú，“倒”是 dào。“为什么”可以用英文说。",
-          "en": "倒 dào (upside down) and 到 dào (arrive) sound the same. 福 fú and 倒 are shown in a picture with Pinyin only. Children may explain why in English: an upside-down 福 'says' that luck has arrived."
+          "zh": "老师读课文第二段。明明家过年吃饺子；明明包了九个，哥哥包了十个。",
+          "en": "Read paragraph 2 of the text. Mingming’s family eats dumplings; Mingming made nine and his brother made ten."
          },
          "stream": "core",
          "purpose": "UL",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 5,
@@ -14852,7 +15025,8 @@
          },
          "stream": "core",
          "purpose": "RC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 6,
@@ -14877,7 +15051,8 @@
          },
          "stream": "core",
          "purpose": "WC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 7,
@@ -14907,7 +15082,8 @@
          },
          "stream": "core",
          "purpose": "FC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 8,
@@ -14940,7 +15116,8 @@
          },
          "stream": "core",
          "purpose": "FC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 9,
@@ -14985,7 +15162,8 @@
          },
          "stream": "core",
          "purpose": "FW",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 10,
@@ -15026,7 +15204,8 @@
          },
          "stream": "core",
          "purpose": "UT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "none"
         },
         {
          "n": 11,
@@ -15053,7 +15232,8 @@
          },
          "stream": "core",
          "purpose": "UT",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 12,
@@ -15088,7 +15268,8 @@
          },
          "stream": "core",
          "purpose": "UR",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 13,
@@ -15120,15 +15301,16 @@
          },
          "stream": "core",
          "purpose": "UR",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "blank"
         },
         {
          "n": 14,
          "kind": "ask_answer",
          "label_zh": "问一问",
-         "prompt_zh": "问一问同学，也回答同学。",
-         "prompt_pinyin": "Wèn yi wèn tóngxué, yě huídá tóngxué.",
-         "prompt_en": "Ask a partner these questions, and answer theirs.",
+         "prompt_zh": "和同学互问互答。",
+         "prompt_pinyin": "Hé tóngxué hù wèn hù dá.",
+         "prompt_en": "Ask a classmate these questions and answer theirs.",
          "questions_zh": [
           "你今年几岁？",
           "你家过年吃什么？",
@@ -15150,7 +15332,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 15,
@@ -15180,7 +15363,8 @@
          },
          "stream": "core",
          "purpose": "SI",
-         "skill": "听说"
+         "skill": "听说",
+         "response_ui": "none"
         },
         {
          "n": 16,
@@ -15201,15 +15385,16 @@
          },
          "stream": "core",
          "purpose": "WC",
-         "skill": "读写"
+         "skill": "读写",
+         "response_ui": "grid"
         },
         {
          "n": 17,
          "kind": "write_paragraph",
          "label_zh": "写新年卡",
-         "prompt_zh": "照第十二题的样子，写一张新年卡。",
-         "prompt_pinyin": "Zhào dì-shí'èr tí de yàngzi, xiě yì zhāng xīnnián kǎ.",
-         "prompt_en": "Make a New Year card. Trace 新年快乐, then copy and change Xiaohong's card from item 12: who it is to, your wish, your age, your name.",
+         "prompt_zh": "写一张新年卡：写给谁、新年的话、你的名字。",
+         "prompt_pinyin": "Xiě yì zhāng xīnnián kǎ: xiě gěi shuí, xīnnián de huà, nǐ de míngzi.",
+         "prompt_en": "Make a New Year card: who it is to, your New Year wish, and your name.",
          "stem_zh": [
           "＿＿：",
           "新年快乐！",
@@ -15226,7 +15411,7 @@
          "stream": "core",
          "purpose": "WT",
          "skill": "读写",
-         "follows": 12
+         "response_ui": "grid"
         },
         {
          "n": 18,
@@ -15257,7 +15442,8 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 17
+         "follows": 17,
+         "response_ui": "none"
         }
        ]
       },
@@ -15404,9 +15590,9 @@
           },
           {
            "day": 5,
-           "task_zh": "照课文，写两句话，说一说你家的春节：“我们一家人＿＿。”“年夜饭，我们吃＿＿。”",
-           "task_en": "Following the diary, write two sentences about Spring Festival at your home: 我们一家人＿＿。 年夜饭，我们吃＿＿。",
-           "task_pinyin": "Zhào kèwén, xiě liǎng jù huà, shuō yi shuō nǐ jiā de Chūnjié: “Wǒmen yì jiā rén ＿＿.” “Niányèfàn, wǒmen chī ＿＿.”",
+           "task_zh": "照课文，填两句话，说一说你家的春节：“我们一家人＿＿。”“年夜饭，我们吃＿＿。”",
+           "task_en": "Follow the text and fill in two sentences about New Year at your home: 我们一家人＿＿。年夜饭，我们吃＿＿。",
+           "task_pinyin": "Zhào kèwén, tián liǎng jù huà, shuō yi shuō nǐ jiā de Chūnjié: “Wǒmen yì jiā rén ＿＿.” “Niányèfàn, wǒmen chī ＿＿.”",
            "purpose": "HW"
           }
          ]
@@ -15524,7 +15710,7 @@
        ],
        "radical_corner": {
         "radical": "火",
-        "explain_zh": "“火”做偏旁，在左边还是“火”，在下面就写成“灬”，四个点，像四点火星。带“火”的字，很多和火有关，也很多和过年有关：灯、烟、炮，还有“热闹”的“热”。看到“火”，你可以先想一想：这个字，是不是和火有关？",
+        "explain_zh": "“火”做偏旁，在左边还是“火”，在下面就写成“灬”，四个点，像四点火星。带“火”的字，很多和火或热有关，过年常看到的不少字也有它：灯、烟、炮，还有“热闹”的“热”。看到“火”，可以先想一想：这个字是不是和火有关？",
         "explain_en": "火 as an element keeps its shape on the left and flattens into 灬 — four dots, four sparks — when it goes underneath. Characters carrying it usually have fire in them somewhere, and a surprising number of them belong to New Year: 灯, 烟, 炮, and the 热 of 热闹. When you meet a 火, your first guess should be fire.",
         "family": [
          {
@@ -15589,6 +15775,12 @@
        }
       }
      ],
+     "core_sentences": [
+      "新年快乐！春节快乐！",
+      "今年是＿＿年，我今年＿＿岁。",
+      "我家过年吃饺子。",
+      "爷爷给我红包，我很高兴。"
+     ],
      "s_support": [
       "京",
       "亲",
@@ -15610,13 +15802,13 @@
       "干",
       "戚",
       "扫",
-      "抄",
       "拜",
       "挂",
       "接",
       "斤",
       "框",
       "正",
+      "段",
       "洲",
       "炮",
       "烟",
@@ -20039,13 +20231,13 @@
         "四",
         "国",
         "图",
+        "填",
         "大",
         "头",
         "女",
         "姓",
         "子",
         "字",
-        "它",
         "完",
         "客",
         "对",
@@ -20063,6 +20255,7 @@
         "戈",
         "或",
         "手",
+        "抄",
         "拍",
         "拿",
         "指",
@@ -20075,6 +20268,7 @@
         "撇",
         "支",
         "数",
+        "整",
         "方",
         "日",
         "早",
@@ -20126,6 +20320,7 @@
         "轻",
         "边",
         "还",
+        "进",
         "连",
         "选",
         "都",
@@ -20172,13 +20367,13 @@
         "sì",
         "guó",
         "tú",
+        "tián",
         "dà",
         "tóu",
         "nǚ",
         "xìng",
         "zǐ",
         "zì",
-        "tā",
         "wán",
         "kè",
         "duì",
@@ -20196,6 +20391,7 @@
         "gē",
         "huò",
         "shǒu",
+        "chāo",
         "pāi",
         "ná",
         "zhǐ",
@@ -20208,6 +20404,7 @@
         "piē",
         "zhī",
         "shǔ",
+        "zhěng",
         "fāng",
         "rì",
         "zǎo",
@@ -20259,6 +20456,7 @@
         "qīng",
         "biān",
         "hái",
+        "",
         "lián",
         "xuǎn",
         "dōu",
@@ -20274,13 +20472,11 @@
         "儿",
         "全",
         "公",
-        "别",
         "勾",
         "叔",
         "右",
         "号",
         "哪",
-        "填",
         "外",
         "多",
         "夜",
@@ -20313,6 +20509,7 @@
         "福",
         "线",
         "色",
+        "补",
         "表",
         "速",
         "阿",
@@ -20328,13 +20525,11 @@
         "ér",
         "quán",
         "gōng",
-        "bié",
         "gōu",
         "shū",
         "yòu",
         "hào",
         "nǎ",
-        "tián",
         "wài",
         "duō",
         "yè",
@@ -20367,6 +20562,7 @@
         "fú",
         "xiàn",
         "sè",
+        "",
         "biǎo",
         "sù",
         "ā",
@@ -20544,12 +20740,14 @@
       {
        "unit": 4,
        "characters": [
+        "今",
         "体",
         "健",
         "刷",
         "各",
         "嘴",
         "天",
+        "它",
         "康",
         "忘",
         "怪",
@@ -20558,7 +20756,6 @@
         "提",
         "摸",
         "放",
-        "整",
         "朵",
         "洗",
         "物",
@@ -20582,12 +20779,14 @@
         "鼻"
        ],
        "pinyin": [
+        "jīn",
         "tǐ",
         "jiàn",
         "shuā",
         "gè",
         "zuǐ",
         "tiān",
+        "tā",
         "kāng",
         "wàng",
         "guài",
@@ -20596,7 +20795,6 @@
         "tí",
         "mō",
         "fàng",
-        "zhěng",
         "duǒ",
         "xǐ",
         "wù",
@@ -20624,6 +20822,8 @@
        "unit": 5,
        "characters": [
         "久",
+        "互",
+        "别",
         "单",
         "友",
         "叽",
@@ -20638,6 +20838,7 @@
         "属",
         "巴",
         "快",
+        "慢",
         "故",
         "朋",
         "水",
@@ -20670,6 +20871,8 @@
        ],
        "pinyin": [
         "jiǔ",
+        "",
+        "bié",
         "dān",
         "yǒu",
         "jī",
@@ -20684,6 +20887,7 @@
         "shǔ",
         "bā",
         "kuài",
+        "màn",
         "gù",
         "péng",
         "shuǐ",
@@ -20719,7 +20923,6 @@
        "unit": 6,
        "characters": [
         "乐",
-        "今",
         "份",
         "克",
         "其",
@@ -20764,7 +20967,6 @@
        ],
        "pinyin": [
         "lè / yuè",
-        "jīn",
         "fèn",
         "kè",
         "qí",
@@ -20878,13 +21080,13 @@
         "干",
         "戚",
         "扫",
-        "抄",
         "拜",
         "挂",
         "接",
         "斤",
         "框",
         "正",
+        "段",
         "洲",
         "炮",
         "烟",
@@ -20928,13 +21130,13 @@
         "gàn",
         "qī",
         "sǎo",
-        "chāo",
         "bài",
         "guà",
         "jiē",
         "jīn",
         "kuāng",
         "zhèng",
+        "duàn",
         "zhōu",
         "pào",
         "yān",
@@ -20966,7 +21168,7 @@
       "recognise_R": 64,
       "vocabulary_rows": 314,
       "distinct_W_cumulative_end_of_band": 80,
-      "s_support_declared": 452
+      "s_support_declared": 457
      }
     },
     "review": {
