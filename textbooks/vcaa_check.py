@@ -50,9 +50,10 @@ def norm(s):
 def check_core_sentences_and_vcaa_codes(book_data, book_label="BOOK", book_num=None):
     """Verify every unit defines >=2 `core_sentences` (VC2LC2C05 / VC2LC4C05).
 
-    VCAA codes stay in the teacher-side records (vcaa/units/) because John's
-    standing rule forbids curriculum wording in student books (V1). This check
-    therefore looks for the codes in those records, not in the student JSON.
+    The unit objects also carry a `vcaa_codes` metadata field (05 Part B);
+    it is metadata only and must never print as student-book text. V1 exempts
+    that one metadata key while still scanning every other string. Teacher-side
+    records remain the detailed map.
     """
     errors = []
     warnings = []
@@ -68,6 +69,12 @@ def check_core_sentences_and_vcaa_codes(book_data, book_label="BOOK", book_num=N
                 f"[VCAA-CORE-SENTENCES-MISSING] {book_label} U{unum} ({u.get('title_zh', '')}): "
                 f"expected >=2 entries in unit['core_sentences'], found {0 if not cs else len(cs)}"
             )
+        if book_num in (1, 2):
+            codes = u.get('vcaa_codes')
+            if not isinstance(codes, list) or not any(isinstance(c, str) and c.startswith(expected_prefix) for c in codes):
+                errors.append(
+                    f"[VCAA-CODES-MISSING] {book_label} U{unum}: unit['vcaa_codes'] needs at least one {expected_prefix}* code"
+                )
         if book_num is not None:
             fp = os.path.join(V, 'units', f'b{book_num}u{int(unum):02d}.json')
             if os.path.exists(fp):
@@ -105,6 +112,8 @@ def main():
             adv.append((f'B{b}', 'CORE', w))
         # V1: the whole book, front and back matter included
         for path, s in strings(d):
+            if path.endswith('.vcaa_codes') or '.vcaa_codes[' in path:
+                continue  # metadata field, never printed (05 Part B); V1 still scans printed strings
             if CURRIC.search(s):
                 fails.append((f'B{b}', 'V1', f'{path}: "{s[:80]}"'))
         hp = os.path.join(HERE, 'design', f'book{b}', f'book{b}_design.html')

@@ -89,8 +89,9 @@ def check(ref, docs, verbose=True):
             cc = next((x for x in u['blocks'] if x['type']=='characters_core'), None)
             ext = next((x for x in u['blocks'] if x['type']=='extension'), None)
             if cc:
-                if len(cc['cards']) != bud['core']:
-                    errs.append(f"B{band}U{un}: {len(cc['cards'])} core cards != {bud['core']}")
+                want_core = 10 if (band == 1 and un == 3) else bud['core']
+                if len(cc['cards']) != want_core:
+                    errs.append(f"B{band}U{un}: {len(cc['cards'])} core cards != {want_core}")
                 if len(cc['recognise_row']) != bud['recognise']:
                     errs.append(f"B{band}U{un}: recognise_row {len(cc['recognise_row'])}")
                 for c in cc['cards']:

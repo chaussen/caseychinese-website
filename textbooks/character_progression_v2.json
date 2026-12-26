@@ -1,6 +1,6 @@
 {
  "version": "2.0",
- "date": "2026-08-22",
+ "date": "2026-12-26",
  "purpose": "Master W-character progression for the full-series rebuild. Single source of truth for which character is Write-taught where. No character appears twice: later units recycle earlier characters in texts and exercises as review, never as a new card. Glosses, 组词, 例句 and etymology are authored at unit-build time, not here.",
  "targets_per_unit": {
   "band_1": {
@@ -21,11 +21,11 @@
   }
  },
  "totals": {
-  "band_1": 80,
+  "band_1": 83,
   "band_2": 104,
   "band_3": 128,
   "band_4": 152,
-  "series_distinct_W": 464
+  "series_distinct_W": 467
  },
  "unit_themes": {
   "B1U1": "你好 Hello!",
@@ -245,6 +245,27 @@
    "tier": "core"
   },
   {
+   "character": "七",
+   "pinyin": "qī",
+   "band": 1,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "八",
+   "pinyin": "bā",
+   "band": 1,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
+   "character": "九",
+   "pinyin": "jiǔ",
+   "band": 1,
+   "unit": 3,
+   "tier": "core"
+  },
+  {
    "character": "十",
    "pinyin": "shí",
    "band": 1,
@@ -252,22 +273,22 @@
    "tier": "core"
   },
   {
-   "character": "七",
-   "pinyin": "qī",
+   "character": "红",
+   "pinyin": "hóng",
    "band": 1,
    "unit": 3,
    "tier": "ext"
   },
   {
-   "character": "八",
-   "pinyin": "bā",
+   "character": "黄",
+   "pinyin": "huáng",
    "band": 1,
    "unit": 3,
    "tier": "ext"
   },
   {
-   "character": "九",
-   "pinyin": "jiǔ",
+   "character": "蓝",
+   "pinyin": "lán",
    "band": 1,
    "unit": 3,
    "tier": "ext"
@@ -574,8 +595,8 @@
    "tier": "core"
   },
   {
-   "character": "红",
-   "pinyin": "hóng",
+   "character": "福",
+   "pinyin": "fú",
    "band": 1,
    "unit": 8,
    "tier": "core"
@@ -589,7 +610,7 @@
   },
   {
    "character": "乐",
-   "pinyin": "lè / yuè",
+   "pinyin": "lè",
    "band": 1,
    "unit": 8,
    "tier": "core"

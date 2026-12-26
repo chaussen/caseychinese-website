@@ -284,8 +284,9 @@ def main():
                 errs.append(f"{tag}: ext cards {ext} != progression {progW.get((n,'ext'))}")
             if b['characters_core']['anchor'] not in core:
                 errs.append(f"{tag}: anchor not in core cards")
-            if len(core) != E['core']:
-                errs.append(f"{tag}: core count {len(core)} != {E['core']}")
+            want_core = 10 if (bn == 1 and n == 3) else E['core']
+            if len(core) != want_core:
+                errs.append(f"{tag}: core count {len(core)} != {want_core}")
             if len(ext) != E['ext']:
                 errs.append(f"{tag}: ext count {len(ext)} != {E['ext']}")
 
@@ -449,7 +450,7 @@ def main():
                 [x['character'] for x in blk(u, 'extension')['cards']]]
         if len(set(allW)) != len(allW):
             errs.append(f"B{bn}: W character taught twice in band")
-        expect = (E['core'] + E['ext']) * len(units)
+        expect = (E['core'] + E['ext']) * len(units) + (3 if bn == 1 else 0)
         if len(allW) != expect:
             errs.append(f"B{bn}: band W total {len(allW)} != Standard §2 {expect}")
 
