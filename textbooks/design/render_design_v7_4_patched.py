@@ -3030,9 +3030,9 @@ def appendix(ap):
 KAI = '"CFCSKai", "FZKai-Z03S", "FZKai-Z03", "STKaiti", "KaiTi", "LXGW WenKai GB", "Source Han Serif SC", "Noto Serif CJK SC", serif'
 SONG = '"Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "WenQuanYi Zen Hei", serif'
 HEI = '"Source Han Sans SC", "Noto Sans CJK SC", "WenQuanYi Zen Hei", sans-serif'
-PY = '"Andika", "Andika New Basic", "Inter", "DejaVu Sans", sans-serif'
-ENH = '"Nunito", "Inter", "DejaVu Sans", sans-serif'
-NUM = '"Schibsted Grotesk", "Inter", sans-serif'
+PY = '"Andika", "Andika New Basic", "Inter", "DejaVu Sans", "Noto Sans CJK SC", sans-serif'
+ENH = '"Nunito", "Inter", "DejaVu Sans", "Noto Sans CJK SC", sans-serif'
+NUM = '"Schibsted Grotesk", "Inter", "Noto Sans CJK SC", sans-serif'
 
 
 def kai_font_face_css():
@@ -3055,8 +3055,8 @@ def kai_font_face_css():
 
 
 def enb():
-    return ('"Andika", "DejaVu Sans", sans-serif' if G['BOOK'] <= 2
-            else '"Source Serif 4", "DejaVu Serif", "Liberation Serif", serif')
+    return ('"Andika", "DejaVu Sans", "Noto Sans CJK SC", sans-serif' if G['BOOK'] <= 2
+            else '"Source Serif 4", "DejaVu Serif", "Liberation Serif", "Noto Serif CJK SC", serif')
 
 
 def page_css():

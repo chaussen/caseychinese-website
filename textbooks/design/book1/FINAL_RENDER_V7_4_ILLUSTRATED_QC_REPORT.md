@@ -163,3 +163,25 @@ Local re-render performed after four repair items requested by John. Environment
 - Structure checks: Kaiti scan 0 outside Kai/headings; doubled brackets 0; missing-stroke warnings 0; images 142/142 placed (`unplaced: none`).
 - Note: same 157 pages as the Drive-distributed 58,049,020-byte final; byte size differs because the local planner chose a different `slot_px` set for 9 manifests entries (`manifest slot_px out of date: b1_u02_opener, b1_u02_activity, b1_u03_activity, b1_u07_activity, b1_u07_ext_reading, b1_u08_opener, b1_u08_culture, b1_u07_ex05_desks, b1_u08_ex07_sequence`). `pinyin align fallback` warnings still appear for strings containing `\u200b`/English (aligner limitation, not missing pypinyin).
 - Large PDF/HTML/`layout_plan.json` kept local (not committed; PDF >50 MB threshold); small repair files + this report committed.
+
+---
+
+## Cover Image & CJK Font Fallback Fix (2026-12-28, final)
+
+### Cover image
+- `design/book1/images/b1_cover.png` was missing locally (manifest id `b1_cover` printed a labelled placeholder; production p.1 embedded a 1024×1024 image). Fetched `b1_cover.jpg` (1024×1024, Drive `1lsgDkZB-32-W318YGeqve8rYLhS9zEjY`, parent `1TQD_czMywuYI1o065mfsJBVdic_j05-X`) and saved it as `b1_cover.png` (RGB PNG, 902,267 B, 1024×1024; no upscale — production p.1 is also 1024×1024 at 191 ppi).
+- Cover page (p. 1) converted to PNG and visually checked: the boy-with-backpack illustration shows in the arch window; the white arch frame and cinnabar ground are intact.
+- Render line: `images placed: 142 of 142 ids (199 placements, 119 with a PNG)`.
+
+### CGK font fallback
+- `CFCSKai` = `design/fonts/LXGWWenKaiGB-Regular.ttf` (26,170,696 B) via `@font-face` in `kai_font_face_css()` (candidate list FZKai-Z03S / FZKai-Z03 / KaiTi / simkai / LXGWWenKaiGB-Regular; only LXGW present).
+- Cause of KR/JP fonts: glyphs outside Kai/Hei stacks fell through the generic `sans-serif` of `ENB/PY/ENH/NUM`; detected runs were `中文课本` in the imprint (ENB) and full-width `＿` inside `.pyl` pinyin lines (`Wǒ yào sì ＿＿ cài bāozi.` etc.) — fontconfig picked Noto Sans CJK JP/KR depending on locale.
+- Fix: added `"Noto Sans CJK SC"` (and `"Noto Serif CJK SC"` for books 3–4's ENB) before `sans-serif`/`serif` in `PY`, `ENH`, `NUM`, `enb()`. (HEI/SONG stacks already listed SC families; KAI keeps CFCSKai first.)
+- Fonts after re-render (pdffonts): DejaVu-Sans(+Bold/Oblique), Noto-Sans-CJK-SC (+Medium/Bold/Oblique), Noto-Serif-CJK-SC (+Bold/Heavy), Noto-Sans-Ultra, **Andika, Andika-Bold, Andika-Italic**, **CFCSKai** — all embedded (emb yes). Zero Noto-Sans-CJK-JP/KR fonts remain.
+- Installed Kai candidates on this machine: only the bundled 霞鹜文楷 GB (LXGW WenKai GB, used as CFCSKai); AR PL UKai / FZKai / STKaiti / KaiTi are not installed, so no switch proposed.
+
+### Final local render (supersedes the 51,739,557-byte rerun above)
+- Command: `/home/zni/.venv/bin/python3 render_design_v7_4_patched.py --book 1 --from-plan` (plan = the 157-page planner run from earlier today)
+- Output: `textbooks/design/book1/book1_design.pdf`
+- Pages: **157**; bytes: **52,563,293**; MD5 `185638d4f7ceb789788139bb23b4741f`; SHA-256 `1ce4e3f2b4d429f6fe87a9973e6d692e51dd32420d7dacd3efaa055606540b0d`; exit code **0**
+- Page 1 now contains the 1024×1024 cover image (914K, 191 ppi).
