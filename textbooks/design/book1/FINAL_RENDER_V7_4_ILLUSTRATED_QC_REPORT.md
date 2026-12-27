@@ -133,3 +133,33 @@ Download into your local repository (do **not** overwrite older archive folders 
    git push
    ```
    *(Keep large binary PDF out of git if your repo uses Drive/LFS; track `manifest.json` + PNGs + QC report.)*
+
+---
+
+## Post-QC Repairs & Local Re-render (2026-12-28)
+
+Local re-render performed after four repair items requested by John. Environment (venv `/home/zni/.venv`, Python 3.14.10): WeasyPrint upgraded 68.1 → 70.0, pypinyin 0.55.0 (real, no align shim), Pillow 12.2.0; Andika = SIL Andika 8 styles in `/usr/share/fonts/TTF/`, resolved by fontconfig (`fc-match Andika`) and Pillow (`truetype(...).getname() == ('Andika', 'Regular')`).
+
+### 1. Stroke data completed — `textbooks/design/strokes/stroke-data.json`
+- Added 福 (U8 core, 13 strokes), 蓝 (U3 extension, 13 strokes), 黄 (U3 extension, 11 strokes) from `hanzi-writer-data` 2.0.1 (`/home/zni/projects/chinese-character-teaching/cardmaker/node_modules/hanzi-writer-data/{福,蓝,黄}.json`), fields exactly `{"s": strokes, "m": medians}`.
+- 464 → 467 entries; all 464 existing entries verified byte-value identical to the committed file.
+- Render log: 0 `warning: no stroke data for` lines (MISSING_STROKES empty).
+
+### 2. U6 loanword cards placed — `render_design_v7_4_patched.py`
+- Cause: manifest anchors for `b1_u06_card_{pisa_pizza,kafei_coffee,qiaokeli_chocolate,kele_cola,sanmingzhi_sandwich,hanbaobao_hamburger}` are `exercises item 2 option <pinyin>` (U6b match item), but `ex_body_core`'s `kind == 'match'` branch never called `card_strip_ids()` (only `listen_point`/`listen_answer` did).
+- Minimal fix: in the match branch, after `r5.CURRENT_UNIT[0] = n`, emit the same `cardstrip` strip (`card_strip_ids` + `balanced_rows` + `fig(c)` in `span.pcard`) when every option has a card. Applies only to b1 U6 item 2 (scan across books).
+- Render log: `images placed: 142 of 142 ids (199 placements, 118 with a PNG); unplaced: none; dropped in run 4: 4`.
+
+### 3. Image cleanup — not applied (file not present)
+- `b1_u02_ext_reading_v2.jpg` does not exist in this repository; only `design/book1/images/b1_u02_ext_reading.png` exists (manifest id `b1_u02_ext_reading`). No image was modified; no `.bak` created. Visual review skipped per John's instruction (2026-12-28).
+
+### 4. P13 dialogue rows — no code change
+- `speaker_grounds()` (lines ~1604–1619) already assigns every speaker a solid ring colour (`cfg['ar']` for teacher, `NEUTRAL['rule']` for students) and `b_text()` always emits `border:.75pt solid {ring}`; the `ring != 'none'` branch never fires since no ring is `'none'`. Two-tone background alternation and teacher accent ring are intentional speaker semantics, so no diff was made.
+
+### Final local render
+- Command: `/home/zni/.venv/bin/python3 render_design_v7_4_patched.py --book 1` (full planner, WeasyPrint 70.0, real pypinyin 0.55.0)
+- Output: `textbooks/design/book1/book1_design.pdf`
+- Pages: **157**; bytes: **51,739,557**; MD5 `f0706019543fcb2533cb805df8a4a5dc`; SHA-256 `0e2766bf31649d755e5b22cb862318c0f7f8ab45c44e4356da11b951f16a3546`; exit code **0**
+- Structure checks: Kaiti scan 0 outside Kai/headings; doubled brackets 0; missing-stroke warnings 0; images 142/142 placed (`unplaced: none`).
+- Note: same 157 pages as the Drive-distributed 58,049,020-byte final; byte size differs because the local planner chose a different `slot_px` set for 9 manifests entries (`manifest slot_px out of date: b1_u02_opener, b1_u02_activity, b1_u03_activity, b1_u07_activity, b1_u07_ext_reading, b1_u08_opener, b1_u08_culture, b1_u07_ex05_desks, b1_u08_ex07_sequence`). `pinyin align fallback` warnings still appear for strings containing `\u200b`/English (aligner limitation, not missing pypinyin).
+- Large PDF/HTML/`layout_plan.json` kept local (not committed; PDF >50 MB threshold); small repair files + this report committed.

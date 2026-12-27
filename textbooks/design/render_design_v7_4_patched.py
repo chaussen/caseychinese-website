@@ -2125,6 +2125,13 @@ def ex_body_core(i, n, width, skip=False):
     elif kind == 'match':
         r5.CURRENT_BAND[0] = G['BOOK']
         r5.CURRENT_UNIT[0] = n
+        # run 4 (B1 U6 item 2): a match whose every option has a picture card (placement 'card') prints
+        # the cards above the table (same strip as a listen-and-point item)
+        card_ids = card_strip_ids(n, i)
+        if card_ids:
+            ws = [G['IMAGES'][c]['print_size_mm'][0] + CARD_GAP for c in card_ids]
+            out.append('<div class="cardstrip">' + join_rows([f'<span class="pcard">{fig(c)}</span>' for c in card_ids],
+                                                             balanced_rows(ws, width - hang() - 1)) + '</div>')
         pairs = r5.student_pairs(i)
         # at full width (L2, layout review 2) the table spans the measure: the meanings start at the right
         # column's text indent and the gap between the two rows of dots takes the rest
