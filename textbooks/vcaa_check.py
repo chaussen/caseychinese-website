@@ -25,9 +25,9 @@ LEVEL = {1: 'F–2', 2: '3–4', 3: '7–8', 4: '9–10'}      # the level whose
 LEVELS = {1: ['F–2'], 2: ['3–4', '5–6'], 3: ['5–6', '7–8'], 4: ['9–10']}
 # Content descriptions the book must teach in two units and assess in one (B3 completes Level 6 and covers Level 8)
 REQUIRED = {1: ['F–2'], 2: ['3–4'], 3: ['5–6', '7–8'], 4: ['9–10']}
-CURRIC = re.compile(r'VC2L[A-Z]{1,3}\d|VCAA|\bVCE\b|[Aa]chievement standard|[Cc]ontent description|[Ee]laboration|'
+CURRIC = re.compile(r'(?<![A-Za-z])VC2L[A-Z]{1,3}\d|(?<![A-Za-z])VCAA(?![A-Za-z])|(?<![A-Za-z])VCE(?![A-Za-z])|[Aa]chievement standard|[Cc]ontent description|[Ee]laboration|'
                     r'[Kk]ey skills?\b|[Kk]ey knowledge|[Ll]earning intention|[Ss]uccess criteri|Victorian Curriculum|'
-                    r'课程标准|成就标准|内容描述|学习目标|评分标准')
+                    r'课程标准|成就标准|内容描述|学习目标|评分标准', re.I)
 
 
 def strings(o, path=''):
@@ -57,9 +57,14 @@ def check_core_sentences_and_vcaa_codes(book_data, book_label="BOOK", book_num=N
     """
     errors = []
     warnings = []
-    band = book_data.get("bands", [{}])[0]
+    _bands = book_data.get("bands") or [{}]
+    band = _bands[0]
     units = band.get("units", [])
-    expected_prefix = "VC2LC2" if band.get("band_number") == 1 else "VC2LC4"
+    # Patched: map all 4 bands to actual VC2.0 Chinese SL prefixes verified in vcaa/units/b1u01-b4u08.json
+    _bnum = band.get("band_number") if book_num is None else book_num
+    _prefix_map = {1: ("VC2LC2",), 2: ("VC2LC4", "VC2LC6"), 3: ("VC2LC6", "VC2LC8"), 4: ("VC2LC10",)}
+    expected_prefixes = _prefix_map.get(_bnum, ("VC2LC2",))
+    expected_prefix = expected_prefixes[0]
     has_any_code = False
     for u in units:
         unum = u.get("unit_number", "?")
@@ -69,18 +74,28 @@ def check_core_sentences_and_vcaa_codes(book_data, book_label="BOOK", book_num=N
                 f"[VCAA-CORE-SENTENCES-MISSING] {book_label} U{unum} ({u.get('title_zh', '')}): "
                 f"expected >=2 entries in unit['core_sentences'], found {0 if not cs else len(cs)}"
             )
-        if book_num in (1, 2):
+        if isinstance(cs, list):
+            for idx_cs, entry in enumerate(cs):
+                if isinstance(entry, dict):
+                    for req_k in ('zh', 'pinyin', 'en'):
+                        if not str(entry.get(req_k, '')).strip():
+                            errors.append(
+                                f"[VCAA-CORE-SENTENCE-FIELD] {book_label} U{unum} core_sentences[{idx_cs}]: missing '{req_k}'"
+                            )
+        if _bnum in (1, 2, 3, 4):
             codes = u.get('vcaa_codes')
-            if not isinstance(codes, list) or not any(isinstance(c, str) and c.startswith(expected_prefix) for c in codes):
+            if not isinstance(codes, list) or not any(isinstance(c, str) and any(c.startswith(p) for p in expected_prefixes) for c in codes):
+                _pfx_str = "/".join(p + "*" for p in expected_prefixes)
                 errors.append(
-                    f"[VCAA-CODES-MISSING] {book_label} U{unum}: unit['vcaa_codes'] needs at least one {expected_prefix}* code"
+                    f"[VCAA-CODES-MISSING] {book_label} U{unum}: unit['vcaa_codes'] needs at least one {_pfx_str} code"
                 )
-        if book_num is not None:
-            fp = os.path.join(V, 'units', f'b{book_num}u{int(unum):02d}.json')
+        if book_num is not None and isinstance(unum, int):
+            fp = os.path.join(V, 'units', f'b{book_num}u{unum:02d}.json')
             if os.path.exists(fp):
-                rec = json.load(open(fp))
+                with open(fp, encoding='utf-8') as _f:
+                    rec = json.load(_f)
                 codes = [c.get('code', '') for c in rec.get('content_descriptions', [])]
-                if any(c.startswith(expected_prefix) for c in codes):
+                if any(c.startswith(p) for p in expected_prefixes for c in codes):
                     has_any_code = True
     if not has_any_code:
         warnings.append(
@@ -92,9 +107,12 @@ def check_core_sentences_and_vcaa_codes(book_data, book_label="BOOK", book_num=N
 def main():
     args = sys.argv[1:]
     books = [int(a) for a in args if a.isdigit()]
-    f10 = json.load(open(os.path.join(V, 'vc2_chinese_f10.json')))
-    el = json.load(open(os.path.join(V, 'vc2_elaborations.json')))
-    sl = json.load(open(os.path.join(V, 'vce_chinese_sl.json')))
+    with open(os.path.join(V, 'vc2_chinese_f10.json'), encoding='utf-8') as _f:
+        f10 = json.load(_f)
+    with open(os.path.join(V, 'vc2_elaborations.json'), encoding='utf-8') as _f:
+        el = json.load(_f)
+    with open(os.path.join(V, 'vce_chinese_sl.json'), encoding='utf-8') as _f:
+        sl = json.load(_f)
     if not books:
         books = sorted({int(f[1]) for f in os.listdir(os.path.join(V, 'units')) if re.match(r'b\du\d\d\.json$', f)})
     fails, adv = [], []
@@ -104,7 +122,8 @@ def main():
         need = [c['code'] for L_ in REQUIRED[b] for c in f10['levels'][L_]['content_descriptions']]
         ast = {a['n']: a['text'] for a in f10['levels'][lv]['achievement_standard']}
         els = {c['code']: [norm(x) for x in c['elaborations']] for L_ in LEVELS[b] for c in el['levels'][L_]['content_descriptions']}
-        d = json.load(open(os.path.join(HERE, f'content_b{b}.json')))
+        with open(os.path.join(HERE, f'content_b{b}.json'), encoding='utf-8') as _f:
+            d = json.load(_f)
         cs_errs, cs_warns = check_core_sentences_and_vcaa_codes(d, f'B{b}', b)
         for e in cs_errs:
             fails.append((f'B{b}', 'CORE', e))
@@ -118,8 +137,9 @@ def main():
                 fails.append((f'B{b}', 'V1', f'{path}: "{s[:80]}"'))
         hp = os.path.join(HERE, 'design', f'book{b}', f'book{b}_design.html')
         if os.path.exists(hp):
-            h = open(hp, encoding='utf-8').read()
-            h = re.sub(r'<style.*?</style>|<script.*?</script>', ' ', h, flags=re.S)
+            with open(hp, encoding='utf-8') as _hf:
+                h = _hf.read()
+            h = re.sub(r'<!--.*?-->|<style.*?</style>|<script.*?</script>', ' ', h, flags=re.S | re.I)
             h = re.sub(r'<[^>]+>', ' ', h)
             for m in CURRIC.finditer(h):
                 fails.append((f'B{b}', 'V1', f'rendered page text: "…{h[max(0, m.start() - 40):m.end() + 40].strip()}…"'))
@@ -130,7 +150,9 @@ def main():
             if not os.path.exists(fp):
                 fails.append((loc, 'V2', f'no record {os.path.relpath(fp, HERE)}'))
                 continue
-            r = json.load(open(fp)); units[un] = r
+            with open(fp, encoding='utf-8') as _f:
+                r = json.load(_f)
+            units[un] = r
             for a in r.get('achievement_standards', []):
                 if a['n'] not in ast or norm(a['text']) != norm(ast[a['n']]):
                     fails.append((loc, 'V3', f'achievement standard {a["n"]} not verbatim'))
@@ -148,22 +170,30 @@ def main():
             for x in (r.get('culminating_task') or {}).get('evidence_for', []):
                 evidenced.add(x)
             if b == 4 and r.get('vce'):
-                m = re.match(r'Unit (\d) AoS(\d)', r['vce'].get('unit_area', ''))
-                if m:
-                    vce_areas.add((int(m.group(1)), int(m.group(2))))
-                    a = sl['units'][f'Unit {m.group(1)}']['areas_of_study'][int(m.group(2)) - 1]
-                    if r['vce'].get('outcome') and norm(r['vce']['outcome']) != norm(a['outcome']):
-                        fails.append((loc, 'V3', 'VCE outcome not verbatim'))
-                    for k in ('key_knowledge', 'key_skills'):
-                        for x in r['vce'].get(k, []):
-                            if norm(x) not in [norm(y) for y in a[k]]:
-                                fails.append((loc, 'V3', f'VCE {k} not verbatim: "{x[:60]}"'))
+                ua_str = r['vce'].get('unit_area', '')
+                m = re.match(r'Unit ([1-4]) AoS\s*([1-3])\b', ua_str)
+                if not m:
+                    fails.append((loc, 'V3', f'invalid VCE unit_area format: "{ua_str}"'))
+                else:
+                    u_idx, a_idx = int(m.group(1)), int(m.group(2))
+                    aos_list = sl['units'].get(f'Unit {u_idx}', {}).get('areas_of_study', [])
+                    if 1 <= a_idx <= len(aos_list):
+                        vce_areas.add((u_idx, a_idx))
+                        a = aos_list[a_idx - 1]
+                        if r['vce'].get('outcome') and norm(r['vce']['outcome']) != norm(a['outcome']):
+                            fails.append((loc, 'V3', 'VCE outcome not verbatim'))
+                        for k in ('key_knowledge', 'key_skills'):
+                            for x in r['vce'].get(k, []):
+                                if norm(x) not in [norm(y) for y in a[k]]:
+                                    fails.append((loc, 'V3', f'VCE {k} not verbatim: "{x[:60]}"'))
+                    else:
+                        fails.append((loc, 'V3', f'VCE AoS index out of range: "{ua_str}"'))
             # V4
             ex = next((x for x in u['blocks'] if x['type'] == 'exercises'), {'items': []})
-            ns = sorted(i['n'] for i in ex['items'])
+            ns = sorted((i.get('n') for i in ex['items'] if i.get('n') is not None), key=lambda x: (str(type(x)), str(x)))
             mp = r.get('exercise_map') or []
-            if sorted(e.get('n') for e in mp) != ns:
-                fails.append((loc, 'V4', f'exercise_map n {sorted(e.get("n") for e in mp)} vs items {ns}'))
+            if sorted((e.get('n') for e in mp if e.get('n') is not None), key=lambda x: (str(type(x)), str(x))) != ns:
+                fails.append((loc, 'V4', f'exercise_map n {sorted((e.get("n") for e in mp if e.get("n") is not None), key=lambda x: (str(type(x)), str(x)))} vs items {ns}'))
             for e in mp:
                 if not e.get('codes'):
                     fails.append((loc, 'V4', f'item {e.get("n")} has no codes'))
@@ -189,9 +219,12 @@ def main():
         for un, r in units.items():
             for e in (r.get('exercise_map') or []):
                 bo = e.get('builds_on') or ''
-                for m in re.finditer(r'B(\d)U(\d)', bo):
-                    if int(m.group(1)) > b or (int(m.group(1)) == b and int(m.group(2)) > un):
+                for m in re.finditer(r'B(\d+)U(\d+)', bo):
+                    tb, tu = int(m.group(1)), int(m.group(2))
+                    if tb > b or (tb == b and tu > un):
                         adv.append((f'B{b}U{un}', 'V7', f'item {e.get("n")} builds on a later unit: {bo[:60]}'))
+                    elif tb == b and tu not in units:
+                        adv.append((f'B{b}U{un}', 'V7', f'item {e.get("n")} references missing unit B{tb}U{tu}: {bo[:60]}'))
     for loc, code, msg in fails:
         print(f'  FAIL {code} {loc}: {msg}')
     for loc, code, msg in adv:
