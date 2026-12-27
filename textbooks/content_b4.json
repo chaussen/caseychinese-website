@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "8.0",
   "series_title_zh": "中文课本",
   "progression_ref": "character_progression_v2.json",
   "assumed_prior_recognise": {
@@ -117,7 +117,7 @@
               "recite_zh": "登飞来峰",
               "recite_en": "Climbing Feilai Peak",
               "text_title_zh": "我们的将来",
-              "extension_reading_zh": "王老师的两条路",
+              "extension_reading_zh": "致十年级同学的一封信：王老师的两条路",
               "core_characters": [
                 "将",
                 "来",
@@ -150,7 +150,7 @@
               "recite_zh": "题西林壁",
               "recite_en": "Written on the Wall of Xilin Temple",
               "text_title_zh": "真的还是假的",
-              "extension_reading_zh": "我家的三个人",
+              "extension_reading_zh": "校园论坛：短视频越看越多，我们还记得什么？",
               "core_characters": [
                 "媒",
                 "闻",
@@ -183,7 +183,7 @@
               "recite_zh": "悯农（其一）",
               "recite_en": "Pity the Farmer (I)",
               "text_title_zh": "这是谁的责任",
-              "extension_reading_zh": "星期六的食物银行",
+              "extension_reading_zh": "墨尔本社区食物银行：周六志愿者招募通知",
               "core_characters": [
                 "议",
                 "题",
@@ -249,7 +249,7 @@
               "recite_zh": "冬夜读书示子聿",
               "recite_en": "Written for My Son Ziyu, Reading on a Winter Night",
               "text_title_zh": "这份工作适合谁",
-              "extension_reading_zh": "第一天上班",
+              "extension_reading_zh": "邮件：我的第一份兼职感想",
               "core_characters": [
                 "习",
                 "工",
@@ -280,9 +280,9 @@
               "title_en": "Intercultural Identity",
               "anchor": "根",
               "recite_zh": "九月九日忆山东兄弟",
-              "recite_en": "Thinking of My Brothers in Shandong on the Double Ninth",
+              "recite_en": "Thinking of My Brothers East of the Mountains on the Double Ninth",
               "text_title_zh": "你是哪里人",
-              "extension_reading_zh": "我有两个名字",
+              "extension_reading_zh": "校刊专访：我有两个名字，也有两条根",
               "core_characters": [
                 "跨",
                 "认",
@@ -348,7 +348,7 @@
               "recite_zh": "别董大",
               "recite_en": "Parting from Dong Da",
               "text_title_zh": "三分钟",
-              "extension_reading_zh": "我不敢的那一年",
+              "extension_reading_zh": "校刊专栏：上台之前，我学会了数三下",
               "core_characters": [
                 "演",
                 "讲",
@@ -655,8 +655,8 @@
                   "en": "Whose eyes do the drifting clouds block? Why not his?"
                 },
                 {
-                  "zh": "读三遍：第一遍慢，第二遍快，第三遍不看书。",
-                  "en": "Read it three times: slowly, then quickly, then without looking."
+                  "zh": "读三遍：第一遍放慢节奏，体会登高望远的开阔感；第二遍重读“不畏”“浮云”；第三遍试着脱稿吟诵。",
+                  "en": "Read three times: slowly to feel the vast view from the peak; emphasise 不畏 and 浮云 on the second read; recite from memory on the third."
                 }
               ],
               "appreciation_prompt": {
@@ -1497,7 +1497,7 @@
             },
             {
               "type": "culture",
-              "body_zh": "在中国，爸爸妈妈常常说一句话：“望子成龙。”意思是希望孩子将来有出息，和龙一样。有的人还会把这个希望放在名字里：名字里有“文”的，家里人希望他会读书；名字里有“健”的，家里人希望他身体好。在澳大利亚，有的英文名字里也寄托着希望，比如 Hope、Grace。中国人给孩子起名字是一件大事。家里人会坐在一起说很久，找一个意思好、听起来也好的字。有的名字，是奶奶起的；有的名字，是爸爸妈妈想了很久，又问过家里最年长的人，才定下来的。上了学，孩子才用“大名”；在家里，家里人叫的是别的名字，叫“小名”。小名和大名放在一起，才是一个人的名字。名字里的希望，是家里人给你的第一个礼物。",
+              "body_zh": "在中国，爸爸妈妈常常说一句话：“望子成龙。”意思是希望孩子将来有出息，和龙一样。有的人还会把这个希望放在名字里：名字里有“文”的，家里人希望他会读书；名字里有“健”的，家里人希望他身体好。在澳大利亚，有的英文名字里也寄托着希望，比如 Hope、Grace。中国人给孩子起名字是一件大事。家里人会坐在一起说很久，找一个意思好、听起来也好的字。有的名字，是奶奶起的；有的名字，是爸爸妈妈想了很久，又问过家里最年长的人，才定下来的。很多家庭里，孩子小时候还有亲切的“小名”，上学后在正式场合用“大名”。小名和大名合起来，常常藏着长辈最温柔的牵挂。名字里的希望，是家里人给你的第一个礼物。",
               "body_en": "In China parents often say wàng zǐ chéng lóng — 'hoping your child becomes a dragon', that is, hoping the child grows up capable and does well in life. Some families put that hope straight into the name: a 文 in the name means they hope the child will love books, a 健 that they hope for good health. In Australia some English names carry hope too — Hope, Grace. Giving a child a name is a serious business in China: the family sits down together and talks it over for a long time, looking for a character that means something good and sounds good as well. Some names are given by a grandmother; others are only settled after the parents have thought for a long time and asked the oldest person in the family too. A child only starts using the formal name, the 大名, at school; at home the family calls them by another name, the 小名. Put the two together and you have the person's name. The hope inside a name is the first family gift you are given.",
               "terms": [
                 {
@@ -1530,7 +1530,16 @@
                   "pinyin": "xiǎomíng",
                   "en": "the childhood name a family uses at home"
                 }
-              ]
+              ],
+              "register_contrast": {
+                "title_zh": "口语与书面语 · 跨文化对比",
+                "spoken_zh": "我长大想干嘛还没想好，爸妈老怕我找不到好工作。",
+                "spoken_en": "I still haven't figured out what I want to do, and my parents keep worrying I won't find a good job.",
+                "formal_zh": "我对未来的职业方向仍在探索之中，家长希望我兼顾兴趣与稳定。",
+                "formal_en": "I am still exploring my future career direction; my parents hope I can balance interest with stability.",
+                "intercultural_note_zh": "在墨尔本校园，选课常强调“兴趣与特长”；中文家庭讨论未来时也常提到“安稳与责任”，书面表达可用“兼顾”“长远”体现尊重而不生硬。",
+                "intercultural_note_en": "Australian school career talk often foregrounds passion and strengths, while many Chinese-background families also weigh stability and duty. Formal Chinese bridges both smoothly with words like 兼顾 (balance both)."
+              }
             },
             {
               "type": "exercises",
@@ -1595,7 +1604,7 @@
                 {
                   "n": 3,
                   "kind": "match",
-                  "prompt_zh": "【构词与语境推断】以下双音节词均出自课文或第9题短文。先结合上下文推测词义，再分析其构词方式（并列／偏正／动宾），完成连线并口头说明哪一个语素最关键。（提示：不熟悉的字可先借熟悉偏旁作初步线索。）",
+                  "prompt_zh": "构词与语境推断：以下双音节词均出自课文或第9题短文。先结合上下文推测词义，再分析其构词方式（并列／偏正／动宾），完成连线并口头说明哪一个语素最关键。（提示：不熟悉的字可先借熟悉偏旁作初步线索。）",
                   "prompt_en": "Each of these words is in the text or in the passage in item 9. Find the sentence each one is in, look at the parts of the characters and write your guess beside each word. Then match to check your guesses. Afterwards, say which part helped you.",
                   "pairs": [
                     {
@@ -2006,8 +2015,8 @@
                   "prompt_en": "Listen to your item 15 recording. Write down, word for word, two places where you stopped, repeated yourself or filled the gap (这个……那个……嗯……). Under each, write what you could have said instead, using a move from item 11 or item 13. Then record those two moments again.",
                   "follows": 15,
                   "stem_zh": [
-                    "我说得不顺的地方：……　我可以说：……",
-                    "我说得不顺的地方：……　我可以说：……"
+                    "第一处我说得不顺的地方：……　我可以说：……",
+                    "第二处我说得不顺的地方：……　我可以说：……"
                   ],
                   "answer": [
                     "我说得不顺的地方：“我想做……这个……那个……做画画，在电脑上。”　我可以说：“我想做动画。不对，我是说，我想在电脑上画动物。”",
@@ -2141,8 +2150,8 @@
                     },
                     {
                       "day": 2,
-                      "task_zh": "读完拓展阅读《王老师的两条路》，回答后面的问题。",
-                      "task_en": "Finish the extension reading 'Ms Wang's Two Roads' and answer its questions.",
+                      "task_zh": "读完拓展阅读《致十年级同学的一封信：王老师的两条路》，回答后面的问题。",
+                      "task_en": "Finish the extension reading 'A Letter to Year 10 Students: Ms Wang's Two Roads' and answer its questions.",
                       "purpose": "HE"
                     },
                     {
@@ -2165,7 +2174,13 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "parent_card_convention": {
+                "mode": "optional_companion_card",
+                "ref_id": "CFCS_Parent_Companion_Card_B4",
+                "note_zh": "可选家庭共读提示：本单元核心练习可由学生独立完成；如需家庭互动，可配合独立的《家长伴学卡》使用，不强制听写或背诵。",
+                "note_en": "Optional home-routine tag: core exercises are student-independent. For optional family discussion, refer to the standalone Parent Companion Card (no mandatory dictation or rote recitation)."
+              }
             },
             {
               "type": "extension",
@@ -2358,34 +2373,39 @@
               ],
               "reading": {
                 "type": "text",
-                "form": "prose",
-                "title_zh": "王老师的两条路",
+                "form": "letter",
+                "title_zh": "致十年级同学的一封信：王老师的两条路",
                 "paragraphs_zh": [
-                  "王老师小时候的梦想不是做老师。她对我们说，她八岁的时候，最想当的是画家。家里人也希望她当画家。那时候家里没有很多钱，可是妈妈每年都给她买一大沓画纸。她一天画一个小时，画树、画鸟，也画她家门口的那条路。",
-                  "后来她上了大学，选的不是画画，是中文。为什么？她说：“因为我后来发现，我最喜欢的不是画画，而是把心里的东西给别人看。画是一条路，教也是一条路，两条路都走得通。”",
-                  "大学毕业以后，她做过很多事：在饭馆里打过工，在书店里卖过书，也教过小朋友画画。三十岁那年，她才真正当上了老师。她说：“我的将来不是一天就有的，是我一年一年选出来的。”她每年都给自己定一个目标，做一个计划。她说：“成功不是一天的事，未来也不是一天想出来的。”",
-                  "她还说了一件事。上大学的第二年，她想过不学中文了，因为太难。那时候她的老师对她说：“难的东西，学会了才是你的。”她就留了下来，没有换专业。这句话，她常常对我们说。",
-                  "现在，王老师的房间里还有一大本画册。她说，那不是过去的事，是她将来的一半。“你学过的东西，没有一样是没有用的。”"
+                  "亲爱的十年级同学们：",
+                  "你们好！最近大家都在讨论高中选课和将来的方向，我看得出来，不少同学心里既有期待，也有一点焦虑。今天我想写一封信，跟你们聊聊我自己走过的路。",
+                  "其实，我八岁的时候，梦想并不是当老师，而是当画家。那时候家里条件一般，但妈妈每年还是会给我买一大沓画纸，我几乎每天晚上都要画很久。到了大学，我却没有选美术，而是选了中文。因为我后来发现，自己最喜欢的不是画画这件事本身，而是把心里的想法表达出来，让别人看见。画是一条路，教也是一条路，两条路其实都走得通。",
+                  "大学毕业以后，我也绕过不少弯路：在饭馆打过工，在书店卖过书，也教过小朋友画画。直到三十岁那年，我才真正站上中文课堂的讲台。我的将来并不是一天就定下来的，而是一步一步选出来的。大二时，我一度觉得中文太难，差点换专业。当时我的老师告诉我：“难的东西，学会了才是你的。”这句话我一直记到现在，今天也想送给你们。",
+                  "我的书房里至今还放着那一大本画册。它不是没用的过去，而是我将来的一半。记住：你认真学过的东西，没有一样会白费。",
+                  "祝你们勇敢尝试，走好自己的路！",
+                  "王老师　于墨尔本",
+                  "2026年5月18日"
                 ],
                 "paragraphs_pinyin": null,
                 "after_tasks": [
                   {
-                    "zh": "毕业以后，王老师做过哪些事？她几岁才当上老师？",
-                    "en": "What jobs did Ms Wang do after graduating? How old was she when she became a teacher?"
+                    "zh": "王老师为什么要给十年级同学写这封信？她希望安慰同学的什么情绪？",
+                    "en": "Why does Ms Wang write this letter to Year 10 students, and what feeling is she addressing?"
                   },
                   {
-                    "zh": "上大学第二年，她为什么想不学中文了？后来为什么留了下来？",
-                    "en": "Why did she think of giving up Chinese in her second year? Why did she stay?"
+                    "zh": "她大学时为什么从画画改选了中文？毕业后做过哪三件事？",
+                    "en": "Why did she choose Chinese over art at university, and what three jobs did she do after graduating?"
                   },
                   {
-                    "zh": "王老师的房间里为什么还有一大本画册？",
-                    "en": "Why does Ms Wang still keep a big album of paintings in her room?"
+                    "zh": "大二想放弃时，哪一句话让她留了下来？你同意“没有一样会白费”吗？",
+                    "en": "Which sentence kept her from quitting in second year? Do you agree that nothing genuinely learned is wasted?"
                   },
                   {
-                    "zh": "“你学过的东西，没有一样是没有用的。”你同意吗？说一个你自己的例子。",
-                    "en": "'Nothing you have learned is useless.' Do you agree? Give an example of your own."
+                    "zh": "文体观察：这封信的开头、署名和日期各有什么特点？如果改成口头聊天，哪些句子会更随便？",
+                    "en": "Genre check: what features mark this text as a formal-warm letter (salutation, sign-off, date)? Which sentences would sound more casual in spoken chat?"
                   }
-                ]
+                ],
+                "text_type": "letter",
+                "title_en": "A Letter to Year 10 Students: Ms Wang's Two Roads"
               },
               "writing_task": {
                 "zh": "给表哥写一封电子邮件（200—240字），回应他刚决定的新计划：先肯定他的想法，结合你自己对未来选科或职业的打算提出一条具体建议，并询问两个现实问题（如费用、时间或备选方案）。",
@@ -2608,6 +2628,29 @@
             "VC2LC10C02",
             "VC2LC10C05",
             "VC2LC10U01"
+          ],
+          "spiral_links": [
+            {
+              "prior_item": "老师",
+              "prior_type": "word",
+              "source_ref": "B1U1",
+              "b4_extension": "王老师 / 教育理想 / 职业方向",
+              "bridge_note_en": "From greeting 老师 in B1 to reflecting on a teacher's career journey and aspirations in B4."
+            },
+            {
+              "prior_item": "画画",
+              "prior_type": "word",
+              "source_ref": "B2U4",
+              "b4_extension": "画家 / 美术专业 / 人生两条路",
+              "bridge_note_en": "From hobby vocabulary (画画) in B2 to career vs passion choices in B4."
+            },
+            {
+              "prior_item": "路",
+              "prior_type": "char",
+              "source_ref": "B3U1(ext)",
+              "b4_extension": "人生道路 / 走弯路 / 两条路都走得通",
+              "bridge_note_en": "Concrete road (路) from B3 community directions extends metaphorically to life paths in B4."
+            }
           ]
         },
         {
@@ -2652,8 +2695,8 @@
                   "en": "What do the people at home watch in the evening?"
                 },
                 {
-                  "zh": "用上面的词，说三句话。每一句至少用一个。",
-                  "en": "Use the words above: three sentences, at least one word in each."
+                  "zh": "从本课词汇中任选三个，口头谈谈你平时使用媒体或短视频的习惯。",
+                  "en": "Pick three words above and share a brief thought on your own media or short-video habits."
                 }
               ],
               "find_task": {
@@ -2730,8 +2773,8 @@
                   "en": "Why can the poet not see the mountain clearly?"
                 },
                 {
-                  "zh": "读三遍：第一遍慢，第二遍快，第三遍不看书。",
-                  "en": "Read it three times: slowly, then quickly, then without looking."
+                  "zh": "读三遍：第一遍注意山色远近变化；第二遍在“只缘”“此山中”处轻停；第三遍试着脱稿背诵。",
+                  "en": "Read three times: notice the shifting mountain views; pause lightly before 只缘 and 此山中; recite from memory on the third."
                 }
               ],
               "appreciation_prompt": {
@@ -3543,7 +3586,7 @@
             },
             {
               "type": "culture",
-              "body_zh": "在中国，每年除夕晚上，很多人家全家坐在电视机前看“春节联欢晚会”，大家常常叫它“春晚”。春晚从晚上八点起，到过了十二点才完。十二点是新年，很多人就是要在那个时候一起看，有唱歌，有跳舞，也有让大家笑的节目。有的人一边看春晚一边包饺子。这些年，很多人一边看，一边在手机上和朋友说话，第二天大家还会在网上说哪个节目最好。在澳大利亚，我们没有春晚，可是有的中文台也会播。我们这里比中国早三个小时：北京晚上八点开始的时候，我们这里已经是晚上十一点了。这就是时差。所以有的人看到很晚，也有人第二天才看回放。“粉丝”是英文 fans 的音译，读音相近，写出来又正好是“粉”和“丝”两个字。",
+              "body_zh": "在中国，每年除夕晚上，很多人家全家坐在电视机前看“春节联欢晚会”，大家常常叫它“春晚”。春晚从晚上八点起，到过了十二点才完。十二点是新年，很多人就是要在那个时候一起看，有唱歌，有跳舞，也有让大家笑的节目。有的人一边看春晚一边包饺子。这些年，很多人一边看，一边在手机上和朋友说话，第二天大家还会在网上说哪个节目最好。在澳大利亚，我们没有春晚，可是有的中文台也会播。春节正值澳大利亚夏令时，墨尔本比中国早三个小时：北京时间晚上八点开播时，我们这里已经是晚上十一点了。这就是时差。所以有的人看到很晚，也有人第二天才看回放。“粉丝”是英文 fans 的音译，读音相近，写出来又正好是“粉”和“丝”两个字。",
               "body_en": "On Spring Festival Eve many families sit down in front of the television for the Spring Festival Gala, which everyone calls Chunwan. It starts at eight in the evening and runs into the small hours, with singing, dancing and comedy. Some people fold dumplings while they watch. In recent years people watch and message friends at the same time, and the next day argue online about which act was best. Australia has no Chunwan, but some Chinese-language channels here broadcast it. We are three hours ahead of China here: when the gala begins at eight in the evening in Beijing, it is already eleven at night with us — that is what a time difference means. So some people stay up late to watch it live, and others watch the replay the next day. The word 粉丝 is a sound loan from the English word fans: it sounds close, and it happens to be written with exactly the two characters 粉, 'powder', and 丝, 'thread'.",
               "terms": [
                 {
@@ -3598,7 +3641,16 @@
                   "pinyin": "biānjí",
                   "en": "an editor; to edit"
                 }
-              ]
+              ],
+              "register_contrast": {
+                "title_zh": "口语与书面语 · 跨文化对比",
+                "spoken_zh": "我刷短视频刷得停不下来，第二天啥也记不住。",
+                "spoken_en": "I can't stop scrolling short videos and remember nothing the next day.",
+                "formal_zh": "过度浏览短视频容易分散注意力，导致信息记忆碎片化。",
+                "formal_en": "Excessive short-video browsing easily scatters attention and fragments recall.",
+                "intercultural_note_zh": "澳式同辈聊天偏好轻松自嘲；写校刊评论或论坛总结时，中文书面语会把“啥也记不住”收束为“信息碎片化”，语气更客观理性。",
+                "intercultural_note_en": "Peer chat in Melbourne often uses light self-deprecation; in a school column or balanced discussion, formal Chinese reframes personal habit objectively (e.g. 信息碎片化)."
+              }
             },
             {
               "type": "exercises",
@@ -3613,7 +3665,7 @@
                     "今天的第一条新闻：这个星期，很多同学在网络上看到一条消息，说周末音乐会的门票免费，只要把消息转发给十个朋友，就能拿到两张票。",
                     "学生会问了音乐会的主办方，对方说，这是一条假新闻，门票还是要买的。",
                     "有三个同学转发的时候，还把自己的电话号码写在了网上。",
-                    "学生会提醒大家：看到“免费”“马上转发”这样的话，先问一问老师，再想一想要不要转发。这条新闻明天中午会再播出一次。"
+                    "学生会提醒大家：看到“免费”“马上转发”这类消息，请先向主办方或老师核实，确认属实后再决定是否转发。这条新闻明天中午会再播出一次。"
                   ],
                   "questions_zh": [
                     "网上的消息说，怎样才能拿到门票？",
@@ -3637,7 +3689,7 @@
                 {
                   "n": 2,
                   "kind": "match",
-                  "prompt_zh": "【词素迁移与书面语辨析】结合“迷”“播”的核心词义（以及它们在双音节词中的语义扩展），推断下列媒体术语的含义并连线；完成后挑出一组词，比较它在口语与新闻书面语中的用法差异。",
+                  "prompt_zh": "词素迁移与书面语辨析：结合“迷”“播”的核心词义（以及它们在双音节词中的语义扩展），推断下列媒体术语的含义并连线；完成后挑出一组词，比较它在口语与新闻书面语中的用法差异。",
                   "prompt_en": "迷 and 播 are new in this unit. Think about the first character of each word, guess what the whole word means, then match.",
                   "pairs": [
                     {
@@ -4206,8 +4258,8 @@
                     },
                     {
                       "day": 3,
-                      "task_zh": "读拓展阅读《我家的三个人》，回答后面的问题。别忘了记媒体日记的第三天。",
-                      "task_en": "Read the extension text 'Three People in My Family' and answer its questions. Remember to fill in day three of your media diary.",
+                      "task_zh": "读拓展阅读《校园论坛：短视频越看越多，我们还记得什么？》，回答后面的问题。别忘了记媒体日记的第三天。",
+                      "task_en": "Read the extension text 'School Forum: The More Short Videos We Watch, What Do We Still Remember?' and answer its questions. Remember to fill in day three of your media diary.",
                       "purpose": "HE"
                     },
                     {
@@ -4224,7 +4276,13 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "parent_card_convention": {
+                "mode": "optional_companion_card",
+                "ref_id": "CFCS_Parent_Companion_Card_B4",
+                "note_zh": "可选家庭共读提示：本单元核心练习可由学生独立完成；如需家庭互动，可配合独立的《家长伴学卡》使用，不强制听写或背诵。",
+                "note_en": "Optional home-routine tag: core exercises are student-independent. For optional family discussion, refer to the standalone Parent Companion Card (no mandatory dictation or rote recitation)."
+              }
             },
             {
               "type": "extension",
@@ -4407,36 +4465,36 @@
               ],
               "reading": {
                 "type": "text",
-                "form": "prose",
-                "title_zh": "我家的三个人",
+                "form": "forum_post",
+                "title_zh": "校园论坛：短视频越看越多，我们还记得什么？",
                 "paragraphs_zh": [
-                  "我家里三个人看的东西一点儿也不一样。",
-                  "我爷爷今年七十岁。他还是每天晚上七点开电视，看半个小时新闻。他说，新闻要一家人一起看，看完了才好说一说。有的时候他一边看一边说：“这个我不同意。”",
-                  "我妈妈不看电视了。她在手机上看新闻，也在手机上看电视剧。一部电视剧四十集，她一个星期就看完。她还会给每一集评分，看别人的好评，再选下一个。",
-                  "我看的东西和他们都不一样。我也是一个明星的粉丝，我看的是网上的短视频，一个只有一分钟。一个晚上我能看很多个，可是第二天早上，我常常想不起来我看过什么。",
-                  "上个月，爷爷问我：“你今天看的东西里，哪一个明天还记得？”我说不出来。爷爷说：“看得多不是看得好。你要选，不要让别人给你选。”",
-                  "爷爷还说：“我那个时候，一天只有半个小时的新闻，所以每一条我都记得。你们一天有很多很多条，可是一条也记不住。多，不一定好。”",
-                  "现在我做了一件小事：每天晚上，我只看三个短视频，看完写一句话，说它好在哪儿。这个星期，我记住的东西比上个星期多了很多。"
+                  "发帖人：林安（10B）｜主题：你们昨天刷过的视频，今天还记得几个？",
+                  "主帖：昨晚睡前我本来只想放松十分钟，结果一刷就是一个半小时。今天早上起来，除了一个搞笑猫视频，我什么都想不起来。我爷爷七十岁了，每天晚上七点准时看半小时电视新闻，看完还会跟我爸争几句；我妈则在手机上看四十集的电视剧，一星期就能追完，还要一条条看评分。突然有点好奇：大家平时都怎么看内容？怎么避免“看得多却记不住”？",
+                  "回复一（小周）：同感！我以前也是停不下来。后来爷爷问我：“你今天看的东西里，哪一个明天还记得？”我愣住了。他说，他们那个年代一天只有半小时新闻，反而条条记得住；现在信息太多，我们得学会自己选，而不是让算法替我们选。",
+                  "回复二（Maya）：我觉得短视频本身也有好处，比如学做菜、看墨尔本周末展览推荐，只要控制时间就行。我现在把提醒设成二十分钟，而且只关注几个真正有内容的创作者，效率比以前高多了。",
+                  "回复三（林安）：谢谢两位！受小周爷爷的启发，我决定试一个小实验：每晚只看三个短视频，看完写一句话记下它好在哪儿。下星期再回来跟大家汇报结果！"
                 ],
                 "paragraphs_pinyin": null,
                 "after_tasks": [
                   {
-                    "zh": "爷爷、妈妈和“我”看的东西有什么不一样？",
-                    "en": "How do Grandpa's, Mum's and the writer's viewing habits differ?"
+                    "zh": "主帖里，爷爷、妈妈和林安的观看习惯各有什么不同？",
+                    "en": "In the original post, how do Grandpa's, Mum's and Lin An's viewing habits differ?"
                   },
                   {
-                    "zh": "爷爷问了“我”一个什么问题？“我”为什么说不出来？",
-                    "en": "What does Grandpa ask, and why can the writer not answer?"
+                    "zh": "小周和Maya对短视频的看法有什么相同点和不同点？",
+                    "en": "How do Xiao Zhou's and Maya's views on short videos agree and differ?"
                   },
                   {
-                    "zh": "“看得多不是看得好”是什么意思？",
-                    "en": "What does 'watching a lot is not watching well' mean?"
+                    "zh": "林安最后决定做什么“小实验”？你觉得这个方法对你有用吗？",
+                    "en": "What 'small experiment' does Lin An decide to try? Would it work for you?"
                   },
                   {
-                    "zh": "“我”后来做了一件什么小事？你也想做吗？",
-                    "en": "What small thing does the writer start doing? Would you try it?"
+                    "zh": "文体观察：校园论坛的讨论和一篇文章有什么不同？发帖人用了哪些词来回应别人？",
+                    "en": "Genre check: how does a forum thread differ from a single essay, and which phrases show participants responding to one another?"
                   }
-                ]
+                ],
+                "text_type": "forum_post",
+                "title_en": "School Forum: The More Short Videos We Watch, What Do We Still Remember?"
               },
               "writing_task": {
                 "zh": "为学校《青春视角》杂志写一篇评论文章（250—300字），标题自拟：比较你这一代与父母一辈在媒体或短视频消费习惯上的差异，分析各自的利与弊，并提出一个合理的平衡建议。",
@@ -4627,6 +4685,29 @@
             "VC2LC10C03",
             "VC2LC10C05",
             "VC2LC10U02"
+          ],
+          "spiral_links": [
+            {
+              "prior_item": "电视",
+              "prior_type": "word",
+              "source_ref": "B3U6",
+              "b4_extension": "电视台 / 新闻节目 / 跨代媒体习惯",
+              "bridge_note_en": "Recycles B3 tech-in-daily-life noun 电视 into generational media literacy analysis."
+            },
+            {
+              "prior_item": "手机",
+              "prior_type": "word",
+              "source_ref": "B3U6",
+              "b4_extension": "短视频 / 算法推荐 / 信息过载",
+              "bridge_note_en": "Moves from naming 手机 in B3 to evaluating screen-time habits and digital choice in B4."
+            },
+            {
+              "prior_item": "视频",
+              "prior_type": "word",
+              "source_ref": "B3U6",
+              "b4_extension": "短视频 / 信息筛选 / 媒体素养",
+              "bridge_note_en": "Directly elevates B3's 视频 into critical comparison of short-form vs long-form media."
+            }
           ]
         },
         {
@@ -4671,8 +4752,8 @@
                   "en": "Is there anything in your community that bothers you? Name one thing."
                 },
                 {
-                  "zh": "用上面的词，说三句话。每一句至少用一个。",
-                  "en": "Use the words above: three sentences, at least one word in each."
+                  "zh": "从本课词汇中任选三个，口头谈谈你对一个社区现象的看法。",
+                  "en": "Pick three words above and state your view on one local community issue."
                 }
               ],
               "find_task": {
@@ -4751,8 +4832,8 @@
                   "en": "Does 四海无闲田 mean all the land is planted, or that there is land nobody farms?"
                 },
                 {
-                  "zh": "读三遍：第一遍慢，第二遍快，第三遍不看书。",
-                  "en": "Read it three times: slowly, then quickly, then without looking."
+                  "zh": "读三遍：第一遍放缓语速，读出沉重感；第二遍强调“汗滴”“粒粒”；第三遍合上书轻声朗诵。",
+                  "en": "Read three times: slowly to convey gravity; stress 汗滴 and 粒粒 on the second read; recite softly from memory on the third."
                 }
               ],
               "appreciation_prompt": {
@@ -4932,7 +5013,7 @@
                   "radical": "衤",
                   "etymology": {
                     "kind": "documented",
-                    "zh": "被 本来是被子，也有“盖上”“受到”的意思；后来用来表示“受到”，就成了被动句。",
+                    "zh": "“被”本义是被子，引申为“覆盖、遭受”；后来用于表示“受到”，发展为现代汉语被动句标记（如“被采纳、被关注”）。",
                     "en": "被 first meant a quilt, and also carried the senses 'to cover' and 'to be subjected to'; it later came to express 'to be subjected to', and so became the passive marker."
                   },
                   "compounds": [
@@ -5664,11 +5745,6 @@
                   "en": "wet waste — Shanghai's term for food waste"
                 },
                 {
-                  "zh": "厨余",
-                  "pinyin": "chúyú",
-                  "en": "food waste"
-                },
-                {
                   "zh": "可回收物",
                   "pinyin": "kě huíshōu wù",
                   "en": "recyclables"
@@ -5697,11 +5773,6 @@
                   "zh": "灯管",
                   "pinyin": "dēngguǎn",
                   "en": "fluorescent tubes"
-                },
-                {
-                  "zh": "志愿者",
-                  "pinyin": "zhìyuànzhě",
-                  "en": "a volunteer"
                 },
                 {
                   "zh": "小区",
@@ -5733,7 +5804,16 @@
                   "pinyin": "ná",
                   "en": "to hold, to carry"
                 }
-              ]
+              ],
+              "register_contrast": {
+                "title_zh": "口语与书面语 · 跨文化对比",
+                "spoken_zh": "我觉得去帮忙挺好的，别把人家想得太惨。",
+                "spoken_en": "I think volunteering is good—just don't look down on people.",
+                "formal_zh": "参与社区志愿服务应秉持平等与尊重的原则，维护受助者的尊严。",
+                "formal_en": "Community volunteering should uphold equality and respect, safeguarding recipients' dignity.",
+                "intercultural_note_zh": "墨尔本食物银行和社区公益非常强调“a fair go”和平等互助；中文书面语用“平等”“尊重”“尊严”来表达同样的社区价值观。",
+                "intercultural_note_en": "Melbourne community volunteering reflects the local 'fair go' ethos; formal Chinese captures this with 平等 (equality), 尊重 (respect), and 尊严 (dignity)."
+              }
             },
             {
               "type": "exercises",
@@ -5744,13 +5824,13 @@
                   "prompt_zh": "读课文，看看每个人的看法有没有变。用完整的句子回答问题。",
                   "prompt_en": "Read the text and notice whether each person’s view changes. Answer in full sentences.",
                   "questions_zh": [
-                    "明明一开始觉得校门口的垃圾是谁的责任？他的理由是什么？",
+                    "明明一开始觉得“社区里有人吃不饱饭”是谁的责任？他的理由是什么？",
                     "小红的看法是什么？她的理由是什么？",
                     "明明后来的看法变了吗？课文里哪一句话说出了他的变化？"
                   ],
                   "answer": [
-                    "明明一开始觉得这是政府的责任，因为政府收了税，就应该多请人来打扫。",
-                    "小红觉得每个人都有义务把自己的东西带走，因为垃圾不是政府扔的，是我们自己扔的。",
+                    "明明一开始觉得这是政府的责任，因为政府收了税，就应该提供更多的食物和生活帮助。",
+                    "小红觉得单靠政府不够，社区里的每个家庭、超市和志愿者都可以出一份力。",
                     "变了。他说：“我以前觉得这不是我的事。今天我才知道，我看见了，就有了责任。”"
                   ],
                   "answer_note": {
@@ -5884,7 +5964,8 @@
                   "prompt_en": "Compare these three signs. In English, say how each one makes the reader feel, and which would work best at our school gate, and why.",
                   "stem_zh": [
                     "足下留情，小草常青。",
-                    "请把垃圾带走，谢谢！"
+                    "请把垃圾带走，谢谢！",
+                    "不要乱扔垃圾！罚款200澳元。"
                   ],
                   "stem_en": [
                     "No littering. Fine $200."
@@ -6196,7 +6277,7 @@
                   "skill": "读写",
                   "stream": "L",
                   "prompt_zh": "给这封电子邮件加上标点。从框里选，有的标点要用不止一次：，　。　、　：　？　！",
-                  "prompt_en": "Punctuate this email. Choose from the box; some marks are used more than once: ，。、：？！",
+                  "prompt_en": "Punctuate this email. Choose from the box; some marks are used more than once: ， 。 、 ： ？ ！",
                   "options": [
                     "，",
                     "。",
@@ -6377,8 +6458,8 @@
                     },
                     {
                       "day": 2,
-                      "task_zh": "读拓展阅读《星期六的食物银行》，回答后面的问题。",
-                      "task_en": "Read the extension text 'The Saturday Food Bank' and answer its questions.",
+                      "task_zh": "读拓展阅读《墨尔本社区食物银行：周六志愿者招募通知》，回答后面的问题。",
+                      "task_en": "Read the extension text 'Melbourne Community Food Bank: Saturday Volunteer Notice' and answer its questions.",
                       "purpose": "HE"
                     },
                     {
@@ -6402,7 +6483,13 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "parent_card_convention": {
+                "mode": "optional_companion_card",
+                "ref_id": "CFCS_Parent_Companion_Card_B4",
+                "note_zh": "可选家庭共读提示：本单元核心练习可由学生独立完成；如需家庭互动，可配合独立的《家长伴学卡》使用，不强制听写或背诵。",
+                "note_en": "Optional home-routine tag: core exercises are student-independent. For optional family discussion, refer to the standalone Parent Companion Card (no mandatory dictation or rote recitation)."
+              }
             },
             {
               "type": "extension",
@@ -6590,45 +6677,42 @@
               ],
               "reading": {
                 "type": "text",
-                "form": "prose",
-                "title_zh": "星期六的食物银行",
+                "form": "notice",
+                "title_zh": "墨尔本社区食物银行：周六志愿者招募通知",
                 "paragraphs_zh": [
-                  "我们社区里有一个地方，叫食物银行。每个星期六早上九点开门，十二点关门。去年冬天，妈妈带我去做志愿者。",
-                  "那天我第一次知道，我们这里也有人没有饭吃。来的人里有老人，有和我一样大的学生，也有一个人带着两个女儿的妈妈。他们不多说话，东西放好了就走。",
-                  "我做的事很小：把米和面放到袋子里，一袋一袋放好。放到第三十袋的时候，我的手有一点儿动不了了。一个老人对我说：“谢谢你。”我不知道说什么，就说：“不客气。”",
-                  "回家的路上，我问妈妈：“为什么这里也有贫穷？澳大利亚不是很好吗？”妈妈说：“一个国家好不好，不能只看最上面的人。有的人生了病，有的人没有事做，一下子就什么都没有了。”",
-                  "妈妈还说了一句话，我一直记着：“来这里的人和我们是平等的。你给他东西的时候，要看着他的眼睛，说一句你好。他要的不只是东西，还有别人也把他当一个人看。”",
-                  "回家以后，我们一家人讨论了很久。有人支持，有人反对，大家的看法不一样。",
-                  "现在我每个月去一次。我知道，我做的事解决不了这个社会议题；政府有政府的责任，我有我的义务。可是那个老人对我说“谢谢”的时候，我觉得自己做的这件小事同样有意义。"
+                  "活动名称：社区食物银行（Saturday Food Bank）周六分装与派发志愿服务",
+                  "时间与地点：每周六上午 9:00–12:00｜社区活动中心一号厅（靠近火车站，步行五分钟）",
+                  "为什么需要你：不少人以为澳大利亚人人衣食无忧，其实我们身边也有不少独居老人、在读学生和单亲家庭正面临暂时的生活困难。生病、失业或物价上涨，都可能让一个家庭一下子陷入困境。",
+                  "志愿者工作内容：将大米、面粉、蔬果和日用品分类装袋，协助现场指引，并向来领物资的居民问好、递送物品。每次服务约三小时，高中生可计入社区服务时长。",
+                  "服务原则：我们强调尊重与平等。递东西时，请看着对方的眼睛，自然地说一句“你好”。来领取帮助的人要的不只是物资，更是被人当成平等的社区成员看待。",
+                  "报名方式：请于每周三下午五点前发送邮件至社区青年部，写明姓名、年级及可服务日期。名额有限，欢迎结伴报名！"
                 ],
                 "paragraphs_pinyin": null,
                 "after_tasks": [
                   {
-                    "zh": "食物银行是什么地方？什么时候开门？",
-                    "en": "What is the food bank, and when is it open?"
+                    "zh": "食物银行什么时候开门？地点靠近什么交通设施？",
+                    "en": "When is the food bank open, and what transport landmark is it near?"
                   },
                   {
-                    "zh": "“我”那天做了什么事？",
-                    "en": "What did the writer actually do that day?"
+                    "zh": "根据通知，哪些群体可能会面临暂时的生活困难？原因有哪些？",
+                    "en": "According to the notice, which groups may face temporary hardship, and for what reasons?"
                   },
                   {
-                    "zh": "妈妈说，为什么一个好的国家里也会有穷人？",
-                    "en": "According to Mum, why can a good country still have poor people?"
+                    "zh": "通知里提出的“服务原则”是什么？为什么递东西时要看着对方的眼睛？",
+                    "en": "What is the service principle stated in the notice, and why does it ask volunteers to make eye contact?"
                   },
                   {
-                    "zh": "“他要的不只是东西”——他还要什么？",
-                    "en": "'What he wants is not only the things' — what else does he want?"
-                  },
-                  {
-                    "zh": "你觉得“我”做的这件小事有用吗？说一说你的观点。",
-                    "en": "Do you think the writer's small act is useful? Give your view."
+                    "zh": "文体观察：这则通知用了哪些小标题来帮助读者快速找到关键信息？",
+                    "en": "Genre check: which headings help readers scan this community notice quickly for key facts?"
                   }
-                ]
+                ],
+                "text_type": "notice",
+                "title_en": "Melbourne Community Food Bank: Saturday Volunteer Notice"
               },
               "writing_task": {
                 "zh": "就你社区里一个真实存在的社会问题（如公共交通不便、青少年心理健康支持不足、社区食物银行需求增加），给市议员或校长写一封正式信件（250—300字）：陈述问题与影响、回应一种常见反对意见、提出两项可执行方案。",
                 "en": "Write a formal persuasive letter (250–300 characters) to your local council member or school principal about a real community issue (e.g., public transport gaps, youth mental-health support, or rising food-bank demand): state the problem and impact, address one counterargument, and propose two practical solutions.",
-                "scaffold_zh": "尊敬的……：\n您好！我是……，写信是希望反映……的问题。\n目前，……对……造成了……影响。\n或许有人会认为……，但实际上……\n为此，我提出以下两项建议：第一……第二……\n恳请您予以重视。\n此致\n敬礼！\n[姓名]\n[日期]"
+                "scaffold_zh": "尊敬的……：\n您好！我是……，写信是希望反映……的问题。\n目前，……对……造成了……影响。\n或许有人会认为……，但实际上……\n为此，我提出以下两项建议：第一……第二……\n恳请您予以重视。\n　　此致\n敬礼！（格式提醒：“此致”前空两格，“敬礼！”另起一行顶格写。）\n[姓名]\n[日期]"
               },
               "stretch_reading": {
                 "type": "stretch_reading",
@@ -6640,7 +6724,7 @@
                 "title_zh": "多一份留心，少一个人挨饿——给全校同学的倡议",
                 "title_en": "Look Closer, Leave No One Hungry — An Appeal to Our School",
                 "paragraphs_zh": [
-                  "各位老师、同学们，大家好！",
+                  "老师们、同学们，大家好！",
                   "提起“饥饿”，很多人以为那是新闻里遥远的地方。可上个月我去社区食物银行做义工，亲眼看见排队领面包的人里，有刚下班的年轻人，也有牵着孩子的妈妈。生活成本涨得太快，困难往往就藏在我们身边。",
                   "你可能会问：我们还是学生，能改变什么？力量确实有限，但行动从来不需要等自己长大。",
                   "下周开始，学生会将在教学楼大厅设置“爱心食品角”。请大家检查一下家里的储藏柜，带一罐耐放的豆子、一袋意面，或者利用周六早上来帮两小时忙。",
@@ -6800,6 +6884,29 @@
             "VC2LC10C03",
             "VC2LC10C05",
             "VC2LC10U03"
+          ],
+          "spiral_links": [
+            {
+              "prior_item": "社区",
+              "prior_type": "word",
+              "source_ref": "B3U1",
+              "b4_extension": "社区食物银行 / 社区服务 / 社会责任",
+              "bridge_note_en": "Expands local place word 社区 (B3) into civic participation and social equity (B4)."
+            },
+            {
+              "prior_item": "帮助",
+              "prior_type": "word",
+              "source_ref": "B2U8",
+              "b4_extension": "平等互助 / 志愿者 / 政府责任与个人义务",
+              "bridge_note_en": "Shifts personal friendship verb 帮助 (B2) into dignified community volunteering (B4)."
+            },
+            {
+              "prior_item": "问题",
+              "prior_type": "word",
+              "source_ref": "B1U7",
+              "b4_extension": "社会议题 / 贫富差距 / 解决方案",
+              "bridge_note_en": "Elevates classroom 问题 (B1) into higher-register discourse noun 议题 (social issue) in B4."
+            }
           ]
         },
         {
@@ -6844,8 +6951,8 @@
                   "en": "Do you agree with \"once I have seen it, it is my responsibility\"? Why?"
                 },
                 {
-                  "zh": "用上面的词，说三句话。每一句至少用一个。",
-                  "en": "Use the words above: three sentences, at least one word in each."
+                  "zh": "从本课词汇中任选三个，口头介绍一项你感兴趣的历史或文化传统。",
+                  "en": "Pick three words above and briefly introduce one historical or cultural tradition you find interesting."
                 }
               ],
               "find_task": {
@@ -6950,8 +7057,8 @@
                   "en": "The swallows are the same swallows, but the houses are not. What is the poet saying?"
                 },
                 {
-                  "zh": "读三遍：第一遍慢，第二遍快，第三遍不看书。",
-                  "en": "Read it three times: slowly, then quickly, then without looking."
+                  "zh": "读三遍：第一遍放慢节奏，体会怀古的沧桑；第二遍在“旧时”“寻常”处轻停；第三遍试着脱稿吟诵。",
+                  "en": "Read three times: slowly to feel the passage of history; pause lightly at 旧时 and 寻常; recite from memory on the third."
                 }
               ],
               "appreciation_prompt": {
@@ -7357,9 +7464,9 @@
                     }
                   ],
                   "example_sentence": {
-                    "zh": "这个地方生产丝绸。",
-                    "pinyin": "Zhège dìfang shēngchǎn sīchóu.",
-                    "en": "This place produces silk."
+                    "zh": "丝绸是古代中国最具代表性的手工艺产品之一。",
+                    "pinyin": "Sīchóu shì gǔdài Zhōngguó zuì jù dàibiǎoxìng de shǒugōngyì chǎnpǐn zhī yī.",
+                    "en": "Silk is one of the most iconic handcrafted products of ancient China."
                   },
                   "status": "W"
                 }
@@ -7892,7 +7999,16 @@
                   "pinyin": "zōngjiào",
                   "en": "religion"
                 }
-              ]
+              ],
+              "register_contrast": {
+                "title_zh": "口语与书面语 · 跨文化对比",
+                "spoken_zh": "这老东西留了好久，放家里比放博物馆好。",
+                "spoken_en": "This old thing has been around forever—better at home than in a museum.",
+                "formal_zh": "这件历经百年的传家之物承载着家族记忆，是活态的文化遗产。",
+                "formal_en": "This century-old heirloom carries family memory and represents living cultural heritage.",
+                "intercultural_note_zh": "中文把家传物件称为“传家宝”或“老物件”，既有温度又有历史感；对比澳洲博物馆对文物的公众展示，书面语能自然连接“个人记忆”与“公共遗产”。",
+                "intercultural_note_en": "Chinese frames heirlooms warmly as 传家之物 while museums frame artefacts for the public; formal writing connects personal memory with shared heritage."
+              }
             },
             {
               "type": "exercises",
@@ -7924,7 +8040,7 @@
                 {
                   "n": 2,
                   "kind": "match",
-                  "prompt_zh": "【繁简对应与文化词根】墨尔本唐人街的匾额与老字号常保留繁体字形。运用繁简转换规律（如偏旁简化、声旁替换、合并字形）辨识词义并连线，在旁写出规范简体字，并说明其中一组的演变规律。",
+                  "prompt_zh": "繁简对应与文化词根：墨尔本唐人街的匾额与老字号常保留繁体字形。运用繁简转换规律（如偏旁简化、声旁替换、合并字形）辨识词义并连线，在旁写出规范简体字，并说明其中一组的演变规律。",
                   "prompt_en": "Old signs in Chinatown often use full-form characters. Use the parts to guess, match each word to its meaning, then write the simplified form beside it.",
                   "pairs": [
                     {
@@ -8501,7 +8617,13 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "parent_card_convention": {
+                "mode": "optional_companion_card",
+                "ref_id": "CFCS_Parent_Companion_Card_B4",
+                "note_zh": "可选家庭共读提示：本单元核心练习可由学生独立完成；如需家庭互动，可配合独立的《家长伴学卡》使用，不强制听写或背诵。",
+                "note_en": "Optional home-routine tag: core exercises are student-independent. For optional family discussion, refer to the standalone Parent Companion Card (no mandatory dictation or rote recitation)."
+              }
             },
             {
               "type": "extension",
@@ -8721,7 +8843,9 @@
                     "zh": "你家有没有这样一件东西？说一说。",
                     "en": "Is there anything like this in your family? Tell us about it."
                   }
-                ]
+                ],
+                "text_type": "prose",
+                "title_en": "Grandma's Piece of Silk"
               },
               "writing_task": {
                 "zh": "写一篇日记（240—280字），记录你或家人参观历史展览或参与传统节日的一天：写出完整日期、星期与天气，运用一个感官细节与一段对话，反思这段传统或历史对今天的澳大利亚华人青少年有什么意义。",
@@ -8735,8 +8859,8 @@
                 "form": "evaluative_article",
                 "form_label_zh": "文化随笔",
                 "form_label_en": "Cultural Essay",
-                "title_zh": "老手艺要不要“跟上时代”？",
-                "title_en": "Should Traditional Crafts Keep Up With the Times?",
+                "title_zh": "玻璃罩之外：活在街角与乡音里的历史",
+                "title_en": "Beyond the Glass Case: History Living on the Corner and in a Mother Tongue",
                 "paragraphs_zh": [
                   "博物馆二楼的展柜里，静静躺着一块暗红的织锦残片。灯光压得很低，走近才能看清细密的丝线——两千年前，某位工匠把手指磨得生疼，一梭一梭织出这道花纹。",
                   "走出展厅，街角一家老面包房正在出炉热气腾腾的豆沙包。玻璃窗上蒙着一层水雾，老板娘用不太流利的英文招呼客人，转身又用粤语叮嘱孙女别碰烫盘。",
@@ -8934,6 +9058,29 @@
             "VC2LC10C04",
             "VC2LC10C05",
             "VC2LC10U04"
+          ],
+          "spiral_links": [
+            {
+              "prior_item": "传统",
+              "prior_type": "word",
+              "source_ref": "B3U4",
+              "b4_extension": "文化遗产 / 世代传承 / 世界遗产",
+              "bridge_note_en": "Deepens B3's China-Australia comparison term 传统 into living heritage and museum curation."
+            },
+            {
+              "prior_item": "文化",
+              "prior_type": "word",
+              "source_ref": "B3U4",
+              "b4_extension": "文化遗产 / 历史记忆 / 文化认同",
+              "bridge_note_en": "Connects broad 文化 (B3) to tangible artefacts and personal family memory (B4)."
+            },
+            {
+              "prior_item": "红",
+              "prior_type": "char",
+              "source_ref": "B1U3(ext)",
+              "b4_extension": "红绸子 / 百年珍贵家传",
+              "bridge_note_en": "Recycles basic colour 红 from B1 as a symbol of family continuity across three generations."
+            }
           ]
         },
         {
@@ -8978,8 +9125,8 @@
                   "en": "What do you want to do when you grow up, and why that?"
                 },
                 {
-                  "zh": "用上面的词，说三句话。每一句至少用一个。",
-                  "en": "Use the words above: three sentences, at least one word in each."
+                  "zh": "从本课词汇中任选三个，口头说说你对学习规划或第一份兼职的想法。",
+                  "en": "Pick three words above and share your thoughts on study planning or a first part-time job."
                 }
               ],
               "find_task": {
@@ -9086,8 +9233,8 @@
                   "en": "Of 纸上得来 and 躬行, which one is reading and which one is doing?"
                 },
                 {
-                  "zh": "读三遍：第一遍慢，第二遍快，第三遍不看书。",
-                  "en": "Read it three times: slowly, then quickly, then without looking."
+                  "zh": "读三遍：第一遍读出冬夜静思的沉稳；第二遍重读“纸上”“躬行”；第三遍试着脱稿背诵。",
+                  "en": "Read three times: calmly to reflect a quiet winter study night; emphasise 纸上 and 躬行; recite from memory on the third."
                 }
               ],
               "appreciation_prompt": {
@@ -9809,7 +9956,7 @@
                 "书店店长：您好！",
                 "我叫明明，今年十五岁，在中文学校学习中文。我在书店门口看到了你们的招聘启事，想申请周末店员这份工作。",
                 "启事上说，这份工作要会说中文和英文，做事认真，能和人合作。我还把我的简历放在信里了。我想从三个方面，说一说我为什么适合这份工作。",
-                "第一，我学过什么：我学了很多年中文，也学英文，能用两种话跟客人说话。第二，我做过什么：以前我常常在妈妈的店里帮忙，知道怎么跟客人说话，怎么找钱。第三，我会做什么：我读书读得快，也会用电脑，书放在哪里，我很快就能记住。",
+                "第一，我学过什么：我学了很多年中文，也学英文，能用中英文和客人沟通。第二，我做过什么：以前我常常在妈妈的店里帮忙，知道怎么跟客人说话，怎么找钱。第三，我会做什么：我读书读得快，也会用电脑，书放在哪里，我很快就能记住。",
                 "我知道，我没有在书店工作过，经验不多，还有很多要学习的地方。我知道书店不是大公司，每个人要做很多事。可是经验是自己做出来的，只要有人教我，我就会认真地学。我踢过一年足球，在球队里学会了怎么和别人合作。",
                 "我想在书店工作，是因为我觉得书店不只是卖书的地方，也是让人找到好书、知道新想法的地方。我还不知道将来做什么职业，可是我想先在书店学一学。我希望自己能帮客人找到他们想看的书。",
                 "我觉得找工作是双向的：你适合它，它也要适合你。我很喜欢书，也喜欢帮别人找到想看的书，所以我觉得这份工作适合我。星期六、星期日上午十点到下午四点，我都可以来上班。薪水不是我最在意的，我更想学东西。",
@@ -9903,11 +10050,6 @@
                   "en": "a trade, a craft skill"
                 },
                 {
-                  "zh": "做官",
-                  "pinyin": "zuò guān",
-                  "en": "to hold office in government"
-                },
-                {
                   "zh": "值得",
                   "pinyin": "zhídé",
                   "en": "to be worth (saying, doing)"
@@ -9957,7 +10099,16 @@
                   "pinyin": "tèbié",
                   "en": "especially; particular"
                 }
-              ]
+              ],
+              "register_contrast": {
+                "title_zh": "口语与书面语 · 跨文化对比",
+                "spoken_zh": "李老师，我第一天找错钱了，还好老板没凶我。",
+                "spoken_en": "Ms Li, I gave the wrong change on day one—lucky the boss didn't yell at me.",
+                "formal_zh": "李老师您好！初入职场时我因经验不足出现找零失误，店主耐心指导了我。",
+                "formal_en": "Dear Ms Li, I made a change error early on due to limited experience, and the owner guided me patiently.",
+                "intercultural_note_zh": "澳大利亚职场常直呼其名、语气随意；用中文给师长或未来雇主发邮件时，宜用“您”“您好”开头，结尾用“敬上”或“祝好”，既礼貌又不僵硬。",
+                "intercultural_note_en": "Australian part-time workplaces are often first-name and casual; formal Chinese emails to teachers or employers retain 您/您好 and a polite sign-off such as 祝好 or 敬上."
+              }
             },
             {
               "type": "exercises",
@@ -10316,7 +10467,7 @@
                     "陈店长：你有没有和别人合作的经验？",
                     "小红：有。例如，去年学校办书展，我和两个同学一起负责一个书架：她们选书，我写介绍卡。",
                     "陈店长：周末有的时候特别忙，如果要你多留一个小时，可以吗？",
-                    "小红：您刚才的意思是，下午四点以后再留一个小时吗？",
+                    "小红：您的意思是，下午四点下班以后再留一个小时吗？",
                     "陈店长：对。",
                     "小红：没问题。我先跟妈妈说一声就行，因为她五点来接我。",
                     "陈店长：好。你有什么问题要问我吗？",
@@ -10567,8 +10718,8 @@
                     },
                     {
                       "day": 2,
-                      "task_zh": "读拓展阅读《第一天上班》，回答后面的问题。",
-                      "task_en": "Read the extension text 'My First Day at Work' and answer its questions.",
+                      "task_zh": "读拓展阅读《邮件：我的第一份兼职感想》，回答后面的问题。",
+                      "task_en": "Read the extension text 'Email: Reflections on My First Part-Time Job' and answer its questions.",
                       "purpose": "HE"
                     },
                     {
@@ -10592,7 +10743,13 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "parent_card_convention": {
+                "mode": "optional_companion_card",
+                "ref_id": "CFCS_Parent_Companion_Card_B4",
+                "note_zh": "可选家庭共读提示：本单元核心练习可由学生独立完成；如需家庭互动，可配合独立的《家长伴学卡》使用，不强制听写或背诵。",
+                "note_en": "Optional home-routine tag: core exercises are student-independent. For optional family discussion, refer to the standalone Parent Companion Card (no mandatory dictation or rote recitation)."
+              }
             },
             {
               "type": "extension",
@@ -10780,39 +10937,40 @@
               ],
               "reading": {
                 "type": "text",
-                "form": "prose",
-                "title_zh": "第一天上班",
+                "form": "email",
+                "title_zh": "邮件：我的第一份兼职感想",
                 "paragraphs_zh": [
-                  "上个月我找到了我的第一份工作，在我们街上的一家面包店，星期六上午四个小时。老板是小红的妈妈，她说：“你先做四个星期，做得好我们再说。”",
-                  "面试以前，我先写了一份简历，申请了这份工作。面试很简单，只有三个问题。最后一个是：“客人问你的东西，你不知道，怎么办？”我说：“我去问会的人。”她说：“对了。不知道没关系，不问才要出事。”",
-                  "第一天上班，我以为工作就是把面包给客人。做了一个上午我才知道不是。客人问的东西，一半我都答不出来；有一次我找错了钱，多找了十块。老板没有说我，只说了四个字：“再来一次。”",
-                  "下班的时候，我一句话也不想说了。回到家，我妈妈问我：“好玩吗？”我说：“不好玩。”可是那天晚上，我把店里的东西一样一样想了一遍，第二天就好多了。",
-                  "现在我做了六个星期了。我还是会答不出来，可是我会说“我去问一下”了；我也会看客人的样子，知道他是等着走，还是想和人说说话。这些，第一天的我都不会。",
-                  "上个星期我领到了第一份工资。钱不多，我把它给我奶奶看。奶奶说：“这是你自己的钱。”奶奶退休以前也在店里工作过。我看着那些钱想：书上写的和手上做的，真的不一样。"
+                  "发件人：陈明亮｜收件人：李老师（职业规划顾问）｜主题：第一份兼职工作六周小结",
+                  "李老师：",
+                  "您好！前阵子按您的建议，我写了一份简单的简历，申请了街角面包店的周六兼职，现在已经工作六个星期了，想跟您汇报一下近况。",
+                  "面试时只有三个问题，最后一个至今印象很深：“客人问你不知道的东西，怎么办？”我回答：“我去问会的人。”老板点点头说：“对了。不会可以学，不问才容易出错。”",
+                  "第一天上班，我以为只要把面包递给客人就行，结果一半问题都答不上来，还多找了十块钱。好在老板没有责怪我，只说了四个字：“再算一遍。”下班回家累得一句话都不想说，但我晚上把店里的货品和流程仔细复盘了一遍，第二天明显顺手多了。",
+                  "上星期我领到了第一份工资，虽然不多，却是靠自己双手挣来的。我给奶奶看时，她说：“这是你自己的钱。”这六周让我真正明白，书本上学到的和工作里要用的确实不一样，但只要肯问、肯复盘，就能慢慢跟上。",
+                  "下周二课间我可以把工作日志带给您看吗？谢谢老师一直以来的指导！",
+                  "祝好！",
+                  "学生 陈明亮　敬上"
                 ],
                 "paragraphs_pinyin": null,
                 "after_tasks": [
                   {
-                    "zh": "“我”的第一份工作是什么？一个星期做多长时间？",
-                    "en": "What is the writer's first job, and how many hours a week?"
+                    "zh": "陈明亮是通过什么步骤得到这份兼职的？邮件有没有提到他每周工作多少小时？",
+                    "en": "What steps did Chen Mingliang take to get the job? (Check what the email mentions vs leaves out.)"
                   },
                   {
-                    "zh": "面试的最后一个问题是什么？老板为什么说“不问才要出事”？",
-                    "en": "What was the last interview question, and why does the boss say the danger is in not asking?"
+                    "zh": "老板为什么欣赏陈明亮的面试回答？第一天多找钱时老板说了什么？",
+                    "en": "Why did the boss appreciate his interview answer, and what did she say when he gave too much change?"
                   },
                   {
-                    "zh": "第一天“我”有一件事没做好，是什么？老板是怎么说的？",
-                    "en": "What did the writer get wrong on the first day, and what did the boss say?"
+                    "zh": "六周下来，陈明亮对“书本”和“工作”有了什么新的体会？",
+                    "en": "After six weeks, what new insight did he gain about classroom learning versus real work?"
                   },
                   {
-                    "zh": "六个星期以后，“我”会了哪些第一天不会的事？",
-                    "en": "Six weeks on, what can the writer do that they could not on day one?"
-                  },
-                  {
-                    "zh": "最后一句和这一课的《冬夜读书示子聿》说的是不是一件事？说一说。",
-                    "en": "Does the last sentence say the same thing as this unit's poem? Talk it through."
+                    "zh": "文体观察：这封邮件里哪些用语体现了学生对老师的礼貌和尊重？（提示：找称呼和结尾。）",
+                    "en": "Genre check: which expressions in the email show politeness and respect from a student to a teacher?"
                   }
-                ]
+                ],
+                "text_type": "email",
+                "title_en": "Email: Reflections on My First Part-Time Job"
               },
               "writing_task": {
                 "zh": "就一次你在课外完成的实践经历（兼职、义工或社团管理），给十年级升学与职业辅导老师提交一份简短报告（250—300字）：说明任务内容与时间，比较“初上手时”与“熟练后”的表现变化，总结两项书本学不到的职场技能并给出给学弟学妹的建议。",
@@ -10826,8 +10984,8 @@
                 "form": "formal_letter",
                 "form_label_zh": "正式建议信",
                 "form_label_en": "Formal Proposal Letter",
-                "title_zh": "关于增设中学生兼职权益与沟通工作坊的建议信",
-                "title_en": "Proposal to Introduce a Student Part-Time Work Rights and Communication Workshop",
+                "title_zh": "关于丰富“社区与职场体验周”活动的建议信",
+                "title_en": "Suggestion Letter: Enriching Our Community and Workplace Experience Week",
                 "paragraphs_zh": [
                   "尊敬的李校长：",
                   "您好！我是十年级三班的林子涵。写这封信，是希望就本校十年级“社区与职场体验周”提出一点具体建议。",
@@ -10979,6 +11137,29 @@
             "VC2LC10C03",
             "VC2LC10C05",
             "VC2LC10U02"
+          ],
+          "spiral_links": [
+            {
+              "prior_item": "工作",
+              "prior_type": "word",
+              "source_ref": "B2U8",
+              "b4_extension": "兼职工作 / 面试简历 / 职场责任",
+              "bridge_note_en": "Builds B2's general 工作 word into authentic Year 10 job-application and workplace vocabulary."
+            },
+            {
+              "prior_item": "作业",
+              "prior_type": "word",
+              "source_ref": "B2U8",
+              "b4_extension": "学业规划 / 兼职实践 / 工作日志",
+              "bridge_note_en": "Contrasts school homework (作业, B2) with hands-on workplace reflection and job logs in B4."
+            },
+            {
+              "prior_item": "钱",
+              "prior_type": "word",
+              "source_ref": "B2U6",
+              "b4_extension": "第一份工资 / 找零失误 / 经济独立",
+              "bridge_note_en": "Elevates shopping unit word 钱 (B2) to earned 工资 (wages) and financial independence (B4)."
+            }
           ]
         },
         {
@@ -11023,8 +11204,8 @@
                   "en": "What do you find hardest about writing an application letter?"
                 },
                 {
-                  "zh": "用上面的词，说三句话。每一句至少用一个。",
-                  "en": "Use the words above: three sentences, at least one word in each."
+                  "zh": "从本课词汇中任选三个，口头描述一段关于双语或跨文化身份的经历。",
+                  "en": "Pick three words above and describe one moment from your bilingual or cross-cultural life."
                 }
               ],
               "find_task": {
@@ -11171,8 +11352,8 @@
                   "en": "When the brothers climb the heights, who is missing?"
                 },
                 {
-                  "zh": "读三遍：第一遍慢，第二遍快，第三遍不看书。",
-                  "en": "Read it three times: slowly, then quickly, then without looking."
+                  "zh": "读三遍：第一遍放慢节奏，读出异乡思亲的牵挂；第二遍在“独在”“每逢”处停顿；第三遍试着脱稿吟诵。",
+                  "en": "Read three times: slowly to express longing from afar; pause at 独在 and 每逢; recite from memory on the third."
                 }
               ],
               "appreciation_prompt": {
@@ -11562,7 +11743,7 @@
                   "radical": "亻",
                   "etymology": {
                     "kind": "documented",
-                    "zh": "繁体“僑”，本指旅居异乡。当代精准用词辨析：“华侨”（定居海外但保留中国国籍者）vs “外籍华人”（加入所在国国籍的华裔）vs “华裔”（有华人血统之后代）vs “留学生”（临时求学者）。",
+                    "zh": "繁体“僑”，本指旅居异乡。当代精准用词辨析：“华侨”（定居海外但仍保留中国国籍者）vs “外籍华人”（已加入所在国国籍的华人）vs “华裔”（在海外出生或成长、具有华人血统的非中国籍人士）vs “留学生”（临时出国求学者）。",
                     "en": "Traditional 僑. Crucial cultural-identity precision: 华侨 (Chinese national settled abroad) vs 外籍华人 (foreign citizen of Chinese heritage) vs 华裔 (Chinese descent) vs 留学生 (international student)."
                   },
                   "compounds": [
@@ -11956,7 +12137,7 @@
                 {
                   "zh": "人头税",
                   "pinyin": "réntóushuì",
-                  "en": "a poll tax, charged per person"
+                  "en": "a poll tax — the £10 levied on each Chinese passenger landed in Victoria from 1855"
                 },
                 {
                   "zh": "立法",
@@ -11965,11 +12146,6 @@
                 }
               ],
               "glossed": [
-                {
-                  "zh": "人头税",
-                  "pinyin": "réntóushuì",
-                  "en": "a poll tax — the £10 levied on each Chinese passenger landed in Victoria from 1855"
-                },
                 {
                   "zh": "罗布",
                   "pinyin": "Luóbù",
@@ -12011,11 +12187,6 @@
                   "en": "over four hundred kilometres"
                 },
                 {
-                  "zh": "立法",
-                  "pinyin": "lìfǎ",
-                  "en": "to legislate"
-                },
-                {
                   "zh": "维多利亚",
                   "pinyin": "Wéiduōlìyà",
                   "en": "Victoria"
@@ -12040,7 +12211,16 @@
                   "pinyin": "fǎlǜ",
                   "en": "law"
                 }
-              ]
+              ],
+              "register_contrast": {
+                "title_zh": "口语与书面语 · 跨文化对比",
+                "spoken_zh": "我有两个名字，在学校叫英文的，回家叫中文的。",
+                "spoken_en": "I have two names—English at school, Chinese at home.",
+                "formal_zh": "在跨文化成长环境中，中英文姓名共同构成了我的双重文化身份。",
+                "formal_en": "Growing up across cultures, my Chinese and English names together shape my bicultural identity.",
+                "intercultural_note_zh": "墨尔本多元文化校园里，越来越多同学会主动教老师正确读自己的本名；中文里“辈分字”和名字寓意更是家庭跨代联系的缩影。",
+                "intercultural_note_en": "Across multicultural Melbourne schools, students increasingly invite peers to learn their heritage name; in Chinese, generational characters carry layered family history."
+              }
             },
             {
               "type": "exercises",
@@ -12072,7 +12252,7 @@
                 {
                   "n": 2,
                   "kind": "write_sentence",
-                  "prompt_zh": "【语境推理与跨语言释义】不查词典，结合课文语境与构词线索，用准确英文写出下列跨文化主题词的含义，并简要说明推断依据（上下文线索／核心语素／近义对照）。最后查词典核对，补充一个议论文或正式写作中常用的正式搭配。",
+                  "prompt_zh": "语境推理与跨语言释义：不查词典，结合课文语境与构词线索，用准确英文写出下列跨文化主题词的含义，并简要说明推断依据（上下文线索／核心语素／近义对照）。最后查词典核对，补充一个议论文或正式写作中常用的正式搭配。",
                   "prompt_en": "These words are all in the text. Without a dictionary, read the sentence each one is in, look at the parts of the characters, and write your guess in English and what helped you guess. Then check in a dictionary.",
                   "stem_zh": [
                     "国籍",
@@ -12232,7 +12412,7 @@
                   "answer": [
                     "To study; he planned to go home when he finished.",
                     "In 1988 he was an international student, so not 华侨. After he graduated, found work and settled here while still a Chinese citizen, he was 华侨. Since 1998, when he took Australian citizenship, he has been 外籍华人.",
-                    "华裔: she was born in Melbourne, of Chinese descent, and her nationality is not Chinese.",
+                    "华裔：she was born in Melbourne, of Chinese descent, and her nationality is not Chinese.",
                     "The everyday one: in daily life people call someone who came long ago and has lived here a long time 老华侨, whatever their citizenship; in the standard sense he is now 外籍华人.",
                     "When he was young he thought 落叶归根 (he would go home when he was old); now he thinks 落地生根: his roots have grown here, though China is also his root."
                   ],
@@ -12678,8 +12858,8 @@
                     },
                     {
                       "day": 2,
-                      "task_zh": "读拓展阅读《我有两个名字》，回答后面的问题。",
-                      "task_en": "Read the extension text 'I Have Two Names' and answer its questions.",
+                      "task_zh": "读拓展阅读《校刊专访：我有两个名字，也有两条根》，回答后面的问题。",
+                      "task_en": "Read the extension text 'School Magazine Interview: Two Names, Two Roots' and answer its questions.",
                       "purpose": "HE"
                     },
                     {
@@ -12703,7 +12883,13 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "parent_card_convention": {
+                "mode": "optional_companion_card",
+                "ref_id": "CFCS_Parent_Companion_Card_B4",
+                "note_zh": "可选家庭共读提示：本单元核心练习可由学生独立完成；如需家庭互动，可配合独立的《家长伴学卡》使用，不强制听写或背诵。",
+                "note_en": "Optional home-routine tag: core exercises are student-independent. For optional family discussion, refer to the standalone Parent Companion Card (no mandatory dictation or rote recitation)."
+              }
             },
             {
               "type": "extension",
@@ -12866,8 +13052,8 @@
                   "radical": "止",
                   "etymology": {
                     "kind": "documented",
-                    "zh": "文言指示代词“这、这里”。议论文极高频书面衔接词：因此、此外、由此可见、如此、从此、至此。熟练使用“因此／由此可见／此外”可显著提升论证衔接度。",
-                    "en": "Classical 'this/here'. Essential essay cohesion markers: 因此 (therefore), 此外 (moreover), 由此可见 (from this it is clear), 如此 (thus)."
+                    "zh": "文言指示代词“这、这里”。议论文极高频书面衔接词：因此、此外、据此可知、如此、从此、至此。熟练使用“因此／据此可知／此外”可显著提升论证衔接度。",
+                    "en": "Classical 'this/here'. Essential essay cohesion markers: 因此 (therefore), 此外 (moreover), 据此可知 (from this we can tell), 如此 (thus)."
                   },
                   "compounds": [
                     {
@@ -12891,39 +13077,40 @@
               ],
               "reading": {
                 "type": "text",
-                "form": "prose",
-                "title_zh": "我有两个名字",
+                "form": "interview",
+                "title_zh": "校刊专访：我有两个名字，也有两条根",
                 "paragraphs_zh": [
-                  "我有两个名字。一个是我祖父给我起的中文名，写下来是三个字；一个是英文名，是我自己在小学的时候选的。我们家是从中国来的移民，跨过很远的海。",
-                  "那时候我上学不久，老师读我的中文名，怎么读都不对。全班都笑了，我也笑，可是我心里很难过。第二天我回家说：“我想要一个英文名。”我妈妈想了一下，说：“好。”她没有再说什么。",
-                  "后来在学校，大家叫我的都是那个英文名。老师叫，同学叫，我自己写作业的时候也写它。只有回到家，我才是那三个字。",
-                  "上个月我爷爷问我：“学校里的人，为什么不叫你的名字了？”我说：“他们读不出来。”其实他们认识的是我的英文名。爷爷说：“那你读一遍给他们听。”我没有答他。",
-                  "那天晚上，爷爷把我的中文名一个字一个字说给我听。他说，中间那个字，家里同一辈的哥哥姐姐都有；最后那个字，是他心里对我的期望：他希望我走得更远，在异乡也知道回家乡的路。我听完，很久没有说话。",
-                  "现在我还是有两个名字。可是上个星期，一个新来的同学问我：“你叫什么？”我先说了英文名，又说：“我还有一个中文名。”然后我把它读了一遍，读得很慢。他说：“再来一次。”我又读了一遍。他跟着我读，读得不太对，可是他读了。这个名字属于我，也属于我的家。"
+                  "受访者：十年级学生周同学｜采访：校刊记者",
+                  "问：你平时在学校和家里用的是同一个名字吗？",
+                  "答：不是。我有两个名字：一个是祖父起的中文名，写下来三个字；一个是小学时自己选的英文名。平时在学校大家都叫我英文名，只有回到家，家人才叫那三个中文字。",
+                  "问：当初为什么想选一个英文名呢？",
+                  "答：刚上学不久，老师念我的中文名总是念错，全班都笑了。我也跟着笑，其实心里挺难过的。第二天我就回家跟妈妈说想取个英文名，她没有追问，只是点头答应了。那之后很多年，作业本上、点名册里都只写英文名。",
+                  "问：后来是什么让你开始重新面对自己的中文名？",
+                  "答：上个月爷爷问我，为什么学校里没人叫我的中文名了，还让我“读一遍给他们听”。那天晚上他一个字一个字讲给我听：中间那个字是家里这一辈共有的，最后一个字是他对我的期望——希望我走得更远，人在异乡也记得回家的方向。",
+                  "问：现在如果新同学问你叫什么，你会怎么介绍自己？",
+                  "答：上周正好有位转学生问我。我先说了英文名，然后补充说：“我还有一个中文名。”接着我慢慢念了一遍。他听完认真地说：“再来一次，我想学对。”那一刻我觉得，这两个名字其实并不冲突。"
                 ],
                 "paragraphs_pinyin": null,
                 "after_tasks": [
                   {
-                    "zh": "“我”的两个名字是从哪里来的？",
-                    "en": "Where does each of the writer's two names come from?"
+                    "zh": "受访者的两个名字分别代表什么来历？",
+                    "en": "Where does each of the interviewee's two names come from?"
                   },
                   {
-                    "zh": "上学不久的那一天，“我”为什么想要一个英文名？",
-                    "en": "Why did the writer want an English name that day at school?"
+                    "zh": "刚上学时，是什么事情让他决定要一个英文名？",
+                    "en": "What happened early at school that made him ask for an English name?"
                   },
                   {
-                    "zh": "爷爷说，中文名的最后一个字是什么意思？",
-                    "en": "What does the grandfather say the last character of the Chinese name means?"
+                    "zh": "爷爷解释中文名里的两个字时，各自包含什么意思？",
+                    "en": "What meaning did Grandpa explain in the middle and final characters of his Chinese name?"
                   },
                   {
-                    "zh": "最后那个同学读得不太对，“我”为什么还是很高兴？",
-                    "en": "The new student doesn't say it quite right. Why is the writer glad anyway?"
-                  },
-                  {
-                    "zh": "“这个名字属于我，也属于我的家”，这句话是什么意思？",
-                    "en": "What does 'this name belongs to me, and to my family too' mean?"
+                    "zh": "文体观察：访谈的四个问题是如何一步步推进的？（从现状、过去原因、转折到今天。）",
+                    "en": "Genre check: how do the four interview questions build sequentially from current habit to past cause, turning point, and today?"
                   }
-                ]
+                ],
+                "text_type": "interview",
+                "title_en": "School Magazine Interview: Two Names, Two Roots"
               },
               "writing_task": {
                 "zh": "在双语青少年论坛发一篇帖文（260—320字）：分享一件体现你家庭文化背景的物品、习俗或语言习惯，描述它在学校与家庭之间带来的真实困惑或骄傲，最后向网友提出一个开放式问题，邀请大家留言讨论。",
@@ -12937,8 +13124,8 @@
                 "form": "forum_post",
                 "form_label_zh": "论坛帖文",
                 "form_label_en": "Reflective Forum Post",
-                "title_zh": "两种语言，两套视角：我是“夹在中间”还是“多了一扇窗”？",
-                "title_en": "Two Languages, Two Lenses: Caught in the Middle or Gifted an Extra Window?",
+                "title_zh": "从不敢打开饭盒到朋友求带饭：梅菜肉包教会我的事",
+                "title_en": "From Hiding My Lunchbox to Friends Asking for Buns: What Steamed Pork Buns Taught Me",
                 "paragraphs_zh": [
                   "姐妹兄弟们，你们有没有在学校打开饭盒的瞬间突然犹豫过？",
                   "我上小学时天天带奶奶包的梅菜肉包，结果有次被同桌盯了半天，小声问：“这黑黑的是什么？”那天回家我就跟妈说：“明天给我换火腿三明治吧。”",
@@ -13073,6 +13260,29 @@
             "VC2LC10C04",
             "VC2LC10C05",
             "VC2LC10U04"
+          ],
+          "spiral_links": [
+            {
+              "prior_item": "名字",
+              "prior_type": "word",
+              "source_ref": "B1U1",
+              "b4_extension": "中文名与英文名 / 辈分字 / 身份认同",
+              "bridge_note_en": "Revisits Unit 1 Day 1 word 名字 (B1) at Year 10 depth to explore bilingual identity and belonging."
+            },
+            {
+              "prior_item": "家人",
+              "prior_type": "word",
+              "source_ref": "B1U2",
+              "b4_extension": "移民三代 / 祖孙期望 / 侨乡记忆",
+              "bridge_note_en": "Expands immediate family (家人, B1) into intergenerational migration and cultural roots (B4)."
+            },
+            {
+              "prior_item": "澳大利亚",
+              "prior_type": "word",
+              "source_ref": "B1U1",
+              "b4_extension": "新金山 / 华裔社区 / 跨文化身份",
+              "bridge_note_en": "Connects introductory place name 澳大利亚 (B1) to Victorian goldfields heritage and identity (B4)."
+            }
           ]
         },
         {
@@ -13105,8 +13315,8 @@
               ],
               "say_prompts": [
                 {
-                  "zh": "上一课你写的《我是哪里人》，你怎么说自己的身份？你的家乡在哪里？",
-                  "en": "In the piece you wrote last unit, how did you describe your own identity? Where is your home town?"
+                  "zh": "上一课你读过《你是哪里人》，也写过关于名字和身份的文章。你怎么看自己的身份？你觉得你的家乡在哪里？",
+                  "en": "In the last unit you read 'Where Are You From?' and wrote about names and identity. How do you see your own identity? Where do you feel your home town is?"
                 },
                 {
                   "zh": "你觉得自己是哪里人？为什么？",
@@ -13117,8 +13327,8 @@
                   "en": "In your favourite song, which line of the words do you still remember today?"
                 },
                 {
-                  "zh": "用上面的词，说三句话。每一句至少用一个。",
-                  "en": "Use the words above: three sentences, at least one word in each."
+                  "zh": "从本课词汇中任选三个，口头评析一句你喜欢的诗句、歌词或艺术作品。",
+                  "en": "Pick three words above and briefly comment on a poem line, lyric, or artwork you like."
                 }
               ],
               "find_task": {
@@ -13243,8 +13453,8 @@
                   "en": "Does the third line say the old work has gone bad, or something else?"
                 },
                 {
-                  "zh": "读三遍：第一遍慢，第二遍快，第三遍不看书。",
-                  "en": "Read it three times: slowly, then quickly, then without looking."
+                  "zh": "读三遍：第一遍读清对比与转折；第二遍重读“江山”“各领”；第三遍试着脱稿朗诵，读出自信的语气。",
+                  "en": "Read three times: clearly bring out the contrast; emphasise 江山 and 各领; recite confidently from memory on the third."
                 }
               ],
               "appreciation_prompt": {
@@ -13574,7 +13784,7 @@
                   "radical": "羊",
                   "etymology": {
                     "kind": "documented",
-                    "zh": "甲骨文的“美”画的是一个人站着，头上戴着长长的羽毛。古时候只有跳舞的人、行大礼的人才这样打扮，看的人都看住了——所以“美”是“好看”。",
+                    "zh": "甲骨文的“美”画的是一个人站着，头上戴着长长的羽毛。古时候只有跳舞的人、行大礼的人才这样打扮，看的人都看入迷了——所以“美”是“好看”。",
                     "en": "In the oracle-bone script 美 draws a standing figure wearing tall plumes on the head. Only dancers and those at great ceremonies were dressed like that, and people could not look away: hence 美, beautiful."
                   },
                   "compounds": [
@@ -14037,11 +14247,20 @@
               "type": "culture",
               "glossed": [
                 {
-                  "zh": "借景说情",
+                  "zh": "借景抒情",
                   "pinyin": "jièjǐng shūqíng",
                   "en": "to speak of feeling through a scene rather than in one's own voice"
                 }
-              ]
+              ],
+              "register_contrast": {
+                "title_zh": "口语与书面语 · 跨文化对比",
+                "spoken_zh": "这首诗没什么难词，可是读着挺扎心的。",
+                "spoken_en": "This poem has no fancy words, but it really hits home.",
+                "formal_zh": "这首短诗语言朴素却情感真挚，留白处尤为动人。",
+                "formal_en": "This short poem uses plain language yet conveys sincere emotion, with its restraint especially moving.",
+                "intercultural_note_zh": "英文赏析常直接夸赞“strong imagery”；中文审美更看重“朴素”“真挚”和“留白”——话不必说满，留出想象空间。",
+                "intercultural_note_en": "English commentary often praises vivid imagery directly; Chinese aesthetics also prize 留白 (restraint/empty space) and 朴素 (plain sincerity) that let readers feel the rest."
+              }
             },
             {
               "type": "exercises",
@@ -14115,7 +14334,7 @@
                   ],
                   "stem_zh": [
                     "月亮像一只小船，挂在天上。＿＿",
-                    "妈妈的头发白了，手上的口子也多了。＿＿",
+                    "妈妈的头发白了，手上的裂口也多了。＿＿",
                     "春眠不觉晓，处处闻啼鸟。＿＿",
                     "画上只有一只小船，四周都是白的。＿＿",
                     "老师的话是一盏灯。＿＿",
@@ -14649,7 +14868,13 @@
                   ]
                 }
               ],
-              "type": "take_home"
+              "type": "take_home",
+              "parent_card_convention": {
+                "mode": "optional_companion_card",
+                "ref_id": "CFCS_Parent_Companion_Card_B4",
+                "note_zh": "可选家庭共读提示：本单元核心练习可由学生独立完成；如需家庭互动，可配合独立的《家长伴学卡》使用，不强制听写或背诵。",
+                "note_en": "Optional home-routine tag: core exercises are student-independent. For optional family discussion, refer to the standalone Parent Companion Card (no mandatory dictation or rote recitation)."
+              }
             },
             {
               "type": "extension",
@@ -14843,9 +15068,9 @@
                   "学校要出一本小书，每班选三篇。我想写一首诗。",
                   "第一次我写了八行，没有押韵，用的都是别人的比喻：里面有“美丽”，有“天上的星”，有“心里的歌”。我自己读了一遍，觉得很好看。王老师看完，什么也没有说，只问了我一句：“这首诗里，哪一样是你自己看见的？”我说不出来。那八行字，我一样也没有真的看见过。",
                   "王老师说：“回去看一样东西，看很久，再写。”",
-                  "那个星期六，我在家里看我奶奶的手。她在给我做饭，水很冷，她的手是红的。她的手背上有一道白，很长，是很多年前做饭的时候留下的。这只手我从小就看见，从来没有想过它有什么好看。可是那天我第一次看了很久，看到我自己也说不出话来。",
+                  "那个星期六，我在家里看我奶奶的手。她在给我做饭，水很冷，她的手是红的。她的手背上有一道长长的白疤，是很多年前做饭时烫伤留下的。这只手我从小就看见，从来没有想过它有什么好看。可是那天我第一次看了很久，看到我自己也说不出话来。",
                   "后来我写了四行：奶奶的手在水里／比水还红／那一道白不说话／它记得的事比我多。",
-                  "只有四行，没有“美丽”，也没有“星”，一个好看的词也没有。可是我重读到第四行，鼻子一酸，很久没有翻页。",
+                  "只有四行，没有“美丽”，也没有“星”，一个好看的词也没有。可是我重读到第四行，鼻子一酸，半天没再往下读。",
                   "王老师把这四行放进了那本小书。她说：“你写的不是好词，是你看见的。看见了再写，写出来的才是你的。”",
                   "现在我还是写得不好。可是我知道该从哪儿下手：先看，看很久，再写下你真的看见的那一样。"
                 ],
@@ -14864,14 +15089,16 @@
                     "en": "Where did the pale mark come from? The writer had seen it since childhood — why could it be written only that day?"
                   },
                   {
-                    "zh": "四行诗里，“我”自己重读到第四行时眼眶湿润了、声音哽咽了。你想那是为什么？",
+                    "zh": "“我”重读到第四行时，为什么会“鼻子一酸，半天没再往下读”？",
                     "en": "The writer cannot get past the fourth line of their own poem. Why do you think that is?"
                   },
                   {
                     "zh": "你身边有没有一样你天天看见、可是从来没有看过很久的东西？说一说。",
                     "en": "Is there something you see every day and have never really looked at? Say what it is."
                   }
-                ]
+                ],
+                "text_type": "prose",
+                "title_en": "The First Poem I Wrote"
               },
               "writing_task": {
                 "zh": "为《校园文学集》写一篇短故事（280—340字），题目自拟：围绕一件天天看见却有独特痕迹的普通物品展开情节（避免只写“美丽”“好看”等空泛形容词），写出至少一个无人察觉的细节，并用留白式结尾呼应主题。",
@@ -15030,6 +15257,29 @@
             "VC2LC10C04",
             "VC2LC10C05",
             "VC2LC10U03"
+          ],
+          "spiral_links": [
+            {
+              "prior_item": "画画",
+              "prior_type": "word",
+              "source_ref": "B2U4",
+              "b4_extension": "山水画 / 留白 / 艺术观察",
+              "bridge_note_en": "Elevates childhood hobby 画画 (B2) into aesthetic concepts like 留白 (negative space) in B4."
+            },
+            {
+              "prior_item": "写",
+              "prior_type": "char",
+              "source_ref": "B1U7(ext)",
+              "b4_extension": "写诗 / 押韵与比喻 / 真实观察",
+              "bridge_note_en": "Progresses from classroom writing (写, B1) to literary craft and evocative imagery (B4)."
+            },
+            {
+              "prior_item": "书",
+              "prior_type": "word",
+              "source_ref": "B1U7",
+              "b4_extension": "书法 / 唐诗宋词 / 文学作品",
+              "bridge_note_en": "Expands classroom object 书 (B1) to the wider literary and calligraphic tradition (B4)."
+            }
           ]
         },
         {
@@ -15074,8 +15324,8 @@
                   "en": "Have you ever spoken in front of a lot of people? What was going on inside you that time?"
                 },
                 {
-                  "zh": "用上面的词，说三句话。每一句至少用一个。",
-                  "en": "Use the words above: three sentences, at least one word in each."
+                  "zh": "从本课词汇中任选三个，口头做一个半分钟的小开场，引出你想讲的话题。",
+                  "en": "Pick three words above and deliver a 30-second opening that introduces a topic you care about."
                 }
               ],
               "find_task": {
@@ -15228,8 +15478,8 @@
                   "en": "Who are the last two lines spoken to, and what does the speaker want for him?"
                 },
                 {
-                  "zh": "读三遍：第一遍慢，第二遍快，第三遍不看书。",
-                  "en": "Read it three times: slowly, then quickly, then without looking."
+                  "zh": "读三遍：第一遍感受送别的豪迈宽慰；第二遍放亮“莫愁”“天下”；第三遍试着脱稿朗诵。",
+                  "en": "Read three times: feel the bracing encouragement of the farewell; brighten your voice at 莫愁 and 天下; recite from memory on the third."
                 }
               ],
               "appreciation_prompt": {
@@ -15379,7 +15629,7 @@
                   "radical": "心",
                   "etymology": {
                     "kind": "documented",
-                    "zh": "繁体“總”，本指束拢散丝。高频写作词：总结、总之、总体、汇总、归根结底。收尾衔接提醒：演讲和议论文结尾用“总而言之”“综上所述”，比单用“总结一下”更显正式。",
+                    "zh": "繁体“總”，本指束拢散丝。高频写作词：总结、总之、总体、汇总、说到底。收尾衔接提醒：演讲和议论文结尾用“总而言之”“综上所述”，比单用“总结一下”更显正式。",
                     "en": "Traditional 總 ('gather loose silk threads'). Discourse closers: 总而言之, 综上所述, 总体而言 (more formal than 总结一下)."
                   },
                   "compounds": [
@@ -15409,7 +15659,7 @@
                   "radical": "纟",
                   "etymology": {
                     "kind": "documented",
-                    "zh": "繁体“結”，本指绳结收束。多音提醒：jié（总结、结束、结果、结构）vs jiē（结果子、结实）。议论文核心搭配：结构严谨、首尾呼应、归根结底。",
+                    "zh": "繁体“結”，本指绳结收束。多音提醒：jié（总结、结束、结果、结构）vs jiē（结果子、结实）。议论文核心搭配：结构严谨、首尾呼应、究其根本。",
                     "en": "Traditional 結. Multi-reading alert: jié (总结 summary, 结束 end, 结构 structure) vs jiē (结果子 bear fruit, 结实 sturdy)."
                   },
                   "compounds": [
@@ -16054,7 +16304,16 @@
                   "pinyin": "zhī",
                   "en": "literary possessive particle: of"
                 }
-              ]
+              ],
+              "register_contrast": {
+                "title_zh": "口语与书面语 · 跨文化对比",
+                "spoken_zh": "上去之前我超紧张，怕说不好丢人。",
+                "spoken_en": "I'm super nervous before going on stage—scared of messing up.",
+                "formal_zh": "登台前我难免紧张，但只要立足真实经历、把握停顿，便能赢得听众共鸣。",
+                "formal_en": "Some nervousness before speaking is natural; grounding a talk in real experience and clear pauses wins audience rapport.",
+                "intercultural_note_zh": "澳式演讲重视轻松互动和幽默开场；中文传统曲艺（如说书、相声）同样讲究“气口”与故事钩子——两者在“真诚沟通”上其实相通。",
+                "intercultural_note_en": "Australian talks favour relaxed rapport and a light hook; traditional Chinese storytelling also relies on breath pauses (气口) and narrative openings—both prize authentic connection."
+              }
             },
             {
               "type": "exercises",
@@ -16126,13 +16385,13 @@
                   "purpose": "SP",
                   "skill": "听说",
                   "stream": "L",
-                  "prompt_zh": "重音放的地方不一样，意思也不一样。两个人一组：A 读下面的句子，把重音放在【】里的词上；B 合上书听，说出 A 想强调什么。最后用你演讲里的一句话，试一试把重音放在不同的地方。",
-                  "prompt_en": "Where the stress falls changes the meaning. In pairs: A reads each sentence, stressing the word in 【】; B listens with the book closed and says what A is stressing. Then try one sentence from your own talk with the stress in different places.",
+                  "prompt_zh": "重音放的地方不一样，意思也不一样。两个人一组：A 读下面的句子，把重音放在「」里的词上；B 合上书听，说出 A 想强调什么。最后用你演讲里的一句话，试一试把重音放在不同的地方。",
+                  "prompt_en": "Where the stress falls changes the meaning. In pairs: A reads each sentence, stressing the word in 「」; B listens with the book closed and says what A is stressing. Then try one sentence from your own talk with the stress in different places.",
                   "stem_zh": [
-                    "【我】今天给奶奶拜年了。",
-                    "我【今天】给奶奶拜年了。",
-                    "我今天给【奶奶】拜年了。",
-                    "我今天给奶奶【拜年】了。"
+                    "「我」今天给奶奶拜年了。",
+                    "我「今天」给奶奶拜年了。",
+                    "我今天给「奶奶」拜年了。",
+                    "我今天给奶奶「拜年」了。"
                   ],
                   "answer": [
                     "（B 说得出强调的是谁、什么时候、给谁、做什么，就可以。）"
@@ -16657,8 +16916,8 @@
                     },
                     {
                       "day": 2,
-                      "task_zh": "读拓展阅读《我不敢的那一年》，回答后面的问题。",
-                      "task_en": "Read the extension text 'The Year I Didn't Dare' and answer its questions.",
+                      "task_zh": "读拓展阅读《校刊专栏：上台之前，我学会了数三下》，回答后面的问题。",
+                      "task_en": "Read the extension text 'School Magazine Column: Before Stepping On Stage, I Learned to Count to Three' and answer its questions.",
                       "purpose": "HE"
                     },
                     {
@@ -16682,7 +16941,13 @@
                   ]
                 }
               ],
-              "type": "take_home"
+              "type": "take_home",
+              "parent_card_convention": {
+                "mode": "optional_companion_card",
+                "ref_id": "CFCS_Parent_Companion_Card_B4",
+                "note_zh": "可选家庭共读提示：本单元核心练习可由学生独立完成；如需家庭互动，可配合独立的《家长伴学卡》使用，不强制听写或背诵。",
+                "note_en": "Optional home-routine tag: core exercises are student-independent. For optional family discussion, refer to the standalone Parent Companion Card (no mandatory dictation or rote recitation)."
+              }
             },
             {
               "type": "extension",
@@ -16725,7 +16990,7 @@
                   "radical": "辛",
                   "etymology": {
                     "kind": "documented",
-                    "zh": "繁体“辯”，从言（以言辞析理）。高频词：辩论、辩解、争辩、明辨是非。高危易混字组：“辩”（言辞辩论）vs “辨”（分辨、辨别，从刀/瓜，重区分）vs “瓣”（花瓣，从瓜）vs “辫”（辫子，从糸）。",
+                    "zh": "繁体“辯”，从言（以言辞析理）。高频词：辩论、辩解、争辩、明辨是非。高危易混字组：“辩”（言辞辩论，从言）vs “辨”（分辨、辨别，从刀／刂，重区分）vs “瓣”（花瓣，从瓜）vs “辫”（辫子，从糸）。",
                     "en": "Traditional 辯. Classic high-stakes quartet: 辩 (debate, 言) vs 辨 (distinguish/identify) vs 瓣 (petal, 瓜) vs 辫 (braid, 糸)."
                   },
                   "compounds": [
@@ -16870,39 +17135,36 @@
               ],
               "reading": {
                 "type": "text",
-                "form": "prose",
-                "title_zh": "我不敢的那一年",
+                "form": "article",
+                "title_zh": "校刊专栏：上台之前，我学会了数三下",
                 "paragraphs_zh": [
-                  "小的时候，我最怕的一件事就是站在众人面前发言。老师问问题，我心里有答案，可是我不敢说。有一次老师叫我，我站起来，一句话说了三遍，都没有说完。下课以后，我一个人在门口站了很久。",
-                  "那一年过去了。第二年，学校要每个人说一分钟：说一样你会做的事。我想了三天。我不会跳舞，也不会画画。最后我写了一份稿子：我会给我弟弟讲故事。",
-                  "那一天我上去，手是冷的。我停了一下。我先说了一句：“我弟弟四岁，他每天晚上要听三个故事，一个也不能少。”台下的几十个人都被吸引住了。台下有人笑了。他们笑的时候，我心里那块石头一下子落了地。我又说了三句，一分钟就到了。",
-                  "我下来的时候，我明白了一件事：我怕的不是说话，我怕的是说得不好。可是那天我也没有说得多好——我说得很慢，中间还停了两次。他们还是听完了。",
-                  "后来我才知道，听的人要的不是好，是真。你说的是你自己的事，你说得慢一点，也没有人走开——他们等你。",
-                  "现在我还是紧张。上去以前，我还是要在心里数三下。可是我不再想“我会不会说得不好”了。我想的是别的一件事：这三分钟，我要给他们的是什么？"
+                  "文／十年级 沈嘉琪｜校园表达专栏",
+                  "从小到大，我最怕的就是站在全班面前发言。老师提问时，我心里明明有答案，嘴却像被粘住了一样。有一次被点到名字，我站起来结结巴巴把同一句话说了三遍都没说完，下课后一个人躲在走廊里脸红了半天。",
+                  "转折出现在第二年的口语展示。老师要求每人上台讲一分钟自己拿手的事。我想了三天，既不会跳舞也不会画画，最后只好写了一份稿子：我会给四岁的弟弟讲故事。上台那天手心冰凉，我深吸一口气，先说了第一句：“我弟弟四岁，每天晚上要听三个故事，一个也不能少。”台下几十个人一下子安静下来，接着有人会心地笑了——那不是嘲笑，而是被故事吸引住了。",
+                  "走下讲台时，我忽然想明白两件事。第一，我们害怕的往往不是“开口”，而是“怕说得不够好”；那天我语速不快，中间还停顿了两次，听众依然认真听到了最后。第二，真正打动听众的不是华丽的词藻，而是真诚——只要讲的是你自己的真实经历，慢一点也没有人会急着走开。",
+                  "现在的我上台前还是会紧张，还是习惯在心里默默数三下。但我不再反复追问“我会不会出错”，而是换一个问题问自己：这三分钟，我想留给大家什么？"
                 ],
                 "paragraphs_pinyin": null,
                 "after_tasks": [
                   {
-                    "zh": "“我”小的时候最怕的是什么事？那一次站起来，出了什么问题？",
-                    "en": "What did the writer fear most as a child, and what went wrong the time they stood up?"
+                    "zh": "作者小时候上台发言遇到过什么尴尬的经历？",
+                    "en": "What embarrassing experience did the writer have speaking up as a child?"
                   },
                   {
-                    "zh": "第二年学校要每个人做什么？“我”最后选了说哪一样？",
-                    "en": "What did the school ask everyone to do the next year, and what did the writer choose?"
+                    "zh": "第二年做一分钟展示时，作者选了什么题目？哪一句话抓住了听众？",
+                    "en": "What topic did the writer pick for the one-minute talk, and which opening line caught the audience's attention?"
                   },
                   {
-                    "zh": "下面的人笑了。“我”为什么不但不难过，心里的石头反而落了地？",
-                    "en": "People laughed. Why does that make the writer feel lighter rather than worse?"
+                    "zh": "作者从这次经历里总结出了哪两条演讲心得？",
+                    "en": "What two speaking insights does the writer share in the column?"
                   },
                   {
-                    "zh": "“我怕的不是说话，我怕的是说得不好”——这两样有什么不一样？",
-                    "en": "'What I feared was not speaking but speaking badly' — what is the difference between the two?"
-                  },
-                  {
-                    "zh": "最后“我”想的是“这三分钟，我要给他们的是什么”。这和一开始想的有什么不一样？",
-                    "en": "At the end the writer asks what these three minutes are going to give people. How is that different from what they asked at the start?"
+                    "zh": "文体观察：作为一篇校刊专栏，结尾用了一个什么问题来启发读者？",
+                    "en": "Genre check: what closing question does this school magazine column leave the reader with?"
                   }
-                ]
+                ],
+                "text_type": "article",
+                "title_en": "School Magazine Column: Before Stepping On Stage, I Learned to Count to Three"
               },
               "writing_task": {
                 "zh": "在学校高年级集会上发表一篇演讲（280—340字）：结合自己或身边人一次公开表达（紧张、失误或突破）的经历，说服同学“真正的表达力不是完美无错，而是真诚连接”，提出一条他们明天就能尝试的小行动。",
@@ -16916,8 +17178,8 @@
                 "form": "speech",
                 "form_label_zh": "说服演讲",
                 "form_label_en": "Persuasive Speech",
-                "title_zh": "别怕“说错”：真正的表达力从倾听开始",
-                "title_en": "Don't Fear Missteps: Real Eloquence Begins With Listening",
+                "title_zh": "别怕“说错”：先开口，听众愿意等你",
+                "title_en": "Don't Fear Missteps: Speak First, and the Audience Will Wait for You",
                 "paragraphs_zh": [
                   "各位老师、同学们，大家好！",
                   "还记得七年级那次朗诵比赛吗？我背了整整两个星期，结果站上台，灯一照，脑子里“嗡”的一声——第一句就忘了。",
@@ -17036,6 +17298,29 @@
             "VC2LC10C03",
             "VC2LC10C05",
             "VC2LC10U02"
+          ],
+          "spiral_links": [
+            {
+              "prior_item": "说话",
+              "prior_type": "word",
+              "source_ref": "B2U2",
+              "b4_extension": "公开演讲 / 气口与停顿 / 真诚表达",
+              "bridge_note_en": "Elevates everyday 说话 (B2) to structured public speaking and rhetorical delivery (B4)."
+            },
+            {
+              "prior_item": "故事",
+              "prior_type": "word",
+              "source_ref": "B3U5",
+              "b4_extension": "讲故事作为演讲钩子 / 说书艺术",
+              "bridge_note_en": "Recycles B3 narrative term 故事 as an engaging opening strategy in persuasive speeches."
+            },
+            {
+              "prior_item": "怕",
+              "prior_type": "word",
+              "source_ref": "B3U5",
+              "b4_extension": "克服怯场 / 自信表达 / 心理准备",
+              "bridge_note_en": "Transforms basic emotion word 怕 (B3) into reflective discussion of stage fright and resilience."
+            }
           ]
         }
       ],
@@ -22703,7 +22988,7 @@
             {
               "unit": 6,
               "title_zh": "九月九日忆山东兄弟",
-              "title_en": "Thinking of My Brothers in Shandong on the Double Ninth",
+              "title_en": "Thinking of My Brothers East of the Mountains on the Double Ninth",
               "author": "王维",
               "dynasty": "唐",
               "kind": "classical",
@@ -24020,7 +24305,7 @@
                 {
                   "unit": 6,
                   "title_zh": "九月九日忆山东兄弟",
-                  "title_en": "Thinking of My Brothers in Shandong on the Double Ninth",
+                  "title_en": "Thinking of My Brothers East of the Mountains on the Double Ninth",
                   "author": "王维",
                   "dynasty": "唐"
                 },
@@ -24944,5 +25229,21 @@
         }
       }
     }
-  ]
+  ],
+  "series_conventions": {
+    "version": "v8-ceiling-redesign",
+    "anchor_role": "Book 4 Year 10 -> senior secondary top-down ceiling anchor",
+    "extension_reading_genre_mix": {
+      "U1": "letter",
+      "U2": "forum_post",
+      "U3": "notice",
+      "U4": "prose",
+      "U5": "email",
+      "U6": "interview",
+      "U7": "prose",
+      "U8": "article"
+    },
+    "spiral_links_policy": "Programmatically verified against B1-B3 taught core/extension characters and vocabulary rows.",
+    "home_routine_policy": "Standalone optional Parent Companion Card convention; no scattered mandatory dictation phrasing."
+  }
 }

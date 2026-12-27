@@ -1,0 +1,87 @@
+{
+  "filename": "book1_v7_4_illustrated.pdf",
+  "source_content": "content_b1.json (v7.4)",
+  "source_content_sha256": "0bc14eb5ecee54ccf88d9c2067cab55636d81cbc82810c2c716403964bb009a1",
+  "renderer": "render_design_v7_4_patched.py (unmodified)",
+  "total_pages": 157,
+  "total_bytes": 58049020,
+  "md5": "d417f2fccf8a1cacc22135b89b9f5998",
+  "sha256": "b5f3e455beb51138d52bc677848026cb8bd87a42d6019f92b3dc239e011659f9",
+  "chunk_size_limit": "5 MiB (5,242,880 bytes)",
+  "chunk_count": 12,
+  "reassemble_command": "cat book1_v7_4_illustrated.part_* > book1_v7_4_illustrated.pdf && sha256sum book1_v7_4_illustrated.pdf",
+  "chunks": [
+    {
+      "order": 0,
+      "name": "book1_v7_4_illustrated.part_00",
+      "bytes": 5242880,
+      "md5": "54647aba1da6d6c28166a710d91dd400"
+    },
+    {
+      "order": 1,
+      "name": "book1_v7_4_illustrated.part_01",
+      "bytes": 5242880,
+      "md5": "91eee456a453fe7594c1c5503108d190"
+    },
+    {
+      "order": 2,
+      "name": "book1_v7_4_illustrated.part_02",
+      "bytes": 5242880,
+      "md5": "7cee698b887260d192d5f8ba992bbedc"
+    },
+    {
+      "order": 3,
+      "name": "book1_v7_4_illustrated.part_03",
+      "bytes": 5242880,
+      "md5": "df8aba9ebe58f9b6b3fb879f4e93986b"
+    },
+    {
+      "order": 4,
+      "name": "book1_v7_4_illustrated.part_04",
+      "bytes": 5242880,
+      "md5": "586e708ce4184417347301955d55250e"
+    },
+    {
+      "order": 5,
+      "name": "book1_v7_4_illustrated.part_05",
+      "bytes": 5242880,
+      "md5": "cd3fb4e047a7857e2329ffa2693178c5"
+    },
+    {
+      "order": 6,
+      "name": "book1_v7_4_illustrated.part_06",
+      "bytes": 5242880,
+      "md5": "93ff88f96a937d5d2be154ef2df76575"
+    },
+    {
+      "order": 7,
+      "name": "book1_v7_4_illustrated.part_07",
+      "bytes": 5242880,
+      "md5": "b37bdee8f850a74dcf2847b11a31a974"
+    },
+    {
+      "order": 8,
+      "name": "book1_v7_4_illustrated.part_08",
+      "bytes": 5242880,
+      "md5": "ba52c21ee9c6c05606a7d7fe66039963"
+    },
+    {
+      "order": 9,
+      "name": "book1_v7_4_illustrated.part_09",
+      "bytes": 5242880,
+      "md5": "2419950d50c37e1376fd63141104fdb3"
+    },
+    {
+      "order": 10,
+      "name": "book1_v7_4_illustrated.part_10",
+      "bytes": 5242880,
+      "md5": "be9055f9f393588075a0675858ad5d18"
+    },
+    {
+      "order": 11,
+      "name": "book1_v7_4_illustrated.part_11",
+      "bytes": 377340,
+      "md5": "3ebfdab39826eaf52167058c4c8f2a5e"
+    }
+  ]
+}
