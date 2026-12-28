@@ -8,6 +8,8 @@ The designed student editions of the 中文课本 series, built from `textbooks/
 |---|---|
 | `DESIGN_SYSTEM.md` | The series design system (round 2, layout round 3 and its fix rounds: §0a–§0d, run 4: §0e, run 6: §0f): band colours, covers, the Kaiti rule, the rainbow stroke cell, dense grids, size classes, page budgets. |
 | `render_design.py` | The layout script. Reads the content, the book's manifest and the stroke data; writes the book's HTML and PDF. Imports helpers from `../render_r5.py` and `../pinyin_align.py` (never changes them). |
+| `item_fields_check.py` | Reads the finished HTML back (print design of Book 1, reading edition of all four books) and fails when a student-facing field of the content is not on the page, or a listening script is. Must be 0. |
+| `trim_a4.py` | `trim_a4.py IN.pdf OUT.pdf`: an A4 copy of a design PDF without its bleed (every page box set to the TrimBox). |
 | `strokes/stroke-data.json` | Stroke outlines and medians for every card character in the four books (Make Me a Hanzi via hanzi-writer-data, Arphic Public License, `strokes/ARPHICPL.TXT`). |
 | `reference_original/` | The original design (covers, `assets/stroke-cell.js`, `assets/textbook.css`): reference only. |
 | `bookN/CHARACTERS.md` | Cast sheet for the illustrators of Book N. |
@@ -28,7 +30,7 @@ After adding or changing a picture, make its print copy first: `python3 textbook
 From the repository root (`--book` defaults to 1):
 
 ```bash
-/home/user/venv-py/bin/python textbooks/design/render_design.py --book 1              # fill planner + HTML + PDF (about 10 min)
+/home/user/venv-py/bin/python textbooks/design/render_design.py --book 1              # fill planner + HTML + PDF (about 10 min; add --slots to write the printed picture slots into the manifest)
 /home/user/venv-py/bin/python textbooks/design/render_design.py --book 4              # fill planner + HTML + PDF (about 7 min)
 /home/user/venv-py/bin/python textbooks/design/render_design.py --book 4 --html-only  # HTML only from the saved plan (about 1 min: cards, items and boxes are measured first)
 /home/user/venv-py/bin/python textbooks/design/render_design.py --book 1 --from-plan  # HTML + PDF from the saved plan, no planner run (about 3 min; e.g. after a new picture)
@@ -53,6 +55,10 @@ Each run prints:
 - **slots the fill planner resized** (layout review 3): the openers it cut and the insets it printed one size up, with their printed slot in pixels, and a warning when the manifest's `slot_px` does not match (update the manifest and the prompt package, then the picture pack).
 
 **Fill planner (layout round 3).** Before the PDF, a full run lays each unit out alone (four at a time), finds every page that ends more than 26 mm short (4 mm inside the 30 mm rule, since a measure of the ink finds a page 1–3 mm shorter than the box tree) and makes the smallest in-order change that fills it (DESIGN_SYSTEM §4.2: steps 0–7, from cutting the opener picture to growing the unit's last writing grid), repeating until nothing changes. The decisions are written to `bookN/layout_plan.json`; `--html-only` reads that file, so the HTML is byte-identical with or without a PDF run, and twice in a row. `--units` skips the planner.
+
+**The planner since round 10, second pass.** Each unit is planned to its end in its own process. The pages are planned 3 mm shorter than they print (`SPARE_MM`), and the plan records the element that opens each page (`pb-…`), so a word more or less in the content moves no page. If a unit no longer has the number of pages its plan was made for (`np-N`), a `--from-plan` run says `PLAN OUT OF DATE`, frees that unit's page breaks and prints; run the planner again. After any change that adds or removes an item, run the full command.
+
+**Room to work in.** Where a prompt tells the child to draw, tally or number, the page has the room for it: `SPACES` in `render_design.py` lists these items by a phrase of the Chinese prompt (drawing box, tally table, faces, number boxes, schoolbag outline). The run prints `CHECK FAILS` when a phrase no longer matches exactly one item, i.e. when the prompt was reworded: change the phrase there.
 
 **Readings on characters not yet taught (round 10, John 28 Dec 2026).** Books 1–2 print a reading on every occurrence of a character the book has not taught by that unit, page furniture included. The rule and the readings live in `../page_ruby.py` (which reads `../page_readings.py`); here `zh()` and `hz()` set them, `furn()` and `tag2()` do headings, labels and tags, and `kai_wrap()` puts pinyin after Chinese quoted in English and catches anything no builder set (the run prints a line when it does). Radicals are named from `../radical_names.json`. Check the HTML with `python3 textbooks/page_reading_check.py --book 1 textbooks/design/book1/book1_design.html`: it must be at 0. Books 3–4 of the print design do not carry the per-unit first-occurrence readings yet; the reading edition does.
 

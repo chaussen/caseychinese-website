@@ -19,6 +19,19 @@ John's rulings of 28 Dec 2026, and how the page carries them.
 | Review | `recognise_chars` in their own dashed row, without readings: "Read each one. Not sure? Look it up at the back." |
 | Kai font | LXGW WenKai (§3.2). |
 
+Second pass (28 Dec 2026), exercise pages of Books 1–2:
+
+| Matter | On the page |
+|---|---|
+| Every field prints | Each item prints every student-facing field it has, with its pinyin; the word stands under each picture card. `item_fields_check.py` reads it back. |
+| 画一画 | Numbered directions, then a row of words to use, then an EMPTY box at least 60 mm high; sentences to finish stand under it. Lines numbered ① in the content get a part of the box each. |
+| 排一排 with whole sentences | One a line with a box for its number; lines that carry letters keep them, with a row of boxes for the order. Eight or more cards get a number box each. |
+| Notes and cards | The greeting flush left, the text indented, the writer's name at the right. |
+| Blanks | One kind an item: boxes only when every answer is one character. Four or more ＿ make a longer line. |
+| Pictures | Up to eight picture cards in one row (20 mm floor); blank paper above and below the drawing of a wide exercise picture is not printed. |
+| Character cards | Four to a page: padding 1.7 mm, tighter lines (§7.2). |
+| Unit 1 opener | No review yet, so its key sentences stand one under the other at 20 pt. |
+
 Pinyin is never set below 7.5 pt. `ruby_layout()` now takes the kai font's real width for “ ” ‘ ’ · and the space (.35 em; it took 1 em, so readings beside a quotation mark could touch).
 
 ## 0. What changed from round 1, and why
