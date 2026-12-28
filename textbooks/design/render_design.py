@@ -1148,6 +1148,12 @@ def ext_badge():
     return f'<span class="badge-ext">{icon("stair", "ic-s")}{tag2("拓展")}</span>'
 
 
+def ext_mark():
+    """The 拓展 mark in a word list: in Books 1-2 the dashed stair alone, named once in the list's head, since the
+    mark with its pinyin does not fit beside a meaning (round 10)."""
+    return f'<span class="badge-ext badge-i">{icon("stair", "ic-s")}</span>' if S('ruby') else ext_badge()
+
+
 def stepn(k):
     """Steps (activity, recite follow-along): a plain bold numeral with a full stop, set inline on the
     first Chinese baseline (L6); the filled circle is only for exercise items."""
@@ -1561,16 +1567,19 @@ def char_circles(chars, with_py=False, cls='rcirc'):
 def say_table(sp):
     """Say-prompts two to a row; a page may break between rows (L4). The 听说 label keeps the first row
     (L3, layout review 2): it is never left alone at a page foot."""
-    cells = ['<div class="saychip">' + zh(s.get('zh'), P(s.get('pinyin')), S('body')) + en(s.get('en'), 'en-s') + '</div>' for s in sp]
+    three = len(sp) == 3
+    # three prompts share one row; the tag sits in the first prompt, so the row needs no line above it (round 10)
+    cells = ['<div class="saychip">' + zh(s.get('zh'), P(s.get('pinyin')), S('body'), lead=pill('听说') + ' ' if three and not k else '')
+             + en(s.get('en'), 'en-s') + '</div>' for k, s in enumerate(sp)]
 
     def rows(cs):
         # an odd last prompt spans both columns, never alone beside an empty one (L2, layout review 4)
         return ''.join('<tr>' + (f'<td class="sp2" colspan="2">{cs[i]}</td>' if len(cs[i:i + 2]) < 2
                                  else ''.join(f'<td>{c}</td>' for c in cs[i:i + 2])) + '</tr>'
                        for i in range(0, len(cs), 2))
-    if len(cells) == 3:
+    if three:
         # three prompts in one row, so the review and its 读写 task stay on the unit's opening page
-        return (f'<div class="keepgrp">{pill("听说")}<table class="say-t say-3"><tr>'
+        return ('<div class="keepgrp"><table class="say-t say-3"><tr>'
                 + ''.join(f'<td>{c}</td>' for c in cells) + '</tr></table></div>')
     first = f'<div class="keepgrp">{pill("听说")}<table class="say-t">{rows(cells[:2])}</table></div>'
     return first + (f'<table class="say-t">{rows(cells[2:])}</table>' if len(cells) > 2 else '')
@@ -1625,7 +1634,7 @@ def b_recite(b, u):
     lines = ''.join(zh(l.get('zh'), P(l.get('pinyin')), size, cls='rline', even=True) for l in b.get('lines') or [])
     left = (f'<div class="rec-title">{zh(b.get("title_zh"), P(b.get("title_pinyin")), S("text_title"), cls="rt-zh", tag="span")}'
             f'<span class="rt-en" lang="en-AU">{esc(b.get("title_en"))}</span></div>'
-            + (f'<div class="rec-meta">{hz(meta, size=10)}</div>' if meta else '')
+            + (f'<div class="rec-meta">{hz(meta, size=11)}</div>' if meta else '')
             + f'<div class="rec-lines rec-{esc(kind)}">{lines}</div>')
     side = [fig(p) for p in imgs(n, 'recite')]
     if b.get('gloss_en'):
@@ -1728,7 +1737,7 @@ def b_vocab(b, u):
         if r.get('tier') == 'L':
             cls.append('tierL')
         star = icon('star', 'ic-s vstar') if w in mk else ''
-        badge = ext_badge() if r.get('tier') == 'L' else ''
+        badge = NBSP + ext_mark() if r.get('tier') == 'L' else ''
         note = f'<div class="vnote" lang="en-AU">{esc(r["note_en"])}</div>' if r.get('note_en') else ''
         th = ''
         if thumbs:
@@ -1750,7 +1759,10 @@ def b_vocab(b, u):
     # beside the figure one column (tinted every other row); then rows of cols words, reading left to
     # right, the tint every other grid row
     rows = [row(k, r, (k % 2 == 0) if k < k0 else ((k - k0) // cols) % 2 == 0) for k, r in enumerate(rows_data)]
-    head = header('vocabulary', '<span class="bh-note" lang="en-AU">' + icon('star', 'ic-s vstar') + 'must know</span>' if mk else '', kept=False)
+    note = icon('star', 'ic-s vstar') + 'must know' if mk else ''
+    if S('ruby') and any(r.get('tier') == 'L' for r in rows_data):
+        note += ('\u2003' if note else '') + ext_mark() + ' going further'
+    head = header('vocabulary', f'<span class="bh-note" lang="en-AU">{note}</span>' if note else '', kept=False)
     out = []
     if side:
         # Unit 4: the body figure at the top of the right column; the first rows run beside it (§8).
@@ -2705,7 +2717,7 @@ def b_speaking(b, u, key=None):
     if key.endswith('c'):         # in a side-by-side pair: a short card that never breaks
         return '<div class="keepgrp">' + header('speaking', kept=False) + speak_card(b, u, key) + '</div>'
     # full width: unframed, so the model may run on to the next page between lines (L4)
-    return keep(header('speaking', kept=False), 30) + speak_card(b, u, key).replace('speakcard bx-keep', 'speakcard speak-free')
+    return keep(header('speaking', kept=False), 38 if S('ruby') else 30) + speak_card(b, u, key).replace('speakcard bx-keep', 'speakcard speak-free')
 
 
 def ican_box(b, key, cls=''):
@@ -2731,7 +2743,7 @@ def ican_box(b, key, cls=''):
 
 def b_ican(b, u=None, key=None):
     key = key or (f'ican{u["unit_number"]}' if u else 'icanback')
-    return keep(header('i_can', kept=False), 38 if S('ruby') else 26) + ican_box(b, key, 'ican-free')
+    return keep(header('i_can', kept=False), 41 if S('ruby') else 26) + ican_box(b, key, 'ican-free')
 
 
 def b_home(b, u):
@@ -2971,7 +2983,8 @@ def render_unit(u):
         fn = BLOCKS.get(t)
         if fn:
             # .block resets the running 'continued' label; .cend clears it again where the block ends
-            out.append(f'<div class="block b-{esc(t)}" id="b{n}-{esc(t)}"><div class="cstart"></div>' + fn(b, u) + '<div class="cend"></div></div>')
+            flow = ' flow' if t == 'recite' and plan(f'recflow-{n}') == 1 else ''
+            out.append(f'<div class="block b-{esc(t)}{flow}" id="b{n}-{esc(t)}"><div class="cstart"></div>' + fn(b, u) + '<div class="cend"></div></div>')
         k += 1
     out.append('</section>')
     return '\n'.join(out)
@@ -3226,7 +3239,7 @@ def appendix(ap):
     if vi:
         out.append(h2('词语索引', 'Word index') + '<div class="apx-cols">' + tbl([th('词'), 'pinyin', 'English', '', th('课')], [
             [hz(x.get('word'), 'apx-zh', beside=x.get('pinyin')), f'<span lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span>',
-             f'<span lang="en-AU">{esc(x.get("meaning_en"))}</span>', ext_badge() if x.get('tier') == 'L' else '',
+             f'<span lang="en-AU">{esc(x.get("meaning_en"))}</span>', ext_mark() if x.get('tier') == 'L' else '',
              esc(', '.join(str(k) for k in x.get('units') or []))] for x in vi], 'apx apx-voc') + '</div>')
     po = ap.get('poems') or []
     if po:
@@ -3524,6 +3537,7 @@ ol.stems > li > .tzrows.tz-out { margin-left: -%(subind)smm; }
 .pill .ic-s { color: %(ad)s; width: 3.2mm; height: 3.2mm; margin-right: .6mm; }
 .badge-ext { display: inline-block; border-radius: .6mm; padding: 0 1.4mm; border: .6pt dashed %(ink)s; color: %(ink)s; background: #fff;
              font: %(label)spt/1.45 %(HEI)s; white-space: nowrap; vertical-align: .25mm; margin-left: 1mm; text-indent: 0; }
+.badge-i { padding: 0 .3mm; margin-left: 0; } .badge-i .ic-s { margin-right: 0 !important; }
 .badge-ext .ic-s { color: %(ink)s; width: 3.2mm; height: 3.2mm; margin-right: .6mm; }
 .stn { display: inline-block; width: %(subind)smm; text-indent: 0; font: 800 %(stn_pt)spt/1 %(ENH)s; color: %(ad)s; }
 .sn { display: inline-block; width: %(subind)smm; text-indent: 0; font: bold 9pt %(ENH)s; color: %(ad)s; white-space: nowrap; }
@@ -3607,6 +3621,7 @@ table.say-3 td { width: 33.3%%; padding: 0 0 0 2mm; } table.say-3 td:first-child
 /* the break sits on the block, not on the section inside it: a review that ends within the block gap of the page
    foot pushed the block's empty start marker to the next page, which stayed blank (round 10) */
 .unit > .b-recite { break-before: page; page-break-before: always; }
+.unit > .b-recite.flow { break-before: auto; page-break-before: auto; }
 .recite-p { background: %(at)s; border: .75pt solid %(ar)s; border-radius: 2.5mm; break-inside: auto; }
 .rp-mid { padding: 0 %(pad)smm %(pad)smm; break-inside: avoid; page-break-inside: avoid; }
 .rp-mid .apprec { margin: 0; }
@@ -4572,6 +4587,12 @@ def plan_unit(n, pages, plan, notes):
                 plan[f'opart-{n}'] = 32 if S('ruby') else 20
                 tries[n] = (f'b{n}-review', True) if split else (pushed, False)
                 return _structural(plan, here, [i for f in pages for i in f['ids']], n)
+        # round 10: a review that runs over whatever the picture does (the sight row takes a row or two): 诵读 follows
+        # its last lines on that page instead of opening a page of its own, which left them alone on a page
+        if (f'b{n}-review' in here and f'b{n}-review' in there and plan.get(f'opart-{n}')
+                and not plan.get(f'recflow-{n}')):
+            plan[f'recflow-{n}'] = 1
+            return _structural(plan, here, [i for f in pages for i in f['ids']], n)
     # an inset set one size up on the last pass (step 5): kept only if everything that ended on its page
     # still ends there; otherwise taken back (-1: tried)
     bt = G.setdefault('BIGTRY', {})

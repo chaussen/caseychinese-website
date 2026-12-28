@@ -45,6 +45,10 @@ def _taught():
     return Taught()
 
 
+# words of the page furniture and the notes that no word list prints with pinyin
+MORE_WORDS = {'本书', '原创', '当代', '听说', '读写', '核心', '句型', '写作', '部首', '组词', '例句', '题目', '附录', '目录', '索引'}
+
+
 @functools.lru_cache(maxsize=None)
 def words(text):
     """Word spans of a Chinese string: the longest words the books print with pinyin, else single characters."""
@@ -54,7 +58,7 @@ def words(text):
             i += 1
             continue
         for ln in range(min(5, len(text) - i), 1, -1):
-            if text[i:i + ln] in lex:
+            if text[i:i + ln] in lex or text[i:i + ln] in MORE_WORDS:
                 break
         else:
             ln = 1

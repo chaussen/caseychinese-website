@@ -19,7 +19,7 @@ def render_text_pinyin(band, text_block):
     """True when the 课文 pinyin is printed for this band and text form."""
     if band >= MIN_RENDER_BAND:
         return False
-    if text_block.get('form') == 'prose':
+    if text_block.get('paragraphs_zh'):           # prose, diary, letter ... (Book 1 Unit 8 is a diary)
         return bool(text_block.get('paragraphs_pinyin'))
     return any(t.get('line_pinyin') for t in text_block.get('turns') or [])
 
