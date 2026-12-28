@@ -23,6 +23,7 @@ planner (fill_plan) lays every unit out and makes in-order changes until no unit
 """
 import collections
 import colorsys
+import functools
 import html as _html
 import json
 import math
@@ -563,7 +564,14 @@ def blank_html(style='line'):
         return '<span class="bl-box">' + '<span class="tz tz-in"></span>' * 3 + '</span>'
     if style == 'paren':
         return '<span class="bl-paren">（<span class="bl-gap"></span>）</span>'
+    if style == 'long':
+        return '<span class="bl-line bl-long"></span>'
     return '<span class="bl-line"></span>'
+
+
+def _blank_style(style, i, j):
+    """A run of four or more ＿ is a longer blank (我的＿＿在＿＿＿＿。): it holds two or three characters."""
+    return 'long' if style == 'line' and j - i >= 4 else style
 
 
 def _rb(base, top):
@@ -964,7 +972,7 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
                 if _in_brackets(text, i, j, sty) and parts:
                     parts.pop()            # the stem's own （ ）: the paren blank prints one pair (layout review 4)
                     j += 1
-                parts.append(blank_html(sty))
+                parts.append(blank_html(_blank_style(sty, i, j)))
                 i = j
                 continue
             parts.append(esc(text[i]))
@@ -1003,7 +1011,7 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
             if _in_brackets(text, i, j, sty) and units and units[-1][0] == 'o':
                 units.pop()                # the stem's own （ ）: the paren blank prints one pair (layout review 4)
                 j += 1
-            units.append(('b', _rb(blank_html(sty), None)))
+            units.append(('b', _rb(blank_html(_blank_style(sty, i, j)), None)))
             i = j
         elif ch.isspace():
             units.append(('sp', ' '))
@@ -1096,6 +1104,32 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
         parts.append('<span class="nw">' + ''.join(run) + '</span>')
     body = ''.join(parts)
     return f'<{tag} class="zh rp {kc} {cls}" lang="zh-Hans">{lead}{body}</{tag}>'
+
+
+def zh_lines(text, py=None, size=None, cls='', lead='', row=False):
+    """A stem that holds full-width spaces where its lines break (render_r5.text_lines): one paragraph a line,
+    the writer's name at the end of a message at the right. row: lines that start A, B (two sentences to choose
+    from) stand side by side in columns, so that the A's and the B's of a list line up."""
+    lines = r5.text_lines(text)
+    if len(lines) < 2:
+        return zh(text, py, size, cls=cls, lead=lead)
+    al = align(text, py) if py else None
+    pys, pos, starts = [], 0, []
+    for x in lines:
+        a = text.index(x, pos)
+        pos = a + len(x)
+        starts.append((a, pos))
+    for a, b in starts:
+        here = [(s, e) for i, s, e in al if a <= i < b] if al else []
+        nxt = min((s for i, s, _ in al if i >= b), default=len(py)) if al else 0
+        pys.append(py[here[0][0]:nxt].strip() if here else None)
+    if row and all(re.match(r'[A-Z]\s', x) for x in lines):
+        w = round(100 / len(lines), 2)
+        return ('<table class="abrow"><tr>' + (f'<td class="ab-n">{lead}</td>' if lead else '')
+                + ''.join(f'<td style="width:{w}%">' + zh(x, q, size) + '</td>' for x, q in zip(lines, pys)) + '</tr></table>')
+    sig = r5.is_signature(lines)
+    return ''.join(zh(x, q, size, cls=cls + (' zh-sig' if sig and k == len(lines) - 1 else ''), lead=lead if k == 0 else '')
+                   for k, (x, q) in enumerate(zip(lines, pys)))
 
 
 def en(text, cls='en'):
@@ -1364,7 +1398,8 @@ def char_card(c, anchor=False, height=None):
     return ''.join(out)
 
 
-TEXT_H = 268.0        # mm: the text block
+SPARE_MM = 3.0        # mm: the fill planner lays pages out this much shorter than they print (see _plan_one)
+TEXT_H = 268.0 - SPARE_MM        # mm: the text block, as planned
 CARD_LIMIT = {1: 82, 2: 82, 3: 75, 4: 75}       # mm: the tallest card a book should need (§7.2)
 CARD_OF = {}
 ROW_GAP = 2.0         # mm between card rows
@@ -2026,6 +2061,18 @@ def opt_tiles(opts, pys, swatch=False, cls='', avail=None):
     return '<div class="tiles">' + join_rows(tiles, balanced_rows(ws, avail)) + '</div>'
 
 
+def card_labels(opts, pys):
+    """The word under each picture card, with its pinyin (round 10: a picture never stands for a printed option)."""
+    if any(any(need(o)) for k, o in enumerate(opts) if not (k < len(pys) and pys[k])):
+        pys = [pys[k] if k < len(pys) and pys[k] else pinyin_line(o) if any(need(o)) else '' for k, o in enumerate(opts)]
+    out = []
+    for k, o in enumerate(opts):
+        p = pys[k] if k < len(pys) else ''
+        zh_ = hz(o, 'tile-zh', S('body') - 1, beside=p) if re.search('[\u4e00-\u9fff]', o) else f'<span class="pc-lat">{esc(o)}</span>'
+        out.append(f'<span class="pclab">{zh_}' + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '') + '</span>')
+    return out
+
+
 def card_strip_ids(n, i):
     """The picture cards of a listen-and-point item, when every option has one (a picture-card strip)."""
     opts = i.get('options') or []
@@ -2061,6 +2108,9 @@ def item_is_wide(i, n):
     opts = i.get('options') or []
     stems = [s for s in as_list(i.get('stem_zh'))]
     if imgs(n, 'exercises', lambda e: re.match(rf'^exercises item {i["n"]} \(', e['anchor'])):
+        return True
+    what, arg = item_space(i, n)
+    if what == 'tally' and arg[0] >= 4 or is_pairing(i) or (kind == 'match' and not i.get('pairs')):
         return True
     if kind == 'find_radical':
         return len(opts) > 8
@@ -2237,14 +2287,18 @@ def ex_body_core(i, n, width, skip=False):
     def enl(k, tot, base):
         return '<div class="enlines">' + '<span></span>' * (base + (1 if tot - k <= gl else 0)) + '</div>'
 
+    pre_x, post_x = other_fields(i, n, width, spy)
+
     # a card-size picture of a read_answer with labelled panels stands in a panel (below), not alone above it
     inpanel = [p for p in ex_pics(i, n) if kind == 'read_answer' and i.get('passages')
                and G['IMAGES'][p]['placement'] in ('card', 'avatar')]
     for iid in ([] if skip else ex_pics(i, n)):
         if iid not in inpanel:
             out.append(fig(iid, 'ex-wide'))
+    out.append(pre_x)
     if kind == 'listen_point':
         card_ids = card_strip_ids(n, i)
+        labs = card_labels(opts, opy)
         pc = plan(f'pcs-x{n}-{i["n"]}')
         if card_ids and isinstance(pc, list):
             # layout review 4 (B2): the fill planner set the strip smaller (18 mm floor) so the next item
@@ -2255,12 +2309,12 @@ def ex_body_core(i, n, width, skip=False):
             out.append('<div class="cardstrip cs-fit">' + ''.join(
                 f'<div class="pcrow" style="margin-bottom:{g}mm">' + ''.join(
                     f'<span class="pcard" style="margin:0 {0 if k == len(r) - 1 else g}mm 0 0">'
-                    f'{fig(c, size=(sz, sz), shrunk=True)}</span>' for k, c in enumerate(r)) + '</div>'
+                    f'{fig(c, size=(sz, sz), shrunk=True)}{labs[card_ids.index(c)]}</span>' for k, c in enumerate(r)) + '</div>'
                 for r in rows) + '</div>')
         elif card_ids:
             # run 6b (L18): rows of picture cards balanced (4 + 3, not 6 + 1)
             ws = [G['IMAGES'][c]['print_size_mm'][0] + CARD_GAP for c in card_ids]
-            out.append('<div class="cardstrip">' + join_rows([f'<span class="pcard">{fig(c)}</span>' for c in card_ids],
+            out.append('<div class="cardstrip">' + join_rows([f'<span class="pcard">{fig(c)}{labs[k]}</span>' for k, c in enumerate(card_ids)],
                                                              balanced_rows(ws, width - hang() - 1)) + '</div>')
         elif opts:
             out.append(opt_tiles(opts, opy, swatch=(G['BOOK'] == 1 and n == 3), avail=width - hang() - 1))
@@ -2272,11 +2326,14 @@ def ex_body_core(i, n, width, skip=False):
                 x = re.sub(r'^[①-⑳][\s\u3000]*', '', x)
                 lead = subn(k + 1)
                 if re.search(r'[\u4e00-\u9fff]', x):
-                    rr.append('<li class="si">' + zh(x, spy[k] if k < len(spy) else None, st, cls='sub', lead=lead) + '</li>')
+                    rr.append('<li class="si">' + zh_lines(x, spy[k] if k < len(spy) else None, st, cls='sub', lead=lead, row=True) + '</li>')
                 else:      # pinyin-only rows (tones): printed as pinyin, not as learner Chinese
                     rr.append(f'<li class="si"><p class="pyl stem-py tone-row sub" lang="zh-Latn-pinyin">{lead}{esc(x)}</p></li>')
             out.append('<ol class="stems">' + ''.join(rr) + '</ol>')
+    elif kind == 'listen_answer' and is_pairing(i):
+        out.append(pairing_table(i, n, width))
     elif kind == 'listen_answer':
+        nbox = item_space(i, n)[0] == 'nbox'
         qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
         qrows = [f'<li class="si">' + zh(q, qpy[k] if k < len(qpy) else None, st, cls='sub' if len(qs) > 1 else '',
                                           lead=subn(k + 1) if len(qs) > 1 else '') + '</li>' for k, q in enumerate(qs)]
@@ -2308,8 +2365,9 @@ def ex_body_core(i, n, width, skip=False):
                 st_ = f' style="margin-right:{gap}mm"' if gap is not None else ''
                 if gap is not None and k == len(opts) - 1:
                     st_ = ' style="margin-right:0"'
-                chips.append(f'<span class="ochip"{st_}>{pic}<span class="oc-row"><span class="tickc"></span>{hz(o, "tile-zh", st, beside=p)}</span>'
-                             + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '') + '</span>')
+                chips.append(f'<span class="ochip"{st_}>{pic}<span class="oc-row">{"" if nbox else '<span class="tickc"></span>'}{hz(o, "tile-zh", st, beside=p)}</span>'
+                             + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '')
+                             + ('<span class="nbox"></span>' if nbox else '') + '</span>')
             out.append('<div class="ochips">' + (join_rows(chips, ch) if ch else ''.join(chips)) + '</div>' + PRE)
         # run 4: listening questions answered in English print in English, with ruled lines
         qen = as_list(i.get('questions_en'))
@@ -2330,6 +2388,8 @@ def ex_body_core(i, n, width, skip=False):
                   + enl(len(qs) + k, tot, 1) + '</li>' for k, q in enumerate(qen)]
         nq = len(qs) + len(qen)
         out.append(f'<ol class="stems{" nosub" if nq < 2 else ""}">' + ''.join(qrows) + '</ol>')
+    elif kind == 'match' and not i.get('pairs'):
+        out.append(picture_match(i, n, width))
     elif kind == 'match':
         r5.CURRENT_BAND[0] = G['BOOK']
         r5.CURRENT_UNIT[0] = n
@@ -2380,6 +2440,23 @@ def ex_body_core(i, n, width, skip=False):
         rows = []
         for k, s in enumerate(stems):
             toks = s if isinstance(s, list) else [s]
+            if is_sentences(toks):
+                # whole sentences: one a line, with a box for its number; lines that carry letters (A 看了烟花……)
+                # keep the letter, and the letters are written in order in the row of boxes below
+                lett = all(re.match(r'[A-Z]\s', t) for t in toks)
+                num = subn(k + 1) if len(stems) > 1 else ''
+                rows.append(f'<li class="si">{num}<table class="slines">' + ''.join(
+                    '<tr>' + (f'<td class="sl-l">{esc(t[0])}</td><td>{zh(t[1:].strip(), None, st)}</td>' if lett
+                              else f'<td class="sl-n"><span class="nbox"></span></td><td>{zh(t, None, st)}</td>') + '</tr>' for t in toks)
+                    + '</table>' + ('<div class="nrow">' + icon('arrow', 'ic-s flip').join(['<span class="nbox"></span>'] * len(toks)) + '</div>' if lett else '')
+                    + '</li>')
+                continue
+            if len(toks) >= 8:
+                # many cards (the twelve animals): the child numbers them, so each has a box for its number
+                rows.append('<li class="si"><div class="tiles ntiles">' + ''.join(
+                    f'<span class="ntile"><span class="rtile">{hz(t, "", st + 3, force=any(any(need(x)) for x in toks))}</span>'
+                    '<span class="nbox"></span></span>' for t in toks) + '</div></li>')
+                continue
             ft = any(any(need(t)) for t in toks)
             a = ans[k] if k < len(ans) and isinstance(ans[k], str) else ''.join(toks)
             nbox = sum(hanlen(t) for t in toks) + 1
@@ -2396,7 +2473,8 @@ def ex_body_core(i, n, width, skip=False):
             rows.append(f'<li class="si"><div class="rtiles sub">{subn(k + 1)}'
                         + ''.join(f'<span class="rtile">{hz(t, "", st, force=ft)}</span>' for t in toks) + '</div>'
                         + sp + '</li>')
-        out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
+        solo = len(stems) == 1 and '<table class="slines">' in rows[0] or '<div class="tiles ntiles">' in rows[0]
+        out.append(f'<ol class="stems{" nosub" if solo else ""}">' + ''.join(rows) + '</ol>')
     elif kind == 'write_sentence':
         ans = as_list(i.get('answer'))
         ui = resolve_response_ui(i, default='grid')
@@ -2441,22 +2519,33 @@ def ex_body_core(i, n, width, skip=False):
                 nrows = 6
             nrows += plan(f'grow-x{n}-{i["n"]}')          # rows the fill planner adds (L1)
             out.append(boxes(nrows * per, width))
-    elif kind == 'draw_label' and ex_pics(i, n):
-        # run 5: the item has its own picture to work on: its steps print as numbered lines with their
-        # pinyin, with no empty drawing box and no writing row
-        out.append('<ol class="stems">' + ''.join('<li class="si">' + zh(s, spy[k] if k < len(spy) else None, st, cls='sub',
-                                                                         lead=subn(k + 1)) + '</li>'
-                                                  for k, s in enumerate(stems)) + '</ol>')
+        out.append(space_html(i, n))
     elif kind == 'draw_label':
-        dh = 45 + plan(f'grow-x{n}-{i["n"]}')          # mm the fill planner adds (L1)
-        out.append(f'<div class="drawbox drawbox-c" style="height:{dh}mm">' + ''.join(zh(s, None, st - 1) for s in stems) + '</div>')
-        ui = resolve_response_ui(i, default='grid')
-        if ui == 'grid':
-            out.append(boxes(per_row(width), width))
-        elif ui == 'blank':
-            out.append(enl(0, 1, 2))
-        elif ui == 'trace':
-            out.append(trace_boxes(''.join(s for s in stems if isinstance(s, str)), width))
+        # round 10: the directions stand above an EMPTY box, numbered, with their pinyin; a row of words to use (头　手)
+        # above it too; sentences to finish (这是我的＿＿) under it. An item with its own picture has no box; lines
+        # numbered ① in the content are one drawing each, so the box has a part for each, a 田字格 under it.
+        sp_ = spy + [None] * (len(stems) - len(spy))
+        pic = bool(ex_pics(i, n))
+        circ = len(stems) > 1 and all(re.match('[①-⑳]', x) for x in stems)
+        bank = [(x, p) for x, p in zip(stems, sp_) if is_bank(x)]
+        rest = [(x, p) for x, p in zip(stems, sp_) if not is_bank(x)]
+        fill = [] if pic or circ or len(stems) == 1 else [t for t in rest if '＿' in t[0]]
+        dirs = [t for t in rest if t not in fill]
+        if dirs:
+            out.append(numbered([x for x, _ in dirs], [p for _, p in dirs], st))
+        for x, p in bank:
+            out.append('<div class="wbank">' + zh(x, p, st - 1) + '</div>')
+        if not pic:
+            # the planner may shrink (to 60 mm) or grow the box; 60 mm is the least a child can draw a hand in
+            dh = max(60, 70 + plan(f'grow-x{n}-{i["n"]}'))
+            if circ:
+                out.append(f'<table class="draw4"><tr>' + ''.join(
+                    f'<td><div class="d4n">{subn(k)}</div></td>' for k in range(1, len(stems) + 1)).replace('<td>', f'<td style="height:{dh - 16}mm">')
+                    + '</tr><tr>' + f'<td class="d4w"><span class="tz"></span></td>' * len(stems) + '</tr></table>')
+            else:
+                out.append(f'<div class="drawbox" style="height:{dh}mm"></div>')
+        if fill:
+            out.append(numbered([x for x, _ in fill], [p for _, p in fill], st, first=len(dirs) + 1 if dirs else 1))
     elif kind == 'translate':
         rows = []
         stems_en = as_list(i.get('stem_en'))
@@ -2467,17 +2556,21 @@ def ex_body_core(i, n, width, skip=False):
             rows.append(f'<li class="si"><p class="stem-en sub" lang="en-AU">{subn(k + 1)}{icon("speech", "ic-s say-ic")}{esc(s)}</p></li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'ask_answer':
+        if i.get('questions_zh') and stems:
+            out.append(numbered([x if isinstance(x, str) else ' · '.join(x) for x in stems], spy + [None] * (len(stems) - len(spy)), st))
         qs = as_list(i.get('questions_zh')) or stems
         qpy = (as_list(i.get('questions_pinyin')) or spy) if S('ruby') else []
         out.append('<div class="ask">' + icon('people', 'ic-b') + '<div class="ask-qs">' + ''.join(
             '<div class="bubble">' + zh(q, qpy[k] if k < len(qpy) else None, st) + '</div>'
-            for k, q in enumerate(qs)) + '</div></div>')
+            for k, q in enumerate(qs)) + '</div></div>' + space_html(i, n))
     elif kind == 'speak':
         out.append('<div class="script">' + icon('mic', 'ic-b') + '<div class="script-l">' + ''.join(
             zh(s, spy[k] if k < len(spy) else None, st) for k, s in enumerate(stems)) + '</div></div>')
     elif kind == 'find_radical':
         out.append('<div class="tiles chars">' + ''.join(
-            f'<span class="tile ctile">{hz(o, "", S("stem") + 5, force=any(any(need(x)) for x in opts))}</span>' for o in opts) + '</div>')
+            f'<span class="tile ctile">'
+            + (zh(o, opy[k], S("stem") + 5, cls='hz', tag='span') if k < len(opy) and opy[k]
+               else hz(o, "", S("stem") + 5, force=any(any(need(x)) for x in opts))) + '</span>' for k, o in enumerate(opts)) + '</div>')
         ui = resolve_response_ui(i, default='grid')
         if ui == 'grid':
             out.append(boxes(len(opts) if opts else 6, width))
@@ -2491,17 +2584,18 @@ def ex_body_core(i, n, width, skip=False):
         rows = []
         for k, s in enumerate(stems):
             if labels:
-                box = f'{tick()}{hz(labels[0], size=S("body"))}{tick()}{hz(labels[1], size=S("body"))}'
+                box = ''.join(tick() + (zh(x, opy[j], S('body'), cls='hz', tag='span') if j < len(opy) and opy[j] else hz(x, size=S('body')))
+                              for j, x in enumerate(labels))
             else:
                 box = '<span class="ansbox"></span>'
             rows.append(f'<tr class="tf"><td class="tf-s">' + zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1))
                         + f'</td><td class="tf-lead"></td><td class="tfbox">{box}</td></tr>')
         out.append('<table class="tft">' + ''.join(rows) + '</table>')
     elif kind == 'read_answer':
-        passage = i.get('stem_zh') if isinstance(i.get('stem_zh'), str) else None
-        if passage:
-            out.append('<div class="passage">' + zh(passage, P(i.get('stem_pinyin') if isinstance(i.get('stem_pinyin'), str) else None),
-                                                    st, cls='para') + '</div>')
+        if stems:
+            out.append('<div class="passage">' + ''.join(zh_lines(x, P(spy[k]) if k < len(spy) else None, st, cls='para')
+                                                        for k, x in enumerate(stems)) + '</div>')
+        out.append(space_html(i, n))
         # run 4: two or more labelled texts on one subtopic (通知, 电子邮件, 新闻 …), each in its own panel
         # run 4: a card-size picture goes in the panel whose text holds a pinyin word of its anchor (the menu
         # line it illustrates), else in the first panel, floated at the panel's right
@@ -2512,16 +2606,14 @@ def ex_body_core(i, n, width, skip=False):
                     if not t.isascii()]
             txt = [json.dumps(p.get('zh'), ensure_ascii=False) for p in pss]
             home.setdefault(next((k for k, t in enumerate(txt) if any(x in t for x in toks)), 0), []).append(pid)
-        for k, ps in enumerate(pss):
-            lab = ps.get('label_zh') or ''
-            paras = ps.get('zh') if isinstance(ps.get('zh'), list) else [ps.get('zh') or '']
-            pic = ''.join(fig(p, 'ex-pic') for p in home.get(k, []))
-            out.append('<div class="passage">' + pic + (f'<p class="pslab">{hz(lab, size=S("stem"))}</p>' if lab else '')
-                       + ''.join(zh(x, None, st, cls='para') for x in paras) + '<div class="clear"></div></div>')
+        out.append(passage_panels(i, n, home))
         qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
         ans = as_list(i.get('answer'))
         rows = []
-        tot = len(qs) + len(as_list(i.get('questions_en')))
+        qen = as_list(i.get('questions_en'))
+        # the same questions in both languages (as many answers as questions): the English under its Chinese
+        both = qs and len(qen) == len(qs) and len(ans) == len(qs)
+        tot = len(qs) + (0 if both else len(qen))
         ui = resolve_response_ui(i, default='grid')
         for k, q in enumerate(qs):
             a = ans[k] if k < len(ans) and isinstance(ans[k], str) else ''
@@ -2535,16 +2627,50 @@ def ex_body_core(i, n, width, skip=False):
             else:
                 sp = answer_boxes(alen + 1, width, mk(k, tot))
             rows.append('<li class="si">' + zh(q, qpy[k] if k < len(qpy) else None, st, cls='sub', lead=subn(k + 1))
-                        + sp + '</li>')
+                        + (f'<p class="enq enq-u" lang="en-AU">{esc(qen[k])}</p>' if both else '') + sp + '</li>')
         # run 4: questions answered in English print in English with ruled lines, numbered on after the Chinese ones
-        for k, q in enumerate(as_list(i.get('questions_en'))):
+        for k, q in enumerate([] if both else qen):
             rows.append(f'<li class="si"><p class="sub enq" lang="en-AU">{subn(len(qs) + k + 1)}{esc(q)}</p>'
                         + enl(len(qs) + k, tot, 2) + '</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     else:
         for k, s in enumerate(stems):
             out.append(zh(s if isinstance(s, str) else ' '.join(s), spy[k] if k < len(spy) else None, st))
-    return ''.join(out)
+    return ''.join(out) + post_x
+
+
+def is_pairing(i):
+    """A listening item that says 连一连 with as many options as questions: who takes which (B1 U6 四份饭)."""
+    return ('连一连' in (i.get('prompt_zh') or '') and len(i.get('options') or []) == len(as_list(i.get('questions_zh'))) > 1)
+
+
+def pairing_table(i, n, width):
+    """The questions at the left, the options at the right, a dot at each to draw a line between."""
+    st = S('stem')
+    qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
+    op, opy = i['options'], i.get('options_pinyin') or [] if S('ruby') else []
+    dot = '<td class="md"><span class="dot"></span></td>'
+    return ('<table class="match pairt">' + ''.join(
+        f'<tr><td class="pq">{zh(q, qpy[k] if k < len(qpy) else None, st)}</td>{dot}<td></td>{dot}'
+        f'<td class="po">{zh(op[k], opy[k] if k < len(opy) else None, st)}</td></tr>' for k, q in enumerate(qs)) + '</table>')
+
+
+def picture_match(i, n, width):
+    """A 连一连 of words and picture cards (B1 U6 item 2): the question, a row of words, a row of pictures in
+    another order, a dot at each to draw a line between. The words are pinyin where the content has pinyin only."""
+    st, op = S('stem'), i.get('options') or []
+    qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
+    out = numbered(qs, qpy + [None] * (len(qs) - len(qpy)), st) if qs else ''
+    words_ = op[2:] + op[:2]               # the pictures keep the content's order
+    if len(op) > 2 and any(a == b for a, b in zip(words_, op)):
+        words_ = op[1:] + op[:1]
+    lat = lambda w: not re.search('[\u4e00-\u9fff]', w)
+    dot = '<span class="dot"></span>'
+    return (out + '<table class="pmatch"><tr>'
+            + ''.join('<td>' + (f'<span class="pc-lat pm-w" lang="zh-Latn-pinyin">{esc(w)}</span>' if lat(w) else zh(w, None, st, tag='span')) + f'<br>{dot}</td>' for w in words_)
+            + '</tr><tr class="pm-gap">' + '<td></td>' * len(op) + '</tr><tr>'
+            + ''.join(f'<td>{dot}<br>' + (fig(c) if c else '') + '</td>' for c in (G['OPT_IMG'].get((n, i['n'], o)) for o in op))
+            + '</tr></table>')
 
 
 def stem_list(rows, stems, width):
@@ -2552,6 +2678,127 @@ def stem_list(rows, stems, width):
     short = all(isinstance(s, str) and hanlen(s) <= S('two_max') for s in stems)
     two = width > 100 and short and len(rows) >= 3
     return f'<ol class="stems{" two" if two else ""}">' + ''.join(rows) + '</ol>'
+
+
+# Room to work in (round 10). A prompt that tells the child to draw, to tally or to number needs the room for it on
+# the page; the content has no field for that, so it is given here, by a phrase of the Chinese prompt (item numbers
+# move). Every row must match exactly one item: main() prints CHECK FAILS for one that no longer does.
+#   box mm        an empty drawing box       faces n      n circles for faces, a line for the name under each
+#   tally c r     a ruled table: head row, r tally rows, count row, c columns (the child writes the heads)
+#   bag           the outline of a schoolbag to draw in      nbox      a box for a number under each option
+SPACES = {1: [
+    (1, 'ask_answer', '画一个笑脸', 'faces', 4),
+    (2, 'ask_answer', '把同学的家人画出来', 'box', 60),
+    (3, 'ask_answer', '画一张颜色表', 'tally', (6, 1)),
+    (4, 'ask_answer', '画一张表：左手、右手', 'tally', (2, 1)),
+    (4, 'read_answer', '把大头画出来', 'box', 62),
+    (5, 'write_paragraph', '把动物画在下面', 'box', 50),
+    (6, 'listen_answer', '早饭、午饭、晚饭', 'nbox', None),
+    (7, 'listen_answer', '大家在哪里找课本', 'nbox', None),
+    (7, 'ask_answer', '画在书包里', 'bag', None),
+]}
+BAG = ('<svg class="bag" viewBox="0 0 170 130" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" '
+       'stroke-linejoin="round" aria-hidden="true"><path d="M66 14c0-15 38-15 38 0"/><path d="M71 14c0-8 28-8 28 0"/>'
+       '<path d="M30 126c-9 0-13-4-13-13V48c0-23 13-34 34-34h68c21 0 34 11 34 34v65c0 9-4 13-13 13z"/>'
+       '<path d="M17 62c-8 0-12 4-12 11v32c0 6 4 9 12 9M153 62c8 0 12 4 12 11v32c0 6-4 9-12 9"/></svg>')
+
+
+def item_space(i, n):
+    """(what, how much) of the room an item's prompt asks for, or (None, None)."""
+    for u, kind, phrase, what, arg in SPACES.get(G['BOOK'], []):
+        if u == n and kind == i.get('kind') and phrase in (i.get('prompt_zh') or ''):
+            return what, arg
+    return None, None
+
+
+def spaces_unmatched():
+    its = [(u['unit_number'], i) for u in G['BD']['units'] for b in u['blocks'] if b['type'] == 'exercises' for i in b['items']]
+    return [f'U{u} {phrase}' for u, kind, phrase, _, _ in SPACES.get(G['BOOK'], [])
+            if sum(1 for m, i in its if m == u and i.get('kind') == kind and phrase in (i.get('prompt_zh') or '')) != 1]
+
+
+def space_html(i, n):
+    what, arg = item_space(i, n)
+    if what == 'box':
+        return f'<div class="drawbox" style="height:{arg + max(0, plan(f"sbox-x{n}-{i["n"]}"))}mm"></div>'
+    if what == 'faces':
+        return '<table class="faces"><tr>' + '<td><span class="face"></span><span class="face-l"></span></td>' * arg + '</tr></table>'
+    if what == 'tally':
+        c, r = arg
+        row = lambda k: f'<tr class="{k}">' + '<td></td>' * c + '</tr>'
+        return '<table class="tally">' + row('ty-h') + row('ty-b') * r + row('ty-h') + '</table>'
+    if what == 'bag':
+        return f'<div class="bagbox">{BAG}</div>'
+    return ''
+
+
+def is_bank(x):
+    """A row of words set apart by full-width spaces (头 tóu　手 shǒu): words to use, not a direction."""
+    return isinstance(x, str) and r5.FULL_SPACE in x.strip() and not re.search('[。！？]', x)
+
+
+def uncircled(x):
+    """L6: a line numbered ① in the content takes the series' sub-item form (1)."""
+    return re.sub(r'^[①-⑳][\s\u3000]*', '', x)
+
+
+def is_sentences(toks):
+    """A 排一排 whose cards are whole sentences: one a line, not chips."""
+    return len(toks) > 1 and all(re.search('[。！？]', t) or hanlen(t) > 12 for t in toks)
+
+
+def numbered(rows, spy, st, first=1, cls='stems'):
+    """A plain numbered list of Chinese lines with their pinyin (one line: no number)."""
+    one = len(rows) == 1 and first == 1
+    return (f'<ol class="{cls}{" nosub" if one else ""}">'
+            + ''.join('<li class="si">' + zh_lines(uncircled(x), re.sub(r'^[①-⑳]\s*', '', p) if p else None, st,
+                                                   cls='' if one else 'sub', lead='' if one else subn(k))
+                      + '</li>' for k, (x, p) in enumerate(zip(rows, spy), first)) + '</ol>')
+
+
+def passage_panels(i, n, pics=None):
+    """The labelled texts of a reading item, each in its own panel; pics: panel index -> picture ids."""
+    out = []
+    for k, ps in enumerate(i.get('passages') or []):
+        lab = ps.get('label_zh') or ''
+        paras = ps.get('zh') if isinstance(ps.get('zh'), list) else [ps.get('zh') or '']
+        pic = ''.join(fig(p, 'ex-pic') for p in (pics or {}).get(k, []))
+        out.append('<div class="passage">' + pic + (f'<p class="pslab">{hz(lab, size=S("stem"))}</p>' if lab else '')
+                   + ''.join(zh_lines(x, None, S('stem'), cls='para') for x in paras) + '<div class="clear"></div></div>')
+    return ''.join(out)
+
+
+# The content fields each kind prints itself; ex_body_core() prints any other the item has as a plain list, so no
+# field is ever dropped (item_fields_check.py reads the page back)
+OWN = {'listen_point': {'stem_zh', 'options'}, 'listen_answer': {'questions_zh', 'questions_en', 'options'},
+       'match': {'questions_zh', 'options', 'pairs'}, 'fill_blank': {'stem_zh'}, 'choose': {'stem_zh', 'options'},
+       'reorder': {'stem_zh'}, 'write_sentence': {'stem_zh'}, 'write_paragraph': {'stem_zh'}, 'draw_label': {'stem_zh'},
+       'translate': {'stem_zh', 'stem_en'}, 'ask_answer': {'stem_zh', 'questions_zh'}, 'speak': {'stem_zh'},
+       'find_radical': {'options'}, 'true_false': {'stem_zh', 'options'},
+       'read_answer': {'stem_zh', 'passages', 'questions_zh', 'questions_en'}}
+
+
+def other_fields(i, n, width, spy):
+    """(before, after): the item's fields its kind does not lay out itself."""
+    own, st = OWN.get(i.get('kind'), {'stem_zh'}), S('stem')
+    has = lambda k: k not in own and i.get(k)
+    pre, post = '', ''
+    if has('passages'):
+        pre += passage_panels(i, n)
+    if has('stem_zh'):
+        rows = [x if isinstance(x, str) else ' · '.join(x) for x in as_list(i['stem_zh'])]
+        pre += numbered(rows, spy + [None] * (len(rows) - len(spy)), st)
+    if has('options'):
+        pre += opt_tiles(i['options'], i.get('options_pinyin') or [] if S('ruby') else [], avail=width - 1)
+    qs = as_list(i.get('questions_zh')) if has('questions_zh') else []
+    if qs:
+        qpy = as_list(i.get('questions_pinyin')) if S('ruby') else []
+        post += numbered(qs, qpy + [None] * (len(qs) - len(qpy)), st)
+    for k in ('stem_en', 'questions_en'):
+        if has(k):
+            post += '<ol class="stems">' + ''.join(f'<li class="si"><p class="sub enq" lang="en-AU">{subn(j)}{esc(q)}</p>'
+                                                   '<div class="enlines"><span></span></div></li>' for j, q in enumerate(as_list(i[k]), 1)) + '</ol>'
+    return pre, post
 
 
 PRE = '<!--pre-->'     # ex_body(): the end of the options an item's sub-items share
@@ -3289,7 +3536,7 @@ def enb():
 NUM_PY = ['', 'yī', 'èr', 'sān', 'sì', 'wǔ', 'liù', 'qī', 'bā']
 
 
-def page_css():
+def page_css(spare=0):
     c, bd = G['CFG'], G['BD']
     # Books 1-2: the running heads carry their pinyin after the Chinese (a margin box takes no ruby)
     def hp(z, unit):
@@ -3316,7 +3563,11 @@ def page_css():
                    f' @top-right {{ {cont} text-align: right; }} @bottom-left {{ {folio} }} }}')
         out.append(f'@page u{n}:right {{ @top-right {{ content: "{recto}"; color: {c["ad"]}; {head} }}'
                    f' @top-left {{ {cont} text-align: left; }} @bottom-right {{ {folio} }} }}')
-        out.append(f'@page :nth(1 of u{n}) {{ margin: 0 15mm 15mm 15mm; @top-left {{ content: none; }} @top-right {{ content: none; }} }}')
+        out.append(f'@page :nth(1 of u{n}) {{ margin: 0 15mm {15 + spare}mm 15mm; @top-left {{ content: none; }} @top-right {{ content: none; }} }}')
+        if spare:
+            out.append(f'@page u{n} {{ margin-bottom: {15 + spare}mm; }}')
+        for k in plan(f'short-{n}', None) or []:
+            out.append(f'@page :nth({k} of u{n}) {{ margin-bottom: {15 + SPARE_MM}mm; }}')
         out.append(f'.unit.u{n} {{ page: u{n}; }}')
     verso = verso_at(9)
     # back matter (layout review 3, L15): the same ▍block（续） label on every page a review block continues onto
@@ -3337,7 +3588,9 @@ def page_css():
     # vertical justification chosen by the fill planner: a little more space after these elements
     base = {'b': S('gap'), 'c': ROW_GAP}
     for k, v in sorted(G.get('PLAN', {}).items()):
-        if k.startswith('vj-'):
+        if k.startswith('pb-') and v == 1:
+            out.append(f'#{css_id(k[3:])} {{ break-before: page; page-break-before: always; }}')
+        elif k.startswith('vj-'):
             i = k[3:]
             if i.startswith('h'):          # a take-home day row: more space inside its cells
                 out.append(f'#{css_id(i)} > td {{ padding-bottom: {1.2 + v}mm !important; }}')
@@ -3454,6 +3707,7 @@ table { border-collapse: collapse; } td, th { vertical-align: top; padding: 0; }
 
 /* blanks */
 .bl-line { display: inline-block; width: 3em; border-bottom: .8pt solid %(ink)s; height: 1em; vertical-align: baseline; }
+.bl-long { width: 5.5em; }
 .bl-paren { white-space: nowrap; }
 .bl-gap { display: inline-block; width: 2.2em; }
 .bl-box { display: inline-block; white-space: nowrap; vertical-align: middle; position: relative; top: -.8mm; line-height: 0; text-indent: 0; margin: 0 .6mm; }
@@ -3875,6 +4129,48 @@ td.exs-p .fig { margin: 0 0 2mm; }
 .passage .ex-pic { float: right; margin: 0 0 1mm 3mm; }
 .fig.ex-wide + table.exside, .fig.ex-wide + .fig { margin-top: 4mm; }   /* run 4 layout review (B1 p120): stacked pictures keep the item gap */
 .enq { margin: 0.6mm 0 0; }
+.enq-u { font-size: 9pt; margin: 0 0 .3mm; }
+/* round 10: room to work in */
+.nbox { display: inline-block; width: 9mm; height: 9mm; border: .75pt solid %(soft)s; border-radius: 1.2mm; background: #fff; vertical-align: middle; text-indent: 0; }
+.ochip > .nbox { display: block; margin: 1mm auto 0; }
+table.slines { width: 100%%; border-collapse: collapse; margin: .5mm 0 1mm; }
+table.slines tr { break-inside: avoid; page-break-inside: avoid; }
+table.slines td { vertical-align: middle; padding: .9mm 0; }
+td.sl-n { width: 13mm; }
+td.sl-l { width: 9mm; font: 800 12pt %(ENH)s; color: %(ad)s; vertical-align: top !important; padding-top: 3mm !important; }
+.nrow { margin: 1mm 0 1mm 9mm; }
+.flip { transform: scaleX(-1); margin: 0 1.5mm; color: %(ad)s; }
+.ntile { display: inline-block; text-align: center; margin: 0 2.5mm 2mm 0; }
+.ntile .rtile { display: block; margin: 0 auto 1mm; min-width: 11mm; }
+.ntile .nbox { display: block; margin: 0 auto; }
+.wbank { background: %(paper2)s; border-radius: 2mm; padding: 1mm 3mm; margin: .5mm 0 1.5mm; text-align: center; }
+table.draw4 { width: 100%%; table-layout: fixed; border-collapse: separate; border-spacing: 0; margin: 1mm 0 1.5mm; }
+table.draw4 tr:first-child td { border: .9pt solid %(ar)s; border-left-width: 0; vertical-align: top; padding: 1.5mm; background: #fff; }
+table.draw4 tr:first-child td:first-child { border-left-width: .9pt; }
+.d4n { text-indent: 0; }
+td.d4w { text-align: center; padding-top: 1.5mm; }
+table.faces { width: 100%%; table-layout: fixed; margin: 1.5mm 0 1mm; }
+table.faces td { text-align: center; }
+.face { display: inline-block; width: 15mm; height: 15mm; border: .75pt solid %(soft)s; border-radius: 7.5mm; background: #fff; }
+.face-l { display: block; border-bottom: .3mm solid #ADA69F; height: 7mm; margin: 0 1.5mm; }
+table.tally { width: 100%%; table-layout: fixed; border-collapse: collapse; margin: 1.5mm 0 1mm; }
+table.tally td { border: .9pt solid %(ar)s; background: #fff; }
+tr.ty-h td { height: 10mm; } tr.ty-b td { height: 18mm; }
+.bagbox { text-align: center; margin: 1mm 0; color: %(ad)s; }
+.bag { width: 78mm; height: 60mm; }
+table.abrow { width: 100%%; table-layout: fixed; border-collapse: collapse; margin-left: -%(subind)smm; }
+table.abrow td { vertical-align: bottom; padding: 0; }
+td.ab-n { width: %(subind)smm; }
+.zh-sig { text-align: right; }
+.pclab { display: block; text-align: center; margin-top: .8mm; line-height: 1.25; white-space: nowrap; }
+.pc-lat { font: 11pt %(PY)s; color: %(ink)s; }
+table.pmatch { width: 100%%; table-layout: fixed; border-collapse: collapse; margin: 1mm 0; break-inside: avoid; page-break-inside: avoid; }
+table.pmatch td { text-align: center; padding: 0; }
+table.pmatch .fig { margin: 1mm auto 0; }
+tr.pm-gap td { height: 12mm; }
+.pm-w { font-size: 12.5pt; }
+table.pairt { width: 100%%; }
+table.pairt td.pq { width: 1%%; white-space: nowrap; } table.pairt td.po { width: 1%%; white-space: nowrap; padding-left: 1.5mm; }
 /* ruled answer lines for English answers (run 4): one weight, dark enough to write on and to print */
 .enlines span { display: block; border-bottom: 0.3mm solid #ADA69F; height: 7mm; }
 .si > p + .enlines { break-before: avoid; page-break-before: avoid; }
@@ -4340,7 +4636,7 @@ def build_html(plan=None):
     bd = G['BD']
     if G.get('UNIT_ONLY'):        # the fill planner lays units out one at a time
         body = [render_unit(u) for u in bd['units'] if u['unit_number'] in G['ONLY']]
-        style = css() + '\n' + page_css() + '\n' + kai_css()
+        style = css() + '\n' + page_css(spare=SPARE_MM) + '\n' + kai_css()
         return f'<!DOCTYPE html>\n<html lang="zh-Hans"><head><meta charset="utf-8"><style>{style}</style></head><body>{kai_wrap("".join(body))[0]}</body></html>'
     body = [front_matter()]
     for u in bd['units']:
@@ -4509,6 +4805,7 @@ def _structural(plan, here, later=(), n=None):
     for x in set(here) | set(later):
         plan.pop('vj-' + x, None)
         plan.pop('cg-' + x, None)
+        plan.pop('sbox-' + x, None)
         if plan.get('grow-' + x, 0) > 0:
             plan.pop('grow-' + x)
     if n is not None:
@@ -4890,9 +5187,15 @@ def plan_unit(n, pages, plan, notes):
             if gap - 8 < row_mm:
                 break
             kind = items[x].get('kind')
+            if item_space(items[x], n)[0] == 'box' and plan.get('sbox-' + x, 0) < 30 and gap - 8 >= 3:
+                add = min(30 - plan.get('sbox-' + x, 0), int(gap - 8))       # round 10: a drawing box of SPACES
+                plan['sbox-' + x] = plan.get('sbox-' + x, 0) + add
+                gap -= add
+                changed = True
+                continue
             have = plan.get('grow-' + x, 0)
-            if kind == 'draw_label' and have < 60 and not ex_pics(items[x], n):
-                add = min(60 - have, int(gap - 8))
+            if kind == 'draw_label' and have < 40 and not ex_pics(items[x], n):
+                add = min(40 - have, int(gap - 8))
                 if add >= 3:
                     plan['grow-' + x] = have + add
                     gap -= add
@@ -4962,7 +5265,7 @@ def plan_unit(n, pages, plan, notes):
                 prevp = pages[k - 1]
                 cont = [x for x in pages[k]['chain'] if x in items and x in prevp['ids'] and plan.get('nosplit-' + x) is None]
                 grow = [y for y in prevp['ids'] if y in items and y not in here and
-                        ((items[y].get('kind') == 'draw_label' and not ex_pics(items[y], n) and plan.get('grow-' + y, 0) < 60) or
+                        ((items[y].get('kind') == 'draw_label' and not ex_pics(items[y], n) and plan.get('grow-' + y, 0) < 40) or
                          (items[y].get('kind') == 'write_paragraph' and plan.get('grow-' + y, 0) < 4))]
                 if cont and grow and prevp['span'].get(cont[0], 999) <= f['gap'] - 6:
                     plan['nosplit-' + cont[0]] = 1
@@ -5020,28 +5323,46 @@ def plan_unit(n, pages, plan, notes):
     return changed
 
 
-def fill_plan(max_rounds=24, only=None):
-    """Run the planner for every unit (four at a time) and save the plan. only (--units with --plan): just those
-    units, nothing saved."""
+def _plan_one(n, max_rounds):
+    """The planner for one unit, to the end (worker of fill_plan): (n, plan, rounds, settled)."""
+    plan, notes = {}, {}
+    settled = False
+    for rnd in range(1, max_rounds + 1):
+        notes.clear()
+        pages = _unit_pages(n, dict(plan))
+        if not plan_unit(n, pages, plan, notes):
+            settled = True
+            break
+    if not settled:
+        pages = _unit_pages(n, dict(plan))
+    # round 10: the element that opens a page keeps opening it: the final render breaks the page before it, and the
+    # page above prints SPARE_MM deeper than it was planned, so a word more or less does not move the pages. A page
+    # that ends inside an item or a box keeps its planned depth (short-N), so it breaks at the same line.
+    short = []
+    for k in range(1, len(pages)):
+        before = {i for f in pages[:k] for i in f['ids']}
+        i = next((i for i in pages[k]['chain'] if i not in before and re.match(rf'^(b{n}-|r{n}-|x{n}-|cr{n}-|w{n}$|rg{n}$|rc{n}$|er{n}$)', i)), None)
+        if i:
+            plan['pb-' + i] = 1
+        else:
+            short.append(k)
+    plan[f'short-{n}'], plan[f'np-{n}'] = short, len(pages)
+    return n, plan, rnd, settled
+
+
+def fill_plan(max_rounds=60, only=None):
+    """Run the planner for every unit, each to its end in its own process (four at a time), and save the plan.
+    only (--units with --plan): just those units, nothing saved."""
     import multiprocessing as mp
     units = [u['unit_number'] for u in G['BD']['units'] if not only or u['unit_number'] in only]
-    plan, notes = {}, {}
+    plan = {}
     G['NOPLAN'] = True
     build_html({})                      # measure once in this process; the workers inherit it
-    todo = list(units)
-    for rnd in range(max_rounds):
-        notes.clear()
-        ctx = mp.get_context('fork')
-        with ctx.Pool(min(4, len(todo))) as pool:
-            res = pool.starmap(_unit_pages, [(n, dict(plan)) for n in todo])
-        nxt = []
-        for n, pages in zip(todo, res):
-            if plan_unit(n, pages, plan, notes):
-                nxt.append(n)
-        print(f'fill planner round {rnd + 1}: {len(todo)} units laid out, {len(nxt)} changed')
-        if not nxt:
-            break
-        todo = nxt
+    ctx = mp.get_context('fork')
+    with ctx.Pool(min(4, len(units), os.cpu_count() or 4)) as pool:
+        for n, p, rnd, ok in pool.imap_unordered(functools.partial(_plan_one, max_rounds=max_rounds), sorted(units, reverse=True)):
+            print(f'fill planner: unit {n} {"settled" if ok else "NOT SETTLED (stopped)"} after {rnd} layouts', flush=True)
+            plan.update(p)
     G['NOPLAN'] = False
     G['UNIT_ONLY'] = False
     G['ONLY'] = only
@@ -5293,6 +5614,8 @@ def main(argv):
         have = e.get('slot_px')
         if (want and list(have or []) != list(want[1])) or (have and not want):
             bad.append(i)
+    lost = spaces_unmatched()
+    print('room to work in (SPACES): ' + ('every prompt found' if not lost else 'CHECK FAILS, no prompt (or two) for ' + ', '.join(lost)))
     print('slots the fill planner resized: ' + (', '.join(f'{i} {v[1][0]}x{v[1][1]} px ({v[0][0]} x {v[0][1]} mm, {v[2]})'
                                                        for i, v in sorted(RESIZED.items())) or 'none')
           + ('' if not bad else '; manifest slot_px out of date: ' + ', '.join(bad)))
@@ -5327,6 +5650,21 @@ def main(argv):
     logging.getLogger('weasyprint').setLevel(logging.ERROR)
     logging.getLogger('fontTools').setLevel(logging.ERROR)
     doc = HTML(string=html, base_url=G['DIR'] + os.sep).render()
+    # the content has changed since the plan was made and a unit no longer keeps its pages: its fixed page
+    # breaks would leave a page nearly empty, so that unit goes back to breaking freely
+    pl = G['PLAN']
+    try:
+        now = layout_report(doc)['counts']
+    except Exception:
+        now = {}
+    off = [n for n, c in now.items() if pl.get(f'np-{n}') and pl[f'np-{n}'] != c]
+    if off:
+        print('PLAN OUT OF DATE for unit(s) ' + ', '.join(map(str, off)) + ': page breaks freed; run the planner (no --from-plan)')
+        pl = {k: v for k, v in pl.items() if not (k.startswith('pb-') and int(re.match(r'\D*?(\d+)', k[3:]).group(1)) in off)}
+        html = build_html(pl)
+        with open(G['OUT_HTML'], 'w', encoding='utf-8') as f:
+            f.write(html)
+        doc = HTML(string=html, base_url=G['DIR'] + os.sep).render()
     doc.write_pdf(G['OUT_PDF'])
     print(f'wrote {os.path.relpath(G["OUT_PDF"], TB)}  ({len(doc.pages)} pages)')
     try:
