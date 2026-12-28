@@ -35,7 +35,7 @@ from pathlib import Path
 
 from weasyprint import HTML
 
-# Series band configuration (inherited directly from render_design_v7_4_patched.py)
+# Series band configuration (inherited directly from render_design.py)
 BANDS = {
     1: dict(book_zh="第一册", book_en="Book 1", pigment="朱", pig_en="Cinnabar",
             title="启蒙", subtitle="Band 1 · Foundation", years="Prep – Year 2",

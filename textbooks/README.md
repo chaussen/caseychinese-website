@@ -24,12 +24,18 @@ Read `../AGENTS.md` first. It holds the working rules for this folder.
 | Folder | What is in it |
 |---|---|
 | `vcaa/` | Teacher-side curriculum data: VCAA content descriptions and elaborations, VCE Chinese SL study design, the progression spines, and the Unit of Work record for each of the 32 units (`vcaa/units/`). Never printed in a student book. |
-| `design/` | The print design: `render_design.py`, the design system, layout reviewer, picture manifests and Gemini prompts (Book 1 and Book 4), rendered design PDFs. |
-| `_r5_reader/` | The reading edition, generated: `bookN.html` and `bookN.pdf` (student), `bookN_teacher.*` (with the answer key). |
-| `_run2/` | Run logs from run 2 on: `DECISION_LOG.md`, `RUN_MANIFEST.json` (every helper and its model), and each run's briefs, reports and reviews (`run3/`, `run4/`, `run5/`). |
+| `design/` | The print design: `render_design.py` (Books 1–3), `render_design_b4_v8_3.py` (Book 4 imageless preview), the design system, layout reviewer, picture manifests and Gemini prompts (Book 1 and Book 4). |
+| `_r5_reader/` | The reading edition, generated HTML: `bookN.html` (student), `bookN_teacher.html` (with the answer key). PDFs are built locally. |
 | `reference/` | Source documents: the VCAA Chinese sequences, the community-language-school Unit of Work template and sample, the TLU template. |
-| `archive/` | Finished work kept for the record: QA rounds 3–6, earlier review packets and drafts (`qa_rounds/`), and the run-1 log (`run1/`). Not used by any check. |
-| `school_admin/` | School documents that are not textbook material (enrolment form, adult-class expression of interest). |
+| `_archive/` | Finished work kept for the record, used by no check: QA rounds 3–6 and review packets (`qa_rounds/`), the run-1 log (`run1/`), run logs from run 2 on (`run2/`: `DECISION_LOG.md`, `RUN_MANIFEST.json`, briefs and reviews). |
+
+A folder whose name starts with `_` is not published on caseychinese.org (GitHub Pages skips it). Everything else in the repository is public.
+
+Outside this folder: `../_school_admin/` (enrolment form copy, adult-class expression of interest) and `../_audio-fix/` (校园阳光 recording fix: scripts, original and final candidates).
+
+**Where things moved (28 Dec 2026).** Older records (the ledger, John's observations, files inside `_archive/`, the Book 1 render report) keep the old names: `archive/` → `_archive/`, `_run2/` → `_archive/run2/`, `school_admin/` → `../_school_admin/`, `audio-fix/` → `../_audio-fix/`, `design/render_design_v7_4_patched.py` → `design/render_design.py`.
+
+**PDFs are not committed** (John, 28 Dec 2026: no big PDFs). Render them locally.
 
 ## Build and check
 
@@ -42,6 +48,6 @@ python3 r5_check.py; python3 cfcs_ladder_check.py; python3 pedagogy_check.py
 <venv>/python r6_structure_check.py; <venv>/python pinyin_sync.py content_bN.json
 python3 render_r5.py --teacher                   # reader HTML
 <venv>/python reader_pdf.py                       # reader PDFs (WeasyPrint)
-<venv>/python design/render_design.py --book 1    # print design (Books 1 and 4)
+<venv>/python design/render_design.py --book 1    # print design, Book 1 (Book 4: design/render_design_b4_v8_3.py --help)
 ```
 Older files removed in the run-5 tidy (21 Dec 2026: working snapshots, worklists, one-off patch scripts, the R6 audit sheets, unit digests) are in git history.

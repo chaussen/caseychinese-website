@@ -141,6 +141,7 @@ def cn_num(n):
 # Per-book state (set by setup())
 # --------------------------------------------------------------------------
 G = {}          # BOOK, CFG, S, D, BD, MAN, IMAGES, paths ...
+KAI_MODE = [None]   # command-line comparison Kai run ('ukai'); cleared after setup() consumes it
 PLACED = collections.Counter()
 CUR = {'unit': 0, 'blocks': []}
 KAI_SIZES = set()
@@ -157,6 +158,13 @@ def setup(book):
     G.update(BOOK=book, CFG=BANDS[book], S=SIZES[book], DIR=bookdir, IMG_DIR=os.path.join(bookdir, 'images'),
              OUT_HTML=os.path.join(bookdir, f'book{book}_design.html'),
              OUT_PDF=os.path.join(bookdir, f'book{book}_design.pdf'))
+    if KAI_MODE[0]:
+        # comparison render: Kai tries the fontconfig face AR PL UKai CN before the bundled CFCSKai
+        # (same layout inputs and plan; output goes to bookN/kai_probe/ so the main render is untouched)
+        G['KAI_PROBE'] = KAI_MODE[0]
+        G['OUT_DIR'] = os.path.join(bookdir, 'kai_probe')
+        G['OUT_HTML'] = os.path.join(G['OUT_DIR'], f'book{book}_design.html')
+        G['OUT_PDF'] = os.path.join(G['OUT_DIR'], f'book{book}_design.pdf')
     G['D'] = json.load(open(content, encoding='utf-8'))
     G['BD'] = G['D']['bands'][0]
     G['MAN'] = json.load(open(manifest, encoding='utf-8'))
@@ -869,9 +877,11 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
             parts.append(esc(text[i]))
             i += 1
         parts = bind_end(bind_quotes(bind_words(parts)))
-        out = f'<{tag} class="zh {kc} {cls}" lang="zh-Hans">{lead}{"".join(parts)}</{tag}>'
+        out = ''
         if py:
+            print(f'warning: pinyin align fallback for {text!r}', file=sys.stderr)
             out += f'<p class="pyl" lang="zh-Latn-pinyin">{esc(py)}</p>'
+        out += f'<{tag} class="zh {kc} {cls}" lang="zh-Hans">{lead}{"".join(parts)}</{tag}>'
         return out
     m = {i: (s, e) for i, s, e in al}
     # units: (kind, payload); kind 'w' = a pinyin word [chars, pinyin], 'b' = a box without pinyin,
@@ -910,6 +920,8 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
             i = j
         else:
             k = 'o' if ch in OPEN_P else 'c' if ch in CLOSE_P else 'b'
+            if k == 'o' and ch in ('“', '‘') and units and units[-1][0] == 'w':
+                units.append(('b', '<span class="qgap"></span>'))
             units.append((k, esc(ch) if k != 'b' else _rb(esc(ch), None)))
             i += 1
     # groups: [html list, hanzi count, the innermost quote or bracket it starts in]
@@ -2121,6 +2133,13 @@ def ex_body_core(i, n, width, skip=False):
     elif kind == 'match':
         r5.CURRENT_BAND[0] = G['BOOK']
         r5.CURRENT_UNIT[0] = n
+        # run 4 (B1 U6 item 2): a match whose every option has a picture card (placement 'card') prints
+        # the cards above the table (same strip as a listen-and-point item)
+        card_ids = card_strip_ids(n, i)
+        if card_ids:
+            ws = [G['IMAGES'][c]['print_size_mm'][0] + CARD_GAP for c in card_ids]
+            out.append('<div class="cardstrip">' + join_rows([f'<span class="pcard">{fig(c)}</span>' for c in card_ids],
+                                                             balanced_rows(ws, width - hang() - 1)) + '</div>')
         pairs = r5.student_pairs(i)
         # at full width (L2, layout review 2) the table spans the measure: the meanings start at the right
         # column's text indent and the gap between the two rows of dots takes the rest
@@ -2227,7 +2246,7 @@ def ex_body_core(i, n, width, skip=False):
                                                   for k, s in enumerate(stems)) + '</ol>')
     elif kind == 'draw_label':
         dh = 45 + plan(f'grow-x{n}-{i["n"]}')          # mm the fill planner adds (L1)
-        out.append(f'<div class="drawbox" style="height:{dh}mm">' + ''.join(zh(s, None, st - 1) for s in stems) + '</div>')
+        out.append(f'<div class="drawbox drawbox-c" style="height:{dh}mm">' + ''.join(zh(s, None, st - 1) for s in stems) + '</div>')
         ui = resolve_response_ui(i, default='grid')
         if ui == 'grid':
             out.append(boxes(per_row(width), width))
@@ -2503,7 +2522,7 @@ def ican_box(b, key, cls=''):
            for s in b.get('statements') or []]
     close = ''
     if b.get('closing_line_zh'):
-        close = ('<div class="closing">' + zh(b['closing_line_zh'], P(b.get('closing_line_pinyin')), S('body'), blank='box3')
+        close = ('<div class="closing">' + zh(b['closing_line_zh'], P(b.get('closing_line_pinyin')), S('body'), blank='box1')
                  + '</div>')
     body = f'<ul class="ican">{"".join(lis)}</ul>{close}'
     if cls == 'ican-free':      # full width: statements two to a row (left, right), the closing line under them
@@ -2641,6 +2660,40 @@ BLOCKS = {
 }
 
 
+def core_sentences_box(u):
+    """Compact core sentences summary box on unit opener (B1R-004)."""
+    cs = u.get('core_sentences') or []
+    if not cs:
+        return ''
+    cells = []
+    for item in cs:
+        z_txt = (item.get('zh') or '').replace('__', '＿＿')
+        py_txt = P(item.get('pinyin'))
+        ext_tag = (' <span class="cs-ext" lang="zh-Hans">（拓展）</span>'
+                   if item.get('is_extension') else '')
+        note = item.get('pattern_note_en') or ''
+        note_html = f'<div class="cs-note" lang="en-AU">{esc(note)}</div>' if note else ''
+        cells.append(
+            f'<div class="cs-item">'
+            f'<div class="cs-zh">{zh(z_txt, py_txt, max(10.5, S("body") - 1.5), blank="line", tag="span")}{ext_tag}</div>'
+            f'<div class="cs-en" lang="en-AU">{esc(item.get("en") or "")}</div>'
+            f'{note_html}'
+            f'</div>'
+        )
+    rows = []
+    for k in range(0, len(cells), 2):
+        left = cells[k]
+        right = cells[k + 1] if k + 1 < len(cells) else ''
+        rows.append(f'<tr><td class="cs-c">{left}</td><td class="cs-c">{right}</td></tr>')
+    return (
+        '<div class="cs-box">'
+        '<div class="cs-head"><span class="cs-hz" lang="zh-Hans">核心句型</span>'
+        '<span class="cs-hd-en" lang="en-AU"> · Key Sentences</span></div>'
+        f'<table class="cs-grid">{"".join(rows)}</table>'
+        '</div>'
+    )
+
+
 OP_STRIP = 80        # mm: the opener's strip of core characters, recite and 课文 titles
 
 
@@ -2674,6 +2727,7 @@ def opener(u):
             f'<div class="op-row">{icon("seal", "ic-s")}{hz(rec.get("title_zh"), "op-t")}'
             f'<span class="op-te" lang="en-AU">{esc(rec.get("title_en"))}</span></div>'
             f'<div class="op-row">{icon("book", "ic-s")}{hz(tx.get("title_zh"), "op-t")}</div></td></tr></table>'
+            f'{core_sentences_box(u)}'
             f'</div></div>')
 
 
@@ -2984,13 +3038,21 @@ def appendix(ap):
 KAI = '"CFCSKai", "FZKai-Z03S", "FZKai-Z03", "STKaiti", "KaiTi", "LXGW WenKai GB", "Source Han Serif SC", "Noto Serif CJK SC", serif'
 SONG = '"Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "WenQuanYi Zen Hei", serif'
 HEI = '"Source Han Sans SC", "Noto Sans CJK SC", "WenQuanYi Zen Hei", sans-serif'
-PY = '"Andika", "Andika New Basic", "Inter", "DejaVu Sans", sans-serif'
-ENH = '"Nunito", "Inter", "DejaVu Sans", sans-serif'
-NUM = '"Schibsted Grotesk", "Inter", sans-serif'
+PY = '"Andika", "Andika New Basic", "Inter", "DejaVu Sans", "Noto Sans CJK SC", sans-serif'
+ENH = '"Nunito", "Inter", "DejaVu Sans", "Noto Sans CJK SC", sans-serif'
+NUM = '"Schibsted Grotesk", "Inter", "Noto Sans CJK SC", sans-serif'
+
+
+def kai_family():
+    """The Kai stack for this run. A comparison run (--kai-font ukai) puts AR PL UKai CN at the head,
+    then the normal stack: on this system UKai is installed, and any glyph it lacks still reaches CFCSKai."""
+    return '"AR PL UKai CN", ' + KAI if G.get('KAI_PROBE') == 'ukai' else KAI
 
 
 def kai_font_face_css():
     """Emit @font-face for a locally bundled Simplified Chinese Kai font if present."""
+    if G.get('KAI_PROBE') == 'ukai':
+        return ''       # the comparison run uses the installed AR PL UKai CN family directly, not CFCSKai
     fonts_dir = os.path.join(HERE, 'fonts')
     candidates = [
         ('FZKai-Z03S.ttf', 'truetype'),
@@ -3009,8 +3071,8 @@ def kai_font_face_css():
 
 
 def enb():
-    return ('"Andika", "DejaVu Sans", sans-serif' if G['BOOK'] <= 2
-            else '"Source Serif 4", "DejaVu Serif", "Liberation Serif", serif')
+    return ('"Andika", "DejaVu Sans", "Noto Sans CJK SC", sans-serif' if G['BOOK'] <= 2
+            else '"Source Serif 4", "DejaVu Serif", "Liberation Serif", "Noto Serif CJK SC", serif')
 
 
 def page_css():
@@ -3082,6 +3144,7 @@ def css():
              ac=c['ac'], ad=c['ad'], at=c['at'], at2=c['at2'], ar=c['ar'], **{k: v for k, v in s.items() if not isinstance(v, (tuple, bool))})
     d['cellmm'] = s['cell']
     d['cellw'] = s['cell'] + 3
+    d['KAI'] = kai_family()
     d['hzi'] = '1.25em' if G['BOOK'] <= 2 else '1.2em'       # Chinese inside English: one step larger (L11)
     d['hzi_min'] = 10 if G['BOOK'] <= 2 else 9
     d['tab_en_s'] = round(s['tab_en'] - 1.5, 1)
@@ -3254,6 +3317,17 @@ ol.stems > li > .tzrows.tz-out { margin-left: -%(subind)smm; }
 .op-art .fig { width: 216mm !important; }
 table.op-band { width: 100%%; table-layout: fixed; margin-top: 3mm; border-bottom: 1pt solid %(ac)s; }
 table.op-band td { vertical-align: middle; padding-bottom: 3mm; }
+.cs-box { margin: 2.2mm 0 1mm; padding: 2mm 3mm; background: %(paper2)s; border: .75pt solid %(ar)s; border-radius: 2.5mm; break-inside: avoid; }
+.cs-head { font: bold %(label)spt %(HEI)s; color: %(ad)s; margin-bottom: 1.2mm; border-bottom: .4pt solid %(rule)s; padding-bottom: 0.7mm; }
+.cs-hd-en { font: %(label)spt %(ENH)s; color: %(soft)s; }
+table.cs-grid { width: 100%%; table-layout: fixed; border-collapse: collapse; }
+table.cs-grid td.cs-c { width: 50%%; vertical-align: top; padding: 0.9mm 2mm 0.9mm 0; }
+table.cs-grid td.cs-c + td.cs-c { padding-left: 2mm; padding-right: 0; border-left: .4pt solid %(rule)s; }
+.cs-zh { line-height: 1.5; color: %(ink)s; }
+.cs-ext { font-size: 7.5pt; color: %(ad)s; font-family: %(HEI)s; white-space: nowrap; }
+.cs-en { font: 7.5pt/1.2 %(ENB)s; color: %(ink)s; margin-top: 0.4mm; }
+.cs-note { font: italic 6.8pt/1.15 %(ENB)s; color: %(soft)s; margin-top: 0.25mm; }
+.qgap { display: inline-block; width: 1.8mm; }
 td.op-nc { width: %(op_nc_w)smm; padding-right: 4mm; }
 .op-num { display: block; width: %(op_circ)smm; height: %(op_circ)smm; border-radius: 50%%; background: %(ac)s; color: #fff; text-align: center;
           font: 900 %(ncirc_pt)spt/%(op_circ)smm %(SONG)s; font-size: 13pt; }
@@ -3503,7 +3577,8 @@ table.match tr:last-child, table.match tr:nth-child(2):nth-last-child(n+3), tabl
 /* run 4: a solid frame (the dashed ring read as no frame at all on a grown box: a blank band to the eye and the
    fill measure); the box is a drawing space, so it stays white */
 .drawbox { border: .9pt solid %(ar)s; border-radius: 3mm; height: 45mm; padding: 2mm 3mm; margin: .5mm 0 1.5mm; background: #fff; }
-.drawbox .zh { color: %(soft)s; }
+.drawbox-c { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center; }
+.drawbox .zh { color: %(soft)s; text-align: center; width: 100%%; }
 .ask { overflow: hidden; }
 .ask-qs { margin-left: 9mm; }
 .script { background: #fff; border: .6pt solid %(ar)s; border-radius: 2.5mm; padding: 1.5mm 2.5mm; overflow: hidden;
@@ -3572,10 +3647,10 @@ th.th-w .pill { border: .5pt solid #fff; }
 table.home td { padding: 1.2mm 2mm; border-bottom: .5pt solid %(ar)s; }
 table.home td.hc + td.hc { border-left: .5pt solid %(rule)s; }
 table.home tr { break-inside: avoid; page-break-inside: avoid; }
-table.home td.hday { text-align: center; vertical-align: top; padding: 1mm 0 0; }
-.dayc { position: relative; display: inline-block; width: 7.5mm; height: 7.5mm; }
-.ic-sun { width: 7.5mm; height: 7.5mm; color: #C9A227; }
-.day-n { position: absolute; left: 0; top: 0; width: 7.5mm; text-align: center; font: 800 8.5pt/7.5mm %(ENH)s; color: %(ink)s; }
+table.home td.hday { text-align: center; vertical-align: top; padding: 1.2mm 0; }
+.dayc { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.7mm; }
+.ic-sun { width: 5.5mm; height: 5.5mm; color: #C9A227; display: block; flex-shrink: 0; }
+.day-n { display: block; text-align: center; font: 800 8.5pt/1 %(ENH)s; color: %(ink)s; }
 .h-tick { float: right; margin: 0 0 1mm 1.5mm; }
 .h-tick .tick { margin: 0; }
 td.hc .follows { float: right; margin: 0 0 0 1mm; }
@@ -4836,8 +4911,27 @@ def main(argv):
     if book not in BANDS:
         sys.exit(f'--book must be 1–4 (got {book})')
     setup(book)
+    if '--kai-font' in argv:         # comparison run: --kai-font ukai puts AR PL UKai CN first (output in kai_probe/)
+        try:
+            kf = argv[argv.index('--kai-font') + 1]
+        except IndexError:
+            sys.exit('usage: render_design.py [--book N] [--html-only | --status] [--from-plan] [--kai-font NAME]')
+        if kf not in ('ukai', 'lxgw'):
+            sys.exit(f'--kai-font must be ukai or lxgw (got {kf})')
+        KAI_MODE[0] = kf
+        setup(book)                   # re-run setup with the output dir override in place
+        KAI_MODE[0] = None
+        os.makedirs(G['OUT_DIR'], exist_ok=True)
+        _LINK_IMAGES = os.path.join(G['OUT_DIR'], 'images')
+        if not os.path.exists(_LINK_IMAGES):
+            try:
+                os.symlink(os.path.join('..', 'images'), _LINK_IMAGES)
+            except OSError:
+                pass
     if '--units' in argv:            # proofing aid: render only some units (output is then partial)
         G['ONLY'] = {int(x) for x in argv[argv.index('--units') + 1].split(',')}
+    if '--from-plan' in argv:
+        G['NOPLAN'] = False
     if '--status' in argv:
         status()
         return 0

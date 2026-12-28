@@ -1,12 +1,12 @@
 # textbooks/design — designed student editions (series design system v2.6)
 
-The designed student editions of the 中文课本 series, built from `textbooks/content_bN.json` and the series design system. One script renders any book that has a content file and an illustration manifest; Books 1 (启蒙 Foundation) and 4 (高级 Senior) are rendered now, Books 2 and 3 later from the same system. Pictures are labelled placeholders until their PNGs exist.
+The designed student editions of the 中文课本 series, built from `textbooks/content_bN.json` and the series design system. One script renders any book that has a content file and an illustration manifest; Book 1 (启蒙 Foundation) is rendered now, Books 2 and 3 later from the same system. Book 4 (高级 Senior) v8.3 has new block types and is rendered by `render_design_b4_v8_3.py` as an imageless preview. Pictures are labelled placeholders until their PNGs exist.
 
 ## What is here
 
 | Path | What it is |
 |---|---|
-| `DESIGN_SYSTEM.md` | The series design system (round 2, layout round 3 and its fix rounds: §0a–§0d, run 4: §0e, run 6: §0f): band colours, covers, the Kaiti rule, the rainbow stroke cell, dense grids, size classes, page budgets. `book1/DESIGN_SYSTEM.md` now only points here. |
+| `DESIGN_SYSTEM.md` | The series design system (round 2, layout round 3 and its fix rounds: §0a–§0d, run 4: §0e, run 6: §0f): band colours, covers, the Kaiti rule, the rainbow stroke cell, dense grids, size classes, page budgets. |
 | `render_design.py` | The layout script. Reads the content, the book's manifest and the stroke data; writes the book's HTML and PDF. Imports helpers from `../render_r5.py` and `../pinyin_align.py` (never changes them). |
 | `strokes/stroke-data.json` | Stroke outlines and medians for every card character in the four books (Make Me a Hanzi via hanzi-writer-data, Arphic Public License, `strokes/ARPHICPL.TXT`). |
 | `reference_original/` | The original design (covers, `assets/stroke-cell.js`, `assets/textbook.css`): reference only. |
@@ -17,7 +17,7 @@ The designed student editions of the 中文课本 series, built from `textbooks/
 | `bookN/layout_plan.json` | The fill planner's decisions for Book N (which items go full width or may break, where a picture moves, an opener picture's cut, grown cards, grids and drawing boxes, vertical justification). Written by a full render, read by `--html-only`. |
 | `LAYOUT_REVIEWER.md` | The publication-layout reviewer's contract; `review_shots_o16/` holds John's round-2 screenshots. |
 | `bookN/bookN_design.html` | One self-contained HTML file (CSS inline, stroke cells inline SVG; pictures referenced as `images/<id>.png`). |
-| `bookN/bookN_design.pdf` | A4 print PDF, 3 mm bleed (page box 216 × 303 mm with an A4 TrimBox). |
+| `bookN/bookN_design.pdf` | A4 print PDF, 3 mm bleed (page box 216 × 303 mm with an A4 TrimBox). Built locally, not committed. |
 
 Student edition only: no answers, answer notes, listening scripts, exercise purposes or teacher notes are printed (the rule of `render_r5.py`).
 

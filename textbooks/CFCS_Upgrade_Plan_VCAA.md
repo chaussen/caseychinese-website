@@ -104,7 +104,7 @@ The other threads (pronunciation and fluency, culture and identity, intercultura
 | 5 | Render all four books; the layout engineer adds components the new tasks need (two-text spreads, email, notice and blog forms); the layout reviewer re-signs | Four PDFs and HTML files |
 | 6 | Update the picture lists, then write the Gemini prompts, including the Book 1 openers already drafted | Prompt packs |
 
-Every helper runs on Opus. Run notes, decisions and model records go in `_run2/` as in earlier rounds.
+Every helper runs on Opus. Run notes, decisions and model records go in `_archive/run2/` as in earlier rounds.
 
 ## 9. What it means for work already signed
 
