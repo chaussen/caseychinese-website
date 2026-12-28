@@ -20,24 +20,28 @@ DATE = re.compile(r'^(\d{4}年)?\d{1,2}月\d{1,2}日$')
 
 
 def h(s):
-    return set(HAN.findall(s or ''))
+    return {c for c in HAN.findall(s or '') if c not in COMPONENTS}
 
 
 def hlist(s):
-    return HAN.findall(s or '')
+    return [c for c in HAN.findall(s or '') if c not in COMPONENTS]
 
 
 # ---------------------------------------------------------------- budgets ----
+# recog (round 10, 28 Dec 2026): the number of recognise characters is no longer a
+# budget typed here. It is whatever recognise_schedule.json gives the unit.
+COMPONENTS = set('亻氵扌艹讠饣钅纟忄礻衤犭辶阝刂冫丷灬罒宀冖匚冂凵勹彳夂廾彐癶疒虍豸隹聿殳旡舛匕亠丨丿乛乚亅丶㐅囗⺮⺈⺌⻊⻖爫厶朩')
 DOC = {
-    1: dict(core=7, ext=3, recog=8, vocab=16, ex=10, text=(120, 160), read=(60, 80), recycle=10),
-    2: dict(core=9, ext=4, recog=8, vocab=18, ex=10, text=(180, 240), read=(120, 160), recycle=15),
-    3: dict(core=11, ext=5, recog=8, vocab=20, ex=12, text=(280, 350), read=(200, 260), recycle=20),
-    4: dict(core=13, ext=6, recog=8, vocab=24, ex=12, text=(400, 500), read=(300, 380), recycle=25),
+    1: dict(core=7, ext=3, recog=None, vocab=16, ex=10, text=(120, 160), read=(60, 80), recycle=10),
+    2: dict(core=9, ext=4, recog=None, vocab=18, ex=10, text=(180, 240), read=(120, 160), recycle=15),
+    3: dict(core=11, ext=5, recog=None, vocab=20, ex=12, text=(280, 350), read=(200, 260), recycle=20),
+    4: dict(core=13, ext=6, recog=None, vocab=24, ex=12, text=(400, 500), read=(300, 380), recycle=25),
 }
 ACTUAL = {
-    1: dict(vocab=41, ex=12),          # B1U1–U6 delivered: 41/41/41/41/41/42 rows, 12 items
-    2: dict(vocab=51, ex=12),          # B2 closed: 56/51/59/66/72/72/82/83 rows, 12 items
-    3: dict(vocab=27, ex=12),          # B3 closed at 27 rows
+    1: dict(vocab=41, ex=22),          # ex: round 10 floor (18 + 4 recognition items)
+    2: dict(vocab=51, ex=20),          # ex: round 10 floor (18 + 2)
+    3: dict(vocab=27, ex=21),          # ex: round 10 floor (18 + 3)
+    4: dict(ex=18),                    # ex: round 10 floor (16 + 2)
 }
 S_CAP = {1: 0.60, 2: 0.35, 3: 0.20, 4: 0.20}
 # Minimum Stream L exercise items per unit. Band 4 Stream L carries the
@@ -211,7 +215,7 @@ def backmatter_currency(path):
         tmp = os.path.join(td, os.path.basename(path))
         shutil.copy(path, tmp)
         for aux in ('character_progression_v2.json', 'validate.py', 'build_backmatter.py',
-                    'instruction_pinyin.json', 'support_pinyin.json'):
+                    'instruction_pinyin.json', 'support_pinyin.json', 'recognise_schedule.json'):
             src = os.path.join(os.path.dirname(os.path.abspath(path)) or '.', aux)
             if os.path.exists(src):
                 shutil.copy(src, os.path.join(td, aux))
@@ -228,6 +232,9 @@ def backmatter_currency(path):
                 if ba['back_matter'].get(k) != bb['back_matter'].get(k):
                     out.append(f"back_matter.{k} is stale — re-run build_backmatter.py")
             for ua, ub in zip(ba['units'], bb['units']):
+                if ua.get('blocks') != ub.get('blocks'):
+                    out.append(f"B{ba['band_number']}U{ua['unit_number']}: a generated field (recognise_cards, review) is stale "
+                               f"— re-run build_backmatter.py")
                 if ua.get('s_support', []) != ub.get('s_support', []):
                     out.append(f"B{ba['band_number']}U{ua['unit_number']}: s_support is stale "
                                f"— re-run build_backmatter.py")
@@ -243,6 +250,7 @@ def main():
     prior = list(d.get('assumed_prior_recognise', {}).get('characters', []))
     instr = list(d['s_tier_policy']['instruction_lexicon'])
     rsrc = d.get('recognise_source')
+    sched = json.load(open(os.path.join(os.path.dirname(os.path.abspath(path)) or '.', 'recognise_schedule.json')))['units']
     ALLW = {c['character'] for c in prog['characters']}
     if len(set(instr)) != len(instr):
         errs_seed = ["instruction_lexicon has a duplicate character"]
@@ -295,19 +303,20 @@ def main():
 
             # 3 recognise
             rr = b['characters_core']['recognise_row']
-            if len(rr) != E['recog']:
-                errs.append(f"{tag}: recognise_row {len(rr)} != {E['recog']}")
+            plan = [x['character'] for x in sched[tag]]
+            if rr != plan:
+                errs.append(f"{tag}: recognise_row {''.join(rr)} != frozen schedule {''.join(plan)}")
+            early = [c for c in rr if c in ALLW and
+                     next((x['band'], x['unit']) for x in prog['characters'] if x['character'] == c) <= (bn, n)]
+            if early:
+                errs.append(f"{tag}: recognise character already taught to write {''.join(early)}")
             if len(set(rr)) != len(rr):
                 errs.append(f"{tag}: duplicate in recognise_row")
             if rsrc:
                 want = list(rsrc.get('by_unit', {}).get(str(n), ''))
                 if want and rr != want:
-                    errs.append(f"{tag}: recognise_row {''.join(rr)} != signed-off source "
+                    errs.append(f"{tag}: recognise_row {''.join(rr)} != recognise_source "
                                 f"{''.join(want)}")
-                clashW = [c for c in rr if c in ALLW]
-                if clashW:
-                    errs.append(f"{tag}: recognise character also W in progression "
-                                f"{''.join(clashW)}")
                 clashR = [c for c in rr if c in set(prior)]
                 if clashR:
                     errs.append(f"{tag}: recognise character already R in a prior band "

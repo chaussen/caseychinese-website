@@ -129,7 +129,7 @@ def check_currency(b):
     # carries across a book boundary, R5 P5), so the temp copy must carry both.
     names = (f'content_b{b}.json', 'character_progression_v2.json',
              'build_backmatter.py', 'instruction_pinyin.json',
-             'support_pinyin.json')
+             'support_pinyin.json', 'recognise_schedule.json')
     aux = [f'content_b{n}.json' for n in range(1, b)]
     with tempfile.TemporaryDirectory() as td:
         for f in names:
