@@ -157,7 +157,7 @@
        "anchor": "旅",
        "recite_zh": "早发白帝城",
        "recite_en": "Leaving Baidi City at Dawn",
-       "text_title_zh": "去中国的旅行",
+       "text_title_zh": "去中国旅行",
        "extension_reading_zh": "邮件：爷爷的火车故事和我的高铁旅行",
        "core_characters": [
         "旅",
@@ -863,7 +863,7 @@
          "radical": "辶",
          "etymology": {
           "kind": "mnemonic",
-          "zh": "“边”的繁体是“邊”，简化时保留了走之旁“辶”，里面写成“力”来记形。常见词：旁边、左边、右边。",
+          "zh": "“边”的繁体是“邊”，简化时保留了走之底“辶”，里面写成“力”来记形。常见词：旁边、左边、右边。",
           "en": "辶 means walking; 力 is strength. Walk to where a place ends and you reach its edge."
          },
          "compounds": [
@@ -1716,14 +1716,14 @@
         {
          "n": 1,
          "kind": "listen_answer",
-         "prompt_zh": "先读课文的题目《在社区里走一走》，猜一猜：小红会带明明去哪些地方？写出三个。然后合上书，听老师读课文，在空白的地图上画出这些地方的位置，写上五个地方的名字。",
-         "prompt_en": "Before you listen, read the title of the text and guess three places Xiaohong will show Mingming. Then close your book, listen to your teacher read the text, draw where the places are on the blank map and label five of them.",
+         "prompt_zh": "先读课文的题目《在社区里走一走》，猜一猜：小红会带明明去哪些地方？写出三个。然后合上书，拿一张白纸，听老师读课文，把听到的地方画成一张简单的地图，写上五个地方的名字。",
+         "prompt_en": "Before you listen, read the title of the text and guess three places Xiaohong will show Mingming. Then close your book, take a blank sheet of paper, listen to your teacher read the text and turn what you hear into a simple map with five places labelled.",
          "script_zh": [
           "（老师读课文《在社区里走一走》，读两遍：第一遍慢一点，第二遍用平常的速度。）"
          ],
          "questions_zh": [
           "听以前：你猜小红会带明明去哪儿？写出三个地方。",
-          "听以后：在地图上写出图书馆、邮局、超市、银行和医院，再标出小红家。"
+          "听以后：在你画的地图上写出图书馆、邮局、超市、银行和医院，再标出小红家。"
          ],
          "answer": [
           "（猜的地方，各人不一样。）",
@@ -1821,7 +1821,7 @@
          "script_zh": [
           "第一段：“这三本我都想借。”“可以，请下个月五号以前还。”",
           "第二段：“请问，我可以在这儿寄东西吗？”“对不起，我们这儿只能取钱。寄东西的地方在图书馆旁边。”",
-          "第三段：“您好，请问几位？”“四位。我们想要一张安静一点儿的桌子。”",
+          "第三段：“您好，请问几位？”“四位。有没有安静一点儿的桌子？”",
           "第四段：“我想给北京的爷爷寄一本书。”“好，请先写上他的名字，再写他住在哪儿。”",
           "第五段：“小朋友，你怎么了？”“我跟妈妈在街上走，走着走着就找不到她了。”“你家住在哪条街？我们开车送你回去。”",
           "第六段：“我奶奶想参加太极班，可以吗？”“可以，每星期二早上七点，在一楼大房间。”"
@@ -1902,8 +1902,8 @@
         {
          "n": 6,
          "kind": "choose",
-         "prompt_zh": "看图，这些邻居你怎么叫？从框里选一个，写在括号里。最后用英文说一说：王阿姨不是你家里的人，为什么叫她“阿姨”？说英文的时候，你会怎么叫她？",
-         "prompt_en": "Look at the picture. What do you call each neighbour? Choose from the box. Then say in English: Ms Wang is not family, so why does a child call her 阿姨? What would you call her in English?",
+         "prompt_zh": "读一读，下面这些邻居你怎么叫？从框里选一个，写在括号里。最后用英文说一说：王阿姨不是你家里的人，为什么叫她“阿姨”？说英文的时候，你会怎么叫她？",
+         "prompt_en": "Read about these neighbours. What do you call each one? Choose from the box. Then say in English: Ms Wang is not family, so why does a child call her 阿姨? What would you call her in English?",
          "options": [
           "奶奶",
           "小朋友",
@@ -1986,8 +1986,8 @@
         {
          "n": 8,
          "kind": "reorder",
-         "prompt_zh": "看图，用卡片排出三句话，说的都是这张图上的。排好以后说一说：英文的 there is 在哪一句里？",
-         "prompt_en": "Look at the picture. Use the cards to build three sentences about it. Then say which sentence has English \"there is\".",
+         "prompt_zh": "用卡片排出三句话，说的都是课文里的社区。排好以后说一说：英文的 there is 在哪一句里？",
+         "prompt_en": "Use the cards to build three sentences about the community in the text. Then say which sentence has English \"there is\".",
          "stem_zh": [
           [
            "左边",
@@ -2075,8 +2075,8 @@
         {
          "n": 10,
          "kind": "write_sentence",
-         "prompt_zh": "看练习地图（这是另一个社区，跟课文里的不一样），从车站出发。用“先……，到了……往右（左）走，再走……就到了”，写出怎么去三个地方。",
-         "prompt_en": "Look at the practice map (a different community from the one in the text) and start from the station. Write the way to three places with 先……，到了……往右（左）走，再走……就到了.",
+         "prompt_zh": "先读下面的说明，在纸上画一张练习地图（这是另一个社区，跟课文里的不一样）。画好以后，从车站出发，用“先……，到了……往右（左）走，再走……就到了”，写出怎么去三个地方。",
+         "prompt_en": "First read the description below and draw a practice map on paper (a different community from the one in the text). Then start from the station and write the way to three places with 先……，到了……往右（左）走，再走……就到了.",
          "stem_zh": [
           "从车站去图书馆：先＿＿，到了＿＿往＿＿走，再走＿＿就到了。",
           "从车站去社区中心：先＿＿，到了＿＿往＿＿走，再走＿＿就到了。",
@@ -2088,19 +2088,34 @@
           "从车站去医院：先往前走，过了银行，再走十分钟就到了。"
          ],
          "answer_note": {
-          "zh": "练习地图（第10、11、13题用）：大路从南往北。车站在大路的南头。从车站往前（往北）走两分钟，左边是超市；再往前走就到了银行，银行在大路和公园路的路口。到了银行往右（往东）走，先是图书馆，再走一会儿是公园；到了银行往左（往西）走，走两分钟，左边是社区中心，过了社区中心再走一分钟，右边是邮局。过了银行一直往前走十分钟，是医院。走几分钟可以不一样，路要对。",
-          "en": "Map for items 10, 11 and 13: the main road runs south to north from the station; the supermarket is on the left after two minutes; the bank is at the corner of the main road and Park Road. Turn right (east) at the bank for the library, then the park; turn left (west) for the community centre (left, two minutes) and then the post office (right, one more minute); the hospital is ten minutes further north past the bank. Minutes may vary; the route must be right."
+          "zh": "先画图，再写句子。画完以后，请两个同学比一比，再跟老师画在黑板上的图对一对，因为第11、13题还要用这张图。图上看三样：车站在最南边，银行在路口；超市在大路左边；路口右边（东）是图书馆、公园，左边（西）是社区中心、邮局。说明里用“东、南、西、北”，写句子要换成“左、右”：从车站往北走，到了银行，右边是东，左边是西。走几分钟可以不一样，路要对。",
+          "en": "Draw first, then write. Students compare maps with a partner and check them against the one you draw on the board, because items 11 and 13 use this map again. Check three things: the station is at the south end and the bank at the corner; the supermarket is on the left of the main road; the library and park are to the right (east) of the corner, the community centre and post office to the left (west). The description uses compass directions and the sentences need left and right: walking north from the station, at the bank east is right and west is left. Minutes may vary; the route must be right."
          },
          "stream": "core",
          "purpose": "FG",
          "skill": "读写",
-         "response_ui": "grid"
+         "response_ui": "grid",
+         "passages": [
+          {
+           "label_zh": "练习地图：上边是北，下边是南，左边是西，右边是东",
+           "zh": [
+            "两条路：大路从南到北，公园路从西到东。两条路的路口有一家银行。",
+            "车站：在大路的最南边。从车站出来往前走，就是往北走。",
+            "超市：在大路的西边，从车站往北走两分钟。",
+            "图书馆：在公园路上，从路口往东走两分钟。",
+            "公园：也在公园路上，过了图书馆，再往东走一会儿。",
+            "社区中心：在公园路的南边，从路口往西走两分钟。",
+            "邮局：在公园路的北边，过了社区中心，再往西走一分钟。",
+            "医院：在大路上，从路口往北走十分钟。"
+           ]
+          }
+         ]
         },
         {
          "n": 11,
          "kind": "listen_answer",
-         "prompt_zh": "跟着走。老师说三条路，都从车站出发。看第10题的地图，一边听一边用笔画出路，再写下你走到了哪儿。",
-         "prompt_en": "Follow the route. Your teacher describes three routes, all starting from the station. On the map in item 10, trace each route as you listen, then write where you end up.",
+         "prompt_zh": "跟着走。老师说三条路，都从车站出发。看你在第10题画的地图，一边听一边用笔画出路，再写下你走到了哪儿。",
+         "prompt_en": "Follow the route. Your teacher describes three routes, all starting from the station. On the map you drew in item 10, trace each route as you listen, then write where you end up.",
          "follows": 10,
          "script_zh": [
           "第一条：从车站出发，先往前走，到了银行往右走，走过图书馆，再走一会儿就到了。",
@@ -2171,8 +2186,8 @@
         {
          "n": 13,
          "kind": "listen_answer",
-         "prompt_zh": "听王阿姨的电话留言。王阿姨是小文家的新邻居。听两遍，回答问题。再看第10题的地图和第12题的通知，回答她的问题。",
-         "prompt_en": "Listen to a voicemail from Ms Wang, Xiaowen's new neighbour. Listen twice and answer the questions. Then use the map in item 10 and the notice in item 12 to answer what she asks.",
+         "prompt_zh": "听王阿姨的电话留言。王阿姨是小文家的新邻居。听两遍，回答问题。再看你在第10题画的地图和第12题的通知，回答她的问题。",
+         "prompt_en": "Listen to a voicemail from Ms Wang, Xiaowen's new neighbour. Listen twice and answer the questions. Then use the map you drew in item 10 and the notice in item 12 to answer what she asks.",
          "script_zh": [
           "小文，你好！我是王阿姨，就是住在你家右边的新邻居。",
           "我想去社区中心学太极，星期六早上去。可是我才来几天，不知道怎么走。",
@@ -2202,27 +2217,27 @@
         {
          "n": 14,
          "kind": "ask_answer",
-         "prompt_zh": "两个人一组。A 看地图一，B 看地图二，每张图上只有一半的地方，跟第10题的地图不一样。不要给对方看你的图。A 问 A 的三个问题，B 问 B 的三个问题，把对方说的地方画在你的图上。最后把两张图放在一起，看一看画得对不对。",
-         "prompt_en": "In pairs. A looks at map 1, B at map 2; each map shows only half the places, and they are not where they were in item 10. Do not show your map. A asks the three A questions and B the three B questions; draw the places your partner describes. Then put the two maps together and check.",
+         "prompt_zh": "两个人一组，各画一张地图，不给对方看。两个人都先画上大路、公园路、路口和车站，跟第10题一样。然后 A 把超市、银行、社区中心和医院画在路边，B 把图书馆、公园和邮局画在路边；画在哪儿自己想，不要跟第10题一样。A 问 A 的三个问题，B 问 B 的三个问题，把对方说的地方画在自己的图上。最后把两张图放在一起，看一看画得对不对。",
+         "prompt_en": "In pairs, each draw a map and do not show it to your partner. Both start with the main road, Park Road, the corner and the station, as in item 10. Then A puts the supermarket, bank, community centre and hospital beside the roads, and B the library, park and post office; you decide where, but not where they were in item 10. A asks the three A questions and B the three B questions; draw the places your partner describes on your own map. Then put the two maps together and check.",
          "questions_zh": [
-          "A 问：邮局在哪儿？",
+          "A 问：邮局在哪儿？从路口怎么走？",
           "A 问：图书馆在哪儿？离车站远不远？",
-          "A 问：公园在图书馆的东边还是西边？",
-          "B 问：超市在哪儿？",
-          "B 问：社区中心在路口的东边还是西边？",
-          "B 问：医院离路口远不远？"
+          "A 问：公园在哪儿？离图书馆近不近？",
+          "B 问：超市在哪儿？从车站怎么走？",
+          "B 问：从路口去社区中心，怎么走？",
+          "B 问：医院在哪儿？离路口远不远？"
          ],
          "answer": [
-          "在公园路上，从路口往右走四分钟，在左边。",
-          "在公园路上，从路口往左走三分钟就到；离车站不太远。",
-          "在图书馆的西边，过了图书馆再走一会儿就到。",
-          "在大路的右边，从车站往前走三分钟。",
-          "在东边：从路口往右走两分钟就到。",
-          "不太远，过了路口再走五分钟就到。"
+          "在公园路上。从路口往右走四分钟，就在左边。",
+          "在公园路上，从路口往左走三分钟就到。离车站不太远。",
+          "也在公园路上，过了图书馆再走一会儿就到，很近。",
+          "在大路的右边，从车站往前走三分钟就到。",
+          "从路口往右走两分钟就到，在公园路上。",
+          "在大路上，过了路口再走五分钟就到，不太远。"
          ],
          "answer_note": {
-          "zh": "两张地图都画着大路、公园路、路口和车站，每个人只说自己图上有的地方。地图一（A）有超市、银行、社区中心、医院；地图二（B）有图书馆、公园、邮局。两张图上的地方不能跟第10题一样，要不然不问也知道。图书馆在路口西边，走三分钟，再往西是公园；社区中心在路口东边，走两分钟，再走两分钟，左边是邮局；超市在大路右边，离车站三分钟；医院在路口北边，走五分钟；银行在路口。听不清楚的时候，用“请再说一遍”或者“你是说……？”问一问。",
-          "en": "Both maps show the main road, Park Road, the corner and the station; each partner describes only places on their own map. Map 1 (A) has the supermarket, bank, community centre and hospital; map 2 (B) the library, park and post office. The places must not be where they are in item 10, or there is nothing to find out. The library is three minutes west of the corner, with the park beyond it; the community centre is two minutes east, and the post office two minutes further, on the left; the supermarket is on the right of the main road, three minutes from the station; the hospital is five minutes north of the corner; the bank is at the corner. When something is unclear, students ask 请再说一遍 or 你是说……？"
+          "zh": "参考答案，各人画的不一样，说的也不一样。每个人只说自己图上有的地方。看两样：说的跟自己的图一样；对方听了，能把地方画对。听不清楚的时候，用“请再说一遍”或者“你是说……？”问一问。画图最多五分钟，画得简单一点儿就行。",
+          "en": "Sample answers: every pair draws, and so says, something different. Each partner describes only the places on their own map. Check two things: what is said matches the speaker's map, and the listener can place it correctly from the words alone. When something is unclear, students ask 请再说一遍 or 你是说……？ Allow five minutes at most for drawing; a simple sketch will do."
          },
          "stream": "core",
          "purpose": "SI",
@@ -2251,8 +2266,8 @@
           "不太冷，可是早上有一点儿冷。北京的冬天冷不冷？"
          ],
          "answer_note": {
-          "zh": "参考答案，答案不一样也可以。看两点：一、不会马上回答的时候，用了“我想一想”“你是说……？”或者“对不起，我不知道，可是……”，没有不说话；二、每次回答以后都问了对方一个问题。",
-          "en": "Sample answers; others are fine. Look for two things: when the answer does not come at once, the student uses 我想一想, 你是说……？ or 对不起，我不知道，可是…… instead of falling silent; and every answer ends with a question back."
+          "zh": "老师先把六个问题写在卡片上；做的时候合上书。参考答案，答案不一样也可以。看两点：一、不会马上回答的时候，用了“我想一想”“你是说……？”或者“对不起，我不知道，可是……”，没有不说话；二、每次回答以后都问了对方一个问题。",
+          "en": "Write the six questions on cards beforehand; books stay closed. Sample answers; others are fine. Look for two things: when the answer does not come at once, the student uses 我想一想, 你是说……？ or 对不起，我不知道，可是…… instead of falling silent; and every answer ends with a question back."
          },
          "stream": "core",
          "purpose": "SI",
@@ -2396,7 +2411,7 @@
           "结尾：……"
          ],
          "answer": [
-          "李叔叔，您好！今天我带您在我们的社区里走一走。我们先去图书馆：从车站出来先往前走，到了银行往右走，走两分钟就到了。您可以在那儿借中文书。第二站是公园，就在图书馆旁边，早上很多人在那儿走路。然后我们回到银行，往左走两分钟，第三站是社区中心，星期二和星期四早上有太极。第四站是邮局，过了社区中心再走一分钟就到了，您可以在那儿寄信回中国。我觉得公园最好，因为那儿又大又安静。今天就走到这儿，明天见！"
+          "李叔叔，您好！今天我带您在我们的社区里走一走。我们先去图书馆：从车站出来先往前走，到了银行往右走，走两分钟就到了。您可以在那儿借中文书。第二站是公园，就在图书馆旁边，早上很多人在那儿走路。然后我们往回走，过了银行再走两分钟，第三站是社区中心，星期二和星期四早上有太极。第四站是邮局，过了社区中心再走一分钟就到了，您可以在那儿寄信回中国。我觉得公园最好，因为那儿又大又安静。今天就走到这儿，明天见！"
          ],
          "answer_note": {
           "zh": "开放题。看五样：有开头和结尾；四个地方都说了怎么走；每个地方说了能做什么；有一个推荐和原因；句子按走的路排。提示卡上只写关键词，例如“车站→往前→银行右→图书馆：借书”。",
@@ -2470,9 +2485,9 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "叔叔，您好！欢迎来我们的社区。今天我带您走一走。我们先去图书馆：从车站出来先往前走，到了银行往右走，走两分钟就到了。图书馆里有很多中文书，您可以借回家看。图书馆旁边是公园，早上很多老人在那儿走路、做运动。从公园回到银行，往左走，就是社区中心。星期二和星期四早上，社区中心有太极，您想去看看吗？什么？您问附近有没有中国超市？有，从车站往前走两分钟就到了，东西不贵。我觉得公园最好，因为那儿又大又安静。今天就走到这儿，明天见！",
-        "pinyin": "Shūshu, nín hǎo! Huānyíng lái wǒmen de shèqū. Jīntiān wǒ dài nín zǒu yi zǒu. Wǒmen xiān qù túshūguǎn: cóng chēzhàn chūlai xiān wǎng qián zǒu, dào le yínháng wǎng yòu zǒu, zǒu liǎng fēnzhōng jiù dào le. Túshūguǎn lǐ yǒu hěn duō Zhōngwén shū, nín kěyǐ jiè huí jiā kàn. Túshūguǎn pángbiān shì gōngyuán, zǎoshang hěn duō lǎorén zài nàr zǒulù, zuò yùndòng. Cóng gōngyuán huí dào yínháng, wǎng zuǒ zǒu, jiù shì shèqū zhōngxīn. Xīngqī'èr hé xīngqīsì zǎoshang, shèqū zhōngxīn yǒu tàijí, nín xiǎng qù kànkan ma? Shénme? Nín wèn fùjìn yǒu méiyǒu Zhōngguó chāoshì? Yǒu, cóng chēzhàn wǎng qián zǒu liǎng fēnzhōng jiù dào le, dōngxi bú guì. Wǒ juéde gōngyuán zuì hǎo, yīnwèi nàr yòu dà yòu ānjìng. Jīntiān jiù zǒu dào zhèr, míngtiān jiàn!",
-        "en": "Hello, sir! Welcome to our community. Today I'll show you around. First the library: from the station go straight ahead, turn right at the bank, and it's two minutes' walk. The library has lots of Chinese books you can borrow and take home. Next to it is the park, where many older people walk and exercise in the morning. From the park we go back to the bank and turn left: that's the community centre. On Tuesday and Thursday mornings there is tai chi there; would you like to see it? Sorry? You're asking if there is a Chinese supermarket nearby? Yes, two minutes' walk straight ahead from the station, and it isn't expensive. I think the park is the best, because it's big and quiet. That's all for today. See you tomorrow!"
+        "zh": "叔叔，您好！欢迎来我们的社区。今天我带您走一走。我们先去图书馆：从车站出来先往前走，到了银行往右走，走两分钟就到了。图书馆里有很多中文书，您可以借回家看。图书馆旁边是公园，早上很多老人在那儿走路、做运动。从公园往回走，过了银行再走两分钟，就是社区中心。星期二和星期四早上，社区中心有太极，您想去看看吗？什么？您问附近有没有中国超市？有，从车站往前走两分钟就到了，东西不贵。我觉得公园最好，因为那儿又大又安静。今天就走到这儿，明天见！",
+        "pinyin": "Shūshu, nín hǎo! Huānyíng lái wǒmen de shèqū. Jīntiān wǒ dài nín zǒu yi zǒu. Wǒmen xiān qù túshūguǎn: cóng chēzhàn chūlai xiān wǎng qián zǒu, dào le yínháng wǎng yòu zǒu, zǒu liǎng fēnzhōng jiù dào le. Túshūguǎn lǐ yǒu hěn duō Zhōngwén shū, nín kěyǐ jiè huí jiā kàn. Túshūguǎn pángbiān shì gōngyuán, zǎoshang hěn duō lǎorén zài nàr zǒulù, zuò yùndòng. Cóng gōngyuán wǎng huí zǒu, guò le yínháng zài zǒu liǎng fēnzhōng, jiù shì shèqū zhōngxīn. Xīngqī'èr hé xīngqīsì zǎoshang, shèqū zhōngxīn yǒu tàijí, nín xiǎng qù kànkan ma? Shénme? Nín wèn fùjìn yǒu méiyǒu Zhōngguó chāoshì? Yǒu, cóng chēzhàn wǎng qián zǒu liǎng fēnzhōng jiù dào le, dōngxi bú guì. Wǒ juéde gōngyuán zuì hǎo, yīnwèi nàr yòu dà yòu ānjìng. Jīntiān jiù zǒu dào zhèr, míngtiān jiàn!",
+        "en": "Hello, sir! Welcome to our community. Today I'll show you around. First the library: from the station go straight ahead, turn right at the bank, and it's two minutes' walk. The library has lots of Chinese books you can borrow and take home. Next to it is the park, where many older people walk and exercise in the morning. From the park we walk back, and two minutes past the bank is the community centre. On Tuesday and Thursday mornings there is tai chi there; would you like to see it? Sorry? You're asking if there is a Chinese supermarket nearby? Yes, two minutes' walk straight ahead from the station, and it isn't expensive. I think the park is the best, because it's big and quiet. That's all for today. See you tomorrow!"
        }
       },
       {
@@ -2772,8 +2787,8 @@
        ],
        "radical_corner": {
         "radical": "辶",
-        "explain_zh": "“辶”叫“走之”，和走路、动有关。这一课的“近、远、边”都有“辶”。你学过的“过、运、进”也有。",
-        "explain_en": "辶 is called zǒuzhī, the 'walking' radical. 近, 远 and 边 in this unit all have it, and so do 过, 运 and 进 which you already know.",
+        "explain_zh": "“辶”叫“走之底”，和走路、动有关。这一课的“近、远、边”都有“辶”。你学过的“过、运、进”也有。",
+        "explain_en": "辶 is called zǒuzhīdǐ, the 'walking' radical. 近, 远 and 边 in this unit all have it, and so do 过, 运 and 进 which you already know.",
         "family": [
          {
           "character": "近",
@@ -2823,8 +2838,8 @@
         "paragraphs_pinyin": null,
         "after_tasks": [
          {
-          "zh": "社区中心在哪儿？离哪些地方很近，很容易找到？",
-          "en": "Where is the community centre located, and what nearby landmarks make it easy to find?"
+          "zh": "社区中心在哪儿？附近有什么地方，可以帮你找到它？",
+          "en": "Where is the community centre? Which places nearby help you find it?"
          },
          {
           "zh": "一楼和二楼在这个星期六分别有什么活动？时间一样吗？",
@@ -3017,13 +3032,12 @@
       "码",
       "示",
       "称",
-      "空",
       "站",
+      "简",
       "系",
       "练",
       "结",
       "缩",
-      "置",
       "翻",
       "考",
       "聊",
@@ -4251,8 +4265,8 @@
         {
          "n": 1,
          "kind": "match",
-         "prompt_zh": "健康餐盘。先连一连，再在餐盘的图上找到每一样东西：要多吃的，在旁边写“多”；要少吃的，写“少”；不多不少的，写“中”。",
-         "prompt_en": "A healthy plate. Match each word to its meaning, then find each food on the healthy-plate picture: write 多 beside what to eat more of, 少 beside what to eat less of, and 中 beside what to eat in moderate amounts.",
+         "prompt_zh": "健康餐盘。先连一连，再在本子上画一个大盘子，把这八样东西都写上去，在每一样旁边写一个字：要多吃的，写“多”；要少吃的，写“少”；不多不少的，写“中”。",
+         "prompt_en": "A healthy plate. Match each word to its meaning. Then draw a big plate in your notebook, write all eight foods on it, and beside each one write 多 for what to eat more of, 少 for what to eat less of, and 中 for what to eat in moderate amounts.",
          "pairs": [
           {
            "left": "蔬菜",
@@ -4289,8 +4303,8 @@
          ],
          "answer": "as listed",
          "answer_note": {
-          "zh": "多：蔬菜、水果、米饭；中：鱼、肉、牛奶；少：零食、糖。米饭写“多”或“中”都可以。餐盘上蔬菜和水果最多，差不多一半。",
-          "en": "多: vegetables, fruit, rice; 中: fish, meat, milk; 少: snacks and sugar. Accept 多 or 中 for rice. On the plate, vegetables and fruit take up about half."
+          "zh": "多：蔬菜、水果、米饭；中：鱼、肉、牛奶；少：零食、糖。米饭写“多”或“中”都可以。画盘子的时候，蔬菜和水果占的地方最大，差不多一半。",
+          "en": "多: vegetables, fruit, rice; 中: fish, meat, milk; 少: snacks and sugar. Accept 多 or 中 for rice. On the drawn plate, vegetables and fruit should take up about half."
          },
          "stream": "core",
          "purpose": "RM",
@@ -4327,16 +4341,16 @@
         {
          "n": 3,
          "kind": "listen_answer",
-         "prompt_zh": "四个地方的早饭。老师读四个小朋友说的话，读两遍。在表里写下每个人早上吃什么、喝什么。最后用“一般来说，……的小朋友早上……”说一句。",
-         "prompt_en": "Breakfast in four places. Your teacher reads what four children say, twice. In the table write what each one eats and drinks. Finally say one sentence with 一般来说，……的小朋友早上…….",
+         "prompt_zh": "四个地方的早饭。老师读四个小朋友说的话，读两遍。把每个人早上吃什么、喝什么写下来。最后用“一般来说，……的小朋友早上……”说一句。",
+         "prompt_en": "Breakfast in four places. Your teacher reads what four children say, twice. Write down what each one eats and drinks. Finally say one sentence with 一般来说，……的小朋友早上…….",
          "script_zh": [
-          "我叫小东，住在北京。我早上常常吃包子，喝一碗热豆浆。",
+          "我叫小星，住在北京。我早上常常吃包子，喝一碗热豆浆。",
           "我叫大卫，住在墨尔本。我早上吃面包，喝一杯冷牛奶，有时候还吃一个鸡蛋。",
           "我叫文文，住在新加坡。我早上喜欢吃面条，喝一杯热的美禄。",
           "我叫小美，住在台北。我在路上买一个饭团，再喝一杯热豆浆。"
          ],
          "questions_zh": [
-          "小东早上吃什么？喝什么？",
+          "小星早上吃什么？喝什么？",
           "大卫早上吃什么？喝什么？",
           "文文早上吃什么？喝什么？",
           "小美早上吃什么？喝什么？",
@@ -4388,27 +4402,27 @@
         {
          "n": 5,
          "kind": "write_sentence",
-         "prompt_zh": "习惯小医生。看六张图，每张图写一句话：用“……得……”说他们怎么做，再说对身体好不好，为什么。",
-         "prompt_en": "Habit doctor. Look at the six pictures and write one sentence for each: say how the person does it with ……得……, then whether it is good for the body and why.",
+         "prompt_zh": "习惯小医生。读一读六个人的习惯，给每个人写完一句话：用“……得……”说他们怎么做，再说对身体好不好，为什么。",
+         "prompt_en": "Habit doctor. Read about six people's habits and finish the sentence for each: say how the person does it with ……得……, then whether it is good for the body and why.",
          "stem_zh": [
-          "（图一：吃饭）他吃得＿＿，对身体＿＿，因为＿＿。",
-          "（图二：睡觉）她睡得＿＿，对身体＿＿，因为＿＿。",
-          "（图三：喝甜饮料）他喝得＿＿，对身体＿＿，因为＿＿。",
-          "（图四：跑步）她跑得＿＿，对身体＿＿，因为＿＿。",
-          "（图五：吃蔬菜）他吃得＿＿，对身体＿＿，因为＿＿。",
-          "（图六：吃零食）她吃得＿＿，对身体＿＿，因为＿＿。"
+          "他五分钟就吃完了午饭。他吃得＿＿，对身体＿＿，因为＿＿。",
+          "她天天晚上十二点才睡觉。她睡得＿＿，对身体＿＿，因为＿＿。",
+          "他早上、中午、晚上都喝甜饮料。他喝得＿＿，对身体＿＿，因为＿＿。",
+          "她跑步的时候，同学们都跟不上她。她跑得＿＿，对身体＿＿，因为＿＿。",
+          "他天天吃蔬菜，饭后还吃水果。他吃得＿＿，对身体＿＿，因为＿＿。",
+          "她一个下午吃了五包零食。她吃得＿＿，对身体＿＿，因为＿＿。"
          ],
          "answer": [
-          "他吃得太快，对身体不好，因为吃得太快，胃会不舒服。",
+          "他吃得太快，对身体不好，因为胃会不舒服。",
           "她睡得太晚，对身体不好，因为第二天上课会很累。",
           "他喝得太多，对身体不好，因为甜饮料里糖很多。",
           "她跑得很快，对身体很好，因为运动让身体健康。",
-          "他吃得很多，对身体很好，因为蔬菜有很多营养。",
+          "他吃得很健康，对身体很好，因为蔬菜和水果有很多营养。",
           "她吃得太多，对身体不好，因为零食里油多、盐多。"
          ],
          "answer_note": {
-          "zh": "参考答案。“得”后面要有一个说怎么样的词（太快、很多、太晚）；“因为”后面说一个原因。",
-          "en": "Sample answers. After 得 there must be a word saying how (太快, 很多, 太晚); after 因为, one reason."
+          "zh": "参考答案。“得”后面要有一个说怎么样的词（太快、太晚、很健康）；“因为”后面说一个原因。",
+          "en": "Sample answers. After 得 there must be a word saying how (太快, 太晚, 很健康); after 因为, one reason."
          },
          "stream": "core",
          "purpose": "FG",
@@ -4466,8 +4480,8 @@
         {
          "n": 7,
          "kind": "match",
-         "prompt_zh": "厨房里的动作。看图上的手在做什么，把动作和东西连起来，再说给同桌听，例如“洗蔬菜”。",
-         "prompt_en": "Kitchen actions. Look at what the hands are doing in the pictures, match each action to the food it goes with, and say the phrase to your partner, for example 洗蔬菜.",
+         "prompt_zh": "厨房里的动作。先看老师做六个动作，猜一猜每个动作是什么意思。再把动作和东西连起来，一边做动作，一边说给同桌听，例如“洗蔬菜”。",
+         "prompt_en": "Kitchen actions. First watch your teacher act out the six actions and guess what each one means. Then match each action to the food it goes with, and act it out as you say the phrase to your partner, for example 洗蔬菜.",
          "pairs": [
           {
            "left": "洗",
@@ -4496,8 +4510,8 @@
          ],
          "answer": "说得通的搭配都对。",
          "answer_note": {
-          "zh": "每个动作连一样东西，说得通的都算对（例如“洗西红柿”“切蔬菜”“煮鸡蛋”“炒面条”）；只有“拌水果沙拉”“放一点儿盐”只能这样连。连完以后两个人比一比，说一说谁的搭配更常说。",
-          "en": "Each action links to one food; any pairing that makes sense is right (for example 洗西红柿, 切蔬菜, 煮鸡蛋, 炒面条); only 拌水果沙拉 and 放一点儿盐 are fixed. Afterwards partners compare and say whose pairs are the more usual ones. 洗 wash, 切 cut, 炒 stir-fry, 煮 boil, 拌 mix, 放 put in."
+          "zh": "老师先一边说“洗、切、炒、煮、拌、放”，一边用手做动作。每个动作连一样东西，说得通的都算对（例如“洗西红柿”“切蔬菜”“煮鸡蛋”“炒面条”）；只有“拌水果沙拉”“放一点儿盐”只能这样连。连完以后两个人比一比，说一说谁的搭配更常说。",
+          "en": "First say and mime the six verbs. Each action links to one food; any pairing that makes sense is right (for example 洗西红柿, 切蔬菜, 煮鸡蛋, 炒面条); only 拌水果沙拉 and 放一点儿盐 are fixed. Afterwards partners compare and say whose pairs are the more usual ones. 洗 wash, 切 cut, 炒 stir-fry, 煮 boil, 拌 mix, 放 put in."
          },
          "stream": "core",
          "purpose": "FW",
@@ -4592,7 +4606,7 @@
          ],
          "questions_zh": [
           "做这个菜要哪些材料？每样要多少？",
-          "看六张图，按做法的次序排一排。",
+          "每一步画一张小图，一共六张，不写号码。打乱以后给同桌，请同桌按做法的次序排一排。",
           "圈出做法里连起步骤的词。",
           "油放了几次？每次放多少？",
           "菜谱里有“我”吗？有没有一个故事？为什么？"
@@ -4605,8 +4619,8 @@
           "没有。菜谱是告诉别人怎么做的，只说材料和一步一步的做法。"
          ],
          "answer_note": {
-          "zh": "第5小题说出意思就可以：菜谱不说自己的事，每一步都很短，一看就知道下一步做什么。",
-          "en": "Q5: credit the idea that a recipe tells no story about the writer; each step is short and says what to do next."
+          "zh": "第2小题画得简单一点儿就行，看图的人排得对，就说明画清楚了。第5小题说出意思就可以：菜谱不说自己的事，每一步都很短，一看就知道下一步做什么。",
+          "en": "Q2: quick sketches will do; if the partner can put them in order, they are clear enough. Q5: credit the idea that a recipe tells no story about the writer; each step is short and says what to do next."
          },
          "stream": "core",
          "purpose": "UR",
@@ -4616,8 +4630,8 @@
         {
          "n": 11,
          "kind": "listen_answer",
-         "prompt_zh": "看做菜节目。这次不是读菜谱（第10题），是听。老师读一个做菜节目，读两遍。在空白的菜谱卡上写下材料和步骤。写好以后跟同桌对一对，看谁写得全。",
-         "prompt_en": "A cooking show. This time you hear it rather than read a recipe (item 10). Your teacher reads a cooking show, twice. Write the ingredients and the steps on a blank recipe card. Then compare cards with your partner: whose is complete?",
+         "prompt_zh": "看做菜节目。这次不是读菜谱（第10题），是听。老师读一个做菜节目，读两遍。在下面的菜谱卡上写下材料和步骤。写好以后跟同桌对一对，看谁写得全。",
+         "prompt_en": "A cooking show. This time you hear it rather than read a recipe (item 10). Your teacher reads a cooking show, twice. Write the ingredients and the steps on the recipe card below. Then compare cards with your partner: whose is complete?",
          "follows": 10,
          "script_zh": [
           "大家好！今天我们做水果沙拉，不用火，很简单。",
@@ -4797,8 +4811,8 @@
         {
          "n": 16,
          "kind": "write_sentence",
-         "prompt_zh": "回小文的短信。小文生病了，两天没来上课。读一读他的短信，写四五句话回他：先问他怎么样，再说吃什么、喝什么对胃好，告诉他学校里的一件事，最后约他病好了一起做什么。",
-         "prompt_en": "Reply to Xiaowen. He is ill and has missed two days of school. Read his text message and write four or five sentences back: ask how he is, say what is good for his stomach to eat and drink, tell him one thing that happened at school, and arrange something to do together when he is better.",
+         "prompt_zh": "回小文的短信。小文生病了，两天没来上课。读一读她的短信，写四五句话回她：先问她怎么样，再说吃什么、喝什么对胃好，告诉她学校里的一件事，最后约她病好了一起做什么。",
+         "prompt_en": "Reply to Xiaowen. She is ill and has missed two days of school. Read her text message and write four or five sentences back: ask how she is, say what is good for her stomach to eat and drink, tell her one thing that happened at school, and arrange something to do together when she is better.",
          "stem_zh": [
           "小文写：我生病了，吃了药，还是觉得很累。胃也不舒服，一点儿胃口也没有。你们今天在学校做了什么？",
           "你回：小文，……"
@@ -4807,8 +4821,8 @@
           "小文，你今天好一点儿了吗？胃不舒服，就先喝一点儿米粥，不要喝冷饮料，也不要吃油多的东西。今天中文课上，我们做了水果沙拉，又酸又甜，下次你也来做。你要多喝水，多睡觉。病好了，我们一起去公园打球吧！"
          ],
          "answer_note": {
-          "zh": "参考答案。看四样：有问候；吃的、喝的跟小文的短信对得上（他胃不舒服，不要叫他吃油多的、喝冷饮料）；说了学校里的一件事；最后约了一件事。",
-          "en": "Sample answer. Check four things: a greeting that asks how he is; food and drink that fit what he wrote (his stomach is upset, so nothing oily and no cold drinks); one piece of school news; and a plan at the end."
+          "zh": "参考答案。看四样：有问候；吃的、喝的跟小文的短信对得上（她胃不舒服，不要叫她吃油多的、喝冷饮料）；说了学校里的一件事；最后约了一件事。",
+          "en": "Sample answer. Check four things: a greeting that asks how she is; food and drink that fit what she wrote (her stomach is upset, so nothing oily and no cold drinks); one piece of school news; and a plan at the end."
          },
          "stream": "core",
          "purpose": "WS",
@@ -4907,7 +4921,7 @@
           "健康小提示：……，因为……"
          ],
          "answer": [
-          "菜名：水果沙拉。材料：苹果一个，香蕉一根，草莓十颗，酸奶一杯。做法：一、先洗水果。二、再切苹果和香蕉。三、然后放在大碗里，倒上酸奶，拌一拌。四、最后放一颗草莓在上面。健康小提示：早上吃水果沙拉很好，因为水果有很多营养，酸奶也对身体好。"
+          "菜名：水果沙拉。材料：苹果一个，香蕉一根，草莓十颗，酸奶一杯。做法：一、先洗水果。二、再切苹果和香蕉。三、然后放在大碗里，倒上酸奶，拌一拌。四、最后放一颗草莓在上面。健康小提示：早上吃水果沙拉很好，因为水果有很多营养，酸奶对身体也好。"
          ],
          "answer_note": {
           "zh": "开放题。看四样：有菜名和材料（有多少）；步骤有号码，一步一句；用上了“先、再、然后、最后”；健康小提示有“因为”。",
@@ -4921,8 +4935,8 @@
         {
          "n": 21,
          "kind": "speak",
-         "prompt_zh": "做菜节目（三分钟左右）。小组一起做第20题的菜，一边做一边说。每个人至少说一步，一边说一边做动作或者给大家看。看节目的同学在空白菜谱卡上写下材料和步骤，最后问一个问题。",
-         "prompt_en": "Cooking show (about three minutes). Your group makes the dish from item 20, explaining as you go. Each member says at least one step, acting or showing each one. The audience fills in a blank recipe card and asks one question at the end.",
+         "prompt_zh": "做菜节目（三分钟左右）。小组一起做第20题的菜，一边做一边说。每个人至少说一步，一边说一边做动作或者给大家看。看节目的同学在菜谱卡（跟第11题的一样）上写下材料和步骤，最后问一个问题。",
+         "prompt_en": "Cooking show (about three minutes). Your group makes the dish from item 20, explaining as you go. Each member says at least one step, acting or showing each one. The audience writes down the ingredients and steps on a recipe card like the one in item 11 and asks one question at the end.",
          "follows": 20,
          "stem_zh": [
           "开头：大家好！今天我们做……",
@@ -5427,6 +5441,7 @@
       "划",
       "勺",
       "匀",
+      "占",
       "卫",
       "厨",
       "反",
@@ -5489,7 +5504,6 @@
       "章",
       "等",
       "签",
-      "简",
       "算",
       "管",
       "篇",
@@ -6568,7 +6582,7 @@
       {
        "type": "text",
        "form": "prose",
-       "title_zh": "去中国的旅行",
+       "title_zh": "去中国旅行",
        "text_type": "narrative",
        "setting": {
         "zh": "明明讲去年去中国旅行的事。",
@@ -6734,7 +6748,7 @@
           "爸爸开车送我们去机场，前面有很多孩子过马路。＿＿",
           "飞机就要起飞了，小红还站着找她的书。＿＿",
           "明明下了飞机，还要坐下一班飞机去广州，他不知道去哪儿坐。＿＿",
-          "安娜到了墨尔本，要找她的大包。＿＿",
+          "安娜到了墨尔本，要找她的包。＿＿",
           "小东走得太快，没看牌子，打开了一个旅客不能进的门。＿＿"
          ],
          "answer": [
@@ -6982,8 +6996,8 @@
           "开车没有坐火车那么便宜。"
          ],
          "answer_note": {
-          "zh": "参考答案，数字要和表上的一样。“没有……那么……”后面放说怎么样的词：快、便宜、贵、方便。",
-          "en": "Sample answers; figures must match the table. After 没有……那么…… comes a describing word: 快, 便宜, 贵, 方便."
+          "zh": "参考答案，数字要和题目里的一样。“没有……那么……”后面放说怎么样的词：快、便宜、贵、方便。",
+          "en": "Sample answers; figures must match those in the prompt. After 没有……那么…… comes a describing word: 快, 便宜, 贵, 方便."
          },
          "stream": "core",
          "purpose": "FG",
@@ -7327,7 +7341,7 @@
           "最后请大家跟你们去。"
          ],
          "answer": [
-          "大家好！我们的三天计划是去杭州和苏州。第一天我们坐高铁去杭州，只要一个小时。一定要去西湖，因为骑自行车游西湖不要钱，又好玩。坐高铁比开车快，也比开车便宜。第三天我们去苏州的园林，我们觉得那是最好看的地方。三天坐车和门票一共才三百多块，跟我们一起去吧！"
+          "大家好！我们的三天计划是去杭州和苏州。第一天我们坐高铁去杭州，只要一个小时。一定要去西湖，因为那儿不要门票，骑自行车游西湖又很好玩。坐高铁比开车快，也比开车便宜。第三天我们去苏州的园林，我们觉得那是最好看的地方。三天坐车和门票一共才三百多块，跟我们一起去吧！"
          ],
          "answer_note": {
           "zh": "老师看：说得清楚、有理由；有一个比较（比……）；用了“一定要去”和“最”；一分钟左右；看着大家说，不看着读。",
@@ -7857,6 +7871,7 @@
       "碰",
       "礼",
       "程",
+      "空",
       "窗",
       "立",
       "竹",
@@ -9534,8 +9549,8 @@
         {
          "n": 11,
          "kind": "listen_answer",
-         "prompt_zh": "两个冬天。老师读哈尔滨的小冰和广州的小阳说的话，读两遍。在表里写下气温、穿什么、吃什么、放学以后做什么。最后看第10题的表说一说：谁的冬天跟墨尔本的冬天差不多？",
-         "prompt_en": "Two winters. Your teacher reads what Xiaobing in Harbin and Xiaoyang in Guangzhou say, twice. Fill in the table: temperature, clothes, food, and what they do after school. Finally: whose winter is most like Melbourne's?",
+         "prompt_zh": "两个冬天。老师读哈尔滨的小冰和广州的小阳说的话，读两遍。在下面写下他们那儿的气温、穿什么、吃什么、放学以后做什么。最后看第10题的表说一说：谁的冬天跟墨尔本的冬天差不多？",
+         "prompt_en": "Two winters. Your teacher reads what Xiaobing in Harbin and Xiaoyang in Guangzhou say, twice. Write down the temperature, clothes, food, and what they do after school. Finally: whose winter is most like Melbourne's?",
          "follows": 10,
          "script_zh": [
           "小冰：我住在哈尔滨，在中国的东北。冬天外面常常零下二十度，我要穿很厚的衣服。我们爱吃饺子，吃完身上就热了。放学以后，我和同学去滑冰，晚上去看冰灯。",
@@ -9769,7 +9784,7 @@
          ],
          "answer": [
           "我是澳大利亚人，我爸爸妈妈是从中国来的。",
-          "我在家跟爸爸妈妈说中文，跟哥哥说英文。",
+          "我在家跟爸爸妈妈说中文，跟妹妹说英文。",
           "我叫小文，“文”是有文化的意思。",
           "很好，因为我可以跟爷爷奶奶说话，也可以跟同学说话。"
          ],
@@ -9987,7 +10002,7 @@
           {
            "day": 3,
            "task_zh": "读拓展阅读《中国的南方和北方一样吗？》，画一个表：南方和北方的天气、吃的东西、大城市各是什么。",
-           "task_en": "Read the extension text 中国的南方和北方 and make a table: the weather, food and big city of the south and of the north.",
+           "task_en": "Read the extension text 中国的南方和北方一样吗？ and make a table: the weather, food and big city of the south and of the north.",
            "purpose": "HE"
           },
           {
@@ -10268,9 +10283,9 @@
      ],
      "core_sentences": [
       {
-       "zh": "＿＿和＿＿一样，都是＿＿，可是＿＿没有＿＿那么多。",
-       "pinyin": "__ hé __ yíyàng, dōu shì __, kěshì __ méiyǒu __ nàme duō.",
-       "en": "Like __, __ is also a __, but __ does not have as many __ as __.",
+       "zh": "＿＿和＿＿一样，都是＿＿，可是人口没有＿＿那么多。",
+       "pinyin": "__ hé __ yíyàng, dōu shì __, kěshì rénkǒu méiyǒu __ nàme duō.",
+       "en": "Like __, __ is a __, but it does not have as many people as __.",
        "pattern_note_en": "Comparing two countries/cities with 一样 and 没有……那么……."
       },
       {
@@ -10332,7 +10347,6 @@
       "况",
       "剧",
       "华",
-      "占",
       "厚",
       "受",
       "向",
@@ -11311,7 +11325,7 @@
          "word": "智慧",
          "pinyin": "zhìhuì",
          "meaning_en": "wisdom",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "命运",
@@ -11524,8 +11538,8 @@
         {
          "speaker_zh": "奶奶",
          "speaker_pinyin": "Nǎinai",
-         "line_zh": "有。那本书是几百年前写的，里面有一个猴王，很勇敢，也很会变：能变成鸟，能变成鱼，还能变成一棵大树。",
-         "line_pinyin": "Yǒu. Nà běn shū shì jǐ bǎi nián qián xiě de, lǐmiàn yǒu yí gè hóuwáng, hěn yǒnggǎn, yě hěn huì biàn: néng biànchéng niǎo, néng biànchéng yú, hái néng biànchéng yì kē dà shù."
+         "line_zh": "有。那本书是几百年前写的，里面有一个猴王，既勇敢又聪明，能变成鸟，能变成鱼，还能变成一棵大树。",
+         "line_pinyin": "Yǒu. Nà běn shū shì jǐ bǎi nián qián xiě de, lǐmiàn yǒu yí gè hóuwáng, jì yǒnggǎn yòu cōngmíng, néng biànchéng niǎo, néng biànchéng yú, hái néng biànchéng yì kē dà shù."
         },
         {
          "speaker_zh": "小红",
@@ -11773,8 +11787,8 @@
         {
          "n": 5,
          "kind": "match",
-         "prompt_zh": "成语和故事。看五张小图，读一读成语，连一连它的意思。再把“画蛇添足”和“守株待兔”分开看：哪几个字是动作（动词），哪几个字是动作对着的东西？用英文说一说这两个成语是怎么组成的（画 draw＋蛇 snake，添 add＋足 feet；守 guard＋株 tree stump，待 wait for＋兔 hare）。",
-         "prompt_en": "Idioms and their stories. Look at the five picture strips, read each idiom and match it to its meaning. Then take 画蛇添足 and 守株待兔 apart: which characters are the verbs and which are the objects? Say in English how each idiom works (画 draw + 蛇 snake, 添 add + 足 feet; 守 guard + 株 tree stump, 待 wait for + 兔 hare).",
+         "prompt_zh": "成语和故事。先看提示，读一读成语，再连一连它的意思。提示：叶公 Lord Ye，好（hào）be fond of；愚 foolish，移 move；添 add，足 feet；守 guard，株 tree stump，待 wait for，兔 hare；弹琴 play the zither。连好以后，再把“画蛇添足”和“守株待兔”分开看：哪几个字是动作（动词），哪几个字是动作对着的东西？用英文说一说这两个成语是怎么组成的。",
+         "prompt_en": "Idioms and their stories. Use the hints to read each idiom, then match it to its meaning. Hints: 叶公 Lord Ye, 好 (hào) be fond of; 愚 foolish, 移 move; 添 add, 足 feet; 守 guard, 株 tree stump, 待 wait for, 兔 hare; 弹琴 play the zither. Then take 画蛇添足 and 守株待兔 apart: which characters are the verbs and which are the objects? Say in English how each idiom works.",
          "pairs": [
           {
            "left": "叶公好龙",
@@ -11938,8 +11952,8 @@
           "从前，天上有一位仙女，叫织女。地上有一个放牛的人，叫牛郎。有一天，织女下到人间，见到了牛郎。后来，他们成了一家人。王母娘娘知道了，很生气。她划出一条大河，把他们分开了。从那以后，他们一年只能见一次面。每年七月初七，鸟儿飞来搭成一座桥。"
          ],
          "answer_note": {
-          "zh": "告诉次序的词：从前、有一天、后来、从那以后、每年。“地上有一个放牛的人”和“王母娘娘知道了”没有这样的词，要看意思排。",
-          "en": "Order words: 从前, 有一天, 后来, 从那以后, 每年. Two sentences have no such word and are placed by meaning."
+          "zh": "告诉次序的词：从前、有一天、后来、从那以后、每年。“地上有一个放牛的人”和“王母娘娘知道了”没有这样的词，要看意思排。最后两句换过来，意思也通，可以算对。",
+          "en": "Order words: 从前, 有一天, 后来, 从那以后, 每年. Two sentences have no such word and are placed by meaning. The last two sentences may be swapped: that order also makes sense."
          },
          "stream": "L",
          "purpose": "FG",
@@ -11955,7 +11969,7 @@
           "很久很久以前，东海边有一座山，山上住着几百只猴子。",
           "有一天，猴子们看见很多水从高高的山上往下流，像一块很大的白布。水的后面有什么呢？没有一只猴子知道。",
           "一只老猴子说：“谁敢跳进去，再从里面出来，谁就做我们的王！”大家你看我，我看你，都不敢动。",
-          "这时候，一只小猴子大声说：“我敢！”他往水里一跳，就不见了。",
+          "这时候，一只小猴子突然大声说：“我敢！”他往水里一跳，就不见了。",
           "他进去一看，真怪！里面一点儿水也没有，有桌子，有椅子，还有碗，能住下几百只猴子。",
           "小猴子出来以后，大家都跟着他往里跳。猴子们终于有了自己的家。从那以后，大家都叫他“猴王”。"
          ],
@@ -11987,23 +12001,25 @@
         {
          "n": 11,
          "kind": "ask_answer",
-         "prompt_zh": "故事接龙。四个人一组，看老师给的一张图，每人接一句，用上“从前、有一天、后来、结果”，中间要用一次“变成”。讲完以后，把你们的故事讲给另一组听。",
-         "prompt_en": "Story chain. In fours, look at a picture your teacher gives you; each person adds a sentence, using 从前, 有一天, 后来 and 结果, with one 变成 somewhere. Then tell your finished story to another group.",
+         "prompt_zh": "故事接龙。四个人一组，先选好故事里有什么，（一）（二）（三）各选一样：（一）一个小女孩／一只老虎／一位仙女；（二）海边／山上／一间老房子；（三）一条大鱼／一封信／一棵会说话的树。然后每人接一句，用上“从前、有一天、后来、结果”，中间要用一次“变成”。讲完以后，把你们的故事讲给另一组听。听的人用“这个故事讲的是……”说一说。",
+         "prompt_en": "Story chain. In fours, first choose what goes into your story, one from each set: (1) a little girl / a tiger / a fairy maiden; (2) the seaside / a mountain / an old house; (3) a big fish / a letter / a talking tree. Then each person adds a sentence, using 从前, 有一天, 后来 and 结果, with one 变成 somewhere. Tell your finished story to another group. The listeners sum it up with 这个故事讲的是…….",
          "questions_zh": [
           "从前……",
           "有一天……",
           "后来……",
-          "结果……"
+          "结果……",
+          "听的人：这个故事讲的是……"
          ],
          "answer": [
           "从前，海边住着一个小女孩。",
           "有一天，她在海边看到一条很大的鱼。",
           "后来，大鱼说话了：“你帮我回到海里，我就变成你的朋友。”",
-          "结果，小女孩帮它回到了海里，大鱼每天都来跟她玩。"
+          "结果，小女孩帮它回到了海里，大鱼每天都来跟她玩。",
+          "听的人：这个故事讲的是一个小女孩帮大鱼回到海里的事。"
          ],
          "answer_note": {
-          "zh": "参考答案。看：四个讲故事的词都用了，次序对；有一次“变成”；每个人的一句接得上前面的话。",
-          "en": "Sample answers. Check that all four story words are used in order, 变成 appears once, and each sentence follows on from the last."
+          "zh": "参考答案。看：四个讲故事的词都用了，次序对；有一次“变成”；每个人的一句接得上前面的话；听的人用一句话说得出这个故事讲的是什么。",
+          "en": "Sample answers. Check that all four story words are used in order, 变成 appears once, each sentence follows on from the last, and the listeners can sum the story up in one sentence."
          },
          "stream": "core",
          "purpose": "SI",
@@ -12051,10 +12067,10 @@
         {
          "n": 13,
          "kind": "listen_answer",
-         "prompt_zh": "叶公好龙。老师一边给大家看图，一边讲这个故事。先合上书听，回答第1到第3小题；再读拓展阅读《叶公好龙》，做第4小题。",
-         "prompt_en": "Lord Ye loved dragons. Your teacher tells the story with pictures. With books closed, listen and answer questions 1 to 3; then read the extension text 叶公好龙 and do question 4.",
+         "prompt_zh": "叶公好龙。老师讲这个故事，讲两遍。先合上书听，回答第1到第3小题；再读拓展阅读《叶公好龙》，做第4小题。",
+         "prompt_en": "Lord Ye loved dragons. Your teacher tells the story twice. With books closed, listen and answer questions 1 to 3; then read the extension text 叶公好龙 and do question 4.",
          "script_zh": [
-          "（老师看着图讲《叶公好龙》，学生合上书听。）"
+          "（老师讲拓展阅读里的《叶公好龙》，讲两遍，一边讲一边做动作。学生合上书听。）"
          ],
          "questions_zh": [
           "叶公一天到晚跟别人说龙的什么？",
@@ -12140,8 +12156,8 @@
         {
          "n": 16,
          "kind": "write_sentence",
-         "prompt_zh": "写日记。你是织女，今天是七月初七；或者你是叶公，今天真龙来了。写一篇短日记：日期，今天发生了什么，你心里怎么样，以后你要怎么做。",
-         "prompt_en": "Dear diary. You are the Weaver Maid on the seventh night of the seventh month, or Lord Ye on the day the real dragon came. Write a short diary entry: the date, what happened today, how you feel, and what you will do from now on.",
+         "prompt_zh": "写日记。你是织女，今天是七月初七；或者你是叶公，今天真龙来了。写一篇短日记：日期，今天发生了什么，你心里怎么样（可以用“高兴、感动、难过、害怕”），以后你要怎么做。",
+         "prompt_en": "Dear diary. You are the Weaver Maid on the seventh night of the seventh month, or Lord Ye on the day the real dragon came. Write a short diary entry: the date, what happened today, how you feel (you can use 高兴, 感动, 难过 or 害怕), and what you will do from now on.",
          "stem_zh": [
           "日期：＿＿　星期＿＿",
           "今天……",
@@ -12181,8 +12197,8 @@
           "最重要的是教书。我教过的学生里，有几个现在也当了老师。"
          ],
          "answer_note": {
-          "zh": "参考答案。问名人或者长辈要用“您”。问的问题跟第12题屈原的小传一样：出生、小时候、后来、为什么大家记住他。",
-          "en": "Sample answers. Use 您 to a famous person or an elder. The questions follow the shape of Qu Yuan's life in item 12: birth, childhood, later life, why people remember them."
+          "zh": "参考答案。名人卡由老师准备，写上这个人哪一年、在哪儿出生，小时候喜欢什么，长大以后做了什么；没有卡，就说家里的长辈。问名人或者长辈要用“您”。问的问题跟第12题屈原的小传一样：出生、小时候、后来、为什么大家记住他。",
+          "en": "Sample answers. The teacher prepares the famous-person cards (year and place of birth, childhood interests, later work); without cards, students answer as an older relative. Use 您 to a famous person or an elder. The questions follow the shape of Qu Yuan's life in item 12: birth, childhood, later life, why people remember them."
          },
          "stream": "core",
          "purpose": "SI",
@@ -12192,14 +12208,15 @@
         {
          "n": 18,
          "kind": "write_sentence",
-         "prompt_zh": "写小传。用第17题记下的回答，写五六句话：这个人哪一年在哪儿出生，做过的两件事，大家为什么记住他（她）。",
-         "prompt_en": "Write a short biography. Using your notes from item 17, write five or six sentences: when and where the person was born, two things they did, and why people remember them.",
+         "prompt_zh": "写小传。用第17题记下的回答，写六句话：这个人哪一年在哪儿出生，做过的两件事，是一个什么样的人（可以用“勇敢、聪明、诚实”），大家为什么记住他（她）。",
+         "prompt_en": "Write a short biography. Using your notes from item 17, write six sentences: when and where the person was born, two things they did, what kind of person they are (you can use 勇敢, 聪明 or 诚实), and why people remember them.",
          "follows": 17,
          "stem_zh": [
           "＿＿是＿＿年在＿＿出生的。",
           "他（她）小时候……",
           "后来，他（她）……",
           "他（她）还……",
+          "我觉得他（她）是一个既……又……的人，因为……",
           "人们记住他（她），是因为……"
          ],
          "answer": [
@@ -12207,11 +12224,12 @@
           "她小时候最喜欢读书。",
           "后来，她当了老师，教了四十年书。",
           "她还帮很多学生学会了写诗。",
+          "我觉得她是一个既聪明又勇敢的人，因为她年轻的时候一个人来到澳洲，什么都不怕。",
           "人们记住她，是因为她教过很多学生，有几个现在也当了老师。"
          ],
          "answer_note": {
-          "zh": "参考答案。小传用“他”或者“她”写，不用“我”；按时间写；最后一句用“人们记住……，是因为……”。",
-          "en": "Sample answer. A biography uses 他 or 她, not 我, in time order, and ends with 人们记住……，是因为……."
+          "zh": "参考答案。小传用“他”或者“她”写，不用“我”；按时间写；“既……又……”说这个人的两个优点，后面要有理由；最后一句用“人们记住……，是因为……”。",
+          "en": "Sample answer. A biography uses 他 or 她, not 我, in time order; 既……又…… names two good qualities and is backed by a reason; it ends with 人们记住……，是因为……."
          },
          "stream": "core",
          "purpose": "WS",
@@ -12300,16 +12318,16 @@
         {
          "n": 22,
          "kind": "speak",
-         "prompt_zh": "演出（三分钟左右）。小组演第20题的剧本。演完以后，一个人用中文说一说：“叶公好龙”今天是什么意思，什么时候说；再用英文说一说：这四个字是怎么组成的（谁、做什么、对什么），英文里哪一句话的意思差不多。",
-         "prompt_en": "Perform (about three minutes). Your group performs the script from item 20. After the bow, one member explains in Chinese what 叶公好龙 means today and when you would say it, then in English how the four characters work (who, what verb, what object) and which English saying comes closest.",
+         "prompt_zh": "演出（三分钟左右）。小组演第20题的剧本。演完以后，一个人用中文说一说：“叶公好龙”今天是什么意思，什么时候说，这个故事让你懂得了什么；再用英文说一说：这四个字是怎么组成的（谁、做什么、对什么），英文里哪一句话的意思差不多。",
+         "prompt_en": "Perform (about three minutes). Your group performs the script from item 20. After the bow, one member explains in Chinese what 叶公好龙 means today, when you would say it and what the story has taught you, then in English how the four characters work (who, what verb, what object) and which English saying comes closest.",
          "follows": 20,
          "stem_zh": [
           "讲故事的人把故事讲清楚。",
           "每个演员至少说三句，有声音、有表情、有动作。",
-          "演完以后，说说这个成语今天是什么意思。"
+          "演完以后，说说这个成语今天是什么意思，这个故事让你懂得了什么。"
          ],
          "answer": [
-          "（演出以后）“叶公好龙”说的是一个人嘴上说喜欢，真的东西来了却害怕。例如：他说最爱下雨，可是下雨了就不出门。英文：叶公 is the subject (who), 好 the verb (is fond of), 龙 the object (dragons). A close English saying: \"all talk and no action\"."
+          "（演出以后）“叶公好龙”说的是一个人嘴上说喜欢，真的东西来了却害怕。例如：他说最爱下雨，可是下雨了就不出门。这个故事让我懂得：说喜欢一样东西以前，要先真的认识它。英文：叶公 is the subject (who), 好 the verb (is fond of), 龙 the object (dragons). A close English saying: \"all talk and no action\"."
          ],
          "answer_note": {
           "zh": "老师看：故事次序清楚；改的地方好；台词有感情，声调清楚，轻声读得对；讲故事的人用对了连接的词；成语的意思和用法说清楚了；用 subject、verb、object 这样的词比较了中文和英文。",
@@ -12790,6 +12808,7 @@
       "乞",
       "仗",
       "众",
+      "优",
       "低",
       "典",
       "农",
@@ -13792,19 +13811,19 @@
          "word": "网络安全",
          "pinyin": "wǎngluò ānquán",
          "meaning_en": "cyber safety; online security",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "效率",
          "pinyin": "xiàolǜ",
          "meaning_en": "efficiency",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "依赖",
          "pinyin": "yīlài",
          "meaning_en": "to rely on; depend on",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "屏幕时间",
@@ -13840,7 +13859,7 @@
          "word": "平衡",
          "pinyin": "pínghéng",
          "meaning_en": "balance",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "改变",
@@ -13986,8 +14005,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "在电脑上打字，通常先选一种输入法，把拼音变成汉字。如果遇到不会念的生字，也可以用手机或平板的手写输入：只要在屏幕上写得清楚，系统就能认出来。用拼音打字的时候，读音一样的字常常会排成一排让你选，比如“在”和“再”，一不小心就选错了。所以发信息以前，最好再读一遍，看看有没有打错的字。老师改作业的时候，常常能看到这样的错别字。认字认得准，打字才打得对。还有些字看上去差不多，意思却完全不一样。现在，很多中国和澳大利亚的同学还会用语音输入，或者用翻译工具帮助查词。不过，学习中文不能只靠工具——只有亲手写字、动脑思考，才能真正把语言学扎实。",
-       "body_en": "To type on a computer, you usually choose an input method first, which turns pinyin into characters. If you meet a new character you can't pronounce, you can also use handwriting input on a phone or tablet: write it clearly on the screen and the system will recognise it. When you type with pinyin, characters that sound the same often line up for you to choose from, such as 在 and 再, and it is easy to pick the wrong one. So it pays to read a message once more before you send it. Teachers often see this kind of wrong character when marking work. You need to know your characters well to type correctly. Some characters also look much alike but mean completely different things. Today many students in China and Australia also use voice input, or translation tools to help look up words. But you can't learn Chinese by relying on tools alone: only by writing characters with your own hand and thinking for yourself can you really learn the language well.",
+       "body_zh": "在电脑上打字，通常先选一种输入法，把拼音变成汉字。如果遇到不会念的生字，也可以用手机或平板的手写输入：只要在屏幕上写得清楚，系统就能认出来。用拼音打字的时候，读音一样的字常常会排成一排让你选，比如“在”和“再”，一不小心就选错了。所以发信息以前，最好再读一遍，看看有没有打错的字。老师改作业的时候，常常能看到这样的错别字。认字认得准，打字才打得对。还有些字看上去差不多，意思却完全不一样。现在，很多中国和澳大利亚的同学还会用语音输入，或者用翻译工具和人工智能帮助查词。不过，学习中文不能只靠工具——只有亲手写字、动脑思考，才能真正把语言学扎实。",
+       "body_en": "To type on a computer, you usually choose an input method first, which turns pinyin into characters. If you meet a new character you can't pronounce, you can also use handwriting input on a phone or tablet: write it clearly on the screen and the system will recognise it. When you type with pinyin, characters that sound the same often line up for you to choose from, such as 在 and 再, and it is easy to pick the wrong one. So it pays to read a message once more before you send it. Teachers often see this kind of wrong character when marking work. You need to know your characters well to type correctly. Some characters also look much alike but mean completely different things. Today many students in China and Australia also use voice input, or use translation tools and artificial intelligence to help look up words. But you can't learn Chinese by relying on tools alone: only by writing characters with your own hand and thinking for yourself can you really learn the language well.",
        "terms": [
         {
          "zh": "打字",
@@ -14381,7 +14400,7 @@
          "answer": [
           "我喜欢中文。（一个字一个字地翻，可能翻成“我喜欢中国人”：Chinese 可以是语言，也可以是人。）",
           "今天晚上我要好好学习。（一个字一个字地翻，会翻成“打书”：hit the books 是一句俗话，不能一个字一个字地翻。）",
-          "我妈妈是医生。（这一句常常翻对，因为没有第二个意思。）"
+          "我妈妈是医生。（这一句常常翻对，因为一个字一个字地翻，意思也对。）"
          ],
          "answer_note": {
           "zh": "用英文回答为什么错：一个英文词有两个意思（Chinese），或者是一句俗话（hit the books）。这一题只在老师的电脑上做，学生不用注册网站。",
@@ -14441,13 +14460,13 @@
          "questions_zh": [
           "“88”是什么意思？为什么？",
           "“3Q”是什么意思？为什么？",
-          "“哈哈”和“[微笑]”说的是什么？",
+          "“哈哈”“OK”和“[微笑]”说的是什么？",
           "把明明说的两句话改成发给王老师的话。"
          ],
          "answer": [
           "再见。因为“八八”的音跟“拜拜”（bye-bye）差不多。",
           "谢谢。因为 3Q 读起来像英文的 thank you。",
-          "“哈哈”是在笑，说明心里很高兴；“[微笑]”是一个笑脸。",
+          "“哈哈”是在笑，说明心里很高兴；“OK”就是“好的”；“[微笑]”是一个笑脸。",
           "王老师，好的，明天下午两点我也去图书馆。谢谢您！再见！"
          ],
          "answer_note": {
@@ -14468,12 +14487,12 @@
           "主持人：今天我们来说一说，小学生每天上网多长时间最好？我们先听第一位听众。",
           "王先生：我是一个爸爸。我觉得一天一个小时就够了，因为孩子要多出去运动。",
           "李老师：我是老师。我觉得时间不是最重要的，最重要的是上网做什么。用网上的视频学东西，两个小时也可以。",
-          "小明：我十二岁。我觉得周末可以多一点儿，因为平时作业很多，没有时间玩。"
+          "小亮：我十二岁。我觉得周末可以多一点儿，因为平时作业很多，没有时间玩。"
          ],
          "questions_zh": [
           "王先生的看法和理由：＿＿",
           "李老师的看法和理由：＿＿",
-          "小明的看法和理由：＿＿",
+          "小亮的看法和理由：＿＿",
           "谁跟小东差不多？谁跟文文差不多？"
          ],
          "answer": [
@@ -14483,8 +14502,8 @@
           "李老师跟小东差不多（上网能学习）；王先生跟文文差不多（用得太多，要出去）。王先生跟小东也差不多（一天一个小时）。"
          ],
          "answer_note": {
-          "zh": "第4小题说出理由就可以，小明也可以说跟小东差不多。",
-          "en": "Q4: credit any pairing with a reason; Xiaoming may also be paired with Xiaodong."
+          "zh": "第4小题说出理由就可以，小亮也可以说跟小东差不多。",
+          "en": "Q4: credit any pairing with a reason; Xiaoliang may also be paired with Xiaodong."
          },
          "stream": "core",
          "purpose": "UL",
@@ -14494,7 +14513,7 @@
         {
          "n": 14,
          "kind": "ask_answer",
-         "prompt_zh": "上网时间调查。问五个同学下面的问题，把回答记在表里，画一张柱状图，最后用一句话说说你发现了什么。",
+         "prompt_zh": "屏幕时间调查。问五个同学下面的问题，把回答记在表里，画一张柱状图，最后用一句话说说你发现了什么。",
          "prompt_en": "Screen-time survey. Ask five classmates the questions below, record the answers in a table, draw a bar chart and say one thing you found.",
          "questions_zh": [
           "你每天用手机或者电脑用多长时间？",
@@ -14747,8 +14766,8 @@
          "en": "Each group asks the two questions from the text: who said it, and why would they say it?"
         },
         {
-         "zh": "每组举牌：“我们相信”或者“我们不信”，再说一个理由。",
-         "en": "Each group holds up \"we believe it\" or \"we don't\" and gives one reason."
+         "zh": "每组先在两张纸上写好“我们相信”和“我们不信”。听完一条就举一张，再说一个理由。",
+         "en": "Each group first writes 我们相信 (we believe it) and 我们不信 (we don't) on two sheets of paper, then holds one up after each claim and gives a reason."
         },
         {
          "zh": "老师说出答案，说对理由的组得一分。",
@@ -15123,8 +15142,8 @@
           "en": "According to Lele's grandpa, how long did a letter to China take, and where did people go to look up information?"
          },
          {
-          "zh": "小雨、浩然和佳佳各自觉得现代科技有什么好处或小问题？",
-          "en": "What benefit or drawback of modern technology does each classmate mention?"
+          "zh": "小雨、浩然和佳佳各自觉得现代科技有什么优点或者缺点？",
+          "en": "What advantage or disadvantage of modern technology does each classmate mention?"
          },
          {
           "zh": "这个班级讨论帖里的“主帖、回复 1、回复 2、回复 3”和时间标注有什么作用？",
@@ -15135,13 +15154,13 @@
         "title_en": "Class Forum Thread: What Would Life Be Like Without Computers or Phones?"
        },
        "writing_task": {
-        "zh": "写一段话（八到十句）：科技有什么好，有什么不好？先写三样好的，再写两样不好的，最后写一句你自己的想法。",
-        "en": "Write a paragraph of eight to ten sentences on technology: three good things, then two not-so-good things, and one closing sentence of your own view.",
+        "zh": "写一段话（八到十句）：科技有什么优点，有什么缺点？先写三个优点，再写两个缺点，最后写一句你自己的想法。",
+        "en": "Write a paragraph of eight to ten sentences on technology: three advantages, then two disadvantages, and one closing sentence of your own view.",
         "scaffold_zh": [
-         "科技很有用，因为……。",
+         "有了……以后，我们的生活方便多了。",
          "第一，……。第二，……。",
          "可是，用得久了，……。",
-         "还有一样不好的是……。",
+         "还有一个缺点是……。",
          "我觉得……。"
         ]
        }
@@ -15199,7 +15218,6 @@
      ],
      "s_support": [
       "举",
-      "优",
       "佳",
       "俗",
       "入",
@@ -16175,19 +16193,19 @@
          "word": "可持续",
          "pinyin": "kěchíxù",
          "meaning_en": "sustainable",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "气候变化",
          "pinyin": "qìhòu biànhuà",
          "meaning_en": "climate change",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "能源",
          "pinyin": "néngyuán",
          "meaning_en": "energy",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "二手",
@@ -16235,7 +16253,7 @@
          "word": "责任",
          "pinyin": "zérèn",
          "meaning_en": "responsibility",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "倡议",
@@ -16271,13 +16289,13 @@
          "word": "珍惜",
          "pinyin": "zhēnxī",
          "meaning_en": "to cherish; treasure",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "行动",
          "pinyin": "xíngdòng",
          "meaning_en": "action; to act",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "土地",
@@ -16702,21 +16720,21 @@
         {
          "n": 8,
          "kind": "write_sentence",
-         "prompt_zh": "看五张图，用“把”写五句话，说我们把东西怎么样了。写完用英文说一说：用了“把”，句子的次序有什么变化？",
-         "prompt_en": "Look at the five pictures and write five sentences with 把 about what we do to things. Then say in English how 把 changes the word order.",
+         "prompt_zh": "东西怎么样了？先读前半句，再用“把”写后半句，说我们把东西怎么样了。写完用英文说一说：用了“把”，句子的次序有什么变化？",
+         "prompt_en": "What do we do to it? Read the situation in the first half of each line, then complete the second half with 把 to say what we do to the thing. Then say in English how 把 changes the word order.",
          "stem_zh": [
-          "（图一：垃圾）＿＿把垃圾扔进＿＿。",
-          "（图二：灯）＿＿把灯＿＿。",
-          "（图三：水）＿＿把水＿＿。",
-          "（图四：果皮）＿＿把果皮放进＿＿。",
-          "（图五：草地上的纸）＿＿把纸＿＿。"
+          "吃完饭，桌子上有很多垃圾，＿＿把垃圾扔进＿＿。",
+          "要出门了，房间里的灯还开着，＿＿把灯＿＿。",
+          "洗完手，水还开着，＿＿把水＿＿。",
+          "妹妹吃完苹果，手里还有果皮，＿＿把果皮放进＿＿。",
+          "草地上有很多废纸，＿＿把废纸＿＿。"
          ],
          "answer": [
-          "我们把垃圾扔进垃圾桶。",
-          "出门以前，我把灯关了。",
-          "用完水，我把水关了。",
-          "妹妹把果皮放进食物垃圾桶。",
-          "同学们把草地上的纸都收起来了。"
+          "吃完饭，桌子上有很多垃圾，我们把垃圾扔进垃圾桶。",
+          "要出门了，房间里的灯还开着，我把灯关了。",
+          "洗完手，水还开着，我把水关了。",
+          "妹妹吃完苹果，手里还有果皮，她把果皮放进食物垃圾桶。",
+          "草地上有很多废纸，同学们把废纸都收起来了。"
          ],
          "answer_note": {
           "zh": "参考答案。用“把”的时候，要做的东西放在动词前面，动词后面要说做完以后怎么样了（关了、扔进……、收起来）。英文是 We put the rubbish in the bin，东西在动词后面。",
@@ -16737,7 +16755,7 @@
           "二、玻璃瓶洗干净，可以重复使用很多次。",
           "三、把果皮和菜叶放在一起，过几个月就会变成很好的土。",
           "四、天上的星星慢慢消失了，所以我们晚上看不到那么多星星。",
-          "五、出门以前关灯，用完水就关好，这就是节约。",
+          "五、出门以前关灯，洗完手就关水，这就是节约。",
           "六、这片土地这么大，在河边扔一点儿垃圾没关系。"
          ],
          "options": [
@@ -16882,7 +16900,7 @@
          "n": 13,
          "kind": "read_answer",
          "prompt_zh": "读拓展阅读《给校长的一封信：在校园增设分类回收站》，回答下面的问题。最后一个问题请结合文化小知识回答。",
-         "prompt_en": "Read the extension text 'A Letter to the Principal: Adding Sorting Bins on Campus' and answer the questions below. Use the culture box for the last question.",
+         "prompt_en": "Read the extension text 'A Letter to the Principal: Adding Recycling Stations on Campus' and answer the questions below. Use the culture box for the last question.",
          "questions_zh": [
           "李小萌在信里提到哪个故事？塑料袋最后去了哪里？",
           "她建议学校在哪里增设分类回收站？准备放哪三种桶？",
@@ -16905,19 +16923,21 @@
         {
          "n": 14,
          "kind": "ask_answer",
-         "prompt_zh": "垃圾大检查。两个人一组，拿一袋垃圾图片卡，按第3题的规定，一张一张地说：这个放哪个桶？难分的要说理由；不同意的时候说“不对吧，……”。",
-         "prompt_en": "Rubbish audit. In pairs, go through a bag of rubbish picture cards one by one, following the rules in item 3: which bin does each go in? Give reasons for the hard ones; when you disagree, say 不对吧，…….",
+         "prompt_zh": "垃圾大检查。两个人一组，先在小纸上写下面五样东西，一张写一样：牛奶盒、用过的纸巾、有油的比萨饼盒子、旧手机、太小的旧衣服。每人再加一样家里会扔的东西。然后一张一张地拿出来，按第3题的规定说：这个放哪个桶？难分的要说理由；不同意的时候说“不对吧，……”。",
+         "prompt_en": "Rubbish audit. In pairs, first write these five things on slips of paper, one on each: a milk carton, a used tissue, a greasy pizza box, an old mobile phone, old clothes that are too small. Each of you adds one more thing your family throws away. Then take the slips out one by one and, following the rules in item 3, say which bin each goes in. Give reasons for the hard ones; when you disagree, say 不对吧，…….",
          "questions_zh": [
           "这个牛奶盒放哪儿？",
           "这张用过的纸巾呢？",
           "比萨饼的盒子上有油，放哪儿？",
-          "这个旧手机呢？"
+          "这个旧手机呢？",
+          "太小的旧衣服呢？"
          ],
          "answer": [
           "我觉得放回收桶，因为它是纸做的。——可是里面还有牛奶，要先洗一洗。",
           "我觉得放回收桶。——不对吧，用过的纸巾不能回收，要放一般垃圾桶。",
           "有油的地方不能回收，放一般垃圾桶；干净的地方可以剪下来回收。",
-          "不能放进门口的桶，要送到回收点。"
+          "不能放进门口的桶，要送到回收点。",
+          "旧衣服不是垃圾！洗干净，送到二手店，别人还能用。"
          ],
          "answer_note": {
           "zh": "参考答案。按第3题的规定说，各地方的规定可能不一样。每个难分的东西都要说“因为……”。",
@@ -16931,8 +16951,8 @@
         {
          "n": 15,
          "kind": "ask_answer",
-         "prompt_zh": "开会的说法。四个人一组，拿角色卡：一个人是主席，三个人是组员。开三分钟的小会，题目是“教室里要不要放第四个桶？”主席要说开头、问大家、说决定；组员要提建议、同意、不太同意、问谁负责。",
-         "prompt_en": "Meeting moves. In fours, take role cards: one chair, three members. Hold a three-minute meeting on whether the classroom needs a fourth bin. The chair opens, asks everyone and states the decision; members suggest, agree, disagree politely and ask who is responsible.",
+         "prompt_zh": "开会的说法。四个人一组，先分好角色：一个人是主席，三个人是组员。开三分钟的小会，题目是“教室里要不要放第四个桶？”主席要说开头、问大家、说决定；组员要提建议、同意、不太同意、问谁负责。",
+         "prompt_en": "Meeting moves. In fours, share out the roles: one chair, three members. Hold a three-minute meeting on whether the classroom needs a fourth bin. The chair opens, asks everyone and states the decision; members suggest, agree, disagree politely and ask who is responsible.",
          "questions_zh": [
           "主席：今天我们讨论……。你觉得呢？",
           "组员：我们……吧。",
@@ -17130,8 +17150,8 @@
          "en": "In pairs. First count: how many plastic bags did your household use today? Write the number down."
         },
         {
-         "zh": "想一想：这几个塑料袋，哪些能不用？用什么带回来？",
-         "en": "Think: which of those bags could you do without? What would you carry things in instead?"
+         "zh": "想一想：这几个塑料袋，哪些能不用？用什么代替？",
+         "en": "Think: which of those bags could you do without? What could you use instead?"
         },
         {
          "zh": "跟同桌说一说你想的三样，也听一听同桌的三样。",
@@ -17147,9 +17167,9 @@
         }
        ],
        "say_model": {
-        "zh": "今天我家用了四个塑料袋：买菜两个，买面包一个，还有一个是妈妈带回来的。我想，买菜的两个能不用，我们家有大袋子。面包的那一个有点难，因为店里就是这样给的。一个星期不要塑料袋，我想我能做到五天。",
-        "pinyin": "Jīntiān wǒ jiā yòng le sì gè sùliàodài: mǎi cài liǎng gè, mǎi miànbāo yí gè, hái yǒu yí gè shì māma dàihuílai de. Wǒ xiǎng, mǎi cài de liǎng gè néng bú yòng, wǒmen jiā yǒu dà dàizi. Miànbāo de nà yí gè yǒudiǎn nán, yīnwèi diàn lǐ jiù shì zhèyàng gěi de. Yí gè xīngqī bú yào sùliàodài, wǒ xiǎng wǒ néng zuòdào wǔ tiān.",
-        "en": "Our household used four plastic bags today: two for vegetables, one for bread, and one Mum brought home. I think the two for vegetables could go — we have a big bag at home. The bread one is harder, because that is just how the shop hands it over. A week with no plastic bags: I think I could manage five days."
+        "zh": "今天我家用了四个塑料袋：买菜两个，买面包一个，还有一个是妈妈带回来的。我想，买菜的两个能不用，可以用我们家的大袋子代替。面包的那一个有点难，因为店里就是这样给的。一个星期不要塑料袋，我想我能做到五天。少用几个塑料袋，又节约，又能保护环境。",
+        "pinyin": "Jīntiān wǒ jiā yòng le sì gè sùliàodài: mǎi cài liǎng gè, mǎi miànbāo yí gè, hái yǒu yí gè shì māma dàihuílai de. Wǒ xiǎng, mǎi cài de liǎng gè néng bú yòng, kěyǐ yòng wǒmen jiā de dà dàizi dàitì. Miànbāo de nà yí gè yǒudiǎn nán, yīnwèi diàn lǐ jiù shì zhèyàng gěi de. Yí gè xīngqī bú yào sùliàodài, wǒ xiǎng wǒ néng zuòdào wǔ tiān. Shǎo yòng jǐ gè sùliàodài, yòu jiéyuē, yòu néng bǎohù huánjìng.",
+        "en": "Our household used four plastic bags today: two for vegetables, one for bread, and one Mum brought home. I think the two for vegetables could go: we can use the big bag we have at home instead. The bread one is harder, because that is just how the shop hands it over. A week with no plastic bags: I think I could manage five days. Using a few fewer plastic bags saves things and protects the environment too."
        },
        "minimum": {
         "zh": "每个人至少说五句话，“环境”“保护”“节约”都要用上。",
@@ -17514,7 +17534,7 @@
         "scaffold_zh": [
          "保护环境，我家能做的事有几样。",
          "在家里，第一，……。第二，……。第三，……。",
-         "出门的时候，我们……，也……。",
+         "出门的时候，我们用……代替……，减少浪费；也……。",
          "有一样我们做得不好，就是……。",
          "我想，……。"
         ]
@@ -18435,7 +18455,7 @@
          "word": "反过来",
          "pinyin": "fǎnguòlai",
          "meaning_en": "the other way round; conversely",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "倒过来",
@@ -18585,7 +18605,7 @@
          "word": "象征",
          "pinyin": "xiàngzhēng",
          "meaning_en": "symbol; to symbolize",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "纪念",
@@ -18615,7 +18635,7 @@
          "word": "气氛",
          "pinyin": "qìfēn",
          "meaning_en": "atmosphere",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "热闹",
@@ -18627,7 +18647,7 @@
          "word": "传承",
          "pinyin": "chuánchéng",
          "meaning_en": "to pass down; heritage",
-         "tier": "core"
+         "tier": "L"
         },
         {
          "word": "汤圆",
@@ -18722,10 +18742,10 @@
         "在澳洲，春节在夏天，没有雪，可是我们家一样过。今年爷爷奶奶也来了。",
         "除夕那天，我们先做大扫除。妈妈说，不要的东西都要在这一天扫出去。爸爸带我贴春联：门的两边一边贴一条，门上还贴一个“福”字。“福”字要倒过来贴。“倒”跟“到”的读音一样，人看见就说：“福到了！”",
         "晚上吃团圆饭。奶奶从早上就在做，家里香香的。我们一起包饺子。奶奶包得好看，我包的一个大一个小。奶奶说，饺子的样子跟从前的钱差不多，吃了饺子，来年会好。",
-        "吃完饭，爷爷拿出红包给我们，里面的钱叫压岁钱。爷爷说：“有了这个，一年里都好好的。”我跟弟弟一人一个，都说：“谢谢爷爷！”",
+        "吃完饭，爷爷拿出红包给我们，里面的钱叫压岁钱。爷爷说：“有了这个，一年里都好好的。”我跟哥哥、弟弟一人一个，都说：“谢谢爷爷！”",
         "在中国，很多地方除夕晚上放鞭炮，天上一下就亮了。在澳洲，我们不能自己放鞭炮，可是街上有大鼓和舞狮，舞狮的都是年轻人。晚上我们跟中国的家人视频，说“新年好”。全世界的中国人，都在这一天庆祝。",
         "第二天，我们穿新衣服去拜年。见到人要先说吉祥话：“新年好！”“祝您身体健康！”大人就会给小朋友送礼物。这就是我们家的风俗。",
-        "妈妈说，过节就是让一家人好好聚一聚。东西吃完了，话说完了，可是那一天，大家都会记得很久。"
+        "妈妈说，过节就是让一家人聚一聚。东西吃完了，话说完了，可是那一天，大家都会记得很久。"
        ],
        "paragraphs_pinyin": null,
        "after_tasks": [
@@ -18822,7 +18842,7 @@
          "questions_zh": [
           "谁带明明贴春联？“福”字贴在哪儿？",
           "谁从早上就在做团圆饭？明明包的饺子怎么样？",
-          "谁给红包？明明和弟弟说了什么？",
+          "谁给红包？三个孩子说了什么？",
           "除夕晚上，他们跟谁说“新年好”？",
           "第二天见到人，要先说哪两句吉祥话？"
          ],
@@ -18994,29 +19014,29 @@
          "prompt_en": "Who is in the photo? Mingming is describing a New Year photo, but you cannot see it. Your teacher reads it twice. The first time, sketch where everyone is and what they are holding. The second time, listen and answer the questions.",
          "script_zh": [
           "这是过年的时候在我们中文学校照的，照片里有四个人。",
-          "中间坐着的是我奶奶。她穿着红衣服，手里拿着两个红包，一个给我，一个给弟弟。",
+          "中间坐着的是我奶奶。她穿着红衣服，手里拿着三个红包，我跟哥哥、弟弟一人一个。",
           "左边是我爸爸。他没有穿新衣服，因为他在帮老师贴春联。他手里拿着一个“福”字，还是倒过来的。",
-          "右边的年轻人是舞狮的。他穿着黄裤子，手里拿着狮子头。狮子头看着很大，可是很轻，我也拿过。",
+          "右边的年轻人是我哥哥，他在学舞狮。他穿着黄裤子，手里拿着狮子头。狮子头看着很大，可是很轻，我也拿过。",
           "最前面的是我弟弟。他拿着一碗汤圆，汤圆真香，他说：“等我吃完再照！”",
           "你问我在哪儿？照片是我照的！"
          ],
          "questions_zh": [
           "奶奶穿着什么？手里拿着什么？",
           "爸爸为什么没有穿新衣服？",
-          "右边的年轻人是做什么的？他拿的东西重不重？",
+          "右边的年轻人是谁？他拿的东西重不重？",
           "弟弟手里拿着什么？他想先做什么？",
           "照片里为什么没有明明？"
          ],
          "answer": [
-          "奶奶穿着红衣服，手里拿着两个红包。",
+          "奶奶穿着红衣服，手里拿着三个红包。",
           "因为他在帮老师贴春联。",
-          "他是舞狮的。狮子头看着很大，可是很轻。",
+          "是明明的哥哥，他在学舞狮。狮子头看着很大，可是很轻。",
           "一碗汤圆。他想先把汤圆吃完。",
           "因为照片是明明照的。"
          ],
          "answer_note": {
-          "zh": "画得好不好没关系，人的左右和手里的东西对就可以：奶奶在中间，爸爸在左边，舞狮的年轻人在右边，弟弟在最前面。第5小题要听到最后一句才知道。",
-          "en": "The sketch need not be pretty; the positions and objects matter: Grandma in the middle, Dad on the left, the young lion dancer on the right, the little brother in front. The answer to Q5 comes only in the last line."
+          "zh": "画得好不好没关系，人的左右和手里的东西对就可以：奶奶在中间，爸爸在左边，拿狮子头的哥哥在右边，弟弟在最前面。第5小题要听到最后一句才知道。",
+          "en": "The sketch need not be pretty; the positions and objects matter: Grandma in the middle, Dad on the left, the big brother with the lion head on the right, the little brother in front. The answer to Q5 comes only in the last line."
          },
          "stream": "core",
          "purpose": "UL",
@@ -19332,8 +19352,8 @@
         {
          "n": 17,
          "kind": "ask_answer",
-         "prompt_zh": "聊天的说法。两个人一组，拿提示卡练习四种说法：说一个风俗和原因，接着问一个问题，问清楚对方的意思，比一比两家。每种说两次，再换过来。",
-         "prompt_en": "Conversation moves. In pairs, practise four moves from cue cards: explain a custom and its reason, ask a follow-up question, check what your partner means, and compare your two families. Do each twice, then swap.",
+         "prompt_zh": "聊天的说法。两个人一组，用下面的四句练习四种说法：说一个风俗和原因，接着问一个问题，问清楚对方的意思，比一比两家。每种说两次，再换过来。",
+         "prompt_en": "Conversation moves. In pairs, use the four sentence starters below to practise four moves: explain a custom and its reason, ask a follow-up question, check what your partner means, and compare your two families. Do each twice, then swap.",
          "questions_zh": [
           "我们家……，是因为……",
           "那你们家……的时候做什么？",
@@ -19384,8 +19404,8 @@
         {
          "n": 19,
          "kind": "ask_answer",
-         "prompt_zh": "节日对话（三分钟左右，录下来）。跟一个过不一样节日的同学（也可以拿一张别的家庭的角色卡）聊天，只看提示卡，不看着读。用上第17题的四种说法。",
-         "prompt_en": "Festival conversation (about three minutes, recorded). Talk with a partner who keeps a different festival (or take a role card for another family), using only a cue card of key words, not a script. Use the four moves from item 17.",
+         "prompt_zh": "节日对话（三分钟左右，录下来）。跟一个过不一样节日的同学（也可以请同学演一个过别的节日的人）聊天。先在小卡片上写几个词当提示卡，聊的时候只看提示卡，不看着读。用上第17题的四种说法。",
+         "prompt_en": "Festival conversation (about three minutes, recorded). Talk with a partner who keeps a different festival (or ask a classmate to play someone who does). First write a few key words on a small card; while you talk, look only at the card, not at a script. Use the four moves from item 17.",
          "follows": 17,
          "stem_zh": [
           "开头：说今天聊什么。",
@@ -19843,7 +19863,7 @@
         "scaffold_zh": [
          "我家最大的节日是……，在……。",
          "那一天，我们先……，再……。",
-         "晚上，我们……。",
+         "晚上，我们除了……，还会……。",
          "第二天，我们……。",
          "妈妈（爸爸、奶奶）说：……。",
          "对我家来说，这个节日是……。"
@@ -23684,7 +23704,7 @@
        "word": "传承",
        "pinyin": "chuánchéng",
        "meaning_en": "to pass down; heritage",
-       "tier": "core",
+       "tier": "L",
        "units": [
         8
        ],
@@ -24104,7 +24124,7 @@
        "word": "反过来",
        "pinyin": "fǎnguòlai",
        "meaning_en": "the other way round; conversely",
-       "tier": "core",
+       "tier": "L",
        "units": [
         8
        ],
@@ -25004,7 +25024,7 @@
        "word": "可持续",
        "pinyin": "kěchíxù",
        "meaning_en": "sustainable",
-       "tier": "core",
+       "tier": "L",
        "units": [
         7
        ],
@@ -25414,7 +25434,7 @@
        "word": "能源",
        "pinyin": "néngyuán",
        "meaning_en": "energy",
-       "tier": "core",
+       "tier": "L",
        "units": [
         7
        ],
@@ -25514,7 +25534,7 @@
        "word": "平衡",
        "pinyin": "pínghéng",
        "meaning_en": "balance",
-       "tier": "core",
+       "tier": "L",
        "units": [
         6
        ],
@@ -25574,7 +25594,7 @@
        "word": "气氛",
        "pinyin": "qìfēn",
        "meaning_en": "atmosphere",
-       "tier": "core",
+       "tier": "L",
        "units": [
         8
        ],
@@ -25594,7 +25614,7 @@
        "word": "气候变化",
        "pinyin": "qìhòu biànhuà",
        "meaning_en": "climate change",
-       "tier": "core",
+       "tier": "L",
        "units": [
         7
        ],
@@ -26274,7 +26294,7 @@
        "word": "网络安全",
        "pinyin": "wǎngluò ānquán",
        "meaning_en": "cyber safety; online security",
-       "tier": "core",
+       "tier": "L",
        "units": [
         6
        ],
@@ -26414,7 +26434,7 @@
        "word": "象征",
        "pinyin": "xiàngzhēng",
        "meaning_en": "symbol; to symbolize",
-       "tier": "core",
+       "tier": "L",
        "units": [
         8
        ],
@@ -26444,7 +26464,7 @@
        "word": "效率",
        "pinyin": "xiàolǜ",
        "meaning_en": "efficiency",
-       "tier": "core",
+       "tier": "L",
        "units": [
         6
        ],
@@ -26514,7 +26534,7 @@
        "word": "行动",
        "pinyin": "xíngdòng",
        "meaning_en": "action; to act",
-       "tier": "core",
+       "tier": "L",
        "units": [
         7
        ],
@@ -26684,7 +26704,7 @@
        "word": "依赖",
        "pinyin": "yīlài",
        "meaning_en": "to rely on; depend on",
-       "tier": "core",
+       "tier": "L",
        "units": [
         6
        ],
@@ -27024,7 +27044,7 @@
        "word": "责任",
        "pinyin": "zérèn",
        "meaning_en": "responsibility",
-       "tier": "core",
+       "tier": "L",
        "units": [
         7
        ],
@@ -27054,7 +27074,7 @@
        "word": "珍惜",
        "pinyin": "zhēnxī",
        "meaning_en": "to cherish; treasure",
-       "tier": "core",
+       "tier": "L",
        "units": [
         7
        ],
@@ -27074,7 +27094,7 @@
        "word": "智慧",
        "pinyin": "zhìhuì",
        "meaning_en": "wisdom",
-       "tier": "core",
+       "tier": "L",
        "units": [
         5
        ],
@@ -27571,13 +27591,12 @@
         "码",
         "示",
         "称",
-        "空",
         "站",
+        "简",
         "系",
         "练",
         "结",
         "缩",
-        "置",
         "翻",
         "考",
         "聊",
@@ -27726,13 +27745,12 @@
         "mǎ",
         "shì",
         "chēng",
-        "kōng / kòng",
         "zhàn",
+        "jiǎn",
         "xì",
         "liàn",
         "jié",
         "suō",
-        "zhì",
         "fān",
         "kǎo",
         "liáo",
@@ -27797,6 +27815,7 @@
         "划",
         "勺",
         "匀",
+        "占",
         "卫",
         "厨",
         "反",
@@ -27859,7 +27878,6 @@
         "章",
         "等",
         "签",
-        "简",
         "算",
         "管",
         "篇",
@@ -27933,6 +27951,7 @@
         "huà",
         "sháo",
         "yún",
+        "zhàn",
         "wèi",
         "chú",
         "fǎn",
@@ -27995,7 +28014,6 @@
         "zhāng",
         "děng",
         "qiān",
-        "jiǎn",
         "suàn",
         "guǎn",
         "piān",
@@ -28106,6 +28124,7 @@
         "碰",
         "礼",
         "程",
+        "空",
         "窗",
         "立",
         "竹",
@@ -28189,6 +28208,7 @@
         "pèng",
         "lǐ",
         "chéng",
+        "kōng / kòng",
         "chuāng",
         "lì",
         "zhú",
@@ -28234,7 +28254,6 @@
         "况",
         "剧",
         "华",
-        "占",
         "厚",
         "受",
         "向",
@@ -28314,7 +28333,6 @@
         "kuàng",
         "jù",
         "huá",
-        "zhàn",
         "hòu",
         "shòu",
         "xiàng",
@@ -28387,6 +28405,7 @@
         "乞",
         "仗",
         "众",
+        "优",
         "低",
         "典",
         "农",
@@ -28456,6 +28475,7 @@
         "qǐ",
         "zhàng",
         "zhòng",
+        "yōu",
         "dī",
         "diǎn",
         "nóng",
@@ -28524,7 +28544,6 @@
        "unit": 6,
        "characters": [
         "举",
-        "优",
         "佳",
         "俗",
         "入",
@@ -28566,7 +28585,6 @@
        ],
        "pinyin": [
         "jǔ",
-        "yōu",
         "jiā",
         "sú",
         "rù",
@@ -28817,7 +28835,7 @@
       "recognise_R": 112,
       "vocabulary_rows": 407,
       "distinct_W_cumulative_end_of_band": 315,
-      "s_support_declared": 647
+      "s_support_declared": 646
      }
     }
    }
