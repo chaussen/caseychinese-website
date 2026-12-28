@@ -946,7 +946,16 @@
    "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Characters (draw exactly as described): Ms Wang, the children's Chinese teacher, a Chinese-Australian woman in her early forties, light-golden skin, chin-length straight black bob with a side parting, warm smile, small pearl stud earrings, wearing a jade-green cardigan over a cream blouse, charcoal trousers and flat black shoes, with a lanyard holding a blank card; Mingming, an 8-year-old Australian boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, slim build, friendly open face, wearing a sunny-yellow crew-neck T-shirt, an open navy zip hoodie, navy shorts and white sneakers, with a green backpack; Xiaohong, an 8-year-old Chinese girl, light-golden skin, very long straight black hair worn loose to the middle of her back with one small red hair clip above her left ear, dark-brown eyes, round cheerful face, small hands, a little shorter than Mingming, wearing a red cardigan over a white T-shirt, a denim pinafore dress, white socks and red shoes; a 7-year-old classmate boy of Chinese heritage, light-golden skin, buzz-cut black hair, round black-framed glasses, wearing a grey T-shirt with a red chest stripe and blue jeans; a 6-year-old classmate girl of Chinese heritage, light-golden skin, black hair in two short pigtails with yellow bobbles, wearing a pink hoodie and black leggings; an 8-year-old classmate boy of South Asian heritage, warm brown skin, short curly black hair, wearing an orange polo shirt and khaki shorts; a 7-year-old classmate girl of Anglo-Australian heritage, fair skin, freckles, red-blonde curly hair in a ponytail, wearing a lilac T-shirt and denim shorts. Scene: A small Saturday class: Ms Wang stands at the front by a blank whiteboard and greets the class; the children, including Mingming and Xiaohong, sit at their desks smiling and greeting her back. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow",
    "order": 18,
-   "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds."
+   "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
+   "slot_mm": [
+    88,
+    66
+   ],
+   "slot_px": [
+    1039,
+    780
+   ],
+   "slot_note": "Printed one size up by the layout: 88 x 66 mm, same 4:3. Generate at least 1039 x 780 px."
   },
   {
    "id": "b1_u02_opener",
@@ -995,7 +1004,16 @@
     "Shows Mingming's household and grandparents; after-task 1 (几口人) and item 12 are answerable from the 课文 anyway."
    ],
    "order": 19,
-   "position": "Top of the unit opener page, bleeding top, left and right; at most 120 mm of the 297 mm page."
+   "position": "Top of the unit opener page, bleeding top, left and right; at most 120 mm of the 297 mm page.",
+   "slot_mm": [
+    216,
+    82
+   ],
+   "slot_px": [
+    2551,
+    968
+   ],
+   "slot_note": "Printed slot cut by the layout: 216 x 82 mm, 2551 x 968 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
   },
   {
    "id": "b1_u02_review",
@@ -1031,7 +1049,16 @@
    "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small square spot illustration: a single subject centred in a soft round vignette on a plain warm off-white ground. Characters (draw exactly as described): Mingming, an 8-year-old Australian boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, slim build, friendly open face, wearing a sunny-yellow crew-neck T-shirt, an open navy zip hoodie, navy shorts and white sneakers, with a green backpack. Scene: Mingming stands alone on a school path with his green backpack on, smiling and waving at the viewer. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow",
    "order": 20,
-   "position": "A 30 mm square at the left of the radical corner or the right end of the review box."
+   "position": "A 30 mm square at the left of the radical corner or the right end of the review box.",
+   "slot_mm": [
+    16,
+    16
+   ],
+   "slot_px": [
+    189,
+    189
+   ],
+   "slot_note": "Printed inside the exercise item or panel at 16 x 16 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u02_recite",
@@ -1206,13 +1233,13 @@
    "changed_run4": true,
    "slot_mm": [
     171.0,
-    76.0
+    75.9
    ],
    "slot_px": [
     2020,
-    898
+    896
    ],
-   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px."
+   "slot_note": "Printed inside the exercise item or panel at 171.0 x 75.9 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u02_activity",
@@ -1370,13 +1397,13 @@
    "position": "Top of the unit opener page, bleeding top, left and right; at most 120 mm of the 297 mm page.",
    "slot_mm": [
     216,
-    95
+    82
    ],
    "slot_px": [
     2551,
-    1122
+    968
    ],
-   "slot_note": "Printed slot cut by the layout (layout review 3; as rendered in run 4, 21 Dec 2026): 216 x 95 mm, 2551 x 1122 px, cropped equally top and bottom from the full 2551x1417. Compose for 2551x1417; keep every figure inside the central 2551 x 1122 band."
+   "slot_note": "Printed slot cut by the layout: 216 x 82 mm, 2551 x 968 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
   },
   {
    "id": "b1_u03_review",
@@ -1411,7 +1438,16 @@
    "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small square spot illustration: a single subject centred in a soft round vignette on a plain warm off-white ground. Characters (draw exactly as described): Mingming's older brother, a 12-year-old boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, slightly wavy dark-brown hair, a head taller than Mingming, wearing a grey hoodie and black track pants. Scene: Mingming's older brother stands alone with a black backpack slung on one shoulder, smiling and giving a small wave. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow",
    "order": 29,
-   "position": "A 30 mm square at the left of the radical corner or the right end of the review box."
+   "position": "A 30 mm square at the left of the radical corner or the right end of the review box.",
+   "slot_mm": [
+    16,
+    16
+   ],
+   "slot_px": [
+    189,
+    189
+   ],
+   "slot_note": "Printed inside the exercise item or panel at 16 x 16 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u03_recite",
@@ -1573,16 +1609,7 @@
    "order": 33,
    "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
    "anchor_before_run4": "activity 数一数，说颜色",
-   "changed_run4": true,
-   "slot_mm": [
-    88,
-    66
-   ],
-   "slot_px": [
-    1039,
-    780
-   ],
-   "slot_note": "Printed one size up by the layout (layout review 3; as rendered in run 4, 21 Dec 2026): 88 x 66 mm, same 4:3. Generate at least 1039 x 780 px."
+   "changed_run4": true
   },
   {
    "id": "b1_u03_radical",
@@ -1654,7 +1681,16 @@
    "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Characters (draw exactly as described): Xiaohong, an 8-year-old Chinese girl, light-golden skin, very long straight black hair worn loose to the middle of her back with one small red hair clip above her left ear, dark-brown eyes, round cheerful face, small hands, a little shorter than Mingming, wearing a red cardigan over a white T-shirt, a denim pinafore dress, white socks and red shoes; Mingming, an 8-year-old Australian boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, slim build, friendly open face, wearing a sunny-yellow crew-neck T-shirt, an open navy zip hoodie, navy shorts and white sneakers, with a green backpack. Scene: Xiaohong holds out a single red card to Mingming, who reaches to take it with a big smile. Her other cards are held together in a neat closed stack against her chest so they cannot be counted; Mingming's own cards are tucked out of sight. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow",
    "order": 35,
-   "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds."
+   "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
+   "slot_mm": [
+    88,
+    66
+   ],
+   "slot_px": [
+    1039,
+    780
+   ],
+   "slot_note": "Printed one size up by the layout: 88 x 66 mm, same 4:3. Generate at least 1039 x 780 px."
   },
   {
    "id": "b1_u04_opener",
@@ -1697,13 +1733,13 @@
    "position": "Top of the unit opener page, bleeding top, left and right; at most 120 mm of the 297 mm page.",
    "slot_mm": [
     216,
-    95
+    82
    ],
    "slot_px": [
     2551,
-    1122
+    968
    ],
-   "slot_note": "Printed slot cut by the layout (layout review 3; as rendered in run 4, 21 Dec 2026): 216 x 95 mm, 2551 x 1122 px, cropped equally top and bottom from the full 2551x1417. Compose for 2551x1417; keep every figure inside the central 2551 x 1122 band."
+   "slot_note": "Printed slot cut by the layout: 216 x 82 mm, 2551 x 968 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
   },
   {
    "id": "b1_u04_recite",
@@ -1860,16 +1896,7 @@
    "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Characters (draw exactly as described): Mingming, an 8-year-old Australian boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, dark-brown eyes, slim build, friendly open face, wearing a sunny-yellow crew-neck T-shirt, an open navy zip hoodie, navy shorts and white sneakers, with a green backpack; Mingming's older brother, a 12-year-old boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, slightly wavy dark-brown hair, a head taller than Mingming, wearing a grey hoodie and black track pants. Scene: Mingming and his older brother walk side by side along a tree-lined footpath, holding hands, the older brother smiling down at him. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow",
    "order": 40,
-   "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
-   "slot_mm": [
-    88,
-    66
-   ],
-   "slot_px": [
-    1039,
-    780
-   ],
-   "slot_note": "Printed one size up by the layout (layout review 3; as rendered in run 4, 21 Dec 2026): 88 x 66 mm, same 4:3. Generate at least 1039 x 780 px."
+   "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds."
   },
   {
    "id": "b1_u04_activity",
@@ -2031,13 +2058,13 @@
    "position": "Top of the unit opener page, bleeding top, left and right; at most 120 mm of the 297 mm page.",
    "slot_mm": [
     216,
-    95
+    82
    ],
    "slot_px": [
     2551,
-    1122
+    968
    ],
-   "slot_note": "Printed slot cut by the layout (layout review 3; as rendered in run 6, 22 Dec 2026): 216 x 95 mm, 2551 x 1122 px, cropped equally top and bottom from the full 2551x1417. Compose for 2551x1417; keep every figure inside the central 2551 x 1122 band."
+   "slot_note": "Printed slot cut by the layout: 216 x 82 mm, 2551 x 968 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
   },
   {
    "id": "b1_u05_recite",
@@ -2192,16 +2219,7 @@
    "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: A gently divided scene: on the left, a black-and-white giant panda sits in a bamboo grove happily munching a bamboo stalk; on the right, a koala clings to a eucalyptus branch and a kangaroo stands on dry golden grass. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow",
    "order": 48,
-   "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
-   "slot_mm": [
-    88,
-    66
-   ],
-   "slot_px": [
-    1039,
-    780
-   ],
-   "slot_note": "Printed one size up by the layout (layout review 3; as rendered in run 4, 21 Dec 2026): 88 x 66 mm, same 4:3. Generate at least 1039 x 780 px."
+   "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds."
   },
   {
    "id": "b1_u05_card_ma_horse",
@@ -2697,7 +2715,16 @@
    "order": 61,
    "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
    "anchor_before_run4": "activity 学一学动物",
-   "changed_run4": true
+   "changed_run4": true,
+   "slot_mm": [
+    88,
+    66
+   ],
+   "slot_px": [
+    1039,
+    780
+   ],
+   "slot_note": "Printed one size up by the layout: 88 x 66 mm, same 4:3. Generate at least 1039 x 780 px."
   },
   {
    "id": "b1_u05_radical",
@@ -2817,13 +2844,13 @@
    "position": "Top of the unit opener page, bleeding top, left and right; at most 120 mm of the 297 mm page.",
    "slot_mm": [
     216,
-    95
+    82
    ],
    "slot_px": [
     2551,
-    1122
+    968
    ],
-   "slot_note": "Printed slot cut by the layout (layout review 3; as rendered in run 4, 21 Dec 2026): 216 x 95 mm, 2551 x 1122 px, cropped equally top and bottom from the full 2551x1417. Compose for 2551x1417; keep every figure inside the central 2551 x 1122 band."
+   "slot_note": "Printed slot cut by the layout: 216 x 82 mm, 2551 x 968 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
   },
   {
    "id": "b1_u06_recite",
@@ -2980,7 +3007,16 @@
    "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Small 4:3 vignette that prints about 6 cm wide: one clear focus, few figures, large simple shapes, soft plain background that fades to the paper colour at the edges. Scene: A gently split picture: on the left, green terraced rice paddies with water shining and, in front, a bowl of white rice with chopsticks resting on it; on the right, a golden wheat field on flat northern plains and, in front, a bowl of noodles in broth with chopsticks. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow",
    "order": 68,
-   "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds."
+   "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
+   "slot_mm": [
+    88,
+    66
+   ],
+   "slot_px": [
+    1039,
+    780
+   ],
+   "slot_note": "Printed one size up by the layout: 88 x 66 mm, same 4:3. Generate at least 1039 x 780 px."
   },
   {
    "id": "b1_u06_card_mifan_rice",
@@ -3497,13 +3533,13 @@
    "position": "Top of the unit opener page, bleeding top, left and right; at most 120 mm of the 297 mm page.",
    "slot_mm": [
     216,
-    95
+    71
    ],
    "slot_px": [
     2551,
-    1122
+    839
    ],
-   "slot_note": "Printed slot cut by the layout (layout review 3; as rendered in run 6, 22 Dec 2026): 216 x 95 mm, 2551 x 1122 px, cropped equally top and bottom from the full 2551x1417. Compose for 2551x1417; keep every figure inside the central 2551 x 1122 band."
+   "slot_note": "Printed slot cut by the layout: 216 x 71 mm, 2551 x 839 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
   },
   {
    "id": "b1_u07_recite",
@@ -4146,13 +4182,13 @@
    "position": "Top of the unit opener page, bleeding top, left and right; at most 120 mm of the 297 mm page.",
    "slot_mm": [
     216,
-    95
+    71
    ],
    "slot_px": [
     2551,
-    1122
+    839
    ],
-   "slot_note": "Printed slot cut by the layout (layout review 3; as rendered in run 6, 22 Dec 2026): 216 x 95 mm, 2551 x 1122 px, cropped equally top and bottom from the full 2551x1417. Compose for 2551x1417; keep every figure inside the central 2551 x 1122 band."
+   "slot_note": "Printed slot cut by the layout: 216 x 71 mm, 2551 x 839 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
   },
   {
    "id": "b1_u08_recite",
@@ -4768,7 +4804,16 @@
     "after_tasks 1–2: ten dancers and the dragon's two big eyes are visible, as the reading says."
    ],
    "order": 112,
-   "position": "Full text width (both columns), at most 80 mm high: exercise pictures to point at, big group scenes, the front-matter line-up."
+   "position": "Full text width (both columns), at most 80 mm high: exercise pictures to point at, big group scenes, the front-matter line-up.",
+   "slot_mm": [
+    180,
+    60.7
+   ],
+   "slot_px": [
+    2126,
+    717
+   ],
+   "slot_note": "Printed slot cut by the layout: 180 x 60.7 mm, 2126 x 717 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
   },
   {
    "id": "b1_bm_review",
@@ -5401,6 +5446,7 @@
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow, colour fill, watercolour wash, shading, grey tones, stars, arrows, connecting lines",
    "order": 146,
    "position": "Full text width (both columns), at most 80 mm high: exercise pictures to point at, big group scenes, the front-matter line-up.",
+   "added_run5_fix": true,
    "slot_mm": [
     171.0,
     76.0
@@ -5409,8 +5455,7 @@
     2020,
     898
    ],
-   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px.",
-   "added_run5_fix": true
+   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px."
   },
   {
    "id": "b1_u03_ex07_bar_chart",
@@ -5484,13 +5529,13 @@
    "added_run4": true,
    "slot_mm": [
     171.0,
-    76.0
+    37.8
    ],
    "slot_px": [
     2020,
-    898
+    446
    ],
-   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px."
+   "slot_note": "Printed inside the exercise item or panel at 171.0 x 37.8 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u04_ex04_body",
@@ -5570,14 +5615,14 @@
     "item 5: the pictures are the stimulus (by design)."
    ],
    "slot_mm": [
-    171.0,
-    76.0
+    99.3,
+    44.1
    ],
    "slot_px": [
-    2020,
-    898
+    1173,
+    521
    ],
-   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px."
+   "slot_note": "Printed inside the exercise item or panel at 99.3 x 44.1 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u04_card_xiaoxin",
@@ -5729,13 +5774,13 @@
    "added_run4": true,
    "slot_mm": [
     171.0,
-    76.0
+    59.6
    ],
    "slot_px": [
     2020,
-    898
+    704
    ],
-   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px."
+   "slot_note": "Printed inside the exercise item or panel at 171.0 x 59.6 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u05_ex03_old_drawings",
@@ -5773,13 +5818,13 @@
    "added_run4": true,
    "slot_mm": [
     171.0,
-    76.0
+    42.0
    ],
    "slot_px": [
     2020,
-    898
+    496
    ],
-   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px."
+   "slot_note": "Printed inside the exercise item or panel at 171.0 x 42.0 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u05_ex07_animals",
@@ -5818,13 +5863,13 @@
    "added_run4": true,
    "slot_mm": [
     171.0,
-    76.0
+    33.1
    ],
    "slot_px": [
     2020,
-    898
+    391
    ],
-   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px."
+   "slot_note": "Printed inside the exercise item or panel at 171.0 x 33.1 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u07_ex04_where",
@@ -5866,14 +5911,14 @@
     "item 4: the pictures are the stimulus (by design)."
    ],
    "slot_mm": [
-    171.0,
-    76.0
+    123.1,
+    40.1
    ],
    "slot_px": [
-    2020,
-    898
+    1454,
+    474
    ],
-   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px."
+   "slot_note": "Printed inside the exercise item or panel at 123.1 x 40.1 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u07_ex05_desks",
@@ -5913,14 +5958,14 @@
    "position": "Full text width (both columns), at most 80 mm high: exercise pictures to point at, big group scenes, the front-matter line-up.",
    "added_run4": true,
    "slot_mm": [
-    109.7,
-    48.8
+    171.0,
+    53.1
    ],
    "slot_px": [
-    1296,
-    576
+    2020,
+    627
    ],
-   "slot_note": "Printed beside the item's answers or tiles by the fill planner (run 6 layout pass, 22 Dec 2026): 109.7 x 48.8 mm, same aspect. The full 2126 x 945 px is more than enough; keep the subjects large enough to read at this size."
+   "slot_note": "Printed inside the exercise item or panel at 171.0 x 53.1 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u07_ex07_plan",
@@ -6029,13 +6074,13 @@
    "added_run4": true,
    "slot_mm": [
     171.0,
-    76.0
+    74.8
    ],
    "slot_px": [
     2020,
-    898
+    883
    ],
-   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px."
+   "slot_note": "Printed inside the exercise item or panel at 171.0 x 74.8 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u08_ex02_map",
@@ -6117,14 +6162,14 @@
    "position": "Full text width (both columns), at most 80 mm high: exercise pictures to point at, big group scenes, the front-matter line-up.",
    "added_run4": true,
    "slot_mm": [
-    100.0,
-    44.4
+    171.0,
+    59.9
    ],
    "slot_px": [
-    1181,
-    524
+    2020,
+    707
    ],
-   "slot_note": "Printed beside the item's answers or tiles by the fill planner (run 6 layout pass, 22 Dec 2026): 100.0 x 44.4 mm, same aspect. The full 2126 x 945 px is more than enough; keep the subjects large enough to read at this size."
+   "slot_note": "Printed inside the exercise item or panel at 171.0 x 59.9 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   }
  ],
  "design_system": "textbooks/design/DESIGN_SYSTEM.md (series design system, round 2; §9 size classes)",

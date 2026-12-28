@@ -44,6 +44,9 @@ th { background: #f5f5f5; font-weight: 600; }
 .opt .cpy { display: block; font-size: .7rem; color: #555; text-align: center; }
 .draftbanner { border: 2px solid #b00; color: #b00; padding: .5rem .8rem; margin: 0 0 1rem; font-size: .9rem; }
 .scaffold { color: #333; }
+.register, .stretch { border: 1px solid #ccc; padding: .2rem .8rem .5rem; margin: .8rem 0; }
+.stretch { border-style: dashed; }
+table.reg td:first-child { width: 7.5rem; }
 .radical { font-size: 2rem; }
 .unit, .appendix, .backreview, .answerkey { page-break-before: always; }
 .unit:first-of-type { page-break-before: auto; }
@@ -191,6 +194,15 @@ table.lexicon td { font-size: 1.05rem; }
 <section class="unit" id="u1" data-unit="1">
 <div class="unitno">第 1 <ruby>课<rt>kè</rt></ruby> · Unit 1</div>
 <h1>我的一天 <span class="en">My Day</span></h1>
+<div class="block core_sentences">
+<h2><ruby>核<rt>hé</rt></ruby>心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">我每天早上＿＿点起床，晚上＿＿点睡觉。</p><p class="py">Wǒ měitiān zǎoshang __ diǎn qǐchuáng, wǎnshang __ diǎn shuìjiào.</p><p class="en">I wake up at __ in the morning and go to bed at __ in the evening every day.</p>
+<p class="en small">Time-of-day (big-to-small order) precedes verb.</p>
+<p class="zh">你几点吃早饭？</p><p class="py">Nǐ jǐ diǎn chī zǎofàn?</p><p class="en">What time do you eat breakfast?</p>
+<p class="en small">几点 asks for clock time.</p>
+<p class="zh">我先＿＿，然后＿＿。</p><p class="py">Wǒ xiān __, ránhòu __.</p><p class="en">First I __, then I __.</p>
+<p class="en small">Core sequencing connector pair.</p>
+</div>
 <div class="block review"><h2><ruby>复<rt>fù</rt></ruby><ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3><ruby>读<rt>dú</rt></ruby>一<ruby>读<rt>dú</rt></ruby></h3>
 <div class="boxes"><span class="box">春</span><span class="box">节</span><span class="box">年</span><span class="box">福</span><span class="box">火</span><span class="box">乐</span><span class="box">龙</span><span class="box">灯</span><span class="box">新</span><span class="box">岁</span></div>
@@ -438,7 +450,12 @@ table.lexicon td { font-size: 1.05rem; }
 </tr></thead><tbody>
 <tr><td><span>比</span></td><td><span lang="zh-Latn-pinyin">bǐ</span></td><td>compared with (taught in Unit 4)</td></tr>
 <tr><td><span>靠</span></td><td><span lang="zh-Latn-pinyin">kào</span></td><td>to rely on; to lean on</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>小<ruby>贴<rt>tiē</rt></ruby><ruby>士<rt>shì</rt></ruby>：<ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby><ruby>说<rt>shuō</rt></ruby><ruby>法<rt>fa</rt></ruby><ruby>与<rt>yǔ</rt></ruby>中<ruby>澳<rt>ào</rt></ruby><ruby>作<rt>zuò</rt></ruby><ruby>息<rt>xī</rt></ruby></h3>
+<table class="reg"><tbody><tr><td><ruby>日<rt>rì</rt></ruby>常<ruby>说<rt>shuō</rt></ruby><ruby>法<rt>fa</rt></ruby><br><span class="en">Casual</span></td><td>你几点起来？<br><span class="en">What time do you get up? (casual, to a friend)</span></td></tr><tr><td><ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby><ruby>说<rt>shuō</rt></ruby><ruby>法<rt>fa</rt></ruby><br><span class="en">Polite</span></td><td>奶奶，您早上几点起床？<br><span class="en">Grandma, what time do you get up in the morning? (polite, with 您)</span></td></tr></tbody></table>
+<p>对长<ruby>辈<rt>bèi</rt></ruby><ruby>说<rt>shuō</rt></ruby><ruby>话<rt>huà</rt></ruby>时，中<ruby>文<rt>wén</rt></ruby>常<ruby>把<rt>bǎ</rt></ruby>“你”<ruby>换<rt>huàn</rt></ruby><ruby>成<rt>chéng</rt></ruby>“您”；<ruby>在<rt>zài</rt></ruby><ruby>墨<rt>mò</rt></ruby><ruby>尔<rt>ěr</rt></ruby>本和<ruby>在<rt>zài</rt></ruby>中国的家人有两三个小时的时<ruby>差<rt>chā</rt></ruby>，<ruby>打<rt>dǎ</rt></ruby><ruby>电<rt>diàn</rt></ruby><ruby>话<rt>huà</rt></ruby>前可以先看时<ruby>间<rt>jiān</rt></ruby>。</p><p class="en">When speaking to grandparents or elders, Chinese uses polite 您 instead of 你. Because Melbourne and China have a 2–3 hour time difference, check the clock before calling family!</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby> / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. <ruby>听<rt>tīng</rt></ruby>一<ruby>听<rt>tīng</rt></ruby>，<ruby>指<rt>zhǐ</rt></ruby>一<ruby>指<rt>zhǐ</rt></ruby> · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill"><ruby>听<rt>tīng</rt></ruby><ruby>说<rt>shuō</rt></ruby></span></div>
@@ -495,11 +512,11 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="ex" data-ex="7">
 <div class="exhead">7. 时<ruby>间<rt>jiān</rt></ruby>放<ruby>在<rt>zài</rt></ruby>哪儿？ · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill"><ruby>读<rt>dú</rt></ruby>写</span></div>
 <p class="zh"><ruby>选<rt>xuǎn</rt></ruby>一<ruby>选<rt>xuǎn</rt></ruby>：哪一<ruby>句<rt>jù</rt></ruby>对？</p><p class="en">In each pair, choose the sentence that is right in Chinese. Where does &quot;at half past seven&quot; go in English? Where does 七点半 go in Chinese?</p>
-<p class="stem">· A 我七点半吃早饭。　B 我吃早饭七点半。</p>
-<p class="stem">· A 我们上<ruby>课<rt>kè</rt></ruby>八点四十五分。　B 我们八点四十五分上<ruby>课<rt>kè</rt></ruby>。</p>
-<p class="stem">· A 下午三点半放学。　B 放学下午三点半。</p>
-<p class="stem">· A 我睡觉晚上九点。　B 我晚上九点睡觉。</p>
-<p class="stem">· A <ruby>明<rt>míng</rt></ruby>天早上我去中<ruby>文<rt>wén</rt></ruby>学<ruby>校<rt>xiào</rt></ruby>。　B 我去中<ruby>文<rt>wén</rt></ruby>学<ruby>校<rt>xiào</rt></ruby><ruby>明<rt>míng</rt></ruby>天早上。</p>
+<p class="stem">· A 我七点半吃早饭。<br>B 我吃早饭七点半。</p>
+<p class="stem">· A 我们上<ruby>课<rt>kè</rt></ruby>八点四十五分。<br>B 我们八点四十五分上<ruby>课<rt>kè</rt></ruby>。</p>
+<p class="stem">· A 下午三点半放学。<br>B 放学下午三点半。</p>
+<p class="stem">· A 我睡觉晚上九点。<br>B 我晚上九点睡觉。</p>
+<p class="stem">· A <ruby>明<rt>míng</rt></ruby>天早上我去中<ruby>文<rt>wén</rt></ruby>学<ruby>校<rt>xiào</rt></ruby>。<br>B 我去中<ruby>文<rt>wén</rt></ruby>学<ruby>校<rt>xiào</rt></ruby><ruby>明<rt>míng</rt></ruby>天早上。</p>
 <div class="opts"><span class="opt">A</span><span class="opt">B</span></div>
 </div>
 <div class="ex" data-ex="8">
@@ -674,7 +691,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td><ruby>明<rt>míng</rt></ruby>天上学以前，<ruby>画<rt>huà</rt></ruby>五<ruby>张<rt>zhāng</rt></ruby>小<ruby>画<rt>huà</rt></ruby>：<ruby>明<rt>míng</rt></ruby>天你<ruby>要<rt>yào</rt></ruby>做的五<ruby>件<rt>jiàn</rt></ruby><ruby>事<rt>shì</rt></ruby>，每<ruby>张<rt>zhāng</rt></ruby>写上时<ruby>间<rt>jiān</rt></ruby>。</td><td>Before school tomorrow, draw five small pictures of five things you will do, each with its time.</td></tr>
 <tr><td>4</td><td>晚上看一看第三天的小<ruby>画<rt>huà</rt></ruby>，写三<ruby>句<rt>jù</rt></ruby>：“我七点起床了。”</td><td>In the evening look at your pictures from day 3 and write three sentences about what you did: 我七点起床了。</td></tr>
 <tr><td>5</td><td>写《奶奶的一天和我的一天》：<ruby>照<rt>zhào</rt></ruby><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby><ruby>读<rt>dú</rt></ruby>《奶奶的一天》，写四<ruby>句<rt>jù</rt></ruby>。每一<ruby>句<rt>jù</rt></ruby><ruby>说<rt>shuō</rt></ruby>一个时<ruby>间<rt>jiān</rt></ruby>：奶奶那里几点，她<ruby>在<rt>zài</rt></ruby>做什么；我们这里几点，我<ruby>在<rt>zài</rt></ruby>做什么。</td><td>Write &quot;Grandma&#x27;s Day and Mine&quot; in four sentences, like the extension reading: for each time, say what Grandma is doing where she lives and what you are doing here at that moment.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本<ruby>单<rt>dān</rt></ruby><ruby>元<rt>yuán</rt></ruby>的<ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby>可以<ruby>自<rt>zì</rt></ruby><ruby>己<rt>jǐ</rt></ruby><ruby>完<rt>wán</rt></ruby><ruby>成<rt>chéng</rt></ruby>。想和家人一起<ruby>练<rt>liàn</rt></ruby>，可以<ruby>请<rt>qǐng</rt></ruby>家里人<ruby>陪<rt>péi</rt></ruby>你<ruby>读<rt>dú</rt></ruby>一<ruby>读<rt>dú</rt></ruby>、<ruby>聊<rt>liáo</rt></ruby>一<ruby>聊<rt>liáo</rt></ruby>。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby> / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>半</span></div><div class="pinyin" lang="zh-Latn-pinyin">bàn</div><div>half</div><div class="meta"><ruby>部<rt>bù</rt></ruby><ruby>首<rt>shǒu</rt></ruby> <span class="part" data-part="1">丷</span> <span>倒八字头</span> <span lang="zh-Latn-pinyin">dàobāzìtóu</span></div>
@@ -706,7 +724,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="radical"><span class="part" data-part="1">日</span> <span>日字旁</span> <span lang="zh-Latn-pinyin">rìzìpáng</span> <span class="en">sun</span></div>
 <p class="en"><ruby>日<rt>rì</rt></ruby> is a drawing of the sun: a ring with a mark at its centre, squared off once it goes inside another character. Characters carrying it tend to be about the sun or about time, because time was something you read off the sun. 早 is the sun just up, 晚 is the sun going down, 时 is the sun moving across by small steps, and 春 has <ruby>日<rt>rì</rt></ruby> underneath it too. When you meet a <ruby>日<rt>rì</rt></ruby>, guess sun or guess time — you will usually be right.</p>
 <div class="small"><span><span>早</span> <span lang="zh-Latn-pinyin">zǎo</span></span> early, morning · <span><span>晚</span> <span lang="zh-Latn-pinyin">wǎn</span></span> late, evening · <span><span>时</span> <span lang="zh-Latn-pinyin">shí</span></span> time, hour · <span><span>春</span> <span lang="zh-Latn-pinyin">chūn</span></span> spring</div>
-<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby><ruby>读<rt>dú</rt></ruby> · <ruby>日<rt>rì</rt></ruby><ruby>记<rt>jì</rt></ruby>：奶奶的一天</h3>
+<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby><ruby>读<rt>dú</rt></ruby> · <ruby>日<rt>rì</rt></ruby><ruby>记<rt>jì</rt></ruby>：奶奶的一天 <span class="en">Diary: Grandma&#x27;s Day</span></h3>
 <p class="zh">星期天 晴</p><p class="py">Xīngqītiān Qíng</p>
 <p class="zh">今天我和中国的奶奶打视频电话了。她给我讲了她的一天。</p><p class="py">Jīntiān wǒ hé Zhōngguó de nǎinai dǎ shìpín diànhuà le. Tā gěi wǒ jiǎng le tā de yì tiān.</p>
 <p class="zh">奶奶每天早上五点半起床。她先刷牙，再和爷爷到外面走一走，然后回家吃早饭。</p><p class="py">Nǎinai měi tiān zǎoshang wǔ diǎn bàn qǐchuáng. Tā xiān shuāyá, zài hé yéye dào wàimian zǒu yi zǒu, ránhòu huíjiā chī zǎofàn.</p>
@@ -721,11 +739,21 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">3. 看一看：<ruby>日<rt>rì</rt></ruby><ruby>记<rt>jì</rt></ruby>第一<ruby>行<rt>xíng</rt></ruby>写了什么？（<ruby>提<rt>tí</rt></ruby><ruby>示<rt>shì</rt></ruby>：<ruby>星<rt>xīng</rt></ruby><ruby>期<rt>qī</rt></ruby>和天<ruby>气<rt>qì</rt></ruby>）</p><p class="en">Notice the genre: what is written on the first line of a diary entry? (Hint: day and weather.)</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">写一写你家里一个人的一天：他几点起床？几点吃饭？几点睡觉？写四<ruby>句<rt>jù</rt></ruby>。</p><p class="en">Write about a day of someone in your family: when they get up, eat and go to sleep. Four sentences.</p>
-<ul class="scaffold"><li>我的＿＿每天早上＿＿点起床。</li><li>起床以后，他先＿＿，然后＿＿。</li><li>中午＿＿点，他吃午饭。</li><li>晚上＿＿点，他睡觉。</li></ul></div>
+<ul class="scaffold"><li>我的＿＿每天早上＿＿点起床。</li><li>起床以后，他先＿＿，然后＿＿。</li><li>中午＿＿点，他吃午饭。</li><li>晚上＿＿点，他睡觉。</li></ul>
+</div>
 </section>
 <section class="unit" id="u2" data-unit="2">
 <div class="unitno">第 2 课 · Unit 2</div>
 <h1>我的学校 <span class="en">My School</span></h1>
+<div class="block core_sentences">
+<h2><ruby>核<rt>hé</rt></ruby>心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">星期六早上，我去中文学校上课。</p><p class="py">Xīngqīliù zǎoshang, wǒ qù Zhōngwén xuéxiào shàngkè.</p><p class="en">On Saturday morning, I go to Chinese school for class.</p>
+<p class="en small">Weekday + time + 去 + place + purpose.</p>
+<p class="zh">我们的老师是王老师，她教我们中文。</p><p class="py">Wǒmen de lǎoshī shì Wáng lǎoshī, tā jiāo wǒmen Zhōngwén.</p><p class="en">Our teacher is Ms Wang; she teaches us Chinese.</p>
+<p class="en small">Double-object verb 教 (teach someone something).</p>
+<p class="zh">教室里有＿＿，在＿＿的＿＿边。</p><p class="py">Jiàoshì lǐ yǒu __, zài __ de __ biān.</p><p class="en">In the classroom there is __, on the __ side of __.</p>
+<p class="en small">Distinguish 有 (existence) vs <ruby>在<rt>zài</rt></ruby> (location).</p>
+</div>
 <div class="block review"><h2><ruby>复<rt>fù</rt></ruby><ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">天</span><span class="box">早</span><span class="box">晚</span><span class="box">时</span><span class="box">候</span><span class="box">点</span><span class="box">分</span><span class="box">起</span><span class="box">睡</span><span class="box">半</span><span class="box">午</span><span class="box">床</span><span class="box">刷</span></div>
@@ -970,7 +998,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>澳大利亚</span></td><td><span lang="zh-Latn-pinyin">Àodàlìyà</span></td><td>Australia</td></tr>
 <tr><td><span>站起来</span></td><td><span lang="zh-Latn-pinyin">zhàn qǐlai</span></td><td>to stand up</td></tr>
 <tr><td><span>向</span></td><td><span lang="zh-Latn-pinyin">xiàng</span></td><td>towards; to (someone)</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>小<ruby>贴<rt>tiē</rt></ruby><ruby>士<rt>shì</rt></ruby>：<ruby>怎<rt>zěn</rt></ruby>么<ruby>称<rt>chēng</rt></ruby><ruby>呼<rt>hu</rt></ruby>老师</h3>
+<table class="reg"><tbody><tr><td>日常说<ruby>法<rt>fa</rt></ruby><br><span class="en">Casual</span></td><td>你来<ruby>帮<rt>bāng</rt></ruby>我一下。<br><span class="en">Come help me. (to a classmate)</span></td></tr><tr><td><ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby>说<ruby>法<rt>fa</rt></ruby><br><span class="en">Polite</span></td><td><ruby>王<rt>Wáng</rt></ruby>老师，请您<ruby>帮<rt>bāng</rt></ruby>我看一下。<br><span class="en">Ms Wang, could you please take a look for me? (polite, to a teacher)</span></td></tr></tbody></table>
+<p><ruby>在<rt>zài</rt></ruby><ruby>澳<rt>ào</rt></ruby><ruby>洲<rt>zhōu</rt></ruby>学校，有时<ruby>会<rt>huì</rt></ruby>叫老师 Mr / Ms <ruby>加<rt>jiā</rt></ruby>姓；<ruby>在<rt>zài</rt></ruby>中文学校，常常<ruby>把<rt>bǎ</rt></ruby>姓放<ruby>在<rt>zài</rt></ruby>“老师”前面，<ruby>比<rt>bǐ</rt></ruby><ruby>如<rt>rú</rt></ruby>“<ruby>王<rt>Wáng</rt></ruby>老师”，这<ruby>样<rt>yàng</rt></ruby><ruby>既<rt>jì</rt></ruby><ruby>亲<rt>qīn</rt></ruby><ruby>切<rt>qiè</rt></ruby>又有<ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby>。</p><p class="en">In Australian schools you say Mr/Ms + surname; in Chinese you put the surname first + 老师 (e.g., <ruby>王<rt>Wáng</rt></ruby>老师), which sounds both warm and respectful.</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby> / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 上课了 · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill">听说</span></div>
@@ -1217,7 +1250,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>写五<ruby>张<rt>zhāng</rt></ruby>小<ruby>卡<rt>kǎ</rt></ruby><ruby>片<rt>piàn</rt></ruby>，用“<ruby>在<rt>zài</rt></ruby>”<ruby>或<rt>huò</rt></ruby><ruby>者<rt>zhě</rt></ruby>“有”：“书<ruby>在<rt>zài</rt></ruby>书架上。”“桌子上有一<ruby>支<rt>zhī</rt></ruby>笔。”<ruby>贴<rt>tiē</rt></ruby><ruby>在<rt>zài</rt></ruby>家里的<ruby>东<rt>dōng</rt></ruby><ruby>西<rt>xi</rt></ruby><ruby>旁<rt>páng</rt></ruby><ruby>边<rt>biān</rt></ruby>。</td><td>Make five small labels with <ruby>在<rt>zài</rt></ruby> or 有, such as 书<ruby>在<rt>zài</rt></ruby>书架上。 and 桌子上有一<ruby>支<rt>zhī</rt></ruby>笔。, and stick them next to things at home.</td></tr>
 <tr><td>4</td><td>读<ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读《二十个位子》，回答后面的前两个问<ruby>题<rt>tí</rt></ruby>。</td><td>Read the extension text &quot;Twenty Seats&quot; and answer the first two questions after it.</td></tr>
 <tr><td>5</td><td>给<ruby>王<rt>Wáng</rt></ruby>老师写一<ruby>张<rt>zhāng</rt></ruby>回条：写给谁，两<ruby>句<rt>jù</rt></ruby>话，你的名字和日<ruby>期<rt>qī</rt></ruby>。</td><td>Write a reply note to Ms Wang: who it is to, two sentences, your name and the date.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本<ruby>单<rt>dān</rt></ruby><ruby>元<rt>yuán</rt></ruby>的<ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby>可以<ruby>自<rt>zì</rt></ruby><ruby>己<rt>jǐ</rt></ruby><ruby>完<rt>wán</rt></ruby><ruby>成<rt>chéng</rt></ruby>。想和家人一起<ruby>练<rt>liàn</rt></ruby>，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、<ruby>聊<rt>liáo</rt></ruby>一<ruby>聊<rt>liáo</rt></ruby>。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby> / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>班</span></div><div class="pinyin" lang="zh-Latn-pinyin">bān</div><div>a class</div><div class="meta"><ruby>部<rt>bù</rt></ruby><ruby>首<rt>shǒu</rt></ruby> <span class="part" data-part="1">王</span> <span>王字旁</span> <span lang="zh-Latn-pinyin">wángzìpáng</span></div>
@@ -1249,7 +1283,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="radical"><span class="part" data-part="1">讠</span> <span>言字旁</span> <span lang="zh-Latn-pinyin">yánzìpáng</span> <span class="en">speech</span></div>
 <p class="en">讠 is what <ruby>言<rt>yán</rt></ruby>, speech, looks like when it goes inside another character. <ruby>言<rt>yán</rt></ruby> first drew a mouth with marks rising out of it — words on their way out. Characters carrying it are all to do with the mouth and with talking: 说, 话, 请, 读, 课, and 谁 as well. When you meet a 讠, ask yourself whether the character needs a mouth. It is two strokes, a dot above a curve, and it always sits on the left.</p>
 <div class="small"><span><span>说</span> <span lang="zh-Latn-pinyin">shuō</span></span> to say · <span><span>话</span> <span lang="zh-Latn-pinyin">huà</span></span> speech, words · <span><span>请</span> <span lang="zh-Latn-pinyin">qǐng</span></span> please, to invite · <span><span>读</span> <span lang="zh-Latn-pinyin">dú</span></span> to read aloud</div>
-<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · 教室小<ruby>通<rt>tōng</rt></ruby>知：二十个位子</h3>
+<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · 教室小<ruby>通<rt>tōng</rt></ruby>知：二十个位子 <span class="en">Classroom Notice: Twenty Seats</span></h3>
 <p class="zh">中文三班 教室小通知</p><p class="py">Zhōngwén Sān Bān Jiàoshì Xiǎo Tōngzhī</p>
 <p class="zh">同学们：我们的教室不大，可是很干净，也很明亮。</p><p class="py">Tóngxuémen: Wǒmen de jiàoshì bú dà, kěshì hěn gānjìng, yě hěn míngliàng.</p>
 <p class="zh">门在左边，门上贴着一张纸，上面写着二十个同学的名字。</p><p class="py">Mén zài zuǒbian, mén shàng tiēzhe yì zhāng zhǐ, shàngmiàn xiězhe èrshí gè tóngxué de míngzi.</p>
@@ -1266,11 +1300,21 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">3. 看一看：这<ruby>张<rt>zhāng</rt></ruby>小<ruby>通<rt>tōng</rt></ruby>知是写给谁看的？<ruby>怎<rt>zěn</rt></ruby>么知道的？</p><p class="en">Notice the genre: who is this classroom notice written for? How can you tell?</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">写一写你的学校：学校的大门<ruby>在<rt>zài</rt></ruby>哪儿？几点开，几点关？下课的时候，你们<ruby>在<rt>zài</rt></ruby>哪儿<ruby>玩<rt>wán</rt></ruby>？放学以后，你<ruby>怎<rt>zěn</rt></ruby>么回家？写五<ruby>句<rt>jù</rt></ruby>。</p><p class="en">Write about your school: where the main gate is and when it opens and closes, where you play at break, and how you get home after school. Five sentences.</p>
-<ul class="scaffold"><li>我们学校的大门<ruby>在<rt>zài</rt></ruby>＿＿。</li><li>大门早上＿＿点开，＿＿点关。</li><li>下课的时候，我们<ruby>在<rt>zài</rt></ruby>＿＿<ruby>玩<rt>wán</rt></ruby>。</li><li>＿＿点放学。</li><li>放学以后，我＿＿回家。</li></ul></div>
+<ul class="scaffold"><li>我们学校的大门<ruby>在<rt>zài</rt></ruby>＿＿。</li><li>大门早上＿＿点开，＿＿点关。</li><li>下课的时候，我们<ruby>在<rt>zài</rt></ruby>＿＿<ruby>玩<rt>wán</rt></ruby>。</li><li>＿＿点放学。</li><li>放学以后，我＿＿回家。</li></ul>
+</div>
 </section>
 <section class="unit" id="u3" data-unit="3">
 <div class="unitno">第 3 课 · Unit 3</div>
 <h1>天气和季节 <span class="en">Weather &amp; Seasons</span></h1>
+<div class="block core_sentences">
+<h2><ruby>核<rt>hé</rt></ruby>心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">今天的天气怎么样？今天很冷／很热。</p><p class="py">Jīntiān de tiānqì zěnmeyàng? Jīntiān hěn lěng / hěn rè.</p><p class="en">How is the weather today? Today is very cold / hot.</p>
+<p class="en small">怎么样 asks for description; no extra 是.</p>
+<p class="zh">因为＿＿，所以＿＿。</p><p class="py">Yīnwèi __, suǒyǐ __.</p><p class="en">Because __, therefore __.</p>
+<p class="en small">Paired cause-and-effect conjunctions.</p>
+<p class="zh">这里的春天是九月到十一月。</p><p class="py">Zhèlǐ de chūntiān shì jiǔyuè dào shíyīyuè.</p><p class="en">Spring here is from September to November.</p>
+<p class="en small">Australian Southern Hemisphere seasons (<ruby>月<rt>yuè</rt></ruby>到<ruby>月<rt>yuè</rt></ruby>).</p>
+</div>
 <div class="block review"><h2><ruby>复<rt>fù</rt></ruby><ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">学</span><span class="box">校</span><span class="box">同</span><span class="box">老</span><span class="box">师</span><span class="box">生</span><span class="box">课</span><span class="box">文</span><span class="box">字</span><span class="box">班</span><span class="box">教</span><span class="box">室</span><span class="box">读</span></div>
@@ -1526,7 +1570,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>根据</span></td><td><span lang="zh-Latn-pinyin">gēnjù</span></td><td>according to</td></tr>
 <tr><td><span>位置</span></td><td><span lang="zh-Latn-pinyin">wèizhì</span></td><td>position</td></tr>
 <tr><td><span>定</span></td><td><span lang="zh-Latn-pinyin">dìng</span></td><td>to fix, to decide</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>小<ruby>贴<rt>tiē</rt></ruby><ruby>士<rt>shì</rt></ruby>：<ruby>南<rt>nán</rt></ruby><ruby>北<rt>běi</rt></ruby>半<ruby>球<rt>qiú</rt></ruby>的季节</h3>
+<table class="reg"><tbody><tr><td>日常说<ruby>法<rt>fa</rt></ruby><br><span class="en">Casual</span></td><td>今天好冷<ruby>啊<rt>a</rt></ruby>！<br><span class="en">It&#x27;s so cold today! (everyday exclamation)</span></td></tr><tr><td><ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby>说<ruby>法<rt>fa</rt></ruby><br><span class="en">Polite</span></td><td>今天天气<ruby>比<rt>bǐ</rt></ruby><ruby>较<rt>jiào</rt></ruby>冷，请<ruby>多<rt>duō</rt></ruby><ruby>穿<rt>chuān</rt></ruby>一点<ruby>衣<rt>yī</rt></ruby><ruby>服<rt>fu</rt></ruby>。<br><span class="en">The weather is quite cool today — please wear an extra layer. (gentle reminder)</span></td></tr></tbody></table>
+<p><ruby>墨<rt>mò</rt></ruby><ruby>尔<rt>ěr</rt></ruby>本<ruby>在<rt>zài</rt></ruby><ruby>南<rt>nán</rt></ruby>半<ruby>球<rt>qiú</rt></ruby>，十二<ruby>月<rt>yuè</rt></ruby>是夏天，常常<ruby>很<rt>hěn</rt></ruby>热；中国<ruby>在<rt>zài</rt></ruby><ruby>北<rt>běi</rt></ruby>半<ruby>球<rt>qiú</rt></ruby>，十二<ruby>月<rt>yuè</rt></ruby>是冬天，<ruby>北<rt>běi</rt></ruby><ruby>方<rt>fāng</rt></ruby>还<ruby>会<rt>huì</rt></ruby>下雪。<ruby>跟<rt>gēn</rt></ruby>朋友<ruby>聊<rt>liáo</rt></ruby>天气时，<ruby>别<rt>bié</rt></ruby><ruby>忘<rt>wàng</rt></ruby>了说你<ruby>在<rt>zài</rt></ruby>哪<ruby>边<rt>biān</rt></ruby>！</p><p class="en">Melbourne is in the southern hemisphere, so December is summer; in China, December is winter and northern cities get snow. Mention which city you mean when chatting about weather!</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby> / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 从前的字 · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill">读写</span></div>
@@ -1773,7 +1822,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>用五<ruby>张<rt>zhāng</rt></ruby>纸做一个天气小本子，每<ruby>张<rt>zhāng</rt></ruby>写上日<ruby>期<rt>qī</rt></ruby>，<ruby>画<rt>huà</rt></ruby>上今天的天气。</td><td>Make a weather booklet of five pages; on each page write the date and draw the day&#x27;s weather.</td></tr>
 <tr><td>4</td><td><ruby>在<rt>zài</rt></ruby>小本子上写两<ruby>句<rt>jù</rt></ruby>：今天的天气，还有你因为天气做了什么。</td><td>In your booklet write two sentences: today&#x27;s weather and one thing you did because of it.</td></tr>
 <tr><td>5</td><td>看你小本子上的五天，给家里的一个人写四<ruby>句<rt>jù</rt></ruby>：这个<ruby>星<rt>xīng</rt></ruby><ruby>期<rt>qī</rt></ruby>哪一天最冷？哪一天最热？哪一天下雨？因为天气，你做了什么？</td><td>Look at the five days in your weather booklet and write four sentences for someone at home: which day was coldest, which was hottest, which day it rained, and what you did because of the weather.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本<ruby>单<rt>dān</rt></ruby><ruby>元<rt>yuán</rt></ruby>的<ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby>可以<ruby>自<rt>zì</rt></ruby><ruby>己<rt>jǐ</rt></ruby><ruby>完<rt>wán</rt></ruby><ruby>成<rt>chéng</rt></ruby>。想和家人一起<ruby>练<rt>liàn</rt></ruby>，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、<ruby>聊<rt>liáo</rt></ruby>一<ruby>聊<rt>liáo</rt></ruby>。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby> / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>阴</span></div><div class="pinyin" lang="zh-Latn-pinyin">yīn</div><div>overcast; shady; the shady side</div><div class="meta"><ruby>部<rt>bù</rt></ruby><ruby>首<rt>shǒu</rt></ruby> <span class="part" data-part="1">阝</span> <span>左耳旁</span> <span lang="zh-Latn-pinyin">zuǒ&#x27;ěrpáng</span></div>
@@ -1805,7 +1855,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="radical"><span class="part" data-part="1">雨</span> <span>雨字头</span> <span lang="zh-Latn-pinyin">yǔzìtóu</span> <span class="en">rain</span></div>
 <p class="en">When 雨 sits on top of another character it becomes the rain-top: the sky and cloud are written smaller and the four drops stay. Characters built with it are all things that come down out of the sky — 雪 is the white that comes down, 雷 is the sound that comes down, <ruby>雾<rt>wù</rt></ruby> is water that came halfway down and stopped, and <ruby>霜<rt>shuāng</rt></ruby> is what comes down at night and is still on the grass in the morning. When you meet a rain-top, ask yourself first: does this come down out of the sky?</p>
 <div class="small"><span><span>雪</span> <span lang="zh-Latn-pinyin">xuě</span></span> snow · <span><span>雷</span> <span lang="zh-Latn-pinyin">léi</span></span> thunder · <span><span>雾</span> <span lang="zh-Latn-pinyin">wù</span></span> fog · <span><span>霜</span> <span lang="zh-Latn-pinyin">shuāng</span></span> frost</div>
-<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · 天气<ruby>卡<rt>kǎ</rt></ruby>：<ruby>王<rt>Wáng</rt></ruby>老师的冬天</h3>
+<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · 天气<ruby>卡<rt>kǎ</rt></ruby>：<ruby>王<rt>Wáng</rt></ruby>老师的冬天 <span class="en">Weather Card: Ms Wang&#x27;s Winter</span></h3>
 <p class="zh">冬天天气小卡片（中国北方 / 墨尔本）</p><p class="py">Dōngtiān Tiānqì Xiǎo Kǎpiàn (Zhōngguó Běifāng / Mò’ěrběn)</p>
 <p class="zh">地点：中国北方（王老师小的时候）</p><p class="py">Dìdiǎn: Zhōngguó běifāng (Wáng lǎoshī xiǎo de shíhou)</p>
 <p class="zh">天气：冬天常常下大雪，天很冷，常常是阴天。</p><p class="py">Tiānqì: dōngtiān chángcháng xià dàxuě, tiān hěn lěng, chángcháng shì yīntiān.</p>
@@ -1821,11 +1871,21 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">3. 看一看：这<ruby>张<rt>zhāng</rt></ruby>天气<ruby>卡<rt>kǎ</rt></ruby>用了什么小<ruby>标<rt>biāo</rt></ruby><ruby>题<rt>tí</rt></ruby>，让你一眼就能看<ruby>清<rt>qīng</rt></ruby><ruby>楚<rt>chǔ</rt></ruby>？</p><p class="en">Notice the genre: what labels make this weather card easy to read at a glance?</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">读了《<ruby>王<rt>Wáng</rt></ruby>老师的冬天》，写一写一个你想去的<ruby>地<rt>dì</rt></ruby><ruby>方<rt>fang</rt></ruby>的冬天：那里冷不冷？下不下雪？你<ruby>要<rt>yào</rt></ruby><ruby>带<rt>dài</rt></ruby>什么、<ruby>穿<rt>chuān</rt></ruby>什么？写五<ruby>句<rt>jù</rt></ruby>，用一<ruby>次<rt>cì</rt></ruby>“因为……所以……”。</p><p class="en">After reading “Ms Wang&#x27;s Winter”, write five sentences about winter in a place you would like to visit: is it cold, does it snow, what will you take and wear? Use 因为……所以…… once.</p>
-<ul class="scaffold"><li>我想去＿＿。</li><li>那里的冬天<ruby>很<rt>hěn</rt></ruby>＿＿。</li><li>那里＿＿下雪。</li><li>因为＿＿，所以我<ruby>要<rt>yào</rt></ruby><ruby>带<rt>dài</rt></ruby>＿＿。</li><li>我想<ruby>在<rt>zài</rt></ruby>那里＿＿。</li></ul></div>
+<ul class="scaffold"><li>我想去＿＿。</li><li>那里的冬天<ruby>很<rt>hěn</rt></ruby>＿＿。</li><li>那里＿＿下雪。</li><li>因为＿＿，所以我<ruby>要<rt>yào</rt></ruby><ruby>带<rt>dài</rt></ruby>＿＿。</li><li>我想<ruby>在<rt>zài</rt></ruby>那里＿＿。</li></ul>
+</div>
 </section>
 <section class="unit" id="u4" data-unit="4">
 <div class="unitno">第 4 课 · Unit 4</div>
 <h1>活动和运动 <span class="en">Hobbies &amp; Sport</span></h1>
+<div class="block core_sentences">
+<h2><ruby>核<rt>hé</rt></ruby>心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">我喜欢打球，也喜欢游泳。</p><p class="py">Wǒ xǐhuan dǎqiú, yě xǐhuan yóuyǒng.</p><p class="en">I like playing ball games and swimming.</p>
+<p class="en small">Parallel <ruby>喜<rt>xǐ</rt></ruby><ruby>欢<rt>huan</rt></ruby>……，也<ruby>喜<rt>xǐ</rt></ruby><ruby>欢<rt>huan</rt></ruby>…… pattern.</p>
+<p class="zh">我星期六下午跟爸爸一起去跑步。</p><p class="py">Wǒ xīngqīliù xiàwǔ gēn bàba yìqǐ qù pǎobù.</p><p class="en">I go running with Dad on Saturday afternoon.</p>
+<p class="en small">Time + 跟 + person + 一起 + activity.</p>
+<p class="zh">＿＿跑得比＿＿快。</p><p class="py">__ pǎo de bǐ __ kuài.</p><p class="en">__ runs faster than __.</p>
+<p class="en small">Degree complement <ruby>得<rt>de</rt></ruby> combined with 比 comparison.</p>
+</div>
 <div class="block review"><h2><ruby>复<rt>fù</rt></ruby><ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">气</span><span class="box">冷</span><span class="box">热</span><span class="box">风</span><span class="box">雨</span><span class="box">雪</span><span class="box">夏</span><span class="box">秋</span><span class="box">冬</span><span class="box">阴</span><span class="box">晴</span><span class="box">季</span><span class="box">云</span></div>
@@ -2089,7 +2149,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>站</span></td><td><span lang="zh-Latn-pinyin">zhàn</span></td><td>to stand</td></tr>
 <tr><td><span>兵</span></td><td><span lang="zh-Latn-pinyin">bīng</span></td><td>soldier</td></tr>
 <tr><td><span>拆</span></td><td><span lang="zh-Latn-pinyin">chāi</span></td><td>to split apart; to take apart</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>小<ruby>贴<rt>tiē</rt></ruby><ruby>士<rt>shì</rt></ruby>：怎么给同学<ruby>加<rt>jiā</rt></ruby><ruby>油<rt>yóu</rt></ruby></h3>
+<table class="reg"><tbody><tr><td>日常说<ruby>法<rt>fa</rt></ruby><br><span class="en">Casual</span></td><td>快跑！<ruby>别<rt>bié</rt></ruby><ruby>停<rt>tíng</rt></ruby>！<br><span class="en">Run fast! Don&#x27;t stop! (cheering casually)</span></td></tr><tr><td><ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby>说<ruby>法<rt>fa</rt></ruby><br><span class="en">Polite</span></td><td><ruby>加<rt>jiā</rt></ruby><ruby>油<rt>yóu</rt></ruby>！你跑<ruby>得<rt>de</rt></ruby>真<ruby>棒<rt>bàng</rt></ruby>，没关<ruby>系<rt>xi</rt></ruby>！<br><span class="en">Go for it! You&#x27;re doing great — no worries! (encouraging and friendly)</span></td></tr></tbody></table>
+<p><ruby>在<rt>zài</rt></ruby><ruby>澳<rt>ào</rt></ruby><ruby>洲<rt>zhōu</rt></ruby><ruby>操<rt>cāo</rt></ruby><ruby>场<rt>chǎng</rt></ruby>上，大家常<ruby>喊<rt>hǎn</rt></ruby>“Good job!”<ruby>或<rt>huò</rt></ruby>“Go!”；<ruby>在<rt>zài</rt></ruby>中文里，一<ruby>句<rt>jù</rt></ruby><ruby>简<rt>jiǎn</rt></ruby><ruby>单<rt>dān</rt></ruby>的“<ruby>加<rt>jiā</rt></ruby><ruby>油<rt>yóu</rt></ruby>！”就能给同学<ruby>很<rt>hěn</rt></ruby><ruby>多<rt>duō</rt></ruby><ruby>鼓<rt>gǔ</rt></ruby><ruby>励<rt>lì</rt></ruby>。</p><p class="en">On Australian sports fields kids shout &quot;Good job!&quot; or &quot;Go!&quot;. In Chinese, one simple shout of <ruby>加<rt>jiā</rt></ruby><ruby>油<rt>yóu</rt></ruby> (jiāyóu — literally &quot;add oil&quot;) cheers everyone on.</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby> / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. <ruby>喜<rt>xǐ</rt></ruby><ruby>欢<rt>huan</rt></ruby>不<ruby>喜<rt>xǐ</rt></ruby><ruby>欢<rt>huan</rt></ruby>？ · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill">听说</span></div>
@@ -2145,9 +2210,9 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="ex" data-ex="7">
 <div class="exhead">7. 跑<ruby>得<rt>de</rt></ruby>怎么样？ · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill">读写</span></div>
 <p class="zh"><ruby>选<rt>xuǎn</rt></ruby>一<ruby>选<rt>xuǎn</rt></ruby>：前三<ruby>句<rt>jù</rt></ruby><ruby>选<rt>xuǎn</rt></ruby> A <ruby>或<rt>huò</rt></ruby><ruby>者<rt>zhě</rt></ruby> B；后三<ruby>句<rt>jù</rt></ruby>看<ruby>图<rt>tú</rt></ruby><ruby>选<rt>xuǎn</rt></ruby>一个<ruby>词<rt>cí</rt></ruby>。</p><p class="en">Lines 1–3: choose the sentence that is right in Chinese (A or B). Lines 4–6: look at the picture and choose the word that completes it.</p>
-<p class="stem">· A 他跑<ruby>得<rt>de</rt></ruby><ruby>很<rt>hěn</rt></ruby>快。　B 他跑<ruby>很<rt>hěn</rt></ruby>快。</p>
-<p class="stem">· A 她画<ruby>很<rt>hěn</rt></ruby>好。　B 她画<ruby>得<rt>de</rt></ruby><ruby>很<rt>hěn</rt></ruby>好。</p>
-<p class="stem">· A 我跳<ruby>得<rt>de</rt></ruby>不<ruby>高<rt>gāo</rt></ruby>。　B 我不跳<ruby>得<rt>de</rt></ruby><ruby>高<rt>gāo</rt></ruby>。</p>
+<p class="stem">· A 他跑<ruby>得<rt>de</rt></ruby><ruby>很<rt>hěn</rt></ruby>快。<br>B 他跑<ruby>很<rt>hěn</rt></ruby>快。</p>
+<p class="stem">· A 她画<ruby>很<rt>hěn</rt></ruby>好。<br>B 她画<ruby>得<rt>de</rt></ruby><ruby>很<rt>hěn</rt></ruby>好。</p>
+<p class="stem">· A 我跳<ruby>得<rt>de</rt></ruby>不<ruby>高<rt>gāo</rt></ruby>。<br>B 我不跳<ruby>得<rt>de</rt></ruby><ruby>高<rt>gāo</rt></ruby>。</p>
 <p class="stem">· （<ruby>图<rt>tú</rt></ruby>：<ruby>方<rt>fāng</rt></ruby><ruby>方<rt>fang</rt></ruby>跳<ruby>得<rt>de</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>高<rt>gāo</rt></ruby>）<ruby>方<rt>fāng</rt></ruby><ruby>方<rt>fang</rt></ruby>跳<ruby>得<rt>de</rt></ruby>＿＿。</p>
 <p class="stem">· （<ruby>图<rt>tú</rt></ruby>：小狗跑<ruby>得<rt>de</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>慢<rt>màn</rt></ruby>）小狗跑<ruby>得<rt>de</rt></ruby>＿＿。</p>
 <p class="stem">· （<ruby>图<rt>tú</rt></ruby>：小红唱歌）小红唱<ruby>得<rt>de</rt></ruby>＿＿。</p>
@@ -2163,7 +2228,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">· 不<ruby>会<rt>huì</rt></ruby>跳也可以来，我教你。<ruby>多<rt>duō</rt></ruby>跳几＿＿就<ruby>会<rt>huì</rt></ruby>了。</p>
 <p class="stem">· 你们也可以请爸爸妈妈来，人<ruby>多<rt>duō</rt></ruby>＿＿好<ruby>玩<rt>wán</rt></ruby>！</p>
 <p class="stem">· 想来的同学，请<ruby>在<rt>zài</rt></ruby>星期五以前＿＿我。</p>
-<p class="stem">· 星期天快来＿＿我一起跳绳吧！　　<ruby>王<rt>Wáng</rt></ruby>老师</p>
+<p class="stem">· 星期天快来＿＿我一起跳绳吧！<br><ruby>王<rt>Wáng</rt></ruby>老师</p>
 <div class="opts"><span class="opt">才</span><span class="opt">带</span><span class="opt">一种</span><span class="opt">跟</span><span class="opt">活动</span><span class="opt">次</span><span class="opt"><ruby>告<rt>gào</rt></ruby>诉</span><span class="opt">没事</span></div>
 </div>
 <div class="ex" data-ex="9">
@@ -2238,7 +2303,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">两个人背对背打“电话”：留个言（说清楚：谁、电话、星期几、几点、做什么）。同学写下来，再读给你听。</p><p class="py">Liǎng ge rén bèi duì bèi dǎ “diànhuà”: liú ge yán (shuō qīngchu: shéi, diànhuà, xīngqī jǐ, jǐ diǎn, zuò shénme). Tóngxué xiě xiàlai, zài dú gěi nǐ tīng.</p><p class="en">Back to back, “phone” a partner and leave a message (say who, your phone number, the day, the time and what you will do). Your partner writes it down and reads it back.</p>
 <p class="stem">· ＿＿，你好！我是＿＿。</p>
 <p class="stem">· 我的<ruby>电<rt>diàn</rt></ruby>话是＿＿。</p>
-<p class="stem">· 星期＿＿　＿＿点，我们一起去＿＿，好不好？</p>
+<p class="stem">· 星期＿＿<br>＿＿点，我们一起去＿＿，好不好？</p>
 </div>
 <div class="ex" data-ex="17">
 <div class="exhead">17. 早上的<ruby>公<rt>gōng</rt></ruby><ruby>园<rt>yuán</rt></ruby> · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill">听说</span></div>
@@ -2335,7 +2400,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>问家里的一个人下个星期做什么（可以说<ruby>英<rt>yīng</rt></ruby>文），给他做一<ruby>张<rt>zhāng</rt></ruby>中文的星期<ruby>表<rt>biǎo</rt></ruby>。</td><td>Ask someone at home what they are doing next week (English answers are fine) and make them a planner in Chinese.</td></tr>
 <tr><td>4</td><td>写三<ruby>句<rt>jù</rt></ruby>：家里谁跑<ruby>得<rt>de</rt></ruby>快？谁唱<ruby>得<rt>de</rt></ruby>好？谁画<ruby>得<rt>de</rt></ruby>好？</td><td>Write three sentences: who in your family runs fast, sings well, draws well?</td></tr>
 <tr><td>5</td><td><span>给家里的一个人写一张邀请（做什么、什么时候、在哪儿、跟谁、带什么），请他星期六或者星期天跟你一起运动。这一次再写一个别的时间：“不行的话，我们星期＿＿去，好不好？”</span><div class="py">Gěi jiā lǐ de yí gè rén xiě yì zhāng yāoqǐng (zuò shénme, shénme shíhou, zài nǎr, gēn shéi, dài shénme), qǐng tā xīngqīliù huòzhě xīngqītiān gēn nǐ yìqǐ yùndòng. Zhè yí cì zài xiě yí gè bié de shíjiān: “Bùxíng de huà, wǒmen xīngqī＿＿ qù, hǎo bu hǎo?”</div></td><td>Write an invitation to someone at home (what, when, where, with whom, what to bring), inviting them to do sport with you on Saturday or Sunday. Add another time: “If not, shall we go on 星期＿＿?”</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本<ruby>单<rt>dān</rt></ruby><ruby>元<rt>yuán</rt></ruby>的<ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby>可以<ruby>自<rt>zì</rt></ruby><ruby>己<rt>jǐ</rt></ruby><ruby>完<rt>wán</rt></ruby><ruby>成<rt>chéng</rt></ruby>。想和家人一起<ruby>练<rt>liàn</rt></ruby>，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、<ruby>聊<rt>liáo</rt></ruby>一<ruby>聊<rt>liáo</rt></ruby>。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby> / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>步</span></div><div class="pinyin" lang="zh-Latn-pinyin">bù</div><div>a step; to walk</div><div class="meta"><ruby>部<rt>bù</rt></ruby><ruby>首<rt>shǒu</rt></ruby> <span class="part" data-part="1">止</span> <span>止字头</span> <span lang="zh-Latn-pinyin">zhǐzìtóu</span></div>
@@ -2367,7 +2433,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="radical"><span class="part" data-part="1">𧾷</span> <span>足字旁</span> <span lang="zh-Latn-pinyin">zúzìpáng</span> <span class="en">foot</span></div>
 <p class="en">足 is a foot. When it goes on the left of a character the lower half is written smaller and it becomes the foot radical. Characters built with it are all things feet do: 跑 is feet going fast, 跳 is both feet pushing off at once, 踢 is a foot striking out at something, and 跟 first named the back part of the foot — the heel — which is why someone walking behind you is also 跟. When you meet a foot radical, ask yourself: does this one need feet?</p>
 <div class="small"><span><span>跑</span> <span lang="zh-Latn-pinyin">pǎo</span></span> to run · <span><span>跳</span> <span lang="zh-Latn-pinyin">tiào</span></span> to jump · <span><span>踢</span> <span lang="zh-Latn-pinyin">tī</span></span> to kick · <span><span>跟</span> <span lang="zh-Latn-pinyin">gēn</span></span> to follow; with</div>
-<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · <ruby>海<rt>hǎi</rt></ruby><ruby>报<rt>bào</rt></ruby>：秋天运动<ruby>会<rt>huì</rt></ruby></h3>
+<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · <ruby>海<rt>hǎi</rt></ruby><ruby>报<rt>bào</rt></ruby>：秋天运动<ruby>会<rt>huì</rt></ruby> <span class="en">Poster: Autumn Sports Day</span></h3>
 <p class="zh">秋季学校运动会——欢迎来参加！</p><p class="py">Qiūjì Xuéxiào Yùndònghuì —— huānyíng lái cānjiā!</p>
 <p class="zh">时间：星期天上午九点</p><p class="py">Shíjiān: Xīngqītiān shàngwǔ jiǔ diǎn</p>
 <p class="zh">地点：学校大操场</p><p class="py">Dìdiǎn: Xuéxiào dà cāochǎng</p>
@@ -2383,11 +2449,21 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">3. 看一看：<ruby>海<rt>hǎi</rt></ruby><ruby>报<rt>bào</rt></ruby>为什么用<ruby>短<rt>duǎn</rt></ruby><ruby>句<rt>jù</rt></ruby>子写“时<ruby>间<rt>jiān</rt></ruby>”“<ruby>地<rt>dì</rt></ruby>点”“<ruby>项<rt>xiàng</rt></ruby>目”？</p><p class="en">Notice the genre: why does a poster list time, place, and events in short lines?</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">写一写你们的运动<ruby>会<rt>huì</rt></ruby>，<ruby>或<rt>huò</rt></ruby><ruby>者<rt>zhě</rt></ruby>你和朋友一起运动的一天：那天天气怎么样？你们做了什么？谁跑<ruby>得<rt>de</rt></ruby>最快？写五<ruby>句<rt>jù</rt></ruby>话。</p><p class="en">Write about your sports day, or a day you did sport with friends: what the weather was like, what you did, and who ran fastest. Five lines.</p>
-<ul class="scaffold"><li>那天是星期＿＿，天气＿＿。</li><li>我们<ruby>在<rt>zài</rt></ruby>＿＿运动。</li><li>我＿＿了一次，我＿＿<ruby>得<rt>de</rt></ruby>＿＿。</li><li>＿＿跑<ruby>得<rt>de</rt></ruby>最快。</li><li>那天我<ruby>很<rt>hěn</rt></ruby>＿＿，因为＿＿。</li></ul></div>
+<ul class="scaffold"><li>那天是星期＿＿，天气＿＿。</li><li>我们<ruby>在<rt>zài</rt></ruby>＿＿运动。</li><li>我＿＿了一次，我＿＿<ruby>得<rt>de</rt></ruby>＿＿。</li><li>＿＿跑<ruby>得<rt>de</rt></ruby>最快。</li><li>那天我<ruby>很<rt>hěn</rt></ruby>＿＿，因为＿＿。</li></ul>
+</div>
 </section>
 <section class="unit" id="u5" data-unit="5">
 <div class="unitno">第 5 课 · Unit 5</div>
 <h1>在澳大利亚 <span class="en">Life in Australia</span></h1>
+<div class="block core_sentences">
+<h2><ruby>核<rt>hé</rt></ruby>心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">我住在澳大利亚，住在墨尔本。</p><p class="py">Wǒ zhù zài Àodàlìyà, zhù zài Mò&#x27;ěrběn.</p><p class="en">I live in Australia, in Melbourne.</p>
+<p class="en small">Country-to-city order with 住在.</p>
+<p class="zh">我家离学校很近／不远，走路＿＿分钟。</p><p class="py">Wǒ jiā lí xuéxiào hěn jìn / bù yuǎn, zǒulù __ fēnzhōng.</p><p class="en">My home is close / not far from school, a __-minute walk.</p>
+<p class="en small">Distance pattern A 离 B + adj.</p>
+<p class="zh">公园在我家的＿＿边。</p><p class="py">Gōngyuán zài wǒ jiā de __ biān.</p><p class="en">The park is on the __ side of my home.</p>
+<p class="en small">Compass directions 东/南/西/北<ruby>边<rt>bian</rt></ruby>.</p>
+</div>
 <div class="block review"><h2><ruby>复<rt>fù</rt></ruby><ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">打</span><span class="box">球</span><span class="box">跑</span><span class="box">跳</span><span class="box">游</span><span class="box">泳</span><span class="box">踢</span><span class="box">运</span><span class="box">动</span><span class="box">步</span><span class="box">唱</span><span class="box">歌</span><span class="box">画</span></div>
@@ -2653,7 +2729,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>堪培拉</span></td><td><span lang="zh-Latn-pinyin">Kānpéilā</span></td><td>Canberra</td></tr>
 <tr><td><span>思</span></td><td><span lang="zh-Latn-pinyin">sī</span></td><td>to think</td></tr>
 <tr><td><span>意</span></td><td><span lang="zh-Latn-pinyin">yì</span></td><td>meaning</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>小<ruby>贴<rt>tiē</rt></ruby><ruby>士<rt>shì</rt></ruby>：问<ruby>路<rt>lù</rt></ruby>更有<ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby></h3>
+<table class="reg"><tbody><tr><td>日常说<ruby>法<rt>fa</rt></ruby><br><span class="en">Casual</span></td><td>公园在哪儿？<br><span class="en">Where is the park? (direct, to a friend)</span></td></tr><tr><td><ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby>说<ruby>法<rt>fa</rt></ruby><br><span class="en">Polite</span></td><td>请问，去公园怎么走？<br><span class="en">Excuse me, how do I get to the park? (polite, to a stranger)</span></td></tr></tbody></table>
+<p>在<ruby>墨<rt>mò</rt></ruby><ruby>尔<rt>ěr</rt></ruby>本问<ruby>路<rt>lù</rt></ruby>常先说“Excuse me”；用中文问<ruby>路<rt>lù</rt></ruby>时，前面<ruby>加<rt>jiā</rt></ruby>“请问”两个字，就<ruby>会<rt>huì</rt></ruby>更有<ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby>。</p><p class="en">Just like starting with &quot;Excuse me&quot; in Melbourne, starting a Chinese question with 请问 (qǐngwèn) immediately makes it polite.</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby> / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 东南西北 · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill">听说</span></div>
@@ -2909,7 +2990,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>画你家四<ruby>边<rt>biān</rt></ruby>的街，写上街的名字和东、南、西、北。</td><td>Draw the streets around your home and label them with their names and the four directions.</td></tr>
 <tr><td>4</td><td><span>和家里人一起找一找：你家在谁的土地上？在你的名字卡上填一填：“我家在＿＿人的土地上。”</span><div class="py">Hé jiā lǐ rén yìqǐ zhǎo yi zhǎo: nǐ jiā zài shéi de tǔdì shàng? Zài nǐ de míngzi kǎ shàng tián yi tián: “Wǒ jiā zài ＿＿ rén de tǔdì shàng.”</div></td><td>With someone at home, find out whose Country you live on. On your name card fill in: 我家在＿＿人的<ruby>土<rt>tǔ</rt></ruby>地上。</td></tr>
 <tr><td>5</td><td>给一个新同学写一<ruby>张<rt>zhāng</rt></ruby>条子：从学校到你家，怎么走。</td><td>Write a note telling a new classmate how to get from school to your home.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本<ruby>单<rt>dān</rt></ruby><ruby>元<rt>yuán</rt></ruby>的<ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby>可以<ruby>自<rt>zì</rt></ruby><ruby>己<rt>jǐ</rt></ruby><ruby>完<rt>wán</rt></ruby><ruby>成<rt>chéng</rt></ruby>。想和家人一起<ruby>练<rt>liàn</rt></ruby>，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、<ruby>聊<rt>liáo</rt></ruby>一<ruby>聊<rt>liáo</rt></ruby>。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby> / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>街</span></div><div class="pinyin" lang="zh-Latn-pinyin">jiē</div><div>a street</div><div class="meta"><ruby>部<rt>bù</rt></ruby><ruby>首<rt>shǒu</rt></ruby> <span class="part" data-part="1">行</span> <span>行字部</span> <span lang="zh-Latn-pinyin">xíngzìbù</span></div>
@@ -2941,7 +3023,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="radical"><span class="part" data-part="1">氵</span> <span>三点水</span> <span lang="zh-Latn-pinyin">sāndiǎnshuǐ</span> <span class="en">three drops of water</span></div>
 <p class="en">When 水 is written down the left side of a character it becomes three falling dots, the water radical. Characters built with it are almost always about water: 海 is the largest water of all, 河 is a great water running across the land, 洲 is land standing in the water, and 游 is a person moving through water. When you meet the water radical, ask yourself: does this one need water?</p>
 <div class="small"><span><span>海</span> <span lang="zh-Latn-pinyin">hǎi</span></span> the sea · <span><span>河</span> <span lang="zh-Latn-pinyin">hé</span></span> a river · <span><span>洲</span> <span lang="zh-Latn-pinyin">zhōu</span></span> a continent · <span><span>游</span> <span lang="zh-Latn-pinyin">yóu</span></span> to swim</div>
-<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · 小红的地<ruby>图<rt>tú</rt></ruby></h3>
+<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · 小红的地<ruby>图<rt>tú</rt></ruby> <span class="en">Xiaohong&#x27;s Map</span></h3>
 <p class="zh">小红也住在墨尔本，她家离我家不远。</p><p class="py">Xiǎohóng yě zhù zài Mò&#x27;ěrběn, tā jiā lí wǒ jiā bù yuǎn.</p>
 <p class="zh">上个星期，王老师让我们画一张地图，标出自己家在哪儿。</p><p class="py">Shàng ge xīngqī, Wáng lǎoshī ràng wǒmen huà yì zhāng dìtú, biāochū zìjǐ jiā zài nǎr.</p>
 <p class="zh">小红的地图很好看。她家在中间，是一个小房子。</p><p class="py">Xiǎohóng de dìtú hěn hǎokàn. Tā jiā zài zhōngjiān, shì yí gè xiǎo fángzi.</p>
@@ -2958,11 +3040,21 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">3. 说一说：地<ruby>图<rt>tú</rt></ruby>上，上面是什么？左面是什么？</p><p class="en">Say it: on a map, what is at the top and what is on the left?</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">看<ruby>着<rt>zhe</rt></ruby>《小红的地<ruby>图<rt>tú</rt></ruby>》，写一写：从小红家去学校、去公园、去大街，怎么走？写五<ruby>句<rt>jù</rt></ruby>。</p><p class="en">Using Xiaohong&#x27;s map in the reading, write five sentences telling someone which way to go from her house to the school, the park and the main road, and what is there.</p>
-<ul class="scaffold"><li>从小红家去学校，<ruby>往<rt>wǎng</rt></ruby>＿＿走，走<ruby>路<rt>lù</rt></ruby><ruby>要<rt>yào</rt></ruby>＿＿分钟。</li><li>从小红家去公园，<ruby>往<rt>wǎng</rt></ruby>＿＿走。</li><li>公园里有＿＿。</li><li>从小红家去大街，<ruby>往<rt>wǎng</rt></ruby>＿＿走。</li><li>大街上＿＿。</li></ul></div>
+<ul class="scaffold"><li>从小红家去学校，<ruby>往<rt>wǎng</rt></ruby>＿＿走，走<ruby>路<rt>lù</rt></ruby><ruby>要<rt>yào</rt></ruby>＿＿分钟。</li><li>从小红家去公园，<ruby>往<rt>wǎng</rt></ruby>＿＿走。</li><li>公园里有＿＿。</li><li>从小红家去大街，<ruby>往<rt>wǎng</rt></ruby>＿＿走。</li><li>大街上＿＿。</li></ul>
+</div>
 </section>
 <section class="unit" id="u6" data-unit="6">
 <div class="unitno">第 6 课 · Unit 6</div>
 <h1>购物 <span class="en">Shopping &amp; Money</span></h1>
+<div class="block core_sentences">
+<h2><ruby>核<rt>hé</rt></ruby>心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">这个多少钱？一共＿＿块。</p><p class="py">Zhège duōshao qián? Yígòng __ kuài.</p><p class="en">How much is this? That is __ dollars altogether.</p>
+<p class="en small">Price question + total with 一共.</p>
+<p class="zh">太贵了，便宜一点好不好？</p><p class="py">Tài guì le, piányi yìdiǎn hǎo bù hǎo?</p><p class="en">It&#x27;s too expensive; could it be a little cheaper?</p>
+<p class="en small">Polite bargaining with 太……了 and 一点.</p>
+<p class="zh">如果＿＿，就＿＿。</p><p class="py">Rúguǒ __, jiù __.</p><p class="en">If __, then __.</p>
+<p class="en small">Conditional sentence frame.</p>
+</div>
 <div class="block review"><h2><ruby>复<rt>fù</rt></ruby><ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">在</span><span class="box">住</span><span class="box">澳</span><span class="box">洲</span><span class="box">海</span><span class="box">山</span><span class="box">城</span><span class="box">市</span><span class="box">地</span><span class="box">街</span><span class="box">公</span><span class="box">园</span><span class="box">河</span></div>
@@ -3235,7 +3327,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>一百</span></td><td><span lang="zh-Latn-pinyin">yìbǎi</span></td><td>one hundred</td></tr>
 <tr><td><span>吉利</span></td><td><span lang="zh-Latn-pinyin">jílì</span></td><td>lucky, auspicious</td></tr>
 <tr><td><span>代表</span></td><td><span lang="zh-Latn-pinyin">dàibiǎo</span></td><td>to stand for; to represent</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>小<ruby>贴<rt>tiē</rt></ruby><ruby>士<rt>shì</rt></ruby>：买东西怎么问<ruby>价<rt>jià</rt></ruby>钱</h3>
+<table class="reg"><tbody><tr><td>日常说<ruby>法<rt>fa</rt></ruby><br><span class="en">Casual</span></td><td>多少钱？<br><span class="en">How much? (very short)</span></td></tr><tr><td><ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby>说<ruby>法<rt>fa</rt></ruby><br><span class="en">Polite</span></td><td>请问，这个多少钱？谢谢！<br><span class="en">Excuse me, how much is this? Thank you! (polite shopping)</span></td></tr></tbody></table>
+<p>在澳洲<ruby>商<rt>shāng</rt></ruby>店买东西，<ruby>付<rt>fù</rt></ruby><ruby>完<rt>wán</rt></ruby>钱常说“Thank you, have a nice day!”；用中文买东西时，<ruby>加<rt>jiā</rt></ruby>上“请问”和“谢谢”，大家都<ruby>会<rt>huì</rt></ruby><ruby>笑<rt>xiào</rt></ruby>。</p><p class="en">In Australia we often finish paying with &quot;Thank you, have a nice day!&quot; In Chinese, adding 请问 before asking and 谢谢 after paying makes every shop visit friendly.</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby> / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 从前，<ruby>贝<rt>bèi</rt></ruby>是钱 · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill">读写</span></div>
@@ -3469,7 +3566,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>用红纸做一个红包，在上面写一个<ruby>吉<rt>jí</rt></ruby>利的字，给家里的一个人，用<ruby>英<rt>yīng</rt></ruby>文<ruby>告<rt>gào</rt></ruby>诉他红包是什么。</td><td>Make a red packet from red paper, write a lucky character on it, give it to someone at home and tell them in English what a 红包 is.</td></tr>
 <tr><td>4</td><td><span>和家里人去买东西以前，写一张中文购物单：写买什么、多少钱；买完了，在每样东西后面写上真的价钱。</span><div class="py">Hé jiā lǐ rén qù mǎi dōngxi yǐqián, xiě yì zhāng Zhōngwén gòuwùdān: xiě mǎi shénme, duōshao qián; mǎi wán le, zài měi yàng dōngxi hòumiàn xiě shàng zhēn de jiàqian.</div></td><td>Before you go shopping with someone at home, write a Chinese shopping list: what you will buy and how much it costs. After shopping, write the real price next to each item.</td></tr>
 <tr><td>5</td><td>给小红写一<ruby>张<rt>zhāng</rt></ruby>条子：你家<ruby>附<rt>fù</rt></ruby><ruby>近<rt>jìn</rt></ruby>哪个店的东西便宜？卖什么？多少钱？</td><td>Write Xiaohong a note about a shop near your home where things are cheap: what it sells and the prices.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本<ruby>单<rt>dān</rt></ruby>元的<ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby>可以<ruby>自<rt>zì</rt></ruby><ruby>己<rt>jǐ</rt></ruby><ruby>完<rt>wán</rt></ruby><ruby>成<rt>chéng</rt></ruby>。想和家人一起<ruby>练<rt>liàn</rt></ruby>，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、<ruby>聊<rt>liáo</rt></ruby>一<ruby>聊<rt>liáo</rt></ruby>。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby> / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>店</span></div><div class="pinyin" lang="zh-Latn-pinyin">diàn</div><div>a shop</div><div class="meta"><ruby>部<rt>bù</rt></ruby><ruby>首<rt>shǒu</rt></ruby> <span class="part" data-part="1">广</span> <span>广字头</span> <span lang="zh-Latn-pinyin">guǎngzìtóu</span></div>
@@ -3501,7 +3599,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="radical"><span class="part" data-part="1">宀</span> <span>宝盖头</span> <span lang="zh-Latn-pinyin">bǎogàitóu</span> <span class="en">roof</span></div>
 <p class="en">The 宀 roof radical looks like the roof of a house. Characters with it usually have something to do with a house or a home: 家 is a family under one roof, 室 is a room inside a house, 字 is a child under a roof learning to write, and 宜 is things placed just right under a roof — fitting, suitable. When you meet 宀, ask yourself: is this character about a house or a home?</p>
 <div class="small"><span><span>家</span> <span lang="zh-Latn-pinyin">jiā</span></span> home; family · <span><span>室</span> <span lang="zh-Latn-pinyin">shì</span></span> room · <span><span>字</span> <span lang="zh-Latn-pinyin">zì</span></span> written character · <span><span>宜</span> <span lang="zh-Latn-pinyin">yí</span></span> fitting, suitable</div>
-<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · 小红的小红包</h3>
+<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · 小红的小红包 <span class="en">Xiaohong&#x27;s Little Red Packet</span></h3>
 <p class="zh">小红有一个红色的小包，里面是她的钱。</p><p class="py">Xiǎohóng yǒu yí gè hóngsè de xiǎo bāo, lǐmiàn shì tā de qián.</p>
 <p class="zh">春节的时候，爷爷奶奶给她红包，她把钱都放在小包里。</p><p class="py">Chūnjié de shíhou, yéye nǎinai gěi tā hóngbāo, tā bǎ qián dōu fàng zài xiǎo bāo lǐ.</p>
 <p class="zh">她要买一本新书，书要二十块，她只有十八块五。</p><p class="py">Tā yào mǎi yì běn xīn shū, shū yào èrshí kuài, tā zhǐ yǒu shíbā kuài wǔ.</p>
@@ -3518,11 +3616,21 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">3. 说一说：你有钱的时候，先买什么？</p><p class="en">Say it: when you have some money, what do you buy first?</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">写一写你买东西：你要买什么？多少钱？你有多少钱？你怎么用你的钱？写五<ruby>行<rt>xíng</rt></ruby>。</p><p class="en">Write about your own spending: what you want to buy, what it costs, what you have and how you use it. Five lines.</p>
-<ul class="scaffold"><li>我要买一＿＿＿＿。</li><li>这个要＿＿块。</li><li>我有＿＿块，还要＿＿块。</li><li>我不买＿＿了，因为我最想要的是＿＿。</li><li>买东西的时候，我<ruby>记<rt>jì</rt></ruby>住＿＿。</li></ul></div>
+<ul class="scaffold"><li>我要买一＿＿＿＿。</li><li>这个要＿＿块。</li><li>我有＿＿块，还要＿＿块。</li><li>我不买＿＿了，因为我最想要的是＿＿。</li><li>买东西的时候，我<ruby>记<rt>jì</rt></ruby>住＿＿。</li></ul>
+</div>
 </section>
 <section class="unit" id="u7" data-unit="7">
 <div class="unitno">第 7 课 · Unit 7</div>
 <h1>中秋与端午 <span class="en">Mid-Autumn &amp; Dragon Boat</span></h1>
+<div class="block core_sentences">
+<h2><ruby>核<rt>hé</rt></ruby>心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">八月十五是中秋节，这一天的月亮最圆。</p><p class="py">Bāyuè shíwǔ shì Zhōngqiūjié, zhè yì tiān de yuèliang zuì yuán.</p><p class="en">The 15th day of the 8th lunar month is Mid-Autumn Festival, when the moon is roundest.</p>
+<p class="en small">Lunar date + festival + superlative 最.</p>
+<p class="zh">中秋节吃月饼，端午节吃粽子、看赛龙舟。</p><p class="py">Zhōngqiūjié chī yuèbǐng, Duānwǔjié chī zòngzi, kàn sài lóngzhōu.</p><p class="en">For Mid-Autumn we eat mooncakes; for Dragon Boat we eat zongzi and watch dragon boat races.</p>
+<p class="en small">Contrasting festival foods and activities.</p>
+<p class="zh">你吃过＿＿吗？</p><p class="py">Nǐ chī guo __ ma?</p><p class="en">Have you ever eaten __?</p>
+<p class="en small">Experiential aspect 过 + yes/no question 吗.</p>
+</div>
 <div class="block review"><h2><ruby>复<rt>fù</rt></ruby><ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">买</span><span class="box">卖</span><span class="box">钱</span><span class="box">多</span><span class="box">少</span><span class="box">块</span><span class="box">元</span><span class="box">贵</span><span class="box">要</span><span class="box">店</span><span class="box">便</span><span class="box">宜</span><span class="box">角</span></div>
@@ -3790,7 +3898,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>平时</span></td><td><span lang="zh-Latn-pinyin">píngshí</span></td><td>usually, ordinarily</td></tr>
 <tr><td><span>一种</span></td><td><span lang="zh-Latn-pinyin">yì zhǒng</span></td><td>a kind of</td></tr>
 <tr><td><span>相反</span></td><td><span lang="zh-Latn-pinyin">xiāngfǎn</span></td><td>opposite; the other way round</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>小<ruby>贴<rt>tiē</rt></ruby><ruby>士<rt>shì</rt></ruby>：两个不同的节日<ruby>祝<rt>zhù</rt></ruby>福</h3>
+<table class="reg"><tbody><tr><td>日常说<ruby>法<rt>fa</rt></ruby><br><span class="en">Casual</span></td><td>节日快乐！<br><span class="en">Happy holiday! (general casual wish)</span></td></tr><tr><td><ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby>说<ruby>法<rt>fa</rt></ruby><br><span class="en">Polite</span></td><td>中秋快乐！端午<ruby>安<rt>ān</rt></ruby><ruby>康<rt>kāng</rt></ruby>！<br><span class="en">Happy Mid-Autumn Festival! Wishing you peace and health at Dragon Boat Festival!</span></td></tr></tbody></table>
+<p>中秋节大家<ruby>喜<rt>xǐ</rt></ruby><ruby>欢<rt>huan</rt></ruby>说“中秋快乐”；端午节因为<ruby>纪<rt>jì</rt></ruby><ruby>念<rt>niàn</rt></ruby><ruby>屈<rt>qū</rt></ruby><ruby>原<rt>yuán</rt></ruby>，<ruby>很<rt>hěn</rt></ruby>多人<ruby>会<rt>huì</rt></ruby>说“端午<ruby>安<rt>ān</rt></ruby><ruby>康<rt>kāng</rt></ruby>”，<ruby>祝<rt>zhù</rt></ruby>家人<ruby>平<rt>píng</rt></ruby><ruby>安<rt>ān</rt></ruby><ruby>健<rt>jiàn</rt></ruby><ruby>康<rt>kāng</rt></ruby>。</p><p class="en">At Mid-Autumn Festival we say 中秋快乐 (Happy Mid-Autumn!). At Dragon Boat Festival, many people say 端午<ruby>安<rt>ān</rt></ruby><ruby>康<rt>kāng</rt></ruby> (peace and good health) to remember Qu Yuan respectfully.</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby> / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. <ruby>嫦<rt>cháng</rt></ruby><ruby>娥<rt>é</rt></ruby>的<ruby>故<rt>gù</rt></ruby>事 · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill">听说</span></div>
@@ -4037,7 +4150,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>做一个小灯笼，写上“中秋快乐”和你的名字。</td><td>Make a small lantern and write 中秋快乐 and your name on it.</td></tr>
 <tr><td>4</td><td><span>晚上看一看月亮，画下来，填一填：“今天的月亮＿＿。”</span><div class="py">Wǎnshang kàn yi kàn yuèliang, huà xiàlai, tián yi tián: “Jīntiān de yuèliang ＿＿.”</div></td><td>At night look at the moon, draw it, and fill in: 今天的月亮＿＿。</td></tr>
 <tr><td>5</td><td>给在<ruby>别<rt>bié</rt></ruby>的地<ruby>方<rt>fang</rt></ruby>的一个家里人写一<ruby>张<rt>zhāng</rt></ruby>中秋<ruby>卡<rt>kǎ</rt></ruby>：写给谁，两<ruby>句<rt>jù</rt></ruby><ruby>祝<rt>zhù</rt></ruby>福的话，你的名字和日期。</td><td>Write a Mid-Autumn card to a relative who lives somewhere else: who it is to, two wishes, your name and the date.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本<ruby>单<rt>dān</rt></ruby>元的<ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby>可以<ruby>自<rt>zì</rt></ruby><ruby>己<rt>jǐ</rt></ruby><ruby>完<rt>wán</rt></ruby><ruby>成<rt>chéng</rt></ruby>。想和家人一起<ruby>练<rt>liàn</rt></ruby>，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、<ruby>聊<rt>liáo</rt></ruby>一<ruby>聊<rt>liáo</rt></ruby>。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby> / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>端</span></div><div class="pinyin" lang="zh-Latn-pinyin">duān</div><div>the beginning; an end</div><div class="meta"><ruby>部<rt>bù</rt></ruby><ruby>首<rt>shǒu</rt></ruby> <span class="part" data-part="1">立</span> <span>立字旁</span> <span lang="zh-Latn-pinyin">lìzìpáng</span></div>
@@ -4069,7 +4183,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="radical"><span class="part" data-part="1">囗</span> <span>国字框</span> <span lang="zh-Latn-pinyin">guózìkuàng</span> <span class="en">enclosure</span></div>
 <p class="en">囗 is a big mouth shut on all four sides: nothing inside gets out and nothing outside gets in. This frame is called the enclosure, and it is not the speaking 口 — 口 is small and sits at the left or the bottom of a character, while 囗 is large and wraps the whole character inside it. Characters built with it are nearly always about an enclosed space or a closed ring: 国 is a great tract of land with a boundary drawn round it, 园 is ground fenced for growing things, 圆 is a ring closed on itself, and 团 is everyone walking in from all sides until the ring closes. When you meet this frame, ask yourself: what has this character shut inside?</p>
 <div class="small"><span><span>国</span> <span lang="zh-Latn-pinyin">guó</span></span> a country · <span><span>园</span> <span lang="zh-Latn-pinyin">yuán</span></span> a garden, a park · <span><span>圆</span> <span lang="zh-Latn-pinyin">yuán</span></span> round · <span><span>团</span> <span lang="zh-Latn-pinyin">tuán</span></span> to close into a round whole</div>
-<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · <ruby>屈<rt>qū</rt></ruby><ruby>原<rt>yuán</rt></ruby>和粽子</h3>
+<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · <ruby>屈<rt>qū</rt></ruby><ruby>原<rt>yuán</rt></ruby>和粽子 <span class="en">Qu Yuan and Zongzi</span></h3>
 <p class="zh">从前有一个人，他叫屈原。</p><p class="py">Cóngqián yǒu yí gè rén, tā jiào Qū Yuán.</p>
 <p class="zh">屈原很爱他的国家，也很有才华，写过很多好诗。</p><p class="py">Qū Yuán hěn ài tā de guójiā, yě hěn yǒu cáihuá, xiě guo hěn duō hǎo shī.</p>
 <p class="zh">可是国王不听他的话，还要他走。</p><p class="py">Kěshì guówáng bù tīng tā de huà, hái yào tā zǒu.</p>
@@ -4086,11 +4200,21 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">3. 说一说：我们今天吃粽子，是为了<ruby>记<rt>jì</rt></ruby>住谁？</p><p class="en">Say it: who are we remembering when we eat 粽子 today?</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">读了《<ruby>屈<rt>qū</rt></ruby><ruby>原<rt>yuán</rt></ruby>和粽子》，用“从前……后来……”写五<ruby>句<rt>jù</rt></ruby>，说给弟弟妹妹听：端午节为什么吃粽子？</p><p class="en">After reading “Qu Yuan and Zongzi”, write five sentences with 从前 and 后来 telling a younger child why people eat zongzi at the Dragon Boat Festival.</p>
-<ul class="scaffold"><li>从前，有一个人叫<ruby>屈<rt>qū</rt></ruby><ruby>原<rt>yuán</rt></ruby>。</li><li><ruby>屈<rt>qū</rt></ruby><ruby>原<rt>yuán</rt></ruby><ruby>很<rt>hěn</rt></ruby>爱＿＿。</li><li>后来，＿＿。</li><li>大家把米放在水里，因为＿＿。</li><li>今天，我们端午节吃粽子，是为了＿＿。</li></ul></div>
+<ul class="scaffold"><li>从前，有一个人叫<ruby>屈<rt>qū</rt></ruby><ruby>原<rt>yuán</rt></ruby>。</li><li><ruby>屈<rt>qū</rt></ruby><ruby>原<rt>yuán</rt></ruby><ruby>很<rt>hěn</rt></ruby>爱＿＿。</li><li>后来，＿＿。</li><li>大家把米放在水里，因为＿＿。</li><li>今天，我们端午节吃粽子，是为了＿＿。</li></ul>
+</div>
 </section>
 <section class="unit" id="u8" data-unit="8">
 <div class="unitno">第 8 课 · Unit 8</div>
 <h1>我的朋友 <span class="en">My Friends</span></h1>
+<div class="block core_sentences">
+<h2><ruby>核<rt>hé</rt></ruby>心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">我和小红是同学，也是好朋友。</p><p class="py">Wǒ hé Xiǎohóng shì tóngxué, yě shì hǎo péngyou.</p><p class="en">Xiaohong and I are classmates and also good friends.</p>
+<p class="en small">Compound subject 和 + 是……，也是…….</p>
+<p class="zh">他很会画画，可是不会游泳。</p><p class="py">Tā hěn huì huà huà, kěshì bú huì yóuyǒng.</p><p class="en">He is good at drawing, but he can&#x27;t swim.</p>
+<p class="en small">Contrast strengths and limits with 可是.</p>
+<p class="zh">小红比明明高一点。</p><p class="py">Xiǎohóng bǐ Míngming gāo yìdiǎn.</p><p class="en">Xiaohong is a little taller than Mingming.</p>
+<p class="en small">A 比 B + adj + 一点 comparison.</p>
+</div>
 <div class="block review"><h2><ruby>复<rt>fù</rt></ruby><ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">月</span><span class="box">饼</span><span class="box">甜</span><span class="box">船</span><span class="box">圆</span><span class="box">团</span><span class="box">过</span><span class="box">亮</span><span class="box">吗</span><span class="box">端</span><span class="box">粽</span><span class="box">赛</span><span class="box">思</span></div>
@@ -4236,7 +4360,7 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>小朋友</span></td><td><span lang="zh-Latn-pinyin">xiǎopéngyou</span></td><td>a child; children</td><td><span class="tier"><ruby>核<rt>hé</rt></ruby>心</span></td></tr>
 <tr><td><span>友好</span></td><td><span lang="zh-Latn-pinyin">yǒuhǎo</span></td><td>friendly</td><td><span class="tier"><ruby>核<rt>hé</rt></ruby>心</span></td></tr>
 <tr><td><span>同事</span></td><td><span lang="zh-Latn-pinyin">tóngshì</span></td><td>a workmate</td><td><span class="tier"><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby></span></td></tr>
-<tr><td><span>发小</span></td><td><span lang="zh-Latn-pinyin">fàxiǎo</span></td><td>(Beijing word) a friend from early childhood</td><td><span class="tier"><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby></span></td></tr>
+<tr><td><span>发小</span></td><td><span lang="zh-Latn-pinyin">fàxiǎo</span></td><td>(Beijing word) a friend from early childhood<br><span class="small">发 has two readings: fā &#x27;to send out&#x27; (Unit 7) and fà &#x27;hair&#x27; — 发小 is fàxiǎo.</span></td><td><span class="tier"><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby></span></td></tr>
 <tr><td><span>很高</span></td><td><span lang="zh-Latn-pinyin">hěn gāo</span></td><td>very tall</td><td><span class="tier"><ruby>核<rt>hé</rt></ruby>心</span></td></tr>
 <tr><td><span>长高</span></td><td><span lang="zh-Latn-pinyin">zhǎng gāo</span></td><td>to grow taller</td><td><span class="tier"><ruby>核<rt>hé</rt></ruby>心</span></td></tr>
 <tr><td><span>矮</span></td><td><span lang="zh-Latn-pinyin">ǎi</span></td><td>short (in height)</td><td><span class="tier"><ruby>核<rt>hé</rt></ruby>心</span></td></tr>
@@ -4350,7 +4474,12 @@ table.lexicon td { font-size: 1.05rem; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td><span>京</span></td><td><span lang="zh-Latn-pinyin">jīng</span></td><td>capital city</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>小<ruby>贴<rt>tiē</rt></ruby><ruby>士<rt>shì</rt></ruby>：谢谢与不<ruby>客<rt>kè</rt></ruby>气</h3>
+<table class="reg"><tbody><tr><td>日常说<ruby>法<rt>fa</rt></ruby><br><span class="en">Casual</span></td><td>谢<ruby>啦<rt>la</rt></ruby>！没事儿！<br><span class="en">Thanks! No worries! (casual, between friends)</span></td></tr><tr><td><ruby>礼<rt>lǐ</rt></ruby><ruby>貌<rt>mào</rt></ruby>说<ruby>法<rt>fa</rt></ruby><br><span class="en">Polite</span></td><td>谢谢你帮我！——不<ruby>客<rt>kè</rt></ruby>气！<br><span class="en">Thank you for helping me! — You&#x27;re welcome! (warm and polite)</span></td></tr></tbody></table>
+<p>澳洲朋友常说 “No worries!”；中文里回<ruby>应<rt>yìng</rt></ruby>“谢谢”可以说“不<ruby>客<rt>kè</rt></ruby>气”或“没关<ruby>系<rt>xi</rt></ruby>”。</p><p class="en">Australians often reply to &quot;Thanks&quot; with &quot;No worries!&quot; In Chinese, 不<ruby>客<rt>kè</rt></ruby>气 (you&#x27;re welcome) or 没关<ruby>系<rt>xi</rt></ruby> (it&#x27;s fine) are warm everyday equivalents.</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby> / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 找朋友 · <ruby>核<rt>hé</rt></ruby>心 · <span class="skill">听说</span></div>
@@ -4615,7 +4744,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>和家里的人一起画<ruby>完<rt>wán</rt></ruby>你的<ruby>语<rt>yǔ</rt></ruby><ruby>言<rt>yán</rt></ruby>画<ruby>像<rt>xiàng</rt></ruby>，写上中文、<ruby>英<rt>yīng</rt></ruby>文……</td><td>Finish your language portrait at home with a family member&#x27;s help, and label it in Chinese.</td></tr>
 <tr><td>4</td><td>写三<ruby>句<rt>jù</rt></ruby>：你家里的一个人很会什么？不会什么？喜欢什么？</td><td>Write three sentences about someone in your family: what they are good at, what they cannot do, what they like.</td></tr>
 <tr><td>5</td><td>给一个帮过你的朋友写一<ruby>张<rt>zhāng</rt></ruby>谢谢卡：写给谁，两三<ruby>句<rt>jù</rt></ruby>话，你的名字和日期。</td><td>Write a thank-you card to a friend who helped you: who it is to, two or three sentences, your name and the date.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本<ruby>单<rt>dān</rt></ruby>元的<ruby>练<rt>liàn</rt></ruby><ruby>习<rt>xí</rt></ruby>可以自己<ruby>完<rt>wán</rt></ruby><ruby>成<rt>chéng</rt></ruby>。想和家人一起<ruby>练<rt>liàn</rt></ruby>，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、<ruby>聊<rt>liáo</rt></ruby>一<ruby>聊<rt>liáo</rt></ruby>。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby> / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>帮</span></div><div class="pinyin" lang="zh-Latn-pinyin">bāng</div><div>to help</div><div class="meta"><ruby>部<rt>bù</rt></ruby><ruby>首<rt>shǒu</rt></ruby> <span class="part" data-part="1">巾</span> <span>巾字底</span> <span lang="zh-Latn-pinyin">jīnzìdǐ</span></div>
@@ -4647,7 +4777,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="radical"><span class="part" data-part="1">又</span> <span>又字旁</span> <span lang="zh-Latn-pinyin">yòuzìpáng</span> <span class="en">right hand</span></div>
 <p class="en">又 draws a right hand: three strokes for the fingers and one for the arm. Whenever 又 turns up inside a character it is worth asking whether there is a hand at work in it. 友 is two hands, one above the other, on the same job; 对 was once a hand holding something out in reply; the 又 at the foot of 发 is a hand as well; and the 又 on the left of 欢 arrived when the character was cut down to fewer strokes. The hand does a different job in each of them, but it is always a hand.</p>
 <div class="small"><span><span>友</span> <span lang="zh-Latn-pinyin">yǒu</span></span> a friend · <span><span>对</span> <span lang="zh-Latn-pinyin">duì</span></span> right, correct; facing · <span><span>发</span> <span lang="zh-Latn-pinyin">fā</span></span> to send out, to give out · <span><span>欢</span> <span lang="zh-Latn-pinyin">huān</span></span> glad, merry</div>
-<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · <ruby>消<rt>xiāo</rt></ruby><ruby>息<rt>xī</rt></ruby>：新同学</h3>
+<h3><ruby>拓<rt>tuò</rt></ruby><ruby>展<rt>zhǎn</rt></ruby><ruby>阅<rt>yuè</rt></ruby>读 · <ruby>消<rt>xiāo</rt></ruby><ruby>息<rt>xī</rt></ruby>：新同学 <span class="en">Message Chat: Our New Classmate</span></h3>
 <p class="zh">小红：明明，我们班的新同学真不错！</p><p class="py">Xiǎohóng: Míngming, wǒmen bān de xīn tóngxué zhēn búcuò!</p>
 <p class="zh">明明：你说的是前两个星期刚从中国来的那个同学吗？</p><p class="py">Míngming: Nǐ shuō de shì qián liǎng gè xīngqī gāng cóng Zhōngguó lái de nàgè tóngxué ma?</p>
 <p class="zh">小红：对！他不会说英文。以前上课，他自己一个人坐着，不说话也不笑。</p><p class="py">Xiǎohóng: Duì! Tā bú huì shuō Yīngwén. Yǐqián shàngkè, tā zìjǐ yí gè rén zuòzhe, bù shuōhuà yě bú xiào.</p>
@@ -4663,7 +4793,8 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">3. 看一看：这<ruby>段<rt>duàn</rt></ruby>对话<ruby>像<rt>xiàng</rt></ruby><ruby>平<rt>píng</rt></ruby>时发什么<ruby>消<rt>xiāo</rt></ruby><ruby>息<rt>xī</rt></ruby>？你是怎么看出来的？</p><p class="en">Notice the genre: what kind of everyday message does this look like? How can you tell?</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">读了《新同学》，写一写：我们班来了一个新同学，你会怎么做？写五<ruby>行<rt>xíng</rt></ruby>。</p><p class="en">After reading &#x27;The New Classmate&#x27;, write what you would do if a new classmate joined our class. Five lines.</p>
-<ul class="scaffold"><li>我们班来了一个新同学，他叫＿＿。</li><li>他从＿＿来，他会说＿＿。</li><li>下课的时候，我问他：“＿＿？”</li><li>我教他＿＿，他教我＿＿。</li><li>我想和他做好朋友，因为＿＿。</li></ul></div>
+<ul class="scaffold"><li>我们班来了一个新同学，他叫＿＿。</li><li>他从＿＿来，他会说＿＿。</li><li>下课的时候，我问他：“＿＿？”</li><li>我教他＿＿，他教我＿＿。</li><li>我想和他做好朋友，因为＿＿。</li></ul>
+</div>
 </section>
 <section class="appendix" data-backmatter="1">
 <h1><ruby>附<rt>fù</rt></ruby><ruby>录<rt>lù</rt></ruby> / Appendix</h1>

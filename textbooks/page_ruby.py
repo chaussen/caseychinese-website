@@ -49,6 +49,10 @@ def _taught():
 MORE_WORDS = {'本书', '原创', '当代', '听说', '读写', '核心', '句型', '写作', '部首', '组词', '例句', '题目', '附录', '目录', '索引', '词典', '汉字'}
 
 
+# names of children the word lists give without a capital
+NAMES = {'文文', '小文', '小华', '方方'}
+
+
 @functools.lru_cache(maxsize=None)
 def words(text):
     """Word spans of a Chinese string: the longest words the books print with pinyin, else single characters."""
@@ -82,7 +86,7 @@ def readings(text):
     raw = _reader().H.lex
     for a, b in words(text):
         w = raw.get(text[a:b])
-        if b - a > 1 and w and w[:1].isupper():
+        if b - a > 1 and (w and w[:1].isupper() or text[a:b] in NAMES):
             out[a] = out[a][:1].upper() + out[a][1:]
     return tuple(None if c in COMPONENTS else r for c, r in zip(text, out))
 
