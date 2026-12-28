@@ -38,6 +38,8 @@ sys.dont_write_bytecode = True             # write nothing outside textbooks/des
 sys.path.insert(0, TB)
 import render_r5 as r5                      # noqa: E402  (helpers only; never modified)
 from pinyin_align import align              # noqa: E402
+from page_readings import COMPONENTS        # noqa: E402
+from page_ruby import PageRuby, covered, join, pinyin_line, radical_name, words      # noqa: E402
 
 NBSP = '\u00a0'
 
@@ -141,7 +143,6 @@ def cn_num(n):
 # Per-book state (set by setup())
 # --------------------------------------------------------------------------
 G = {}          # BOOK, CFG, S, D, BD, MAN, IMAGES, paths ...
-KAI_MODE = [None]   # command-line comparison Kai run ('ukai'); cleared after setup() consumes it
 PLACED = collections.Counter()
 CUR = {'unit': 0, 'blocks': []}
 KAI_SIZES = set()
@@ -158,13 +159,6 @@ def setup(book):
     G.update(BOOK=book, CFG=BANDS[book], S=SIZES[book], DIR=bookdir, IMG_DIR=os.path.join(bookdir, 'images'),
              OUT_HTML=os.path.join(bookdir, f'book{book}_design.html'),
              OUT_PDF=os.path.join(bookdir, f'book{book}_design.pdf'))
-    if KAI_MODE[0]:
-        # comparison render: Kai tries the fontconfig face AR PL UKai CN before the bundled CFCSKai
-        # (same layout inputs and plan; output goes to bookN/kai_probe/ so the main render is untouched)
-        G['KAI_PROBE'] = KAI_MODE[0]
-        G['OUT_DIR'] = os.path.join(bookdir, 'kai_probe')
-        G['OUT_HTML'] = os.path.join(G['OUT_DIR'], f'book{book}_design.html')
-        G['OUT_PDF'] = os.path.join(G['OUT_DIR'], f'book{book}_design.pdf')
     G['D'] = json.load(open(content, encoding='utf-8'))
     G['BD'] = G['D']['bands'][0]
     G['MAN'] = json.load(open(manifest, encoding='utf-8'))
@@ -174,9 +168,13 @@ def setup(book):
     G['SPEAK_AVATAR'] = next((e['id'] for e in G['IMAGES'].values()
                               if any(r.startswith('speaking block') for r in e.get('reused_at') or [])), None)
     G['READING'] = _readings()
+    G['CARD_PY'] = {c['character']: c['pinyin'] for u in G['BD']['units'] for b in u['blocks']
+                    for c in (b.get('cards') or []) + (b.get('recognise_cards') or []) if c.get('pinyin')}
     G['NAME_PY'] = _names()
     G['WORDS'] = _book_words()
+    G['PR'] = PageRuby(book)
     r5.CURRENT_BAND[0] = book
+    r5.CURRENT_UNIT[0] = 0
     PLACED.clear()
     KAI_SIZES.clear()
     G['MISSING_STROKES'] = set()
@@ -189,6 +187,51 @@ def S(k):
 def plan(key, default=0):
     """A layout decision from the fill planner (bookN/layout_plan.json; see fill_plan())."""
     return G.get('PLAN', {}).get(key, default)
+
+
+def unit_now():
+    """The unit the page being set belongs to: 0 front matter, 9 back matter (page_ruby.PageRuby)."""
+    return r5.CURRENT_UNIT[0]
+
+
+def need(text):
+    """The readings this text must carry at this unit, one a character (page_ruby.py; Books 1-2 only: the print
+    design of Books 3-4 has no per-character readings yet)."""
+    return G['PR'].need(text, unit_now()) if S('ruby') else [None] * len(text or '')
+
+
+# The pinyin of the page furniture, in words (anything else is read by page_ruby.pinyin_line)
+FURN_PY = {'听说': 'tīngshuō', '读写': 'dúxiě', '拓展': 'tuòzhǎn', '部首': 'bùshǒu', '组词': 'zǔcí', '例句': 'lìjù',
+           '核心句型': 'héxīn jùxíng', '拓展阅读': 'tuòzhǎn yuèdú', '拓展写作': 'tuòzhǎn xiězuò', '读后': 'dú hòu',
+           '写一写 · 认一认': 'xiě yi xiě · rèn yi rèn', '带回家': 'dài huí jiā', '画': 'huà', '课': 'kè', '字': 'zì', '词': 'cí',
+           '目录': 'mùlù', '附录': 'fùlù', '词语索引': 'cíyǔ suǒyǐn', '同族字': 'tóngzú zì', '篇名': 'piānmíng',
+           '会写的字（核心）': 'huì xiě de zì (héxīn)', '会写的字（拓展）': 'huì xiě de zì (tuòzhǎn)', '会认的字': 'huì rèn de zì',
+           '怎么用这本书': 'zěnme yòng zhè běn shū', '亲爱的同学': "qīn'ài de tóngxué", '认识一下': 'rènshi yíxià',
+           '中文课本': 'Zhōngwén kèběn', '第一册': 'dì-yī cè', '第二册': 'dì-èr cè', '启蒙': 'qǐméng', '初级': 'chūjí'}
+
+
+PYDONE = ' data-py="1"'      # Chinese whose own pinyin is printed with it (page_ruby.annotate takes the mark off)
+
+
+def furn_py(z, cls='fpy'):
+    """The pinyin printed straight after a heading or label while it holds a character not yet taught."""
+    if not any(need(z)):
+        return ''
+    return f' <span class="{cls}" lang="zh-Latn-pinyin">{esc(FURN_PY.get(z) or pinyin_line(z))}</span>'
+
+
+def furn(z, cls='fpy'):
+    """A heading or label with its pinyin after it."""
+    py = furn_py(z, cls)
+    return f'<span lang="zh-Hans"{PYDONE if py else ""}>{esc(z)}</span>' + py
+
+
+def tag2(z):
+    """A small tag (skill tag, 拓展): the pinyin over the characters, so the tag stays narrow."""
+    if not any(need(z)):
+        return esc(z)
+    return (f'<span class="rw rw-tag"><span class="rt" lang="zh-Latn-pinyin">{esc(FURN_PY.get(z) or pinyin_line(z))}</span>'
+            f'<span class="rb">{esc(z)}</span></span>')
 
 
 def P(py):
@@ -554,7 +597,7 @@ def rt_pt(size):
     """Pinyin size over Kai of a given size (§3.3)."""
     if not S('ruby'):
         return 7.5
-    return 10 if size >= 20 else 9 if size >= 14 else 8.5
+    return 10 if size >= 20 else 9 if size >= 14 else 8.5 if size >= 12 else 7.5
 
 
 _PYFONT = {}
@@ -582,7 +625,7 @@ RUBY_STATS = collections.Counter()
 def condense(pinyin, rt, room):
     """Pinyin condensed to fit room mm if it can be (L10): first tighter letter-spacing, then a size
     down to the book's pinyin floor. Returns (pt, letter-spacing em, width mm)."""
-    floor = max(8 if S('ruby') else S('min_pt'), rt - 1)
+    floor = min(rt, max(8 if S('ruby') else S('min_pt'), rt - 1))
     w0 = py_mm(pinyin, rt)
     if w0 <= room:
         return rt, 0, w0
@@ -624,9 +667,11 @@ def ruby_layout(units, size, even=False):
             spec.append(dict(k=k, w=hw, n=len(chars), pw=pw, pt=pt, ls=ls, chars=chars, py=pinyin, extra=0.0, tr=0.0, o=0.0))
         elif k in ('o', 'c'):
             ch = _html.unescape(u)
-            spec.append(dict(k=k, w=(0.35 if ch.isascii() else 1.0) * em, pw=0, html=u, extra=0.0))
+            spec.append(dict(k=k, w=(0.35 if ch.isascii() or ch in '·“”‘’' else 1.0) * em, pw=0, html=u, extra=0.0))
         elif k == 'sp':
-            spec.append(dict(k=k, w=0.3 * em, pw=0, html=u, extra=0.0))
+            spec.append(dict(k=k, w=0.35 * em, pw=0, html=u, extra=0.0))
+        elif k == 't':                # a taught character in a line that carries readings: no pinyin over it
+            spec.append(dict(k=k, w=em, pw=0, html=u, extra=0.0))
         else:
             spec.append(dict(k=k, w=1.2 * em, pw=0, html=u, extra=0.0))
     ws = [j for j, x in enumerate(spec) if x['k'] == 'w']
@@ -862,14 +907,49 @@ def _in_brackets(text, i, j, style):
             and text[j] == _BR_PAIRS[text[i - 1]])
 
 
-def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lead='', even=False):
+def some_pinyin(text):
+    """A pinyin string holding only the readings this text must carry at this unit, and its alignment
+    [(character, start, end)]: neighbouring characters of one word share one pinyin word."""
+    nd, py, al = need(text), '', []
+    if not any(nd):
+        return None, None
+    for a, b in words(text):
+        prev = None
+        for i in range(a, b):
+            if not nd[i]:
+                continue
+            if prev == i - 1 and nd[i][:1].lower() in 'aāáǎàoōóǒòeēéěè':
+                py += "'"
+            al.append((i, len(py), len(py) + len(nd[i])))
+            py += nd[i]
+            prev = i
+        py += ' '
+    return py, al
+
+
+def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lead='', even=False, beside=None, force=False):
     """A run of learnable Chinese in Kaiti. With pinyin that aligns: one ruby per pinyin word (L10),
     the word's characters at their natural spacing and its pinyin centred over it; punctuation stays
     with the word before it and never starts a line. Without pinyin: plain characters.
-    lead: furniture set inline at the start of the first line (an item number, a sub-item number)."""
+    lead: furniture set inline at the start of the first line (an item number, a sub-item number).
+    Books 1-2 (round 10): without a pinyin line, or with one that does not spell the text, every character not
+    taught by this unit carries its own reading, and the taught characters of the line keep an empty
+    pinyin row, so all its lines stay evenly spaced. beside: pinyin printed next to the text in its own
+    column (nothing is added when it spells the text). force: the empty row even when nothing needs a reading."""
     size = size or S('body')
     text = text or ''
     al = align(text, py) if py else None
+    mark = ' data-py="1"' if S('ruby') and beside and covered(text, beside) else ''
+    part = False
+    if S('ruby') and al is None and not mark:
+        if py:
+            print(f'warning: pinyin does not spell its line, readings set character by character: {text!r}', file=sys.stderr)
+        py, al = some_pinyin(text)
+        part = al is not None
+        if force and al is None and text:
+            py, al, part = '', [], True
+    elif S('ruby') and al:            # a character part (亻) is named, never read
+        al = [x for x in al if text[x[0]] not in COMPONENTS]
     bl = iter(blanks or [])
     kc = kcls(size)
     if al is None:
@@ -891,11 +971,13 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
             i += 1
         parts = bind_end(bind_quotes(bind_words(parts)))
         out = ''
-        if py:
+        if py and not S('ruby'):
             print(f'warning: pinyin align fallback for {text!r}', file=sys.stderr)
             out += f'<p class="pyl" lang="zh-Latn-pinyin">{esc(py)}</p>'
-        out += f'<{tag} class="zh {kc} {cls}" lang="zh-Hans">{lead}{"".join(parts)}</{tag}>'
+        out += f'<{tag} class="zh {kc} {cls}" lang="zh-Hans"{mark}>{lead}{"".join(parts)}</{tag}>'
         return out
+    inword = {i for a, b in words(text) for i in range(a + 1, b)} if part else set()
+    at = {}            # unit -> the text index it starts at
     m = {i: (s, e) for i, s, e in al}
     # units: (kind, payload); kind 'w' = a pinyin word [chars, pinyin], 'b' = a box without pinyin,
     # 'o'/'c' = opening/closing punctuation, 'sp' = a space
@@ -909,6 +991,7 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
                 units[-1][1][0].append(esc(ch))
                 units[-1][1][1] = units[-1][1][1] + py[prev_e:e]
             else:
+                at[len(units)] = i
                 units.append(('w', [[esc(ch)], py[s:e]]))
             prev_e, prev_i = e, i
             i += 1
@@ -932,15 +1015,16 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
             units.append(('b', _rb(esc(text[i:j]), None)))
             i = j
         else:
-            k = 'o' if ch in OPEN_P else 'c' if ch in CLOSE_P else 'b'
+            k = 'o' if ch in OPEN_P else 'c' if ch in CLOSE_P else 't' if _is_han(ch) else 'b'
             if k == 'o' and ch in ('“', '‘') and units and units[-1][0] == 'w':
                 units.append(('b', '<span class="qgap"></span>'))
-            units.append((k, esc(ch) if k != 'b' else _rb(esc(ch), None)))
+            at[len(units)] = i
+            units.append((k, esc(ch) if k in 'oc' else _rb(esc(ch), None)))
             i += 1
     # groups: [html list, hanzi count, the innermost quote or bracket it starts in]
     groups, pend = [], []
     stack, span_n, sid = [], {}, 0
-    for (k0, u0), (k, u) in zip(units, ruby_layout(units, size, even)):
+    for j0, ((k0, u0), (k, u)) in enumerate(zip(units, ruby_layout(units, size, even))):
         cur = stack[-1] if stack else None
         if k == 'sp':
             if pend:
@@ -969,10 +1053,10 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
             if stack and _html.unescape(u0) in CLOSE_BR:
                 stack.pop()
         else:
-            nh = len(u0[0]) if k0 == 'w' else 2
+            nh = len(u0[0]) if k0 == 'w' else 1 if k0 == 't' else 2
             for x in stack:
                 span_n[x] += nh
-            groups.append([pend + [u], nh, cur])
+            groups.append([pend + [u], nh, cur, at.get(j0)])
             pend = []
     if pend:
         groups.append([pend, 0, stack[-1] if stack else None])
@@ -984,6 +1068,8 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
         if not isinstance(g, str) and i and not isinstance(groups[i - 1], str):
             q = g[2]
             brk[i] = not (q is not None and q == groups[i - 1][2] and span_n.get(q, 99) <= QUOTE_KEEP)
+            if len(g) > 3 and g[3] in inword:            # inside a word: 同|学
+                brk[i] = False
     n_end, i = 0, len(groups) - 1
     while i > 0 and not isinstance(groups[i], str):
         n_end += groups[i][1]
@@ -1020,23 +1106,52 @@ def pyl(text, cls='pyl'):
     return f'<p class="{cls}" lang="zh-Latn-pinyin">{esc(text)}</p>' if text else ''
 
 
-def hz(text, cls='', size=None):
-    """Inline learnable Chinese (Kai)."""
+def hz(text, cls='', size=None, beside=None, force=False):
+    """Inline learnable Chinese (Kai). beside: the pinyin printed next to it (in its own cell, under or after
+    it). Otherwise, in Books 1-2, the characters not taught by this unit carry their readings (see zh())."""
+    text = '' if text is None else str(text)
+    if S('ruby') and beside and covered(text, beside):
+        k = (' ' + kcls(size)) if size else ''
+        return f'<span class="hz{k} {cls}" lang="zh-Hans" data-py="1">{esc(qbreak(text))}</span>'
+    if any(need(text)) or (force and S('ruby')):
+        return zh(text, None, size or 11, cls=f'hz {cls}', tag='span', force=force)
     k = (' ' + kcls(size)) if size else ''
-    return f'<span class="hz{k} {cls}" lang="zh-Hans">{esc(qbreak(text) if text is not None else text)}</span>'
+    return f'<span class="hz{k} {cls}" lang="zh-Hans">{esc(qbreak(text))}</span>'
+
+
+def part_html(glyph, cls=''):
+    """A radical printed as a glyph: it is named beside it, never read (data-part tells the page check)."""
+    return f'<span class="hz {cls}" lang="zh-Hans" data-part="1">{esc(glyph)}</span>'
+
+
+def radical_name_html(glyph, character=None, en_too=True):
+    """What a radical is called: 单人旁 dānrénpáng standing person."""
+    nm = radical_name(glyph, character)
+    if not nm:
+        return ''
+    if not S('ruby'):
+        return f'<span class="rn-zh hz" lang="zh-Hans">{esc(nm["zh"])}</span>'
+    return (f'<span class="rn">{hz(nm["zh"], "rn-zh", beside=nm["pinyin"])} <span class="rn-py" lang="zh-Latn-pinyin">{esc(nm["pinyin"])}</span>'
+            + (f' <span class="rn-en" lang="en-AU">{esc(nm["en"])}</span>' if en_too else '') + '</span>')
 
 
 def pill(skill):
     """Skill tag (L9): 听说 and 读写 share one outlined shape; the icon (ear, pencil) tells them apart."""
     k = 'listen' if skill == '听说' else 'write'
     ic = 'ear' if k == 'listen' else 'pencil'
-    return f'<span class="pill pill-{k}">{icon(ic, "ic-s")}{esc(skill)}</span>'
+    return f'<span class="pill pill-{k}">{icon(ic, "ic-s")}{tag2(skill)}</span>'
 
 
 def ext_badge():
     """The 拓展 mark (L9): optional material only; ink, unfilled, square-cornered with a dashed edge and
     the stair icon, so it never reads as a third skill or as a heavier grade of the skill tags."""
-    return f'<span class="badge-ext">{icon("stair", "ic-s")}拓展</span>'
+    return f'<span class="badge-ext">{icon("stair", "ic-s")}{tag2("拓展")}</span>'
+
+
+def ext_mark():
+    """The 拓展 mark in a word list: in Books 1-2 the dashed stair alone, named once in the list's head, since the
+    mark with its pinyin does not fit beside a meaning (round 10)."""
+    return f'<span class="badge-ext badge-i">{icon("stair", "ic-s")}</span>' if S('ruby') else ext_badge()
 
 
 def stepn(k):
@@ -1052,6 +1167,9 @@ def subn(k):
 
 def tz(char='', cls=''):
     g = f'<span class="g hz" lang="zh-Hans">{esc(char)}</span>' if char else ''
+    r = next((x for x in need(char) if x), None) if char else None
+    if r:                # a trace box of a character not yet taught: its reading along the top of the box
+        g = f'<span class="rw rw-tz"><span class="rt" lang="zh-Latn-pinyin">{esc(r)}</span>{g}</span>'
     return f'<span class="tz {cls}">{g}</span>'
 
 
@@ -1112,11 +1230,12 @@ def cmark(btype):
 def header(btype, extra='', kept=True):
     z, e, ic = HEAD[btype]
     i = icon(ic, 'ic-h') if ic else ''
+    tp = furn_py(z, 'tab-py')
     if btype == 'extension':
-        h = (f'<div class="bh bh-ink"><span class="tab-ink">{i}<span class="tab-zh" lang="zh-Hans">{esc(z)}</span></span>'
+        h = (f'<div class="bh bh-ink"><span class="tab-ink">{i}<span class="tab-zh" lang="zh-Hans"{PYDONE if tp else ""}>{esc(z)}</span>{tp}</span>'
              f'<span class="bh-en" lang="en-AU">{esc(e)}</span></div>')
     else:
-        h = (f'<div class="bh"><span class="tab">{i}<span class="tab-zh" lang="zh-Hans">{esc(z)}</span></span>'
+        h = (f'<div class="bh"><span class="tab">{i}<span class="tab-zh" lang="zh-Hans"{PYDONE if tp else ""}>{esc(z)}</span>{tp}</span>'
              f'<span class="bh-en" lang="en-AU">{esc(e)}</span>{extra}</div>')
     h += cmark(btype)
     return keep(h) if kept else h
@@ -1199,25 +1318,40 @@ def char_card(c, anchor=False, height=None):
         # the unit's key character (L9, layout review 2): its own mark, keyed in the front matter; the star
         # means 'must know' only, and 这一课我会 has a tick box (layout review 3)
         out.append(f'<span class="anchor-star">{icon("anchor", "ic-star")}</span>')
-    chips = (f'<span class="tpill">{esc(c["stroke_count"])}画</span>'
-             f'<span class="tpill">部首 <span class="hz" lang="zh-Hans">{esc(c["radical"])}</span></span>')
+    rad = c['radical']
+    if S('ruby'):
+        # Books 1-2: the radical has a line of its own with its name; the notes print in English only
+        chips = f'<span class="tpill">{esc(c["stroke_count"])} {furn("画")}</span>'
+        radl = (f'<div class="cc-rad"><span class="tpill">{furn("部首")} {part_html(rad, "rn-g")}</span>'
+                f'{radical_name_html(rad, ch)}</div>')
+    else:
+        chips = (f'<span class="tpill">{esc(c["stroke_count"])}画</span>'
+                 f'<span class="tpill">部首 {part_html(rad)} {radical_name_html(rad, ch)}</span>')
+        radl = ''
     parts = [f'<div class="cc-id"><span class="cc-py" lang="zh-Latn-pinyin">{esc(c["pinyin"])}</span> '
-             f'<span class="cc-mean" lang="en-AU">{esc(c.get("meaning_en"))}</span>{chips}</div>']
-    if et.get('zh'):
-        lab, ic = ('字源', 'seal') if et.get('kind') == 'documented' else ('记一记', 'bulb')
-        parts.append(f'<div class="ety"><span class="ety-lab">{icon(ic, "ic-s")}{lab}</span>'
-                     f'<span class="hz {kcls(S("ety_zh"))}" lang="zh-Hans">{esc(qbreak(et["zh"]))}</span></div>')
-    if et.get('en'):
-        parts.append(en(et.get('en'), 'ety-en'))
+             f'<span class="cc-mean" lang="en-AU">{esc(c.get("meaning_en"))}</span>{chips}</div>{radl}']
+    doc = et.get('kind') == 'documented'
+    if S('ruby'):
+        if et.get('en'):
+            lab = 'Where it comes from' if doc else 'Memory tip'
+            parts.append(f'<div class="ety"><span class="ety-lab" lang="en-AU">{icon("seal" if doc else "bulb", "ic-s")}{lab}</span>'
+                         f'<span class="ety-en" lang="en-AU">{esc(et["en"])}</span></div>')
+    else:
+        if et.get('zh'):
+            lab, ic = ('字源', 'seal') if doc else ('记一记', 'bulb')
+            parts.append(f'<div class="ety"><span class="ety-lab">{icon(ic, "ic-s")}{lab}</span>'
+                         f'<span class="hz {kcls(S("ety_zh"))}" lang="zh-Hans">{esc(qbreak(et["zh"]))}</span></div>')
+        if et.get('en'):
+            parts.append(en(et.get('en'), 'ety-en'))
     cmps = c.get('compounds') or []
     if cmps:
-        parts.append('<div class="cc-row"><span class="ex-lab">组词</span>' + ''.join(
-            f'<span class="cmp">{hz(x["word"], "cmp-w", S("cmp"))}<span class="cmp-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span>'
+        parts.append(f'<div class="cc-row"><span class="ex-lab">{furn("组词")}</span>' + ''.join(
+            f'<span class="cmp"><span class="nw">{hz(x["word"], "cmp-w", S("cmp"), beside=x.get("pinyin"))}<span class="cmp-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span></span>'
             f'<span class="cmp-en" lang="en-AU">{esc(x.get("meaning_en"))}</span></span> ' for x in cmps) + '</div>')
     ex = c.get('example_sentence') or {}
     if ex.get('zh'):
         parts.append('<div class="cc-row cc-ex">' + zh(ex['zh'], P(ex.get('pinyin')), S('exs'), cls='ex-zh',
-                                                       lead='<span class="ex-lab">例句</span>')
+                                                       lead=f'<span class="ex-lab">{furn("例句")}</span>')
                      + (en(ex['en'], 'ex-en') if ex.get('en') else '') + '</div>')
     # L12 (layout review 2): the trace boxes sit at the card's foot (Books 1–2 a full row, Books 3–4 under the
     # stroke-cell column), so a card taller than its content keeps its slack between the text and the
@@ -1254,7 +1388,7 @@ def measure():
     parts = []
 
     def add(key, width, html):
-        parts.append(f'<div class="mwrap" id="w-{key}" style="width:{width}mm">{html}</div>')
+        parts.append(f'<div class="mwrap" id="w-{key}" data-unit="{unit_now()}" style="width:{width}mm">{html}</div>')
     k = 0
     for u in G['BD']['units']:
         n = u['unit_number']
@@ -1277,8 +1411,8 @@ def measure():
             elif t in ('culture', 'activity', 'review', 'recite'):
                 add(f'{t}{n}', W('full'), BLOCKS[t](b, u))
         cc = B.get('characters_core') or {}
-        if cc.get('recognise_row'):
-            add(f'panel-rg{n}', W('full'), recog_panel(cc['recognise_row'], n))
+        if sight_cards(cc):
+            add(f'panel-rg{n}', W('full'), recog_panel(sight_cards(cc), n))
         ext = B.get('extension') or {}
         if ext.get('radical_corner'):
             add(f'panel-rc{n}', W('full'), radical_corner(ext['radical_corner'], n))
@@ -1332,7 +1466,7 @@ def measure():
             for key in keys:
                 if key in etyk:
                     r5.CURRENT_UNIT[0] = n
-                    parts2.append(f'<div class="mwrap" id="w-{key}" style="width:{W("full")}mm">{char_card(CARD_OF[key])}</div>')
+                    parts2.append(f'<div class="mwrap" id="w-{key}" data-unit="{n}" style="width:{W("full")}mm">{char_card(CARD_OF[key])}</div>')
         h.update(lay(parts2))
     G['ETY_FLOW'] = sorted(ety_flow)
     # run 6: a card taller than the book's limit (CARD_LIMIT) is laid out again with its text flowing
@@ -1346,7 +1480,7 @@ def measure():
         parts2 = []
         for key, n, c in over:
             r5.CURRENT_UNIT[0] = n
-            parts2.append(f'<div class="mwrap" id="w-{key}" style="width:{W("full")}mm">{char_card(c)}</div>')
+            parts2.append(f'<div class="mwrap" id="w-{key}" data-unit="{n}" style="width:{W("full")}mm">{char_card(c)}</div>')
         h2 = lay(parts2)
         for key, n, c in over:
             if h2.get(key, 1e9) < h[key] - .5:
@@ -1422,7 +1556,7 @@ def char_circles(chars, with_py=False, cls='rcirc'):
     out = []
     for ch in chars:
         p = G['READING'].get(ch) if with_py else None
-        out.append(f'<span class="{cls}"><span class="rc-o"><span class="rc-g hz" lang="zh-Hans">{esc(ch)}</span></span>'
+        out.append(f'<span class="{cls}"><span class="rc-o">{hz(ch, "rc-g", beside=p)}</span>'
                    + (f'<span class="rc-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '') + '</span>')
     return '<div class="rrow">' + ''.join(out) + '</div>'
 
@@ -1433,16 +1567,19 @@ def char_circles(chars, with_py=False, cls='rcirc'):
 def say_table(sp):
     """Say-prompts two to a row; a page may break between rows (L4). The 听说 label keeps the first row
     (L3, layout review 2): it is never left alone at a page foot."""
-    cells = ['<div class="saychip">' + zh(s.get('zh'), P(s.get('pinyin')), S('body')) + en(s.get('en'), 'en-s') + '</div>' for s in sp]
+    three = len(sp) == 3
+    # three prompts share one row; the tag sits in the first prompt, so the row needs no line above it (round 10)
+    cells = ['<div class="saychip">' + zh(s.get('zh'), P(s.get('pinyin')), S('body'), lead=pill('听说') + ' ' if three and not k else '')
+             + en(s.get('en'), 'en-s') + '</div>' for k, s in enumerate(sp)]
 
     def rows(cs):
         # an odd last prompt spans both columns, never alone beside an empty one (L2, layout review 4)
         return ''.join('<tr>' + (f'<td class="sp2" colspan="2">{cs[i]}</td>' if len(cs[i:i + 2]) < 2
                                  else ''.join(f'<td>{c}</td>' for c in cs[i:i + 2])) + '</tr>'
                        for i in range(0, len(cs), 2))
-    if len(cells) == 3:
+    if three:
         # three prompts in one row, so the review and its 读写 task stay on the unit's opening page
-        return (f'<div class="keepgrp">{pill("听说")}<table class="say-t say-3"><tr>'
+        return ('<div class="keepgrp"><table class="say-t say-3"><tr>'
                 + ''.join(f'<td>{c}</td>' for c in cells) + '</tr></table></div>')
     first = f'<div class="keepgrp">{pill("听说")}<table class="say-t">{rows(cells[:2])}</table></div>'
     return first + (f'<table class="say-t">{rows(cells[2:])}</table>' if len(cells) > 2 else '')
@@ -1452,7 +1589,7 @@ def recycle_chips(rw, rp):
     """The words carried over from earlier units: compact tiles (Kai over pinyin), so that a long
     cumulative list stays a short panel (L4, layout review 2)."""
     return ('<div class="chips recycle">' + ''.join(
-        f'<span class="chip">{hz(w)}<span class="chip-py" lang="zh-Latn-pinyin">{esc(rp[k] if k < len(rp) else "")}</span></span>'
+        f'<span class="chip">{hz(w, beside=rp[k] if k < len(rp) else None)}<span class="chip-py" lang="zh-Latn-pinyin">{esc(rp[k] if k < len(rp) else "")}</span></span>'
         for k, w in enumerate(rw)) + '</div>')
 
 
@@ -1462,7 +1599,7 @@ def b_review(b, u):
     unframed, so the review can run over a page only between whole prompt rows, with no box to cut
     or stretch."""
     n = u['unit_number']
-    left = [char_circles(b.get('read_chars') or [], cls='rcirc rv')]
+    left = [char_circles(b.get('read_chars') or [], cls='rcirc rv'), sight_row(b.get('recognise_chars'))]
     # Books 1-2: the carried-over words are not listed. The unit meets them again anyway, and the list
     # pushed the review on to a near-empty page (round 9)
     rw = [] if S('ruby') else (b.get('recycle_words') or [])
@@ -1497,7 +1634,7 @@ def b_recite(b, u):
     lines = ''.join(zh(l.get('zh'), P(l.get('pinyin')), size, cls='rline', even=True) for l in b.get('lines') or [])
     left = (f'<div class="rec-title">{zh(b.get("title_zh"), P(b.get("title_pinyin")), S("text_title"), cls="rt-zh", tag="span")}'
             f'<span class="rt-en" lang="en-AU">{esc(b.get("title_en"))}</span></div>'
-            + (f'<div class="rec-meta hz" lang="zh-Hans">{esc(meta)}</div>' if meta else '')
+            + (f'<div class="rec-meta">{hz(meta, size=11)}</div>' if meta else '')
             + f'<div class="rec-lines rec-{esc(kind)}">{lines}</div>')
     side = [fig(p) for p in imgs(n, 'recite')]
     if b.get('gloss_en'):
@@ -1527,16 +1664,50 @@ def b_recite(b, u):
             + '</div></div>')
 
 
+def sight_cards(b):
+    """The recognise characters of a unit: the generated cards (character, reading, a word with its pinyin and
+    English); a character without a card, or a card without a word, prints what it has."""
+    return b.get('recognise_cards') or [dict(character=c, pinyin=G['READING'].get(c, '')) for c in b.get('recognise_row') or []]
+
+
 def recog_panel(rec, n=0):
-    return (f'<div class="recog" id="rg{n}">' + f'<div class="recog-h">{icon("eye", "ic-h")}<span lang="zh-Hans">认一认</span>'
-            f'<span class="recog-en" lang="en-AU">Know it by sight</span></div>'
-            + char_circles(rec, with_py=True) + '</div>') if rec else ''
+    """认一认 (round 10): one card a character in rows of equal cards, at most eight a row (11-16 cards make two
+    rows, the second at most one short), the character with its reading over it, then a word it is met in."""
+    if not rec:
+        return ''
+    per = math.ceil(len(rec) / math.ceil(len(rec) / 8))
+
+    def card(c):
+        w = ''
+        if c.get('word'):
+            w = (f'<div class="sg-w"><span class="sg-wp" lang="zh-Latn-pinyin">{esc(c.get("word_pinyin"))}</span>'
+                 f'{hz(c["word"], "sg-wz", S("cmp"), beside=c.get("word_pinyin"))}'
+                 f'<span class="sg-we" lang="en-AU">{esc(c.get("word_en"))}</span></div>')
+        return (f'<td class="sg"><span class="sg-p" lang="zh-Latn-pinyin">{esc(c.get("pinyin"))}</span>'
+                f'{hz(c["character"], "sg-c", beside=c.get("pinyin"))}{w}</td>')
+    rows = [rec[k:k + per] for k in range(0, len(rec), per)]
+    grid = ''.join('<tr>' + ''.join(card(c) for c in r) + '<td class="sg0"></td>' * (per - len(r)) + '</tr>' for r in rows)
+    return (f'<div class="recog" id="rg{n}"><div class="recog-h">{icon("eye", "ic-h")}{furn("认一认")}'
+            f'<span class="recog-en" lang="en-AU">Know it by sight</span></div><table class="sgrid">{grid}</table></div>')
+
+
+SIGHT_LINE = 'Read each one. Not sure? Look it up at the back.'
+
+
+def sight_row(chars):
+    """Characters met by sight in earlier units, back in the review without readings: the point is to recall."""
+    if not chars:
+        return ''
+    return (f'<div class="sight"><div class="sight-h"><span class="lbl">{furn("认一认")}</span>'
+            f'<span class="lbl-en" lang="en-AU">Know these by sight</span>'
+            f'<span class="sight-l" lang="en-AU">{SIGHT_LINE}</span></div>'
+            '<div class="sight-r">' + ''.join(f'<span class="sgt">{hz(c)}</span>' for c in chars) + '</div></div>')
 
 
 def b_chars(b, u):
     cards = b.get('cards') or []
     return card_grid(cards, b.get('anchor'), head=header('characters_core', kept=False), bkey=(u['unit_number'], 'characters_core'),
-                     extra=recog_panel(b.get('recognise_row') or [], u['unit_number']))
+                     extra=recog_panel(sight_cards(b), u['unit_number']))
 
 
 def b_vocab(b, u):
@@ -1566,7 +1737,7 @@ def b_vocab(b, u):
         if r.get('tier') == 'L':
             cls.append('tierL')
         star = icon('star', 'ic-s vstar') if w in mk else ''
-        badge = ext_badge() if r.get('tier') == 'L' else ''
+        badge = NBSP + ext_mark() if r.get('tier') == 'L' else ''
         note = f'<div class="vnote" lang="en-AU">{esc(r["note_en"])}</div>' if r.get('note_en') else ''
         th = ''
         if thumbs:
@@ -1574,10 +1745,10 @@ def b_vocab(b, u):
             th = '<td class="vt">' + (fig(iid, 'thumb', (11, 11)) if iid else '') + '</td>'
         sw = f'<span class="sw" style="background:{SWATCH[w]}"></span>' if (swatches and w in SWATCH) else ''
         if b4:
-            return (f'<table class="{" ".join(cls)}"><tr><td class="vw" style="width:{vw}mm">{star}{hz(w)}</td>'
+            return (f'<table class="{" ".join(cls)}"><tr><td class="vw" style="width:{vw}mm">{star}{hz(w, beside=r.get("pinyin"))}</td>'
                     f'<td class="vpe"><span class="vp" lang="zh-Latn-pinyin">{esc(r.get("pinyin"))}</span> '
                     f'<span class="ve" lang="en-AU">{esc(r.get("meaning_en"))}</span>{badge}{note}</td></tr></table>')
-        return (f'<table class="{" ".join(cls)}"><tr>{th}<td class="vw" style="width:{vw}mm">{sw}{star}{hz(w)}</td>'
+        return (f'<table class="{" ".join(cls)}"><tr>{th}<td class="vw" style="width:{vw}mm">{sw}{star}{hz(w, beside=r.get("pinyin"))}</td>'
                 f'<td class="vp" style="width:{vp}mm" lang="zh-Latn-pinyin">{esc(r.get("pinyin"))}</td>'
                 f'<td class="ve" lang="en-AU">{esc(r.get("meaning_en"))}{badge}{note}</td></tr></table>')
     cols = S('voc_cols')
@@ -1588,7 +1759,10 @@ def b_vocab(b, u):
     # beside the figure one column (tinted every other row); then rows of cols words, reading left to
     # right, the tint every other grid row
     rows = [row(k, r, (k % 2 == 0) if k < k0 else ((k - k0) // cols) % 2 == 0) for k, r in enumerate(rows_data)]
-    head = header('vocabulary', '<span class="bh-note" lang="en-AU">' + icon('star', 'ic-s vstar') + 'must know</span>' if mk else '', kept=False)
+    note = icon('star', 'ic-s vstar') + 'must know' if mk else ''
+    if S('ruby') and any(r.get('tier') == 'L' for r in rows_data):
+        note += ('\u2003' if note else '') + ext_mark() + ' going further'
+    head = header('vocabulary', f'<span class="bh-note" lang="en-AU">{note}</span>' if note else '', kept=False)
     out = []
     if side:
         # Unit 4: the body figure at the top of the right column; the first rows run beside it (§8).
@@ -1615,7 +1789,7 @@ def after_tasks(tasks, title_zh='读后'):
         p = pill('听说') if (t.get('zh') or '').startswith('说一说') else ''
         cells.append('<div class="aq">' + zh(t.get('zh'), P(t.get('pinyin')), S('body'), cls='sub', lead=stepn(k) + p)
                      + en(t.get('en'), 'en-s') + '</div>')
-    return (f'<div class="after"><div class="keepgrp"><div class="after-h"><span class="lbl" lang="zh-Hans">{esc(title_zh)}</span>'
+    return (f'<div class="after"><div class="keepgrp"><div class="after-h"><span class="lbl">{furn(title_zh)}</span>'
             f'<span class="lbl-en" lang="en-AU">After reading</span></div>{pair_rows(cells[:2])}'
             # run 6 (B1 p87/88, L3): two rows never split, so the last question never stands alone overleaf
             + (f'{pair_rows(cells[2:])}</div>' if len(cells) <= 4 else f'</div>{pair_rows(cells[2:])}') + '</div>')
@@ -1717,7 +1891,7 @@ def glossary(rows, cols=2):
     if not rows:
         return ''
     return f'<div class="terms tc{cols}">' + ''.join(
-        f'<div class="term">{hz(x.get("zh"), "g-zh")} <span class="g-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span> '
+        f'<div class="term">{hz(x.get("zh"), "g-zh", S("voc_w"), beside=x.get("pinyin"))} <span class="g-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span> '
         f'<span class="g-en" lang="en-AU">{esc(x.get("en"))}</span></div>' for x in rows) + '</div>'
 
 
@@ -1835,11 +2009,14 @@ def join_rows(parts, ch):
 def opt_tiles(opts, pys, swatch=False, cls='', avail=None):
     tiles, ws = [], []
     st = S('stem')
+    if any(any(need(o)) for k, o in enumerate(opts) if not (k < len(pys) and pys[k])):
+        # a tile without authored pinyin holds a character not yet taught: every tile of the set shows its pinyin
+        pys = [pys[k] if k < len(pys) and pys[k] else pinyin_line(o) if any(need(o)) else ' ' for k, o in enumerate(opts)]
     for k, o in enumerate(opts):
         sw = f'<span class="sw" style="background:{SWATCH[o]}"></span>' if swatch and o in SWATCH else ''
         p = pys[k] if k < len(pys) else ''
-        tiles.append(f'<span class="tile {cls}">{sw}{hz(o, "tile-zh", st)}'
-                     + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '') + '</span>')
+        tiles.append(f'<span class="tile {cls}">{sw}{hz(o, "tile-zh", st, beside=p)}'
+                     + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p) if p.strip() else NBSP}</span>' if p else '') + '</span>')
         # a tile: its content (at least 14 mm, WeasyPrint sets min-width on the content), padding 3 mm,
         # border .42 mm, margin 1.5 mm
         cw = max(label_mm(o, st) + (4.5 if sw else 0), py_mm(p, 8.5) if p else 0)
@@ -2112,6 +2289,8 @@ def ex_body_core(i, n, width, skip=False):
             # wider, and rows are balanced for every option set (balanced_rows), plain or with pictures
             gap, ch = None, None
             A = width - hang() - 1
+            if any(any(need(o)) for k, o in enumerate(opts) if not (k < len(opy) and opy[k])):
+                opy = [opy[k] if k < len(opy) and opy[k] else pinyin_line(o) if any(need(o)) else '' for k, o in enumerate(opts)]
             cws = []
             for k, o in enumerate(opts):
                 lw = 5.8 + label_mm(o, st) + .5
@@ -2129,7 +2308,7 @@ def ex_body_core(i, n, width, skip=False):
                 st_ = f' style="margin-right:{gap}mm"' if gap is not None else ''
                 if gap is not None and k == len(opts) - 1:
                     st_ = ' style="margin-right:0"'
-                chips.append(f'<span class="ochip"{st_}>{pic}<span class="oc-row"><span class="tickc"></span>{hz(o, "tile-zh", st)}</span>'
+                chips.append(f'<span class="ochip"{st_}>{pic}<span class="oc-row"><span class="tickc"></span>{hz(o, "tile-zh", st, beside=p)}</span>'
                              + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '') + '</span>')
             out.append('<div class="ochips">' + (join_rows(chips, ch) if ch else ''.join(chips)) + '</div>' + PRE)
         # run 4: listening questions answered in English print in English, with ruled lines
@@ -2171,8 +2350,9 @@ def ex_body_core(i, n, width, skip=False):
         if geom and geom != (MATCH_ML, MATCH_GAP):      # half width, fitted columns (layout review 3)
             ml = f' style="width:{geom[0]}mm"'
             gap = f' style="width:{geom[1]}mm"'
+        fl = any(any(need(p['left'])) for p in pairs)
         out.append(f'<table class="match{" match-w" if solo else ""}">' + ''.join(
-            f'<tr><td class="ml"{ml}>{hz(p["left"], "", st)}</td><td class="md"><span class="dot"></span></td>'
+            f'<tr><td class="ml"{ml}>{hz(p["left"], "", st, force=fl)}</td><td class="md"><span class="dot"></span></td>'
             f'<td class="mgap"{gap}></td><td class="md"><span class="dot"></span></td><td class="mr" lang="en-AU">{esc(p["right"])}</td></tr>'
             for p in pairs) + '</table>')
     elif kind == 'fill_blank':
@@ -2200,6 +2380,7 @@ def ex_body_core(i, n, width, skip=False):
         rows = []
         for k, s in enumerate(stems):
             toks = s if isinstance(s, list) else [s]
+            ft = any(any(need(t)) for t in toks)
             a = ans[k] if k < len(ans) and isinstance(ans[k], str) else ''.join(toks)
             nbox = sum(hanlen(t) for t in toks) + 1
             if k < len(ans) and isinstance(ans[k], str):
@@ -2213,7 +2394,7 @@ def ex_body_core(i, n, width, skip=False):
             else:
                 sp = answer_boxes(nbox - 1, width, mk(k, len(stems)))
             rows.append(f'<li class="si"><div class="rtiles sub">{subn(k + 1)}'
-                        + ''.join(f'<span class="rtile">{hz(t, "", st)}</span>' for t in toks) + '</div>'
+                        + ''.join(f'<span class="rtile">{hz(t, "", st, force=ft)}</span>' for t in toks) + '</div>'
                         + sp + '</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_sentence':
@@ -2296,7 +2477,7 @@ def ex_body_core(i, n, width, skip=False):
             zh(s, spy[k] if k < len(spy) else None, st) for k, s in enumerate(stems)) + '</div></div>')
     elif kind == 'find_radical':
         out.append('<div class="tiles chars">' + ''.join(
-            f'<span class="tile ctile">{hz(o, "", S("stem") + 5)}</span>' for o in opts) + '</div>')
+            f'<span class="tile ctile">{hz(o, "", S("stem") + 5, force=any(any(need(x)) for x in opts))}</span>' for o in opts) + '</div>')
         ui = resolve_response_ui(i, default='grid')
         if ui == 'grid':
             out.append(boxes(len(opts) if opts else 6, width))
@@ -2310,7 +2491,7 @@ def ex_body_core(i, n, width, skip=False):
         rows = []
         for k, s in enumerate(stems):
             if labels:
-                box = f'{tick()}{hz(labels[0])}{tick()}{hz(labels[1])}'
+                box = f'{tick()}{hz(labels[0], size=S("body"))}{tick()}{hz(labels[1], size=S("body"))}'
             else:
                 box = '<span class="ansbox"></span>'
             rows.append(f'<tr class="tf"><td class="tf-s">' + zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1))
@@ -2335,7 +2516,7 @@ def ex_body_core(i, n, width, skip=False):
             lab = ps.get('label_zh') or ''
             paras = ps.get('zh') if isinstance(ps.get('zh'), list) else [ps.get('zh') or '']
             pic = ''.join(fig(p, 'ex-pic') for p in home.get(k, []))
-            out.append('<div class="passage">' + pic + (f'<p class="pslab">{hz(lab)}</p>' if lab else '')
+            out.append('<div class="passage">' + pic + (f'<p class="pslab">{hz(lab, size=S("stem"))}</p>' if lab else '')
                        + ''.join(zh(x, None, st, cls='para') for x in paras) + '<div class="clear"></div></div>')
         qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
         ans = as_list(i.get('answer'))
@@ -2436,7 +2617,7 @@ def ex_item(i, n, width, wide=False, top=''):
             sp = 14 if S('ruby') else 10
             head += f'<div class="kwn" style="height:{sp}mm;margin-bottom:-{sp}mm"></div>'
     body = body.replace(PRE, '')
-    return (f'<div class="ex kind-{esc(kind)}{" ex-split" if split else ""}" id="x{n}-{esc(i.get("n"))}">'
+    return (f'<div class="ex kind-{esc(kind)}{" ex-split" if split else ""}" data-ex="{esc(i.get("n"))}" id="x{n}-{esc(i.get("n"))}">'
             f'<div class="ex-top{tcls}">{top}{head}</div><div class="ex-b">' + body + '</div></div>')
 
 
@@ -2536,7 +2717,7 @@ def b_speaking(b, u, key=None):
     if key.endswith('c'):         # in a side-by-side pair: a short card that never breaks
         return '<div class="keepgrp">' + header('speaking', kept=False) + speak_card(b, u, key) + '</div>'
     # full width: unframed, so the model may run on to the next page between lines (L4)
-    return keep(header('speaking', kept=False), 30) + speak_card(b, u, key).replace('speakcard bx-keep', 'speakcard speak-free')
+    return keep(header('speaking', kept=False), 38 if S('ruby') else 30) + speak_card(b, u, key).replace('speakcard bx-keep', 'speakcard speak-free')
 
 
 def ican_box(b, key, cls=''):
@@ -2562,7 +2743,7 @@ def ican_box(b, key, cls=''):
 
 def b_ican(b, u=None, key=None):
     key = key or (f'ican{u["unit_number"]}' if u else 'icanback')
-    return keep(header('i_can', kept=False), 38 if S('ruby') else 26) + ican_box(b, key, 'ican-free')
+    return keep(header('i_can', kept=False), 43 if S('ruby') else 26) + ican_box(b, key, 'ican-free')
 
 
 def b_home(b, u):
@@ -2590,13 +2771,15 @@ def radical_corner(rc, n):
     """Radical corner (L18): one full-width panel on a fixed sub-grid: picture and radical at the left,
     the explanation and the family chips (four to a row, fixed width) at the right."""
     spot = ''.join(fig(p) for p in imgs(n, 'extension', lambda e: e['anchor'].startswith('radical corner')))
-    fam = ''.join(f'<span class="fchip">{hz(x.get("character"), "fc-g")}<span class="fc-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span>'
+    fam = ''.join(f'<span class="fchip">{hz(x.get("character"), "fc-g", beside=x.get("pinyin"))}<span class="fc-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span>'
                   f'<span class="fc-en" lang="en-AU">{esc(x.get("meaning_en"))}</span></span>' for x in rc.get('family') or [])
     radc = (f'<span class="radc{" top" if rc.get("radical") in TOP_RADICALS else ""}">'
-            f'<span class="hz" lang="zh-Hans">{esc(rc.get("radical"))}</span></span>')
-    return (f'<div class="radcell" id="rc{n}"><div class="rc-lab"><span lang="zh-Hans">部首</span> <span lang="en-AU">Radical corner</span></div>'
+            f'{part_html(rc.get("radical"))}</span>'
+            f'<div class="rc-name">{radical_name_html(rc.get("radical"))}</div>')
+    explain = '' if S('ruby') else zh(rc.get('explain_zh'), None, S('body') - 2)      # Books 1-2: English only
+    return (f'<div class="radcell" id="rc{n}"><div class="rc-lab">{furn("部首")} <span lang="en-AU">Radical corner</span></div>'
             f'<table class="rc-t"><tr><td class="rc-spot">{spot}</td><td class="rc-rad">{radc}</td>'
-            '<td class="rc-txt">' + zh(rc.get('explain_zh'), P(rc.get('explain_pinyin')), S('body') - 2) + en(rc.get('explain_en'), 'en-s')
+            '<td class="rc-txt">' + explain + en(rc.get('explain_en'), 'en-s')
             + f'<div class="fam">{fam}</div></td></tr></table></div>')
 
 
@@ -2621,7 +2804,7 @@ def b_extension(b, u):
         pics = imgs(n, 'extension', lambda e: e['anchor'].startswith('拓展阅读'))
         wide = [p for p in pics if G['IMAGES'][p]['placement'] == 'wide']
         out.append(f'<div class="ext-reading" id="er{n}">')
-        sub = (f'<div class="sub-h">{icon("book", "ic-h")}<span lang="zh-Hans">拓展阅读</span>'
+        sub = (f'<div class="sub-h">{icon("book", "ic-h")}{furn("拓展阅读")}'
                f'<span class="sub-en" lang="en-AU">Reading</span></div>')
         fr = [p for p in pics if p not in wide]
         late = plan(f'rpic-{n}') and fr and not wide
@@ -2660,12 +2843,13 @@ def b_extension(b, u):
         lo, cap = wgrid()
         nrows = min(cap, max(lo, plan(f'u{n}-wrows') or lo))
         more = (boxes((nrows - lo) * per, inner, wrap='tz-more') if nrows > lo else '')
-        out.append(f'<div class="wtask" id="w{n}"><div class="wkeep"><div class="sub-h">{icon("pencil", "ic-h")}<span lang="zh-Hans">拓展写作</span>'
+        out.append(f'<div class="wtask" id="w{n}"><div class="wkeep"><div class="sub-h">{icon("pencil", "ic-h")}{furn("拓展写作")}'
                    f'<span class="sub-en" lang="en-AU">Writing</span>{pill("读写")}</div>'
                    + zh(wt.get('zh'), P(wt.get('pinyin')), S('body')) + en(wt.get('en'), 'en-s')
                    + ('<div class="scaffold">' + ''.join(zh(s, None, S('home'), tag='span', cls='scf') for s in sc) + '</div>' if sc else '')
                    + boxes(lo * per, inner, wrap='tz-first') + '</div>' + more
-                   + en('写不完的，写在练习本上。 Finish in your exercise book if you need more room.', 'en-s wclose')
+                   + (zh('写不完的，写在练习本上。', None, S('body') - 2, cls='wclose') if S('ruby') else '')
+                   + en(('' if S('ruby') else '写不完的，写在练习本上。 ') + 'Finish in your exercise book if you need more room.', 'en-s wclose')
                    + '</div>')
     return ''.join(out)
 
@@ -2691,7 +2875,7 @@ def core_sentences_box(u):
     for item in cs:
         z_txt = (item.get('zh') or '').replace('__', '＿＿')
         py_txt = P(item.get('pinyin'))
-        ext_tag = (' <span class="cs-ext" lang="zh-Hans">（拓展）</span>'
+        ext_tag = (f' <span class="cs-ext">（{furn("拓展")}）</span>'
                    if item.get('is_extension') else '')
         note = item.get('pattern_note_en') or ''
         note_html = f'<div class="cs-note" lang="en-AU">{esc(note)}</div>' if note else ''
@@ -2709,7 +2893,7 @@ def core_sentences_box(u):
         rows.append(f'<tr><td class="cs-c">{left}</td><td class="cs-c">{right}</td></tr>')
     return (
         '<div class="cs-box">'
-        '<div class="cs-head"><span class="cs-hz" lang="zh-Hans">核心句型</span>'
+        '<div class="cs-head"><span class="cs-hz">' + furn('核心句型') + '</span>'
         '<span class="cs-hd-en" lang="en-AU"> · Key Sentences</span></div>'
         f'<table class="cs-grid">{"".join(rows)}</table>'
         '</div>'
@@ -2717,6 +2901,19 @@ def core_sentences_box(u):
 
 
 OP_STRIP = 80        # mm: the opener's strip of core characters, recite and 课文 titles
+
+
+def title_pinyin(z, cls):
+    """The pinyin line of a unit title, while the title holds a character not yet taught."""
+    return f'<div class="{cls}" lang="zh-Latn-pinyin">{esc(pinyin_line(z))}</div>' if any(need(z)) else ''
+
+
+def op_num(n):
+    z = f'第{cn_num(n)}课'
+    if not any(need(z)):
+        return f'<span class="op-num" lang="zh-Hans">{esc(z)}</span>'
+    return (f'<span class="op-num op-num2"><span class="on-p" lang="zh-Latn-pinyin">{esc(pinyin_line(z))}</span>'
+            f'<span class="on-z" lang="zh-Hans"{PYDONE}>{esc(z)}</span></span>')
 
 
 def opener(u):
@@ -2734,7 +2931,7 @@ def opener(u):
     cc = (B.get('characters_core') or {}).get('cards') or []
     rec = B.get('recite') or {}
     tx = B.get('text') or {}
-    chips = ''.join(f'<span class="op-chip hz" lang="zh-Hans">{esc(c["character"])}</span>' for c in cc)
+    chips = ''.join(f'<span class="op-chip">{hz(c["character"])}</span>' for c in cc)
     # DB-08: the title never wraps. The band is a fixed table (number · title · strip); the title steps
     # down from unit_zh only if its characters (1 em each) would not fit its cell.
     title_w = 180 - (S('op_circ') + 4) - OP_STRIP - 3
@@ -2742,13 +2939,13 @@ def opener(u):
     tsize = min(S('unit_zh'), math.floor(title_w / (nz * 0.3528) * 2) / 2)
     return (f'<div class="opener" id="u{n}"><div id="op{n}">'
             f'{art}'
-            f'<table class="op-band"><tr><td class="op-nc"><span class="op-num" lang="zh-Hans">第{cn_num(n)}课</span></td>'
-            f'<td class="op-titles"><div class="op-zh" lang="zh-Hans" style="font-size:{tsize}pt">{esc(u.get("title_zh"))}</div>'
+            f'<table class="op-band"><tr><td class="op-nc">{op_num(n)}</td>'
+            f'<td class="op-titles">{title_pinyin(u.get("title_zh"), "op-py")}<div class="op-zh" lang="zh-Hans"{PYDONE if S("ruby") else ""} style="font-size:{tsize}pt">{esc(u.get("title_zh"))}</div>'
             f'<div class="op-en" lang="en-AU">{esc(u.get("title_en"))}</div></td>'
             f'<td class="op-strip"><div class="op-row">{icon("tian", "ic-s")}{chips}</div>'
-            f'<div class="op-row">{icon("seal", "ic-s")}{hz(rec.get("title_zh"), "op-t")}'
+            f'<div class="op-row">{icon("seal", "ic-s")}{hz(rec.get("title_zh"), "op-t", S("body"))}'
             f'<span class="op-te" lang="en-AU">{esc(rec.get("title_en"))}</span></div>'
-            f'<div class="op-row">{icon("book", "ic-s")}{hz(tx.get("title_zh"), "op-t")}</div></td></tr></table>'
+            f'<div class="op-row">{icon("book", "ic-s")}{hz(tx.get("title_zh"), "op-t", S("body"))}</div></td></tr></table>'
             f'{core_sentences_box(u)}'
             f'</div></div>')
 
@@ -2786,7 +2983,8 @@ def render_unit(u):
         fn = BLOCKS.get(t)
         if fn:
             # .block resets the running 'continued' label; .cend clears it again where the block ends
-            out.append(f'<div class="block b-{esc(t)}" id="b{n}-{esc(t)}"><div class="cstart"></div>' + fn(b, u) + '<div class="cend"></div></div>')
+            flow = ' flow' if t == 'recite' and plan(f'recflow-{n}') == 1 else ''
+            out.append(f'<div class="block b-{esc(t)}{flow}" id="b{n}-{esc(t)}"><div class="cstart"></div>' + fn(b, u) + '<div class="cend"></div></div>')
         k += 1
     out.append('</section>')
     return '\n'.join(out)
@@ -2795,23 +2993,31 @@ def render_unit(u):
 # --------------------------------------------------------------------------
 # Cover, imprint, front matter (§6, §11)
 # --------------------------------------------------------------------------
+def series_line():
+    if not S('ruby'):
+        return esc(SERIES_LINE)
+    z, e = SERIES_LINE.split('　')
+    return f'<span{PYDONE}>{esc(z)}</span> <span class="cv-series-py" lang="zh-Latn-pinyin">{esc(FURN_PY[z])}</span>　{esc(e)}'
+
+
 def ruby_word(pairs, cls=''):
-    return ''.join(f'<ruby class="{cls}"><rb>{esc(z)}</rb><rt>{esc(p)}</rt></ruby>' for z, p in pairs)
+    return ''.join(f'<ruby class="{cls}"><rb{PYDONE if S("ruby") else ""}>{esc(z)}</rb><rt>{esc(p)}</rt></ruby>' for z, p in pairs)
 
 
 def cover():
+    r5.CURRENT_UNIT[0] = 0
     c = G['CFG']
     child = ''.join(fig(p, 'cover-child') for p in imgs(0, 'cover'))
     tpy = ''.join(f'<td class="cv-tpy" lang="zh-Latn-pinyin">{esc(p)}</td>' for _, p in c['title'])
-    tzh = ''.join(f'<td class="cv-tzh">{esc(z)}</td>' for z, _ in c['title'])
+    tzh = ''.join(f'<td class="cv-tzh"{PYDONE if S("ruby") else ""}>{esc(z)}</td>' for z, _ in c['title'])
     school_zh = (ruby_word(SCHOOL_ZH, 'cv-r') if G['BOOK'] <= 2 else esc(''.join(z for z, _ in SCHOOL_ZH)))
     return (f'<section class="cover" id="cover"><div class="cv-ground"></div><div class="cv-lines"></div><div class="cv-glow"></div>'
             f'<div class="cv-school"><div class="cv-school-en" lang="en-AU">{esc(SCHOOL_EN)}</div>'
             f'<div class="cv-school-zh" lang="zh-Hans">{school_zh}</div></div>'
-            f'<div class="cv-pig"><div class="cv-glyph" lang="zh-Hans">{esc(c["pigment"])}</div>'
+            f'<div class="cv-pig"><div class="cv-glyph" lang="zh-Hans"{PYDONE if S("ruby") else ""}>{esc(c["pigment"])}</div>'
             f'<div class="cv-pig-py" lang="zh-Latn-pinyin">{esc(c["pig_py"])}</div><div class="cv-pig-en" lang="en-AU">{esc(c["pig_en"])}</div></div>'
             f'<div class="cv-window">{child}</div>'
-            f'<div class="cv-titleblock"><div class="cv-series" lang="zh-Hans">{esc(SERIES_LINE)}</div>'
+            f'<div class="cv-titleblock"><div class="cv-series" lang="zh-Hans">{series_line()}</div>'
             f'<table class="cv-title" lang="zh-Hans"><tr>{tpy}</tr><tr>{tzh}</tr></table>'
             f'<div class="cv-sub" lang="en-AU">{esc(c["subtitle"])}</div>'
             f'<div class="cv-en" lang="en-AU">{esc(COVER_EN)}</div></div>'
@@ -2825,9 +3031,9 @@ def imprint():
     c = G['CFG']
     bd = G['BD']
     return (f'<section class="fm imprint">'
-            f'<div class="imp-mark"><span lang="zh-Hans">{esc(c["pigment"])}</span></div>'
-            f'<div class="imp-title" lang="zh-Hans">{esc(G["D"].get("series_title_zh", "中文课本"))} {esc(c["book_zh"])} · '
-            f'{esc(bd.get("band_name_zh"))}</div>'
+            f'<div class="imp-mark"><span lang="zh-Hans"{PYDONE if S("ruby") else ""}>{esc(c["pigment"])}</span></div>'
+            f'<div class="imp-title">{furn(G["D"].get("series_title_zh", "中文课本"))} {furn(c["book_zh"])} · '
+            f'{furn(bd.get("band_name_zh"))}</div>'
             f'<div class="imp-en" lang="en-AU">{esc(c["book_en"])} · {esc(bd.get("band_name_en"))} · {esc(c["subtitle"])}</div>'
             f'<dl class="imp-dl" lang="en-AU">'
             f'<dt>School</dt><dd>{esc(SCHOOL_EN)}, Melbourne, Victoria</dd>'
@@ -2841,7 +3047,7 @@ def imprint():
 
 def fm_head(z, e, sid=None):
     i = f' id="{sid}"' if sid else ''
-    return keep(f'<div class="fm-h"{i}><span class="fm-zh" lang="zh-Hans">{esc(z)}</span> '
+    return keep(f'<div class="fm-h"{i}><span class="fm-zh" lang="zh-Hans"{PYDONE if furn_py(z) else ""}>{esc(z)}</span>{furn_py(z)} '
                 f'<span class="fm-en" lang="en-AU">{esc(e)}</span></div>')
 
 
@@ -2865,7 +3071,7 @@ def front_matter():
     meet = next((v for k, v in fms.items() if k.startswith('meet-the-children')), None)
     sec = ['<section class="fm fm-new">']
     if meet:
-        names = ''.join(f'<span class="mname"><span class="hz" lang="zh-Hans">{esc(x)}</span>'
+        names = ''.join(f'<span class="mname">{hz(x, beside=G["NAME_PY"].get(x, ""))}'
                         f'<span class="mn-py" lang="zh-Latn-pinyin">{esc(G["NAME_PY"].get(x, ""))}</span></span>' for x in MEET_NAMES)
         sec.append(fm_head('认识一下', 'Meet the children') + fig(meet, 'wide-pic') + f'<div class="mnames">{names}</div>')
     ds = fm.get('dear_student') or {}
@@ -2885,7 +3091,7 @@ def front_matter():
     sec = ['<section class="fm fm-flow">']
     if cv:
         rows = ''.join(f'<tr><td class="cv-ic">{icon(CONV_ICON[x["zh"]], "ic-h") if x.get("zh") in CONV_ICON else ""}</td>'
-                       f'<td class="cv-zh">{zh(x.get("zh"), None, S("body"))}</td><td class="cv-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</td>'
+                       f'<td class="cv-zh">{zh(x.get("zh"), None, S("body"), beside=x.get("pinyin"))}</td><td class="cv-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</td>'
                        f'<td class="cv-en" lang="en-AU">{esc(x.get("en"))}</td></tr>' for x in cv)
         # L9 (layout review 2): the marks the layout adds are keyed here with the same graphics
         rows += (f'<tr><td class="cv-ic"></td><td class="cv-zh">{pill("听说")}</td><td class="cv-py" lang="zh-Latn-pinyin">tīng shuō</td>'
@@ -2901,7 +3107,7 @@ def front_matter():
                  '<td class="cv-en" lang="en-AU">Must know. A star beside a word in the word list marks a word you must know.</td></tr>')
         sec.append(fm_head('怎么用这本书', 'How to use this book') + f'<table class="conv-t">{rows}</table>')
     if ip:
-        grid = ''.join(f'<span class="icell"><span class="ic-g hz" lang="zh-Hans">{esc(x.get("zh"))}</span>'
+        grid = ''.join(f'<span class="icell">{hz(x.get("zh"), "ic-g", beside=x.get("pinyin"))}'
                        f'<span class="ic-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span></span>' for x in ip.get('rows') or [])
         # after the pinyin page (Book 1), so the front matter packs into whole pages (L16)
         instr = ('<section class="fm fm-flow"><div class="instr keepgrp">' + fm_head(ip.get('title_zh'), ip.get('title_en'))
@@ -2935,11 +3141,13 @@ def front_matter():
     rows = []
     for r in ct:
         n = r.get('unit_number')
-        chips = ''.join(f'<span class="op-chip sm hz" lang="zh-Hans">{esc(c)}</span>' for c in r.get('core_characters') or [])
+        chips = ''.join(f'<span class="ct-chip"><span class="op-chip sm">{hz(c, beside=G["CARD_PY"].get(c))}</span>'
+                        + (f'<span class="ct-cp" lang="zh-Latn-pinyin">{esc(G["CARD_PY"].get(c))}</span>' if any(need(c)) else '') + '</span>'
+                        for c in r.get('core_characters') or [])
         rows.append(f'<tr><td class="ct-n"><span class="ucirc">{n}</span></td>'
-                    f'<td class="ct-t"><div class="ct-tz" lang="zh-Hans">{esc(r.get("title_zh"))}</div><div class="ct-te" lang="en-AU">{esc(r.get("title_en"))}</div></td>'
-                    f'<td class="ct-x"><div>{icon("book", "ic-s")}{hz(r.get("text_title_zh"))}</div>'
-                    f'<div>{icon("seal", "ic-s")}{hz(r.get("recite_zh"))} <span class="en-xs" lang="en-AU">{esc(r.get("recite_en"))}</span></div></td>'
+                    f'<td class="ct-t"><div class="ct-tz" lang="zh-Hans"{PYDONE if S("ruby") else ""}>{esc(r.get("title_zh"))}</div>{title_pinyin(r.get("title_zh"), "ct-tp")}<div class="ct-te" lang="en-AU">{esc(r.get("title_en"))}</div></td>'
+                    f'<td class="ct-x"><div>{icon("book", "ic-s")}{hz(r.get("text_title_zh"), size=11)}</div>'
+                    f'<div>{icon("seal", "ic-s")}{hz(r.get("recite_zh"), size=11)} <span class="en-xs" lang="en-AU">{esc(r.get("recite_en"))}</span></div></td>'
                     f'<td class="ct-c">{chips}</td></tr>')
     # the contents is a page of its own straight after the imprint, never split (L16)
     out.insert(2, '<section class="fm contents">' + fm_head('目录', 'Contents') + '<table class="toc">' + ''.join(rows) + '</table></section>')
@@ -2950,7 +3158,8 @@ def front_matter():
 # Back matter (§11)
 # --------------------------------------------------------------------------
 def back_review(rv):
-    out = ['<section class="back backreview" id="back">', fm_head(rv.get('title_zh'), rv.get('title_en'))]
+    r5.CURRENT_UNIT[0] = 9
+    out = ['<section class="back backreview" id="back" data-backmatter="1">', fm_head(rv.get('title_zh'), rv.get('title_en'))]
     # the review picture sits inside the review box (L18, layout review 2), not across its header
     pics = ''.join(fig(p, 'fr') for p in imgs(0, 'back_matter'))
     for b in rv.get('blocks') or []:
@@ -2958,7 +3167,7 @@ def back_review(rv):
         note = zh(b.get('note_zh'), P(b.get('note_pinyin')), S('body')) + en(b.get('note_en'), 'en-s') if b.get('note_zh') else ''
         if t == 'review':
             out.append('<div class="block"><div class="cstart"></div>' + header('review') + '<div class="box-tint review">' + pics
-                       + char_circles(b.get('read_chars') or [], cls='rcirc rv')
+                       + char_circles(b.get('read_chars') or [], cls='rcirc rv') + sight_row(b.get('recognise_chars'))
                        + '<div class="say">' + say_table(b.get('say_prompts') or []) + '</div>')
             ft = b.get('find_task')
             if ft:
@@ -2983,7 +3192,7 @@ def back_review(rv):
             st = b.get('say_task') or {}
             def vr_chips(ws_):
                 # run 6b (L18): the word chips of a unit in balanced rows, none alone on a row (B1 p142)
-                parts = [f'<span class="chip">{hz(w.get("word"))}<span class="chip-py" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</span></span>'
+                parts = [f'<span class="chip">{hz(w.get("word"), beside=w.get("pinyin"))}<span class="chip-py" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</span></span>'
                          for w in ws_]
                 wd = [max(label_mm(w.get('word'), 11), py_mm(w.get('pinyin') or '', S('voc_py'))) + 3.4 + 1 for w in ws_]
                 return join_rows(parts, balanced_rows(wd, (W('full') - 5) / 2 - 1))
@@ -3005,32 +3214,32 @@ def appendix(ap):
                 + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table>')
 
     def h2(z, e):
-        return keep(f'<h2 class="apx-h"><span lang="zh-Hans">{esc(z)}</span> <span class="en-h" lang="en-AU">{esc(e)}</span></h2>')
+        return keep(f'<h2 class="apx-h">{furn(z)} <span class="en-h" lang="en-AU">{esc(e)}</span></h2>')
 
     def th(z):
-        return f'<span lang="zh-Hans">{esc(z)}</span>'
+        return furn(z)
     out = ['<section class="back appendix">', fm_head('附录', 'Appendix')]
     for key, z, e in (('core_characters', '会写的字（核心）', 'Core characters'),
                       ('extension_characters', '会写的字（拓展）', 'Extension characters')):
         items = ap.get(key) or []
         if items:
             out.append(h2(z, e) + '<div class="apx-cols">' + tbl(['#', th('字'), 'pinyin', 'English', th('画'), th('部首'), th('课')], [
-                [esc(x.get('n')), hz(x.get('character'), 'apx-zh'), f'<span lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span>',
-                 f'<span lang="en-AU">{esc(x.get("meaning_en"))}</span>', esc(x.get('strokes')), hz(x.get('radical')), esc(x.get('unit'))]
+                [esc(x.get('n')), hz(x.get('character'), 'apx-zh', beside=x.get('pinyin')), f'<span lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span>',
+                 f'<span lang="en-AU">{esc(x.get("meaning_en"))}</span>', esc(x.get('strokes')), part_html(x.get('radical')), esc(x.get('unit'))]
                 for x in items]) + '</div>')
     rc = ap.get('recognise_characters') or []
     if rc:
-        by = collections.OrderedDict()
-        for x in rc:
-            by.setdefault(x.get('unit'), []).append(x.get('character'))
-        out.append(h2('会认的字', 'Characters to recognise') + tbl([th('课'), th('字')], [
-            [esc(k), ' '.join(f'<span class="apx-rc">{hz(c, "apx-zh")}<span class="apx-py" lang="zh-Latn-pinyin">{esc(G["READING"].get(c, ""))}</span></span>' for c in v)]
-            for k, v in by.items()], 'apx apx-rec'))
+        py = lambda t: f'<span lang="zh-Latn-pinyin">{esc(t)}</span>'
+        out.append(h2('会认的字', 'Characters to recognise') + '<div class="apx-cols">' + tbl([th('字'), 'pinyin', th('词'), 'pinyin', th('课')], [
+            [hz(x.get('character'), 'apx-zh', beside=x.get('pinyin') or G['CARD_PY'].get(x.get('character'))),
+             py(x.get('pinyin') or G['CARD_PY'].get(x.get('character'), '')),
+             hz(x.get('word'), 'apx-zh', beside=x.get('word_pinyin')), py(x.get('word_pinyin') or ''), esc(x.get('unit'))]
+            for x in rc], 'apx apx-rec') + '</div>')
     vi = ap.get('vocabulary_index') or []
     if vi:
         out.append(h2('词语索引', 'Word index') + '<div class="apx-cols">' + tbl([th('词'), 'pinyin', 'English', '', th('课')], [
-            [hz(x.get('word'), 'apx-zh'), f'<span lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span>',
-             f'<span lang="en-AU">{esc(x.get("meaning_en"))}</span>', ext_badge() if x.get('tier') == 'L' else '',
+            [hz(x.get('word'), 'apx-zh', beside=x.get('pinyin')), f'<span lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span>',
+             f'<span lang="en-AU">{esc(x.get("meaning_en"))}</span>', ext_mark() if x.get('tier') == 'L' else '',
              esc(', '.join(str(k) for k in x.get('units') or []))] for x in vi], 'apx apx-voc') + '</div>')
     po = ap.get('poems') or []
     if po:
@@ -3040,7 +3249,7 @@ def appendix(ap):
     rcs = ap.get('radical_corners') or []
     if rcs:
         out.append(h2('部首', 'Radical corners') + tbl([th('课'), th('部首'), th('同族字')], [
-            [esc(x.get('unit')), hz(x.get('radical'), 'apx-zh'), ' '.join(hz(c, 'apx-zh') for c in x.get('family') or [])] for x in rcs]))
+            [esc(x.get('unit')), part_html(x.get('radical'), 'apx-zh') + ' ' + radical_name_html(x.get('radical'), en_too=False), ' '.join(hz(c, 'apx-zh') for c in x.get('family') or [])] for x in rcs]))
     tot = ap.get('totals') or {}
     rows = [[hz(TOTAL_LABEL[k][0]), f'<span lang="en-AU">{esc(TOTAL_LABEL[k][1])}</span>', esc(v)]
             for k, v in tot.items() if k in TOTAL_LABEL]
@@ -3053,10 +3262,9 @@ def appendix(ap):
 # --------------------------------------------------------------------------
 # CSS
 # --------------------------------------------------------------------------
-# Local Simplified Kai font bundled in textbooks/design/fonts/ (preferred),
-# falling back to mainland GB/SC fonts rather than AR PL UKai CN (which renders
-# traditional-looking strokes for characters such as 填). Never use base LXGW WenKai.
-KAI = '"CFCSKai", "FZKai-Z03S", "FZKai-Z03", "STKaiti", "KaiTi", "LXGW WenKai GB", "Source Han Serif SC", "Noto Serif CJK SC", serif'
+# The CFCS kai font is LXGW WenKai (John, 28 Dec 2026), bundled in textbooks/design/fonts/ with its licence. Its
+# file name is one constant shared with the reading edition: KAI_FONT_FILE in ../render_r5.py.
+KAI = '"CFCSKai", "KaiTi", "STKaiti", serif'
 SONG = '"Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "WenQuanYi Zen Hei", serif'
 HEI = '"Source Han Sans SC", "Noto Sans CJK SC", "WenQuanYi Zen Hei", sans-serif'
 PY = '"Andika", "Andika New Basic", "Inter", "DejaVu Sans", "Noto Sans CJK SC", sans-serif'
@@ -3064,31 +3272,13 @@ ENH = '"Nunito", "Inter", "DejaVu Sans", "Noto Sans CJK SC", sans-serif'
 NUM = '"Schibsted Grotesk", "Inter", "Noto Sans CJK SC", sans-serif'
 
 
-def kai_family():
-    """The Kai stack for this run. A comparison run (--kai-font ukai) puts AR PL UKai CN at the head,
-    then the normal stack: on this system UKai is installed, and any glyph it lacks still reaches CFCSKai."""
-    return '"AR PL UKai CN", ' + KAI if G.get('KAI_PROBE') == 'ukai' else KAI
-
-
 def kai_font_face_css():
-    """Emit @font-face for a locally bundled Simplified Chinese Kai font if present."""
-    if G.get('KAI_PROBE') == 'ukai':
-        return ''       # the comparison run uses the installed AR PL UKai CN family directly, not CFCSKai
-    fonts_dir = os.path.join(HERE, 'fonts')
-    candidates = [
-        ('FZKai-Z03S.ttf', 'truetype'),
-        ('FZKai-Z03.ttf', 'truetype'),
-        ('KaiTi.ttf', 'truetype'),
-        ('simkai.ttf', 'truetype'),
-        ('LXGWWenKaiGB-Regular.ttf', 'truetype'),
-    ]
-    for fname, fmt in candidates:
-        fpath = os.path.join(fonts_dir, fname)
-        if os.path.isfile(fpath):
-            url = 'file://' + fpath.replace('\\', '/')
-            return (f'@font-face {{ font-family: "CFCSKai"; src: url("{url}") format("{fmt}"); '
-                    f'font-weight: normal; font-style: normal; }}\n')
-    return ''
+    """The @font-face of the CFCS kai font; every learnable character is set in it, so a missing file stops the render."""
+    path = os.path.join(HERE, 'fonts', r5.KAI_FONT_FILE)
+    if not os.path.isfile(path):
+        sys.exit(f'kai font not found: {os.path.relpath(path, TB)} (KAI_FONT_FILE in render_r5.py)')
+    return (f'@font-face {{ font-family: "CFCSKai"; src: url("../fonts/{r5.KAI_FONT_FILE}") format("truetype"); '
+            'font-weight: normal; font-style: normal; }\n')
 
 
 def enb():
@@ -3096,26 +3286,39 @@ def enb():
             else '"Source Serif 4", "DejaVu Serif", "Liberation Serif", "Noto Serif CJK SC", serif')
 
 
+NUM_PY = ['', 'yī', 'èr', 'sān', 'sì', 'wǔ', 'liù', 'qī', 'bā']
+
+
 def page_css():
     c, bd = G['CFG'], G['BD']
-    verso = f'{c["book_zh"]} · {bd.get("band_name_zh", "")} {bd.get("band_name_en", "")}'
+    # Books 1-2: the running heads carry their pinyin after the Chinese (a margin box takes no ruby)
+    def hp(z, unit):
+        r5.CURRENT_UNIT[0] = unit
+        return f'{z} {FURN_PY.get(z) or pinyin_line(z)}' if any(need(z)) else z
+    HF = f'"Andika", {HEI}' if S('ruby') else HEI
+
+    def verso_at(n):
+        return f'{hp(c["book_zh"], n)} · {hp(bd.get("band_name_zh", ""), n)} {bd.get("band_name_en", "")}'
     folio = (f'content: counter(page); width: 7mm; height: 7mm; border-radius: 3.5mm; text-align: center; '
              f'font: 800 9pt/7mm {ENH}; color: {NEUTRAL["ink"]}; background: {c["at"]}; margin-top: 1mm;')
-    head = f'vertical-align: top; padding-top: 6.2mm; font: 8.5pt {HEI};'
+    head = f'vertical-align: top; padding-top: 6.2mm; font: 8.5pt {HF};'
     # L15: on every page a block runs onto, the inside corner of the head line names the block and 续.
     # string(cont, start) is the label of the block open at the top of the page; a block starting at
     # the page top resets it (see .block, .cmark, .cend below).
-    cont = f'content: string(cont, start); color: {c["ac"]}; vertical-align: top; padding-top: 6.2mm; font: bold 8.5pt {HEI};'
+    cont = f'content: string(cont, start); color: {c["ac"]}; vertical-align: top; padding-top: 6.2mm; font: bold 8.5pt {HF};'
     out = []
     for u in bd['units']:
         n = u['unit_number']
-        recto = f'第 {n} 课 · {u.get("title_zh", "")}  {u.get("title_en", "")}'
+        kz = hp(f'第 {n} 课', n).replace(f' {n} kè', f'-{NUM_PY[n]} kè')
+        recto = f'{kz} · {hp(u.get("title_zh", ""), n)}  {u.get("title_en", "")}'
+        verso = verso_at(n)
         out.append(f'@page u{n}:left {{ @top-left {{ content: "{verso}"; color: {NEUTRAL["soft"]}; {head} }}'
                    f' @top-right {{ {cont} text-align: right; }} @bottom-left {{ {folio} }} }}')
         out.append(f'@page u{n}:right {{ @top-right {{ content: "{recto}"; color: {c["ad"]}; {head} }}'
                    f' @top-left {{ {cont} text-align: left; }} @bottom-right {{ {folio} }} }}')
         out.append(f'@page :nth(1 of u{n}) {{ margin: 0 15mm 15mm 15mm; @top-left {{ content: none; }} @top-right {{ content: none; }} }}')
         out.append(f'.unit.u{n} {{ page: u{n}; }}')
+    verso = verso_at(9)
     # back matter (layout review 3, L15): the same ▍block（续） label on every page a review block continues onto
     out.append(f'@page back:left {{ @top-left {{ content: "{verso}"; color: {NEUTRAL["soft"]}; {head} }}'
                f' @top-right {{ {cont} text-align: right; }} @bottom-left {{ {folio} }} }}')
@@ -3141,7 +3344,9 @@ def page_css():
             else:
                 out.append(f'#{css_id(i)} {{ margin-bottom: {base.get(i[0], 0) + v}mm !important; }}')
     for t, (z, e, _) in HEAD.items():
-        out.append(f'.cm-{t} {{ string-set: cont "▍{z}（续） {e}, continued"; }}')
+        r5.CURRENT_UNIT[0] = 0
+        lab = f'▍{z} {FURN_PY.get(z) or pinyin_line(z)} · {e}, continued' if S('ruby') else f'▍{z}（续） {e}, continued'
+        out.append(f'.cm-{t} {{ string-set: cont "{lab}"; }}')
     return '\n'.join(out)
 
 
@@ -3165,7 +3370,6 @@ def css():
              ac=c['ac'], ad=c['ad'], at=c['at'], at2=c['at2'], ar=c['ar'], **{k: v for k, v in s.items() if not isinstance(v, (tuple, bool))})
     d['cellmm'] = s['cell']
     d['cellw'] = s['cell'] + 3
-    d['KAI'] = kai_family()
     d['hzi'] = '1.25em' if G['BOOK'] <= 2 else '1.2em'       # Chinese inside English: one step larger (L11)
     d['hzi_min'] = 10 if G['BOOK'] <= 2 else 9
     d['tab_en_s'] = round(s['tab_en'] - 1.5, 1)
@@ -3178,7 +3382,8 @@ def css():
     # about .35 em of the numeral below the circle's centre)
     d['ncirc_va'] = f'{round(0.38 * s["prompt"] * 0.3528 - 0.35 * s["ncirc_pt"] * 0.3528, 2)}mm'
     d['imp_top'] = 168
-    d['toc_pad'] = 8 if G['BOOK'] <= 2 else 7
+    d['sg_w'] = round(180 - 2 * s['pad'] - .7 + 2.4, 1)      # the panel's inner width and the outer spacing it takes back
+    d['toc_pad'] = 4.5 if G['BOOK'] <= 2 else 7       # round 10: the pinyin lines take the rest of the row
     d['cc_cols'] = 2 if G['BOOK'] <= 2 else 3      # Book 3–4 cards: the text in three balanced columns
     d['cw'] = (180 - 4 * (s['cards'] - 1)) / s['cards']
     d['side'] = 52 if s['cards'] == 2 else 28
@@ -3221,10 +3426,22 @@ table { border-collapse: collapse; } td, th { vertical-align: top; padding: 0; }
 .en-xs { font-size: %(home_en)spt; line-height: 1.25; }
 .pyl { font-family: %(PY)s; font-size: 8.5pt; color: %(soft)s; }
 .rp { line-height: 1.1; }
-.rp .rw { display: inline-block; text-align: center; vertical-align: baseline; text-indent: 0; padding-bottom: .12em; }
+.rw { display: inline-block; text-align: center; vertical-align: baseline; text-indent: 0; padding-bottom: .12em; line-height: 1.1; }
 .rgap { display: inline-block; height: 1px; }
-.rp .rt { display: block; font-family: %(PY)s; color: %(soft)s; line-height: 1.2; white-space: nowrap; text-indent: 0; padding: 0 .15em; }
-.rp .rb { display: block; font-family: %(KAI)s; white-space: nowrap; line-height: 1.2; text-indent: 0; }
+.rw .rt { display: block; font-family: %(PY)s; font-size: 7.5pt; font-weight: normal; color: %(soft)s; line-height: 1.2; white-space: nowrap; text-indent: 0; padding: 0 .15em; }
+.rw .rb { display: block; white-space: nowrap; line-height: 1.2; text-indent: 0; }
+.rp .rb { font-family: %(KAI)s; }
+/* round 10: pinyin in the furniture. After a heading or label (.fpy, .tab-py); over the characters of a small tag
+   (.rw-tag); after Chinese quoted in an English sentence (.epy), where a ruby would open the line */
+.fpy { font: 7.5pt %(PY)s; color: %(soft)s; letter-spacing: 0; text-transform: none; }
+.tab-py { font: 9pt/7mm %(PY)s; color: #fff; margin-left: .8mm; letter-spacing: 0; }
+.rw-tag { padding-bottom: 0; vertical-align: middle; }
+.zh > .pill, .zh > .badge-ext { vertical-align: 1mm; }
+.rw-tag .rt { font-size: 7.5pt; line-height: 1.05; padding: 0; color: inherit; }
+.rw-tag .rb { line-height: 1.1; }
+.epy { font-family: %(PY)s; font-size: 7.5pt; font-style: normal; font-weight: normal; color: %(ad)s; }
+.rw-tz { display: block; position: absolute; left: 0; right: 0; top: 0; bottom: 0; padding: 0; z-index: 3; }
+.rw-tz .rt { position: absolute; left: 0; right: 0; top: .1mm; padding: 0; line-height: 1; }
 .nw { white-space: nowrap; }
 .hzi { font-size: %(hzi)s; line-height: 1; }      /* run 6b: a larger Kai run inside English does not open its line (even leading; card text as measured) */
 /* run 6b (L10/L11): Latin inside learner Chinese never prints in Kai's own Latin: pinyin in the pinyin face,
@@ -3320,6 +3537,7 @@ ol.stems > li > .tzrows.tz-out { margin-left: -%(subind)smm; }
 .pill .ic-s { color: %(ad)s; width: 3.2mm; height: 3.2mm; margin-right: .6mm; }
 .badge-ext { display: inline-block; border-radius: .6mm; padding: 0 1.4mm; border: .6pt dashed %(ink)s; color: %(ink)s; background: #fff;
              font: %(label)spt/1.45 %(HEI)s; white-space: nowrap; vertical-align: .25mm; margin-left: 1mm; text-indent: 0; }
+.badge-i { padding: 0 .3mm; margin-left: 0; } .badge-i .ic-s { margin-right: 0 !important; }
 .badge-ext .ic-s { color: %(ink)s; width: 3.2mm; height: 3.2mm; margin-right: .6mm; }
 .stn { display: inline-block; width: %(subind)smm; text-indent: 0; font: 800 %(stn_pt)spt/1 %(ENH)s; color: %(ad)s; }
 .sn { display: inline-block; width: %(subind)smm; text-indent: 0; font: bold 9pt %(ENH)s; color: %(ad)s; white-space: nowrap; }
@@ -3354,6 +3572,9 @@ td.op-nc { width: %(op_nc_w)smm; padding-right: 4mm; }
 .op-num { display: block; width: %(op_circ)smm; height: %(op_circ)smm; border-radius: 50%%; background: %(ac)s; color: #fff; text-align: center;
           font: 900 %(ncirc_pt)spt/%(op_circ)smm %(SONG)s; font-size: 13pt; }
 .op-zh { font: 900 %(unit_zh)spt/1.15 %(SONG)s; color: %(ad)s; white-space: nowrap; }
+.op-py { font: 11pt/1.1 %(PY)s; color: %(soft)s; white-space: nowrap; }
+.op-num.op-num2 { line-height: 1.1; padding-top: 4.6mm; }
+.on-p { display: block; font: 8pt/1.1 %(PY)s; } .on-z { display: block; font-size: 13pt; line-height: 1.15; }
 .op-en { font: 800 %(unit_en)spt %(ENH)s; color: %(ink)s; }
 td.op-titles { padding-right: 3mm; }
 td.op-strip { width: %(op_strip)smm; }
@@ -3397,7 +3618,10 @@ table.say-3 td { width: 33.3%%; padding: 0 0 0 2mm; } table.say-3 td:first-child
           break-inside: avoid; page-break-inside: avoid; }
 
 /* recite */
-.recite-section { break-before: page; page-break-before: always; }
+/* the break sits on the block, not on the section inside it: a review that ends within the block gap of the page
+   foot pushed the block's empty start marker to the next page, which stayed blank (round 10) */
+.unit > .b-recite { break-before: page; page-break-before: always; }
+.unit > .b-recite.flow { break-before: auto; page-break-before: auto; }
 .recite-p { background: %(at)s; border: .75pt solid %(ar)s; border-radius: 2.5mm; break-inside: auto; }
 .rp-mid { padding: 0 %(pad)smm %(pad)smm; break-inside: avoid; page-break-inside: avoid; }
 .rp-mid .apprec { margin: 0; }
@@ -3447,6 +3671,7 @@ td.cc-cellw { width: %(cellw)smm; padding-right: 3mm; }
 .ety-lab, .ex-lab { display: inline-block; font: %(label)spt/1.45 %(HEI)s; color: %(ad)s; background: %(at)s; border-radius: 1.5mm; padding: 0 1.2mm; margin-right: 1.2mm; white-space: nowrap; text-indent: 0; vertical-align: .3mm; }
 .ety-lab .ic-s { width: 3mm; height: 3mm; }
 .ety-en { font-size: %(ety_en)spt; line-height: 1.3; margin: .3mm 0 0; }
+.ety .ety-en { margin: 0; line-height: 1.35; }
 .cc-row { margin: 1mm 0 0; line-height: 1.35; }
 .cmp { margin: 0 1.5mm 0 0; }
 .cmp-w, .cmp-py { white-space: nowrap; }
@@ -3466,7 +3691,29 @@ td.cc-cellw { width: %(cellw)smm; padding-right: 3mm; }
 .trace-ex { margin: 1mm 0 .5mm; }
 .recog { border: 1pt dashed %(ar)s; border-radius: 2.5mm; padding: %(pad)smm; background: %(paper2)s; break-inside: avoid; margin: 0 0 1mm; }
 .recog-h { font: bold 10pt %(HEI)s; color: %(ad)s; margin-bottom: 1.5mm; }
+.recog-h .ic-h { margin-right: 1.2mm; }
 .recog-en { font: %(label)spt %(ENH)s; color: %(soft)s; margin-left: 2mm; font-weight: normal; }
+/* 认一认 cards (round 10): the reading over the character, then a word it is met in */
+table.sgrid { width: %(sg_w)smm; table-layout: fixed; border-collapse: separate; border-spacing: 1.2mm; margin: -1.2mm; }
+table.sgrid td.sg { background: #fff; border: .5pt solid %(ar)s; border-radius: 2mm; text-align: center; padding: .8mm .4mm 1mm; }
+.sg-p { display: block; font: %(rec_py)spt/1.15 %(PY)s; color: %(soft)s; }
+.sg-c { display: block; font-size: %(rec_g)spt; line-height: 1.15; }
+.sg-w { border-top: .4pt solid %(ar)s; margin: .7mm 1mm 0; padding-top: .7mm; }
+.sg-wp { display: block; font: 7.5pt/1.15 %(PY)s; color: %(soft)s; }
+.sg-wz { display: block; line-height: 1.15; }
+.sg-we { display: block; font: 7.5pt/1.15 %(ENB)s; color: %(soft)s; margin-top: .3mm; overflow-wrap: break-word; }
+/* the review's sight row: characters met by sight before, without readings */
+.sight { margin: .5mm 0 0; }
+.sight-h { margin-bottom: .8mm; line-height: 1.25; }
+.sight-l { font: %(home_en)spt %(ENB)s; color: %(soft)s; margin-left: 2.5mm; }
+.sgt { display: inline-block; width: 8.4mm; height: 8.4mm; line-height: 8.2mm; text-align: center; font-size: 16pt; background: #fff;
+       border: .5pt dashed %(ac)s; border-radius: 1.2mm; margin: 0 1mm 1mm 0; vertical-align: top; }
+/* a radical and its name */
+.cc-rad { margin: 0 0 .8mm; line-height: 1.35; }
+.cc-rad .rn-g { font-size: 11pt; line-height: 1; }
+.rn-zh { font-size: 11pt; } .rn-py { font: 8.5pt %(PY)s; color: %(ad)s; } .rn-en { font: %(ety_en)spt %(ENB)s; color: %(soft)s; }
+.rc-name { margin-top: 1.2mm; line-height: 1.25; }
+.rc-name .rn-zh, .rc-name .rn-py, .rc-name .rn-en { display: block; }
 .recog .rcirc { margin: 0 1.5mm 1.5mm 0; width: %(rec_cell)smm; }
 .ext-cards .ccard { background: #fff; }
 
@@ -3727,6 +3974,7 @@ td.rc-spot { width: 34mm; } td.rc-rad { width: 24mm; text-align: center; padding
 .cv-window .fig { position: absolute; left: -1.2mm; top: -1.2mm; }
 .cv-window .ph { padding-top: 48mm; border: none; }
 .cv-titleblock { position: absolute; left: 20mm; top: 188mm; width: 170mm; }
+.cv-series-py { font: 9pt %(PY)s; letter-spacing: .04em; }
 .cv-series { font: 500 10.5pt %(HEI)s; letter-spacing: .42em; opacity: .85; margin-bottom: 4mm; white-space: nowrap; }
 table.cv-title { border-collapse: collapse; margin-left: -1.5mm; }
 td.cv-tzh { font: 900 88pt/1.0 %(SONG)s; padding: 0 1.5mm; text-align: center; }
@@ -3784,6 +4032,9 @@ td.cv-ic { width: 8mm; } td.cv-zh { width: 36mm; } td.cv-py { width: 26mm; font:
 table.toc { width: 100%%; }
 table.toc td { padding: 2mm 1.5mm; border-bottom: .5pt solid %(rule)s; vertical-align: middle; }
 td.ct-n { width: 10mm; } td.ct-t { width: 40mm; } .ct-tz { font: bold 13pt %(SONG)s; color: %(ad)s; } .ct-te { font: 8.5pt %(ENH)s; }
+.ct-tp { font: 8.5pt/1.2 %(PY)s; color: %(soft)s; }
+.ct-chip { display: inline-block; text-align: center; min-width: 8.2mm; vertical-align: top; margin: 0 0 .6mm; }
+.ct-chip .op-chip.sm { margin: 0; } .ct-cp { display: block; font: 7.5pt/1.1 %(PY)s; color: %(soft)s; }
 td.ct-x { width: 62mm; font-size: 11pt; line-height: 1.5; } td.ct-x .en-xs { font-size: 7.5pt; }
 
 /* back matter */
@@ -3816,8 +4067,6 @@ table.apx-voc td:first-child { white-space: nowrap; width: 18mm; }
 table.apx-voc td:nth-child(2) { width: 19mm; }
 table.apx-voc td:nth-child(5) { width: 8mm; text-align: right; }
 table.apx-voc .badge-ext { padding: 0 1mm; margin: 0; }
-.apx-rc { display: inline-block; text-align: center; margin-right: 2mm; }
-.apx-py { display: block; font: 7pt %(PY)s; color: %(soft)s; }
 
 @media print {
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -3844,11 +4093,12 @@ FURNITURE_CLASSES = {
     'tab-zh': 'block-header tab (Song)', 'op-num': 'unit number 第N课 (Song)', 'op-zh': 'unit title on opener (Song)',
     'fm-zh': 'section title (Song)', 'apx-h': 'appendix heading (Song)', 'ct-tz': 'unit title in contents (Song)',
     'pill': 'skill pill (Hei)', 'badge-ext': '拓展 badge (Hei)', 'tpill': 'stroke-count / radical chip (Hei)',
-    'ety-lab': '字源 / 记一记 label (Hei)', 'ex-lab': '组词 / 例句 label (Hei)', 'follows': 'follow chip 第N题 (Hei)',
+    'imp-title': 'imprint title (Song)', 'on-z': 'unit number 第N课 (Song)', 'cs-hz': '核心句型 label (Hei)',
+    'cs-ext': '（拓展） (Hei)', 'ex-lab': '组词 / 例句 label (Hei)', 'ety-lab': '字源 / 记一记 label (Hei)', 'ex-lab': '组词 / 例句 label (Hei)', 'follows': 'follow chip 第N题 (Hei)',
     'recog-h': '认一认 label (Hei)', 'sub-h': '拓展阅读 / 写一写 label (Hei)', 'lbl': '读后 label (Hei)',
     'rc-lab': '部首 label (Hei)', 'cv-school-zh': 'cover school name (Hei)', 'cv-glyph': 'cover pigment mark (Song)',
     'cv-series': 'cover series line (Hei)', 'cv-title': 'cover title (Song)', 'cv-level': 'cover alignment line',
-    'imp-mark': 'imprint pigment mark (Song)', 'imp-title': 'imprint title (Song)', 'imp-dl': 'imprint',
+    'imp-mark': 'imprint pigment mark (Song)', 'imp-dl': 'imprint',
 }
 
 
@@ -3946,6 +4196,7 @@ def kai_wrap(html):
     set in the pinyin or English face (_latin_in_kai). Returns the HTML and the number of Chinese runs
     wrapped; G['LATIN_IN_KAI'] counts the Latin runs."""
     stack, out, n = [], [], 0
+    unit = 0
     G['LATIN_IN_KAI'] = 0
     for tok in _TAG.split(html):
         if tok.startswith('<'):
@@ -3964,6 +4215,8 @@ def kai_wrap(html):
             else:
                 cm = re.search(r'class="([^"]*)"', attrs)
                 cls = set(cm.group(1).split()) if cm else set()
+                um = re.search(r'\bdata-unit="(\d+)"', attrs)
+                unit = 9 if 'data-backmatter' in attrs else int(um.group(1)) if um else unit
                 lm = re.search(r'lang="([^"]*)"', attrs)
                 skip = tag in ('style', 'title', 'svg', 'script', 'head') or 'screen-note' in cls
                 stack.append((tag, cls, skip, lm.group(1) if lm else ''))
@@ -3999,9 +4252,73 @@ def kai_wrap(html):
         if ctx:
             out.append(tok)
             continue
-        new, k = _CJK_RUN.subn(lambda m: f'<span class="hz hzi" lang="zh-Hans">{m.group(0)}</span>', tok)
+        new, k = _english_chinese(tok, unit)
         n += k
         out.append(new)
+    html = ''.join(out)
+    if S('ruby'):
+        # what no builder has set: each character left without a reading is found here, in page order
+        G['LEFTOVER'] = []
+
+        def wrap(text, readings, stack_):
+            G['LEFTOVER'].append((''.join(c for c, r in zip(text, readings) if r), text.strip()[:40]))
+            return ''.join(f'<span class="rw"><span class="rt" lang="zh-Latn-pinyin">{esc(r)}</span><span class="rb">{esc(c)}</span></span>'
+                           if r else esc(c) for c, r in zip(text, readings))
+        html = G['PR'].annotate(html, wrap)
+    return html, n
+
+
+_LETTER = str.maketrans('āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü', 'aaaaeeeeiiiioooouuuuvvvvv')
+
+
+def _letters(t):
+    return re.sub(r'[^a-z]', '', t.lower().translate(_LETTER))
+
+
+def _english_chinese(tok, unit):
+    """Chinese quoted in an English sentence: set in Kai and, in Books 1-2, followed by its pinyin while it holds a
+    character not yet taught (女 nǚ), on the line, since a ruby would open that one line. Pinyin the sentence already
+    gives beside the word (哥哥 (gēge), or gēge (哥哥)) is marked as such and not repeated."""
+    out, last, n = [], 0, 0
+    for m in _CJK_RUN.finditer(tok):
+        if m.start() < last:
+            continue
+        n += 1
+        run, pre = m.group(0), tok[last:m.start()]
+        text = _html.unescape(run)
+        span = f'<span class="hz hzi" lang="zh-Hans"%s>{run}</span>'
+        nd = G['PR'].need(text, unit) if S('ruby') else []
+        end = m.end()
+        if not any(nd):
+            out.append(pre + span % '')
+            last = end
+            continue
+        py = pinyin_line(text).strip('《》')
+        want = _letters(py)
+        # 哥哥 (gēge) | 一 is yī on its own | 谁 is written shéi
+        after = re.match(r"((?:\s+is(?:\s+written)?\s+)?[\s（(“\"]*)([A-Za-z\u00c0-\u024f’' \-]+)", tok[end:])
+        given = None
+        if after:
+            w = after.group(2)
+            for j in range(len(w), 0, -1):
+                if _letters(w[:j]) == want and not (j < len(w) and w[j].isalpha()) and any(ord(c) > 127 for c in w[:j]):
+                    given = j
+            if given:
+                out.append(pre + span % ' data-py="1"' + after.group(1) + f'<span lang="zh-Latn-pinyin">{w[:given]}</span>')
+                last = end + len(after.group(1)) + given
+                continue
+        before = re.search(r"([A-Za-z\u00c0-\u024f’' \-]+)([（(“\"\s]*)$", pre)
+        if before:
+            w = before.group(1)
+            j = next((j for j in range(len(w)) if (j == 0 or not w[j - 1].isalpha()) and _letters(w[j:]) == want), None)
+            if j is not None and any(ord(c) > 127 for c in w[j:]):
+                out.append(pre[:before.start() + j] + f'<span lang="zh-Latn-pinyin">{w[j:]}</span>' + before.group(2) + span % ' data-py="1"')
+                last = end
+                continue
+        out.append(pre + (span % ' data-py="1"' if covered(text, py) else span % '')
+                   + (f' <span class="epy" lang="zh-Latn-pinyin">{esc(py)}</span>' if covered(text, py) else ''))
+        last = end
+    out.append(tok[last:])
     return ''.join(out), n
 
 
@@ -4271,6 +4588,12 @@ def plan_unit(n, pages, plan, notes):
                 plan[f'opart-{n}'] = 32 if S('ruby') else 20
                 tries[n] = (f'b{n}-review', True) if split else (pushed, False)
                 return _structural(plan, here, [i for f in pages for i in f['ids']], n)
+        # round 10: a review that runs over whatever the picture does (the sight row takes a row or two): 诵读 follows
+        # its last lines on that page instead of opening a page of its own, which left them alone on a page
+        if (f'b{n}-review' in here and f'b{n}-review' in there and plan.get(f'opart-{n}')
+                and not plan.get(f'recflow-{n}')):
+            plan[f'recflow-{n}'] = 1
+            return _structural(plan, here, [i for f in pages for i in f['ids']], n)
     # an inset set one size up on the last pass (step 5): kept only if everything that ended on its page
     # still ends there; otherwise taken back (-1: tried)
     bt = G.setdefault('BIGTRY', {})
@@ -4697,10 +5020,11 @@ def plan_unit(n, pages, plan, notes):
     return changed
 
 
-def fill_plan(max_rounds=24):
-    """Run the planner for every unit (four at a time) and save the plan."""
+def fill_plan(max_rounds=24, only=None):
+    """Run the planner for every unit (four at a time) and save the plan. only (--units with --plan): just those
+    units, nothing saved."""
     import multiprocessing as mp
-    units = [u['unit_number'] for u in G['BD']['units']]
+    units = [u['unit_number'] for u in G['BD']['units'] if not only or u['unit_number'] in only]
     plan, notes = {}, {}
     G['NOPLAN'] = True
     build_html({})                      # measure once in this process; the workers inherit it
@@ -4720,8 +5044,10 @@ def fill_plan(max_rounds=24):
         todo = nxt
     G['NOPLAN'] = False
     G['UNIT_ONLY'] = False
-    G['ONLY'] = None
+    G['ONLY'] = only
     plan = dict(sorted(plan.items()))
+    if only:
+        return plan
     with open(plan_path(), 'w', encoding='utf-8') as f:
         json.dump(plan, f, ensure_ascii=False, indent=1, sort_keys=True)
         f.write('\n')
@@ -4934,25 +5260,9 @@ def main(argv):
     if book not in BANDS:
         sys.exit(f'--book must be 1–4 (got {book})')
     setup(book)
-    if '--kai-font' in argv:         # comparison run: --kai-font ukai puts AR PL UKai CN first (output in kai_probe/)
-        try:
-            kf = argv[argv.index('--kai-font') + 1]
-        except IndexError:
-            sys.exit('usage: render_design.py [--book N] [--html-only | --status] [--from-plan] [--kai-font NAME]')
-        if kf not in ('ukai', 'lxgw'):
-            sys.exit(f'--kai-font must be ukai or lxgw (got {kf})')
-        KAI_MODE[0] = kf
-        setup(book)                   # re-run setup with the output dir override in place
-        KAI_MODE[0] = None
-        os.makedirs(G['OUT_DIR'], exist_ok=True)
-        _LINK_IMAGES = os.path.join(G['OUT_DIR'], 'images')
-        if not os.path.exists(_LINK_IMAGES):
-            try:
-                os.symlink(os.path.join('..', 'images'), _LINK_IMAGES)
-            except OSError:
-                pass
-    if '--units' in argv:            # proofing aid: render only some units (output is then partial)
+    if '--units' in argv:            # proofing aid: only some units, written beside the book as bookN_proof.*
         G['ONLY'] = {int(x) for x in argv[argv.index('--units') + 1].split(',')}
+        G['OUT_HTML'], G['OUT_PDF'] = (G[k].replace('_design.', '_proof.') for k in ('OUT_HTML', 'OUT_PDF'))
     if '--from-plan' in argv:
         G['NOPLAN'] = False
     if '--status' in argv:
@@ -4960,7 +5270,8 @@ def main(argv):
         return 0
     if '--html-only' not in argv and '--from-plan' not in argv and not G.get('ONLY'):
         fill_plan()             # --from-plan: HTML and PDF from the saved layout_plan.json (no planner run)
-    html = build_html()
+    trial = fill_plan(only=G['ONLY']) if G.get('ONLY') and '--plan' in argv else None
+    html = build_html(trial)
     with open(G['OUT_HTML'], 'w', encoding='utf-8') as f:
         f.write(html)
     # run 4: manifest entries marked dropped_run4 stay in the manifest for the record but never print
@@ -4993,6 +5304,10 @@ def main(argv):
     for t, ctx in sc.bad[:20]:
         print('   NOT KAI:', t, ctx)
     dbl = bracket_scan(html)
+    left = collections.Counter(G.get('LEFTOVER') or [])
+    if left:
+        print(f'readings set by the last pass (no builder set them): {sum(left.values())}: '
+              + ' | '.join(f'{c} in {t!r} x{k}' for (c, t), k in left.most_common(12)))
     print(f'doubled brackets （（ or ）） in the text: {len(dbl)}' + ('' if not dbl else ' (CHECK FAILS): ' + ' | '.join(dbl[:8])))
     own = ', '.join(f'U{n} {c} {v} mm' for (n, c), v in sorted(G.get('CARD_OWN', {}).items()))
     print(f'character cards: one anatomy, {G.get("CARD_H")} mm a card (tallest content {G.get("CARD_NEED")} mm); '

@@ -15,7 +15,7 @@ It reads the RENDERED HTML, never the content file or any field that claims supp
   G5  a character part (radical glyph) is printed with a reading, or a card's radical has no name
   G6  a write card that comes later than the unit that uses it has a bare occurrence before its card
 
-A character has a reading when it is inside a ruby (or the design's .rw/.rp with .rt), or when the pinyin
+A character has a reading when it is inside a ruby (or the design's .rw with .rt), or when the pinyin
 printed with its line (an element of class py, cpy, rc-py, vpy ... or lang zh-Latn-pinyin, up to four levels
 up) spells the text the character stands in.
 """
@@ -69,9 +69,10 @@ def spelled(node, ch, unit_root):
         for p in _cache[key]:
             lp = letters(p)
             han = ''.join(HAN.findall(text))
-            k = (han, lp)
+            k = (text, lp)
             if k not in _cache:
-                al = align(han, p) if len(han) < 60 else None
+                # any length: a long line is aligned too, with its Latin words (布努隆（Bunurong）) as printed
+                al = align(han, p) or align(text, p)
                 if al is None:                      # the line may hold more than this text node
                     from pypinyin import lazy_pinyin
                     al = letters(''.join(lazy_pinyin(han))) in lp
@@ -87,10 +88,9 @@ def has_ruby(node):
         if a.name == 'ruby':
             rt = a.find('rt')
             return bool(rt and rt.get_text(strip=True))
-        if any(c in ('rw', 'rp') for c in cls(a)):
+        if 'rw' in cls(a):          # the one ruby word; .rp is the whole paragraph, whose first reading is not this one's
             rt = a.find(class_='rt')
-            if rt is not None and rt.get_text(strip=True):
-                return True
+            return rt is not None and bool(rt.get_text(strip=True))
     return False
 
 

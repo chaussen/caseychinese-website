@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """CFCS Book 4 (v8.3) Imageless Preview PDF Renderer — Extensible Multi-Band Design.
 
-Reuses CFCS Series Band 4 pigment/typography tokens (Aubergine #833A7B, CFCSKai / LXGWWenKaiGB),
+Reuses CFCS Series Band 4 pigment/typography tokens (Aubergine #833A7B; the CFCS kai font, LXGW WenKai),
 Make-Me-a-Hanzi stroke-order SVG generation, Tianzige grids, and all Book 1 v7.4 layout fixes
 (B1R-001..B1R-005), while adding full first-class support for all Book 4 v8.3 modules:
   - unit.spiral_links (温故知新 · cross-series links)
@@ -19,7 +19,6 @@ Usage:
   python3 render_design_b4_v8_3.py \
       --content downloads/content_b4.json \
       --strokes work/bundle/textbooks/design/strokes/stroke-data.json \
-      --kai-font work/bundle/textbooks/design/fonts/LXGWWenKaiGB-Regular.ttf \
       --out-pdf artifacts/file_generation/ttl=63d/output/book4_v8_3_imageless_preview.pdf \
       --out-html artifacts/file_generation/ttl=63d/intermediate/book4_v8_3_imageless_preview.html \
       --out-meta artifacts/file_generation/ttl=63d/intermediate/book4_v8_3_render_meta.json
@@ -34,6 +33,9 @@ import collections
 from pathlib import Path
 
 from weasyprint import HTML
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from render_r5 import KAI_FONT_FILE  # noqa: E402  (one place names the kai font)
 
 # Series band configuration (inherited directly from render_design.py)
 BANDS = {
@@ -499,7 +501,7 @@ def build_css(cfg, kai_font_uri):
   background: {NEUTRAL['paper']};
   @bottom-left {{
     content: "{cfg['book_zh']} · {cfg['title']}";
-    font-family: 'CFCSKai', 'Noto Serif CJK SC', serif;
+    font-family: 'CFCSKai', serif;
     font-size: 7.5pt;
     color: {NEUTRAL['faint']};
   }}
@@ -530,7 +532,7 @@ body {{
   color: {NEUTRAL['ink']};
   background: {NEUTRAL['paper']};
 }}
-.kai {{ font-family: 'CFCSKai', 'Noto Serif CJK SC', serif; }}
+.kai {{ font-family: 'CFCSKai', serif; }}
 .conv-py, .cs-py, .ppy, .ccard-py, .ex-py, .cpy, .voc-py, .sr-gp, .py {{ font-family: {PY}; }}
 .page-break {{ break-before: page; page-break-before: always; }}
 .avoid-break {{ break-inside: avoid; page-break-inside: avoid; }}
@@ -1470,7 +1472,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--content", required=True)
     ap.add_argument("--strokes", required=True)
-    ap.add_argument("--kai-font", required=True)
+    ap.add_argument("--kai-font", default=str(Path(__file__).resolve().parent / "fonts" / KAI_FONT_FILE),
+                    help="the CFCS kai font (default: KAI_FONT_FILE in ../render_r5.py)")
     ap.add_argument("--out-pdf", required=True)
     ap.add_argument("--out-html", required=True)
     ap.add_argument("--out-meta", required=True)
