@@ -1,0 +1,77 @@
+{
+ "unit": "B1U3",
+ "set": [
+  {
+   "path": "exercises.items[14].questions_zh[2]",
+   "old": "绿色的有几张？",
+   "new": "什么颜色的有一张？"
+  },
+  {
+   "path": "exercises.items[14].questions_pinyin[2]",
+   "old": "Lǜsè de yǒu jǐ zhāng?",
+   "new": "Shénme yánsè de yǒu yì zhāng?"
+  },
+  {
+   "path": "exercises.items[14].answer[0]",
+   "old": "红色的有三张。",
+   "new": "红色的有三张，绿色的也有三张。"
+  },
+  {
+   "path": "exercises.items[14].answer[2]",
+   "old": "绿色的也有三张。",
+   "new": "白色的有一张，黑色的也有一张。"
+  },
+  {
+   "path": "exercises.items[14].answer_note.zh",
+   "old": "明明的十张卡片：三张红色，两张黄色，三张绿色，一张白色，一张黑色。前三题学生可以只写数字；第四题说“没有”就可以。",
+   "new": "明明的十张卡片：三张红色，两张黄色，三张绿色，一张白色，一张黑色。第一、第三小题都有两种颜色，看看学生有没有找全，可以只写颜色。第二小题可以只写数字；第四小题说“没有”就可以。"
+  },
+  {
+   "path": "exercises.items[14].answer_note.en",
+   "old": "Mingming's ten cards: 3 red, 2 yellow, 3 green, 1 white, 1 black. For the first three questions a number alone is fine; for the fourth, 没有 is enough.",
+   "new": "Mingming's ten cards: 3 red, 2 yellow, 3 green, 1 white, 1 black. Questions 1 and 3 each have two colours: check that children find both; naming the colours is enough. A number alone is fine for question 2, and 没有 for question 4."
+  },
+  {
+   "path": "exercises.items[17].prompt_en",
+   "old": "Xiaohong has some cards and Wenwen wants one, but their lines are mixed up. Number them from 1 to 4. Then read the talk with a partner.",
+   "new": "Fangfang has some cards and Wenwen wants one, but their lines are mixed up. Number them from 1 to 4. Then read the talk with a partner."
+  },
+  {
+   "path": "exercises.items[17].stem_zh",
+   "old": [
+    [
+     "文文：我要第二张，谢谢你！",
+     "小红：你想要哪一张？",
+     "小红：白色的有两张，你要第几张？",
+     "文文：我要那张白色的。"
+    ]
+   ],
+   "new": [
+    [
+     "文文：我要第二张，谢谢你！",
+     "方方：你想要哪一张？",
+     "方方：白色的有两张，你要第几张？",
+     "文文：我要那张白色的。"
+    ]
+   ]
+  },
+  {
+   "path": "exercises.items[17].answer",
+   "old": [
+    "小红：你想要哪一张？文文：我要那张白色的。小红：白色的有两张，你要第几张？文文：我要第二张，谢谢你！"
+   ],
+   "new": [
+    "方方：你想要哪一张？文文：我要那张白色的。方方：白色的有两张，你要第几张？文文：我要第二张，谢谢你！"
+   ]
+  },
+  {
+   "path": "exercises.items[17].answer_note.zh",
+   "old": "排好以后，两个人一人读小红，一人读文文。下一题的“卡片店”就可以这样说。",
+   "new": "排好以后，两个人一人读方方，一人读文文。下一题的“卡片店”就可以这样说。"
+  }
+ ],
+ "notes": [
+  "Item 15: 3 red AND 3 green, so question 1 has two answers; question 3 now asks for the other pair (white, black).",
+  "Item 18: the seller is 方方; 小红’s ten cards in the 拓展阅读 have no white one."
+ ]
+}

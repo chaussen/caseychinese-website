@@ -1,0 +1,184 @@
+{
+ "unit": "B2U1",
+ "set": [
+  {
+   "path": "core_sentences[0].pinyin",
+   "new": "Wǒ měi tiān zǎoshang __ diǎn qǐchuáng, wǎnshang __ diǎn shuìjiào.",
+   "old": "Wǒ měitiān zǎoshang __ diǎn qǐchuáng, wǎnshang __ diǎn shuìjiào."
+  },
+  {
+   "path": "core_sentences[0].en",
+   "new": "Every day I get up at __ in the morning and go to bed at __ in the evening.",
+   "old": "I wake up at __ in the morning and go to bed at __ in the evening every day."
+  },
+  {
+   "path": "review.say_prompts[2].zh",
+   "new": "问一问同学：你爱吃米饭，还是爱吃面？",
+   "old": "问一问同学：你爱吃米，还是爱吃面？"
+  },
+  {
+   "path": "review.find_task.zh",
+   "new": "在第一本书学过的字里找一找：哪些字里有“日”？（提示：想想“明明”的“明”！）圈出来，读一遍。",
+   "old": "在第一本书学过的字里找一找：哪个字里有“日”？（提示：想想“明明”的“明”！）圈出来，读一遍。"
+  },
+  {
+   "path": "review.find_task.en",
+   "new": "Look back at the characters you learned in Book 1: which ones have 日 in them? (Hint: think of 明 in 明明!) Circle them and read them out.",
+   "old": "Look back at the characters you learned in Book 1: which one has 日 in it? (Hint: think of 明 in 明明!) Circle it and read it out."
+  },
+  {
+   "path": "characters_core.cards[1].example_sentence.en",
+   "new": "Ms Wang gets to school very early every day.",
+   "old": "Ms Wang gets here very early every day."
+  },
+  {
+   "path": "characters_core.cards[6].compounds[0].meaning_en",
+   "new": "ten minutes, as in 九点十分; also: very",
+   "old": "quite; very (formal)"
+  },
+  {
+   "path": "vocabulary.rows[24].meaning_en",
+   "new": "ten minutes (九点十分, ten past nine); also: very",
+   "old": "quite; very (formal)"
+  },
+  {
+   "path": "text.after_tasks[2].en",
+   "new": "Say it out loud: what is different between Mingming's day and yours?",
+   "old": "Say it out loud: is your day like Mingming's or not?"
+  },
+  {
+   "path": "exercises.items[0].prompt_zh",
+   "new": "听一听，指一指：老师说的是哪个钟？再用你的纸钟做一做。",
+   "old": "听一听，指一指：老师说的是哪个钟？"
+  },
+  {
+   "path": "exercises.items[0].answer_note.zh",
+   "new": "老师说一个时间，学生指钟，再在自己的纸钟上拨出这个时间。7:30、9:15、4:45 是干扰项，老师不读。",
+   "old": "老师说一个时间，学生指钟，再在自己的纸钟上拨出这个时间。7:30、9:15、4:45 是干扰项，录音里没有读到。"
+  },
+  {
+   "path": "exercises.items[2].prompt_zh",
+   "new": "连一连：这个词怎么读？这个时候，太阳在哪儿？",
+   "old": "连一连：太阳在哪儿？是什么时候？"
+  },
+  {
+   "path": "exercises.items[7].answer_note.zh",
+   "new": "“先”说第一件事，“然后”“再”说下一件事。先洗脸、先看书也可以，意思通就对。“她起床以后，先吃早饭，再去学校”也对。",
+   "old": "“先”说第一件事，“然后”“再”说下一件事。"
+  },
+  {
+   "path": "exercises.items[7].answer_note.en",
+   "new": "先 marks the first action, 然后 or 再 the next. Accept the other order where it makes sense (先洗脸，然后刷牙; 先看书，然后写汉字), and the subject before or after 起床以后 or 放学回家.",
+   "old": "先 marks the first action, 然后 or 再 the next. The first sentence could also be 我先洗脸，然后刷牙: accept either order if the child can say why."
+  },
+  {
+   "path": "exercises.items[13].questions_zh",
+   "new": [
+    "刷牙、洗脸以后，是几点了？",
+    "吃早饭以后，是几点了？",
+    "她走到学校门口的时候，是几点？上课了没有？",
+    "她的作业现在在哪儿？",
+    "小红走回家拿作业，再走到学校，是几点了？上课了没有？"
+   ],
+   "old": [
+    "小红洗了脸，是几点？",
+    "她吃了早饭，是几点？",
+    "她走到学校门口，是几点？上课了没有？",
+    "她的作业现在在哪儿？",
+    "小红走回家，再走到学校，是几点？上课了没有？"
+   ]
+  },
+  {
+   "path": "exercises.items[13].questions_pinyin",
+   "new": [
+    "Shuāyá, xǐliǎn yǐhòu, shì jǐ diǎn le?",
+    "Chī zǎofàn yǐhòu, shì jǐ diǎn le?",
+    "Tā zǒu dào xuéxiào ménkǒu de shíhou, shì jǐ diǎn? Shàngkè le méiyǒu?",
+    "Tā de zuòyè xiànzài zài nǎr?",
+    "Xiǎohóng zǒu huí jiā ná zuòyè, zài zǒu dào xuéxiào, shì jǐ diǎn le? Shàngkè le méiyǒu?"
+   ],
+   "old": [
+    "Xiǎohóng xǐ le liǎn, shì jǐ diǎn?",
+    "Tā chī le zǎofàn, shì jǐ diǎn?",
+    "Tā zǒu dào xuéxiào ménkǒu, shì jǐ diǎn? Shàngkè le méiyǒu?",
+    "Tā de zuòyè xiànzài zài nǎr?",
+    "Xiǎohóng zǒu huí jiā, zài zǒu dào xuéxiào, shì jǐ diǎn? Shàngkè le méiyǒu?"
+   ]
+  },
+  {
+   "path": "speaking.model.zh",
+   "new": "大家好！我叫小红。我来说一说我的一天。我每天早上七点起床。起床以后，我先刷牙洗脸，然后吃早饭。八点，我去学校。上午我们上课。中午十二点半，我们吃午饭。下午三点半放学。回家以后，我先写汉字，再看书。晚上七点，我们一家人一起吃晚饭。九点，我上床睡觉。你呢？你几点睡觉？（同学问：你几点吃早饭？）我七点半吃早饭。",
+   "old": "大家好！我叫小红。我来说一说我的一天。我每天早上七点起床。起床以后，我先刷牙洗脸，然后吃早饭。八点，我和明明一起去学校。上午我们上课。中午十二点半，我们吃午饭。下午三点半放学。回家以后，我先写汉字，再看书。晚上七点，我们一家人一起吃晚饭。九点，我上床睡觉。你呢？你几点睡觉？（同学问：你几点吃早饭？）我七点半吃早饭。"
+  },
+  {
+   "path": "speaking.model.pinyin",
+   "new": "Dàjiā hǎo! Wǒ jiào Xiǎohóng. Wǒ lái shuō yi shuō wǒ de yì tiān. Wǒ měi tiān zǎoshang qī diǎn qǐchuáng. Qǐchuáng yǐhòu, wǒ xiān shuāyá xǐliǎn, ránhòu chī zǎofàn. Bā diǎn, wǒ qù xuéxiào. Shàngwǔ wǒmen shàngkè. Zhōngwǔ shí'èr diǎn bàn, wǒmen chī wǔfàn. Xiàwǔ sān diǎn bàn fàngxué. Huí jiā yǐhòu, wǒ xiān xiě Hànzì, zài kàn shū. Wǎnshang qī diǎn, wǒmen yìjiārén yìqǐ chī wǎnfàn. Jiǔ diǎn, wǒ shàng chuáng shuìjiào. Nǐ ne? Nǐ jǐ diǎn shuìjiào? (Tóngxué wèn: nǐ jǐ diǎn chī zǎofàn?) Wǒ qī diǎn bàn chī zǎofàn.",
+   "old": "Dàjiā hǎo! Wǒ jiào Xiǎohóng. Wǒ lái shuō yi shuō wǒ de yì tiān. Wǒ měi tiān zǎoshang qī diǎn qǐchuáng. Qǐchuáng yǐhòu, wǒ xiān shuāyá xǐliǎn, ránhòu chī zǎofàn. Bā diǎn, wǒ hé Míngming yìqǐ qù xuéxiào. Shàngwǔ wǒmen shàngkè. Zhōngwǔ shí'èr diǎn bàn, wǒmen chī wǔfàn. Xiàwǔ sān diǎn bàn fàngxué. Huí jiā yǐhòu, wǒ xiān xiě Hànzì, zài kàn shū. Wǎnshang qī diǎn, wǒmen yì jiā rén yìqǐ chī wǎnfàn. Jiǔ diǎn, wǒ shàng chuáng shuìjiào. Nǐ ne? Nǐ jǐ diǎn shuìjiào? (Tóngxué wèn: nǐ jǐ diǎn chī zǎofàn?) Wǒ qī diǎn bàn chī zǎofàn."
+  },
+  {
+   "path": "speaking.model.en",
+   "new": "Hello, everyone! I'm Xiaohong. Let me tell you about my day. Every day I get up at seven. After I get up I brush my teeth and wash my face, then have breakfast. At eight I go to school. In the morning we have lessons. At half past twelve we have lunch. School ends at half past three. When I get home I write my characters first, then read. At seven in the evening my family has dinner together. At nine I go to bed. What about you? What time do you go to sleep? (A classmate asks: what time do you have breakfast?) I have breakfast at half past seven.",
+   "old": "Hello, everyone! I'm Xiaohong. Let me tell you about my day. Every day I get up at seven. After I get up I brush my teeth and wash my face, then have breakfast. At eight Mingming and I go to school together. In the morning we have lessons. At half past twelve we have lunch. School ends at half past three. When I get home I write my characters first, then read. At seven in the evening my family has dinner together. At nine I go to bed. What about you? What time do you go to sleep? (A classmate asks: what time do you have breakfast?) I have breakfast at half past seven."
+  },
+  {
+   "path": "take_home.tracks[0].days[4].task_pinyin",
+   "new": "Bǎ zhè kè xiě de 《Wǒ de Yì Tiān》 shuō gěi jiā lǐ rén tīng. Shuō wán le, qǐng tāmen wèn nǐ liǎng gè “jǐ diǎn” de wèntí.",
+   "old": "Bǎ zhè kè xiě de 《Wǒ de Yì Tiān》 shuō gěi jiā lǐ rén tīng. Shuō wán le, qǐng tāmen wèn nǐ liǎng ge “jǐ diǎn” de wèntí."
+  },
+  {
+   "path": "extension.cards[3].compounds[1].word",
+   "new": "牙刷",
+   "old": "刷刷"
+  },
+  {
+   "path": "extension.cards[3].compounds[1].pinyin",
+   "new": "yáshuā",
+   "old": "shuāshuā"
+  },
+  {
+   "path": "extension.cards[3].compounds[1].meaning_en",
+   "new": "a toothbrush",
+   "old": "brush-brush (the sound)"
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[4]",
+   "new": "下午，奶奶和爷爷一起做晚饭。",
+   "old": "下午，我在视频里给奶奶看我的中文书。她说：“明明的字，一天比一天好！”"
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[5]",
+   "new": "晚上六点，奶奶和我说话的时候，我们墨尔本这里已经八点了。我给奶奶看我写的字。她说：“明明的字，一天比一天好！”",
+   "old": "晚上六点，奶奶和我说话的时候，我们墨尔本这里已经八点了。我要刷牙、上床睡觉了。"
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[6]",
+   "new": "奶奶说：“睡觉要早，起床也要早！”我就去刷牙，上床睡觉了。",
+   "old": "奶奶说：“睡觉要早，起床也要早！”我也要早一点睡。"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin",
+   "new": [
+    "Xīngqītiān qíng",
+    "Jīntiān wǒ hé Zhōngguó de nǎinai dǎ shìpín diànhuà le. Tā gěi wǒ jiǎng le tā de yì tiān.",
+    "Nǎinai měi tiān zǎoshang wǔ diǎn bàn qǐchuáng. Tā xiān shuāyá, zài hé yéye dào wàimiàn zǒu yi zǒu, ránhòu huí jiā chī zǎofàn.",
+    "Shàngwǔ, nǎinai kàn shū, xiě Zhōngwén zì. Zhōngwǔ shí'èr diǎn, tā hé yéye chī wǔfàn, chī wán wǔfàn zài chuáng shàng shuì yí gè xiǎoshí.",
+    "Xiàwǔ, nǎinai hé yéye yìqǐ zuò wǎnfàn.",
+    "Wǎnshang liù diǎn, nǎinai hé wǒ shuōhuà de shíhou, wǒmen Mò'ěrběn zhèlǐ yǐjīng bā diǎn le. Wǒ gěi nǎinai kàn wǒ xiě de zì. Tā shuō: “Míngming de zì, yì tiān bǐ yì tiān hǎo!”",
+    "Nǎinai shuō: “Shuìjiào yào zǎo, qǐchuáng yě yào zǎo!” Wǒ jiù qù shuāyá, shàng chuáng shuìjiào le."
+   ],
+   "old": [
+    "Xīngqītiān Qíng",
+    "Jīntiān wǒ hé Zhōngguó de nǎinai dǎ shìpín diànhuà le. Tā gěi wǒ jiǎng le tā de yì tiān.",
+    "Nǎinai měi tiān zǎoshang wǔ diǎn bàn qǐchuáng. Tā xiān shuāyá, zài hé yéye dào wàimian zǒu yi zǒu, ránhòu huíjiā chī zǎofàn.",
+    "Shàngwǔ, nǎinai kàn shū, xiě Zhōngwén zì. Zhōngwǔ shí’èr diǎn, tā hé yéye chī wǔfàn, chī wán wǔfàn zài chuángshang shuì yí gè xiǎoshí.",
+    "Xiàwǔ, wǒ zài shìpín lǐ gěi nǎinai kàn wǒ de Zhōngwén shū. Tā shuō: “Míngming de zì, yì tiān bǐ yì tiān hǎo!”",
+    "Wǎnshang liù diǎn, nǎinai hé wǒ shuōhuà de shíhou, wǒmen Mò’ěrběn zhèlǐ yǐjīng bā diǎn le. Wǒ yào shuāyá, shàngchuáng shuìjiào le.",
+    "Nǎinai shuō: “Shuìjiào yào zǎo, qǐchuáng yě yào zǎo!” Wǒ yě yào zǎo yìdiǎn shuì."
+   ]
+  }
+ ],
+ "notes": [
+  "Extension reading: Mingming showed Grandma his book \"in the afternoon\", but the call is at 6 pm her time, and she praised characters that were not mentioned. The showing now happens in the call.",
+  "Speaking model: Xiaohong no longer walks to school with Mingming at eight; in the 课文 his mother takes him at half past seven."
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "unit": "B4U3",
+ "set": [
+  {
+   "path": "text.turns[3].line_zh",
+   "old": "可是我们家并没有浪费食物。",
+   "new": "可是这不是我们家的责任。"
+  },
+  {
+   "path": "text.turns[3].line_pinyin",
+   "old": "Kěshì wǒmen jiā bìng méiyǒu làngfèi shíwù.",
+   "new": "Kěshì zhè bú shì wǒmen jiā de zérèn."
+  },
+  {
+   "path": "review.say_prompts[0].zh",
+   "old": "上一课你说了一个你喜欢的明星。为什么很多人喜欢他？",
+   "new": "你最喜欢哪一个明星？为什么很多人喜欢这个明星？"
+  },
+  {
+   "path": "review.say_prompts[0].en",
+   "old": "Last unit you talked about a star you like. Why do so many people like them?",
+   "new": "Which star do you like best? Why do so many people like this star?"
+  },
+  {
+   "path": "review.find_task.zh",
+   "old": "读上一课的课文，找出用“可是”“所以”各一句，写下来。",
+   "new": "读上一课的课文，找出用了“可是”和“所以”的句子，各写一句。"
+  },
+  {
+   "path": "review.find_task.en",
+   "old": "Read the last unit's text; find one sentence with 可是 and one with 所以, and write them out.",
+   "new": "Read the last unit's text; find sentences with 可是 and 所以, and write out one of each."
+  },
+  {
+   "path": "culture.body_en",
+   "old": "In Book 3 we looked at Shanghai's waste-sorting rollout, yet in its first year what truly made the policy work was millions of community volunteers. Many retirees and students stood beside collection points, patiently demonstrating and answering questions; when disagreements arose, residents met through neighbourhood councils to talk things through and revise the rules. Many volunteers stood by the bins early in the morning; when someone put something in the wrong one, they did not scold, but smiled and showed where it should go. In Australia, communities rely just as heavily on environmental volunteers, food-bank helpers and youth council representatives. Solving any social issue takes far more than a rule on paper — it requires rational civic dialogue, perspective-taking and shared action. Starting with small things close to home, like picking up litter together after school or taking a meal to an elderly neighbour, is also a way of solving social problems.",
+   "new": "In Book 3 we looked at Shanghai's waste-sorting rollout, yet in its first year what truly made the policy work was countless community volunteers. Many retirees and students stood beside collection points, patiently demonstrating and answering questions; when disagreements arose, residents met through neighbourhood councils to talk things through and revise the rules. Many volunteers stood by the bins early in the morning; when someone put something in the wrong one, they did not scold, but smiled and showed where it should go. In Australia, communities rely just as heavily on environmental volunteers, food-bank helpers and youth council representatives. Solving any social issue takes far more than a rule on paper — it requires rational civic dialogue, perspective-taking and shared action. Starting with small things close to home, like picking up litter together after school or taking a meal to an elderly neighbour, is also a way of solving social problems."
+  }
+ ],
+ "notes": [
+  "Text: 明明 now says 可是这不是我们家的责任, so 小红's 不管是谁的责任 answers him and his change of mind at the end has something to change from.",
+  "Review prompt 1 pointed to a talk about a star that Unit 2 never asks for.",
+  "Key sentence 2 (一方面……，另一方面……) still has no exercise: using 另 in one more unit trips P2 (no scheduled place) and no 课文 has the pattern yet (ladder check)."
+ ]
+}

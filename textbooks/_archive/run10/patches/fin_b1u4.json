@@ -1,0 +1,22 @@
+{
+ "unit": "B1U4",
+ "set": [
+  {
+   "path": "exercises.items[4].prompt_en",
+   "old": "The text says 目就是眼睛. Choose the everyday word for each single character. Which everyday words have two syllables?",
+   "new": "Choose the everyday word for each single character. Which everyday words have two syllables?"
+  },
+  {
+   "path": "exercises.items[12].prompt_pinyin",
+   "old": "Dú kèwén hé 《Wǒmen Bù Yíyàng》, huídá wèntí.",
+   "new": "Dú kèwén hé 《Wǒmen bù yíyàng》, huídá wèntí."
+  }
+ ],
+ "remove_rows": [
+  "红",
+  "黑"
+ ],
+ "notes": [
+  "Rows 红 and 黑 removed: 红色 and 黑色 are Unit 3 words and both characters are taught there."
+ ]
+}

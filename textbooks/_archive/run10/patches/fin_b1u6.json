@@ -1,0 +1,98 @@
+{
+ "unit": "B1U6",
+ "set": [
+  {
+   "path": "review.say_prompts[0]",
+   "new": {
+    "zh": "说一说：在动物园，你爱看什么动物？老虎、蛇，还是袋鼠？",
+    "en": "Say it: at the zoo, which animal do you love to see: a tiger, a snake or a kangaroo?",
+    "pinyin": "Shuō yi shuō: zài dòngwùyuán, nǐ ài kàn shénme dòngwù? Lǎohǔ, shé, háishi dàishǔ?"
+   },
+   "old": {
+    "zh": "说一说：你家有没有猫、狗？",
+    "en": "Say it: do you have a cat or a dog at home?",
+    "pinyin": "Shuō yi shuō: nǐ jiā yǒu méiyǒu māo, gǒu?"
+   }
+  },
+  {
+   "path": "characters_core.cards[4].example_sentence.zh",
+   "new": "我最爱吃的水果是苹果。",
+   "old": "我最爱吃的水果，是苹果。"
+  },
+  {
+   "path": "characters_core.cards[4].example_sentence.pinyin",
+   "new": "Wǒ zuì ài chī de shuǐguǒ shì píngguǒ.",
+   "old": "Wǒ zuì ài chī de shuǐguǒ, shì píngguǒ."
+  },
+  {
+   "path": "culture.glossed",
+   "new": [
+    {
+     "zh": "澳大利亚",
+     "pinyin": "Àodàlìyà",
+     "en": "Australia"
+    },
+    {
+     "zh": "中国",
+     "pinyin": "Zhōngguó",
+     "en": "China"
+    },
+    {
+     "zh": "样",
+     "pinyin": "yàng",
+     "en": "kind, sort; -shaped"
+    }
+   ],
+   "old": [
+    {
+     "zh": "澳大利亚",
+     "pinyin": "Àodàlìyà",
+     "en": "Australia"
+    },
+    {
+     "zh": "中国",
+     "pinyin": "Zhōngguó",
+     "en": "China"
+    },
+    {
+     "zh": "以前",
+     "pinyin": "yǐqián",
+     "en": "before; in the past"
+    },
+    {
+     "zh": "样",
+     "pinyin": "yàng",
+     "en": "kind, sort; -shaped"
+    }
+   ]
+  },
+  {
+   "path": "exercises.items[5].prompt_zh",
+   "new": "听老师读小红说的话，写一写：早饭的写 1，午饭的写 2，晚饭的写 3。",
+   "old": "听老师读小红说的话，选一选：早饭、午饭、晚饭，她吃什么？"
+  },
+  {
+   "path": "exercises.items[5].prompt_pinyin",
+   "new": "Tīng lǎoshī dú Xiǎohóng shuō de huà, xiě yi xiě: zǎofàn de xiě 1, wǔfàn de xiě 2, wǎnfàn de xiě 3.",
+   "old": "Tīng lǎoshī dú Xiǎohóng shuō de huà, xuǎn yi xuǎn: Zǎofàn, wǔfàn, wǎnfàn, tā chī shénme?"
+  },
+  {
+   "path": "exercises.items[14].answer_note.en",
+   "new": "A menu is not a story: children scan it for words, one dish per line. kělè is shown in Pinyin with a picture only. Items 19, 21 and 22 use the menu again.",
+   "old": "A menu is not a story: children scan it for words, one dish per line. kělè is shown in Pinyin with a picture only. Items 19 to 22 use the menu again."
+  },
+  {
+   "path": "extension.cards[1].etymology.zh",
+   "new": "“蛋”下面是“虫”。古人觉得很多会下蛋的小动物和虫类相近，所以“蛋”下面用了“虫”。上面的“疋”是从“延”变来的，本来提示读音。",
+   "old": "“蛋”下面是“虫”。古人觉得很多会下蛋的小动物和虫类相近，所以“蛋”下面用了“虫”。上面的“疋”，提示读音。"
+  },
+  {
+   "path": "extension.cards[1].etymology.en",
+   "new": "蛋 sits on a 虫. To the people who made the character, anything that laid eggs — bird, fish or crawling thing — belonged under that element. The 疋 above is what is left of 延, which was once there for the sound.",
+   "old": "蛋 sits on a 虫. To the people who made the character, anything that laid eggs — bird, fish or crawling thing — belonged under that element. The 疋 above is there for the sound."
+  }
+ ],
+ "notes": [
+  "final read"
+ ]
+}

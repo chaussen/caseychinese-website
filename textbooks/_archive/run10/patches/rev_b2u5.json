@@ -1,0 +1,279 @@
+{
+ "unit": "B2U5",
+ "set": [
+  {
+   "path": "characters_core.cards[3].compounds[2]",
+   "old": {
+    "word": "洲上",
+    "pinyin": "zhōu shàng",
+    "meaning_en": "on the continent"
+   },
+   "new": {
+    "word": "亚洲",
+    "pinyin": "Yàzhōu",
+    "meaning_en": "Asia"
+   }
+  },
+  {
+   "path": "text.paragraphs_zh[10]",
+   "old": "王老师说，中国同样有大城市和大山大河。",
+   "new": "王老师说，中国也有大城市，也有大山大河。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[10]",
+   "old": "Wáng lǎoshī shuō, Zhōngguó tóngyàng yǒu dà chéngshì hé dà shān dà hé.",
+   "new": "Wáng lǎoshī shuō, Zhōngguó yě yǒu dà chéngshì, yě yǒu dà shān dà hé."
+  },
+  {
+   "path": "exercises.items[1].pairs[1].right",
+   "old": "in the south-east; once a capital",
+   "new": "further south than Beijing; once a capital"
+  },
+  {
+   "path": "exercises.items[3].prompt_zh",
+   "old": "听老师读课文，在明明家的地图上画一画，再回答问题。",
+   "new": "先在纸的中间画上明明的家，上面是北。听老师读课文，画上学校和公园，再回答问题。"
+  },
+  {
+   "path": "exercises.items[3].prompt_en",
+   "old": "Listen to the text with your book closed. On a map of Mingming's area, mark the school, the park and the beach, and draw what is in the park.",
+   "new": "Draw Mingming's home in the middle of a page, with north at the top. Then close your book and listen to the text: mark the school and the park, and draw what is in the park. Answer the questions."
+  },
+  {
+   "path": "exercises.items[3].answer[2]",
+   "old": "有草，有花，还有不少树，还有一条小河。",
+   "new": "有草，有花，还有不少树，还有一条小河，河里有鱼。"
+  },
+  {
+   "path": "exercises.items[4].answer[3]",
+   "old": "北京：北边的京城",
+   "new": "北京：北边的首都"
+  },
+  {
+   "path": "exercises.items[5].answer_note.zh",
+   "old": "长的东西，比如街、河，用“条”；花用“朵”。",
+   "new": "长的东西，比如街、河，用“条”；花用“朵”。说“一座城市”“一座公园”也对。"
+  },
+  {
+   "path": "exercises.items[6].stem_zh[4]",
+   "old": "走路十分钟我去学校。",
+   "new": "我要十分钟走路去学校。"
+  },
+  {
+   "path": "exercises.items[8].prompt_zh",
+   "old": "听老师读三个人说的话，回答问题，再在地图上写上几分钟。",
+   "new": "听老师读三个人说的话，回答问题。"
+  },
+  {
+   "path": "exercises.items[8].prompt_pinyin",
+   "old": "Tīng lǎoshī dú sān ge rén shuō de huà, huídá wèntí, zài zài dìtú shàng xiě shàng jǐ fēnzhōng.",
+   "new": "Tīng lǎoshī dú sān gè rén shuō de huà, huídá wèntí."
+  },
+  {
+   "path": "exercises.items[8].prompt_en",
+   "old": "Listen to your teacher read what three people say. Answer the questions, then write the minutes on the map.",
+   "new": "Listen to your teacher read what three people say. Answer the questions."
+  },
+  {
+   "path": "exercises.items[10].prompt_zh",
+   "old": "读小红的条子，在街道图上画出去她家的路。",
+   "new": "读小红的条子，画一画去她家的路，再回答问题。"
+  },
+  {
+   "path": "exercises.items[10].prompt_en",
+   "old": "Read Xiaohong's note telling Mingming the way to her house. Trace the route on the street map, mark her house and answer the questions.",
+   "new": "Read Xiaohong's note telling Mingming the way to her house. Draw the route as a simple street map, mark her house and answer the questions."
+  },
+  {
+   "path": "exercises.items[10].questions_zh[1]",
+   "old": "到了公园，往哪边走？",
+   "new": "到了小商店，往哪边走？"
+  },
+  {
+   "path": "exercises.items[10].answer_note.zh",
+   "old": "学生用手指在图上走一走。",
+   "new": "学生先用手指在纸上走一走，再画。小红家的东边是大街，学校在北边，和《小红的地图》一样。"
+  },
+  {
+   "path": "exercises.items[10].answer_note.en",
+   "old": "Children trace the route with a finger first, then draw it.",
+   "new": "Children trace the route with a finger first, then draw it. The big street comes out east of Xiaohong's house and the school to the north, the same as in the reading 小红的地图."
+  },
+  {
+   "path": "exercises.items[10].response_ui_note",
+   "old": "Trace route on the printed street map; write answers on blank lines.",
+   "new": "Leave a blank box for the route map; write answers on blank lines."
+  },
+  {
+   "path": "exercises.items[12].prompt_zh",
+   "old": "看维多利亚原住民语言的地图，用英文回答，再读一读下面的话。",
+   "new": "看老师给的维多利亚原住民语言地图，用英文回答，再读一读下面的话。"
+  },
+  {
+   "path": "exercises.items[13].prompt_zh",
+   "old": "两个人看一张街道图。A 在图上选一个地方放红包，B 问：“红包在哪儿？”A 说怎么走，B 找。",
+   "new": "两个人先画一张街道图，画上学校、公园和商店。A 在图上选一个地方放红包，B 问：“红包在哪儿？”A 说怎么走，B 找。"
+  },
+  {
+   "path": "exercises.items[13].prompt_en",
+   "old": "Treasure hunt on a shared street map. A secretly chooses where a red packet is hidden. B asks 红包在哪儿？ and A gives directions until B finds it. Then swap.",
+   "new": "Treasure hunt. Draw one street map together, with a school, a park and a shop. A secretly chooses where a red packet is hidden. B asks 红包在哪儿？ and A gives directions until B finds it. Then swap."
+  },
+  {
+   "path": "exercises.items[18].prompt_zh",
+   "old": "拿着第17题的地图，说第18题的话。再告诉一个同学从学校到你家怎么走，同学用手指在地图上走。",
+   "new": "拿着第17题的地图，说第18题的话。再告诉一个同学从学校到你家怎么走，要说四步，同学用手指在地图上走。最后用英文说一说：中文为什么说“学校在我家的北边”？"
+  },
+  {
+   "path": "exercises.items[18].answer",
+   "old": [
+    "先往前走，到了公园，往右走。再走五分钟，到了大街，往左走。我家就在街的右边。"
+   ],
+   "new": [
+    "先往前走，到了大街，往右走。再走五分钟，到了一个商店，往右走。我家就在小街的左边。"
+   ]
+  },
+  {
+   "path": "culture.glossed",
+   "old": [
+    {
+     "zh": "靠着",
+     "pinyin": "kàozhe",
+     "en": "to sit right up against; to border on"
+    },
+    {
+     "zh": "悉尼",
+     "pinyin": "Xīní",
+     "en": "Sydney"
+    },
+    {
+     "zh": "墨尔本",
+     "pinyin": "Mò'ěrběn",
+     "en": "Melbourne"
+    },
+    {
+     "zh": "堪培拉",
+     "pinyin": "Kānpéilā",
+     "en": "Canberra"
+    },
+    {
+     "zh": "思",
+     "pinyin": "sī",
+     "en": "to think"
+    },
+    {
+     "zh": "意",
+     "pinyin": "yì",
+     "en": "meaning"
+    }
+   ],
+   "new": [
+    {
+     "zh": "靠着",
+     "pinyin": "kàozhe",
+     "en": "to sit right up against; to border on"
+    },
+    {
+     "zh": "悉尼",
+     "pinyin": "Xīní",
+     "en": "Sydney"
+    },
+    {
+     "zh": "墨尔本",
+     "pinyin": "Mò'ěrběn",
+     "en": "Melbourne"
+    },
+    {
+     "zh": "堪培拉",
+     "pinyin": "Kānpéilā",
+     "en": "Canberra"
+    },
+    {
+     "zh": "意思",
+     "pinyin": "yìsi",
+     "en": "meaning"
+    }
+   ]
+  },
+  {
+   "path": "extension.cards[1].etymology.zh",
+   "old": "“公”上面是“八”，是分开的意思：两画一左一右，分向两边；下面的“厶”，说的是自己的东西。把自己的东西分给大家，那就不是一个人的了——那是“公”的。",
+   "new": "“公”上面是“八”，是分开的意思：两画一左一右，分向两边；下面的“厶”，说的是自己的东西。自己的东西分给大家，那就不是一个人的了——那是“公”的。"
+  },
+  {
+   "path": "text.paragraphs_zh[9]",
+   "old": "澳大利亚有很多山。山不高，山上长满树，还能见到袋鼠。",
+   "new": "澳大利亚有很多山。山不高，山上长满了树，还能见到袋鼠。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[9]",
+   "old": "Àodàlìyà yǒu hěn duō shān. Shān bù gāo, shān shàng zhǎngmǎn shù, hái néng jiàndào dàishǔ.",
+   "new": "Àodàlìyà yǒu hěn duō shān. Shān bù gāo, shān shàng zhǎngmǎn le shù, hái néng jiàndào dàishǔ."
+  },
+  {
+   "path": "culture.body_zh",
+   "old": "很多中国地名一看就知道这个地方在哪儿。北京在北边，是中国的首都；南京在南边，名字里也有一个“京”字，意思是这里从前也是首都。上海在中国的东边，靠着大海。黄河从西边流到东边，河的南边叫河南，北边叫河北；山也是一样：太行山的东边叫山东，西边叫山西。中国还有一个大地方叫东北，就在中国的东北边，冬天很冷，雪很大。看中国的地图，上面是北，下面是南，左面是西，右面是东。记住这一点，很多地名你自己就会读了。澳大利亚的首都不是悉尼，也不是墨尔本，是堪培拉。它位于澳大利亚首都领地，离悉尼较近（约280公里），离墨尔本较远（约660公里）。",
+   "new": "很多中国地名一看就知道这个地方在哪儿。北京在北边，是中国的首都；南京在南边，名字里也有一个“京”字，意思是这里从前也是首都。上海在中国的东边，靠着大海。黄河从西边流到东边，河的南边叫河南，北边叫河北；山也是一样：太行山的东边叫山东，西边叫山西。中国还有一个大地方叫东北，就在中国的东北边，冬天很冷，雪很大。看中国的地图，上面是北，下面是南，左面是西，右面是东。记住这一点，很多地名你自己就会读了。澳大利亚的首都不是悉尼，也不是墨尔本，是堪培拉。堪培拉在悉尼和墨尔本的中间：离悉尼近一点，开车大约三个小时；离墨尔本远一点，开车要七个多小时。"
+  },
+  {
+   "path": "culture.body_en",
+   "old": "A great many Chinese place names simply say where the place is. Beijing sits in the north and is the capital; Nanjing sits in the south, and the 京 at the end of its name records that it was once a capital too. Shanghai sits on the east, close to the sea. The Yellow River runs west to east, and the land south of it is Henan while the land north of it is Hebei. Mountains work the same way: east of the Taihang range is Shandong, west of it is Shanxi. There is also a large region called Dongbei, the north-east, where the winters are cold and the snow is deep. On a Chinese map, north is at the top, south at the bottom, west on the left and east on the right. Hold on to that and you will be able to read a surprising number of place names for yourself. Australia's capital is not Sydney or Melbourne — it is Canberra, in the Australian Capital Territory (closer to Sydney, about 280 km away, than to Melbourne, about 660 km away).",
+   "new": "A great many Chinese place names simply say where the place is. Beijing sits in the north and is the capital; Nanjing sits in the south, and the 京 at the end of its name records that it was once a capital too. Shanghai sits on the east, close to the sea. The Yellow River runs west to east, and the land south of it is Henan while the land north of it is Hebei. Mountains work the same way: east of the Taihang range is Shandong, west of it is Shanxi. There is also a large region called Dongbei, the north-east, where the winters are cold and the snow is deep. On a Chinese map, north is at the top, south at the bottom, west on the left and east on the right. Hold on to that and you will be able to read a surprising number of place names for yourself. Australia's capital is not Sydney or Melbourne — it is Canberra, which lies between the two: closer to Sydney, about three hours by car, and further from Melbourne, more than seven hours."
+  },
+  {
+   "path": "exercises.items[10].passages[0].zh[1]",
+   "old": "星期六下午，请你来我家玩。从学校出来，先往前走，到了公园，往右走。走五分钟，你就会看到一条大街。过了大街，往左走。我家就在街的右边，门是红色的。我在家里等你！",
+   "new": "星期六下午，请你来我家玩。从学校出来，先往前走，到了一个小商店，往右走。走五分钟，你就会看到一条大街。过了大街，往左走。我家就在街的右边，门是红色的。我在家里等你！"
+  },
+  {
+   "path": "exercises.items[11].passages[2].zh",
+   "old": "我叫小海，我住在达尔文，在澳洲的北边，非常热。这里是 Larrakia 人的土地。我家离学校很近，走路五分钟。",
+   "new": "我叫小海，我住在达尔文。达尔文在澳洲的北边，非常热。这里是 Larrakia 人的土地。我家离学校很近，走路五分钟。"
+  },
+  {
+   "path": "exercises.items[12].prompt_en",
+   "old": "Look at the map of the Aboriginal languages of Victoria. Answer in English. Then practise the line about our school for your own introduction.",
+   "new": "Look at the map of the Aboriginal languages of Victoria that your teacher shows you. Answer in English. Then practise the line about our school for your own introduction."
+  },
+  {
+   "path": "exercises.items[12].answer_note.en",
+   "old": "Melbourne is on the lands of the Wurundjeri Woi-wurrung and Bunurong / Boon Wurrung peoples of the Kulin Nation; our school in Casey is on Bunurong Country. Pay respect to Elders past and present. Use the map's own credit line; do not invent Chinese names beyond those given here.",
+   "new": "Melbourne is on the lands of the Wurundjeri Woi-wurrung and Bunurong / Boon Wurrung peoples of the Kulin Nation; our school in Casey is on Bunurong Country. Pay respect to Elders past and present. Bring a published map of the Aboriginal languages of Victoria (it is not printed here) and keep its credit line; do not invent Chinese names beyond those given here."
+  },
+  {
+   "path": "exercises.items[5].answer_note.en",
+   "old": "Long things such as streets and rivers take 条; a flower takes 朵. English says \"a street\" with no measure word.",
+   "new": "Long things such as streets and rivers take 条; a flower takes 朵. 一座城市 and 一座公园 are right too. English says \"a street\" with no measure word."
+  },
+  {
+   "path": "speaking.model.pinyin",
+   "old": "Dàjiā hǎo! Wǒ jiào Míngming. Wǒ zhù zài Mò'ěrběn, zhèlǐ shì Bùnǔlóng (Bunurong) rén de tǔdì. Wǒ jiā zài yì tiáo bù cháng de jiē shàng. Xuéxiào zài wǒ jiā de běibian, zǒulù yào shí fēnzhōng. Gōngyuán zài wǒ jiā de nánbian, lí wǒ jiā hěn jìn, zǒu wǔ fēnzhōng jiù dào le. Dàhǎi lí wǒ jiā bù yuǎn, kāi chē bàn gè xiǎoshí. Xiànzài wǒ shuō yi shuō cóng xuéxiào dào wǒ jiā zěnme zǒu: xiān wǎng qián zǒu, dào le dàjiē wǎng yòu zǒu, zài zǒu wǔ fēnzhōng, wǒ jiā jiù zài jiē de zuǒbian. Xièxie dàjiā!",
+   "new": "Dàjiā hǎo! Wǒ jiào Míngming. Wǒ zhù zài Mò'ěrběn, zhèlǐ shì Bùnǔlóng (Bunurong) rén de tǔdì. Wǒ jiā zài yì tiáo bù cháng de jiē shang. Xuéxiào zài wǒ jiā de běibian, zǒulù yào shí fēnzhōng. Gōngyuán zài wǒ jiā de nánbian, lí wǒ jiā hěn jìn, zǒu wǔ fēnzhōng jiù dào le. Dàhǎi lí wǒ jiā bù yuǎn, kāi chē bàn gè xiǎoshí. Xiànzài wǒ shuō yi shuō cóng xuéxiào dào wǒ jiā zěnme zǒu: xiān wǎng qián zǒu, dào le dàjiē wǎng yòu zǒu, zài zǒu wǔ fēnzhōng, wǒ jiā jiù zài jiē de zuǒbian. Xièxie dàjiā!"
+  },
+  {
+   "path": "recite.follow_along[2].zh",
+   "old": "李白看到的是高山和大河。说一说：你家的外面，看得到什么？",
+   "new": "李白看到的是高山和大河。说一说：从你家往外看，看得到什么？"
+  },
+  {
+   "path": "i_can.statements[6].en",
+   "old": "I can recite \"Gazing at Tianmen Mountain\".",
+   "new": "I can recite \"Looking at Heaven's Gate Mountain\"."
+  },
+  {
+   "path": "take_home.tracks[0].days[1].task_en",
+   "old": "Read \"Gazing at Tianmen Mountain\" three times; the third time, without the book.",
+   "new": "Read \"Looking at Heaven's Gate Mountain\" three times; the third time, without the book."
+  },
+  {
+   "path": "take_home.tracks[1].days[0].task_zh",
+   "old": "写在、住、澳、洲、海、山、城、市、地，每个字写一行。再写四张小卡片：东、南、西、北，贴在家里的四面墙上。",
+   "new": "写“在、住、澳、洲、海、山、城、市、地”，每个字写一行。再写四张小卡片：东、南、西、北，贴在家里的四面墙上。"
+  }
+ ],
+ "notes": [
+  "Book 2 has no pictures: items 4, 9, 11 and 14 leaned on a printed map that does not exist; children now draw it, or it is gone. Item 13 needs a map brought by the teacher.",
+  "Item 11: the way in Xiaohong's note contradicted her own map in the reading (park south of the house, big street east); the turning point is now a shop.",
+  "Culture: 280/660 km were road distances and the sentence was heavier than the unit; now said in driving time with 离, 近, 远. 首都领地 dropped."
+ ]
+}

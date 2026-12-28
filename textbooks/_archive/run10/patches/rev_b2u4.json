@@ -1,0 +1,400 @@
+{
+ "unit": "B2U4",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[3]",
+   "old": "我跑得不快，可是我跳得很高。我们班有一个同学跑得最快，一次也没有输。",
+   "new": "我跑得不快，可是我跳得很高。我们班有一个同学跑得最快，一次也没有输过。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[3]",
+   "old": "Wǒ pǎo de bú kuài, kěshì wǒ tiào de hěn gāo. Wǒmen bān yǒu yí gè tóngxué pǎo de zuì kuài, yí cì yě méiyǒu shū.",
+   "new": "Wǒ pǎo de bú kuài, kěshì wǒ tiào de hěn gāo. Wǒmen bān yǒu yí gè tóngxué pǎo de zuì kuài, yí cì yě méiyǒu shūguo."
+  },
+  {
+   "path": "core_sentences[0].pinyin",
+   "old": "Wǒ xǐhuan dǎqiú, yě xǐhuan yóuyǒng.",
+   "new": "Wǒ xǐhuan dǎ qiú, yě xǐhuan yóuyǒng."
+  },
+  {
+   "path": "exercises.items[1].prompt_zh",
+   "old": "连一连：用“打”还是“踢”？",
+   "new": "连一连。哪些球用“打”？哪些球用“踢”？再看一看“乒”和“乓”：像不像两个人？"
+  },
+  {
+   "path": "exercises.items[2].prompt_zh",
+   "old": "画一个在水里的小人，写上：手、脚、水。再写上有“扌”（提手旁）、“𧾷”（足字旁）、“氵”（三点水）的字。",
+   "new": "画一个在水里的小人，写上：手、脚、水。再写上有“扌”（提手旁）、“𧾷”（足字旁）、“氵”（三点水）的字。想一想：“扌”和“𧾷”是从哪两个字来的？"
+  },
+  {
+   "path": "exercises.items[2].prompt_en",
+   "old": "Draw a stick figure in water. Label the hand, the foot and the water. Next to each one, write the characters in this unit that carry its side form: 扌, 𧾷 or 氵. Which Book 1 characters do 扌 and 𧾷 come from?",
+   "new": "Draw a stick figure in water. Label the hand, the foot and the water. Next to each one, write the characters in this unit that carry its side form: 扌, 𧾷 or 氵. Think: which two characters do 扌 and 𧾷 come from?"
+  },
+  {
+   "path": "exercises.items[4].script_zh",
+   "old": [
+    "零四一三，二一一，七六一",
+    "九八七一，二三一四",
+    "零四五一，一九八，三一二"
+   ],
+   "new": [
+    "零四九一，五七一，二六六",
+    "五五五零，二三一四",
+    "零四九一，五七四，一一八"
+   ]
+  },
+  {
+   "path": "exercises.items[4].answer",
+   "old": [
+    "电话（一）：0413 211 761",
+    "电话（二）：9871 2314",
+    "电话（三）：0451 198 312"
+   ],
+   "new": [
+    "电话（一）：0491 571 266",
+    "电话（二）：5550 2314",
+    "电话（三）：0491 574 118"
+   ]
+  },
+  {
+   "path": "exercises.items[4].answer_note.en",
+   "old": "In phone numbers 一 is said yāo so that it is not confused with 七 qī. Numbers are read in groups.",
+   "new": "In phone numbers 一 is said yāo so that it is not confused with 七 qī. Numbers are read in groups. These numbers are set aside for made-up stories, so they belong to nobody."
+  },
+  {
+   "path": "exercises.items[5].script_zh[1]",
+   "old": "我的电话是零四一二，三七五，六八一。",
+   "new": "我的电话是零四九一，五七一，四九一。"
+  },
+  {
+   "path": "exercises.items[5].script_zh[3]",
+   "old": "听到了，给我打电话。",
+   "new": "听到留言，请给我打电话。"
+  },
+  {
+   "path": "exercises.items[5].answer[1]",
+   "old": "电话：0412 375 681",
+   "new": "电话：0491 571 491"
+  },
+  {
+   "path": "exercises.items[5].answer_note.en",
+   "old": "Read twice. In phone numbers 一 is said yāo, so listen for yāo. The number is made up.",
+   "new": "Read twice. In phone numbers 一 is said yāo, so listen for yāo. The number is set aside for made-up stories."
+  },
+  {
+   "path": "exercises.items[15].answer[0]",
+   "old": "方方，你好！我是明明。我的电话是零四五八，一二三，九一七。星期天下午两点，我们一起去打篮球，好不好？",
+   "new": "方方，你好！我是明明。我的电话是 0491 578 148。星期天下午两点，我们一起去打篮球，好不好？"
+  },
+  {
+   "path": "exercises.items[15].prompt_pinyin",
+   "old": "Liǎng ge rén bèi duì bèi dǎ “diànhuà”: liú ge yán (shuō qīngchu: shéi, diànhuà, xīngqī jǐ, jǐ diǎn, zuò shénme). Tóngxué xiě xiàlai, zài dú gěi nǐ tīng.",
+   "new": "Liǎng gè rén bèi duì bèi dǎ “diànhuà”: liú ge yán (shuō qīngchu: shéi, diànhuà, xīngqī jǐ, jǐ diǎn, zuò shénme). Tóngxué xiě xiàlai, zài dú gěi nǐ tīng."
+  },
+  {
+   "path": "exercises.items[6].prompt_zh",
+   "old": "选一选：前三句选 A 或者 B；后三句看图选一个词。",
+   "new": "选一选：前三句选 A 或者 B；后三句选一个词填一填。"
+  },
+  {
+   "path": "exercises.items[6].prompt_en",
+   "old": "Lines 1–3: choose the sentence that is right in Chinese (A or B). Lines 4–6: look at the picture and choose the word that completes it.",
+   "new": "Lines 1–3: choose the sentence that is right in Chinese (A or B). Lines 4–6: read what happened and choose the words that finish the sentence."
+  },
+  {
+   "path": "exercises.items[6].stem_zh[3]",
+   "old": "（图：方方跳得很高）方方跳得＿＿。",
+   "new": "方方一跳，手就打到了门的上面。他跳得＿＿。"
+  },
+  {
+   "path": "exercises.items[6].stem_zh[4]",
+   "old": "（图：小狗跑得很慢）小狗跑得＿＿。",
+   "new": "我们都到家了，小狗还在后面走一走、看一看。小狗跑得＿＿。"
+  },
+  {
+   "path": "exercises.items[6].stem_zh[5]",
+   "old": "（图：小红唱歌）小红唱得＿＿。",
+   "new": "小红一唱歌，我们就都不说话了，都想听。小红唱得＿＿。"
+  },
+  {
+   "path": "exercises.items[8].prompt_zh",
+   "old": "排一排，排成句子。再写英文，看一看两种话的次序一样不一样。",
+   "new": "排一排，排成句子。再写上英文，看一看：中文和英文的次序一样不一样？"
+  },
+  {
+   "path": "exercises.items[13].prompt_zh",
+   "old": "三个人一组。第一个人说一种自己会的活动，第二个人告诉第三个人，第三个人再说回来。说对了没有？",
+   "new": "三个人一组。第一个人说一种自己喜欢的活动，第二个人告诉第三个人，第三个人再说回来。说对了没有？"
+  },
+  {
+   "path": "exercises.items[13].prompt_pinyin",
+   "old": "Sān gè rén yì zǔ. Dì-yī gè rén shuō yì zhǒng zìjǐ huì de huódòng, dì-èr gè rén gàosu dì-sān gè rén, dì-sān gè rén zài shuō huílai. Shuōduì le méiyǒu?",
+   "new": "Sān gè rén yì zǔ. Dì-yī gè rén shuō yì zhǒng zìjǐ xǐhuan de huódòng, dì-èr gè rén gàosu dì-sān gè rén, dì-sān gè rén zài shuō huílai. Shuōduì le méiyǒu?"
+  },
+  {
+   "path": "exercises.items[13].prompt_en",
+   "old": "In threes, pass a message on. Tell B quietly about something you can do and how many tries it took you. B tells C. C says it back to you. Has anything changed? Then swap.",
+   "new": "In threes, pass a message on. Tell B quietly about an activity you like and how many tries it took you. B tells C. C says it back to you. Has anything changed? Then swap."
+  },
+  {
+   "path": "exercises.items[13].stem_zh",
+   "old": [
+    "我会一种活动：＿＿。我学了＿＿次才学会。",
+    "＿＿告诉我，他／她会＿＿，学了＿＿次才学会。",
+    "＿＿，你会＿＿，学了＿＿次才学会，对不对？"
+   ],
+   "new": [
+    "我最喜欢的活动是＿＿。我学了＿＿次才学会。",
+    "＿＿告诉我，他／她最喜欢的活动是＿＿，学了＿＿次才学会。",
+    "＿＿，你最喜欢的活动是＿＿，学了＿＿次才学会，对不对？"
+   ]
+  },
+  {
+   "path": "exercises.items[13].answer",
+   "old": [
+    "明明：我会一种活动：游泳。我学了十次才学会。",
+    "小红：明明告诉我，他会游泳，学了十次才学会。",
+    "方方：明明，你会游泳，学了十次才学会，对不对？",
+    "明明：对了！"
+   ],
+   "new": [
+    "明明：我最喜欢的活动是游泳。我学了十次才学会。",
+    "小红：明明告诉我，他最喜欢的活动是游泳，学了十次才学会。",
+    "方方：明明，你最喜欢的活动是游泳，学了十次才学会，对不对？",
+    "明明：对了！"
+   ]
+  },
+  {
+   "path": "exercises.items[13].answer_note.en",
+   "old": "Sample exchange. Keep voices low so that C hears it only from B. Everyone starts once. Listen for 告诉我, 一种 and 次才学会.",
+   "new": "Sample exchange. Keep voices low so that C hears it only from B. Everyone starts once. Listen for 告诉我, 活动 and 次才学会."
+  },
+  {
+   "path": "exercises.items[14].prompt_zh",
+   "old": "看五十米跑的成绩，用“比”和“得”写三句。前两句填一填，第三句自己写。",
+   "new": "看五十米跑的成绩，用“得”写三句。前两句填一填；第三句自己写，要用“比”。"
+  },
+  {
+   "path": "exercises.items[14].prompt_pinyin",
+   "old": "Kàn wǔshí mǐ pǎo de chéngjì, yòng “bǐ” hé “de” xiě sān jù. Qián liǎng jù tián yi tián, dì-sān jù zìjǐ xiě.",
+   "new": "Kàn wǔshí mǐ pǎo de chéngjì, yòng “de” xiě sān jù. Qián liǎng jù tián yi tián; dì-sān jù zìjǐ xiě, yào yòng “bǐ”."
+  },
+  {
+   "path": "exercises.items[14].prompt_en",
+   "old": "Look at the 50-metre results and write three sentences with 比 and 得. Complete the first two; write the third yourself.",
+   "new": "Look at the 50-metre results and write three sentences with 得. Complete the first two; write the third yourself, using 比."
+  },
+  {
+   "path": "exercises.items[14].answer[2]",
+   "old": "文文跑得最慢。",
+   "new": "文文跑得比明明慢。"
+  },
+  {
+   "path": "exercises.items[16].prompt_zh",
+   "old": "看两张图，说一说：公园里的人在做什么？你想去哪个公园？",
+   "new": "看文化园地，说一说：早上，公园里的人在做什么？你想去哪个公园？"
+  },
+  {
+   "path": "exercises.items[16].prompt_en",
+   "old": "Look at two photos taken at seven in the morning: a park in China and a park in Melbourne. Tell your partner what people are doing (有人……，有人……) and which park you would join, and why.",
+   "new": "Use the culture box. Tell your partner what people do in the park early in the morning in China and in Melbourne (有人……，有人……), which park you would join, and why."
+  },
+  {
+   "path": "exercises.items[16].answer[1]",
+   "old": "有人跑步，有人走一走。",
+   "new": "有人跑步，有人带小狗走一走。"
+  },
+  {
+   "path": "exercises.items[16].answer_note.zh",
+   "old": "参考答案。用“有人……，有人……”。",
+   "new": "参考答案。墨尔本的公园，也可以说自己看到的。用“有人……，有人……”。"
+  },
+  {
+   "path": "exercises.items[16].answer_note.en",
+   "old": "Sample answers with 有人……，有人…… (some people … others …), as in the text. See the culture box for 太极拳 and 广场舞.",
+   "new": "Sample answers with 有人……，有人…… (some people … others …), as in the text. For Melbourne, children may add what they have seen themselves."
+  },
+  {
+   "path": "exercises.items[17].answer[6]",
+   "old": "星期天：下午我跟爸爸跑步。",
+   "new": "星期天：下午我跟爸爸去跑步。"
+  },
+  {
+   "path": "culture.body_zh",
+   "old": "在中国，早上的公园里有很多人在活动。老人打太极拳：手很慢，脚也很慢，一下一下，像水在流。也有人跳广场舞，几十个人一起跳，跟着一个人动。学校里，同学们每天做广播体操：听着广播，喊着一二三四，全班一起伸胳膊踢腿。中国人最爱的球，是乒乓球。乒乓球很小，两个人一人站一头，你打一下，我打一下。中国的乒乓球队，是世界上最好的球队之一。“乒”和“乓”这两个字很有意思：它们像是把“兵”字拆开，少写一笔，读出来就是球打在台上的声音。在澳洲，早上的公园里跑步的人多。学校里最多人玩的是澳式足球和板球。澳式足球是澳大利亚的一种球类运动，可以用手，也可以用脚，和足球不一样。",
+   "new": "在中国，早上的公园里有很多人在活动。老人打太极拳：手很慢，脚也很慢，一下一下，像水在流。也有人跳广场舞，几十个人一起跳，跟着一个人动。学校里，同学们每天做广播体操：听着广播，喊着一二三四，全班一起伸胳膊踢腿。很多中国人爱打乒乓球。乒乓球很小，两个人一人站一头，你打一下，我打一下。中国的乒乓球队，是世界上最好的球队之一。“乒”和“乓”这两个字很有意思：它们都像“兵”字，只是少写了一笔，读出来就是球打在台上的声音。在澳洲，早上的公园里跑步的人多。学校里，很多同学玩澳式足球和板球。澳式足球是澳大利亚的一种球类运动，可以用手，也可以用脚，和足球不一样。"
+  },
+  {
+   "path": "culture.body_en",
+   "old": "In China the parks fill up early with people getting moving. Older people practise 太极拳: the hands move slowly, the feet move slowly, one position after another, like water finding its way. Others do 广场舞, dozens of people dancing together and following one leader at the front. In schools, students do 广播体操 every day — arms and legs together to a count of one-two-three-four over the loudspeaker. The ball game Chinese people love most is table tennis. The ball is tiny, the two players take one end each, and it goes back and forth across the net. China's table tennis team is one of the strongest in the world. The two characters 乒 and 乓 are worth a look: written down, each looks like 兵 with one leg lifted, and said aloud they mimic the sound of the ball hitting the table. In Australia the parks in the morning are full of runners. At school, the games most people play are Australian Rules football and cricket. Australian Rules football is a ball game played in Australia. You can use your hands as well as your feet; it is different from soccer.",
+   "new": "In China the parks fill up early with people getting moving. Older people practise 太极拳: the hands move slowly, the feet move slowly, one position after another, like water finding its way. Others do 广场舞, dozens of people dancing together and following one leader at the front. In schools, students do 广播体操 every day — arms and legs together to a count of one-two-three-four over the loudspeaker. Lots of Chinese people love playing table tennis. The ball is tiny, the two players take one end each, and it goes back and forth across the net. China's table tennis team is one of the strongest in the world. The two characters 乒 and 乓 are worth a look: written down, each looks like 兵 with one leg lifted, and said aloud they mimic the sound of the ball hitting the table. In Australia the parks in the morning are full of runners. At school, many children play Australian Rules football and cricket. Australian Rules football is a ball game played in Australia. You can use your hands as well as your feet; it is different from soccer."
+  },
+  {
+   "path": "culture.glossed",
+   "old": [
+    {
+     "zh": "活动",
+     "pinyin": "huódòng",
+     "en": "to be active; to move about"
+    },
+    {
+     "zh": "澳式足球",
+     "pinyin": "Àoshì zúqiú",
+     "en": "Australian Rules football"
+    },
+    {
+     "zh": "板球",
+     "pinyin": "bǎnqiú",
+     "en": "cricket"
+    },
+    {
+     "zh": "跑步",
+     "pinyin": "pǎobù",
+     "en": "to run, to jog"
+    },
+    {
+     "zh": "澳洲",
+     "pinyin": "Àozhōu",
+     "en": "Australia"
+    },
+    {
+     "zh": "站",
+     "pinyin": "zhàn",
+     "en": "to stand"
+    },
+    {
+     "zh": "兵",
+     "pinyin": "bīng",
+     "en": "soldier"
+    },
+    {
+     "zh": "拆",
+     "pinyin": "chāi",
+     "en": "to split apart; to take apart"
+    }
+   ],
+   "new": [
+    {
+     "zh": "活动",
+     "pinyin": "huódòng",
+     "en": "to be active; to move about"
+    },
+    {
+     "zh": "澳式足球",
+     "pinyin": "Àoshì zúqiú",
+     "en": "Australian Rules football"
+    },
+    {
+     "zh": "板球",
+     "pinyin": "bǎnqiú",
+     "en": "cricket"
+    },
+    {
+     "zh": "跑步",
+     "pinyin": "pǎobù",
+     "en": "to run, to jog"
+    },
+    {
+     "zh": "澳洲",
+     "pinyin": "Àozhōu",
+     "en": "Australia"
+    },
+    {
+     "zh": "站",
+     "pinyin": "zhàn",
+     "en": "to stand"
+    },
+    {
+     "zh": "兵",
+     "pinyin": "bīng",
+     "en": "soldier"
+    }
+   ]
+  },
+  {
+   "path": "culture.register_contrast.polite_zh",
+   "old": "加油！你跑得真棒，没关系！",
+   "new": "加油！你跑得真棒！慢一点也没关系。"
+  },
+  {
+   "path": "culture.register_contrast.polite_en",
+   "old": "Go for it! You're doing great — no worries! (encouraging and friendly)",
+   "new": "Go for it! You're doing great! It's fine to go a bit slower. (encouraging and friendly)"
+  },
+  {
+   "path": "speaking.model.zh",
+   "old": "明明：小红，星期天上午你做什么？小红：我九点去游泳。你呢？明明：我上午要去奶奶家。星期天下午你有没有时间？小红：有，我星期天下午没事。明明：我们一起去打乒乓球吧！小红：好的！几点？明明：两点，在学校的大门。请带你的球。小红：好，星期天见！",
+   "new": "明明：小红，星期天上午你做什么？小红：我九点去游泳。你呢？明明：我上午要去奶奶家。星期天下午你有没有时间？小红：有，我星期天下午没事。明明：我们一起去打乒乓球吧！小红：好的！几点？明明：两点，在学校门口。请带你的球。小红：好，星期天见！"
+  },
+  {
+   "path": "speaking.model.pinyin",
+   "old": "Míngming: Xiǎohóng, xīngqītiān shàngwǔ nǐ zuò shénme? Xiǎohóng: wǒ jiǔ diǎn qù yóuyǒng. Nǐ ne? Míngming: wǒ shàngwǔ yào qù nǎinai jiā. Xīngqītiān xiàwǔ nǐ yǒu méiyǒu shíjiān? Xiǎohóng: yǒu, wǒ xīngqītiān xiàwǔ méi shì. Míngming: wǒmen yìqǐ qù dǎ pīngpāngqiú ba! Xiǎohóng: hǎo de! Jǐ diǎn? Míngming: liǎng diǎn, zài xuéxiào de dàmén. Qǐng dài nǐ de qiú. Xiǎohóng: hǎo, xīngqītiān jiàn!",
+   "new": "Míngming: Xiǎohóng, xīngqītiān shàngwǔ nǐ zuò shénme? Xiǎohóng: wǒ jiǔ diǎn qù yóuyǒng. Nǐ ne? Míngming: wǒ shàngwǔ yào qù nǎinai jiā. Xīngqītiān xiàwǔ nǐ yǒu méiyǒu shíjiān? Xiǎohóng: yǒu, wǒ xīngqītiān xiàwǔ méi shì. Míngming: wǒmen yìqǐ qù dǎ pīngpāngqiú ba! Xiǎohóng: hǎo de! Jǐ diǎn? Míngming: liǎng diǎn, zài xuéxiào ménkǒu. Qǐng dài nǐ de qiú. Xiǎohóng: hǎo, xīngqītiān jiàn!"
+  },
+  {
+   "path": "activity.title_en",
+   "old": "Relay Race",
+   "new": "Our Sports Day: A Relay Race"
+  },
+  {
+   "path": "recite.lines[1].pinyin",
+   "old": "huáng hé rù hǎi liú.",
+   "new": "Huáng Hé rù hǎi liú."
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[5]",
+   "old": "项目二：跳高、跳远——小红不跑也不跳，她来给我们加油！",
+   "new": "项目二：跳高、跳远——比一比，谁跳得最高，谁跳得最远！"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[5]",
+   "old": "Xiàngmù èr: Tiàogāo, tiàoyuǎn — Xiǎohóng bù pǎo yě bú tiào, tā lái gěi wǒmen jiāyóu!",
+   "new": "Xiàngmù èr: Tiàogāo, tiàoyuǎn — bǐ yi bǐ, shéi tiào de zuì gāo, shéi tiào de zuì yuǎn!"
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[7]",
+   "old": "小提示：不会跑步的同学，也可以画一张大画，为我们队加油！",
+   "new": "小提示：不跑步的同学，也可以画一张大画，为我们队加油！"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[7]",
+   "old": "Xiǎo tíshì: Bú huì pǎobù de tóngxué, yě kěyǐ huà yì zhāng dà huà, wèi wǒmen duì jiāyóu!",
+   "new": "Xiǎo tíshì: Bù pǎobù de tóngxué, yě kěyǐ huà yì zhāng dà huà, wèi wǒmen duì jiāyóu!"
+  },
+  {
+   "path": "extension.reading.after_tasks[1].zh",
+   "old": "不会跑步的同学，可以做什么？",
+   "new": "不跑步的同学，可以做什么？"
+  },
+  {
+   "path": "extension.radical_corner.explain_zh",
+   "old": "“足”是脚。写在字的左边的时候，下面的一半要写小一点，就成了“足字旁”。带足字旁的字，说的都是脚做的事：“跑”是脚走得很快，“跳”是两只脚一起用力，“踢”是脚出去打东西，“跟”本来说的是脚后面的那一块，人走在你后面，也叫“跟”。看到足字旁，你可以先想一想：这个字，是不是要用脚？",
+   "new": "“足”是脚。写在字的左边的时候，下面的一半要写小一点，就成了“足字旁”。带足字旁的字，说的都是脚做的事：“跑”是脚走得很快，“跳”是两只脚一起用力，“踢”是用脚打东西，“跟”本来说的是脚后面的那一块，人走在你后面，也叫“跟”。看到足字旁，你可以先想一想：这个字，是不是要用脚？"
+  },
+  {
+   "path": "characters_core.cards[3].compounds[0].pinyin",
+   "old": "tiào gāo",
+   "new": "tiàogāo"
+  },
+  {
+   "path": "vocabulary.rows[20].pinyin",
+   "old": "tiào gāo",
+   "new": "tiàogāo"
+  },
+  {
+   "path": "vocabulary.rows[21].pinyin",
+   "old": "tiào shéng",
+   "new": "tiàoshéng"
+  },
+  {
+   "path": "text.paragraphs_pinyin[1]",
+   "old": "Zài xuéxiào, xiàkè de shíhou wǒmen dōu chūqù wán. Yǒu rén dǎ qiú, yǒu rén pǎobù, yǒu rén tiào shéng.",
+   "new": "Zài xuéxiào, xiàkè de shíhou wǒmen dōu chūqù wán. Yǒu rén dǎ qiú, yǒu rén pǎobù, yǒu rén tiàoshéng."
+  }
+ ],
+ "notes": [
+  "Reviewer: all phone numbers now come from the ACMA list of numbers set aside for films and creative works (0491 57x xxx; 5550 xxxx), so no real person can be rung.",
+  "Items 7 and 17 no longer need a picture."
+ ]
+}

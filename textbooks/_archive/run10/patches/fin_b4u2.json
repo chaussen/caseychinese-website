@@ -1,0 +1,49 @@
+{
+ "unit": "B4U2",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[0]",
+   "old": "星期一早上，我在手机上看到一条新闻：一个学生用电脑画了一幅明星的图，一天里就有很多粉丝转发。我马上把它拿给小红看。小红看了看，问我：“这是哪个台播的？是谁写的？”我一个问题也答不上来，因为这条新闻是我在网络上看见的。",
+   "new": "星期六早上，我在手机上看到一条新闻：一个学生用电脑画了一幅明星的图，一天里就有很多粉丝转发。我马上把它拿给小红看。小红看了看，问我：“这是哪个台播的？是谁写的？”我一个问题也答不上来，因为这条新闻是我在网络上看见的。"
+  },
+  {
+   "path": "exercises.items[2].stem_zh[0]",
+   "old": "第一段：星期一早上，我在手机上看到一条新闻……＿＿",
+   "new": "第一段：星期六早上，我在手机上看到一条新闻……＿＿"
+  },
+  {
+   "path": "exercises.items[8].prompt_zh",
+   "old": "你的同学没看过第7题的新闻。给这个同学写一个小结：先用一句概括的话说出这条新闻主要说什么，再写两个具体的事实。用自己的话写。",
+   "new": "你的同学没看过第7题的新闻。给这个同学写一个小结：先用一句概括的话说出这条新闻主要说什么，用上“表面上……，其实……”；再写两个具体的事实。用自己的话写。"
+  },
+  {
+   "path": "exercises.items[8].prompt_en",
+   "old": "A classmate has not read the item 7 report. Write a summary for them: one general sentence on what the report is mainly about, then two specific facts. Use your own words.",
+   "new": "A classmate has not read the item 7 report. Write a summary for them: one general sentence on what the report is mainly about, using 表面上……，其实……, then two specific facts. Use your own words."
+  },
+  {
+   "path": "exercises.items[8].answer[0]",
+   "old": "这条新闻主要说的是：网上很流行的一幅明星画，原来是一家电脑公司的广告。",
+   "new": "这条新闻主要说的是：网上流行的那幅明星图，表面上只是一幅画，其实是一家电脑公司的广告。"
+  },
+  {
+   "path": "exercises.items[8].answer_note.zh",
+   "old": "参考答案。第一句要概括，不能只写一个细节；两个事实要具体（数字、人、地方），而且要是新闻里有的。",
+   "new": "参考答案。第一句要概括，不能只写一个细节：“表面上”后面写大家看到的，“其实”后面写真正的情况；两个事实要具体（数字、人、地方），而且要是新闻里有的。"
+  },
+  {
+   "path": "exercises.items[8].answer_note.en",
+   "old": "Sample answers. The first line must generalise, not give one detail; the two facts must be specific (numbers, people, places) and come from the report.",
+   "new": "Sample answers. The first line must generalise, not give one detail: after 表面上 comes what people saw, after 其实 what it really was; the two facts must be specific (numbers, people, places) and come from the report."
+  },
+  {
+   "path": "exercises.items[15].answer[0]",
+   "old": "我问了三个同学。虽然他们都在手机上看新闻，但是只有一个人转发过新闻。我觉得大家转发新闻很小心。",
+   "new": "我问了三个同学。虽然他们都在手机上看新闻，但是只有一个人转发过新闻。我觉得大家转发新闻的时候都很小心。"
+  }
+ ],
+ "notes": [
+  "Ms Wang teaches on Saturday, so the article now starts on Saturday morning before class.",
+  "Key sentence 2 (表面上……，其实……) is now used in the item 9 summary."
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "unit": "B1U7",
+ "set": [
+  {
+   "path": "review.say_prompts[1].pinyin",
+   "new": "Wèn yi wèn tóngxué: nǐ zuì ài chī de shì miàn, shì cài, háishi shuǐguǒ?",
+   "old": "Wèn yi wèn tóngxué: nǐ zuì ài chī de shì miàn, shì cài, hái shì shuǐguǒ?"
+  },
+  {
+   "path": "review.say_prompts[2]",
+   "new": {
+    "zh": "说一说：早饭，你吃鸡蛋，还是吃面包？喝茶，还是喝牛奶？",
+    "en": "Say it: for breakfast, do you have an egg or bread? Do you drink tea or milk?",
+    "pinyin": "Shuō yi shuō: zǎofàn, nǐ chī jīdàn, háishi chī miànbāo? Hē chá, háishi hē niúnǎi?"
+   },
+   "old": {
+    "zh": "说一说：这些水果，你最爱吃哪一种？",
+    "en": "Say it: of these fruits, which kind do you love most?",
+    "pinyin": "Shuō yi shuō: zhèxiē shuǐguǒ, nǐ zuì ài chī nǎ yì zhǒng?"
+   }
+  },
+  {
+   "path": "text.after_tasks[0].en",
+   "new": "Is the teacher at the front or at the back?",
+   "old": "Does the teacher sit at the front or the back?"
+  },
+  {
+   "path": "characters_core.cards[4].etymology.zh",
+   "new": "“下”上面一横，是地；地下面的，就是“下”。比一比“上”和“下”：长长的一横，“上”在最下面，“下”在最上面。",
+   "old": "“下”上面一横，是地；地下面的，就是“下”。写“上”“下”的时候，先写一横，再看那一点在上面还是在下面。"
+  },
+  {
+   "path": "characters_core.cards[4].etymology.en",
+   "new": "下 is 上 turned over: the base line stays put and the mark goes underneath it. Compare the pair: the long line is at the bottom of 上 and at the top of 下.",
+   "old": "下 is 上 turned over: the base line stays put and the mark goes underneath it. When you write the pair, draw the line first and then ask yourself which side the mark belongs on."
+  },
+  {
+   "path": "extension.cards[1].example_sentence.pinyin",
+   "new": "Wǒ zuò zài qiánmiàn, Xiǎohóng zuò zài wǒ de hòumiàn."
+  },
+  {
+   "path": "exercises.items[4].prompt_zh",
+   "new": "选一选：关、看、打开、坐下（每个用一次）。",
+   "old": "选一选：关、看、打开、坐下。"
+  },
+  {
+   "path": "exercises.items[4].prompt_pinyin",
+   "new": "Xuǎn yi xuǎn: guān, kàn, dǎkāi, zuòxià (měi gè yòng yí cì).",
+   "old": "Xuǎn yi xuǎn: guān, kàn, dǎkāi, zuòxià."
+  },
+  {
+   "path": "exercises.items[4].prompt_en",
+   "new": "Choose 关 (close), 看 (look, read), 打开 (open) or 坐下 (sit down) for each blank. Use each one once. Then act each line out.",
+   "old": "Choose 关 (close), 看 (look, read), 打开 (open) or 坐下 (sit down) for each blank. Then act each line out."
+  },
+  {
+   "path": "exercises.items[11].stem_zh",
+   "new": "明明：　你的中文书在我的书包里，你的笔在你的桌子下面。下个星期上课，书我带给你。　小红",
+   "old": "明明：你的中文书在我的书包里，你的笔在你的桌子下面。下个星期上课，书我给你。小红"
+  },
+  {
+   "path": "exercises.items[11].stem_pinyin",
+   "new": "Míngming:　Nǐ de Zhōngwén shū zài wǒ de shūbāo lǐ, nǐ de bǐ zài nǐ de zhuōzi xiàmiàn. Xià gè xīngqī shàngkè, shū wǒ dài gěi nǐ.　Xiǎohóng",
+   "old": "Míngming: Nǐ de Zhōngwén shū zài wǒ de shūbāo lǐ, nǐ de bǐ zài nǐ de zhuōzi xiàmiàn. Xià gè xīngqī shàngkè, shū wǒ gěi nǐ. Xiǎohóng"
+  },
+  {
+   "path": "exercises.items[16].prompt_zh",
+   "new": "先画一个大书包，再问一问同学，把同学说的东西画出来。",
+   "old": "问一问同学，把同学说的画在书包里。"
+  },
+  {
+   "path": "exercises.items[16].prompt_pinyin",
+   "new": "Xiān huà yí gè dà shūbāo, zài wèn yi wèn tóngxué, bǎ tóngxué shuō de dōngxi huà chūlai.",
+   "old": "Wèn yi wèn tóngxué, bǎ tóngxué shuō de huà zài shūbāo lǐ."
+  },
+  {
+   "path": "exercises.items[16].prompt_en",
+   "new": "Draw a big, empty schoolbag on a piece of paper. Then ask a partner these questions and draw each thing where your partner says it is.",
+   "old": "Ask a partner these questions. Draw their answers inside the empty schoolbag outline."
+  },
+  {
+   "path": "exercises.items[21].label_zh",
+   "new": "你说，我画",
+   "old": "放一放"
+  },
+  {
+   "path": "exercises.items[21].prompt_zh",
+   "new": "换一个同学。看着第二十题的画，告诉同学四样东西在哪里。同学听一听，画在教室图上。",
+   "old": "换一个同学。看着第二十题的画，告诉同学东西在哪里，同学把贴纸放在图上。"
+  },
+  {
+   "path": "exercises.items[21].prompt_pinyin",
+   "new": "Huàn yí gè tóngxué. Kànzhe dì-èrshí tí de huà, gàosu tóngxué sì yàng dōngxi zài nǎlǐ. Tóngxué tīng yi tīng, huà zài jiàoshì tú shàng.",
+   "old": "Huàn yí gè tóngxué. Kànzhe dì-èrshí tí de huà, gàosu tóngxué dōngxi zài nǎlǐ, tóngxué bǎ tiēzhǐ fàng zài tú shàng."
+  },
+  {
+   "path": "exercises.items[21].prompt_en",
+   "new": "Information gap, with a new partner who has not seen your drawing. B looks at the drawing from item 20 and says where four things are; A listens and draws each thing in its place on the blank classroom plan. Compare the plans, then swap. Last, point to one label and say how you wrote it (stroke order, the bamboo part).",
+   "old": "Information gap, with a new partner who has not seen your drawing. B looks at the drawing from item 20 and says where four things are; A has a blank classroom plan and six picture stickers and places them. Compare the plans, then swap. Last, point to one label and say how you wrote it (stroke order, the bamboo part)."
+  },
+  {
+   "path": "exercises.items[21].answer_note.zh",
+   "new": "老师看：田字格里的字写对了；说东西在哪里，次序对（先说桌子、书包，再说上面、里面）；听的同学画对了；说了一个标签是怎么写的（笔顺，或者“笔”为什么有“⺮”）。",
+   "old": "老师看：田字格里的字写对了；说东西在哪里，次序对（先说桌子、书包，再说上面、里面）；听的同学放对了；说了一个标签是怎么写的（笔顺，或者“笔”为什么有“⺮”）。"
+  },
+  {
+   "path": "exercises.items[21].answer_note.en",
+   "new": "Checklist: labels copied correctly in the grid; place words in the right order (place, then 上面/里面 …); the listener draws things in the right place; one label explained (its stroke order, or why 笔 has the bamboo part). The sentences are examples: each pair uses its own plan.",
+   "old": "Checklist: labels copied correctly in the grid; place words in the right order (place, then 上面/里面 …); the listener places things correctly; one label explained (its stroke order, or why 笔 has the bamboo part). The sentences are examples: each pair uses its own plan."
+  },
+  {
+   "path": "i_can.statements[4].zh",
+   "new": "我会告诉同学东西在哪里，同学能画对。",
+   "old": "我会告诉同学东西在哪里，同学能放对。"
+  },
+  {
+   "path": "i_can.statements[4].pinyin",
+   "new": "Wǒ huì gàosu tóngxué dōngxi zài nǎlǐ, tóngxué néng huà duì.",
+   "old": "Wǒ huì gàosu tóngxué dōngxi zài nǎlǐ, tóngxué néng fàng duì."
+  },
+  {
+   "path": "i_can.statements[4].en",
+   "new": "I can tell my partner where things are so that they can draw them in the right place.",
+   "old": "I can tell my partner where things are so that they can place them."
+  },
+  {
+   "path": "extension.reading.title_zh",
+   "new": "明明的书包",
+   "old": "我的书包"
+  },
+  {
+   "path": "take_home.tracks[1].days[2].task_zh",
+   "new": "读拓展阅读《明明的书包》，回答后面的问题。",
+   "old": "读拓展阅读《我的书包》，回答后面的问题。"
+  },
+  {
+   "path": "take_home.tracks[1].days[2].task_pinyin",
+   "new": "Dú tuòzhǎn yuèdú 《Míngming de shūbāo》, huídá hòumiàn de wèntí.",
+   "old": "Dú tuòzhǎn yuèdú 《Wǒ de shūbāo》, huídá hòumiàn de wèntí."
+  },
+  {
+   "path": "take_home.tracks[1].days[2].task_en",
+   "new": "Read the extension text \"Mingming's Schoolbag\" and answer the questions after it.",
+   "old": "Read the extension text \"My Schoolbag\" and answer the questions after it."
+  }
+ ],
+ "notes": [
+  "final read"
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "unit": "B2U6",
+ "set": [
+  {
+   "path": "core_sentences[1].pinyin",
+   "old": "Tài guì le, piányi yìdiǎn hǎo bù hǎo?",
+   "new": "Tài guì le, piányi yìdiǎn hǎo bu hǎo?"
+  },
+  {
+   "path": "characters_core.cards[4].pinyin",
+   "old": "shǎo",
+   "new": "shǎo / shào"
+  },
+  {
+   "path": "characters_core.cards[4].meaning_en",
+   "old": "few, little",
+   "new": "few, little; (in 少年) young"
+  },
+  {
+   "path": "characters_core.cards[1].compounds[2].pinyin",
+   "old": "mǎimai rén",
+   "new": "mǎimairén"
+  },
+  {
+   "path": "extension.cards[3].example_sentence",
+   "old": {
+    "zh": "六十元五角，一共这么多。",
+    "pinyin": "Liùshí yuán wǔ jiǎo, yígòng zhème duō.",
+    "en": "Sixty yuan fifty in total."
+   },
+   "new": {
+    "zh": "小票上写着：一共六十元五角。",
+    "pinyin": "Xiǎopiào shàng xiě zhe: yígòng liùshí yuán wǔ jiǎo.",
+    "en": "The receipt says: sixty yuan fifty in total."
+   }
+  },
+  {
+   "path": "characters_core.cards[8].example_sentence",
+   "old": {
+    "zh": "我要买一本新书，你要什么？",
+    "pinyin": "Wǒ yào mǎi yì běn xīn shū, nǐ yào shénme?",
+    "en": "I want to buy a new book — what do you want?"
+   },
+   "new": {
+    "zh": "外面下雨了，我要买一把伞。",
+    "pinyin": "Wàimiàn xià yǔ le, wǒ yào mǎi yì bǎ sǎn.",
+    "en": "It is raining outside; I want to buy an umbrella."
+   }
+  },
+  {
+   "path": "text.setting.zh",
+   "old": "星期天早上，明明和小红跟妈妈一起去市场买东西。",
+   "new": "星期天早上，明明和同学小红跟明明的妈妈一起去市场买东西。"
+  },
+  {
+   "path": "text.setting.en",
+   "old": "Sunday morning: Mingming and Xiaohong go shopping at the market with Mum.",
+   "new": "Sunday morning: Mingming and his classmate Xiaohong go shopping at the market with Mingming's mum."
+  },
+  {
+   "path": "culture.register_contrast.intercultural_note_en",
+   "old": "In Australia we often finish paying with \"Thank you, have a nice day!\" In Chinese, adding 请问 before asking and 谢谢 after paying makes every shop visit friendly.",
+   "new": "In Australia we often finish paying with \"Thank you, have a nice day!\" In Chinese, say 请问 before you ask and 谢谢 after you pay, and people will find you very polite."
+  },
+  {
+   "path": "exercises.items[0].prompt_zh",
+   "old": "看一看“贝”从前的样子。哪些字里有“贝”？圈出来。",
+   "new": "从前的人用“贝”做钱。哪些字里有“贝”？圈出来。“買”和“賣”是“买”和“卖”从前的写法：“賣”比“買”多了什么？"
+  },
+  {
+   "path": "exercises.items[0].prompt_en",
+   "old": "Long ago, cowrie shells were money. Look at the old picture of 贝 (a shell). Circle the characters that carry it, including the traditional forms 買 (buy) and 賣 (sell). What does 賣 add on top of 買? How do mǎi and mài differ?",
+   "new": "Long ago, cowrie shells (贝) were used as money. Circle the characters that carry 贝; in traditional characters it is written 貝. 買 is the traditional form of 买 (buy) and 賣 of 卖 (sell): what does 賣 have on top that 買 does not? How do mǎi and mài differ?"
+  },
+  {
+   "path": "exercises.items[2].prompt_zh",
+   "old": "连一连：说的钱和写的钱。再连一连两张钱。",
+   "new": "连一连：说的钱和写的钱。再连一连：哪个是中国的钱，哪个是澳洲的钱？"
+  },
+  {
+   "path": "exercises.items[2].prompt_en",
+   "old": "Match how Chinese money is said (块, 毛) to how it is written (元, 角), using pictures of notes and coins. Then match a Chinese note and an Australian note to their names.",
+   "new": "Match how Chinese money is said (块, 毛) to how it is written (元, 角). Then match the names for Chinese money and Australian money."
+  },
+  {
+   "path": "exercises.items[2].answer_note.zh",
+   "old": "说话用“块”“毛”，写的时候用“元”“角”。澳元没有“毛”，一块澳元是一百分。",
+   "new": "说话用“块”“毛”，写的时候用“元”“角”。澳元只有“元”和“分”，没有“角”：一块澳元是一百分。"
+  },
+  {
+   "path": "exercises.items[2].answer_note.en",
+   "old": "Spoken 块 and 毛 are written 元 and 角. Australian dollars have no 毛: one dollar is a hundred cents (分). A yuan is not worth a dollar.",
+   "new": "Spoken 块 and 毛 are written 元 and 角. Australian money has only dollars and cents, no 角: one dollar is a hundred cents (分). Many Chinese speakers here still say 五毛 for fifty cents. A yuan is not worth a dollar."
+  },
+  {
+   "path": "exercises.items[5].prompt_zh",
+   "old": "排一排，排成“如果……就……”的句子。",
+   "new": "排一排，排成“如果……就……”的句子，再说一句你自己的。"
+  },
+  {
+   "path": "exercises.items[17].answer",
+   "old": [
+    "你好！这本书多少钱？——十块。——太贵了，八块好不好？——好，八块。——如果八块，我就买两本。给你二十块。——找你四块。"
+   ],
+   "new": [
+    "你好！我想买书。这本多少钱？——十块。——十块，太贵了！八块好不好？——不能再少了。——如果八块，我就买两本。——好！一共十六块。——给你二十块。——找你四块。"
+   ]
+  },
+  {
+   "path": "extension.cards[1].etymology.zh",
+   "old": "“便”左边是“亻”，是一个人；右边是“更”，是“改一改”的意思，也提示读音。人把不好用的地方改一改，用起来就顺手了——那就是“便”。这个字有两个音：说“方便”读 biàn，说“便宜”读 pián。",
+   "new": "“便”左边是“亻”，是一个人；右边是“更”，是“改一改”的意思，也提示读音。不好用的地方，人改一改，用起来就顺手了——那就是“便”。这个字有两个音：说“方便”读 biàn，说“便宜”读 pián。"
+  },
+  {
+   "path": "exercises.items[3].prompt_pinyin",
+   "old": "Tīng lǎoshī dú sān ge mài dōngxi de rén zài shìchǎng shàng jiàomài, xiě xiàlai: mài shénme? Duōshao qián?",
+   "new": "Tīng lǎoshī dú sān gè mài dōngxi de rén zài shìchǎng shàng jiàomài, xiě xiàlai: mài shénme? Duōshao qián?"
+  },
+  {
+   "path": "text.turns[1].line_zh",
+   "old": "那是购物中心。今天我们不去那里，在市场买东西。你们看，这个市场不大，可是东西很多，卖菜的、卖肉的、卖衣服的都有。我买了米、菜和肉，一共三十五块五。",
+   "new": "那是购物中心。今天我们不去那里，在市场买东西。你们看，这个市场不大，可是东西很多，卖菜的、卖肉的、卖衣服的都有。米、菜和肉，我都买好了，一共三十五块五。"
+  },
+  {
+   "path": "text.turns[1].line_pinyin",
+   "old": "Nà shì gòuwù zhōngxīn. Jīntiān wǒmen bú qù nàlǐ, zài shìchǎng mǎi dōngxi. Nǐmen kàn, zhège shìchǎng bú dà, kěshì dōngxi hěn duō, mài cài de, mài ròu de, mài yīfu de dōu yǒu. Wǒ mǎi le mǐ, cài hé ròu, yígòng sānshíwǔ kuài wǔ.",
+   "new": "Nà shì gòuwù zhōngxīn. Jīntiān wǒmen bú qù nàlǐ, zài shìchǎng mǎi dōngxi. Nǐmen kàn, zhège shìchǎng bú dà, kěshì dōngxi hěn duō, mài cài de, mài ròu de, mài yīfu de dōu yǒu. Mǐ, cài hé ròu, wǒ dōu mǎi hǎo le, yígòng sānshíwǔ kuài wǔ."
+  },
+  {
+   "path": "text.turns[2].line_zh",
+   "old": "妈妈，你看，那一件红色的衣服很好看。这一件多少钱？",
+   "new": "妈妈，你看，那一件红色的衣服很好看。请问，这一件多少钱？"
+  },
+  {
+   "path": "text.turns[2].line_pinyin",
+   "old": "Māma, nǐ kàn, nà yí jiàn hóngsè de yīfu hěn hǎo kàn. Zhè yí jiàn duōshao qián?",
+   "new": "Māma, nǐ kàn, nà yí jiàn hóngsè de yīfu hěn hǎokàn. Qǐngwèn, zhè yí jiàn duōshao qián?"
+  },
+  {
+   "path": "text.turns[5].line_pinyin",
+   "old": "Hǎo, èrshí wǔ kuài, bù néng zài shǎo le.",
+   "new": "Hǎo, èrshíwǔ kuài, bù néng zài shǎo le."
+  },
+  {
+   "path": "text.turns[7].line_pinyin",
+   "old": "Zhǎo nǐmen èrshí wǔ kuài.",
+   "new": "Zhǎo nǐmen èrshíwǔ kuài."
+  },
+  {
+   "path": "text.turns[11].line_zh",
+   "old": "我们一共买了四样东西，用了六十块五，小票上写着六十元五角。买东西要看两样：一样是钱，一样是东西好不好。便宜的东西不一定好，贵的也不一定好。",
+   "new": "我一共买了四样东西，用了六十块五，小票上写着六十元五角。买东西要看两样：一样是钱，一样是东西好不好。便宜的东西不一定好，贵的也不一定好。"
+  },
+  {
+   "path": "text.turns[11].line_pinyin",
+   "old": "Wǒmen yígòng mǎi le sì yàng dōngxi, yòng le liùshí kuài wǔ, xiǎopiào shàng xiě zhe liùshí yuán wǔ jiǎo. Mǎi dōngxi yào kàn liǎng yàng: yíyàng shì qián, yíyàng shì dōngxi hǎo bu hǎo. Piányi de dōngxi bù yídìng hǎo, guì de yě bù yídìng hǎo.",
+   "new": "Wǒ yígòng mǎi le sì yàng dōngxi, yòng le liùshí kuài wǔ, xiǎopiào shàng xiě zhe liùshí yuán wǔ jiǎo. Mǎi dōngxi yào kàn liǎng yàng: yí yàng shì qián, yí yàng shì dōngxi hǎo bu hǎo. Piányi de dōngxi bù yídìng hǎo, guì de yě bù yídìng hǎo."
+  },
+  {
+   "path": "culture.body_zh",
+   "old": "中国的钱叫人民币。写出来是“元”“角”“分”，说话的时候是“块”“毛”“分”：一块是一元，一毛是一角，十毛就是一块。你在店里问“多少钱”，对方会说“三块五”，那就是三元五角。还记得春节的红包吗？过年的时候，中国人不买东西也要用钱——大人把钱放在代表吉利的红包里给孩子。从前在市场上买东西，价钱不是一说就定的：你说太贵了，他说便宜一点，一来一去，最后两个人都说“好”，这个叫“讨价还价”，很有意思。今天的中国，很多人不带钱包了，买东西时，用手机扫一扫就能付款。在澳洲，我们也说“块”，说的是澳元；澳元下面是“分”，一百分是一块。中国的“毛”，澳洲没有。一块澳元，不是一块人民币。",
+   "new": "中国的钱叫人民币。写出来是“元”“角”“分”，说话的时候是“块”“毛”“分”：一块是一元，一毛是一角，十毛就是一块。你在店里问“多少钱”，对方会说“三块五”，那就是三元五角。还记得春节的红包吗？过年的时候，大人在红包里放上钱，送给孩子。红色代表吉利。从前在市场上买东西，价钱不是一说就定的：你说太贵了，他说便宜一点，一来一去，最后两个人都说“好”，这叫“讨价还价”，很有意思。今天的中国，很多人不带钱包了，买东西时，用手机扫一扫就能付款。在澳洲，我们也说“块”，说的是澳元；澳元下面是“分”，一百分是一块，中间没有“角”。一块澳元，不是一块人民币。"
+  },
+  {
+   "path": "culture.body_en",
+   "old": "Chinese money is called 人民币, renminbi. In writing the units are 元, 角 and 分; in speech they are 块, 毛 and 分. One 块 is one 元, one 毛 is one 角, and ten 毛 make one 块. Ask 多少钱 in a shop and if the answer is 三块五, that is three yuan fifty. Remember the red packets at Spring Festival? Even when nothing is being bought, adults put money inside a red envelope — red stands for good fortune — and give it to the children. In a market the price was never simply announced and accepted: you say it is too dear, the seller offers a little off, back and forth until both sides say 好. That exchange is called 讨价还价, haggling, and it is half the fun. In China today a great many people no longer carry a wallet at all — they take out a small phone at the counter and it is done. In Australia we say 块 too, but we mean Australian dollars; under the dollar come cents, and one hundred cents make a dollar. Australia has nothing that matches China's 毛. And one Australian dollar is not one Chinese yuan — they are different money.",
+   "new": "Chinese money is called 人民币, renminbi. In writing the units are 元, 角 and 分; in speech they are 块, 毛 and 分. One 块 is one 元, one 毛 is one 角, and ten 毛 make one 块. Ask 多少钱 in a shop and if the answer is 三块五, that is three yuan fifty. Remember the red packets at Spring Festival? At New Year adults put money inside a red envelope and give it to the children; red stands for good fortune. In a market the price was never simply announced and accepted: you say it is too dear, the seller offers a little off, back and forth until both sides say 好. That exchange is called 讨价还价, haggling, and it is half the fun. In China today a great many people no longer carry a wallet at all — they scan a code with their phone and the bill is paid. In Australia we say 块 too, but we mean Australian dollars; under the dollar come cents, and one hundred cents make a dollar, with no 角 in between. And one Australian dollar is not one Chinese yuan — they are different money."
+  },
+  {
+   "path": "culture.terms[8].pinyin",
+   "old": "tǎo jià huán jià",
+   "new": "tǎojià huánjià"
+  },
+  {
+   "path": "culture.register_contrast.intercultural_note_zh",
+   "old": "在澳洲商店买东西，付完钱常说“Thank you, have a nice day!”；用中文买东西时，加上“请问”和“谢谢”，大家都会笑。",
+   "new": "在澳洲商店买东西，付完钱常说“Thank you, have a nice day!”；用中文买东西时，加上“请问”和“谢谢”，听的人会觉得你很有礼貌。"
+  },
+  {
+   "path": "exercises.items[0].answer_note.zh",
+   "old": "从前人用贝做钱，所以和钱有关的字常常有“贝”。“賣”是“出”加“買”：把东西拿出去换钱。“买”第三声，“卖”第四声。",
+   "new": "从前人用贝做钱，所以和钱有关的字常常有“贝”。“賣”是“出”加“買”：买来的东西再拿出去，就是卖。“买”第三声，“卖”第四声。"
+  },
+  {
+   "path": "exercises.items[0].answer_note.en",
+   "old": "Shells were once money, so characters about money often carry 贝 (贵 expensive, 货 goods). 賣 adds 出 (out) on top of 買: you put goods out to be bought. Today 卖 keeps a 十 on top of 买. mǎi is third tone, mài fourth: say both.",
+   "new": "Shells were once money, so characters about money often carry 贝 (贵 expensive, 货 goods); in 買 and 賣 it has its traditional shape 貝. The extra part on top of 賣 looks like 士 today but was once 出 (out): you put goods out to be bought. Today 卖 keeps a 十 on top of 买. mǎi is third tone, mài fourth: say both."
+  },
+  {
+   "path": "exercises.items[7].prompt_zh",
+   "old": "看图，填一填：一共多少钱？给了多少？找多少？",
+   "new": "读一读，填一填：一共多少钱？给了多少？找多少？"
+  },
+  {
+   "path": "exercises.items[7].prompt_pinyin",
+   "old": "Kàn tú, tián yi tián: yígòng duōshao qián? Gěi le duōshao? Zhǎo duōshao?",
+   "new": "Dú yi dú, tián yi tián: yígòng duōshao qián? Gěi le duōshao? Zhǎo duōshao?"
+  },
+  {
+   "path": "exercises.items[7].prompt_en",
+   "old": "Look at the pictures and fill in: how much in total? How much was paid? How much change?",
+   "new": "Read what was bought and fill in: how much in total? How much was paid? How much change?"
+  },
+  {
+   "path": "exercises.items[9].prompt_en",
+   "old": "Read a small shop's price board and two packets of dumplings (name, weight, price). Answer the questions, then tick what you could buy from a shopping list.",
+   "new": "Read a small shop's price board and two packets of dumplings (name, weight, price). Answer the questions."
+  },
+  {
+   "path": "exercises.items[13].prompt_zh",
+   "old": "两个人：卖的人有一张卡，上面写着最低的价钱。买的人说“太贵了”，看能不能便宜一点。",
+   "new": "两个人：卖的人有一张卡，上面写着最低的价钱。买的人说“太贵了”，看能不能便宜一点。玩三次，再换。"
+  },
+  {
+   "path": "i_can.statements[6].en",
+   "old": "I can recite \"The Gold-Threaded Robe\".",
+   "new": "I can recite \"The Robe Sewn with Gold Thread\"."
+  },
+  {
+   "path": "take_home.tracks[0].days[1].task_en",
+   "old": "Read \"The Gold-Threaded Robe\" three times, then say it to someone at home.",
+   "new": "Read \"The Robe Sewn with Gold Thread\" three times, then say it to someone at home."
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[1]",
+   "old": "春节的时候，爷爷奶奶给她红包，她把钱都放在小包里。",
+   "new": "春节的时候，爷爷奶奶给她红包，红包里的钱也在这个小包里。"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[1]",
+   "old": "Chūnjié de shíhou, yéye nǎinai gěi tā hóngbāo, tā bǎ qián dōu fàng zài xiǎo bāo lǐ.",
+   "new": "Chūnjié de shíhou, yéye nǎinai gěi tā hóngbāo, hóngbāo lǐ de qián yě zài zhège xiǎo bāo lǐ."
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[5]",
+   "old": "一个星期以后，她的钱有二十二块了。",
+   "new": "一个星期以后，她有二十二块了。"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[5]",
+   "old": "Yí gè xīngqī yǐhòu, tā de qián yǒu èrshí'èr kuài le.",
+   "new": "Yí gè xīngqī yǐhòu, tā yǒu èrshí'èr kuài le."
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[7]",
+   "old": "Xiǎohóng shuō: “Wǒ de qián shǎo, kěshì wǒ mǎi dào le wǒ zuì xiǎng yào de dōngxi.”",
+   "new": "Xiǎohóng shuō: “Wǒ de qián shǎo, kěshì wǒ mǎidào le wǒ zuì xiǎng yào de dōngxi.”"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[8]",
+   "old": "Wáng lǎoshī shuō: “Xiǎng yào de dōngxi duō, qián yòu shǎo, jiù yào xiǎng yi xiǎng: Shénme shì wǒ zuì xiǎng yào de?”",
+   "new": "Wáng lǎoshī shuō: “Xiǎng yào de dōngxi duō, qián yòu shǎo, jiù yào xiǎng yi xiǎng: shénme shì wǒ zuì xiǎng yào de?”"
+  },
+  {
+   "path": "extension.writing_task.scaffold_zh[4]",
+   "old": "买东西的时候，我记住＿＿。",
+   "new": "买东西的时候，我要记住：＿＿。"
+  }
+ ],
+ "remove_rows": [
+  "把"
+ ],
+ "notes": [
+  "The 把 sentence is gone from the culture text, the reading, item 1 note and the word list; 把 is only a measure word now.",
+  "Book 2 has no pictures: items 1, 3 and 8 no longer say look at the picture."
+ ]
+}
