@@ -141,6 +141,7 @@ def cn_num(n):
 # Per-book state (set by setup())
 # --------------------------------------------------------------------------
 G = {}          # BOOK, CFG, S, D, BD, MAN, IMAGES, paths ...
+KAI_MODE = [None]   # command-line comparison Kai run ('ukai'); cleared after setup() consumes it
 PLACED = collections.Counter()
 CUR = {'unit': 0, 'blocks': []}
 KAI_SIZES = set()
@@ -157,6 +158,13 @@ def setup(book):
     G.update(BOOK=book, CFG=BANDS[book], S=SIZES[book], DIR=bookdir, IMG_DIR=os.path.join(bookdir, 'images'),
              OUT_HTML=os.path.join(bookdir, f'book{book}_design.html'),
              OUT_PDF=os.path.join(bookdir, f'book{book}_design.pdf'))
+    if KAI_MODE[0]:
+        # comparison render: Kai tries the fontconfig face AR PL UKai CN before the bundled CFCSKai
+        # (same layout inputs and plan; output goes to bookN/kai_probe/ so the main render is untouched)
+        G['KAI_PROBE'] = KAI_MODE[0]
+        G['OUT_DIR'] = os.path.join(bookdir, 'kai_probe')
+        G['OUT_HTML'] = os.path.join(G['OUT_DIR'], f'book{book}_design.html')
+        G['OUT_PDF'] = os.path.join(G['OUT_DIR'], f'book{book}_design.pdf')
     G['D'] = json.load(open(content, encoding='utf-8'))
     G['BD'] = G['D']['bands'][0]
     G['MAN'] = json.load(open(manifest, encoding='utf-8'))
@@ -3035,8 +3043,16 @@ ENH = '"Nunito", "Inter", "DejaVu Sans", "Noto Sans CJK SC", sans-serif'
 NUM = '"Schibsted Grotesk", "Inter", "Noto Sans CJK SC", sans-serif'
 
 
+def kai_family():
+    """The Kai stack for this run. A comparison run (--kai-font ukai) puts AR PL UKai CN at the head,
+    then the normal stack: on this system UKai is installed, and any glyph it lacks still reaches CFCSKai."""
+    return '"AR PL UKai CN", ' + KAI if G.get('KAI_PROBE') == 'ukai' else KAI
+
+
 def kai_font_face_css():
     """Emit @font-face for a locally bundled Simplified Chinese Kai font if present."""
+    if G.get('KAI_PROBE') == 'ukai':
+        return ''       # the comparison run uses the installed AR PL UKai CN family directly, not CFCSKai
     fonts_dir = os.path.join(HERE, 'fonts')
     candidates = [
         ('FZKai-Z03S.ttf', 'truetype'),
@@ -3128,6 +3144,7 @@ def css():
              ac=c['ac'], ad=c['ad'], at=c['at'], at2=c['at2'], ar=c['ar'], **{k: v for k, v in s.items() if not isinstance(v, (tuple, bool))})
     d['cellmm'] = s['cell']
     d['cellw'] = s['cell'] + 3
+    d['KAI'] = kai_family()
     d['hzi'] = '1.25em' if G['BOOK'] <= 2 else '1.2em'       # Chinese inside English: one step larger (L11)
     d['hzi_min'] = 10 if G['BOOK'] <= 2 else 9
     d['tab_en_s'] = round(s['tab_en'] - 1.5, 1)
@@ -4894,8 +4911,27 @@ def main(argv):
     if book not in BANDS:
         sys.exit(f'--book must be 1–4 (got {book})')
     setup(book)
+    if '--kai-font' in argv:         # comparison run: --kai-font ukai puts AR PL UKai CN first (output in kai_probe/)
+        try:
+            kf = argv[argv.index('--kai-font') + 1]
+        except IndexError:
+            sys.exit('usage: render_design.py [--book N] [--html-only | --status] [--from-plan] [--kai-font NAME]')
+        if kf not in ('ukai', 'lxgw'):
+            sys.exit(f'--kai-font must be ukai or lxgw (got {kf})')
+        KAI_MODE[0] = kf
+        setup(book)                   # re-run setup with the output dir override in place
+        KAI_MODE[0] = None
+        os.makedirs(G['OUT_DIR'], exist_ok=True)
+        _LINK_IMAGES = os.path.join(G['OUT_DIR'], 'images')
+        if not os.path.exists(_LINK_IMAGES):
+            try:
+                os.symlink(os.path.join('..', 'images'), _LINK_IMAGES)
+            except OSError:
+                pass
     if '--units' in argv:            # proofing aid: render only some units (output is then partial)
         G['ONLY'] = {int(x) for x in argv[argv.index('--units') + 1].split(',')}
+    if '--from-plan' in argv:
+        G['NOPLAN'] = False
     if '--status' in argv:
         status()
         return 0
