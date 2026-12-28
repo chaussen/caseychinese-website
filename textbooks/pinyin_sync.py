@@ -165,6 +165,12 @@ def tokens_with_chars(zh, py):
     return out
 
 
+def authored(d):
+    """The pairs to learn from. The generated lists are checked but teach nothing: the index of support
+    characters gives a reading on its own (切 qiè, 姥 lǎo), which would outvote the one in 切入 or 姥姥."""
+    return (x for x in pairs(d) if not {'s_support_index', *GENERATED} & set(x[4]))
+
+
 class Harvest:
     """Word groupings, proper nouns and quote style, learned from the pairs
     that still align."""
@@ -173,7 +179,7 @@ class Harvest:
         read = collections.defaultdict(collections.Counter)
         cap = collections.defaultdict(lambda: [0, 0])
         for d in books:
-            for c, k, zh, py, path in pairs(d):
+            for c, k, zh, py, path in authored(d):
                 if not HANRE.search(zh) or is_alt(zh, py):
                     continue
                 py2, _ = fix_sandhi(zh, py)
@@ -192,7 +198,7 @@ class Harvest:
         # context readings for characters that have more than one: (char, next char) -> reading
         het = collections.defaultdict(collections.Counter)
         for d in books:
-            for c, k, zh, py, path in pairs(d):
+            for c, k, zh, py, path in authored(d):
                 if not HANRE.search(zh) or is_alt(zh, py):
                     continue
                 py2, _ = fix_sandhi(zh, py)
@@ -428,6 +434,10 @@ def selftest():
               dict(recycle_words=['你好', '再见'], recycle_pinyin=['nǐ hǎo', ''])):
         rep, after = go(**json.loads(json.dumps(o)))
         assert rep[1:4] == (0, 0, 0) and after == o, rep
+    # the index is checked, but its readings are not learned
+    book = {'bands': [{'zh': '切入', 'pinyin': 'qiērù'}], 'back_matter': {'s_support_index': [{'characters': '切', 'pinyin': 'qiè'}] * 3}}
+    H = Harvest([book], book)
+    assert H.het[('切', '')] == 'qiē' and repair(book, H)[0] == 4, H.het
     print('selftest ok')
 
 
