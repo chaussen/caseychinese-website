@@ -1,5 +1,5 @@
 {
- "version": "1.1",
+ "version": "1.2",
  "frozen": "2026-12-28",
  "plan": "recommendation version 5, 28 December 2026",
  "purpose": "The one schedule of recognise characters for all four books: which character is taught for reading in which unit. The write cards stay in character_progression_v2.json, unchanged. content_bN.json characters_core.recognise_row must equal this file (promotion_check.py). Change it only by a signed change listed in changes.",
@@ -16,7 +16,7 @@
   },
   {
    "date": "2026-12-28",
-   "what": "Dated additions to version 5. The version 5 rule counts one book at a time, so a character used once or twice in each of several books was never caught, and three must-know words of Book 4 (练习, 结束, 民族) had been swapped out because 练 束 族 had no place. The rule now also counts across the series (promotion_check.py P14): 4 units, or 3 for a character on the VCE Second Language list. 排 and 组 stay out as the version 5 audit decided (instruction words). 叶 was out too, because its uses were a name and a set phrase; the rewritten B4U7 has 叶子 as an ordinary word, so it now has a place there. Names and sound-words for foreign names stay out (林 克 坡 隆 士 湾 江 港). Wave 1 adds the characters of Books 1 and 4; those whose unit is in Book 2 or 3 are listed in pending_wave2 and change nothing yet. 练 is taught in B4U5 for now; its best place is B2U4.",
+   "what": "Dated additions to version 5. The version 5 rule counts one book at a time, so a character used once or twice in each of several books was never caught, and three must-know words of Book 4 (练习, 结束, 民族) had been swapped out because 练 束 族 had no place. The rule now also counts across the series (promotion_check.py P14): 4 units, or 3 for a character on the VCE Second Language list. 排 and 组 stay out as the version 5 audit decided (instruction words). 叶 was out too, because its uses were a name and a set phrase; the rewritten B4U7 has 叶子 as an ordinary word, so it now has a place there. Names and sound-words for foreign names stay out (林 克 坡 隆 士 湾 江 港). These are the additions of Books 1 and 4; those of Books 2 and 3 followed the next day.",
    "added": {
     "B1U8": "闹挂",
     "B4U1": "束级",
@@ -25,6 +25,28 @@
     "B4U5": "练",
     "B4U6": "族",
     "B4U7": "部叶"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "what": "The additions of Books 2 and 3. 练 moves from B4U5 to B2U4 and 另 from B4U3 to B3U6, the first units that use them in earnest, so both books after them can use the words freely.",
+   "added": {
+    "B2U1": "刻",
+    "B2U2": "迎",
+    "B2U3": "刚",
+    "B2U4": "练",
+    "B2U5": "靠",
+    "B2U6": "具",
+    "B2U7": "初",
+    "B2U8": "介绍",
+    "B3U1": "互",
+    "B3U2": "颗",
+    "B3U3": "忘换",
+    "B3U4": "正堂",
+    "B3U5": "男",
+    "B3U6": "另",
+    "B3U7": "敬",
+    "B3U8": "旧"
    }
   }
  ],
@@ -717,6 +739,12 @@
     "character": "留",
     "pinyin": "liú",
     "place": "new"
+   },
+   {
+    "character": "刻",
+    "pinyin": "kè",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B2U2": [
@@ -779,6 +807,12 @@
     "character": "懂",
     "pinyin": "dǒng",
     "place": "new"
+   },
+   {
+    "character": "迎",
+    "pinyin": "yíng",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B2U3": [
@@ -841,6 +875,12 @@
     "character": "雷",
     "pinyin": "léi",
     "place": "new"
+   },
+   {
+    "character": "刚",
+    "pinyin": "gāng",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B2U4": [
@@ -903,6 +943,12 @@
     "character": "诉",
     "pinyin": "sù",
     "place": "new"
+   },
+   {
+    "character": "练",
+    "pinyin": "liàn",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B2U5": [
@@ -965,6 +1011,12 @@
     "character": "尼",
     "pinyin": "ní",
     "place": "new"
+   },
+   {
+    "character": "靠",
+    "pinyin": "kào",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B2U6": [
@@ -1027,6 +1079,12 @@
     "character": "购",
     "pinyin": "gòu",
     "place": "new"
+   },
+   {
+    "character": "具",
+    "pinyin": "jù",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B2U7": [
@@ -1089,6 +1147,12 @@
     "character": "孩",
     "pinyin": "hái",
     "place": "new"
+   },
+   {
+    "character": "初",
+    "pinyin": "chū",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B2U8": [
@@ -1151,6 +1215,18 @@
     "character": "接",
     "pinyin": "jiē",
     "place": "new"
+   },
+   {
+    "character": "介",
+    "pinyin": "jiè",
+    "place": "new",
+    "added": "2026-12-29"
+   },
+   {
+    "character": "绍",
+    "pinyin": "shào",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B3U1": [
@@ -1223,6 +1299,12 @@
     "character": "借",
     "pinyin": "jiè",
     "place": "new"
+   },
+   {
+    "character": "互",
+    "pinyin": "hù",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B3U2": [
@@ -1295,6 +1377,12 @@
     "character": "酸",
     "pinyin": "suān",
     "place": "new"
+   },
+   {
+    "character": "颗",
+    "pinyin": "kē",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B3U3": [
@@ -1367,6 +1455,18 @@
     "character": "陆",
     "pinyin": "lù",
     "place": "new"
+   },
+   {
+    "character": "忘",
+    "pinyin": "wàng",
+    "place": "new",
+    "added": "2026-12-29"
+   },
+   {
+    "character": "换",
+    "pinyin": "huàn",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B3U4": [
@@ -1439,6 +1539,18 @@
     "character": "冰",
     "pinyin": "bīng",
     "place": "new"
+   },
+   {
+    "character": "正",
+    "pinyin": "zhèng",
+    "place": "new",
+    "added": "2026-12-29"
+   },
+   {
+    "character": "堂",
+    "pinyin": "táng",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B3U5": [
@@ -1511,6 +1623,12 @@
     "character": "往",
     "pinyin": "wǎng",
     "place": "new"
+   },
+   {
+    "character": "男",
+    "pinyin": "nán",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B3U6": [
@@ -1583,6 +1701,12 @@
     "character": "周",
     "pinyin": "zhōu",
     "place": "new"
+   },
+   {
+    "character": "另",
+    "pinyin": "lìng",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B3U7": [
@@ -1655,6 +1779,12 @@
     "character": "负",
     "pinyin": "fù",
     "place": "new"
+   },
+   {
+    "character": "敬",
+    "pinyin": "jìng",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B3U8": [
@@ -1727,6 +1857,12 @@
     "character": "至",
     "pinyin": "zhì",
     "place": "new"
+   },
+   {
+    "character": "旧",
+    "pinyin": "jiù",
+    "place": "new",
+    "added": "2026-12-29"
    }
   ],
   "B4U1": [
@@ -1943,12 +2079,6 @@
     "pinyin": "guī",
     "place": "new",
     "added": "2026-12-28"
-   },
-   {
-    "character": "另",
-    "pinyin": "lìng",
-    "place": "new",
-    "added": "2026-12-28"
    }
   ],
   "B4U4": [
@@ -2073,12 +2203,6 @@
     "character": "虽",
     "pinyin": "suī",
     "place": "new"
-   },
-   {
-    "character": "练",
-    "pinyin": "liàn",
-    "place": "new",
-    "added": "2026-12-28"
    }
   ],
   "B4U6": [
@@ -3114,108 +3238,5 @@
    "why": "place freed: now taught earlier (B1U5)"
   }
  ],
- "pending_wave2": [
-  {
-   "character": "刻",
-   "pinyin": "kè",
-   "unit": "B2U1",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "迎",
-   "pinyin": "yíng",
-   "unit": "B2U2",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "刚",
-   "pinyin": "gāng",
-   "unit": "B2U3",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "靠",
-   "pinyin": "kào",
-   "unit": "B2U5",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "具",
-   "pinyin": "jù",
-   "unit": "B2U6",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "初",
-   "pinyin": "chū",
-   "unit": "B2U7",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "介",
-   "pinyin": "jiè",
-   "unit": "B2U8",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "绍",
-   "pinyin": "shào",
-   "unit": "B2U8",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "互",
-   "pinyin": "hù",
-   "unit": "B3U1",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "颗",
-   "pinyin": "kē",
-   "unit": "B3U2",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "忘",
-   "pinyin": "wàng",
-   "unit": "B3U3",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "换",
-   "pinyin": "huàn",
-   "unit": "B3U3",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "正",
-   "pinyin": "zhèng",
-   "unit": "B3U4",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "堂",
-   "pinyin": "táng",
-   "unit": "B3U4",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "男",
-   "pinyin": "nán",
-   "unit": "B3U5",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "敬",
-   "pinyin": "jìng",
-   "unit": "B3U7",
-   "status": "pending wave 2"
-  },
-  {
-   "character": "旧",
-   "pinyin": "jiù",
-   "unit": "B3U8",
-   "status": "pending wave 2"
-  }
- ]
+ "pending_wave2": []
 }
