@@ -37,7 +37,9 @@ def ex_strs(u):  # instruction wording (prompt_zh) is excluded: it is classroom 
         parts=[' '.join(it.get('questions_zh',[])),' '.join(map(str,it.get('answer',[]) if isinstance(it.get('answer'),list) else [it.get('answer','')]))]
         for s in it.get('stem_zh',[]):
             parts.append(s if isinstance(s,str) else ' '.join(s))
-        yield it['n'], ' '.join(parts)
+        s=' '.join(parts)
+        if it.get('purpose')=='MZ' or {'把','件'} <= set(map(str, it.get('options') or [])): s=s.replace('把','')  # measure-word item: 把 is a measure word
+        yield it['n'], s
 
 def main():
     data={b:list(units(b)) for b in (1,2,3,4)}

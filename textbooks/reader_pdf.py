@@ -7,6 +7,8 @@ import os, re, sys
 from weasyprint import HTML, CSS
 BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '_r5_reader')
 EXTRA = CSS(string='''
+@page { margin: 13mm 14mm 14mm; @bottom-center { content: counter(page); font: 8pt 'Andika', sans-serif; color: #777; } }
+html, body { font-size: 13px !important; }
 .rw { display: inline-block; text-align: center; line-height: 1.1; vertical-align: baseline; text-indent: 0; }
 .rw .rt { display: block; font-size: .7rem; line-height: 1; color: #555; font-weight: 400;
           font-family: "Andika", "DejaVu Sans", sans-serif; }
