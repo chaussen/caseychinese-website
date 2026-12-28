@@ -14,7 +14,7 @@ Read `../AGENTS.md` first. It holds the working rules for this folder.
 | **Governing documents** | `Content_Schema_v2_1.md`, `S_Tier_Policy.md`, `Rebuild_Workflow_v4.md`, `CFCS_QA_Oracle_v1_3.md`, `CFCS_Can_Do_Ladder_v1.md`, `CFCS_R5_DECISIONS_OPEN.md`, `CFCS_R5_Rule_Library_Consolidation.md`, `CFCS_Upgrade_Plan_VCAA.md` |
 | **Reviewer briefs** | `CFCS_Pedagogy_Reviewer.md`, `CFCS_Exercise_Design_Reviewer.md`, `CFCS_Curriculum_Reviewer.md`, `CFCS_Language_Agent_Brief_Run2.md`, `design/LAYOUT_REVIEWER.md` |
 | **Checks** | `validate_governance.py`, `r5_check.py`, `pedagogy_check.py`, `exercise_check.py`, `vcaa_check.py`, `cfcs_ladder_check.py` (with `cfcs_band_profile.py`), `r6_structure_check.py`, `pinyin_sync.py` (with `pinyin_align.py`) |
-| **Generators** | `build_backmatter.py` (run twice; idempotent), `pinyin_gen.py --support …` (regenerates `support_pinyin.json`), `render_r5.py` (reader HTML), `reader_pdf.py` (reader PDFs), `build_ledger.py` |
+| **Generators** | `build_backmatter.py` (run twice; idempotent), `pinyin_gen.py --support …` (regenerates `support_pinyin.json`), `render_r5.py` (reader HTML; `page_ruby.py` decides where a reading prints, `radical_names.json` names the radicals), `reader_pdf.py` (reader PDFs), `build_ledger.py` |
 | **Language lookup kit** (for the language reviewer) | `d10_lookup_kit.py`, `idiom_gate.py`, `colloc.py`, `fixture_score.py`, `cfcs_vocab.json`, `cfcs_idiom_model.json`, `cfcs_r1_fixture.json`; see `D10_README.md` |
 | **Older validator and reference pack** (cited by the Oracle) | `validate.py`, `build_refpack.py`, `CFCS_QA_Reference_Pack.json` |
 | **Project memory** | `CFCS_Textbook_Memory_Archive.md` |
@@ -46,7 +46,8 @@ python3 vcaa_check.py 1 2 3 4
 python3 validate_governance.py content_bN.json
 python3 r5_check.py; python3 cfcs_ladder_check.py; python3 pedagogy_check.py
 <venv>/python r6_structure_check.py; <venv>/python pinyin_sync.py content_bN.json
-python3 render_r5.py --teacher                   # reader HTML
+<venv>/python render_r5.py --teacher            # reader HTML (needs pypinyin since round 10)
+<venv>/python page_reading_check.py              # every reading John's ruling asks for is on the page: must be 0
 <venv>/python reader_pdf.py                       # reader PDFs (WeasyPrint)
 <venv>/python design/render_design.py --book 1    # print design, Book 1 (Book 4: design/render_design_b4_v8_3.py --help)
 ```
