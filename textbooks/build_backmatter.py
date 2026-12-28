@@ -27,7 +27,7 @@ sched = json.load(open(__import__('os').path.join(_here0, 'recognise_schedule.js
 SCHED = {k: v for k, v in sched['units'].items()}
 _CARDPY = {x['character']: x['pinyin'] for v in SCHED.values() for x in v}
 # Glyphs that are only character parts are named on the page, never supported characters.
-COMPONENTS = set('亻氵扌艹讠饣钅纟忄礻衤犭辶阝刂冫丷灬罒宀冖匚冂凵勹彳夂廾彐癶疒虍豸隹聿殳旡舛匕亠丨丿乛乚亅丶㐅囗⺮⺈⺌⻊⻖爫厶朩')
+COMPONENTS = set('亻氵扌艹讠饣钅纟忄礻衤犭辶阝刂冫丷灬罒宀冖匚冂凵勹彳夂廾彐癶疒虍豸隹聿殳旡舛匕亠丨丿乛乚亅丶㐅囗⺮⺈⺌⻊⻖爫厶朩彡')
 
 
 def blk(u, t):

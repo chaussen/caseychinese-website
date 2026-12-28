@@ -15,7 +15,7 @@ Art director, 19 Dec 2026. Every recurring person and animal Book 1 shows, with 
 | Pair | Who is who |
 |---|---|
 | 明明 / 小明 | 明明 Mingming is the main boy. 小明 Xiaoming is his little brother (about 3). 爷爷 calls Mingming 明明, not 小明 (U2 item 11). |
-| 文文 / 小文 | 文文 Wenwen is a classmate (voice of the listening items). 小文 Xiaowen is 小红's older sister (U2 extension). Different people, different looks. |
+| 文文 / 大红 | 文文 Wenwen is a classmate (voice of the listening items). 大红 Dahong is 小红's older sister (U2 extension). Different people, different looks. |
 | 阿姨 (U2) / 阿姨 (U6) | In U2, 阿姨 is Mingming's mum's classmate. In U6, Mingming calls 小红's mum 阿姨. The word is a form of address, not one person. |
 | 爷爷奶奶 / 外公外婆 | Mingming's 爷爷 and 奶奶 are his father's parents (Chinese, live in Australia). His mother's parents never appear. 外公 and 外婆 appear only in 文文's U8 listening script: never draw them. |
 | 小红's grandparents / Mingming's grandparents | Two different couples. 小红's live with her family (U2 extension); Mingming's live in Australia but not in his household of five (U2 课文). |
@@ -54,7 +54,7 @@ Content questions for John (the pictures change nothing until he answers):
 | `mm_ayi` | 阿姨 āyí · Auntie (Mingming's mum's classmate) | About forty, like Mingming's mum. | Not stated | Rust #B5562B · teal #1E7F7A |
 | `xh_baba` | 小红的爸爸 · Xiaohong's dad | Early forties. | Chinese (the family is Chinese) | Dark green #2F5D46 |
 | `xh_mama` | 小红的妈妈 · Xiaohong's mum | About forty. | Chinese | Rose pink #E8A0B4 · red check apron |
-| `xh_jiejie` | 小文 Xiǎowén · Xiaowen (Xiaohong's older sister) | About 12. | Chinese | Purple #6E4C9E |
+| `xh_jiejie` | 大红 Dàhóng · Dahong (Xiaohong's older sister) | About 12. | Chinese | Purple #6E4C9E |
 | `xh_didi` | 小红的弟弟 · Xiaohong's little brother | About 2 | Chinese | Light blue stripes |
 | `xh_yeye` | 小红的爷爷 · Xiaohong's grandpa | About seventy. | Chinese; lives with 小红's family (爷爷、奶奶也在我家) | Dark grey #4A4A4A |
 | `xh_nainai` | 小红的奶奶 · Xiaohong's grandma | About seventy. | Chinese; lives with 小红's family | Navy · pale blue |
@@ -113,7 +113,7 @@ Mingming, a 9-year-old Australian boy of mixed Chinese and Anglo-Australian heri
 - **Colours:** Red #D7263D · white · denim #4F6D8F
 - **Facts from the text:**
   - Girl (她), Chinese, learns Chinese, classmate of 明明 (U1 课文).
-  - Family of seven: 爸爸, 妈妈, 姐姐 小文 (a student), 弟弟 (very small, not a student), 爷爷, 奶奶 and her; no older brother; her grandparents live with them (U2 extension).
+  - Family of seven: 爸爸, 妈妈, 姐姐 大红 (a student), 弟弟 (very small, not a student), 爷爷, 奶奶 and her; no older brother; her grandparents live with them (U2 extension).
   - Likes red, like Mingming (U3 speaking model).
   - Has ten cards: three red, three yellow, four green, and gives Mingming one red one (U3 extension).
   - Long black hair and small hands; her dad says "你们都会长大" (U4 课文, extension).
@@ -372,7 +372,7 @@ Xiaohong's dad, a Chinese man in his early forties, light-golden skin, short bla
 Xiaohong's mum, a Chinese woman about forty, light-golden skin, black hair in a low bun, gentle smile, wearing a soft rose-pink blouse and black trousers
 ```
 
-### 小文 (Xiǎowén) — Xiaowen (Xiaohong's older sister) · id `xh_jiejie`
+### 大红 (Dàhóng) — Dahong (Xiaohong's older sister) · id `xh_jiejie`
 
 - **Role:** U2 extension.
 - **Age:** About 12.
@@ -381,14 +381,14 @@ Xiaohong's mum, a Chinese woman about forty, light-golden skin, black hair in a 
 - **Clothes:** Purple jumper, grey skirt, navy backpack (she is a student).
 - **Colours:** Purple #6E4C9E
 - **Facts from the text:**
-  - 小红's older sister, called 小文; a student (U2 extension). Not the same person as 文文.
+  - 小红's older sister, called 大红; a student (U2 extension). Not the same person as 文文.
 - **Never draw:** glasses or a bun (keep her distinct from 文文).
 - **Appears in:** `ref_xiaohong_family`, `b1_u02_ext_reading`
 
 **Descriptor (paste into every prompt that shows this character):**
 
 ```text
-Xiaowen, Xiaohong's older sister, a 12-year-old Chinese girl, light-golden skin, black chin-length bob with a straight fringe, taller than Xiaohong, wearing a purple jumper and a grey skirt, with a navy school backpack
+Dahong, Xiaohong's older sister, a 12-year-old Chinese girl, light-golden skin, black chin-length bob with a straight fringe, taller than Xiaohong, wearing a purple jumper and a grey skirt, with a navy school backpack
 ```
 
 ### 小红的弟弟 — Xiaohong's little brother · id `xh_didi`

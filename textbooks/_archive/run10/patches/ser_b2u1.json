@@ -1,0 +1,160 @@
+{
+ "unit": "B2U1",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[7]",
+   "old": "回到家里，桌子上有水果，是妈妈给我留的。我先写老师布置的汉字作业，然后看一本新书。新书是爸爸昨天给我的。",
+   "new": "四点一刻，我回到家里。桌子上有水果，是妈妈给我留的。我先写老师布置的汉字作业，然后看一本新书。新书是爸爸昨天给我的。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[7]",
+   "old": "Huídào jiā lǐ, zhuōzi shàng yǒu shuǐguǒ, shì māma gěi wǒ liú de. Wǒ xiān xiě lǎoshī bùzhì de Hànzì zuòyè, ránhòu kàn yì běn xīn shū. Xīn shū shì bàba zuótiān gěi wǒ de.",
+   "new": "Sì diǎn yí kè, wǒ huídào jiā lǐ. Zhuōzi shàng yǒu shuǐguǒ, shì māma gěi wǒ liú de. Wǒ xiān xiě lǎoshī bùzhì de Hànzì zuòyè, ránhòu kàn yì běn xīn shū. Xīn shū shì bàba zuótiān gěi wǒ de."
+  },
+  {
+   "path": "exercises.items[0].script_zh[4]",
+   "old": "三点半",
+   "new": "九点一刻"
+  },
+  {
+   "path": "exercises.items[0].answer[4]",
+   "old": "D 3:30",
+   "new": "G 9:15"
+  },
+  {
+   "path": "exercises.items[0].answer_note.zh",
+   "old": "每个学生要有一个纸钟；没有纸钟，就在纸上画一个钟。老师说一个时间，学生先指时间，再在自己的钟上拨出来（或者画出来）。7:30、9:15、4:45 是干扰项，老师不读。",
+   "new": "每个学生要有一个纸钟；没有纸钟，就在纸上画一个钟。老师说一个时间，学生先指时间，再在自己的钟上拨出来（或者画出来）。九点一刻就是九点十五分。7:30、3:30、4:45 是干扰项，老师不读。"
+  },
+  {
+   "path": "exercises.items[0].answer_note.en",
+   "old": "Each child needs a paper clock; if you have none, children draw a clock face and add the hands. Call each time twice. Children point to the time, then set or draw it. 7:30, 9:15 and 4:45 are not called. Listen for 两点, not 二点.",
+   "new": "Each child needs a paper clock; if you have none, children draw a clock face and add the hands. Call each time twice. Children point to the time, then set or draw it. 7:30, 3:30 and 4:45 are not called. 九点一刻 is a quarter past nine (9:15). Listen for 两点, not 二点."
+  },
+  {
+   "path": "exercises.items[1].script_zh[5]",
+   "old": "回到家里，桌子上有水果，是妈妈给我留的。我先写老师布置的汉字作业，然后看一本新书。新书是爸爸昨天给我的。",
+   "new": "四点一刻，我回到家里。桌子上有水果，是妈妈给我留的。我先写老师布置的汉字作业，然后看一本新书。新书是爸爸昨天给我的。"
+  },
+  {
+   "path": "exercises.items[5].answer_note.zh",
+   "old": "两点，不说二点：说两个东西用“两”，几点也一样。",
+   "new": "两点，不说二点：说两个东西用“两”，几点也一样。3:15 也可以写“三点一刻”。"
+  },
+  {
+   "path": "exercises.items[5].answer_note.en",
+   "old": "Two o'clock is 两点, never 二点: before a measure of things Chinese says 两, and 点 works the same way. 3:15 may also be 三点一刻 if children know it.",
+   "new": "Two o'clock is 两点, never 二点: before a measure of things Chinese says 两, and 点 works the same way. 3:15 may also be 三点一刻, as in the text (四点一刻)."
+  },
+  {
+   "path": "exercises.items[8].questions_zh[2]",
+   "old": "明明回到家里，桌子上有什么？是谁给他留的？",
+   "new": "明明几点回到家里？桌子上有什么？是谁给他留的？"
+  },
+  {
+   "path": "exercises.items[8].answer[2]",
+   "old": "有水果，是妈妈给他留的。",
+   "new": "四点一刻。桌子上有水果，是妈妈给他留的。"
+  },
+  {
+   "path": "exercises.items[8].answer_note.zh",
+   "old": "用课文里的话回答。",
+   "new": "用课文里的话回答。四点一刻就是四点十五分。"
+  },
+  {
+   "path": "exercises.items[8].answer_note.en",
+   "old": "Answers come from the text; the times were already checked in item 2.",
+   "new": "Answers come from the text; most of the times were already checked in item 2. 四点一刻 is 4:15, a quarter past four."
+  },
+  {
+   "path": "exercises.items[13].label_zh",
+   "old": "小红的作业在哪儿？",
+   "new": "文文的作业在哪儿？"
+  },
+  {
+   "path": "exercises.items[13].prompt_zh",
+   "old": "读一读，算一算：小红几点到学校？",
+   "new": "读一读，算一算：文文几点到学校？"
+  },
+  {
+   "path": "exercises.items[13].prompt_pinyin",
+   "old": "Dú yi dú, suàn yi suàn: Xiǎohóng jǐ diǎn dào xuéxiào?",
+   "new": "Dú yi dú, suàn yi suàn: Wénwen jǐ diǎn dào xuéxiào?"
+  },
+  {
+   "path": "exercises.items[13].prompt_en",
+   "old": "Xiaohong is having a bad morning. Read the story and work out the time at each step.",
+   "new": "Wenwen is having a bad morning. Read the story and work out the time at each step."
+  },
+  {
+   "path": "exercises.items[13].passages[0].label_zh",
+   "old": "小红的早上",
+   "new": "文文的早上"
+  },
+  {
+   "path": "exercises.items[13].passages[0].zh[0]",
+   "old": "昨天晚上，小红十点才睡觉。今天早上她起床的时候，已经七点半了！",
+   "new": "昨天晚上，文文十点才睡觉。今天早上她起床的时候，已经七点半了！"
+  },
+  {
+   "path": "exercises.items[13].passages[0].zh[2]",
+   "old": "到了学校门口，小红打开书包看一看。老师昨天布置的作业没放在书包里，还留在家里的桌子上！",
+   "new": "到了学校门口，文文打开书包看一看。老师昨天布置的作业没放在书包里，还留在家里的桌子上！"
+  },
+  {
+   "path": "exercises.items[13].passages[0].zh[1]",
+   "old": "她先刷牙、洗脸，用了十分钟。然后她吃早饭，用了二十分钟。从家走到学校，要半个小时。",
+   "new": "她先刷牙、洗脸，用了一刻钟。然后她吃早饭，也用了一刻钟。从家走到学校，要半个小时。"
+  },
+  {
+   "path": "exercises.items[13].questions_zh[4]",
+   "old": "小红走回家拿作业，再走到学校，是几点了？上课了没有？",
+   "new": "文文走回家拿作业，再走到学校，是几点了？上课了没有？"
+  },
+  {
+   "path": "exercises.items[13].questions_pinyin[4]",
+   "old": "Xiǎohóng zǒu huí jiā ná zuòyè, zài zǒu dào xuéxiào, shì jǐ diǎn le? Shàngkè le méiyǒu?",
+   "new": "Wénwen zǒu huí jiā ná zuòyè, zài zǒu dào xuéxiào, shì jǐ diǎn le? Shàngkè le méiyǒu?"
+  },
+  {
+   "path": "exercises.items[13].answer[0]",
+   "old": "七点四十分。",
+   "new": "七点四十五分。"
+  },
+  {
+   "path": "exercises.items[13].answer_note.zh",
+   "old": "七点半，加十分钟，加二十分钟，加半个小时，是八点半。走回家要半个小时，再走到学校又要半个小时，所以是九点半。读完以后，可以问一问：今天晚上睡觉以前，小红可以先做什么？",
+   "new": "一刻钟是十五分钟。七点半，加一刻钟，再加一刻钟，加半个小时，是八点半。走回家要半个小时，再走到学校又要半个小时，所以是九点半。读完以后，可以问一问：今天晚上睡觉以前，文文可以先做什么？"
+  },
+  {
+   "path": "exercises.items[13].answer_note.en",
+   "old": "7:30 + 10 minutes + 20 minutes + half an hour = 8:30. Home again takes half an hour and back to school another half, so 9:30. 留在家里 means left behind at home. If there is time, ask what Xiaohong could do tonight before bed so that it does not happen again.",
+   "new": "一刻钟 is 15 minutes. 7:30 + a quarter of an hour + a quarter of an hour + half an hour = 8:30. Home again takes half an hour and back to school another half, so 9:30. 留在家里 means left behind at home. If there is time, ask what Wenwen could do tonight before bed so that it does not happen again."
+  },
+  {
+   "path": "i_can.statements[0].zh",
+   "old": "我会说几点几分：六点半、八点四十五分、两点。",
+   "new": "我会说几点几分：六点半、八点四十五分、四点一刻、两点。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，圈出“洗脸”“放学”“从”“留”“布置”“已经”，读给家里的一个人听。再选两个词，用它们说一说你自己的一天。",
+   "new": "读课文，圈出“洗脸”“放学”“从”“留”“布置”“已经”“一刻”，读给家里的一个人听。再选两个词，用它们说一说你自己的一天。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text and circle 洗脸, 放学, 从, 留, 布置 and 已经. Read them aloud to someone at home. Then choose two of the words and use them to tell something about your own day.",
+   "new": "Read the text and circle 洗脸, 放学, 从, 留, 布置, 已经 and 一刻. Read them aloud to someone at home. Then choose two of the words and use them to tell something about your own day."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "一刻",
+   "pinyin": "yí kè",
+   "meaning_en": "a quarter past (四点一刻, 4:15); a quarter of an hour (一刻钟)",
+   "tier": "core"
+  }
+ ],
+ "approve_support": [],
+ "notes": []
+}

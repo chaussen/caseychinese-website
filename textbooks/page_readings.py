@@ -27,7 +27,7 @@ import re
 HERE = os.path.dirname(os.path.abspath(__file__))
 HAN = re.compile(r'[\u4e00-\u9fff]')
 # glyphs printed only as character parts
-COMPONENTS = set('亻氵扌艹讠饣钅纟忄礻衤犭辶阝刂冫丷灬罒宀冖匚冂凵勹彳夂廾彐癶疒虍豸隹聿殳旡舛匕亠丨丿乛乚亅丶㐅囗⺮⺈⺌⻊⻖爫厶朩')
+COMPONENTS = set('亻氵扌艹讠饣钅纟忄礻衤犭辶阝刂冫丷灬罒宀冖匚冂凵勹彳夂廾彐癶疒虍豸隹聿殳旡舛匕亠丨丿乛乚亅丶㐅囗⺮⺈⺌⻊⻖爫厶朩彡')
 
 
 def _load(name):

@@ -1,0 +1,143 @@
+{
+ "unit": "B4U4",
+ "set": [
+  {
+   "path": "core_sentences[0]",
+   "old": {
+    "zh": "这些文物不仅见证了古老的历史，也展现了古代工匠的智慧。",
+    "pinyin": "Zhèxiē wénwù bùjǐn jiànzhèngle gǔlǎo de lìshǐ, yě zhǎnxiànle gǔdài gōngjiàng de zhìhuì.",
+    "en": "These relics not only witness ancient history, but also showcase the wisdom of ancient artisans.",
+    "pattern_note_en": "Academic register with 不仅……，也……."
+   },
+   "new": {
+    "zh": "学历史不仅是为了记住古人，也是为了知道我们自己从哪里来。",
+    "pinyin": "Xué lìshǐ bùjǐn shì wèile jìzhù gǔrén, yě shì wèile zhīdào wǒmen zìjǐ cóng nǎlǐ lái.",
+    "en": "We study history not only to remember the people of the past, but also to know where we ourselves come from.",
+    "pattern_note_en": "Academic register with 不仅……，也……."
+   }
+  },
+  {
+   "path": "core_sentences[1]",
+   "old": {
+    "zh": "丝绸之路把中国和世界连接起来，促进了贸易和文化交流。",
+    "pinyin": "Sīchóu zhī Lù bǎ Zhōngguó hé shìjiè liánjiē qǐlai, cùjìnle màoyì hé wénhuà jiāoliú.",
+    "en": "The Silk Road linked China and the world, fostering trade and cultural exchange.",
+    "pattern_note_en": "Historical impact with 把……连接起来 and 促进."
+   },
+   "new": {
+    "zh": "丝绸之路不但把丝绸带了出去，而且把一些新的事物带到了中国。",
+    "pinyin": "Sīchóu zhī Lù búdàn bǎ sīchóu dàile chūqù, érqiě bǎ yìxiē xīn de shìwù dàidàole Zhōngguó.",
+    "en": "The Silk Road not only took silk out into the world but also brought new things to China.",
+    "pattern_note_en": "Historical impact with 不但把……，而且把……."
+   }
+  },
+  {
+   "path": "core_sentences[2]",
+   "old": {
+    "zh": "从以前到现在，传统一直在变化，但它的核心价值仍然保留着。",
+    "pinyin": "Cóng yǐqián dào xiànzài, chuántǒng yìzhí zài biànhuà, dàn tā de héxīn jiàzhí réngrán bǎoliúzhe.",
+    "en": "From the past to the present, tradition has evolved, yet its core values remain.",
+    "pattern_note_en": "Temporal continuity using 从……到现在 and 仍然."
+   },
+   "new": {
+    "zh": "一千多年过去了，你们家里仍然说汉语，用汉字，过年吃饺子。",
+    "pinyin": "Yìqiān duō nián guòqù le, nǐmen jiā lǐ réngrán shuō Hànyǔ, yòng Hànzì, guònián chī jiǎozi.",
+    "en": "More than a thousand years have passed, and in your homes you still speak Chinese, use Chinese characters and eat dumplings at New Year.",
+    "pattern_note_en": "Continuity over time using ……过去了，……仍然…… (still, as before)."
+   }
+  },
+  {
+   "path": "text.paragraphs_zh[3]",
+   "old": "王老师说：“对。文化不是一个人自己长出来的，而是大家来来往往、互相影响，一点点慢慢形成的。你们家里说汉语，用汉字，过年吃饺子，这些也都是从很远的地方走过来的。”小红说：“所以我们这里的唐人街，还有那些老店的牌子，也都是历史。”王老师说：“对，而且今天还在变。”",
+   "new": "王老师说：“对。文化不是一个人自己长出来的，而是大家来来往往、互相影响，一点点慢慢形成的。一千多年过去了，你们家里仍然说汉语，用汉字，过年吃饺子。”小红说：“所以我们这里的唐人街，还有那些老店的牌子，也都是历史。”王老师说：“对，而且今天还在变。”"
+  },
+  {
+   "path": "text.paragraphs_zh[4]",
+   "old": "下课以前，明明说：“我知道了。学历史不是为了记住古人，是为了知道我们自己从哪里来。”王老师笑着说：“两千五百多年前，孔子就说过：‘温故而知新。’古人做过的事，好的和不好的，都被写在了史书里。我们读了，就能少走一些他们走错的路。”",
+   "new": "下课以前，明明说：“我知道了。学历史不仅是为了记住古人，也是为了知道我们自己从哪里来。”王老师笑着说：“两千五百多年前，孔子就说过：‘温故而知新。’古人做过的事，好的和不好的，都被写在了史书里。我们读了，就能少走一些他们走错的路。”"
+  },
+  {
+   "path": "exercises.items[0].answer[2]",
+   "old": "一开始他觉得学历史没有用，因为都是很久以前的事；下课以前他说，学历史是为了知道我们自己从哪里来。",
+   "new": "一开始他觉得学历史没有用，因为都是很久以前的事；下课以前他说，学历史不仅是为了记住古人，也是为了知道我们自己从哪里来。"
+  },
+  {
+   "path": "exercises.items[4].prompt_zh",
+   "old": "用框里的词填空，说一说小红去西安的事和兵马俑的故事。每个词用一次：后来 · 了 · 直到 · 当时 · 过 · 已经 · 自从",
+   "new": "用框里的词填空，说一说小红去西安的事和兵马俑的故事。每个词用一次：后来 · 了 · 直到 · 当时 · 过 · 已经 · 仍然 · 自从"
+  },
+  {
+   "path": "exercises.items[4].prompt_en",
+   "old": "Fill the blanks to tell Xiaohong’s trip to Xi’an and the story of the terracotta warriors. Use each word once: 后来 · 了 · 直到 · 当时 · 过 · 已经 · 自从.",
+   "new": "Fill the blanks to tell Xiaohong’s trip to Xi’an and the story of the terracotta warriors. Use each word once: 后来 · 了 · 直到 · 当时 · 过 · 已经 · 仍然 · 自从."
+  },
+  {
+   "path": "exercises.items[4].stem_zh",
+   "old": [
+    "你以前去＿＿西安吗？——去年夏天去的。",
+    "我们一家在西安住＿＿五天。",
+    "＿＿，我站在兵马俑前面，觉得它们一点也不远。",
+    "这些古代的兵马俑，＿＿一九七四年才被几个打井的农民发现。",
+    "发现的时候，这些兵马俑＿＿在土里埋了两千多年了。",
+    "＿＿，大家才知道，没有两个兵马俑是完全一样的。",
+    "＿＿看了兵马俑以后，我对秦朝的历史越来越感兴趣。"
+   ],
+   "new": [
+    "你以前去＿＿西安吗？——去年夏天去的。",
+    "我们一家在西安住＿＿五天。",
+    "＿＿，我站在兵马俑前面，觉得它们一点也不远。",
+    "这些古代的兵马俑，＿＿一九七四年才被几个打井的农民发现。",
+    "发现的时候，这些兵马俑＿＿在土里埋了两千多年了。",
+    "＿＿，大家才知道，没有两个兵马俑是完全一样的。",
+    "两千多年过去了，这些兵马俑＿＿一排一排地站在那里。",
+    "＿＿看了兵马俑以后，我对秦朝的历史越来越感兴趣。"
+   ]
+  },
+  {
+   "path": "exercises.items[4].answer",
+   "old": [
+    "过",
+    "了",
+    "当时",
+    "直到",
+    "已经",
+    "后来",
+    "自从"
+   ],
+   "new": [
+    "过",
+    "了",
+    "当时",
+    "直到",
+    "已经",
+    "后来",
+    "仍然",
+    "自从"
+   ]
+  },
+  {
+   "path": "exercises.items[4].answer_note",
+   "old": {
+    "zh": "“过”说有没有这样的经历，“了”说做完了一件事；“当时”说的是那个时候；“直到……才……”说一件事很晚才发生；“自从……以后”说从那时候起一直到现在。",
+    "en": "过 marks having had the experience, 了 a completed action; 当时 means at that time; 直到……才…… says something happened only as late as that; 自从……以后 means from then until now."
+   },
+   "new": {
+    "zh": "“过”说有没有这样的经历，“了”说做完了一件事；“当时”说的是那个时候；“直到……才……”说一件事很晚才发生；“仍然”说时间过去了，可是情况没有变；“自从……以后”说从那时候起一直到现在。",
+    "en": "过 marks having had the experience, 了 a completed action; 当时 means at that time; 直到……才…… says something happened only as late as that; 仍然 says that time has passed but nothing has changed; 自从……以后 means from then until now."
+   }
+  },
+  {
+   "path": "exercises.items[5].stem_zh[0]",
+   "old": "丝绸之路把丝绸带了出去。丝绸之路也把新的东西带到了中国。",
+   "new": "唐朝的长安很大。唐朝的长安住着很多外国人。"
+  },
+  {
+   "path": "exercises.items[5].answer[0]",
+   "old": "丝绸之路不但把丝绸带了出去，而且把新的东西带到了中国。",
+   "new": "唐朝的长安不但很大，而且住着很多外国人。"
+  }
+ ],
+ "notes": [
+  "Core sentences 1-3 are now lines of the text; 不仅……也…… is practised in item 6 Q4, 不但……而且…… in item 6 Q1-3, 仍然 in item 5."
+ ]
+}

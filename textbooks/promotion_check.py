@@ -23,7 +23,7 @@
       outcome (late_outcomes), or a must_know
       word of round 9 was dropped although its characters could have been taught (must_know_kept)
   P14 a character is taught nowhere, although the four books together use it in 4 units (3 if it is on
-      the VCE Second Language character list): the book by book rule cannot see such a character
+      the VCE Second Language character list; places named in pending_wave2 are open, not failures): the book by book rule cannot see such a character
   P12 a recognise character's printed reading is not the one its word shows, or the word is missing
   P11 a number of characters typed in the front matter is not the number the book teaches
 
@@ -46,11 +46,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 COLOURS = '红黄蓝绿白黑'
 NAME_CHARS = set('尔墨娜陈迪嫦娥羿汪伦屈杭')
 SOUND_CHARS = {'林': 'a name (林小雨, 桂林)', '克': 'only in sound words (巧克力, 罗布 and the like)', '坡': '新加坡', '隆': '布努隆, 唐人街 names',
-               '士': 'only in sound words (的士, 巴士, 贴士, 博士山)', '湾': '台湾 and place names', '江': 'river and street names', '港': '香港'}
+               '士': 'only in sound words (的士, 巴士, 贴士, 博士山)', '湾': '台湾 and place names', '江': 'river and street names', '港': '香港',
+               '排': 'an instruction word; taken out by the version 5 audit', '组': 'an instruction word; taken out by the version 5 audit'}
 # must_know words that must stay: the plan once swapped them out because a character had no place
 MUST_KEEP = {(4, 5): ['练习'], (4, 6): ['民族'], (4, 8): ['结束']}
 NAMES = ['林小雨', '李小萌', '周望远', '白文文', '刘禹锡', '王之涣', '贺知章', '王安石', '花木兰', '秦始皇', '孟浩然',
-         '小红', '明明', '小东', '大卫', '文文', '小美', '小冰', '小阳', '李文', '小文', '小明', '李明', '林安', '小萌',
+         '小红', '明明', '小东', '大卫', '文文', '小美', '小冰', '小阳', '李文', '李天', '小文', '小明', '李明', '林安', '小萌',
          '安娜', '安迪', '小宇', '小海', '方方', '东东', '浩浩', '乐乐', '浩然', '佳佳', '豆豆', '小周', '小华', '陈明',
          '屈原', '李白', '嫦娥', '后羿', '牛郎', '织女', '叶公', '汪伦', '赵翼', '杜甫', '王维', '苏轼', '李绅']
 HONOUR = [('王老师', '老师'), ('李老师', '老师'), ('王先生', '先生'), ('陈店长', '店长'), ('陈小姐', '小姐')]
@@ -249,7 +250,7 @@ def check(books=(1, 2, 3, 4), T=None):
         vce = set(json.load(open(os.path.join(HERE, 'vcaa', 'vce_chinese_sl.json'), encoding='utf-8'))['character_list'])
         every = [u for b in (1, 2, 3, 4) for u in allu[b]]
         for c in sorted({c for u in every for c in HAN.findall(u.title + u.lesson + u.words + u.exercises)}):
-            if T.first(c) or c in COMPONENTS or c in NAME_CHARS or c in SOUND_CHARS:
+            if T.first(c) or c in COMPONENTS or c in NAME_CHARS or c in SOUND_CHARS or c in {x['character'] for x in sched.get('pending_wave2', [])}:
                 continue
             us = [f'B{u.book}U{u.n}' for u in every if u.count(c)]
             if len(us) >= (3 if c in vce else 4):

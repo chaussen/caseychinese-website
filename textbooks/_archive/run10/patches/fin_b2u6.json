@@ -1,0 +1,193 @@
+{
+ "unit": "B2U6",
+ "set": [
+  {
+   "path": "review.say_prompts[1].zh",
+   "old": "说一说：你家的东面有什么？走路要几分钟？",
+   "new": "说一说：你家的东边有什么？走路要几分钟？"
+  },
+  {
+   "path": "text.turns[11].line_pinyin",
+   "old": "Wǒ yígòng mǎi le sì yàng dōngxi, yòng le liùshí kuài wǔ, xiǎopiào shàng xiě zhe liùshí yuán wǔ jiǎo. Mǎi dōngxi yào kàn liǎng yàng: yí yàng shì qián, yí yàng shì dōngxi hǎo bu hǎo. Piányi de dōngxi bù yídìng hǎo, guì de yě bù yídìng hǎo.",
+   "new": "Wǒ yígòng mǎi le sì yàng dōngxi, yòng le liùshí kuài wǔ, xiǎopiào shàng xiězhe liùshí yuán wǔ jiǎo. Mǎi dōngxi yào kàn liǎng yàng: yí yàng shì qián, yí yàng shì dōngxi hǎo bu hǎo. Piányi de dōngxi bù yídìng hǎo, guì de yě bù yídìng hǎo."
+  },
+  {
+   "path": "extension.cards[3].example_sentence.pinyin",
+   "old": "Xiǎopiào shàng xiě zhe: yígòng liùshí yuán wǔ jiǎo.",
+   "new": "Xiǎopiào shàng xiězhe: yígòng liùshí yuán wǔ jiǎo."
+  },
+  {
+   "path": "exercises.items[1].prompt_zh",
+   "old": "听老师读价钱，在你的卡上找到它，盖上。",
+   "new": "听老师读价钱，在下面找到它，圈出来。哪两个价钱老师没有读？"
+  },
+  {
+   "path": "exercises.items[1].prompt_en",
+   "old": "Price bingo. Your teacher calls prices. Cover the matching written price on your card.",
+   "new": "Your teacher calls out prices. Find each one below and circle it. Two of them are never called: which two?"
+  },
+  {
+   "path": "exercises.items[1].options",
+   "old": [
+    "¥3.50",
+    "¥25.00",
+    "¥60.50",
+    "¥9.90",
+    "¥12.00",
+    "¥40.00",
+    "¥5.30",
+    "¥15.00"
+   ],
+   "new": [
+    "¥15.00",
+    "¥3.50",
+    "¥40.00",
+    "¥9.90",
+    "¥5.30",
+    "¥25.00",
+    "¥12.00",
+    "¥60.50"
+   ]
+  },
+  {
+   "path": "exercises.items[4].prompt_zh",
+   "old": "选一选：件、双、本、个、条、把。",
+   "new": "选一选：每样东西前面用哪个字？"
+  },
+  {
+   "path": "exercises.items[4].options",
+   "old": [
+    "件",
+    "双",
+    "本",
+    "个",
+    "条",
+    "把"
+   ],
+   "new": [
+    "把",
+    "条",
+    "本",
+    "双",
+    "个",
+    "件"
+   ]
+  },
+  {
+   "path": "exercises.items[7].prompt_zh",
+   "old": "读一读，填一填：一共多少钱？给了多少？找多少？",
+   "new": "你是卖东西的人。读一读，填一填：一共多少钱？买的人给了多少？找多少？"
+  },
+  {
+   "path": "exercises.items[7].prompt_pinyin",
+   "old": "Dú yi dú, tián yi tián: yígòng duōshao qián? Gěi le duōshao? Zhǎo duōshao?",
+   "new": "Nǐ shì mài dōngxi de rén. Dú yi dú, tián yi tián: yígòng duōshao qián? Mǎi de rén gěi le duōshao? Zhǎo duōshao?"
+  },
+  {
+   "path": "exercises.items[7].prompt_en",
+   "old": "Read what was bought and fill in: how much in total? How much was paid? How much change?",
+   "new": "You are the seller. Read what was bought and fill in: how much in total? How much did the buyer pay? How much change?"
+  },
+  {
+   "path": "exercises.items[7].stem_zh[0]",
+   "old": "（书：十二块；给二十块）一共＿＿块，我给你＿＿块，找你＿＿块。",
+   "new": "（书：十二块；给二十块）一共＿＿块，你给我＿＿块，找你＿＿块。"
+  },
+  {
+   "path": "exercises.items[7].stem_zh[1]",
+   "old": "（面包四块、牛奶三块五；给十块）一共＿＿，我给你＿＿块，找你＿＿。",
+   "new": "（面包四块、牛奶三块五；给十块）一共＿＿，你给我＿＿块，找你＿＿。"
+  },
+  {
+   "path": "exercises.items[7].stem_zh[2]",
+   "old": "（鞋：四十块；给五十块）一共＿＿块，我给你＿＿块，找你＿＿块。",
+   "new": "（鞋：四十块；给五十块）一共＿＿块，你给我＿＿块，找你＿＿块。"
+  },
+  {
+   "path": "exercises.items[7].stem_zh[3]",
+   "old": "（三个苹果，一个两块；给十块）一共＿＿块，我给你＿＿块，找你＿＿块。",
+   "new": "（三个苹果，一个两块；给十块）一共＿＿块，你给我＿＿块，找你＿＿块。"
+  },
+  {
+   "path": "exercises.items[7].stem_zh[4]",
+   "old": "（两件衣服，一件二十五块；给一百块）一共＿＿块，我给你＿＿块，找你＿＿块。",
+   "new": "（两件衣服，一件二十五块；给一百块）一共＿＿块，你给我＿＿块，找你＿＿块。"
+  },
+  {
+   "path": "exercises.items[7].answer[0]",
+   "old": "一共十二块，我给你二十块，找你八块。",
+   "new": "一共十二块，你给我二十块，找你八块。"
+  },
+  {
+   "path": "exercises.items[7].answer[1]",
+   "old": "一共七块五，我给你十块，找你两块五。",
+   "new": "一共七块五，你给我十块，找你两块五。"
+  },
+  {
+   "path": "exercises.items[7].answer[2]",
+   "old": "一共四十块，我给你五十块，找你十块。",
+   "new": "一共四十块，你给我五十块，找你十块。"
+  },
+  {
+   "path": "exercises.items[7].answer[3]",
+   "old": "一共六块，我给你十块，找你四块。",
+   "new": "一共六块，你给我十块，找你四块。"
+  },
+  {
+   "path": "exercises.items[7].answer[4]",
+   "old": "一共五十块，我给你一百块，找你五十块。",
+   "new": "一共五十块，你给我一百块，找你五十块。"
+  },
+  {
+   "path": "exercises.items[12].answer[0]",
+   "old": "便宜了，十五块到十块。找了十块。",
+   "new": "便宜了，从十五块到十块。找了十块。"
+  },
+  {
+   "path": "exercises.items[12].answer[2]",
+   "old": "便宜了，三块到两块五。找了两块五。",
+   "new": "便宜了，从三块到两块五。找了两块五。"
+  },
+  {
+   "path": "exercises.items[13].prompt_zh",
+   "old": "两个人：卖的人有一张卡，上面写着最低的价钱。买的人说“太贵了”，看能不能便宜一点。玩三次，再换。",
+   "new": "两个人：卖的人先在一张卡上写好最低的价钱，不给买的人看。买的人说“太贵了”，看能不能便宜一点。玩三次，再换。"
+  },
+  {
+   "path": "exercises.items[13].prompt_en",
+   "old": "Haggle. The seller has a hidden card with the lowest price they will take. The buyer haggles with 太贵了，便宜一点好不好？ until the seller says 好 or 不能再少了. Three rounds, then swap.",
+   "new": "Haggle. The seller secretly writes on a card the lowest price they will take. The buyer haggles with 太贵了，便宜一点好不好？ until the seller says 好 or 不能再少了. Three rounds, then swap."
+  },
+  {
+   "path": "exercises.items[17].prompt_zh",
+   "old": "小市场开了！卖的人用第16题的价钱表，买的人用第17题的购物单和五十块“钱”，在两个摊位（小店）买三样东西。",
+   "new": "小市场开了！卖的人用第16题的价钱表，买的人用第17题的购物单和五十块“钱”，在两个摊位（小店）买三样东西。卖的人把卖了什么、多少钱写在小票上。"
+  },
+  {
+   "path": "exercises.items[17].answer_note.zh",
+   "old": "老师看：价钱和一共多少说对了；看了找的钱；讨价还价一次，说好了价钱；“我要”“请”说得自然；两只手给钱、拿钱；小票和说的一样。",
+   "new": "先用纸做好“钱”和小票。老师看：价钱和一共多少说对了；看了找的钱；讨价还价一次，说好了价钱；“我要”“请”说得自然；两只手给钱、拿钱；小票和说的一样。"
+  },
+  {
+   "path": "exercises.items[17].answer_note.en",
+   "old": "Checklist: prices and totals said correctly; change checked; one haggle carried to an agreed price; 我要 and 请 used naturally; money given and taken with both hands; the receipt matches what was said.",
+   "new": "Make paper money and blank receipts first. Checklist: prices and totals said correctly; change checked; one haggle carried to an agreed price; 我要 and 请 used naturally; money given and taken with both hands; the receipt matches what was said."
+  },
+  {
+   "path": "extension.writing_task.scaffold_zh[0]",
+   "old": "我要买一＿＿＿＿。",
+   "new": "我要买＿＿。"
+  },
+  {
+   "path": "take_home.tracks[0].days[1].task_zh",
+   "old": "读《金缕衣》三遍，再说给家里人听。",
+   "new": "读《金缕衣》三遍，再读给家里人听。"
+  },
+  {
+   "path": "take_home.tracks[0].days[1].task_en",
+   "old": "Read \"The Robe Sewn with Gold Thread\" three times, then say it to someone at home.",
+   "new": "Read \"The Robe Sewn with Gold Thread\" three times, then read it to someone at home."
+  }
+ ],
+ "notes": []
+}

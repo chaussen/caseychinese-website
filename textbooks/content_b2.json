@@ -4,7 +4,7 @@
  "progression_ref": "character_progression_v2.json",
  "assumed_prior_recognise": {
   "note": "Book 1 teaches 59 core characters to write and recognise plus 24 extension characters (83 total character cards; updated with U3 promoting 七、八、九 to core and adding 红、黄、蓝 as extension). The character list below is generated from Book 1's recognise_row sets; never hand-edit.",
-  "characters": "们学生不国亚这谁也什么名姓了谢对还都没妹爷奶阿姨外婆两个呢儿哪和色绿白黑那颜第想数些太字只左右朵眼睛鼻脚又真洗嘴心身体能位它动物朋友尾巴常虎蛇猪鼠条知道袋做青饭碗最可以苹鸡子茶就让今筷吧教室前板后老师里本开去关桌椅用进到过夜饺给烟花每快来您闹挂"
+  "characters": "们学生不国亚这谁也什么名姓了谢对还都没妹爷奶阿姨外婆两个呢儿哪和色绿白黑那颜第想数些太字只左右朵眼睛鼻脚又真洗嘴心身体能位它动物朋友尾巴常虎蛇猪鼠条知道袋做青饭碗最可以苹鸡子茶就让今筷吧教室前板后老师里本开去关桌椅用进到过夜饺给烟花每快来您"
  },
  "s_tier_policy": {
   "note": "Standard v2 §4.2 / S_Tier_Policy.md. Strict contexts require W or R cumulatively, or S. S = declared pinyin-supported: this unit's vocabulary rows + culture terms + this unit's own poem title/author + unit.s_support + the standing instruction lexicon below. Contexts that are S by construction are exempt from the strict scan: the recite block, character_card.etymology, radical_corner.explain, exercise prompt_zh, review.find_task. S density is measured over character occurrences across strict contexts and capped at the per-band ceiling (B2 35%).",
@@ -26,11 +26,11 @@
       "书上还是有拼音：还没学过的字，都带拼音；学过的字，你自己读。忘了怎么读，就翻到前面找一找。",
       "这一本书里，明明和小红长大了一点。他们上学、出去玩、买东西、过节，还交了新朋友。他们做的事，你差不多都做过。",
       "八首诗都是古人写的，有的写水，有的写山，有的写月亮，最后一首写朋友。大声读上一两遍，慢慢就记住啦。",
-      "读完这一本，你一共会写一百三十一个字，还认得很多不用写的字；光是这一本，就有一百零五个认读字，每课十三或者十四个。到时候，你就能自己读懂一小段中文啦。",
+      "读完这一本，你一共会写一百三十一个字，还认得很多不用写的字；光是这一本，就有九十六个认读字，每课十二个。到时候，你就能自己读懂一小段中文啦。",
       "祝你更上一层楼。准备好了吗？我们读第一课吧！"
      ],
      "paragraphs_pinyin": null,
-     "en": "Hello again — this is your second Chinese book. In Book 1 you learned to write 59 core characters and met 24 extension characters (83 in total). In this book you will write 72 more (9 per unit), with 4 extension characters per unit to read and optionally write. This book is longer than the last: Book 1's texts ran to a hundred-odd characters, these run to two hundred and more. You will get through them — you understand more than you did a year ago. There is still pinyin: every character you have not learned yet carries it, and you read the ones you have learned on your own. Mingming and Xiaohong are a little older in this book: they go to school, go out, buy things, keep festivals and make friends. What they do, you have done too. The eight poems are all old ones: one about water, one about mountains, one about the moon, and the last about friendship. Read them aloud, twice over, and they will stay with you. By the end of this book you will write 131 core characters, and this book alone gives you 105 more to know by sight, thirteen or fourteen a unit — enough to read short Chinese paragraphs on your own! May you climb one storey higher. Now, open Unit 1."
+     "en": "Hello again — this is your second Chinese book. In Book 1 you learned to write 59 core characters and met 24 extension characters (83 in total). In this book you will write 72 more (9 per unit), with 4 extension characters per unit to read and optionally write. This book is longer than the last: Book 1's texts ran to a hundred-odd characters, these run to two hundred and more. You will get through them — you understand more than you did a year ago. There is still pinyin: every character you have not learned yet carries it, and you read the ones you have learned on your own. Mingming and Xiaohong are a little older in this book: they go to school, go out, buy things, keep festivals and make friends. What they do, you have done too. The eight poems are all old ones: one about water, one about mountains, one about the moon, and the last about friendship. Read them aloud, twice over, and they will stay with you. By the end of this book you will write 131 core characters, and this book alone gives you 96 more to know by sight, twelve a unit — enough to read short Chinese paragraphs on your own! May you climb one storey higher. Now, open Unit 1."
     },
     "conventions": [
      {
@@ -41,7 +41,7 @@
      {
       "zh": "认一认",
       "pinyin": "rèn yi rèn",
-      "en": "Know it by sight. Thirteen or fourteen characters a unit, 105 in the book, each with a word it belongs to. You read these; you do not have to write them. They come back in later units for you to read again."
+      "en": "Know it by sight. Twelve characters a unit, 96 in the book, each with a word it belongs to. You read these; you do not have to write them. They come back in later units for you to read again."
      },
      {
       "zh": "诵读",
@@ -343,7 +343,6 @@
      "怎",
      "慢",
      "懂",
-     "或",
      "找",
      "拼",
      "文",
@@ -361,7 +360,6 @@
      "祝",
      "经",
      "翻",
-     "者",
      "西",
      "认",
      "识",
@@ -369,7 +367,6 @@
      "诗",
      "诵",
      "部",
-     "零",
      "首"
     ],
     "instruction_page": {
@@ -598,8 +595,6 @@
         "快",
         "来",
         "您",
-        "闹",
-        "挂",
         "做",
         "青",
         "饭",
@@ -629,8 +624,6 @@
         "kuài",
         "lái",
         "nín",
-        "nào",
-        "guà",
         "zuò",
         "qīng",
         "fàn",
@@ -1023,8 +1016,7 @@
         "觉",
         "昨",
         "现",
-        "留",
-        "刻"
+        "留"
        ],
        "recognise_cards": [
         {
@@ -1110,13 +1102,6 @@
          "word": "留",
          "word_pinyin": "liú",
          "word_en": "to leave (something for someone); to stay behind"
-        },
-        {
-         "character": "刻",
-         "pinyin": "kè",
-         "word": "",
-         "word_pinyin": "",
-         "word_en": ""
         }
        ]
       },
@@ -2981,7 +2966,6 @@
         "昨",
         "现",
         "留",
-        "刻",
         "前",
         "板",
         "后",
@@ -3008,7 +2992,6 @@
         "zuó",
         "xiàn",
         "liú",
-        "kè",
         "qián",
         "bǎn",
         "hòu",
@@ -3397,8 +3380,7 @@
         "回",
         "日",
         "架",
-        "懂",
-        "迎"
+        "懂"
        ],
        "recognise_cards": [
         {
@@ -3484,13 +3466,6 @@
          "word": "听懂",
          "word_pinyin": "tīngdǒng",
          "word_en": "to understand (something you hear)"
-        },
-        {
-         "character": "迎",
-         "pinyin": "yíng",
-         "word": "",
-         "word_pinyin": "",
-         "word_en": ""
         }
        ]
       },
@@ -5148,6 +5123,7 @@
       "诉",
       "语",
       "贴",
+      "迎",
       "部",
       "重",
       "闭",
@@ -5333,7 +5309,6 @@
         "日",
         "架",
         "懂",
-        "迎",
         "到",
         "过",
         "夜",
@@ -5344,9 +5319,7 @@
         "每",
         "快",
         "来",
-        "您",
-        "闹",
-        "挂"
+        "您"
        ],
        "recognise_pinyin": [
         "shuō",
@@ -5361,7 +5334,6 @@
         "rì",
         "jià",
         "dǒng",
-        "yíng",
         "dào",
         "guò",
         "yè",
@@ -5372,9 +5344,7 @@
         "měi",
         "kuài",
         "lái",
-        "nín",
-        "nào",
-        "guà"
+        "nín"
        ]
       },
       {
@@ -5751,8 +5721,7 @@
         "因",
         "为",
         "刮",
-        "雷",
-        "刚"
+        "雷"
        ],
        "recognise_cards": [
         {
@@ -5838,13 +5807,6 @@
          "word": "打雷",
          "word_pinyin": "dǎ léi",
          "word_en": "to thunder"
-        },
-        {
-         "character": "刚",
-         "pinyin": "gāng",
-         "word": "",
-         "word_pinyin": "",
-         "word_en": ""
         }
        ]
       },
@@ -7789,7 +7751,6 @@
         "为",
         "刮",
         "雷",
-        "刚",
         "先",
         "脸",
         "放",
@@ -7801,8 +7762,7 @@
         "觉",
         "昨",
         "现",
-        "留",
-        "刻"
+        "留"
        ],
        "recognise_pinyin": [
         "yàng",
@@ -7817,7 +7777,6 @@
         "wèi",
         "guā",
         "léi",
-        "gāng",
         "xiān",
         "liǎn",
         "fàng",
@@ -7829,8 +7788,7 @@
         "jué / jiào",
         "zuó",
         "xiàn",
-        "liú",
-        "kè"
+        "liú"
        ]
       },
       {
@@ -8202,8 +8160,7 @@
         "种",
         "事",
         "才",
-        "诉",
-        "练"
+        "诉"
        ],
        "recognise_cards": [
         {
@@ -8289,13 +8246,6 @@
          "word": "告诉",
          "word_pinyin": "gàosu",
          "word_en": "to tell"
-        },
-        {
-         "character": "练",
-         "pinyin": "liàn",
-         "word": "",
-         "word_pinyin": "",
-         "word_en": ""
         }
        ]
       },
@@ -10324,7 +10274,6 @@
         "事",
         "才",
         "诉",
-        "练",
         "说",
         "听",
         "问",
@@ -10336,8 +10285,7 @@
         "回",
         "日",
         "架",
-        "懂",
-        "迎"
+        "懂"
        ],
        "recognise_pinyin": [
         "gēn",
@@ -10352,7 +10300,6 @@
         "shì",
         "cái",
         "sù",
-        "liàn",
         "shuō",
         "tīng",
         "wèn",
@@ -10364,8 +10311,7 @@
         "huí",
         "rì",
         "jià",
-        "dǒng",
-        "yíng"
+        "dǒng"
        ]
       },
       {
@@ -10742,8 +10688,7 @@
         "车",
         "离",
         "悉",
-        "尼",
-        "靠"
+        "尼"
        ],
        "recognise_cards": [
         {
@@ -10829,13 +10774,6 @@
          "word": "悉尼",
          "word_pinyin": "Xīní",
          "word_en": "Sydney"
-        },
-        {
-         "character": "靠",
-         "pinyin": "kào",
-         "word": "靠",
-         "word_pinyin": "kào",
-         "word_en": "to lean on; to depend on"
         }
        ]
       },
@@ -12828,7 +12766,6 @@
         "离",
         "悉",
         "尼",
-        "靠",
         "样",
         "出",
         "所",
@@ -12840,8 +12777,7 @@
         "因",
         "为",
         "刮",
-        "雷",
-        "刚"
+        "雷"
        ],
        "recognise_pinyin": [
         "lì",
@@ -12856,7 +12792,6 @@
         "lí",
         "xī",
         "ní",
-        "kào",
         "yàng",
         "chū",
         "suǒ",
@@ -12868,8 +12803,7 @@
         "yīn",
         "wèi",
         "guā",
-        "léi",
-        "gāng"
+        "léi"
        ]
       },
       {
@@ -13246,8 +13180,7 @@
         "把",
         "意",
         "座",
-        "购",
-        "具"
+        "购"
        ],
        "recognise_cards": [
         {
@@ -13333,13 +13266,6 @@
          "word": "购物",
          "word_pinyin": "gòuwù",
          "word_en": "to shop; shopping"
-        },
-        {
-         "character": "具",
-         "pinyin": "jù",
-         "word": "",
-         "word_pinyin": "",
-         "word_en": ""
         }
        ]
       },
@@ -15431,7 +15357,6 @@
         "意",
         "座",
         "购",
-        "具",
         "跟",
         "次",
         "星",
@@ -15443,8 +15368,7 @@
         "种",
         "事",
         "才",
-        "诉",
-        "练"
+        "诉"
        ],
        "recognise_pinyin": [
         "yī",
@@ -15459,7 +15383,6 @@
         "yì",
         "zuò",
         "gòu",
-        "jù",
         "gēn",
         "cì",
         "xīng",
@@ -15471,8 +15394,7 @@
         "zhǒng",
         "shì",
         "cái",
-        "sù",
-        "liàn"
+        "sù"
        ]
       },
       {
@@ -15849,8 +15771,7 @@
         "阳",
         "猜",
         "或",
-        "孩",
-        "初"
+        "孩"
        ],
        "recognise_cards": [
         {
@@ -15936,13 +15857,6 @@
          "word": "小孩",
          "word_pinyin": "xiǎohái",
          "word_en": "a child"
-        },
-        {
-         "character": "初",
-         "pinyin": "chū",
-         "word": "",
-         "word_pinyin": "",
-         "word_en": ""
         }
        ]
       },
@@ -17672,6 +17586,7 @@
       "久",
       "乡",
       "划",
+      "初",
       "办",
       "匹",
       "华",
@@ -18109,7 +18024,6 @@
         "猜",
         "或",
         "孩",
-        "初",
         "利",
         "东",
         "西",
@@ -18121,8 +18035,7 @@
         "车",
         "离",
         "悉",
-        "尼",
-        "靠"
+        "尼"
        ],
        "recognise_pinyin": [
         "xián",
@@ -18137,7 +18050,6 @@
         "cāi",
         "huò",
         "hái",
-        "chū",
         "lì",
         "dōng",
         "xī",
@@ -18149,8 +18061,7 @@
         "chē",
         "lí",
         "xī",
-        "ní",
-        "kào"
+        "ní"
        ]
       },
       {
@@ -18527,9 +18438,7 @@
         "间",
         "卡",
         "篮",
-        "接",
-        "介",
-        "绍"
+        "接"
        ],
        "recognise_cards": [
         {
@@ -18615,20 +18524,6 @@
          "word": "接球",
          "word_pinyin": "jiē qiú",
          "word_en": "to catch a ball"
-        },
-        {
-         "character": "介",
-         "pinyin": "jiè",
-         "word": "",
-         "word_pinyin": "",
-         "word_en": ""
-        },
-        {
-         "character": "绍",
-         "pinyin": "shào",
-         "word": "",
-         "word_pinyin": "",
-         "word_en": ""
         }
        ]
       },
@@ -20300,6 +20195,7 @@
      "s_support": [
       "且",
       "串",
+      "刚",
       "另",
       "围",
       "属",
@@ -21361,14 +21257,6 @@
       },
       {
        "n": 13,
-       "character": "刻",
-       "pinyin": "kè",
-       "word": "",
-       "word_pinyin": "",
-       "unit": 1
-      },
-      {
-       "n": 14,
        "character": "说",
        "pinyin": "shuō",
        "word": "说话",
@@ -21376,7 +21264,7 @@
        "unit": 2
       },
       {
-       "n": 15,
+       "n": 14,
        "character": "听",
        "pinyin": "tīng",
        "word": "听懂",
@@ -21384,7 +21272,7 @@
        "unit": 2
       },
       {
-       "n": 16,
+       "n": 15,
        "character": "问",
        "pinyin": "wèn",
        "word": "问题",
@@ -21392,7 +21280,7 @@
        "unit": 2
       },
       {
-       "n": 17,
+       "n": 16,
        "character": "答",
        "pinyin": "dá",
        "word": "回答",
@@ -21400,7 +21288,7 @@
        "unit": 2
       },
       {
-       "n": 18,
+       "n": 17,
        "character": "遍",
        "pinyin": "biàn",
        "word": "读一遍",
@@ -21408,7 +21296,7 @@
        "unit": 2
       },
       {
-       "n": 19,
+       "n": 18,
        "character": "请",
        "pinyin": "qǐng",
        "word": "请",
@@ -21416,7 +21304,7 @@
        "unit": 2
       },
       {
-       "n": 20,
+       "n": 19,
        "character": "话",
        "pinyin": "huà",
        "word": "说话",
@@ -21424,7 +21312,7 @@
        "unit": 2
       },
       {
-       "n": 21,
+       "n": 20,
        "character": "走",
        "pinyin": "zǒu",
        "word": "走",
@@ -21432,7 +21320,7 @@
        "unit": 2
       },
       {
-       "n": 22,
+       "n": 21,
        "character": "回",
        "pinyin": "huí",
        "word": "回答",
@@ -21440,7 +21328,7 @@
        "unit": 2
       },
       {
-       "n": 23,
+       "n": 22,
        "character": "日",
        "pinyin": "rì",
        "word": "生日",
@@ -21448,7 +21336,7 @@
        "unit": 2
       },
       {
-       "n": 24,
+       "n": 23,
        "character": "架",
        "pinyin": "jià",
        "word": "书架",
@@ -21456,7 +21344,7 @@
        "unit": 2
       },
       {
-       "n": 25,
+       "n": 24,
        "character": "懂",
        "pinyin": "dǒng",
        "word": "听懂",
@@ -21464,15 +21352,7 @@
        "unit": 2
       },
       {
-       "n": 26,
-       "character": "迎",
-       "pinyin": "yíng",
-       "word": "",
-       "word_pinyin": "",
-       "unit": 2
-      },
-      {
-       "n": 27,
+       "n": 25,
        "character": "样",
        "pinyin": "yàng",
        "word": "怎么样",
@@ -21480,7 +21360,7 @@
        "unit": 3
       },
       {
-       "n": 28,
+       "n": 26,
        "character": "出",
        "pinyin": "chū",
        "word": "出来",
@@ -21488,7 +21368,7 @@
        "unit": 3
       },
       {
-       "n": 29,
+       "n": 27,
        "character": "所",
        "pinyin": "suǒ",
        "word": "所以",
@@ -21496,7 +21376,7 @@
        "unit": 3
       },
       {
-       "n": 30,
+       "n": 28,
        "character": "更",
        "pinyin": "gèng",
        "word": "更",
@@ -21504,7 +21384,7 @@
        "unit": 3
       },
       {
-       "n": 31,
+       "n": 29,
        "character": "非",
        "pinyin": "fēi",
        "word": "非常",
@@ -21512,7 +21392,7 @@
        "unit": 3
       },
       {
-       "n": 32,
+       "n": 30,
        "character": "但",
        "pinyin": "dàn",
        "word": "但是",
@@ -21520,7 +21400,7 @@
        "unit": 3
       },
       {
-       "n": 33,
+       "n": 31,
        "character": "伞",
        "pinyin": "sǎn",
        "word": "雨伞",
@@ -21528,7 +21408,7 @@
        "unit": 3
       },
       {
-       "n": 34,
+       "n": 32,
        "character": "怎",
        "pinyin": "zěn",
        "word": "怎么",
@@ -21536,7 +21416,7 @@
        "unit": 3
       },
       {
-       "n": 35,
+       "n": 33,
        "character": "因",
        "pinyin": "yīn",
        "word": "因为",
@@ -21544,7 +21424,7 @@
        "unit": 3
       },
       {
-       "n": 36,
+       "n": 34,
        "character": "为",
        "pinyin": "wèi",
        "word": "因为",
@@ -21552,7 +21432,7 @@
        "unit": 3
       },
       {
-       "n": 37,
+       "n": 35,
        "character": "刮",
        "pinyin": "guā",
        "word": "刮风",
@@ -21560,7 +21440,7 @@
        "unit": 3
       },
       {
-       "n": 38,
+       "n": 36,
        "character": "雷",
        "pinyin": "léi",
        "word": "打雷",
@@ -21568,15 +21448,7 @@
        "unit": 3
       },
       {
-       "n": 39,
-       "character": "刚",
-       "pinyin": "gāng",
-       "word": "",
-       "word_pinyin": "",
-       "unit": 3
-      },
-      {
-       "n": 40,
+       "n": 37,
        "character": "跟",
        "pinyin": "gēn",
        "word": "跟我来",
@@ -21584,7 +21456,7 @@
        "unit": 4
       },
       {
-       "n": 41,
+       "n": 38,
        "character": "次",
        "pinyin": "cì",
        "word": "一次",
@@ -21592,7 +21464,7 @@
        "unit": 4
       },
       {
-       "n": 42,
+       "n": 39,
        "character": "星",
        "pinyin": "xīng",
        "word": "星期",
@@ -21600,7 +21472,7 @@
        "unit": 4
       },
       {
-       "n": 43,
+       "n": 40,
        "character": "期",
        "pinyin": "qī",
        "word": "星期",
@@ -21608,7 +21480,7 @@
        "unit": 4
       },
       {
-       "n": 44,
+       "n": 41,
        "character": "带",
        "pinyin": "dài",
        "word": "带",
@@ -21616,7 +21488,7 @@
        "unit": 4
       },
       {
-       "n": 45,
+       "n": 42,
        "character": "比",
        "pinyin": "bǐ",
        "word": "比一比",
@@ -21624,7 +21496,7 @@
        "unit": 4
       },
       {
-       "n": 46,
+       "n": 43,
        "character": "绳",
        "pinyin": "shéng",
        "word": "跳绳",
@@ -21632,7 +21504,7 @@
        "unit": 4
       },
       {
-       "n": 47,
+       "n": 44,
        "character": "活",
        "pinyin": "huó",
        "word": "活动",
@@ -21640,7 +21512,7 @@
        "unit": 4
       },
       {
-       "n": 48,
+       "n": 45,
        "character": "种",
        "pinyin": "zhǒng",
        "word": "一种",
@@ -21648,7 +21520,7 @@
        "unit": 4
       },
       {
-       "n": 49,
+       "n": 46,
        "character": "事",
        "pinyin": "shì",
        "word": "没事",
@@ -21656,7 +21528,7 @@
        "unit": 4
       },
       {
-       "n": 50,
+       "n": 47,
        "character": "才",
        "pinyin": "cái",
        "word": "才",
@@ -21664,7 +21536,7 @@
        "unit": 4
       },
       {
-       "n": 51,
+       "n": 48,
        "character": "诉",
        "pinyin": "sù",
        "word": "告诉",
@@ -21672,15 +21544,7 @@
        "unit": 4
       },
       {
-       "n": 52,
-       "character": "练",
-       "pinyin": "liàn",
-       "word": "",
-       "word_pinyin": "",
-       "unit": 4
-      },
-      {
-       "n": 53,
+       "n": 49,
        "character": "利",
        "pinyin": "lì",
        "word": "澳大利亚",
@@ -21688,7 +21552,7 @@
        "unit": 5
       },
       {
-       "n": 54,
+       "n": 50,
        "character": "东",
        "pinyin": "dōng",
        "word": "东边",
@@ -21696,7 +21560,7 @@
        "unit": 5
       },
       {
-       "n": 55,
+       "n": 51,
        "character": "西",
        "pinyin": "xī",
        "word": "西边",
@@ -21704,7 +21568,7 @@
        "unit": 5
       },
       {
-       "n": 56,
+       "n": 52,
        "character": "北",
        "pinyin": "běi",
        "word": "北边",
@@ -21712,7 +21576,7 @@
        "unit": 5
       },
       {
-       "n": 57,
+       "n": 53,
        "character": "南",
        "pinyin": "nán",
        "word": "南边",
@@ -21720,7 +21584,7 @@
        "unit": 5
       },
       {
-       "n": 58,
+       "n": 54,
        "character": "房",
        "pinyin": "fáng",
        "word": "房子",
@@ -21728,7 +21592,7 @@
        "unit": 5
       },
       {
-       "n": 59,
+       "n": 55,
        "character": "楼",
        "pinyin": "lóu",
        "word": "大楼",
@@ -21736,7 +21600,7 @@
        "unit": 5
       },
       {
-       "n": 60,
+       "n": 56,
        "character": "钟",
        "pinyin": "zhōng",
        "word": "分钟",
@@ -21744,7 +21608,7 @@
        "unit": 5
       },
       {
-       "n": 61,
+       "n": 57,
        "character": "车",
        "pinyin": "chē",
        "word": "开车",
@@ -21752,7 +21616,7 @@
        "unit": 5
       },
       {
-       "n": 62,
+       "n": 58,
        "character": "离",
        "pinyin": "lí",
        "word": "离",
@@ -21760,7 +21624,7 @@
        "unit": 5
       },
       {
-       "n": 63,
+       "n": 59,
        "character": "悉",
        "pinyin": "xī",
        "word": "悉尼",
@@ -21768,7 +21632,7 @@
        "unit": 5
       },
       {
-       "n": 64,
+       "n": 60,
        "character": "尼",
        "pinyin": "ní",
        "word": "悉尼",
@@ -21776,15 +21640,7 @@
        "unit": 5
       },
       {
-       "n": 65,
-       "character": "靠",
-       "pinyin": "kào",
-       "word": "靠",
-       "word_pinyin": "kào",
-       "unit": 5
-      },
-      {
-       "n": 66,
+       "n": 61,
        "character": "衣",
        "pinyin": "yī",
        "word": "衣服",
@@ -21792,7 +21648,7 @@
        "unit": 6
       },
       {
-       "n": 67,
+       "n": 62,
        "character": "服",
        "pinyin": "fú",
        "word": "衣服",
@@ -21800,7 +21656,7 @@
        "unit": 6
       },
       {
-       "n": 68,
+       "n": 63,
        "character": "共",
        "pinyin": "gòng",
        "word": "一共",
@@ -21808,7 +21664,7 @@
        "unit": 6
       },
       {
-       "n": 69,
+       "n": 64,
        "character": "件",
        "pinyin": "jiàn",
        "word": "一件",
@@ -21816,7 +21672,7 @@
        "unit": 6
       },
       {
-       "n": 70,
+       "n": 65,
        "character": "找",
        "pinyin": "zhǎo",
        "word": "找钱",
@@ -21824,7 +21680,7 @@
        "unit": 6
       },
       {
-       "n": 71,
+       "n": 66,
        "character": "双",
        "pinyin": "shuāng",
        "word": "一双",
@@ -21832,7 +21688,7 @@
        "unit": 6
       },
       {
-       "n": 72,
+       "n": 67,
        "character": "鞋",
        "pinyin": "xié",
        "word": "鞋店",
@@ -21840,7 +21696,7 @@
        "unit": 6
       },
       {
-       "n": 73,
+       "n": 68,
        "character": "如",
        "pinyin": "rú",
        "word": "如果",
@@ -21848,7 +21704,7 @@
        "unit": 6
       },
       {
-       "n": 74,
+       "n": 69,
        "character": "把",
        "pinyin": "bǎ",
        "word": "一把",
@@ -21856,7 +21712,7 @@
        "unit": 6
       },
       {
-       "n": 75,
+       "n": 70,
        "character": "意",
        "pinyin": "yì",
        "word": "意思",
@@ -21864,7 +21720,7 @@
        "unit": 6
       },
       {
-       "n": 76,
+       "n": 71,
        "character": "座",
        "pinyin": "zuò",
        "word": "一座",
@@ -21872,7 +21728,7 @@
        "unit": 6
       },
       {
-       "n": 77,
+       "n": 72,
        "character": "购",
        "pinyin": "gòu",
        "word": "购物",
@@ -21880,15 +21736,7 @@
        "unit": 6
       },
       {
-       "n": 78,
-       "character": "具",
-       "pinyin": "jù",
-       "word": "",
-       "word_pinyin": "",
-       "unit": 6
-      },
-      {
-       "n": 79,
+       "n": 73,
        "character": "咸",
        "pinyin": "xián",
        "word": "咸的",
@@ -21896,7 +21744,7 @@
        "unit": 7
       },
       {
-       "n": 80,
+       "n": 74,
        "character": "舟",
        "pinyin": "zhōu",
        "word": "龙舟",
@@ -21904,7 +21752,7 @@
        "unit": 7
       },
       {
-       "n": 81,
+       "n": 75,
        "character": "着",
        "pinyin": "zhe",
        "word": "写着",
@@ -21912,7 +21760,7 @@
        "unit": 7
       },
       {
-       "n": 82,
+       "n": 76,
        "character": "情",
        "pinyin": "qíng",
        "word": "事情",
@@ -21920,7 +21768,7 @@
        "unit": 7
       },
       {
-       "n": 83,
+       "n": 77,
        "character": "啊",
        "pinyin": "a",
        "word": "啊",
@@ -21928,7 +21776,7 @@
        "unit": 7
       },
       {
-       "n": 84,
+       "n": 78,
        "character": "笼",
        "pinyin": "lóng",
        "word": "灯笼",
@@ -21936,7 +21784,7 @@
        "unit": 7
       },
       {
-       "n": 85,
+       "n": 79,
        "character": "发",
        "pinyin": "fā",
        "word": "出发",
@@ -21944,7 +21792,7 @@
        "unit": 7
       },
       {
-       "n": 86,
+       "n": 80,
        "character": "与",
        "pinyin": "yǔ",
        "word": "与",
@@ -21952,7 +21800,7 @@
        "unit": 7
       },
       {
-       "n": 87,
+       "n": 81,
        "character": "阳",
        "pinyin": "yáng",
        "word": "阳历",
@@ -21960,7 +21808,7 @@
        "unit": 7
       },
       {
-       "n": 88,
+       "n": 82,
        "character": "猜",
        "pinyin": "cāi",
        "word": "猜一猜",
@@ -21968,7 +21816,7 @@
        "unit": 7
       },
       {
-       "n": 89,
+       "n": 83,
        "character": "或",
        "pinyin": "huò",
        "word": "或者",
@@ -21976,7 +21824,7 @@
        "unit": 7
       },
       {
-       "n": 90,
+       "n": 84,
        "character": "孩",
        "pinyin": "hái",
        "word": "小孩",
@@ -21984,15 +21832,7 @@
        "unit": 7
       },
       {
-       "n": 91,
-       "character": "初",
-       "pinyin": "chū",
-       "word": "",
-       "word_pinyin": "",
-       "unit": 7
-      },
-      {
-       "n": 92,
+       "n": 85,
        "character": "笑",
        "pinyin": "xiào",
        "word": "爱笑",
@@ -22000,7 +21840,7 @@
        "unit": 8
       },
       {
-       "n": 93,
+       "n": 86,
        "character": "玩",
        "pinyin": "wán",
        "word": "一起玩",
@@ -22008,7 +21848,7 @@
        "unit": 8
       },
       {
-       "n": 94,
+       "n": 87,
        "character": "忙",
        "pinyin": "máng",
        "word": "帮忙",
@@ -22016,7 +21856,7 @@
        "unit": 8
       },
       {
-       "n": 95,
+       "n": 88,
        "character": "自",
        "pinyin": "zì",
        "word": "自己",
@@ -22024,7 +21864,7 @@
        "unit": 8
       },
       {
-       "n": 96,
+       "n": 89,
        "character": "己",
        "pinyin": "jǐ",
        "word": "自己",
@@ -22032,7 +21872,7 @@
        "unit": 8
       },
       {
-       "n": 97,
+       "n": 90,
        "character": "工",
        "pinyin": "gōng",
        "word": "工作",
@@ -22040,7 +21880,7 @@
        "unit": 8
       },
       {
-       "n": 98,
+       "n": 91,
        "character": "作",
        "pinyin": "zuò",
        "word": "工作",
@@ -22048,7 +21888,7 @@
        "unit": 8
       },
       {
-       "n": 99,
+       "n": 92,
        "character": "之",
        "pinyin": "zhī",
        "word": "之间",
@@ -22056,7 +21896,7 @@
        "unit": 8
       },
       {
-       "n": 100,
+       "n": 93,
        "character": "间",
        "pinyin": "jiān",
        "word": "之间",
@@ -22064,7 +21904,7 @@
        "unit": 8
       },
       {
-       "n": 101,
+       "n": 94,
        "character": "卡",
        "pinyin": "kǎ",
        "word": "生日卡",
@@ -22072,7 +21912,7 @@
        "unit": 8
       },
       {
-       "n": 102,
+       "n": 95,
        "character": "篮",
        "pinyin": "lán",
        "word": "篮球赛",
@@ -22080,27 +21920,11 @@
        "unit": 8
       },
       {
-       "n": 103,
+       "n": 96,
        "character": "接",
        "pinyin": "jiē",
        "word": "接球",
        "word_pinyin": "jiē qiú",
-       "unit": 8
-      },
-      {
-       "n": 104,
-       "character": "介",
-       "pinyin": "jiè",
-       "word": "",
-       "word_pinyin": "",
-       "unit": 8
-      },
-      {
-       "n": 105,
-       "character": "绍",
-       "pinyin": "shào",
-       "word": "",
-       "word_pinyin": "",
        "unit": 8
       }
      ],
@@ -27491,6 +27315,7 @@
         "诉",
         "语",
         "贴",
+        "迎",
         "部",
         "重",
         "闭",
@@ -27565,6 +27390,7 @@
         "sù",
         "yǔ",
         "tiē",
+        "yíng",
         "bù",
         "zhòng",
         "bì",
@@ -28005,6 +27831,7 @@
         "久",
         "乡",
         "划",
+        "初",
         "办",
         "匹",
         "华",
@@ -28036,6 +27863,7 @@
         "jiǔ",
         "xiāng",
         "huà",
+        "chū",
         "bàn",
         "pǐ",
         "huá",
@@ -28069,6 +27897,7 @@
        "characters": [
         "且",
         "串",
+        "刚",
         "另",
         "围",
         "属",
@@ -28088,6 +27917,7 @@
        "pinyin": [
         "qiě",
         "chuàn",
+        "gāng",
         "lìng",
         "wéi",
         "shǔ",
@@ -28110,10 +27940,10 @@
       "core_W": 72,
       "extension_W": 32,
       "band_W_total": 104,
-      "recognise_R": 105,
+      "recognise_R": 96,
       "vocabulary_rows": 493,
       "distinct_W_cumulative_end_of_band": 187,
-      "s_support_declared": 424
+      "s_support_declared": 427
      }
     },
     "review": {
@@ -28209,7 +28039,6 @@
         "昨",
         "现",
         "留",
-        "刻",
         "说",
         "听",
         "问",
@@ -28222,7 +28051,6 @@
         "日",
         "架",
         "懂",
-        "迎",
         "样",
         "出",
         "所",
@@ -28235,7 +28063,6 @@
         "为",
         "刮",
         "雷",
-        "刚",
         "跟",
         "次",
         "星",
@@ -28248,7 +28075,6 @@
         "事",
         "才",
         "诉",
-        "练",
         "利",
         "东",
         "西",
@@ -28261,7 +28087,6 @@
         "离",
         "悉",
         "尼",
-        "靠",
         "衣",
         "服",
         "共",
@@ -28274,7 +28099,6 @@
         "意",
         "座",
         "购",
-        "具",
         "咸",
         "舟",
         "着",
@@ -28287,7 +28111,6 @@
         "猜",
         "或",
         "孩",
-        "初",
         "笑",
         "玩",
         "忙",
@@ -28299,9 +28122,7 @@
         "间",
         "卡",
         "篮",
-        "接",
-        "介",
-        "绍"
+        "接"
        ],
        "recognise_pinyin": [
         "xiān",
@@ -28316,7 +28137,6 @@
         "zuó",
         "xiàn",
         "liú",
-        "kè",
         "shuō",
         "tīng",
         "wèn",
@@ -28329,7 +28149,6 @@
         "rì",
         "jià",
         "dǒng",
-        "yíng",
         "yàng",
         "chū",
         "suǒ",
@@ -28342,7 +28161,6 @@
         "wèi",
         "guā",
         "léi",
-        "gāng",
         "gēn",
         "cì",
         "xīng",
@@ -28355,7 +28173,6 @@
         "shì",
         "cái",
         "sù",
-        "liàn",
         "lì",
         "dōng",
         "xī",
@@ -28368,7 +28185,6 @@
         "lí",
         "xī",
         "ní",
-        "kào",
         "yī",
         "fú",
         "gòng",
@@ -28381,7 +28197,6 @@
         "yì",
         "zuò",
         "gòu",
-        "jù",
         "xián",
         "zhōu",
         "zhe",
@@ -28394,7 +28209,6 @@
         "cāi",
         "huò",
         "hái",
-        "chū",
         "xiào",
         "wán",
         "máng",
@@ -28406,9 +28220,7 @@
         "jiān",
         "kǎ",
         "lán",
-        "jiē",
-        "jiè",
-        "shào"
+        "jiē"
        ],
        "say_prompts": [
         {
@@ -29210,8 +29022,8 @@
          "en": "I can describe a friend: how tall they are, what they can do and what we do together."
         },
         {
-         "zh": "我认得这一本书里的一百零五个认读字。",
-         "en": "I can read this book's 105 recognition characters."
+         "zh": "我认得这一本书里的九十六个认读字。",
+         "en": "I can read this book's 96 recognition characters."
         },
         {
          "zh": "我会写这一本书的七十二个字；做了拓展的，还会多三十二个。",

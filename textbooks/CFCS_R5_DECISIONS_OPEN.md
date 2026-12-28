@@ -10,8 +10,8 @@ John's own rulings of that day are in `CFCS_John_Observations.md`, O33–O36: ch
 
 | # | What Claude decided | Why |
 |---|---|---|
-| 1 | Units carry more exercise items than the floor asks: Book 1 22–23 a unit, Book 2 20–21, Book 3 21–22, Book 4 19–20. The floors are 22 / 20 / 21 / 18. | John: always the higher number |
-| 2 | Must-know words changed: B4U5 练习 → 合作, B4U6 民族 → 语言, B4U8 结束 → 解释 | 练, 族 and 束 are taught in no book. 练习 and 结束 keep their word rows; 民族 stays as an example on the 民 card |
+| 1 | Units carry more exercise items than the floor asks: Book 1 22–23 a unit, Book 2 20–21, Book 3 21–22, Book 4 19–21. The floors are 22 / 20 / 21 / 18. | John: always the higher number |
+| 2 | 练习 (B4U5), 民族 (B4U6) and 结束 (B4U8) are must-know words. An earlier step had swapped them out; they are back, and 练, 族 and 束 are now taught | The words matter more than the count. The swap hid a gap in the plan (decision 12) |
 | 3 | Must-know word changed: B4U1 做梦 → 打算 | 打算 carries 算, a recognise character of that unit. 做梦 keeps its word row |
 | 4 | 字源, 记一记 and 偏旁 notes print in English only in Books 1 and 2 | The Chinese notes are full of characters the child has not met |
 | 5 | A character part such as 亻 is named (单人旁) and gets no pinyin | It is not a word and has no reading of its own |
@@ -21,6 +21,11 @@ John's own rulings of that day are in `CFCS_John_Observations.md`, O33–O36: ch
 | 9 | 王老师 is Ms Wang in English throughout | One name for one person |
 | 10 | One pinyin spelling for each word: jiā lǐ, nǎxiē, wèishénme, Míngming | The books spelled them in two ways |
 | 11 | 喂 and 沙 are taught in no book. Phone calls in B2U8 open with 你好; 沙拉 (B3U2) is a culture word with its English | Neither has a place in the schedule |
+| 12 | Twelve dated additions to the frozen schedule: B1U8 闹 挂; B4U1 束 级; B4U2 费 原; B4U3 规 另; B4U5 练; B4U6 族; B4U7 部 叶. Seventeen more wait in `pending_wave2` for Books 2 and 3 (刻 迎 刚 靠 具 初 介 绍 互 颗 忘 换 正 堂 男 敬 旧). 练 belongs in B2U4 when Book 2 is worked on again | The plan's rule counted one book at a time. These characters are used once or twice in each of several books, so it never caught them. `promotion_check.py` now also counts across the series (P14) and guards the must-know words (P13) |
+| 13 | 排 and 组 stay untaught, with a reading | The version 5 audit took them out: they stand in instructions (排一排, 两个人一组). So do the sounds in foreign names: 林 克 坡 隆 士 湾 江 港 |
+| 14 | Thirty-one words that a core exercise needs are core words, not extension words, in Books 1 and 4 (for example 下课了, 除夕, 转发, 金矿, 应聘, 总之) | A student who skips the extension words must still be able to answer every core exercise |
+| 15 | B1U8 exercise 12 keeps 爷爷 giving the red packet. Its fourth picture seems to show 奶奶 and needs a redraw when page work starts again | The text says 爷爷 |
+| 16 | The generated lists of Books 2 and 3 (earlier characters, reviews, support lists) still show the places before decision 12. `build_backmatter.py` renews them when wave 2 starts; run on a copy, all four books pass | John stopped wave 2, so the two files stay as they were |
 
 ## Ready to paste
 

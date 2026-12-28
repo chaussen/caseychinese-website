@@ -43,7 +43,7 @@ Content questions for John (the pictures change nothing until he answers):
 | id | Name | Age in Book 4 | Background | Signature look |
 |---|---|---|---|---|
 | `mingming` | 明明 Míngming · Mingming | 15 (U5 课文) | Born in Australia; family from Guangdong (U6 课文); dad Chinese, mum Australian (Book 1 U2) | Mustard yellow #D9A520 · navy #22325A · green backpack #3E8E4F |
-| `xiaohong` | 小红 Xiǎohóng · Xiaohong | 15 (same class as Mingming) | Born in Beijing, came to Australia at seven (U6 课文) | Brick red #B5332E · white · denim |
+| `xiaohong` | 小红 Xiǎohóng · Xiaohong | 15 (same class as Mingming) | Born in Beijing, came to Australia at two (U6 课文) | Brick red #B5332E · white · denim |
 | `wang_laoshi` | 王老师 Wáng lǎoshī · Ms Wang | About fifty (design decision; early forties in Book 1) | Not stated; Chinese-Australian (Book 1 design decision) | Jade green #3E9B7A · cream · charcoal |
 | `mm_baba` | 明明的爸爸 · Mingming's dad | Late forties | Chinese, family from Guangdong | Navy polo · beige |
 | `mm_mama` | 明明的妈妈 · Mingming's mum | Late forties | Australian; has a shop (U5 课文) | Coral pink #F08A7E · denim |
@@ -112,7 +112,7 @@ Mingming, a 15-year-old Australian boy of mixed Chinese (Cantonese) and Anglo-Au
 
 - **Role:** Mingming's classmate and friend; speaker in the U1 and U3 dialogues, the U1 speaking model, and the one who asks the right question in U2.
 - **Age:** 15, in the same class as Mingming (design decision: the U5 activity line 今年十三岁 is a role-play line).
-- **Background:** 她在北京出生，七岁来到这里 (U6 课文); in China her relatives call her the one from Australia, here people call her the one from China. Book 1: 我是中国人，我也学中文.
+- **Background:** 她在北京出生，两岁来到这里 (U6 课文); in China her relatives call her the one from Australia, here people call her the one from China. Book 1: 我是中国人，我也学中文.
 - **Look (Book 1 grown up):** Light-golden skin, long straight black hair to the middle of her back (Book 1 U4: 又长又黑), now tied in a low ponytail, the same small red clip above her left ear, dark-brown eyes, round face with a calm, confident smile; slim and athletic (she runs, U1 课文); a little shorter than Mingming.
 - **Clothes:** Brick-red zip-up jacket over a white T-shirt, dark jeans, white running shoes. Summer: red short-sleeved top, denim shorts. Day school: plain uniform (white shirt, navy V-neck jumper, navy trousers).
 - **Colours:** Brick red #B5332E · white · denim #4F6D8F
@@ -252,7 +252,7 @@ Xiaohong's mum, a Chinese woman in her late forties, light-golden skin, black ha
 ```
 <!--/desc-->
 
-Not pictured in Book 4: 小红's dad, her older sister 小文, her little brother (about 10; his age and dream are listening facts), her grandparents.
+Not pictured in Book 4: 小红's dad, her older sister 大红, her little brother (about 10; his age and dream are listening facts), her grandparents.
 
 ## Classmates
 

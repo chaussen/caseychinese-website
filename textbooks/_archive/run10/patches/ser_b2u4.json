@@ -1,0 +1,95 @@
+{
+ "unit": "B2U4",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[0]",
+   "old": "我叫明明。我很喜欢运动。",
+   "new": "我很喜欢运动。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[0]",
+   "old": "Wǒ jiào Míngming. Wǒ hěn xǐhuan yùndòng.",
+   "new": "Wǒ hěn xǐhuan yùndòng."
+  },
+  {
+   "path": "text.paragraphs_zh[6]",
+   "old": "星期六下午，爸爸带我去跑步。我们跑了很远才回家，两个人都很累。",
+   "new": "星期六下午，爸爸带我去练跑步。我们跑了很远才回家，两个人都很累。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[6]",
+   "old": "Xīngqīliù xiàwǔ, bàba dài wǒ qù pǎobù. Wǒmen pǎo le hěn yuǎn cái huí jiā, liǎng gè rén dōu hěn lèi.",
+   "new": "Xīngqīliù xiàwǔ, bàba dài wǒ qù liàn pǎobù. Wǒmen pǎo le hěn yuǎn cái huí jiā, liǎng gè rén dōu hěn lèi."
+  },
+  {
+   "path": "exercises.items[7].stem_zh[4]",
+   "old": "不会跳也可以来，我教你。多跳几＿＿就会了。",
+   "new": "不会跳也可以来，我教你。多练几＿＿就会了。"
+  },
+  {
+   "path": "exercises.items[9].questions_zh[2]",
+   "old": "明明和爸爸：星期几做什么？",
+   "new": "明明和爸爸：星期几练什么？"
+  },
+  {
+   "path": "exercises.items[9].answer[2]",
+   "old": "星期六下午去跑步。",
+   "new": "星期六下午练跑步。"
+  },
+  {
+   "path": "exercises.items[12].script_zh[2]",
+   "old": "星期三，方方跟她一起跳。这一次，文文跳了九下。",
+   "new": "星期三，方方跟她一起练。这一次，文文跳了九下。"
+  },
+  {
+   "path": "exercises.items[12].script_zh[5]",
+   "old": "文文告诉我们：“我跳了七天才跳得这么好。天天跳一跳，你也可以！”",
+   "new": "文文告诉我们：“我练了七天才跳得这么好。天天练一练，你也可以！”"
+  },
+  {
+   "path": "exercises.items[12].questions_zh[4]",
+   "old": "星期三，谁跟文文一起跳？",
+   "new": "星期三，谁跟文文一起练？"
+  },
+  {
+   "path": "exercises.items[12].questions_zh[5]",
+   "old": "文文跳了几天才跳得这么好？",
+   "new": "文文练了几天才跳得这么好？"
+  },
+  {
+   "path": "exercises.items[12].answer_note.en",
+   "old": "Read twice: numbers on the first reading, questions on the second. 跳了七天才跳得这么好: 才 shows that it took a long time. 两下, not 二下.",
+   "new": "Read twice: numbers on the first reading, questions on the second. 练了七天才跳得这么好: 才 shows that it took a long time. 两下, not 二下."
+  },
+  {
+   "path": "exercises.items[16].prompt_zh",
+   "old": "看文化园地，说一说：早上，公园里的人在做什么？你想去哪个公园？",
+   "new": "看文化角，说一说：早上，公园里的人在做什么？你想去哪个公园？"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，圈出“星期”“一次”“一种”“告诉”“跳绳”“活动”，再把有这些词的句子读一遍。读到运动的词，就做一做那个动作。",
+   "new": "读课文，圈出“星期”“一次”“一种”“告诉”“跳绳”“活动”“练跑步”，再把有这些词的句子读一遍。读到运动的词，就做一做那个动作。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text and circle 星期, 一次, 一种, 告诉, 跳绳 and 活动. Then read the sentences that have these words again, and act out each sport word as you come to it.",
+   "new": "Read the text and circle 星期, 一次, 一种, 告诉, 跳绳, 活动 and 练跑步. Then read the sentences that have these words again, and act out each sport word as you come to it."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "练一练",
+   "pinyin": "liàn yi liàn",
+   "meaning_en": "to practise a bit (练跑步, to practise running)",
+   "tier": "core"
+  }
+ ],
+ "approve_support": [
+  {
+   "character": "角",
+   "reason": "in 文化角, the name of the culture section, which prompts and notes point to"
+  }
+ ],
+ "notes": []
+}

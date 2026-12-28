@@ -20,7 +20,9 @@ In one book, a character must be W or R when any of these is true:
 3. it is a theme word: the unit lists it and then asks the student to read it;
 4. it completes a closed set (colours).
 
-Such a character needs a place in `recognise_schedule.json`: a unit of that book, or a named later unit in `late_outcomes`. Until that unit it stays supported, and no exercise may require reading it unaided. Any other supported character must be listed in `support_approved.json` with a reason; the generator reports support but cannot approve it. `promotion_check.py` enforces all of this (P2, P4).
+It also counts across the series: a character used in 4 units of the four books together (3 if it is on the VCE Second Language list) and taught in none of them needs a place (P14). Names, sounds in foreign names and instruction words are listed as exceptions in `promotion_check.py`. A must-know word may not hold a character that is taught only in a later book (P13).
+
+Such a character needs a place in `recognise_schedule.json`: a unit of that book, or a named later unit in `late_outcomes`. Until that unit it stays supported, and no exercise may require reading it unaided. Any other supported character must be listed in `support_approved.json` with a reason; the generator reports support but cannot approve it. `promotion_check.py` enforces all of this (P2, P4, P13, P14).
 
 ## Where a reading is printed (John, 28 Dec 2026)
 - **Books 1 and 2:** on every occurrence of a character not yet taught, on every student page.

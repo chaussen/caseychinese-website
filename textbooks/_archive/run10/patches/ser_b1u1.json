@@ -1,0 +1,102 @@
+{
+ "unit": "B1U1",
+ "set": [
+  {
+   "path": "exercises.items[4].prompt_zh",
+   "old": "这是汉字、拼音，还是英文？选一选。",
+   "new": "听老师读，看一看，选一选：这是汉字、拼音，还是英文？"
+  },
+  {
+   "path": "exercises.items[4].prompt_pinyin",
+   "old": "Zhè shì Hànzì, pīnyīn, háishi Yīngwén? Xuǎn yi xuǎn.",
+   "new": "Tīng lǎoshī dú, kàn yi kàn, xuǎn yi xuǎn: zhè shì Hànzì, pīnyīn, háishi Yīngwén?"
+  },
+  {
+   "path": "exercises.items[4].prompt_en",
+   "old": "Is each word Hanzi, Pinyin or English? Choose. Then say what helped you tell.",
+   "new": "Do this one with your teacher. Your teacher points to each line and reads it aloud. Look at how it is written: is it Hanzi, Pinyin or English? Then say what helped you tell."
+  },
+  {
+   "path": "exercises.items[4].answer_note",
+   "old": {
+    "zh": "学生说一说怎么看出来：汉字有笔画；拼音是字母，上面有声调；英文也是字母，没有声调。",
+    "en": "Ask what helped: Hanzi are made of strokes; Pinyin uses letters with tone marks; English uses letters with no tone marks."
+   },
+   "new": {
+    "zh": "老师先读一读上面的三个词，再指着每一行读一遍，学生看样子说出答案，老师带着大家填。“你好”和 nǐ hǎo 听起来一样，写出来不一样。学生说一说怎么看出来：汉字有笔画；拼音是字母，上面有声调；英文也是字母，没有声调。",
+    "en": "Do this together: no child has to read the lines alone. Read the three choices aloud first, then point to each line and read it. Children look at the shape of the writing and tell you which it is. Notice that 你好 and nǐ hǎo sound the same but look different. Ask what helped: Hanzi are made of strokes; Pinyin uses letters with tone marks; English uses letters with no tone marks."
+   }
+  },
+  {
+   "path": "exercises.items[9].label_zh",
+   "old": "填一填，写一写",
+   "new": "填一填，读一读"
+  },
+  {
+   "path": "exercises.items[9].prompt_zh",
+   "old": "读句子，把“人、叫、是、再”填进句子里，每个字用一次，再完整抄写一遍。",
+   "new": "跟老师读一读，把“人、叫、是、再”填进句子里，每个字用一次，再读一读。"
+  },
+  {
+   "path": "exercises.items[9].prompt_pinyin",
+   "old": "Dú jùzi, bǎ “rén, jiào, shì, zài” tián jìn jùzi lǐ, měi gè zì yòng yí cì, zài wánzhěng chāoxiě yí biàn.",
+   "new": "Gēn lǎoshī dú yi dú, bǎ “rén, jiào, shì, zài” tián jìn jùzi lǐ, měi gè zì yòng yí cì, zài dú yi dú."
+  },
+  {
+   "path": "exercises.items[9].prompt_en",
+   "old": "Read each sentence and fill in 人, 叫, 是 or 再. Use each one once. Then copy the whole sentence.",
+   "new": "Read each sentence with your teacher and fill in 人, 叫, 是 or 再. Use each one once. Then read the sentences aloud."
+  },
+  {
+   "path": "exercises.items[9].answer_note",
+   "old": {
+    "zh": "“叫”的左边是“口”：叫人，要用口。“人”先写撇，再写捺。把字写进句子里，再在格子里抄句子。“澳大利亚”“老师”笔画多，小一点的同学可以只写填的字。每个字用一次：第一句写“是”也对，可是“叫”只能写在这里。",
+    "en": "叫 has 口 (mouth) on the left: you call out with your mouth. 人 is two strokes, the left-falling stroke first, then the right-falling one. 再 is the 再 of 再见, said at the end of every lesson. Write each character into its sentence, then copy the sentence in the squares. 澳大利亚 and 老师 have many strokes: younger children may write just the missing character. Each character is used once: 我是小红 is also correct, but 叫 can only go in line 1 (她叫中文老师 is wrong)."
+   },
+   "new": {
+    "zh": "“叫”的左边是“口”：叫人，要用口。“人”先写撇，再写捺。只写填的字，不用抄句子；填好了，跟老师读一读。每个字用一次：第一句写“是”也对，可是“叫”只能写在这里。",
+    "en": "叫 has 口 (mouth) on the left: you call out with your mouth. 人 is two strokes, the left-falling stroke first, then the right-falling one. 再 is the 再 of 再见, said at the end of every lesson. Children write only the missing character; there is nothing to copy. Then read the four sentences aloud together. Each character is used once: 我是小红 is also correct, but 叫 can only go in line 1 (她叫中文老师 is wrong)."
+   }
+  },
+  {
+   "path": "exercises.items[9].response_ui",
+   "old": "grid",
+   "new": "blank"
+  },
+  {
+   "path": "exercises.items[9].kind",
+   "old": "write_sentence",
+   "new": "fill_blank"
+  },
+  {
+   "path": "exercises.items[9].stem_zh",
+   "old": [
+    "我＿小红。",
+    "她＿中文老师。",
+    "我是澳大利亚＿。",
+    "王老师，＿见！"
+   ],
+   "new": [
+    "我＿＿小红。",
+    "她＿＿中文老师。",
+    "我是澳大利亚＿＿。",
+    "王老师，＿＿见！"
+   ]
+  },
+  {
+   "path": "exercises.items[9].stem_pinyin",
+   "old": [
+    "Wǒ ＿ Xiǎohóng.",
+    "Tā ＿ Zhōngwén lǎoshī.",
+    "Wǒ shì Àodàlìyà ＿.",
+    "Wáng lǎoshī, ＿ jiàn!"
+   ],
+   "new": [
+    "Wǒ ＿＿ Xiǎohóng.",
+    "Tā ＿＿ Zhōngwén lǎoshī.",
+    "Wǒ shì Àodàlìyà ＿＿.",
+    "Wáng lǎoshī, ＿＿ jiàn!"
+   ]
+  }
+ ]
+}

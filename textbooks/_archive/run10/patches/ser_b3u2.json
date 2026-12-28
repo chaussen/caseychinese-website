@@ -1,0 +1,262 @@
+{
+ "unit": "B3U2",
+ "set": [
+  {
+   "path": "text.turns[4].line_zh",
+   "old": "零食吃得太多，吃饭的时候就没有胃口了。零食里油、糖和盐都很多，营养很少，对身体不好。",
+   "new": "因为你零食吃得太多，所以吃饭的时候就没有胃口了。零食里油、糖和盐都很多，营养很少，对身体不好。"
+  },
+  {
+   "path": "text.turns[4].line_pinyin",
+   "old": "Língshí chī de tài duō, chīfàn de shíhou jiù méiyǒu wèikǒu le. Língshí lǐ yóu, táng hé yán dōu hěn duō, yíngyǎng hěn shǎo, duì shēntǐ bù hǎo.",
+   "new": "Yīnwèi nǐ língshí chī de tài duō, suǒyǐ chīfàn de shíhou jiù méiyǒu wèikǒu le. Língshí lǐ yóu, táng hé yán dōu hěn duō, yíngyǎng hěn shǎo, duì shēntǐ bù hǎo."
+  },
+  {
+   "path": "text.turns[8].line_zh",
+   "old": "每天都吃。我妈妈说，蔬菜和水果有很多营养，要多吃。多喝水对身体好，饮料要少喝。",
+   "new": "每天都吃。我妈妈说，蔬菜有很多营养。为了身体好，我们要多吃蔬菜和水果，少吃零食，还要多喝水，少喝饮料。"
+  },
+  {
+   "path": "text.turns[8].line_pinyin",
+   "old": "Měi tiān dōu chī. Wǒ māma shuō, shūcài hé shuǐguǒ yǒu hěn duō yíngyǎng, yào duō chī. Duō hē shuǐ duì shēntǐ hǎo, yǐnliào yào shǎo hē.",
+   "new": "Měi tiān dōu chī. Wǒ māma shuō, shūcài yǒu hěn duō yíngyǎng. Wèile shēntǐ hǎo, wǒmen yào duō chī shūcài hé shuǐguǒ, shǎo chī língshí, hái yào duō hē shuǐ, shǎo hē yǐnliào."
+  },
+  {
+   "path": "text.turns[10].line_zh",
+   "old": "那你可以先吃水果沙拉，放一点儿酸奶，又酸又甜，很好吃！",
+   "new": "那你可以先吃水果沙拉，里面放几颗草莓，再放一点儿酸奶，又酸又甜，很好吃！"
+  },
+  {
+   "path": "text.turns[10].line_pinyin",
+   "old": "Nà nǐ kěyǐ xiān chī shuǐguǒ shālā, fàng yìdiǎnr suānnǎi, yòu suān yòu tián, hěn hǎochī!",
+   "new": "Nà nǐ kěyǐ xiān chī shuǐguǒ shālā, lǐmiàn fàng jǐ kē cǎoméi, zài fàng yìdiǎnr suānnǎi, yòu suān yòu tián, hěn hǎochī!"
+  },
+  {
+   "path": "text.turns[13].line_zh",
+   "old": "不太运动。晚上我常常待在家里，很少出去。",
+   "new": "以前我常常打球，最近不太运动了。晚上我常常待在家里，很少出去。"
+  },
+  {
+   "path": "text.turns[13].line_pinyin",
+   "old": "Bú tài yùndòng. Wǎnshang wǒ chángcháng dāi zài jiā lǐ, hěn shǎo chūqù.",
+   "new": "Yǐqián wǒ chángcháng dǎ qiú, zuìjìn bú tài yùndòng le. Wǎnshang wǒ chángcháng dāi zài jiā lǐ, hěn shǎo chūqù."
+  },
+  {
+   "path": "core_sentences[0].zh",
+   "old": "为了身体好，我们应该少吃＿＿，多吃＿＿。",
+   "new": "为了身体好，我们要多吃＿＿，少吃＿＿。"
+  },
+  {
+   "path": "core_sentences[0].pinyin",
+   "old": "Wèile shēntǐ hǎo, wǒmen yīnggāi shǎo chī __, duō chī __.",
+   "new": "Wèile shēntǐ hǎo, wǒmen yào duō chī __, shǎo chī __."
+  },
+  {
+   "path": "core_sentences[0].en",
+   "old": "For good health, we should eat less __ and more __.",
+   "new": "For good health, we should eat more __ and less __."
+  },
+  {
+   "path": "core_sentences[0].pattern_note_en",
+   "old": "Purpose clause with 为了 and advice with 应该 + 少/多.",
+   "new": "Giving a purpose with 为了, then advice with 要多…… and 少……."
+  },
+  {
+   "path": "core_sentences[1].zh",
+   "old": "你平时早餐一般吃什么？",
+   "new": "因为＿＿得太＿＿，所以＿＿。"
+  },
+  {
+   "path": "core_sentences[1].pinyin",
+   "old": "Nǐ píngshí zǎocān yìbān chī shénme?",
+   "new": "Yīnwèi __ de tài __, suǒyǐ __."
+  },
+  {
+   "path": "core_sentences[1].en",
+   "old": "What do you usually eat for breakfast?",
+   "new": "Because __ too __, __."
+  },
+  {
+   "path": "core_sentences[1].pattern_note_en",
+   "old": "Asking about daily eating habits with 平时 and 一般.",
+   "new": "Cause and result with 因为……，所以……; 得 says how something is done (吃得太多, 睡得太晚)."
+  },
+  {
+   "path": "core_sentences[2].zh",
+   "old": "我最近每天坚持锻炼半个小时，感觉精神好多了。",
+   "new": "从明天起，我早上＿＿，晚上＿＿。"
+  },
+  {
+   "path": "core_sentences[2].pinyin",
+   "old": "Wǒ zuìjìn měitiān jiānchí duànliàn bàn gè xiǎoshí, gǎnjué jīngshen hǎo duō le.",
+   "new": "Cóng míngtiān qǐ, wǒ zǎoshang __, wǎnshang __."
+  },
+  {
+   "path": "core_sentences[2].en",
+   "old": "Recently I've been exercising for half an hour every day and feel much more energetic.",
+   "new": "From tomorrow, I will __ in the morning and __ in the evening."
+  },
+  {
+   "path": "core_sentences[2].pattern_note_en",
+   "old": "Resultative comparison with 形容词 + 多了.",
+   "new": "Starting a new habit with 从……起."
+  },
+  {
+   "path": "exercises.items[2].script_zh[2]",
+   "old": "我叫文文，住在新加坡。我早上喜欢吃面条，喝一杯热的美禄。",
+   "new": "我叫思思，住在新加坡。我早上喜欢吃面条，喝一杯热的美禄。"
+  },
+  {
+   "path": "exercises.items[2].questions_zh[2]",
+   "old": "文文早上吃什么？喝什么？",
+   "new": "思思早上吃什么？喝什么？"
+  },
+  {
+   "path": "exercises.items[4].prompt_zh",
+   "old": "习惯小医生。读一读六个人的习惯，给每个人写完一句话：用“……得……”说他们怎么做，再说对身体好不好，为什么。",
+   "new": "习惯小医生。读一读六个人的习惯，给每个人写完一句话：用“……得……”说他们怎么做，再说对身体好不好，为什么。最后用“从明天起……”给自己写一句。"
+  },
+  {
+   "path": "exercises.items[4].prompt_en",
+   "old": "Habit doctor. Read about six people's habits and finish the sentence for each: say how the person does it with ……得……, then whether it is good for the body and why.",
+   "new": "Habit doctor. Read about six people's habits and finish the sentence for each: say how the person does it with ……得……, then whether it is good for the body and why. Finally write one sentence about yourself with 从明天起……."
+  },
+  {
+   "path": "exercises.items[4].stem_zh",
+   "old": [
+    "他五分钟就吃完了午饭。他吃得＿＿，对身体＿＿，因为＿＿。",
+    "她天天晚上十二点才睡觉。她睡得＿＿，对身体＿＿，因为＿＿。",
+    "他早上、中午、晚上都喝甜饮料。他喝得＿＿，对身体＿＿，因为＿＿。",
+    "她跑步的时候，同学们都跟不上她。她跑得＿＿，对身体＿＿，因为＿＿。",
+    "他天天吃蔬菜，饭后还吃水果。他吃得＿＿，对身体＿＿，因为＿＿。",
+    "她一个下午吃了五包零食。她吃得＿＿，对身体＿＿，因为＿＿。"
+   ],
+   "new": [
+    "他五分钟就吃完了午饭。他吃得＿＿，对身体＿＿，因为＿＿。",
+    "她天天晚上十二点才睡觉。她睡得＿＿，对身体＿＿，因为＿＿。",
+    "他早上、中午、晚上都喝甜饮料。他喝得＿＿，对身体＿＿，因为＿＿。",
+    "她跑步的时候，同学们都跟不上她。她跑得＿＿，对身体＿＿，因为＿＿。",
+    "他天天吃蔬菜，饭后还吃水果。他吃得＿＿，对身体＿＿，因为＿＿。",
+    "她一个下午吃了五包零食。她吃得＿＿，对身体＿＿，因为＿＿。",
+    "你自己呢？从明天起，我早上＿＿，晚上＿＿。"
+   ]
+  },
+  {
+   "path": "exercises.items[4].answer",
+   "old": [
+    "他吃得太快，对身体不好，因为胃会不舒服。",
+    "她睡得太晚，对身体不好，因为第二天上课会很累。",
+    "他喝得太多，对身体不好，因为甜饮料里糖很多。",
+    "她跑得很快，对身体很好，因为运动让身体健康。",
+    "他吃得很健康，对身体很好，因为蔬菜和水果有很多营养。",
+    "她吃得太多，对身体不好，因为零食里油多、盐多。"
+   ],
+   "new": [
+    "他吃得太快，对身体不好，因为胃会不舒服。",
+    "她睡得太晚，对身体不好，因为第二天上课会很累。",
+    "他喝得太多，对身体不好，因为甜饮料里糖很多。",
+    "她跑得很快，对身体很好，因为运动让身体健康。",
+    "他吃得很健康，对身体很好，因为蔬菜和水果有很多营养。",
+    "她吃得太多，对身体不好，因为零食里油多、盐多。",
+    "从明天起，我早上吃一个苹果，晚上九点睡觉。"
+   ]
+  },
+  {
+   "path": "exercises.items[4].answer_note.zh",
+   "old": "参考答案。“得”后面要有一个说怎么样的词（太快、太晚、很健康）；“因为”后面说一个原因。",
+   "new": "参考答案。“得”后面要有一个说怎么样的词（太快、太晚、很健康）；“因为”后面说一个原因。最后一句写自己想做的两件事，早上一件，晚上一件。"
+  },
+  {
+   "path": "exercises.items[4].answer_note.en",
+   "old": "Sample answers. After 得 there must be a word saying how (太快, 太晚, 很健康); after 因为, one reason.",
+   "new": "Sample answers. After 得 there must be a word saying how (太快, 太晚, 很健康); after 因为, one reason. The last sentence names two things the student wants to do, one in the morning and one in the evening."
+  },
+  {
+   "path": "exercises.items[7].questions_zh",
+   "old": [
+    "小红给了哪些建议？按“吃、喝、运动”各写一条：＿＿",
+    "课文里哪句话让你看出明明身体不太好？写下来：＿＿",
+    "小红的午饭为什么好？说两点：＿＿",
+    "你觉得明明的新计划够不够？还要加一样什么？为什么？＿＿"
+   ],
+   "new": [
+    "小红给了哪些建议？按“吃、喝、运动”各写一条：＿＿",
+    "课文里哪句话让你看出明明身体不太好？写下来：＿＿",
+    "明明说饭不好吃，小红说是为什么？用“因为……，所以……”回答：＿＿",
+    "小红的午饭为什么好？说两点：＿＿",
+    "你觉得明明的新计划够不够？还要加一样什么？为什么？＿＿"
+   ]
+  },
+  {
+   "path": "exercises.items[7].answer",
+   "old": [
+    "吃：多吃蔬菜和水果；喝：多喝水，少喝饮料；运动：每天走路、跑步，一个星期打两次球。",
+    "“我这几天常常觉得很累，上课也想睡觉。”",
+    "有米饭、鱼、蛋和很多蔬菜，营养多；是妈妈早上做的，很新鲜。",
+    "（各人不一样，例如：还要早一点儿睡觉，因为睡得晚也会累。）"
+   ],
+   "new": [
+    "吃：多吃蔬菜和水果；喝：多喝水，少喝饮料；运动：每天走路、跑步，一个星期打两次球。",
+    "“我这几天常常觉得很累，上课也想睡觉。”",
+    "因为明明零食吃得太多，所以吃饭的时候就没有胃口了。",
+    "有米饭、鱼、蛋和很多蔬菜，营养多；是妈妈早上做的，很新鲜。",
+    "（各人不一样，例如：还要早一点儿睡觉，因为睡得晚也会累。）"
+   ]
+  },
+  {
+   "path": "exercises.items[7].answer_note.zh",
+   "old": "意思对就可以，不用抄整句。第4小题说得出一样要加的事和原因就可以。",
+   "new": "意思对就可以，不用抄整句。第5小题说得出一样要加的事和原因就可以。"
+  },
+  {
+   "path": "exercises.items[7].answer_note.en",
+   "old": "Credit the meaning; no need to copy whole lines. Q4: credit one addition with a reason.",
+   "new": "Credit the meaning; no need to copy whole lines. Q5: credit one addition with a reason."
+  },
+  {
+   "path": "exercises.items[14].prompt_zh",
+   "old": "看病。两个人一组：一个人是病人，一个人是医生（中医或者全科医生都可以）。病人是一位老人，医生要对病人说“您”。病人说哪儿不舒服，医生问两个问题，再用“要……”“不要……”“多……”“少……”给三个建议。然后换过来。",
+   "new": "看病。两个人一组：一个人是病人，一个人是医生（中医或者全科医生都可以）。病人是一位老人，医生要对病人说“您”。病人说哪儿不舒服，医生问两个问题，再用“要……”“不要……”“多……”“少……”给三个建议，第一个建议用“为了身体好，您要……”开头。然后换过来。"
+  },
+  {
+   "path": "exercises.items[14].prompt_en",
+   "old": "At the doctor's. In pairs: one is the patient, one the doctor (Chinese-medicine doctor or GP). The patient is an older person, so the doctor uses 您. The patient says what is wrong; the doctor asks two questions, then gives three pieces of advice with 要, 不要, 多 and 少. Swap roles.",
+   "new": "At the doctor's. In pairs: one is the patient, one the doctor (Chinese-medicine doctor or GP). The patient is an older person, so the doctor uses 您. The patient says what is wrong; the doctor asks two questions, then gives three pieces of advice with 要, 不要, 多 and 少, starting the first one with 为了身体好，您要……. Swap roles."
+  },
+  {
+   "path": "exercises.items[14].answer[2]",
+   "old": "病人：我常常吃面包，喝冷的东西。医生：您要早一点儿睡觉，不要太累；要多喝热水，少吃冷的；多吃蔬菜。",
+   "new": "病人：我常常吃面包，喝冷的东西。医生：为了身体好，您要早一点儿睡觉，不要太累；要多喝热水，少吃冷的；多吃蔬菜。"
+  },
+  {
+   "path": "exercises.items[14].answer_note.zh",
+   "old": "参考答案。看三点：医生对老人用“您”；问了两个问题；三个建议用上了“要、不要、多、少”。",
+   "new": "参考答案。看三点：医生对老人用“您”；问了两个问题；三个建议用上了“为了……”和“要、不要、多、少”。"
+  },
+  {
+   "path": "exercises.items[14].answer_note.en",
+   "old": "Sample answers. Check three things: the doctor uses 您 to the older patient; asks two questions; and gives three pieces of advice with 要, 不要, 多 and 少.",
+   "new": "Sample answers. Check three things: the doctor uses 您 to the older patient; asks two questions; and gives three pieces of advice with 为了…… and 要, 不要, 多, 少."
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，圈出“饮料”“胃口”“酸奶”“沙拉”“锻炼”“生病”“吃药”，每个词读一读。再把“对身体好”和“对身体不好”的句子画出来，写在本子上。",
+   "new": "读课文，圈出“饮料”“胃口”“酸奶”“沙拉”“锻炼”“生病”“吃药”，每个词读一读。再把说吃什么对身体好、吃什么对身体不好的句子画出来，写在本子上。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text, circle 饮料, 胃口, 酸奶, 沙拉, 锻炼, 生病 and 吃药, and read each one aloud. Then underline the sentences with 对身体好 and 对身体不好 and copy them into your notebook.",
+   "new": "Read the text, circle 饮料, 胃口, 酸奶, 沙拉, 锻炼, 生病 and 吃药, and read each one aloud. Then underline the sentences that say what is good for the body and what is not, and copy them into your notebook."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "一颗糖",
+   "pinyin": "yì kē táng",
+   "meaning_en": "a sweet (颗 counts small round things)",
+   "tier": "core"
+  }
+ ],
+ "approve_support": [],
+ "notes": []
+}

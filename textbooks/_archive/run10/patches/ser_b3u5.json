@@ -1,0 +1,196 @@
+{
+ "unit": "B3U5",
+ "set": [
+  {
+   "path": "text.turns[0].line_zh",
+   "old": "奶奶，先放下毛线吧。你能给我说一个中国的老故事吗？",
+   "new": "奶奶，先放下毛线吧。你能给我讲一个中国的老故事吗？"
+  },
+  {
+   "path": "text.turns[0].line_pinyin",
+   "old": "Nǎinai, xiān fàngxià máoxiàn ba. Nǐ néng gěi wǒ shuō yí gè Zhōngguó de lǎo gùshi ma?",
+   "new": "Nǎinai, xiān fàngxià máoxiàn ba. Nǐ néng gěi wǒ jiǎng yí gè Zhōngguó de lǎo gùshi ma?"
+  },
+  {
+   "path": "text.turns[3].line_zh",
+   "old": "神话说的是天地、日月、神仙是怎么来的；传说说的是从前的人和事，有的是真的，有的是后来大家添上去的。",
+   "new": "神话讲的是天地、日月、神仙是怎么来的；传说讲的是从前的人和事，有的是真的，有的是后来大家添上去的。"
+  },
+  {
+   "path": "text.turns[4].line_zh",
+   "old": "那先说一个传说吧。",
+   "new": "那先讲一个传说吧。"
+  },
+  {
+   "path": "text.turns[5].line_zh",
+   "old": "好。从前天上有一位仙女，叫织女。奶奶织毛衣，她织云彩，织得最巧，天上的云都是她织出来的。地上有一个放牛的人，叫牛郎。后来织女下到人间，牛郎当了新郎，两个人成了一家人。",
+   "new": "好。从前天上有一位仙女，叫织女。奶奶织毛衣，她织云彩，织得最巧。地上有一个放牛的男孩，叫牛郎。他长大以后，织女下到人间，牛郎当了新郎，两个人成了一家人。"
+  },
+  {
+   "path": "text.turns[9].line_zh",
+   "old": "见得到。每年七月初七，天上的鸟飞过来，搭成一座桥，他们终于能见一次面。那条大河，我们叫它“天河”。",
+   "new": "见得到。虽然很难，可是每年七月初七，天上的鸟飞过来，搭成一座桥，他们终于能见一次面。那条大河，我们叫它“天河”。"
+  },
+  {
+   "path": "text.turns[3].line_pinyin",
+   "old": "Shénhuà shuō de shì tiāndì, rìyuè, shénxiān shì zěnme lái de; chuánshuō shuō de shì cóngqián de rén hé shì, yǒude shì zhēn de, yǒude shì hòulái dàjiā tiān shàngqu de.",
+   "new": "Shénhuà jiǎng de shì tiāndì, rìyuè, shénxiān shì zěnme lái de; chuánshuō jiǎng de shì cóngqián de rén hé shì, yǒude shì zhēn de, yǒude shì hòulái dàjiā tiān shàngqu de."
+  },
+  {
+   "path": "text.turns[4].line_pinyin",
+   "old": "Nà xiān shuō yí gè chuánshuō ba.",
+   "new": "Nà xiān jiǎng yí gè chuánshuō ba."
+  },
+  {
+   "path": "text.turns[5].line_pinyin",
+   "old": "Hǎo. Cóngqián tiānshàng yǒu yí wèi xiānnǚ, jiào Zhīnǚ. Nǎinai zhī máoyī, tā zhī yúncai, zhī de zuì qiǎo, tiānshàng de yún dōu shì tā zhī chūlai de. Dìshang yǒu yí gè fàng niú de rén, jiào Niúláng. Hòulái Zhīnǚ xià dào rénjiān, Niúláng dāng le xīnláng, liǎng gè rén chéng le yì jiā rén.",
+   "new": "Hǎo. Cóngqián tiānshàng yǒu yí wèi xiānnǚ, jiào Zhīnǚ. Nǎinai zhī máoyī, tā zhī yúncai, zhī de zuì qiǎo. Dìshang yǒu yí gè fàng niú de nánhái, jiào Niúláng. Tā zhǎngdà yǐhòu, Zhīnǚ xià dào rénjiān, Niúláng dāng le xīnláng, liǎng gè rén chéng le yì jiā rén."
+  },
+  {
+   "path": "text.turns[9].line_pinyin",
+   "old": "Jiàn de dào. Měi nián qīyuè chū qī, tiānshàng de niǎo fēi guòlai, dāchéng yí zuò qiáo, tāmen zhōngyú néng jiàn yí cì miàn. Nà tiáo dà hé, wǒmen jiào tā “tiānhé”.",
+   "new": "Jiàn de dào. Suīrán hěn nán, kěshì měi nián qīyuè chū qī, tiānshàng de niǎo fēi guòlai, dāchéng yí zuò qiáo, tāmen zhōngyú néng jiàn yí cì miàn. Nà tiáo dà hé, wǒmen jiào tā “tiānhé”."
+  },
+  {
+   "path": "core_sentences[0].zh",
+   "old": "这个传说讲的是＿＿的故事。",
+   "new": "这个故事讲的是＿＿。"
+  },
+  {
+   "path": "core_sentences[0].pinyin",
+   "old": "Zhège chuánshuō jiǎng de shì __ de gùshi.",
+   "new": "Zhège gùshi jiǎng de shì __."
+  },
+  {
+   "path": "core_sentences[0].en",
+   "old": "This legend tells the story of __.",
+   "new": "This story is about __."
+  },
+  {
+   "path": "core_sentences[0].pattern_note_en",
+   "old": "Introducing a legend or story using 讲的是…….",
+   "new": "Saying what a story is about with 讲的是……."
+  },
+  {
+   "path": "core_sentences[1].zh",
+   "old": "虽然他们见面很难，可是每年七夕都能见一次面。",
+   "new": "虽然他们见面很难，可是每年都能见一次面。"
+  },
+  {
+   "path": "core_sentences[1].pinyin",
+   "old": "Suīrán tāmen jiànmiàn hěn nán, kěshì měinián Qīxī dōu néng jiàn yí cì miàn.",
+   "new": "Suīrán tāmen jiànmiàn hěn nán, kěshì měi nián dōu néng jiàn yí cì miàn."
+  },
+  {
+   "path": "core_sentences[1].en",
+   "old": "Although it is hard for them to meet, they can see each other once every Qixi Festival.",
+   "new": "Although it is hard for them to meet, they can see each other once every year."
+  },
+  {
+   "path": "exercises.items[0].answer_note.zh",
+   "old": "第4小题听到“从前”“后来”就对。这一题不分神话和传说，只听故事。",
+   "new": "第4小题听到“从前”“后来”就对，写“长大以后”也对。这一题不分神话和传说，只听故事。"
+  },
+  {
+   "path": "exercises.items[0].answer_note.en",
+   "old": "Q4: 从前 and 后来. This item does not ask learners to tell myth from legend; it is about following the story.",
+   "new": "Q4: 从前 and 后来; 长大以后 is right too. This item does not ask learners to tell myth from legend; it is about following the story."
+  },
+  {
+   "path": "exercises.items[10].prompt_zh",
+   "old": "故事接龙。四个人一组，先选好故事里有什么，（一）（二）（三）各选一样：（一）一个小女孩／一只老虎／一位仙女；（二）海边／山上／一间老房子；（三）一条大鱼／一封信／一棵会说话的树。然后每人接一句，用上“从前、有一天、后来、结果”，中间要用一次“变成”。讲完以后，把你们的故事讲给另一组听。听的人用“这个故事讲的是……”说一说。",
+   "new": "故事接龙。四个人一组，先选好故事里有什么，（一）（二）（三）各选一样：（一）一个男孩／一只老虎／一位仙女；（二）海边／山上／一间老房子；（三）一条大鱼／一封信／一棵会说话的树。然后每人接一句，用上“从前、有一天、后来、结果”，中间要用一次“变成”。讲完以后，把你们的故事讲给另一组听。听的人用“这个故事讲的是……”说一说。"
+  },
+  {
+   "path": "exercises.items[10].prompt_en",
+   "old": "Story chain. In fours, first choose what goes into your story, one from each set: (1) a little girl / a tiger / a fairy maiden; (2) the seaside / a mountain / an old house; (3) a big fish / a letter / a talking tree. Then each person adds a sentence, using 从前, 有一天, 后来 and 结果, with one 变成 somewhere. Tell your finished story to another group. The listeners sum it up with 这个故事讲的是…….",
+   "new": "Story chain. In fours, first choose what goes into your story, one from each set: (1) a boy / a tiger / a fairy maiden; (2) the seaside / a mountain / an old house; (3) a big fish / a letter / a talking tree. Then each person adds a sentence, using 从前, 有一天, 后来 and 结果, with one 变成 somewhere. Tell your finished story to another group. The listeners sum it up with 这个故事讲的是……."
+  },
+  {
+   "path": "exercises.items[10].answer",
+   "old": [
+    "从前，海边住着一个小女孩。",
+    "有一天，她在海边看到一条很大的鱼。",
+    "后来，大鱼说话了：“你帮我回到海里，我就变成你的朋友。”",
+    "结果，小女孩帮它回到了海里，大鱼每天都来跟她玩。",
+    "听的人：这个故事讲的是一个小女孩帮大鱼回到海里的事。"
+   ],
+   "new": [
+    "从前，海边住着一个男孩。",
+    "有一天，他在海边看到一条很大的鱼。",
+    "后来，大鱼说话了：“你帮我回到海里，我就变成你的朋友。”",
+    "结果，男孩帮它回到了海里，大鱼每天都来跟他玩。",
+    "听的人：这个故事讲的是一个男孩帮大鱼回到海里的事。"
+   ]
+  },
+  {
+   "path": "exercises.items[14].prompt_zh",
+   "old": "一个天空，两个故事。先看文化小知识，再读三个人物的介绍，用英文回答问题。",
+   "new": "一个天空，两个故事。先看文化角，再读三个人物的介绍，用英文回答问题。"
+  },
+  {
+   "path": "take_home.tracks[0].days[0].task_zh",
+   "old": "背《乞巧》：先读一读文化小知识里的七夕，再背诗。背完用中文说一说：诗里的“织女”是谁？",
+   "new": "背《乞巧》：先读一读文化角里的七夕，再背诗。背完用中文说一说：诗里的“织女”是谁？"
+  },
+  {
+   "path": "exercises.items[15].prompt_zh",
+   "old": "写日记。你是织女，今天是七月初七；或者你是叶公，今天真龙来了。写一篇短日记：日期，今天发生了什么，你心里怎么样（可以用“高兴、感动、难过、害怕”），以后你要怎么做。",
+   "new": "写日记。你是织女，今天是七月初七；或者你是叶公，今天真龙来了。写一篇短日记：日期，今天发生了什么，你心里怎么样（可以用“高兴、感动、难过、害怕”；用一次“虽然……，可是……”），以后你要怎么做。"
+  },
+  {
+   "path": "exercises.items[15].prompt_en",
+   "old": "Dear diary. You are the Weaver Maid on the seventh night of the seventh month, or Lord Ye on the day the real dragon came. Write a short diary entry: the date, what happened today, how you feel (you can use 高兴, 感动, 难过 or 害怕), and what you will do from now on.",
+   "new": "Dear diary. You are the Weaver Maid on the seventh night of the seventh month, or Lord Ye on the day the real dragon came. Write a short diary entry: the date, what happened today, how you feel (you can use 高兴, 感动, 难过 or 害怕; use 虽然……，可是…… once), and what you will do from now on."
+  },
+  {
+   "path": "exercises.items[15].stem_zh[2]",
+   "old": "我心里……",
+   "new": "虽然我……，可是……"
+  },
+  {
+   "path": "exercises.items[15].answer[2]",
+   "old": "我非常高兴，可是也很难过，因为明天我们又要分开了。",
+   "new": "虽然我非常高兴，可是心里也很难过，因为明天我们又要分开了。"
+  },
+  {
+   "path": "exercises.items[15].answer_note.zh",
+   "old": "参考答案。日记用“我”写；要有日期；写今天的事用“了”；要写自己的感觉。",
+   "new": "参考答案。日记用“我”写；要有日期；写今天的事用“了”；要写自己的感觉，用上一次“虽然……，可是……”。"
+  },
+  {
+   "path": "exercises.items[15].answer_note.en",
+   "old": "Sample answer. A diary is written as 我, with a date; today's events take 了; feelings must be included.",
+   "new": "Sample answer. A diary is written as 我, with a date; today's events take 了; feelings must be included, with 虽然……，可是…… once."
+  },
+  {
+   "path": "extension.cards[4].etymology.zh",
+   "old": "左边“忄”是心字旁，右边“白”表示读音。心里不安，就是“怕”。常见词：不怕、怕水、怕冷。",
+   "new": "左边“忄”是竖心旁，右边“白”表示读音。心里不安，就是“怕”。常见词：不怕、怕水、怕冷。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文和《叶公好龙》，找出“毛线、最巧、新郎、终于、几百年、命运、救命、往外跑”，圈出来，每个词读一读。再用另一种颜色圈出讲故事的词（从前、后来……）。",
+   "new": "读课文和《叶公好龙》，找出“毛线、最巧、男孩、新郎、终于、几百年、命运、救命、往外跑”，圈出来，每个词读一读。再用另一种颜色圈出讲故事的词（从前、后来……）。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text and 叶公好龙. Find and circle 毛线, 最巧, 新郎, 终于, 几百年, 命运, 救命 and 往外跑, and read each one aloud. Then circle the story words (从前, 后来 …) in another colour.",
+   "new": "Read the text and 叶公好龙. Find and circle 毛线, 最巧, 男孩, 新郎, 终于, 几百年, 命运, 救命 and 往外跑, and read each one aloud. Then circle the story words (从前, 后来 …) in another colour."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "男孩",
+   "pinyin": "nánhái",
+   "meaning_en": "boy",
+   "tier": "core"
+  }
+ ],
+ "remove_rows": [
+  "代代相传"
+ ],
+ "notes": [
+  "Row 代代相传 taken out: it was used nowhere in the unit, and 代 is now in three units of Book 3 because 用……代替…… is taught in B3U7 (P2)."
+ ]
+}

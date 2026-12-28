@@ -1,0 +1,70 @@
+{
+ "unit": "B2U3",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[0]",
+   "old": "我叫明明。今天我来说一说这里的天气。",
+   "new": "大家好！今天我来说一说这里的天气。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[0]",
+   "old": "Wǒ jiào Míngming. Jīntiān wǒ lái shuō yi shuō zhèlǐ de tiānqì.",
+   "new": "Dàjiā hǎo! Jīntiān wǒ lái shuō yi shuō zhèlǐ de tiānqì."
+  },
+  {
+   "path": "text.paragraphs_zh[7]",
+   "old": "小红说：“昨天又刮风又打雷，还下了大雨。今天太阳出来了！明天天气会怎么样，谁也说不准。”",
+   "new": "小红说：“昨天又刮风又打雷，还下了大雨。今天太阳刚出来，明天天气会怎么样，谁也说不准。”"
+  },
+  {
+   "path": "text.paragraphs_pinyin[7]",
+   "old": "Xiǎohóng shuō: “Zuótiān yòu guā fēng yòu dǎ léi, hái xià le dà yǔ. Jīntiān tàiyáng chūlai le! Míngtiān tiānqì huì zěnmeyàng, shéi yě shuō bu zhǔn.”",
+   "new": "Xiǎohóng shuō: “Zuótiān yòu guā fēng yòu dǎ léi, hái xià le dà yǔ. Jīntiān tàiyáng gāng chūlai, míngtiān tiānqì huì zěnmeyàng, shéi yě shuō bu zhǔn.”"
+  },
+  {
+   "path": "exercises.items[9].stem_zh[5]",
+   "old": "昨天又刮风又打雷，今天太阳出来了。",
+   "new": "昨天又刮风又打雷，今天太阳刚出来。"
+  },
+  {
+   "path": "exercises.items[12].stem_zh[2]",
+   "old": "今天很热，有三十度。放学以后，我在家里看书。",
+   "new": "今天很热，有三十度。因为太热了，所以放学以后，我在家里看书。"
+  },
+  {
+   "path": "exercises.items[12].stem_zh[4]",
+   "old": "今天风很大，下午还下雨了。因为下雨，所以我带了雨伞。",
+   "new": "今天风很大。下午我刚走出学校，就下雨了。还好我带了雨伞。"
+  },
+  {
+   "path": "exercises.items[12].questions_zh[1]",
+   "old": "三月三日天气怎么样？明明带了什么？",
+   "new": "三月三日，明明刚走出学校，天气怎么样了？他带了什么？"
+  },
+  {
+   "path": "exercises.items[12].answer[1]",
+   "old": "刮风，下午还下雨了。他带了雨伞。",
+   "new": "下雨了。他带了雨伞。"
+  },
+  {
+   "path": "exercises.items[12].answer_note.en",
+   "old": "Each entry starts with a line of date, weekday and weather, then one or two sentences. Item 19 follows this model.",
+   "new": "Each entry starts with a line of date, weekday and weather, then one to three short sentences. Item 19 follows this model."
+  },
+  {
+   "path": "exercises.items[15].stem_zh[2]",
+   "old": "方方：“太阳出来了，但是那边有很多黑云。我要不要带雨伞？”",
+   "new": "方方：“太阳刚出来，但是那边有很多黑云。我要不要带雨伞？”"
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "刚",
+   "pinyin": "gāng",
+   "meaning_en": "just, only just (刚出来, has just come out)",
+   "tier": "core"
+  }
+ ],
+ "approve_support": [],
+ "notes": []
+}

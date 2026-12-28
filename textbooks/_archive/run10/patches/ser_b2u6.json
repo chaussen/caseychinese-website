@@ -1,0 +1,69 @@
+{
+ "unit": "B2U6",
+ "set": [
+  {
+   "path": "text.turns[1].line_zh",
+   "old": "那是购物中心。今天我们不去那里，在市场买东西。你们看，这个市场不大，可是东西很多，卖菜的、卖肉的、卖衣服的都有。米、菜和肉，我都买好了，一共三十五块五。",
+   "new": "那是购物中心。今天我们不去那里，在市场买东西。你们看，这个市场不大，可是东西很多，卖菜的、卖肉的、卖衣服的、卖玩具的都有。米、菜和肉，我都买好了，一共三十五块五。"
+  },
+  {
+   "path": "text.turns[1].line_pinyin",
+   "old": "Nà shì gòuwù zhōngxīn. Jīntiān wǒmen bú qù nàlǐ, zài shìchǎng mǎi dōngxi. Nǐmen kàn, zhège shìchǎng bú dà, kěshì dōngxi hěn duō, mài cài de, mài ròu de, mài yīfu de dōu yǒu. Mǐ, cài hé ròu, wǒ dōu mǎi hǎo le, yígòng sānshíwǔ kuài wǔ.",
+   "new": "Nà shì gòuwù zhōngxīn. Jīntiān wǒmen bú qù nàlǐ, zài shìchǎng mǎi dōngxi. Nǐmen kàn, zhège shìchǎng bú dà, kěshì dōngxi hěn duō, mài cài de, mài ròu de, mài yīfu de, mài wánjù de dōu yǒu. Mǐ, cài hé ròu, wǒ dōu mǎi hǎo le, yígòng sānshíwǔ kuài wǔ."
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[4]",
+   "old": "这个星期，妈妈给她的钱，她都放在小包里，不买吃的，也不买玩的。",
+   "new": "这个星期，妈妈给她的钱，她都放在小包里，不买吃的，也不买玩具。"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[4]",
+   "old": "Zhège xīngqī, māma gěi tā de qián, tā dōu fàng zài xiǎo bāo lǐ, bù mǎi chī de, yě bù mǎi wán de.",
+   "new": "Zhège xīngqī, māma gěi tā de qián, tā dōu fàng zài xiǎo bāo lǐ, bù mǎi chī de, yě bù mǎi wánjù."
+  },
+  {
+   "path": "exercises.items[6].stem_zh[5]",
+   "old": "妈妈到了购物中心，先去看上班用的包。",
+   "new": "妹妹过生日，奶奶到购物中心给她买一个玩具。"
+  },
+  {
+   "path": "exercises.items[6].options[3]",
+   "old": "四楼　书店",
+   "new": "四楼　书和玩具"
+  },
+  {
+   "path": "exercises.items[6].answer[5]",
+   "old": "五楼",
+   "new": "四楼"
+  },
+  {
+   "path": "exercises.items[6].answer_note",
+   "old": {
+    "zh": "写“几楼”就可以。请学生说一说，是哪个词告诉了他：“一双”和“鞋”、“一件大衣”、“一把”和“伞”。",
+    "en": "Writing the floor is enough. Ask which words gave the answer: 鞋 and 一双, 一件大衣 (a coat is 衣服), 伞 and 一把."
+   },
+   "new": {
+    "zh": "写“几楼”就可以。请学生说一说，是哪个词告诉了他：“一双”和“鞋”、“一件大衣”、“一把”和“伞”、“玩具”。",
+    "en": "Writing the floor is enough. Ask which words gave the answer: 鞋 and 一双, 一件大衣 (a coat is 衣服), 伞 and 一把, 玩具."
+   }
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，圈出“购物中心”“衣服”“这双鞋”“一共”“有意思”，再读一遍。然后找一找：“太贵了”和“不能再少了”是谁说的？",
+   "new": "读课文，圈出“购物中心”“衣服”“玩具”“这双鞋”“一共”“有意思”，再读一遍。然后找一找：“太贵了”和“不能再少了”是谁说的？"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the dialogue, circle 购物中心, 衣服, 这双鞋, 一共 and 有意思, and read them again. Then find 太贵了 and 不能再少了: who says each one?",
+   "new": "Read the dialogue, circle 购物中心, 衣服, 玩具, 这双鞋, 一共 and 有意思, and read them again. Then find 太贵了 and 不能再少了: who says each one?"
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "玩具",
+   "pinyin": "wánjù",
+   "meaning_en": "a toy",
+   "tier": "core"
+  }
+ ]
+}

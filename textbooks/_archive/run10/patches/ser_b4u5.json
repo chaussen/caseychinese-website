@@ -1,0 +1,209 @@
+{
+ "unit": "B4U5",
+ "set": [
+  {
+   "path": "core_sentences",
+   "old": [
+    {
+     "zh": "这份兼职工作既能锻炼沟通能力，又能积累社会经验。",
+     "pinyin": "Zhè fèn jiānzhí gōngzuò jì néng duànliàn gōutōng nénglì, yòu néng jīlěi shèhuì jīngyàn.",
+     "en": "This part-time job both develops communication skills and builds real-world experience.",
+     "pattern_note_en": "Listing job benefits with 既能……，又能……."
+    },
+    {
+     "zh": "在申请工作之前，应该把简历整理得清楚、有条理。",
+     "pinyin": "Zài shēnqǐng gōngzuò zhīqián, yīnggāi bǎ jiǎnlì zhěnglǐ de qīngchu, yǒu tiáolǐ.",
+     "en": "Before applying for a job, you should organise your résumé clearly and logically.",
+     "pattern_note_en": "Formal preparation clause with 在……之前 and 把 + 得."
+    },
+    {
+     "zh": "不管将来走哪条路，持续学习的能力都非常重要。",
+     "pinyin": "Bùguǎn jiānglái zǒu nǎ tiáo lù, chíxù xuéxí de nénglì dōu fēicháng zhòngyào.",
+     "en": "No matter which path you take in the future, the ability to keep learning is essential.",
+     "pattern_note_en": "Inclusive conditional 不管……，都……."
+    }
+   ],
+   "new": [
+    {
+     "zh": "在书店工作，我既能练习说中文，又能积累工作经验。",
+     "pinyin": "Zài shūdiàn gōngzuò, wǒ jì néng liànxí shuō Zhōngwén, yòu néng jīlěi gōngzuò jīngyàn.",
+     "en": "Working in a bookshop, I can both practise my spoken Chinese and build up work experience.",
+     "pattern_note_en": "Listing job benefits with 既能……，又能……."
+    },
+    {
+     "zh": "申请工作之前，要先把简历整理好。",
+     "pinyin": "Shēnqǐng gōngzuò zhīqián, yào xiān bǎ jiǎnlì zhěnglǐ hǎo.",
+     "en": "Before you apply for a job, get your résumé in order first.",
+     "pattern_note_en": "What to do first: ……之前, then 先把……整理好."
+    },
+    {
+     "zh": "不管做什么工作，都要会和别人沟通。",
+     "pinyin": "Bùguǎn zuò shénme gōngzuò, dōu yào huì hé biérén gōutōng.",
+     "en": "Whatever job you do, you need to be able to communicate with others.",
+     "pattern_note_en": "Inclusive conditional 不管……，都……."
+    }
+   ]
+  },
+  {
+   "path": "text.paragraphs_zh[2]",
+   "old": "启事上说，这份工作要会说中文和英文，做事认真，能和人合作。我把简历也放在信里了。我想从三个方面，说一说我为什么适合这份工作。",
+   "new": "启事上说，这份工作要会说中文和英文，做事认真，能和人合作。申请之前，我先把简历整理好了，也放在信里。我想从三个方面，说一说我为什么适合这份工作。"
+  },
+  {
+   "path": "text.paragraphs_zh[5]",
+   "old": "我想在书店工作，是因为我觉得书店不只是卖书的地方，也是让人找到好书、知道新想法的地方。我还不知道将来选择什么职业，往哪个方向走，但是我想先在书店学一学。",
+   "new": "我想在书店工作，因为书店不只是卖书的地方，也是让人找到好书、知道新想法的地方。在那里，我既能练习说中文，又能积累工作经验。我还不知道将来选择什么职业，往哪个方向走，但是不管做什么工作，都要会和别人沟通，所以我想先在书店学一学。"
+  },
+  {
+   "path": "exercises.items[7].passages[1].zh[1]",
+   "old": "大卫，十七岁，会说中文和英文。星期六上午跟学校足球队去比赛，中午才回来；星期日没有事。",
+   "new": "高飞，十七岁，会说中文和英文。星期六上午跟学校足球队去比赛，中午才回来；星期日没有事。"
+  },
+  {
+   "path": "exercises.items[7].passages[1].zh[2]",
+   "old": "安娜，十四岁，会说中文和英文。两天都没有事，每天早上六点就起床。",
+   "new": "小雪，十四岁，会说中文和英文。两天都没有事，每天早上六点就起床。"
+  },
+  {
+   "path": "exercises.items[7].answer[1]",
+   "old": "大卫和安娜不能去。大卫星期六上午要去比赛，可是这份工作“两天都要来”。安娜只有十四岁，可是要求是“十五岁以上”。",
+   "new": "高飞和小雪不能去。高飞星期六上午要去比赛，可是这份工作“两天都要来”。小雪只有十四岁，可是要求是“十五岁以上”。"
+  },
+  {
+   "path": "exercises.items[9].prompt_zh",
+   "old": "一个从英国来的交换学生想知道，中国人为什么这么看重考试。读一读下面这条新闻和这一课的文化短文，用英文回答这个同学的问题。",
+   "new": "一个从英国来的交换学生想知道，中国人为什么这么看重考试。读一读下面这条新闻和这一课的“文化角”，用英文回答这个同学的问题。"
+  },
+  {
+   "path": "exercises.items[9].answer_note.zh",
+   "old": "看准确不准确：第1小题数字要对（将近一千三百万）；第2小题三样都要从新闻里来；第3小题要把新闻和文化短文连起来。第4小题要有理由。",
+   "new": "看准确不准确：第1小题数字要对（将近一千三百万）；第2小题三样都要从新闻里来；第3小题要把新闻和“文化角”连起来。第4小题要有理由。"
+  },
+  {
+   "path": "exercises.items[11].questions_zh[1]",
+   "old": "学姐给了小红哪三个建议？",
+   "new": "学姐给了小红哪三个建议？第一个建议用“面试之前，要先把……”来说。"
+  },
+  {
+   "path": "exercises.items[11].answer[1]",
+   "old": "第一，前一天晚上就把简历、表格和衣服整理好；第二，先查好怎么走，早二十分钟出门；第三，没听懂不要乱答，请对方再说一遍。",
+   "new": "第一，面试之前，要先把简历、表格和衣服整理好；第二，先查好怎么走，早二十分钟出门；第三，没听懂不要乱答，请对方再说一遍。"
+  },
+  {
+   "path": "exercises.items[11].answer_note.zh",
+   "old": "第2小题的每个建议都跟第1小题的一个错连着。第3小题最难：没听懂问题，和听懂了可是不知道答案，是两件事，办法也不一样。学姐用的“虽说”是口语，意思和“虽然”一样。",
+   "new": "第2小题的每个建议都跟第1小题的一个错连着；第一个建议要用上“……之前”和“把”。第3小题最难：没听懂问题，和听懂了可是不知道答案，是两件事，办法也不一样。学姐用的“虽说”是口语，意思和“虽然”一样。"
+  },
+  {
+   "path": "exercises.items[11].answer_note.en",
+   "old": "Each piece of advice in Q2 grows out of a mistake in Q1. Q3 is the hard one: not catching the question and not knowing the answer are different problems with different solutions. 虽说 is the spoken equivalent of 虽然.",
+   "new": "Each piece of advice in Q2 grows out of a mistake in Q1; the first must use ……之前 and 把. Q3 is the hard one: not catching the question and not knowing the answer are different problems with different solutions. 虽说 is the spoken equivalent of 虽然."
+  },
+  {
+   "path": "exercises.items[15].prompt_zh",
+   "old": "面试练习。两个人一组，一个人做店长，一个人去面试，每人两分钟。回答的时候用“第一”“第二”或者“例如”说得具体一点；去面试的人要用“您刚才的意思是……吗？”问清楚店长的一个问题。再换过来。",
+   "new": "面试练习。两个人一组，一个人做店长，一个人去面试，每人两分钟。回答的时候用“第一”“第二”或者“例如”说得具体一点；去面试的人要用“您刚才的意思是……吗？”问清楚店长的一个问题；说为什么适合的时候，用一次“既能……，又能……”。再换过来。"
+  },
+  {
+   "path": "exercises.items[15].prompt_en",
+   "old": "Interview practice. In pairs, one plays the manager and one the applicant, two minutes each. Make answers specific with 第一, 第二 or 例如; the applicant checks one of the manager’s questions with 您刚才的意思是……吗？. Then swap.",
+   "new": "Interview practice. In pairs, one plays the manager and one the applicant, two minutes each. Make answers specific with 第一, 第二 or 例如; the applicant checks one of the manager’s questions with 您刚才的意思是……吗？ and uses 既能……，又能…… once when saying why the job suits them. Then swap."
+  },
+  {
+   "path": "exercises.items[15].answer[1]",
+   "old": "我觉得这份工作适合我。第一，我喜欢书；第二，我会说中文和英文，能帮客人找书。",
+   "new": "我觉得这份工作适合我。第一，我喜欢书，也会说中文和英文；第二，在这里工作，我既能练习说中文，又能积累工作经验。"
+  },
+  {
+   "path": "exercises.items[15].answer_note.zh",
+   "old": "参考答案。看三点：用“您”；每个回答都有一个例子；问清楚的时候说“您刚才的意思是……吗？”",
+   "new": "参考答案。看四点：用“您”；每个回答都有一个例子；第2小题用上了“既能……，又能……”，说的是两样真的好处；问清楚的时候说“您刚才的意思是……吗？”"
+  },
+  {
+   "path": "exercises.items[15].answer_note.en",
+   "old": "Sample answers. Check 您, an example in every answer, and the check with 您刚才的意思是……吗？.",
+   "new": "Sample answers. Check 您, an example in every answer, 既能……，又能…… naming two real benefits in question 2, and the check with 您刚才的意思是……吗？."
+  },
+  {
+   "path": "exercises.items[18].prompt_zh",
+   "old": "第一次在书店上班以后，写一篇日记（100到120个字）：写上日期、星期和天气，今天做了什么、遇到了一件什么事，还有你的感受。写在本子上。",
+   "new": "第一次在书店上班以后，写一篇日记（150到180个字）：写上日期、星期和天气，今天做了什么、遇到了一件什么事，还有你的感受。写在本子上。"
+  },
+  {
+   "path": "exercises.items[18].prompt_en",
+   "old": "After your first Saturday at the bookshop, write a journal entry (100 to 120 characters): the date, day and weather, what you did, one thing that happened, and how you felt. Write it in your exercise book.",
+   "new": "After your first Saturday at the bookshop, write a journal entry (150 to 180 characters): the date, day and weather, what you did, one thing that happened, and how you felt. Write it in your exercise book."
+  },
+  {
+   "path": "exercises.items[18].stem_zh",
+   "old": [
+    "……月……日　星期六　天气：……",
+    "今天是我第一天在明月书店上班。",
+    "……",
+    "最难的是……",
+    "虽然……，但是……"
+   ],
+   "new": [
+    "……月……日　星期六　天气：……",
+    "今天是我第一天在明月书店上班。",
+    "……",
+    "不管……，都……",
+    "最难的是……",
+    "虽然……，但是……"
+   ]
+  },
+  {
+   "path": "exercises.items[18].answer",
+   "old": [
+    "九月五日　星期六　晴，有点冷。今天是我第一天在明月书店上班。李小姐教我怎么用电脑查书，还教我怎么找钱。三点多来了一位老奶奶，想给孙女买一本中文故事书。我帮她找了二十分钟，终于找到了，她笑着说了好几次谢谢。最难的是记住每一本书放在哪儿。虽然今天很累，但是我学到了很多东西。"
+   ],
+   "new": [
+    "九月五日　星期六　晴，有点儿冷。今天是我第一天在明月书店上班。李小姐先教我怎么用电脑查书，又教我怎么收钱、找钱。我发现，不管客人问什么，她都笑着回答。三点多来了一位老奶奶，想给孙女买一本故事书，可是她忘了书名，只记得里面有一只白猫。我们找了二十分钟，终于找到了，她高兴得说了好几次谢谢。最难的是记住每一本书放在哪儿。虽然站了一个下午很累，但是我觉得自己长大了一点儿。"
+   ]
+  },
+  {
+   "path": "exercises.items[18].answer_note.zh",
+   "old": "开放题。看日记的样子（日期、星期、天气）；有做的事，也有一件具体的事；有自己的感受；用“了”说做完的事，用“虽然……但是……”这样的词把句子连起来。",
+   "new": "开放题。看日记的样子（日期、星期、天气）；有做的事，也有一件具体的事；有自己的感受；用“了”说做完的事，用“不管……都……”“虽然……但是……”这样的词把句子连起来。"
+  },
+  {
+   "path": "exercises.items[18].answer_note.en",
+   "old": "Open task. Check the journal layout (date, day, weather); what was done plus one specific event; the writer’s feelings; 了 for completed actions; linking words such as 虽然……但是…….",
+   "new": "Open task. Check the journal layout (date, day, weather); what was done plus one specific event; the writer’s feelings; 了 for completed actions; linking words such as 不管……都…… and 虽然……但是……."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "积累",
+   "pinyin": "jīlěi",
+   "meaning_en": "to build up; to accumulate (experience)",
+   "tier": "L"
+  }
+ ],
+ "must_know": [
+  "学习",
+  "练习",
+  "职业",
+  "公司",
+  "经验",
+  "招聘",
+  "面试",
+  "简历",
+  "申请",
+  "适合",
+  "薪水",
+  "退休",
+  "合作",
+  "复习",
+  "工人",
+  "打工",
+  "上班",
+  "下班",
+  "加班"
+ ],
+ "notes": [
+  "must-know: 练习 added, 合作 kept (19 words).",
+  "Core sentence 2 (在申请工作之前……清楚、有条理) was in no text: now 申请工作之前，要先把简历整理好, in the 课文 and in item 12 question 2.",
+  "The new names in item 8 are 高飞 (17) and 小雪 (14), used nowhere else in the series."
+ ]
+}

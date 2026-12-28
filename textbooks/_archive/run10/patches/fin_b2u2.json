@@ -1,0 +1,205 @@
+{
+ "unit": "B2U2",
+ "set": [
+  {
+   "path": "culture.terms",
+   "new": [
+    {
+     "zh": "读书",
+     "pinyin": "dúshū",
+     "en": "to read aloud; to study"
+    },
+    {
+     "zh": "先生",
+     "pinyin": "xiānsheng",
+     "en": "the old word for a teacher"
+    },
+    {
+     "zh": "私塾",
+     "pinyin": "sīshú",
+     "en": "a small private school in old China, with one teacher"
+    },
+    {
+     "zh": "一日为师，终身为父",
+     "pinyin": "yí rì wéi shī, zhōngshēn wéi fù",
+     "en": "a teacher for one day is a father for life"
+    },
+    {
+     "zh": "用心",
+     "pinyin": "yòngxīn",
+     "en": "to put your heart into it"
+    },
+    {
+     "zh": "看重",
+     "pinyin": "kànzhòng",
+     "en": "to think highly of, to value"
+    },
+    {
+     "zh": "星期",
+     "pinyin": "xīngqī",
+     "en": "a week"
+    },
+    {
+     "zh": "为止",
+     "pinyin": "wéizhǐ",
+     "en": "until, up to the point of"
+    },
+    {
+     "zh": "三千年",
+     "pinyin": "sān qiān nián",
+     "en": "three thousand years"
+    },
+    {
+     "zh": "做人",
+     "pinyin": "zuò rén",
+     "en": "how to conduct yourself as a person"
+    }
+   ],
+   "old": [
+    {
+     "zh": "读书",
+     "pinyin": "dúshū",
+     "en": "to read aloud; to study"
+    },
+    {
+     "zh": "先生",
+     "pinyin": "xiānsheng",
+     "en": "the old word for a teacher"
+    },
+    {
+     "zh": "私塾",
+     "pinyin": "sīshú",
+     "en": "the small village school of old China"
+    },
+    {
+     "zh": "一日为师，终身为父",
+     "pinyin": "yí rì wéi shī, zhōngshēn wéi fù",
+     "en": "a teacher for one day is a father for life"
+    },
+    {
+     "zh": "用心",
+     "pinyin": "yòngxīn",
+     "en": "to put your heart into it"
+    },
+    {
+     "zh": "看重",
+     "pinyin": "kànzhòng",
+     "en": "to think highly of, to value"
+    },
+    {
+     "zh": "星期",
+     "pinyin": "xīngqī",
+     "en": "a week"
+    },
+    {
+     "zh": "为止",
+     "pinyin": "wéizhǐ",
+     "en": "until, up to the point of"
+    },
+    {
+     "zh": "三千年",
+     "pinyin": "sān qiān nián",
+     "en": "three thousand years"
+    },
+    {
+     "zh": "做人",
+     "pinyin": "zuò rén",
+     "en": "how to conduct yourself as a person"
+    }
+   ]
+  },
+  {
+   "path": "exercises.items[1].prompt_zh",
+   "new": "听老师读课文，画一张学校的图：大门在哪儿？明明的教室在哪儿？再回答问题。",
+   "old": "听老师读课文，在学校的图上画一画、写一写。"
+  },
+  {
+   "path": "exercises.items[1].prompt_en",
+   "new": "Listen to the text with your book closed. On paper, draw a simple plan of the school: the main gate and Mingming's classroom. Then answer the questions.",
+   "old": "Listen to the text with your book closed. On the plan of the school, mark Mingming's classroom and write the answers."
+  },
+  {
+   "path": "exercises.items[1].answer_note.zh",
+   "new": "第一遍合上书听，画大门和三班的教室（在大门的左边）；第二遍听完，打开书回答问题。",
+   "old": "书合上听。学生在图上把三班的教室画出来。"
+  },
+  {
+   "path": "exercises.items[1].answer_note.en",
+   "new": "First reading, books closed: children draw the gate and put Class 3 to the left of it. After the second reading they open the book and answer the questions.",
+   "old": "Books closed. Children mark the classroom to the left of the gate on the plan and write the gate times."
+  },
+  {
+   "path": "exercises.items[2].prompt_en",
+   "new": "言 (speech) is written 讠 when it goes on the left. Match each character to the words that explain it, and say what it has to do with speaking.",
+   "old": "言 (speech) is written 讠 when it goes on the left. Match each character to its picture and say what it has to do with speaking."
+  },
+  {
+   "path": "exercises.items[2].pairs[2].right",
+   "new": "the words you say",
+   "old": "words in a speech bubble"
+  },
+  {
+   "path": "exercises.items[8].passages[0].zh[1]",
+   "new": "下个星期六，我们班要来一个新同学，她叫小文。她八岁，会说英文，也会说一点中文。上课以前，请大家到大门口去，带她到教室来。下课的时候，请和她一起说话。",
+   "old": "下个星期六，我们班要来一个新同学，她叫小文。她八岁，会说英文，也会说一点中文。上课以前，请大家到大门的左边去，带她到教室来。下课的时候，请和她一起说话。"
+  },
+  {
+   "path": "exercises.items[8].answer[2]",
+   "new": "到大门口去，带小文到教室来。",
+   "old": "到大门的左边去，带小文到教室来。"
+  },
+  {
+   "path": "exercises.items[9].prompt_zh",
+   "new": "读一读下面的两句话，回答问题。再演一演：从前的学生怎么读书？",
+   "old": "看两张图，读一读，回答问题。再演一演：从前的学生怎么读书？"
+  },
+  {
+   "path": "exercises.items[9].prompt_en",
+   "new": "Read the two lines about schools long ago and schools now. Answer in Chinese, then act how students read in the old school.",
+   "old": "Look at the two pictures (an old one-teacher school and a classroom today) and read the captions. Answer in Chinese, then act how students read in the old school."
+  },
+  {
+   "path": "exercises.items[17].prompt_zh",
+   "new": "用第17题的句子，给新同学写一张条子。四个部分都要有：写给谁、要说的话、你的名字、日期。",
+   "old": "用第十七题的句子，给新同学写一张条子。四个部分都要有：写给谁、要说的话、你的名字、日期。"
+  },
+  {
+   "path": "exercises.items[17].prompt_pinyin",
+   "new": "Yòng dì-17 tí de jùzi, gěi xīn tóngxué xiě yì zhāng tiáozi. Sì gè bùfen dōu yào yǒu: xiě gěi shéi, yào shuō de huà, nǐ de míngzi, rìqī.",
+   "old": "Yòng dì-shíqī tí de jùzi, gěi xīn tóngxué xiě yì zhāng tiáozi. Sì gè bùfen dōu yào yǒu: xiě gěi shéi, yào shuō de huà, nǐ de míngzi, rìqī."
+  },
+  {
+   "path": "speaking.model.zh",
+   "new": "小文：你好！欢迎你来我们班！我们班是三班，有二十个同学。我们的老师是王老师，她教我们中文。我们的教室在大门的左边。上课的时候，老师说，我们就听；老师问，我们就答。下课了，我们在门外说话。请你星期六早上八点半来学校，我在大门口等你。明明，三月六日。（小文问：你们几点下课？）我们十点半下课，十二点放学。",
+   "old": "小文：你好！欢迎你来我们班！我们班是三班，有二十个同学。我们的老师是王老师，她教我们中文。我们的教室在大门的左边。上课的时候，老师说，我们就听；老师问，我们就答。下课了，我们在门外说话。请你星期六早上八点半来学校，我在大门的左边等你。明明，三月六日。（小文问：你们几点下课？）我们十点半下课，十二点放学。"
+  },
+  {
+   "path": "speaking.model.pinyin",
+   "new": "Xiǎowén: Nǐ hǎo! Huānyíng nǐ lái wǒmen bān! Wǒmen bān shì sān bān, yǒu èrshí gè tóngxué. Wǒmen de lǎoshī shì Wáng lǎoshī, tā jiāo wǒmen Zhōngwén. Wǒmen de jiàoshì zài dàmén de zuǒbian. Shàngkè de shíhou, lǎoshī shuō, wǒmen jiù tīng; lǎoshī wèn, wǒmen jiù dá. Xiàkè le, wǒmen zài mén wài shuōhuà. Qǐng nǐ xīngqīliù zǎoshang bā diǎn bàn lái xuéxiào, wǒ zài dàménkǒu děng nǐ. Míngming, sān yuè liù rì. (Xiǎowén wèn: nǐmen jǐ diǎn xiàkè?) Wǒmen shí diǎn bàn xiàkè, shí'èr diǎn fàngxué.",
+   "old": "Xiǎowén: Nǐ hǎo! Huānyíng nǐ lái wǒmen bān! Wǒmen bān shì sān bān, yǒu èrshí gè tóngxué. Wǒmen de lǎoshī shì Wáng lǎoshī, tā jiāo wǒmen Zhōngwén. Wǒmen de jiàoshì zài dàmén de zuǒbian. Shàngkè de shíhou, lǎoshī shuō, wǒmen jiù tīng; lǎoshī wèn, wǒmen jiù dá. Xiàkè le, wǒmen zài mén wài shuōhuà. Qǐng nǐ xīngqīliù zǎoshang bā diǎn bàn lái xuéxiào, wǒ zài dàmén de zuǒbian děng nǐ. Míngming, sān yuè liù rì. (Xiǎowén wèn: nǐmen jǐ diǎn xiàkè?) Wǒmen shí diǎn bàn xiàkè, shí'èr diǎn fàngxué."
+  },
+  {
+   "path": "speaking.model.en",
+   "new": "Xiaowen, hello! Welcome to our class! We are Class 3, with twenty students. Our teacher is Ms Wang; she teaches us Chinese. Our classroom is to the left of the main gate. In class, when the teacher speaks we listen, and when she asks we answer. At break we chat outside the door. Please come to school at half past eight on Saturday morning; I will wait for you at the main gate. Mingming, 6 March. (Xiaowen asks: what time is your break?) Our break is at half past ten, and school finishes at twelve.",
+   "old": "Xiaowen, hello! Welcome to our class! We are Class 3, with twenty students. Our teacher is Ms Wang; she teaches us Chinese. Our classroom is to the left of the main gate. In class, when the teacher speaks we listen, and when she asks we answer. At break we chat outside the door. Please come to school at half past eight on Saturday morning; I will wait for you to the left of the gate. Mingming, 6 March. (Xiaowen asks: what time does your lesson finish?) Our lesson finishes at half past ten, and school finishes at twelve."
+  },
+  {
+   "path": "take_home.tracks[1].days[4].task_zh",
+   "new": "再读一读第9题里王老师的条子，给她写一张回条：写给谁，两句话，你的名字和日期。",
+   "old": "给王老师写一张回条：写给谁，两句话，你的名字和日期。"
+  },
+  {
+   "path": "take_home.tracks[1].days[4].task_en",
+   "new": "Read Ms Wang's note in item 9 again and write her a reply note: who it is to, two sentences, your name and the date.",
+   "old": "Write a reply note to Ms Wang: who it is to, two sentences, your name and the date."
+  },
+  {
+   "path": "extension.reading.after_tasks[2].en",
+   "new": "Take a look: who is this classroom notice for? How do you know?",
+   "old": "Notice the genre: who is this classroom notice written for? How can you tell?"
+  }
+ ],
+ "notes": [
+  "Final read. Items 2, 3, 10 now work without a plan or pictures. The classroom is to the left of the gate, so the new classmate is met at the gate itself (大门口)."
+ ]
+}

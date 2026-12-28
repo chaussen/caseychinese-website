@@ -30,7 +30,7 @@ def hlist(s):
 # ---------------------------------------------------------------- budgets ----
 # recog (round 10, 28 Dec 2026): the number of recognise characters is no longer a
 # budget typed here. It is whatever recognise_schedule.json gives the unit.
-COMPONENTS = set('亻氵扌艹讠饣钅纟忄礻衤犭辶阝刂冫丷灬罒宀冖匚冂凵勹彳夂廾彐癶疒虍豸隹聿殳旡舛匕亠丨丿乛乚亅丶㐅囗⺮⺈⺌⻊⻖爫厶朩')
+COMPONENTS = set('亻氵扌艹讠饣钅纟忄礻衤犭辶阝刂冫丷灬罒宀冖匚冂凵勹彳夂廾彐癶疒虍豸隹聿殳旡舛匕亠丨丿乛乚亅丶㐅囗⺮⺈⺌⻊⻖爫厶朩彡')
 DOC = {
     1: dict(core=7, ext=3, recog=None, vocab=16, ex=10, text=(120, 160), read=(60, 80), recycle=10),
     2: dict(core=9, ext=4, recog=None, vocab=18, ex=10, text=(180, 240), read=(120, 160), recycle=15),

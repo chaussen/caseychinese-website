@@ -1,0 +1,217 @@
+{
+ "unit": "B2U3",
+ "set": [
+  {
+   "path": "characters_core.cards[5].etymology.zh",
+   "new": "“雪”上面是“雨”，说的是从天上下来的；下面本来画的是一只手拿着一把大扫帚。雨下来了，你不用管它；雪下来了，要拿扫帚扫。落下来以后可以用扫帚扫起来的“雨”，就是雪。",
+   "old": "“雪”上面是“雨”，说的是从天上下来的；下面本来画的是一只手拿着一把大帚。雨下来了，你不用管它；雪下来了，要拿扫帚扫。落下来以后可以用扫帚扫起来的“雨”，就是雪。"
+  },
+  {
+   "path": "characters_core.cards[5].example_sentence.en",
+   "new": "Beijing often has heavy snow in winter; it does not snow in Melbourne.",
+   "old": "Beijing often has heavy snow in winter; Melbourne does not snow."
+  },
+  {
+   "path": "exercises.items[0].prompt_zh",
+   "new": "连一连：从前，这些字是画出来的，画的是什么？再写一个大大的“雨”，把里面的四点画成雨点。",
+   "old": "连一连：从前的字是画出来的。再给“雨”画上四个雨点。"
+  },
+  {
+   "path": "exercises.items[0].prompt_en",
+   "new": "Long ago these characters were little drawings. Match each character to what was drawn. Then write a big 雨 and turn its four dots into raindrops.",
+   "old": "Long ago these characters were pictures. Match each old form to today's character. Then draw the raindrops inside 雨."
+  },
+  {
+   "path": "exercises.items[0].pairs",
+   "new": [
+    {
+     "left": "雨",
+     "right": "drops falling from the sky"
+    },
+    {
+     "left": "云",
+     "right": "a curl of cloud"
+    },
+    {
+     "left": "日",
+     "right": "a ring with a dot in the middle"
+    },
+    {
+     "left": "山",
+     "right": "three peaks"
+    }
+   ],
+   "old": [
+    {
+     "left": "雨",
+     "right": "old form A: drops falling from a line of sky"
+    },
+    {
+     "left": "云",
+     "right": "old form B: a curl of cloud"
+    },
+    {
+     "left": "日",
+     "right": "old form C: a ring with a dot in the middle"
+    },
+    {
+     "left": "山",
+     "right": "old form D: three peaks"
+    }
+   ]
+  },
+  {
+   "path": "exercises.items[0].answer_note",
+   "new": {
+    "zh": "“雨”里面的四点，就是雨点。老师可以在黑板上画一画这四个字从前的样子。",
+    "en": "The four dots inside 雨 are the raindrops; the top stroke is the sky. If you can, sketch the four old forms on the board first."
+   },
+   "old": {
+    "zh": "“雨”里面的四点，就是雨点。",
+    "en": "The four dots inside 雨 are the raindrops; the top stroke is the sky. Children trace them in colour."
+   }
+  },
+  {
+   "path": "exercises.items[3].prompt_zh",
+   "new": "听老师读课文。画四个格子，写上春、夏、秋、冬，最热的涂红色，最冷的涂蓝色，再回答问题。",
+   "old": "听老师读课文，给四个季节涂上颜色，再回答问题。"
+  },
+  {
+   "path": "exercises.items[3].prompt_en",
+   "new": "Listen to the text with your book closed. Draw four boxes and label them 春, 夏, 秋 and 冬. Colour the hottest season red and the coldest blue, then answer the questions.",
+   "old": "Listen to the text with your book closed. Colour a strip of four seasons (red for hot, blue for cold) and answer the questions."
+  },
+  {
+   "path": "exercises.items[3].answer_note",
+   "new": {
+    "zh": "书合上听，听两遍。夏天涂红色，冬天涂蓝色。",
+    "en": "Books closed; read twice. Children draw the four boxes before you start, and colour summer red and winter blue before answering."
+   },
+   "old": {
+    "zh": "书合上听，听两遍。",
+    "en": "Books closed; read twice. Children colour summer red and winter blue before answering."
+   }
+  },
+  {
+   "path": "exercises.items[4].prompt_zh",
+   "new": "先做两张卡，写上“雪”和“学”。听老师读：是“雪”还是“学”？拿起对的卡。",
+   "old": "听老师读：是“雪”还是“学”？拿起你的卡。"
+  },
+  {
+   "path": "exercises.items[4].prompt_en",
+   "new": "First make two cards: write 雪 on one and 学 on the other. Hold up 雪 (xuě, third tone) or 学 (xué, second tone) for each sentence you hear. Which tone told you?",
+   "old": "Hold up 雪 (xuě, third tone) or 学 (xué, second tone) for each sentence you hear. Which tone told you?"
+  },
+  {
+   "path": "exercises.items[5].prompt_zh",
+   "new": "读一读，用这些字写天气的词：下　雨　雪　刮　风　多　云　晴　阴　天（一个字可以用两次）",
+   "old": "用这些字写天气的词：下　雨　雪　刮　风　多　云　晴　阴　天（一个字可以用两次）"
+  },
+  {
+   "path": "exercises.items[5].prompt_en",
+   "new": "Read each sentence and write the missing weather word, using the characters in the box. A character may be used twice.",
+   "old": "Write the weather word for each picture (1 rain, 2 snow, 3 wind, 4 cloudy, 5 sunny, 6 overcast) using the characters in the box. A character may be used twice."
+  },
+  {
+   "path": "exercises.items[5].stem_zh",
+   "new": [
+    "外面＿＿了，出去要带伞。",
+    "昨天北京＿＿了，外面都是白白的。",
+    "外面＿＿了，门自己开了！",
+    "今天＿＿，太阳有时候出来，有时候不出来。",
+    "今天是＿＿，天很蓝，太阳很好。",
+    "今天是＿＿，太阳没出来，也没下雨。"
+   ],
+   "old": [
+    "（图一）＿＿",
+    "（图二）＿＿",
+    "（图三）＿＿",
+    "（图四）＿＿",
+    "（图五）＿＿",
+    "（图六）＿＿"
+   ]
+  },
+  {
+   "path": "exercises.items[8].prompt_zh",
+   "new": "两句话怎么放在一起？选一选：用“因为……所以……”，还是用“但是”？再大声说出来。",
+   "old": "选一选：用“因为……所以……”，还是用“但是”？"
+  },
+  {
+   "path": "exercises.items[8].prompt_en",
+   "new": "How do the two halves go together? Choose 因为……所以…… (because … so …) or 但是 (but), then say the whole sentence aloud.",
+   "old": "Choose the joining words for each sentence: 因为……所以…… (because … so …) or 但是 (but)."
+  },
+  {
+   "path": "exercises.items[8].stem_zh",
+   "new": [
+    "下雨 ／ 我们不出去",
+    "这里冬天很冷 ／ 不下雪",
+    "天气太热了 ／ 要多喝水",
+    "夏天很热 ／ 晚上不太热",
+    "风很大 ／ 要多穿一点",
+    "天气太冷了 ／ 弟弟不喝冷水"
+   ],
+   "old": [
+    "＿＿下雨，＿＿我们不出去。",
+    "这里冬天很冷，＿＿不下雪。",
+    "＿＿太热了，＿＿要多喝水。",
+    "夏天很热，＿＿晚上不太热。",
+    "＿＿风很大，＿＿要多穿一点。",
+    "＿＿天气太冷了，＿＿弟弟不喝冷水。"
+   ]
+  },
+  {
+   "path": "exercises.items[8].answer_note.zh",
+   "new": "说为什么，用“因为……所以……”：因为下雨，所以我们不出去。后面的话和前面想的不一样，用“但是”：这里冬天很冷，但是不下雪。",
+   "old": "说为什么，用“因为……所以……”；后面的话和前面的不一样，用“但是”。"
+  },
+  {
+   "path": "exercises.items[11].prompt_en",
+   "new": "Read tomorrow's weather chart for five cities and answer the questions.",
+   "old": "Read tomorrow's weather chart (icons and temperatures for five cities) and answer the questions."
+  },
+  {
+   "path": "exercises.items[13].prompt_zh",
+   "new": "画两个大圈，一个写“墨尔本”，一个写“北京”，都写上一月到十二月。给四个季节涂上颜色，再写上春节和中秋节。看着两个圈，回答问题。",
+   "old": "在墨尔本和北京的两个圈上，给四个季节涂上颜色，再写上春节和中秋节。看着两个圈，回答问题。"
+  },
+  {
+   "path": "exercises.items[13].prompt_en",
+   "new": "Draw two big circles, one for Melbourne and one for Beijing, and write the twelve months round each. Colour the months of each season, and mark Spring Festival and the Mid-Autumn Festival on both. Then answer in Chinese from your wheels.",
+   "old": "On a Melbourne year-wheel and a Beijing year-wheel, colour the months of each season. Mark Spring Festival and the Mid-Autumn Festival on both. Then answer in Chinese from your wheels."
+  },
+  {
+   "path": "exercises.items[19].prompt_pinyin",
+   "new": "Cóng dì-12 tí de tiānqì biǎo lǐ xuǎn sān gè dìfang, xiě nǐ de tiānqì yùbào. Biǎo shàng xiě de shì míngtiān de tiānqì, nàme jīntiān shì jǐ yuè jǐ rì?",
+   "old": "Cóng dì 12 tí de tiānqì biǎo lǐ xuǎn sān gè dìfang, xiě nǐ de tiānqì yùbào. Biǎo shàng xiě de shì míngtiān de tiānqì, nàme jīntiān shì jǐ yuè jǐ rì?"
+  },
+  {
+   "path": "exercises.items[20].prompt_zh",
+   "new": "像电视上一样，说第20题的天气预报。同学们自己画一张表，听着填一填。",
+   "old": "像电视上一样，说第20题的天气预报。同学们听，填一张空的天气表。"
+  },
+  {
+   "path": "exercises.items[20].prompt_en",
+   "new": "Present your forecast from item 20 like a TV presenter. Your classmates draw a small table and fill it in for your three cities as they listen.",
+   "old": "Present your forecast from item 20 like a TV presenter. The class listens and fills in a blank chart for your three cities."
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[0]",
+   "new": "Dōngtiān Tiānqì Xiǎo Kǎpiàn (Zhōngguó Běifāng / Mò'ěrběn)",
+   "old": "Dōngtiān Tiānqì Xiǎo Kǎpiàn (Zhōngguó Běifāng / Mò’ěrběn)"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[4]",
+   "new": "Dìdiǎn: Àodàlìyà Mò'ěrběn",
+   "old": "Dìdiǎn: Àodàlìyà Mò’ěrběn"
+  },
+  {
+   "path": "extension.reading.after_tasks[2].en",
+   "new": "Take a look: which small headings help you read this weather card at a glance?",
+   "old": "Notice the genre: what labels make this weather card easy to read at a glance?"
+  }
+ ],
+ "notes": [
+  "Final read. Items 1, 4, 6, 12, 14, 21 now work without pictures or handouts; item 9 no longer shows the answer by its number of blanks."
+ ]
+}

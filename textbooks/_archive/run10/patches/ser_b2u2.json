@@ -1,0 +1,75 @@
+{
+ "unit": "B2U2",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[0]",
+   "old": "我叫明明。星期六早上，我去中文学校上课。我的学校不大，也不小，学校里有八个班。",
+   "new": "星期六早上，我去中文学校上课。我的学校不大，也不小，学校里有八个班。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[0]",
+   "old": "Wǒ jiào Míngming. Xīngqīliù zǎoshang, wǒ qù Zhōngwén xuéxiào shàngkè. Wǒ de xuéxiào bú dà, yě bù xiǎo, xuéxiào lǐ yǒu bā gè bān.",
+   "new": "Xīngqīliù zǎoshang, wǒ qù Zhōngwén xuéxiào shàngkè. Wǒ de xuéxiào bú dà, yě bù xiǎo, xuéxiào lǐ yǒu bā gè bān."
+  },
+  {
+   "path": "text.paragraphs_zh[9]",
+   "old": "学校的大门，早上八点半开，中午十二点半关。",
+   "new": "学校的大门，早上八点半开，中午十二点半关。门上有两个大字：“欢迎”。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[9]",
+   "old": "Xuéxiào de dàmén, zǎoshang bā diǎn bàn kāi, zhōngwǔ shí'èr diǎn bàn guān.",
+   "new": "Xuéxiào de dàmén, zǎoshang bā diǎn bàn kāi, zhōngwǔ shí'èr diǎn bàn guān. Mén shàng yǒu liǎng gè dà zì: “Huānyíng”."
+  },
+  {
+   "path": "text.paragraphs_zh[11]",
+   "old": "我很喜欢我的学校，也很喜欢老师和同学们。",
+   "new": "我很喜欢我的学校、老师和同学们。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[11]",
+   "old": "Wǒ hěn xǐhuan wǒ de xuéxiào, yě hěn xǐhuan lǎoshī hé tóngxuémen.",
+   "new": "Wǒ hěn xǐhuan wǒ de xuéxiào, lǎoshī hé tóngxuémen."
+  },
+  {
+   "path": "exercises.items[8].passages[0].zh[1]",
+   "old": "下个星期六，我们班要来一个新同学，她叫小文。她八岁，会说英文，也会说一点中文。上课以前，请大家到大门口去，带她到教室来。下课的时候，请和她一起说话。",
+   "new": "下个星期六，我们班要来一个新同学，她叫小文。她今年十岁，会说英文，也会说一点中文。上课以前，请大家到大门口去欢迎她，再带她到教室来。下课的时候，请和她一起说话。"
+  },
+  {
+   "path": "exercises.items[8].answer[2]",
+   "old": "到大门口去，带小文到教室来。",
+   "new": "到大门口去欢迎小文，再带她到教室来。"
+  },
+  {
+   "path": "exercises.items[9].answer_note.zh",
+   "old": "看文化园地。从前的学生跟着先生大声读书，一句一句读，读到会为止。",
+   "new": "看文化角。从前的学生跟着先生大声读书，一句一句读，读到会为止。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，找一找“听”“说”“问”“答”“请”“遍”“懂”，圈出来，再读一读。课文里有几个“遍”？",
+   "new": "读课文，找一找“听”“说”“问”“答”“请”“遍”“懂”“欢迎”，圈出来，再读一读。课文里有几个“遍”？"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Find 听, 说, 问, 答, 请, 遍 and 懂 in the text, circle them, and read them aloud. How many times does 遍 appear?",
+   "new": "Find 听, 说, 问, 答, 请, 遍, 懂 and 欢迎 in the text, circle them, and read them aloud. How many times does 遍 appear?"
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "欢迎",
+   "pinyin": "huānyíng",
+   "meaning_en": "to welcome; welcome!",
+   "tier": "core"
+  }
+ ],
+ "approve_support": [
+  {
+   "character": "角",
+   "reason": "in 文化角, the name of the culture section, which prompts and notes point to"
+  }
+ ],
+ "notes": []
+}

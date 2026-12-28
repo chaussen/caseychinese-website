@@ -1,0 +1,100 @@
+{
+ "unit": "B2U5",
+ "set": [
+  {
+   "path": "vocabulary.rows[62].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "vocabulary.rows[62].meaning_en",
+   "old": "to lean on; to depend on",
+   "new": "to be right beside (the sea); to lean on"
+  },
+  {
+   "path": "exercises.items[1].answer_note.zh",
+   "old": "看文化园地。地图上，上面是北，下面是南，左面是西，右面是东。",
+   "new": "看文化角。地图上，上面是北，下面是南，左面是西，右面是东。"
+  },
+  {
+   "path": "exercises.items[11].prompt_zh",
+   "old": "读三个同学的话，填一填。",
+   "new": "读三个同学的话，填一填，再回答最后一个问题。"
+  },
+  {
+   "path": "exercises.items[11].prompt_en",
+   "old": "Read three children's introductions. Fill in the blanks for each child: city, whose Country it is, what is near, and how they get to school.",
+   "new": "Read three children's introductions. Fill in the blanks for each child: city, whose Country it is, what is near, and how they get to school. Then answer the last question."
+  },
+  {
+   "path": "exercises.items[11].passages[1].zh",
+   "old": "我叫小雨，我住在珀斯。这里是 Whadjuk Noongar 人的土地。我家的北边有一个大公园。我走路去学校，要十五分钟。",
+   "new": "我叫小雨，我住在珀斯。珀斯在澳洲的西边，靠着大海。这里是 Whadjuk Noongar 人的土地。我家的北边有一个大公园。我走路去学校，要十五分钟。"
+  },
+  {
+   "path": "exercises.items[11].questions_zh",
+   "old": [
+    "小天：城市＿＿，土地＿＿，近的地方＿＿，去学校＿＿",
+    "小雨：城市＿＿，土地＿＿，近的地方＿＿，去学校＿＿",
+    "小云：城市＿＿，土地＿＿，近的地方＿＿，去学校＿＿"
+   ],
+   "new": [
+    "小天：城市＿＿，土地＿＿，近的地方＿＿，去学校＿＿",
+    "小雨：城市＿＿，土地＿＿，近的地方＿＿，去学校＿＿",
+    "小云：城市＿＿，土地＿＿，近的地方＿＿，去学校＿＿",
+    "小雨住的城市在澳洲的哪一边？靠山还是靠海？"
+   ]
+  },
+  {
+   "path": "exercises.items[11].answer",
+   "old": [
+    "悉尼，Gadigal 人的土地，海，坐车二十分钟",
+    "珀斯，Whadjuk Noongar 人的土地，大公园，走路十五分钟",
+    "达尔文，Larrakia 人的土地，学校，走路五分钟"
+   ],
+   "new": [
+    "悉尼，Gadigal 人的土地，海，坐车二十分钟",
+    "珀斯，Whadjuk Noongar 人的土地，大公园，走路十五分钟",
+    "达尔文，Larrakia 人的土地，学校，走路五分钟",
+    "在西边，靠海。"
+   ]
+  },
+  {
+   "path": "exercises.items[15].stem_en[1]",
+   "old": "It is a big city.",
+   "new": "It is a big city by the sea."
+  },
+  {
+   "path": "exercises.items[15].answer[1]",
+   "old": "墨尔本是一个大城市。",
+   "new": "墨尔本是一个靠海的大城市。"
+  },
+  {
+   "path": "exercises.items[15].answer_note",
+   "old": {
+    "zh": "参考答案。说出来就可以，不用写。",
+    "en": "Sample answers. This is spoken; children need not write it."
+   },
+   "new": {
+    "zh": "参考答案。说出来就可以，不用写。第二句用课文里的“靠海”，也可以说：“墨尔本是一个大城市，靠着大海。”",
+    "en": "Sample answers. This is spoken; children need not write it. For \"by the sea\" they can look back at 靠海 in the text; 墨尔本是一个大城市，靠着大海 is right too."
+   }
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，圈出“澳大利亚”“悉尼”“房子”“大楼”“分钟”，再读一遍。然后用“离”写一句：家里的人每天去的地方，离家远不远？",
+   "new": "读课文，圈出“靠海”“澳大利亚”“悉尼”“房子”“大楼”“分钟”，再读一遍。然后用“离”写一句：家里的人每天去的地方，离家远不远？"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text, circle 澳大利亚, 悉尼, 房子, 大楼 and 分钟, and read them again. Then write one sentence with 离: is the place someone at home goes to each day far from home?",
+   "new": "Read the text, circle 靠海, 澳大利亚, 悉尼, 房子, 大楼 and 分钟, and read them again. Then write one sentence with 离: is the place someone at home goes to each day far from home?"
+  }
+ ],
+ "approve_support": [
+  {
+   "character": "角",
+   "reason": "in 文化角, the name of the culture section; taught as a write character in B2U6"
+  }
+ ]
+}

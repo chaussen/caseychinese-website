@@ -1,0 +1,410 @@
+{
+ "unit": "B4U1",
+ "set": [
+  {
+   "path": "core_sentences[0]",
+   "old": {
+    "zh": "我希望将来能从事＿＿工作，因为＿＿。",
+    "pinyin": "Wǒ xīwàng jiānglái néng cóngshì __ gōngzuò, yīnwèi __.",
+    "en": "I hope to pursue a career in __ in the future because __.",
+    "pattern_note_en": "Formal career aspiration using 将来能从事……."
+   },
+   "new": {
+    "zh": "将来不是一天想出来的，而是一步一步走出来的。",
+    "pinyin": "Jiānglái bú shì yì tiān xiǎng chūlai de, érshì yí bù yí bù zǒu chūlai de.",
+    "en": "The future is not something you think up in a day; you get to it on foot, one step at a time.",
+    "pattern_note_en": "Correcting an idea with 不是……，而是……: 'not A but B'."
+   }
+  },
+  {
+   "path": "core_sentences[1]",
+   "old": {
+    "zh": "实现梦想不仅要有目标，还要脚踏实地地努力。",
+    "pinyin": "Shíxiàn mèngxiǎng bùjǐn yào yǒu mùbiāo, hái yào jiǎotàshídì de nǔlì.",
+    "en": "Realising a dream requires not only goals, but also steady effort.",
+    "pattern_note_en": "Correlative conjunction 不仅……，还……."
+   },
+   "new": {
+    "zh": "实现梦想，不仅要有大目标，还要有小计划。",
+    "pinyin": "Shíxiàn mèngxiǎng, bùjǐn yào yǒu dà mùbiāo, hái yào yǒu xiǎo jìhuà.",
+    "en": "To make a dream come true you need not only a big goal but also small plans.",
+    "pattern_note_en": "Adding a second, stronger point with 不仅……，还……: 'not only … but also …'."
+   }
+  },
+  {
+   "path": "core_sentences[2]",
+   "old": {
+    "zh": "遇到挑战的时候，我会先冷静下来，再想办法解决。",
+    "pinyin": "Yùdào tiǎozhàn de shíhou, wǒ huì xiān lěngjìng xiàlai, zài xiǎng bànfǎ jiějué.",
+    "en": "When facing a challenge, I calm down first and then find a way to solve it.",
+    "pattern_note_en": "Problem-solving sequence with 先……，再……."
+   },
+   "new": {
+    "zh": "只要你努力，就能一步一步走到你想去的地方。",
+    "pinyin": "Zhǐyào nǐ nǔlì, jiù néng yí bù yí bù zǒudào nǐ xiǎng qù de dìfang.",
+    "en": "As long as you work hard, you can get where you want to go, step by step.",
+    "pattern_note_en": "The one condition that is enough, with 只要……，就……: 'as long as …, then …'."
+   }
+  },
+  {
+   "path": "text.turns[6].line_zh",
+   "old": "画画和电脑放在一起，是在电脑上画画；再用电脑画动物、做动画，三样就在一起了。",
+   "new": "难道画画和电脑不能放在一起吗？你可以在电脑上画画，再用电脑画动物、做动画——三样就都在一起了。"
+  },
+  {
+   "path": "text.turns[9].line_zh",
+   "old": "很好。大的梦想，要有一个小的计划。一年以后，我们再一起看一看。记住，梦想可以很大，可是要从每天的小事做起。小事做多了，才能一步一步靠近梦想。还有一件事。你们很快就要选课了，那是你们第一次真正为自己做决定。有的人上大学，有的人先去学一门手艺——走得通的那一条，才是好路。这对你们来说是一个挑战。",
+   "new": "很好。梦想可以很大，可是要从每天的小事做起。实现梦想，不仅要有大目标，还要有小计划。一年以后，我们再一起看一看。还有一件事：十年级结束以前，你们就要选课了，那是你们第一次真正为自己做决定。有的人上大学，有的人先去学一门手艺——走得通的那一条，才是好路。这对你们来说是一个挑战。"
+  },
+  {
+   "path": "text.turns[6].line_pinyin",
+   "old": "Huà huà hé diànnǎo fàng zài yìqǐ, shì zài diànnǎo shàng huà huà; zài yòng diànnǎo huà dòngwù, zuò dònghuà, sān yàng jiù zài yìqǐ le.",
+   "new": "Nándào huà huà hé diànnǎo bù néng fàng zài yìqǐ ma? Nǐ kěyǐ zài diànnǎo shàng huà huà, zài yòng diànnǎo huà dòngwù, zuò dònghuà —— sān yàng jiù dōu zài yìqǐ le."
+  },
+  {
+   "path": "text.turns[9].line_pinyin",
+   "old": "Hěn hǎo. Dà de mèngxiǎng, yào yǒu yí gè xiǎo de jìhuà. Yì nián yǐhòu, wǒmen zài yìqǐ kàn yi kàn. Jìzhù, mèngxiǎng kěyǐ hěn dà, kěshì yào cóng měi tiān de xiǎo shì zuò qǐ. Xiǎo shì zuò duō le, cái néng yí bù yí bù kàojìn mèngxiǎng. Hái yǒu yí jiàn shì. Nǐmen hěn kuài jiù yào xuǎn kè le, nà shì nǐmen dì-yī cì zhēnzhèng wèi zìjǐ zuò juédìng. Yǒude rén shàng dàxué, yǒude rén xiān qù xué yì mén shǒuyì —— zǒu de tōng de nà yì tiáo, cái shì hǎo lù. Zhè duì nǐmen lái shuō shì yí gè tiǎozhàn.",
+   "new": "Hěn hǎo. Mèngxiǎng kěyǐ hěn dà, kěshì yào cóng měi tiān de xiǎoshì zuòqǐ. Shíxiàn mèngxiǎng, bùjǐn yào yǒu dà mùbiāo, hái yào yǒu xiǎo jìhuà. Yì nián yǐhòu, wǒmen zài yìqǐ kàn yi kàn. Hái yǒu yí jiàn shì: shí niánjí jiéshù yǐqián, nǐmen jiù yào xuǎn kè le, nà shì nǐmen dì-yī cì zhēnzhèng wèi zìjǐ zuò juédìng. Yǒude rén shàng dàxué, yǒude rén xiān qù xué yì mén shǒuyì —— zǒu de tōng de nà yì tiáo, cái shì hǎo lù. Zhè duì nǐmen lái shuō shì yí gè tiǎozhàn."
+  },
+  {
+   "path": "exercises.items[0].script_zh[1]",
+   "old": "我本来打算明年上大学，学电脑。",
+   "new": "我十二年级快要结束了。我本来打算明年上大学，学电脑。"
+  },
+  {
+   "path": "exercises.items[0].questions_en[0]",
+   "old": "What was the cousin’s first plan for next year?",
+   "new": "What year level is the cousin finishing, and what was his first plan for next year?"
+  },
+  {
+   "path": "exercises.items[0].answer[0]",
+   "old": "To go to university next year and study computing.",
+   "new": "He is finishing Year 12. His first plan was to go to university next year and study computing."
+  },
+  {
+   "path": "exercises.items[0].answer_note.zh",
+   "old": "每一小题都要答全：第2小题要有“上个月”“三个星期”“动物医院”和“最喜欢照顾动物”；第3小题要有“一年”“明年二月”，还有“以后再看要不要上大学”；第4小题两个人都要写。",
+   "new": "每一小题都要答全：第1小题要有“十二年级”；第2小题要有“上个月”“三个星期”“动物医院”和“最喜欢照顾动物”；第3小题要有“一年”“明年二月”，还有“以后再看要不要上大学”；第4小题两个人都要写。"
+  },
+  {
+   "path": "exercises.items[0].answer_note.en",
+   "old": "Mark every detail, as examiners do: Q2 needs last month, three weeks, the animal hospital and that he likes caring for animals most; Q3 needs one year, next February and that university is decided later; Q4 needs both people.",
+   "new": "Mark every detail, as examiners do: Q1 needs Year 12 as well as the plan; Q2 needs last month, three weeks, the animal hospital and that he likes caring for animals most; Q3 needs one year, next February and that university is decided later; Q4 needs both people."
+  },
+  {
+   "path": "exercises.items[1].answer[3]",
+   "old": "王老师说，梦想很大的时候，要从每天的小事做起，大的梦想要有一个小的计划。",
+   "new": "王老师说，梦想可以很大，可是要从每天的小事做起。实现梦想，不仅要有大目标，还要有小计划。"
+  },
+  {
+   "path": "exercises.items[1].answer_note.zh",
+   "old": "用完整的句子回答，不要只写几个词。第4小题写出“从每天的小事做起”就对；能加上“大的梦想，要有一个小的计划”更好。",
+   "new": "用完整的句子回答，不要只写几个词。第4小题写出“从每天的小事做起”就对；能加上“不仅要有大目标，还要有小计划”更好。"
+  },
+  {
+   "path": "exercises.items[1].answer_note.en",
+   "old": "Full sentences, not dot points. Q4 is correct with \"start from the small things every day\"; adding \"a big dream needs a small plan\" is better.",
+   "new": "Full sentences, not dot points. Q4 is correct with \"start from the small things every day\"; adding \"not only a big goal but also small plans\" is better."
+  },
+  {
+   "path": "exercises.items[2].answer_note.zh",
+   "old": "帮忙的部件：“努”“力”里的“力”（用力气）；“梦”下面的“夕”（晚上）；“选”的“辶”（和走路有关）；“择”“挑”的“扌”（用手拿）；“战”的“戈”（古代的一种兵器）；“望”里的“月”（看远处的月亮）；“将来”是“就要来”。学生说得出一个部件和意思的关系就可以。",
+   "new": "帮忙的部件：“努”“力”里的“力”（用力气）；“梦”下面的“夕”（晚上）；“选”的走之底（和走路有关）；“择”“挑”的提手旁（用手拿）；“战”的“戈”（古代的一种兵器）；“望”里的“月”（看远处的月亮）；“将来”是“就要来”。学生说得出一个部件和意思的关系就可以。"
+  },
+  {
+   "path": "exercises.items[6].passages",
+   "old": [
+    {
+     "label_zh": "通知",
+     "zh": [
+      "“我的未来”活动日",
+      "各位同学：",
+      "七月二十四日（星期五）下午是“我的未来”活动日。那天我们不在教室上课，而是去外面看一看别人怎么工作。四个活动都是一点开始：",
+      "一、动物医院（到四点）：照顾动物，还要搬东西。怕狗的同学请不要选。",
+      "二、电脑动画课（到三点）：不会画画没关系，可是要坐得住。",
+      "三、大学路的“一家人”饭馆（到四点半）：学做三个菜。要站很久，手也要快。",
+      "四、社区中心（到三点）：教小朋友读中文。说话要慢，要清楚。",
+      "每个人只能选一个。请先想一想自己的长处和短处，不要只跟着朋友选。选错了，七月十七日以前可以改一次。还没有主意的同学，请星期四中午来找我聊一聊。那天来晚十五分钟以上，就算没有参加。",
+      "高老师　七月十四日"
+     ]
+    },
+    {
+     "label_zh": "四个同学写的话",
+     "zh": [
+      "安娜：我最喜欢狗，打算将来当动物医生。可是那天三点半，我要去学校接弟弟。我常常教他中文，他说我说得很慢，每个字都听得清楚。",
+      "小海：我力气大，也不怕狗。短处是手很慢，也坐不住。",
+      "浩然：我爱做菜，手很快。短处是一看见狗就怕。",
+      "李文：我坐得住，对电脑很有兴趣，可是画得不好看。还有，我说话太快，小孩子常常听不懂。"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "label_zh": "通知",
+     "zh": [
+      "“我的未来”活动日",
+      "各位十年级同学：",
+      "七月二十四日（星期五）下午是“我的未来”活动日。那天我们不在教室上课，要去外面看一看别人怎么工作。这次只有十年级同学参加，九年级同学请等到明年。四个活动都是一点开始：",
+      "一、动物医院（到四点）：照顾动物，还要搬东西。怕狗的同学请不要选。",
+      "二、电脑动画课（到三点）：不会画画没关系，可是要坐得住。",
+      "三、大学路的“一家人”饭馆（到四点半）：学做三个菜。要站很久，手也要快。",
+      "四、社区中心（到三点）：教小朋友读中文。说话要慢，要清楚。",
+      "每个人只能选一个。请先想一想自己的长处和短处，不要只跟着朋友选。选错了，七月十七日以前可以改一次。还没有主意的同学，请星期四中午来找我聊一聊。那天来晚十五分钟以上，就算没有参加。",
+      "高老师　七月十四日"
+     ]
+    },
+    {
+     "label_zh": "四个同学写的话",
+     "zh": [
+      "安娜：我最喜欢狗，打算将来当动物医生。可是那天三点半，我要去学校接弟弟。我常常教他中文，他说我说得很慢，每个字都听得清楚。",
+      "小海：我力气大，也不怕狗。短处是手很慢，也坐不住。",
+      "浩然：我爱做菜，手很快。短处是一看见狗就怕。",
+      "李天：我坐得住，对电脑很有兴趣，可是画得不好看。还有，我说话太快，小孩子常常听不懂。"
+     ]
+    }
+   ]
+  },
+  {
+   "path": "exercises.items[6].questions_zh",
+   "old": [
+    "安娜最喜欢狗，为什么不能选动物医院？她选哪一个活动最合适？",
+    "小海、浩然和李文各选哪一个活动最合适？给每个人写一个理由。",
+    "有个同学选错了活动，还能改吗？没有主意的同学可以怎么做？",
+    "一个同学一点二十分才到，算不算参加了活动？通知里哪一句话告诉你？",
+    "你会选哪一个活动？说一说你的长处或者短处，写一两句话。"
+   ],
+   "new": [
+    "安娜最喜欢狗，为什么不能选动物医院？她选哪一个活动最合适？",
+    "小海、浩然和李天各选哪一个活动最合适？给每个人写一个理由。",
+    "有个同学选错了活动，还能改吗？没有主意的同学可以怎么做？",
+    "一个同学一点二十分才到，算不算参加了活动？通知里哪一句话告诉你？",
+    "小海的妹妹上九年级，她也想参加。这次可以吗？为什么？",
+    "你会选哪一个活动？说一说你的长处或者短处，写一两句话。"
+   ]
+  },
+  {
+   "path": "exercises.items[6].answer",
+   "old": [
+    "因为动物医院的活动四点才结束，她三点半要去接弟弟。她选社区中心最合适，因为三点就结束了，她说话又慢又清楚。",
+    "小海选动物医院，因为他力气大，也不怕狗。浩然选饭馆，因为他爱做菜，手也快。李文选电脑动画课，因为他坐得住，对电脑也有兴趣。",
+    "可以改一次，可是要在七月十七日以前改。没有主意的同学可以在星期四中午去找高老师聊一聊。",
+    "不算。通知里说：“来晚十五分钟以上，就算没有参加。”",
+    "我会选饭馆。我的长处不是会说话，而是手快，站一个下午也不觉得累。"
+   ],
+   "new": [
+    "因为动物医院的活动四点才结束，她三点半要去接弟弟。她选社区中心最合适，因为三点就结束了，她说话又慢又清楚。",
+    "小海选动物医院，因为他力气大，也不怕狗。浩然选饭馆，因为他爱做菜，手也快。李天选电脑动画课，因为他坐得住，对电脑也有兴趣。",
+    "可以改一次，可是要在七月十七日以前改。没有主意的同学可以在星期四中午去找高老师聊一聊。",
+    "不算。通知里说：“来晚十五分钟以上，就算没有参加。”",
+    "这次不可以，因为只有十年级同学参加。她要等到明年。",
+    "我会选饭馆。我不太会说话，可是手快，站一个下午也不觉得累。"
+   ]
+  },
+  {
+   "path": "exercises.items[6].answer_note.zh",
+   "old": "第1、第2小题的理由要从两篇里来：通知里的要求，加上同学自己写的长处、短处或者时间。第2小题三个人都要写。第5小题答案不唯一，要说出一个长处或者短处，和选的活动对得上。",
+   "new": "第1、第2小题的理由要从两篇里来：通知里的要求，加上同学自己写的长处、短处或者时间。第2小题三个人都要写。第6小题答案不唯一，要说出一个长处或者短处，和选的活动对得上。"
+  },
+  {
+   "path": "exercises.items[6].answer_note.en",
+   "old": "In Q1 and Q2 the reasons join both texts: what the notice asks for, and the strength, weak point or time the student gives. Q2 needs all three students. Q5 is open: a strength or weak point that fits the activity chosen.",
+   "new": "In Q1 and Q2 the reasons join both texts: what the notice asks for, and the strength, weak point or time the student gives. Q2 needs all three students. Q6 is open: a strength or weak point that fits the activity chosen."
+  },
+  {
+   "path": "exercises.items[7].script_zh[1]",
+   "old": "第一，不是去大学路的那一家，而是去火车站旁边的新店。第二，时间短了半个小时，还是一点开始，可是四点就结束。",
+   "new": "第一，地方改了。大学路的那一家这个月不开，你们去火车站旁边的新店。"
+  },
+  {
+   "path": "exercises.items[7].answer[0]",
+   "old": "地方改了：不是去大学路的那一家，而是去火车站旁边的新店。时间也改了：四点结束，不是四点半。",
+   "new": "地方改了：大学路的那一家这个月不开，要去火车站旁边的新店。时间也改了：四点结束，不是四点半。"
+  },
+  {
+   "path": "exercises.items[8].answer_note.zh",
+   "old": "参考答案。第3句也可以说“……，是吧？”。第4句是反问句，不用回答，意思是“大家都想”。第5句不是直接问，句子最后用句号，不用问号。",
+   "new": "参考答案。第3句也可以说“……，是吧？”。第4句是反问句，不用回答，意思是“大家都想”；课文里王老师也这样问过：“难道画画和电脑不能放在一起吗？”第5句不是直接问，句子最后用句号，不用问号。"
+  },
+  {
+   "path": "exercises.items[8].answer_note.en",
+   "old": "Sample answers. Sentence 3 may also end ……，是吧？. Sentence 4 is a rhetorical question that expects no answer: it means everyone does. Sentence 5 is an indirect question, so it ends with a full stop, not a question mark.",
+   "new": "Sample answers. Sentence 3 may also end ……，是吧？. Sentence 4 is a rhetorical question that expects no answer: it means everyone does. Ms Wang asks one in the text too: 难道画画和电脑不能放在一起吗？ Sentence 5 is an indirect question, so it ends with a full stop, not a question mark."
+  },
+  {
+   "path": "exercises.items[11].prompt_zh",
+   "old": "读一读王老师小时候的故事，再想一想她在课文里说的话。用英文回答问题。",
+   "new": "第7题的高老师，年轻的时候走过一条不一样的路。读一读她的故事，再想一想王老师在课文里说的话。用英文回答问题。"
+  },
+  {
+   "path": "exercises.items[11].prompt_en",
+   "old": "Read this passage about Ms Wang when she was young, and think about what she says in the text. Answer in English.",
+   "new": "Ms Gao, from item 7, took a different path when she was young. Read her story, and think about what Ms Wang says in the text. Answer in English."
+  },
+  {
+   "path": "exercises.items[11].passages",
+   "old": [
+    {
+     "label_zh": "短文《王老师的两条路》",
+     "zh": [
+      "王老师小时候的梦想不是做老师。她对我们说，她八岁的时候，最想当的是画家。家里人也希望她当画家。那时候家里没有很多钱，可是妈妈每年都给她买一大沓画纸。她一天画一个小时，画树、画鸟，也画她家门口的那条路。",
+      "后来她上了大学，选的不是画画，是中文。为什么？她说：“因为我后来发现，我最喜欢的不是画画，而是把心里的东西给别人看。画是一条路，教也是一条路，两条路都走得通。”"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "label_zh": "短文《高老师的面包》",
+     "zh": [
+      "高老师教十年级，可是她的第一个工作不是老师。十二年级结束的时候，同学们都在选大学，她没有跟着选，去了一家面包店学做面包。爸爸希望她上大学，心里不太高兴。可是面包店早上四点就开始工作，那时候没有公交车，爸爸每天开车送她去，送了一年。",
+      "她在那家店里工作了六年，手艺很好。后来店里来了几个年轻人，她教他们做面包。她发现，看到别人学会了，她比自己做好了还高兴。二十四岁那年，她做了一个新的选择：一边工作，一边上大学，学了五年才当上老师。",
+      "有学生问她：“您早一点上大学，不是更快吗？”高老师说：“快是快，可是没有那六年，我就不知道自己真正喜欢什么。”现在，每年十年级结束的那一天，她都做面包给全班吃。"
+     ]
+    }
+   ]
+  },
+  {
+   "path": "exercises.items[11].questions_en",
+   "old": [
+    "What did Ms Wang most want to be when she was eight? How did her family support her? Give two details.",
+    "What did she choose to study at university, and what reason does she give?",
+    "Explain in your own words what she means by “两条路都走得通”.",
+    "In the text, Ms Wang gives the class advice about choosing a path. Choose one piece of her advice and show how her own story matches it, with a detail from each text."
+   ],
+   "new": [
+    "What did Ms Gao do at the end of Year 12? How did her father feel about it, and how did he help her?",
+    "What new choice did she make at twenty-four, and what had she found out about herself?",
+    "Explain in your own words what she means by “快是快，可是……”.",
+    "In the text, Ms Wang gives the class advice about choosing a path. Choose one piece of her advice and show how Ms Gao’s story matches it, with a detail from each text."
+   ]
+  },
+  {
+   "path": "exercises.items[11].answer",
+   "old": [
+    "A painter. Her family also hoped she would be a painter, and although they did not have much money, her mother bought her a big stack of drawing paper every year.",
+    "Chinese. She found that what she liked most was not painting but showing other people what was in her heart.",
+    "Both paths can lead somewhere: painting and teaching are both ways of showing people what is in your heart, so neither choice is wrong.",
+    "Example: in the text she says that only the path that works for you is a good path, and that you go far only if you choose what you want to do. Her own story matches: she changed from painting to Chinese when she found what she really liked, and she says both paths work."
+   ],
+   "new": [
+    "Her classmates were choosing universities, but she went to a bakery to learn to make bread. Her father had hoped she would go to university and was not very happy, but work started at four in the morning when there were no buses, so he drove her there every day for a year.",
+    "She went to university while she kept working, and after five years she became a teacher. Teaching the young people at the bakery, she had found that seeing others learn made her happier than doing the job well herself.",
+    "Going to university earlier would indeed have been quicker, but it would not have been better for her: without the six years at the bakery she would not have found out what she really liked.",
+    "Example: in the text Ms Wang says that some people go to university and some learn a trade first, and that the road that works for you is the good one. Ms Gao’s story matches: she learnt to make bread first, went to university at twenty-four, and that road took her to the job she really likes."
+   ]
+  },
+  {
+   "path": "exercises.items[11].answer_note",
+   "old": {
+    "zh": "看两点：第一，细节写全（第1小题：画家、家里人也希望、没有很多钱、每年一大沓画纸）；第二，第4小题两篇都要用上，一篇一个细节。意思对就可以，不要逐字翻译。",
+    "en": "Mark two things: complete details (Q1: painter, family hoped so too, little money, a big stack of paper every year), and in Q4 a detail from each text. Credit meaning, not word-for-word translation."
+   },
+   "new": {
+    "zh": "看两点：第一，细节写全（第1小题：去面包店学做面包；爸爸希望她上大学，不太高兴；早上四点、没有公交车、每天开车送她、送了一年）；第二，第4小题两篇都要用上，一篇一个细节。用王老师的别的话也可以，例如“将来是一步一步走出来的”“选择你自己愿意做的事”。意思对就可以，不要逐字翻译。",
+    "en": "Mark two things: complete details (Q1: the bakery; her father hoped for university and was not very happy; four in the morning, no buses, he drove her every day for a year), and in Q4 a detail from each text. Other advice from Ms Wang also works, for example that you get to the future step by step, or that you should choose what you are willing to do. Credit meaning, not word-for-word translation."
+   }
+  },
+  {
+   "path": "exercises.items[12].answer[0]",
+   "old": "他的意思是：他不是不上大学了，而是先学一年照顾动物，以后再决定要不要上大学。",
+   "new": "他没有说以后都不上大学。他想先学一年照顾动物，以后再决定要不要上。"
+  },
+  {
+   "path": "exercises.items[17].prompt_zh",
+   "old": "写《我的半年计划》（80到100个字），贴在你房间的门上：写一个目标、每个星期要做的三件事、哪一天看一看做得怎么样，还有谁会帮你。",
+   "new": "写《我的半年计划》（150到180个字），贴在你房间的门上。要写清楚：你的目标、为什么选这个目标、每个星期要做的三件事、哪一天看一看做得怎么样、没做到怎么办，还有谁会帮你。"
+  },
+  {
+   "path": "exercises.items[17].prompt_en",
+   "old": "Write \"My plan for the next six months\" (80 to 100 characters) to stick on your bedroom door: one goal, three things to do each week, the date you will check how it is going, and who will help you.",
+   "new": "Write \"My plan for the next six months\" (150 to 180 characters) to stick on your bedroom door. Make clear: your goal, why you chose it, three things to do each week, the date you will check how it is going, what you will do if you have not managed it, and who will help you."
+  },
+  {
+   "path": "exercises.items[17].stem_zh",
+   "old": [
+    "我的半年计划",
+    "我的目标：……",
+    "每个星期我要做三件事：一、……；二、……；三、……。",
+    "……月……日，我要看一看做得怎么样。",
+    "……会帮我，因为……"
+   ],
+   "new": [
+    "我的半年计划",
+    "我的目标：……",
+    "我选这个目标，是因为……",
+    "每个星期我要做三件事：一、……；二、……；三、……。",
+    "……月……日，我要看一看做得怎么样。",
+    "要是没做到，我就……",
+    "……会帮我，因为……"
+   ]
+  },
+  {
+   "path": "exercises.items[17].answer",
+   "old": [
+    "我的半年计划。我的目标：六月以前读完一本中文小说。每个星期我要做三件事：一、读一个小时；二、把不会的字记在本子上；三、星期六跟王老师说一说读到了什么。三月一日，我要看一看做得怎么样。小红会帮我实现这个目标，因为她读过这本书。"
+   ],
+   "new": [
+    "我的半年计划。我的目标：十年级结束以前，读完一本中文小说。我选这个目标，是因为我说中文说得不错，可是读得很慢，我想把这个短处变成长处。每个星期我要做三件事：一、读三次，一次二十分钟；二、把不会的字记在本子上；三、星期天给奶奶讲一讲我读到了什么。九月一日，我要看一看读了多少。要是还没读到一半，我就每天多读十分钟。奶奶会帮我，因为她也想知道故事后来怎么样了。"
+   ]
+  },
+  {
+   "path": "exercises.items[17].answer_note",
+   "old": {
+    "zh": "开放题。看四样：目标说得清楚；三件事每个星期都能做；有日子；有帮你的人和理由。字数在80到100字之间。",
+    "en": "Open task. Check four things: a clear goal, three actions that can be done weekly, a check date, and a helper with a reason. 80 to 100 characters."
+   },
+   "new": {
+    "zh": "开放题。看六样：目标说得清楚；选这个目标的理由是自己的；三件事每个星期都能做；有看一看的日子；没做到的时候有办法，不只是说“更努力”；有帮你的人和理由。字数在150到180字之间。",
+    "en": "Open task. Check six things: a clear goal, a personal reason for choosing it, three actions that can be done weekly, a check date, a real way forward if the goal is not met (more than \"try harder\"), and a helper with a reason. 150 to 180 characters."
+   }
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[2]",
+   "old": "其实，我八岁的时候，梦想并不是当老师，而是当画家。那时候家里条件一般，但妈妈每年还是会给我买一大沓画纸，我几乎每天晚上都要画很久。到了大学，我却没有选美术，而是选了中文。因为我后来发现，自己最喜欢的不是画画这件事本身，而是把心里的想法表达出来，让别人看见。画是一条路，教也是一条路，两条路其实都走得通。",
+   "new": "其实，我八岁的时候最想当的是画家，从来没想过要当老师。那时候家里条件一般，但妈妈每年还是会给我买一大沓画纸，我几乎每天晚上都要画很久。到了大学，我却没有选美术，选了中文。因为我后来发现，自己最喜欢的不是画画这件事本身，而是把心里的想法表达出来，让别人看见。画是一条路，教也是一条路，两条路其实都走得通。"
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[3]",
+   "old": "大学毕业以后，我也绕过不少弯路：在饭馆打过工，在书店卖过书，也教过小朋友画画。直到三十岁那年，我才真正站上中文课堂的讲台。我的将来并不是一天就定下来的，而是一步一步选出来的。大二时，我一度觉得中文太难，差点换专业。当时我的老师告诉我：“难的东西，学会了才是你的。”这句话我一直记到现在，今天也想送给你们。",
+   "new": "大学毕业以后，我也绕过不少弯路：在饭馆打过工，在书店卖过书，也教过小朋友画画。直到三十岁那年，我才真正站上中文课堂的讲台。我的将来，就是这样一步一步选出来的。大二时，我一度觉得中文太难，差点换专业。当时我的老师告诉我：“难的东西，学会了才是你的。”这句话我一直记到现在，今天也想送给你们。"
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[4]",
+   "old": "我的书房里至今还放着小时候的一大本画册。它不是没用的过去，而是我将来的一半。记住：你认真学过的东西，没有一样会白费。",
+   "new": "我的书房里至今还放着小时候的一大本画册。别人看它是旧东西，我看它是我将来的一半。记住：你认真学过的东西，没有一样会白费。"
+  },
+  {
+   "path": "i_can.statements[3].zh",
+   "old": "我读得懂一张活动通知，知道哪个活动适合谁；也读得懂“长处”“短处”“打算”“主意”这些词。",
+   "new": "我读得懂一张活动通知，知道哪个活动适合谁；也读得懂“长处”“短处”“打算”“主意”“结束”这些词。"
+  },
+  {
+   "path": "i_can.statements[3].en",
+   "old": "I can read an activity notice and work out which activity suits whom, and I can read words such as 长处, 短处, 打算 and 主意.",
+   "new": "I can read an activity notice and work out which activity suits whom, and I can read words such as 长处, 短处, 打算, 主意 and 结束."
+  },
+  {
+   "path": "take_home.tracks[1].days[0].task_zh",
+   "old": "读课文，找出王老师给大家出的主意，至少找三个，在下面画线。再圈出“打算”“长处”“短处”“不错”，每个词读一读。",
+   "new": "读课文，找出王老师给大家出的主意，至少找三个，在下面画线。再圈出“打算”“长处”“短处”“不错”“年级”“结束”，每个词读一读。"
+  },
+  {
+   "path": "take_home.tracks[1].days[0].task_en",
+   "old": "Read the text and underline at least three pieces of advice Ms Wang gives the class. Then circle 打算, 长处, 短处 and 不错, and read each word aloud.",
+   "new": "Read the text and underline at least three pieces of advice Ms Wang gives the class. Then circle 打算, 长处, 短处, 不错, 年级 and 结束, and read each word aloud."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "结束",
+   "pinyin": "jiéshù",
+   "meaning_en": "to end; to finish",
+   "tier": "core"
+  },
+  {
+   "word": "年级",
+   "pinyin": "niánjí",
+   "meaning_en": "year level at school",
+   "tier": "core"
+  }
+ ]
+}

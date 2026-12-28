@@ -1,0 +1,187 @@
+{
+ "unit": "B3U2",
+ "set": [
+  {
+   "path": "exercises.items[0].prompt_zh",
+   "old": "健康餐盘。先连一连，再在餐盘的图上找到每一样东西：要多吃的，在旁边写“多”；要少吃的，写“少”；不多不少的，写“中”。",
+   "new": "健康餐盘。先连一连，再在本子上画一个大盘子，把这八样东西都写上去，在每一样旁边写一个字：要多吃的，写“多”；要少吃的，写“少”；不多不少的，写“中”。"
+  },
+  {
+   "path": "exercises.items[0].prompt_en",
+   "old": "A healthy plate. Match each word to its meaning, then find each food on the healthy-plate picture: write 多 beside what to eat more of, 少 beside what to eat less of, and 中 beside what to eat in moderate amounts.",
+   "new": "A healthy plate. Match each word to its meaning. Then draw a big plate in your notebook, write all eight foods on it, and beside each one write 多 for what to eat more of, 少 for what to eat less of, and 中 for what to eat in moderate amounts."
+  },
+  {
+   "path": "exercises.items[0].answer_note.zh",
+   "old": "多：蔬菜、水果、米饭；中：鱼、肉、牛奶；少：零食、糖。米饭写“多”或“中”都可以。餐盘上蔬菜和水果最多，差不多一半。",
+   "new": "多：蔬菜、水果、米饭；中：鱼、肉、牛奶；少：零食、糖。米饭写“多”或“中”都可以。画盘子的时候，蔬菜和水果占的地方最大，差不多一半。"
+  },
+  {
+   "path": "exercises.items[0].answer_note.en",
+   "old": "多: vegetables, fruit, rice; 中: fish, meat, milk; 少: snacks and sugar. Accept 多 or 中 for rice. On the plate, vegetables and fruit take up about half.",
+   "new": "多: vegetables, fruit, rice; 中: fish, meat, milk; 少: snacks and sugar. Accept 多 or 中 for rice. On the drawn plate, vegetables and fruit should take up about half."
+  },
+  {
+   "path": "exercises.items[2].prompt_zh",
+   "old": "四个地方的早饭。老师读四个小朋友说的话，读两遍。在表里写下每个人早上吃什么、喝什么。最后用“一般来说，……的小朋友早上……”说一句。",
+   "new": "四个地方的早饭。老师读四个小朋友说的话，读两遍。把每个人早上吃什么、喝什么写下来。最后用“一般来说，……的小朋友早上……”说一句。"
+  },
+  {
+   "path": "exercises.items[2].prompt_en",
+   "old": "Breakfast in four places. Your teacher reads what four children say, twice. In the table write what each one eats and drinks. Finally say one sentence with 一般来说，……的小朋友早上…….",
+   "new": "Breakfast in four places. Your teacher reads what four children say, twice. Write down what each one eats and drinks. Finally say one sentence with 一般来说，……的小朋友早上……."
+  },
+  {
+   "path": "exercises.items[2].script_zh[0]",
+   "old": "我叫小东，住在北京。我早上常常吃包子，喝一碗热豆浆。",
+   "new": "我叫小星，住在北京。我早上常常吃包子，喝一碗热豆浆。"
+  },
+  {
+   "path": "exercises.items[2].questions_zh[0]",
+   "old": "小东早上吃什么？喝什么？",
+   "new": "小星早上吃什么？喝什么？"
+  },
+  {
+   "path": "exercises.items[4].prompt_zh",
+   "old": "习惯小医生。看六张图，每张图写一句话：用“……得……”说他们怎么做，再说对身体好不好，为什么。",
+   "new": "习惯小医生。读一读六个人的习惯，给每个人写完一句话：用“……得……”说他们怎么做，再说对身体好不好，为什么。"
+  },
+  {
+   "path": "exercises.items[4].prompt_en",
+   "old": "Habit doctor. Look at the six pictures and write one sentence for each: say how the person does it with ……得……, then whether it is good for the body and why.",
+   "new": "Habit doctor. Read about six people's habits and finish the sentence for each: say how the person does it with ……得……, then whether it is good for the body and why."
+  },
+  {
+   "path": "exercises.items[4].stem_zh",
+   "old": [
+    "（图一：吃饭）他吃得＿＿，对身体＿＿，因为＿＿。",
+    "（图二：睡觉）她睡得＿＿，对身体＿＿，因为＿＿。",
+    "（图三：喝甜饮料）他喝得＿＿，对身体＿＿，因为＿＿。",
+    "（图四：跑步）她跑得＿＿，对身体＿＿，因为＿＿。",
+    "（图五：吃蔬菜）他吃得＿＿，对身体＿＿，因为＿＿。",
+    "（图六：吃零食）她吃得＿＿，对身体＿＿，因为＿＿。"
+   ],
+   "new": [
+    "他五分钟就吃完了午饭。他吃得＿＿，对身体＿＿，因为＿＿。",
+    "她天天晚上十二点才睡觉。她睡得＿＿，对身体＿＿，因为＿＿。",
+    "他早上、中午、晚上都喝甜饮料。他喝得＿＿，对身体＿＿，因为＿＿。",
+    "她跑步的时候，同学们都跟不上她。她跑得＿＿，对身体＿＿，因为＿＿。",
+    "他天天吃蔬菜，饭后还吃水果。他吃得＿＿，对身体＿＿，因为＿＿。",
+    "她一个下午吃了五包零食。她吃得＿＿，对身体＿＿，因为＿＿。"
+   ]
+  },
+  {
+   "path": "exercises.items[4].answer",
+   "old": [
+    "他吃得太快，对身体不好，因为吃得太快，胃会不舒服。",
+    "她睡得太晚，对身体不好，因为第二天上课会很累。",
+    "他喝得太多，对身体不好，因为甜饮料里糖很多。",
+    "她跑得很快，对身体很好，因为运动让身体健康。",
+    "他吃得很多，对身体很好，因为蔬菜有很多营养。",
+    "她吃得太多，对身体不好，因为零食里油多、盐多。"
+   ],
+   "new": [
+    "他吃得太快，对身体不好，因为胃会不舒服。",
+    "她睡得太晚，对身体不好，因为第二天上课会很累。",
+    "他喝得太多，对身体不好，因为甜饮料里糖很多。",
+    "她跑得很快，对身体很好，因为运动让身体健康。",
+    "他吃得很健康，对身体很好，因为蔬菜和水果有很多营养。",
+    "她吃得太多，对身体不好，因为零食里油多、盐多。"
+   ]
+  },
+  {
+   "path": "exercises.items[4].answer_note.zh",
+   "old": "参考答案。“得”后面要有一个说怎么样的词（太快、很多、太晚）；“因为”后面说一个原因。",
+   "new": "参考答案。“得”后面要有一个说怎么样的词（太快、太晚、很健康）；“因为”后面说一个原因。"
+  },
+  {
+   "path": "exercises.items[4].answer_note.en",
+   "old": "Sample answers. After 得 there must be a word saying how (太快, 很多, 太晚); after 因为, one reason.",
+   "new": "Sample answers. After 得 there must be a word saying how (太快, 太晚, 很健康); after 因为, one reason."
+  },
+  {
+   "path": "exercises.items[6].prompt_zh",
+   "old": "厨房里的动作。看图上的手在做什么，把动作和东西连起来，再说给同桌听，例如“洗蔬菜”。",
+   "new": "厨房里的动作。先看老师做六个动作，猜一猜每个动作是什么意思。再把动作和东西连起来，一边做动作，一边说给同桌听，例如“洗蔬菜”。"
+  },
+  {
+   "path": "exercises.items[6].prompt_en",
+   "old": "Kitchen actions. Look at what the hands are doing in the pictures, match each action to the food it goes with, and say the phrase to your partner, for example 洗蔬菜.",
+   "new": "Kitchen actions. First watch your teacher act out the six actions and guess what each one means. Then match each action to the food it goes with, and act it out as you say the phrase to your partner, for example 洗蔬菜."
+  },
+  {
+   "path": "exercises.items[6].answer_note.zh",
+   "old": "每个动作连一样东西，说得通的都算对（例如“洗西红柿”“切蔬菜”“煮鸡蛋”“炒面条”）；只有“拌水果沙拉”“放一点儿盐”只能这样连。连完以后两个人比一比，说一说谁的搭配更常说。",
+   "new": "老师先一边说“洗、切、炒、煮、拌、放”，一边用手做动作。每个动作连一样东西，说得通的都算对（例如“洗西红柿”“切蔬菜”“煮鸡蛋”“炒面条”）；只有“拌水果沙拉”“放一点儿盐”只能这样连。连完以后两个人比一比，说一说谁的搭配更常说。"
+  },
+  {
+   "path": "exercises.items[6].answer_note.en",
+   "old": "Each action links to one food; any pairing that makes sense is right (for example 洗西红柿, 切蔬菜, 煮鸡蛋, 炒面条); only 拌水果沙拉 and 放一点儿盐 are fixed. Afterwards partners compare and say whose pairs are the more usual ones. 洗 wash, 切 cut, 炒 stir-fry, 煮 boil, 拌 mix, 放 put in.",
+   "new": "First say and mime the six verbs. Each action links to one food; any pairing that makes sense is right (for example 洗西红柿, 切蔬菜, 煮鸡蛋, 炒面条); only 拌水果沙拉 and 放一点儿盐 are fixed. Afterwards partners compare and say whose pairs are the more usual ones. 洗 wash, 切 cut, 炒 stir-fry, 煮 boil, 拌 mix, 放 put in."
+  },
+  {
+   "path": "exercises.items[9].questions_zh[1]",
+   "old": "看六张图，按做法的次序排一排。",
+   "new": "每一步画一张小图，一共六张，不写号码。打乱以后给同桌，请同桌按做法的次序排一排。"
+  },
+  {
+   "path": "exercises.items[9].answer_note.zh",
+   "old": "第5小题说出意思就可以：菜谱不说自己的事，每一步都很短，一看就知道下一步做什么。",
+   "new": "第2小题画得简单一点儿就行，看图的人排得对，就说明画清楚了。第5小题说出意思就可以：菜谱不说自己的事，每一步都很短，一看就知道下一步做什么。"
+  },
+  {
+   "path": "exercises.items[9].answer_note.en",
+   "old": "Q5: credit the idea that a recipe tells no story about the writer; each step is short and says what to do next.",
+   "new": "Q2: quick sketches will do; if the partner can put them in order, they are clear enough. Q5: credit the idea that a recipe tells no story about the writer; each step is short and says what to do next."
+  },
+  {
+   "path": "exercises.items[10].prompt_zh",
+   "old": "看做菜节目。这次不是读菜谱（第10题），是听。老师读一个做菜节目，读两遍。在空白的菜谱卡上写下材料和步骤。写好以后跟同桌对一对，看谁写得全。",
+   "new": "看做菜节目。这次不是读菜谱（第10题），是听。老师读一个做菜节目，读两遍。在下面的菜谱卡上写下材料和步骤。写好以后跟同桌对一对，看谁写得全。"
+  },
+  {
+   "path": "exercises.items[10].prompt_en",
+   "old": "A cooking show. This time you hear it rather than read a recipe (item 10). Your teacher reads a cooking show, twice. Write the ingredients and the steps on a blank recipe card. Then compare cards with your partner: whose is complete?",
+   "new": "A cooking show. This time you hear it rather than read a recipe (item 10). Your teacher reads a cooking show, twice. Write the ingredients and the steps on the recipe card below. Then compare cards with your partner: whose is complete?"
+  },
+  {
+   "path": "exercises.items[15].prompt_zh",
+   "old": "回小文的短信。小文生病了，两天没来上课。读一读他的短信，写四五句话回他：先问他怎么样，再说吃什么、喝什么对胃好，告诉他学校里的一件事，最后约他病好了一起做什么。",
+   "new": "回小文的短信。小文生病了，两天没来上课。读一读她的短信，写四五句话回她：先问她怎么样，再说吃什么、喝什么对胃好，告诉她学校里的一件事，最后约她病好了一起做什么。"
+  },
+  {
+   "path": "exercises.items[15].prompt_en",
+   "old": "Reply to Xiaowen. He is ill and has missed two days of school. Read his text message and write four or five sentences back: ask how he is, say what is good for his stomach to eat and drink, tell him one thing that happened at school, and arrange something to do together when he is better.",
+   "new": "Reply to Xiaowen. She is ill and has missed two days of school. Read her text message and write four or five sentences back: ask how she is, say what is good for her stomach to eat and drink, tell her one thing that happened at school, and arrange something to do together when she is better."
+  },
+  {
+   "path": "exercises.items[15].answer_note.zh",
+   "old": "参考答案。看四样：有问候；吃的、喝的跟小文的短信对得上（他胃不舒服，不要叫他吃油多的、喝冷饮料）；说了学校里的一件事；最后约了一件事。",
+   "new": "参考答案。看四样：有问候；吃的、喝的跟小文的短信对得上（她胃不舒服，不要叫她吃油多的、喝冷饮料）；说了学校里的一件事；最后约了一件事。"
+  },
+  {
+   "path": "exercises.items[15].answer_note.en",
+   "old": "Sample answer. Check four things: a greeting that asks how he is; food and drink that fit what he wrote (his stomach is upset, so nothing oily and no cold drinks); one piece of school news; and a plan at the end.",
+   "new": "Sample answer. Check four things: a greeting that asks how she is; food and drink that fit what she wrote (her stomach is upset, so nothing oily and no cold drinks); one piece of school news; and a plan at the end."
+  },
+  {
+   "path": "exercises.items[19].answer[0]",
+   "old": "菜名：水果沙拉。材料：苹果一个，香蕉一根，草莓十颗，酸奶一杯。做法：一、先洗水果。二、再切苹果和香蕉。三、然后放在大碗里，倒上酸奶，拌一拌。四、最后放一颗草莓在上面。健康小提示：早上吃水果沙拉很好，因为水果有很多营养，酸奶也对身体好。",
+   "new": "菜名：水果沙拉。材料：苹果一个，香蕉一根，草莓十颗，酸奶一杯。做法：一、先洗水果。二、再切苹果和香蕉。三、然后放在大碗里，倒上酸奶，拌一拌。四、最后放一颗草莓在上面。健康小提示：早上吃水果沙拉很好，因为水果有很多营养，酸奶对身体也好。"
+  },
+  {
+   "path": "exercises.items[20].prompt_zh",
+   "old": "做菜节目（三分钟左右）。小组一起做第20题的菜，一边做一边说。每个人至少说一步，一边说一边做动作或者给大家看。看节目的同学在空白菜谱卡上写下材料和步骤，最后问一个问题。",
+   "new": "做菜节目（三分钟左右）。小组一起做第20题的菜，一边做一边说。每个人至少说一步，一边说一边做动作或者给大家看。看节目的同学在菜谱卡（跟第11题的一样）上写下材料和步骤，最后问一个问题。"
+  },
+  {
+   "path": "exercises.items[20].prompt_en",
+   "old": "Cooking show (about three minutes). Your group makes the dish from item 20, explaining as you go. Each member says at least one step, acting or showing each one. The audience fills in a blank recipe card and asks one question at the end.",
+   "new": "Cooking show (about three minutes). Your group makes the dish from item 20, explaining as you go. Each member says at least one step, acting or showing each one. The audience writes down the ingredients and steps on a recipe card like the one in item 11 and asks one question at the end."
+  }
+ ],
+ "notes": [
+  "No pictures in Book 3: items 1, 5, 7 and 10 (Q2) now work from words, the teacher's actions or the students' own drawings.",
+  "Item 16: 小文 is a girl (B2U2). Item 3: the boy in Beijing is now 小星, because 小东 is a classmate in Melbourne (item 22 and later units)."
+ ]
+}

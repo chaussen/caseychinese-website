@@ -1,0 +1,263 @@
+{
+ "unit": "B1U8",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[1]",
+   "old": "门上有红春联，门口有两个大红灯笼，家里很热闹。",
+   "new": "门上有红春联，门口挂了两个大红灯笼，家里很热闹。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[1]",
+   "old": "Mén shàng yǒu hóng chūnlián, ménkǒu yǒu liǎng gè dà hóng dēnglong, jiā lǐ hěn rènao.",
+   "new": "Mén shàng yǒu hóng chūnlián, ménkǒu guà le liǎng gè dà hóng dēnglong, jiā lǐ hěn rènao."
+  },
+  {
+   "path": "text.after_tasks[0].zh",
+   "old": "门口有几个红灯笼？",
+   "new": "门口挂了几个红灯笼？"
+  },
+  {
+   "path": "text.after_tasks[0].en",
+   "old": "How many red lanterns are at the door?",
+   "new": "How many red lanterns are hanging at the door?"
+  },
+  {
+   "path": "exercises.items[0].script_zh[0]",
+   "old": "门上有红春联，门口有两个大红灯笼。",
+   "new": "门上有红春联，门口挂了两个大红灯笼。"
+  },
+  {
+   "path": "exercises.items[5].script_zh",
+   "old": [
+    "快来看烟花！",
+    "我们一起包饺子。",
+    "给我一个红包！",
+    "请您喝茶。",
+    "到门口来！",
+    "过年好！"
+   ],
+   "new": [
+    "快来看烟花！",
+    "我们一起包饺子。",
+    "给我一个红包！",
+    "我们挂灯笼吧！",
+    "请您喝茶。",
+    "到门口来！",
+    "过年好！"
+   ]
+  },
+  {
+   "path": "exercises.items[5].options",
+   "old": [
+    "给我一个红包！",
+    "到门口来！",
+    "快来看烟花！",
+    "过年好！",
+    "我们一起包饺子。",
+    "请您喝茶。"
+   ],
+   "new": [
+    "给我一个红包！",
+    "到门口来！",
+    "快来看烟花！",
+    "我们挂灯笼吧！",
+    "过年好！",
+    "我们一起包饺子。",
+    "请您喝茶。"
+   ]
+  },
+  {
+   "path": "exercises.items[5].options_pinyin",
+   "old": [
+    "Gěi wǒ yí gè hóngbāo!",
+    "Dào ménkǒu lái!",
+    "Kuài lái kàn yānhuā!",
+    "Guònián hǎo!",
+    "Wǒmen yìqǐ bāo jiǎozi.",
+    "Qǐng nín hē chá."
+   ],
+   "new": [
+    "Gěi wǒ yí gè hóngbāo!",
+    "Dào ménkǒu lái!",
+    "Kuài lái kàn yānhuā!",
+    "Wǒmen guà dēnglong ba!",
+    "Guònián hǎo!",
+    "Wǒmen yìqǐ bāo jiǎozi.",
+    "Qǐng nín hē chá."
+   ]
+  },
+  {
+   "path": "exercises.items[5].answer",
+   "old": [
+    "看烟花",
+    "包饺子",
+    "给红包",
+    "喝茶",
+    "走到门口",
+    "说“过年好！”"
+   ],
+   "new": [
+    "看烟花",
+    "包饺子",
+    "给红包",
+    "挂灯笼",
+    "喝茶",
+    "走到门口",
+    "说“过年好！”"
+   ]
+  },
+  {
+   "path": "exercises.items[5].answer_note.zh",
+   "old": "老师先读一张，做一遍。读的同学自己选卡片，做的同学不看书。给红包、接茶，都用两只手。",
+   "new": "老师先读一张，做一遍。读的同学自己选卡片，做的同学不看书。挂灯笼，两只手举得高高的。给红包、接茶，都用两只手。"
+  },
+  {
+   "path": "exercises.items[5].answer_note.en",
+   "old": "Model one card first. The reader picks any card; the listener does not look at the book. Listen for good reading, not for order. Hand over the red packet, and take the tea, with both hands.",
+   "new": "Model one card first. The reader picks any card; the listener does not look at the book. Listen for good reading, not for order. To hang a lantern, reach up high with both hands. Hand over the red packet, and take the tea, with both hands."
+  },
+  {
+   "path": "exercises.items[14].stem_zh",
+   "old": "明明：　春节快到了！星期六，你来我家，我们一起包饺子，好不好？我奶奶也在。我家门口有红灯笼，很好找。　小红",
+   "new": "明明：　春节快到了！星期六，我外婆和阿姨都来我家，你也来吧！我们一起包饺子、挂灯笼，好不好？我家门上有红春联，很好找。　小红"
+  },
+  {
+   "path": "exercises.items[14].stem_pinyin",
+   "old": "Míngming:　Chūnjié kuài dào le! Xīngqīliù, nǐ lái wǒ jiā, wǒmen yìqǐ bāo jiǎozi, hǎo bu hǎo? Wǒ nǎinai yě zài. Wǒ jiā ménkǒu yǒu hóng dēnglong, hěn hǎo zhǎo.　Xiǎohóng",
+   "new": "Míngming:　Chūnjié kuài dào le! Xīngqīliù, wǒ wàipó hé āyí dōu lái wǒ jiā, nǐ yě lái ba! Wǒmen yìqǐ bāo jiǎozi, guà dēnglong, hǎo bu hǎo? Wǒ jiā mén shàng yǒu hóng chūnlián, hěn hǎo zhǎo.　Xiǎohóng"
+  },
+  {
+   "path": "exercises.items[14].questions_zh",
+   "old": [
+    "小红请明明哪天来？",
+    "他们一起做什么？",
+    "小红家门口有什么？"
+   ],
+   "new": [
+    "小红请明明哪天来？",
+    "那天小红家是不是很热闹？谁会来？",
+    "他们一起做什么？",
+    "小红家门上有什么？"
+   ]
+  },
+  {
+   "path": "exercises.items[14].questions_pinyin",
+   "old": [
+    "Xiǎohóng qǐng Míngming nǎ tiān lái?",
+    "Tāmen yìqǐ zuò shénme?",
+    "Xiǎohóng jiā ménkǒu yǒu shénme?"
+   ],
+   "new": [
+    "Xiǎohóng qǐng Míngming nǎ tiān lái?",
+    "Nà tiān Xiǎohóng jiā shì bu shì hěn rènao? Shéi huì lái?",
+    "Tāmen yìqǐ zuò shénme?",
+    "Xiǎohóng jiā mén shàng yǒu shénme?"
+   ]
+  },
+  {
+   "path": "exercises.items[14].answer",
+   "old": [
+    "星期六。",
+    "他们一起包饺子。",
+    "有红灯笼。"
+   ],
+   "new": [
+    "星期六。",
+    "是，小红的外婆和阿姨都来，明明也来。",
+    "他们一起包饺子、挂灯笼。",
+    "有红春联。"
+   ]
+  },
+  {
+   "path": "exercises.items[14].answer_note.zh",
+   "old": "这张字条跟第十三题的新年卡一样：先写给谁，最后写名字。明明可以回答：“好！谢谢！”",
+   "new": "这张字条跟第十三题的新年卡一样：先写给谁，最后写名字。字条里没有“热闹”：来的人多，家里就热闹。明明可以回答：“好！谢谢！”"
+  },
+  {
+   "path": "exercises.items[14].answer_note.en",
+   "old": "Like the card in item 13, the message starts with who it is for and ends with the writer's name. Ask what Mingming would answer (好！谢谢！).",
+   "new": "Like the card in item 13, the message starts with who it is for and ends with the writer's name. The message does not say 热闹 (lively, full of people): children work it out from who is coming. Ask what Mingming would answer (好！谢谢！)."
+  },
+  {
+   "path": "exercises.items[17].questions_zh",
+   "old": [
+    "你今年几岁？",
+    "你家过年吃什么？",
+    "过年的时候，谁给你红包？"
+   ],
+   "new": [
+    "你今年几岁？",
+    "你家过年吃什么？",
+    "过年的时候，谁给你红包？",
+    "你家过年热闹不热闹？谁来你家？"
+   ]
+  },
+  {
+   "path": "exercises.items[17].questions_pinyin",
+   "old": [
+    "Nǐ jīnnián jǐ suì?",
+    "Nǐ jiā guònián chī shénme?",
+    "Guònián de shíhou, shéi gěi nǐ hóngbāo?"
+   ],
+   "new": [
+    "Nǐ jīnnián jǐ suì?",
+    "Nǐ jiā guònián chī shénme?",
+    "Guònián de shíhou, shéi gěi nǐ hóngbāo?",
+    "Nǐ jiā guònián rènao bu rènao? Shéi lái nǐ jiā?"
+   ]
+  },
+  {
+   "path": "exercises.items[17].answer",
+   "old": [
+    "我今年＿岁了。",
+    "我家过年吃＿＿。",
+    "＿＿给我红包。"
+   ],
+   "new": [
+    "我今年＿岁了。",
+    "我家过年吃＿＿。",
+    "＿＿给我红包。",
+    "很热闹！＿＿来我家。／不热闹，我家人不多。"
+   ]
+  },
+  {
+   "path": "exercises.items[15].questions_zh[2]",
+   "old": "（明明）我想给你奶奶买水果。她最爱吃什么？",
+   "new": "（明明）我想给你外婆买水果。她最爱吃什么？"
+  },
+  {
+   "path": "exercises.items[15].questions_pinyin[2]",
+   "old": "(Míngming) Wǒ xiǎng gěi nǐ nǎinai mǎi shuǐguǒ. Tā zuì ài chī shénme?",
+   "new": "(Míngming) Wǒ xiǎng gěi nǐ wàipó mǎi shuǐguǒ. Tā zuì ài chī shénme?"
+  },
+  {
+   "path": "exercises.items[16].prompt_zh",
+   "old": "读一读，排一排：小华先做什么，后做什么？写 A、B、C……",
+   "new": "听老师读，再排一排：小华先做什么，后做什么？写 A、B、C……"
+  },
+  {
+   "path": "exercises.items[16].prompt_pinyin",
+   "old": "Dú yi dú, pái yi pái: Xiǎohuá xiān zuò shénme, hòu zuò shénme? Xiě A, B, C ……",
+   "new": "Tīng lǎoshī dú, zài pái yi pái: Xiǎohuá xiān zuò shénme, hòu zuò shénme? Xiě A, B, C ……"
+  },
+  {
+   "path": "exercises.items[16].prompt_en",
+   "old": "Xiaohua's New Year's Eve is out of order. Read the six cards and write the letters in the right order. Underline the words that helped you. Then read the whole story aloud.",
+   "new": "Xiaohua's New Year's Eve is out of order. Your teacher reads the six cards aloud; follow with your finger. Then write the letters in the right order. Underline the words that helped you. Then read the whole story aloud."
+  },
+  {
+   "path": "exercises.items[16].answer_note.zh",
+   "old": "次序是 B、D、F、C、E、A。看每张卡开头的话：“买了菜”“到了外婆家”“拿了红包”“看了烟花”，前面做了什么，就接什么。",
+   "new": "老师按 A 到 F 的次序读一遍，学生跟着看，再排一排；排不出来，再读一遍。次序是 B、D、F、C、E、A。看每张卡开头的话：“买了菜”“到了外婆家”“拿了红包”“看了烟花”，前面做了什么，就接什么。"
+  },
+  {
+   "path": "exercises.items[16].answer_note.en",
+   "old": "The order is B, D, F, C, E, A. Each card begins with what has just happened: 买了菜 follows 去买菜, 到了外婆家 follows 到外婆家, 看了烟花 follows 看烟花. 拿了红包 follows 给小华一个红包.",
+   "new": "Read the cards aloud from A to F while children follow, then let them sort; read them again if they need it. The order is B, D, F, C, E, A. Each card begins with what has just happened: 买了菜 follows 去买菜, 到了外婆家 follows 到外婆家, 看了烟花 follows 看烟花. 拿了红包 follows 给小华一个红包."
+  }
+ ],
+ "notes": [
+  "reading item 15: her grandmother and aunt visit; item 16 follows (fruit for 外婆)",
+  "item 1 (pictures): only the script sentence changed (门口挂了……); options, count and answer kept"
+ ]
+}

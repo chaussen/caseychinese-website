@@ -1,0 +1,228 @@
+{
+ "unit": "B4U8",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[2]",
+   "old": "那一天我才知道，中文对我来说，不只是星期六的一门课。今天，我为大家准备了三个例子，说一说我为什么学中文。我的演讲稿只有一页纸，内容不多，我按这个顺序说：先家人，再朋友，最后是将来。（停一下）",
+   "new": "那一天我才知道，中文对我来说，不只是星期六的一门课。今天，我为大家准备了三个例子，说一说我为什么学中文。我的演讲稿只有一页纸，内容不多，我按这个顺序说：首先是家人，其次是朋友，最后是将来。（停一下）"
+  },
+  {
+   "path": "text.paragraphs_zh[6]",
+   "old": "最后，我想总结一下，再回到医院的那一天。我始终记得，其实那天我很紧张，可是我还是把话说完了。奶奶出院的时候，对我说：“你的中文，比药还有用。”这句话一直鼓励着我。清楚比好听更重要，所以今天我只举了三个例子，想把每一个都说清楚。我想，学中文不只是为了考试，也是为了在应该开口的时候，有话可说。谢谢大家！",
+   "new": "最后，我想总结一下，再回到医院的那一天。我始终记得，其实那天我很紧张，可是我还是把话说完了。奶奶出院的时候，对我说：“你的中文，比药还有用。”这句话一直鼓励着我。清楚比好听更重要，所以今天我只举了三个例子，想把每一个都说清楚。总的来说，学中文不只是为了考试，也是为了在应该开口的时候，有话可说。谢谢大家！"
+  },
+  {
+   "path": "core_sentences[0].zh",
+   "old": "各位老师、同学，今天我演讲的主题是＿＿。",
+   "new": "各位老师，各位同学，大家好！今天，我为大家准备了三个例子。"
+  },
+  {
+   "path": "core_sentences[0].pinyin",
+   "old": "Gèwèi lǎoshī, tóngxué, jīntiān wǒ yǎnjiǎng de zhǔtí shì __.",
+   "new": "Gèwèi lǎoshī, gèwèi tóngxué, dàjiā hǎo! Jīntiān, wǒ wèi dàjiā zhǔnbèile sān gè lìzi."
+  },
+  {
+   "path": "core_sentences[0].en",
+   "old": "Teachers and classmates, the topic of my speech today is __.",
+   "new": "Teachers and classmates, hello! Today I have prepared three examples for you."
+  },
+  {
+   "path": "core_sentences[0].pattern_note_en",
+   "old": "Formal speech opening addressing the audience.",
+   "new": "Formal opening: 各位…… to greet the audience, 为大家准备了…… to say what is coming."
+  },
+  {
+   "path": "core_sentences[1].zh",
+   "old": "首先，我想举一个身边的例子；其次，再来分析背后的原因。",
+   "new": "首先，我想举一个身边的例子；其次，我想解释一下原因；最后，我来总结。"
+  },
+  {
+   "path": "core_sentences[1].pinyin",
+   "old": "Shǒuxiān, wǒ xiǎng jǔ yí gè shēnbiān de lìzi; qícì, zài lái fēnxī bèihòu de yuányīn.",
+   "new": "Shǒuxiān, wǒ xiǎng jǔ yí gè shēnbiān de lìzi; qícì, wǒ xiǎng jiěshì yíxià yuányīn; zuìhòu, wǒ lái zǒngjié."
+  },
+  {
+   "path": "core_sentences[1].en",
+   "old": "First, I'd like to give an example from everyday life; next, let's analyse the reason behind it.",
+   "new": "First, I would like to give an example from everyday life; next, I would like to explain the reason; last, I will sum up."
+  },
+  {
+   "path": "core_sentences[1].pattern_note_en",
+   "old": "Signposting discourse markers 首先……；其次…….",
+   "new": "Signposting a talk with 首先……，其次……，最后……."
+  },
+  {
+   "path": "core_sentences[2].zh",
+   "old": "总的来说，只要我们认真准备、勇敢表达，就一定能越说越好。",
+   "new": "总的来说，学中文不只是为了考试，也是为了在应该开口的时候，有话可说。"
+  },
+  {
+   "path": "core_sentences[2].pinyin",
+   "old": "Zǒng de lái shuō, zhǐyào wǒmen rènzhēn zhǔnbèi, yǒnggǎn biǎodá, jiù yídìng néng yuè shuō yuè hǎo.",
+   "new": "Zǒng de lái shuō, xué Zhōngwén bùzhǐ shì wèile kǎoshì, yě shì wèile zài yīnggāi kāikǒu de shíhou, yǒu huà kě shuō."
+  },
+  {
+   "path": "core_sentences[2].en",
+   "old": "In summary, as long as we prepare carefully and speak boldly, we will keep improving.",
+   "new": "On the whole, learning Chinese is not only for exams; it is also so that you have something to say when it is time to speak."
+  },
+  {
+   "path": "core_sentences[2].pattern_note_en",
+   "old": "Closing summary with 总的来说 and 只要……，就…….",
+   "new": "Closing with 总的来说, and adding a second point with 不只是……，也是……."
+  },
+  {
+   "path": "exercises.items[1].answer[0]",
+   "old": "“今天，我为大家准备了三个例子……先家人，再朋友，最后是将来。”（第三段）听众知道后面要讲什么，听得更清楚。",
+   "new": "“今天，我为大家准备了三个例子……首先是家人，其次是朋友，最后是将来。”（第三段）听众知道后面要讲什么，听得更清楚。"
+  },
+  {
+   "path": "exercises.items[6].questions_zh[4]",
+   "old": "你打算讲哪一样中华文化？为什么它适合这些听众？",
+   "new": "你打算讲哪一样中华文化（例如兵马俑、孔子的一句话、唐人街的老牌子）？为什么它适合这些听众？"
+  },
+  {
+   "path": "exercises.items[8].stem_zh[6]",
+   "old": "小文的哥哥今年考上了大学。＿＿",
+   "new": "小文的表哥今年考上了大学。＿＿"
+  },
+  {
+   "path": "exercises.items[8].answer_note.zh",
+   "old": "好的例子要和题目有关，适合听的人，三十秒里说得完、看得见。“福”字有十三画是真的，可是说明不了为什么要贴；饭馆和哥哥的事和题目没有关系。第5句说的是身边的事，和比赛的题目有关；答“不适合”，说得出理由也可以。选好以后，说一说：哪一个例子最适合放在开头？",
+   "new": "好的例子要和题目有关，适合听的人，三十秒里说得完、看得见。“福”字有十三画是真的，可是说明不了为什么要贴；饭馆和表哥的事和题目没有关系。第5句说的是身边的事，和比赛的题目有关；答“不适合”，说得出理由也可以。选好以后，说一说：哪一个例子最适合放在开头？"
+  },
+  {
+   "path": "exercises.items[8].answer_note.en",
+   "old": "A good example fits the topic and the audience and can be told or shown in thirty seconds. That 福 has thirteen strokes is true but does not explain why it is put up; the restaurant and the brother have nothing to do with the topic. Line 5 fits the contest theme, “around me”; accept 不适合 with a reason. Then ask which example would make the best opening.",
+   "new": "A good example fits the topic and the audience and can be told or shown in thirty seconds. That 福 has thirteen strokes is true but does not explain why it is put up; the restaurant and the cousin have nothing to do with the topic. Line 5 fits the contest theme, “around me”; accept 不适合 with a reason. Then ask which example would make the best opening."
+  },
+  {
+   "path": "exercises.items[16].stem_zh[2]",
+   "old": "首先……其次……例如……而且……总之……",
+   "new": "首先……其次……例如……而且……总的来说……"
+  },
+  {
+   "path": "exercises.items[16].stem_zh[1]",
+   "old": "开头：一件真事、一个问题或者一样东西",
+   "new": "开头：一件真事、一个问题或者一样东西；再说一句“今天，我为大家准备了……”"
+  },
+  {
+   "path": "exercises.items[16].answer_note.zh",
+   "old": "开放题。看六方面：一、文化讲得清楚，有例子；二、有顺序，用了“首先、例如、总之”这样的词；三、说话的口气适合低年级的同学和家长；四、发音、语调和停顿；五、回答问题；六、最后说出学了中文以后，自己对这个文化、对怎么说话有什么新的看法。",
+   "new": "开放题。看六方面：一、文化讲得清楚，有例子；二、有顺序，用了“首先、例如、总的来说”这样的词；三、说话的口气适合低年级的同学和家长；四、发音、语调和停顿；五、回答问题；六、最后说出学了中文以后，自己对这个文化、对怎么说话有什么新的看法。"
+  },
+  {
+   "path": "exercises.items[16].answer_note.en",
+   "old": "Open task. Six criteria: the cultural information explained with examples; structure and signposting (首先, 例如, 总之); a spoken register suited to younger students and parents; pronunciation, intonation and pausing; handling the questions; a closing reflection on how learning Chinese has changed the speaker’s view of the custom or of how they speak about it.",
+   "new": "Open task. Six criteria: the cultural information explained with examples; structure and signposting (首先, 例如, 总的来说); a spoken register suited to younger students and parents; pronunciation, intonation and pausing; handling the questions; a closing reflection on how learning Chinese has changed the speaker’s view of the custom or of how they speak about it."
+  },
+  {
+   "path": "exercises.items[17].stem_zh[4]",
+   "old": "……做得不错，不过如果……就更好了。",
+   "new": "总的来说，……做得不错，不过如果……就更好了。"
+  },
+  {
+   "path": "exercises.items[17].answer[0]",
+   "old": "小红的演讲题目是《我家的中秋节》。内容很清楚，她讲了月饼、赏月和打电话给奶奶三个例子。顺序也很好，她用了“首先”“其次”“总之”。她拿着一个月饼讲，大家都看得见。可是她讲得太快，例子后面没有停，结果听的人来不及想。小红做得不错，不过如果每讲完一个例子停一下，就更好了。我想鼓励她再讲一次。",
+   "new": "小红的演讲题目是《我家的中秋节》。内容很清楚，她讲了月饼、赏月和打电话给外婆三个例子。顺序也很好，她用了“首先”“其次”“总之”。她拿着一个月饼讲，大家都看得见。可是她讲得太快，例子后面没有停，结果听的人来不及想。总的来说，小红做得不错，不过如果每讲完一个例子停一下，就更好了。我想鼓励她再讲一次。"
+  },
+  {
+   "path": "exercises.items[19].prompt_zh",
+   "old": "比赛结束以后，校长请参加的同学写一份简短的评估报告（基础要求150–200字；进阶挑战220–260字，可适当运用“由此可见”“相辅相成”等书面表达）：这次比赛办得怎么样？哪一点做得好？哪一点明年可以改进？说出理由，再提一个建议。写在本子上。",
+   "new": "比赛结束以后，校长请参加的同学写一份简短的评估报告（150到200个字；想多写的，写220到260个字）：这次比赛办得怎么样？哪一点做得好？哪一点明年可以改进？说出理由，再提一个建议。用“总的来说”说出你对整个比赛的看法。写在本子上。"
+  },
+  {
+   "path": "exercises.items[19].prompt_en",
+   "old": "After the contest, the principal asks the speakers for a short report (150–200 characters; stretch 220–260, using expressions such as 由此可见 or 相辅相成): how did the contest go, what worked, what could be improved next year, and why? Give one suggestion. Write it in your exercise book.",
+   "new": "After the contest, the principal asks the speakers for a short report (150 to 200 characters, or 220 to 260 if you want to write more): how did the contest go, what worked, what could be improved next year, and why? Give one suggestion. Use 总的来说 to give your view of the contest as a whole. Write it in your exercise book."
+  },
+  {
+   "path": "exercises.items[19].stem_zh[2]",
+   "old": "这次比赛……",
+   "new": "总的来说，这次比赛……"
+  },
+  {
+   "path": "exercises.items[19].answer[0]",
+   "old": "关于中文演讲比赛的报告。校长：您好！这次比赛一共有十二位同学参加，礼堂里坐满了家长和低年级的同学。做得好的地方：每个人都配了图片或者实物，小朋友们听得很认真。可以改进的地方：比赛的时间太长了，最后几位同学讲的时候，很多小朋友已经坐不住了。我的建议是，明年把比赛分成两天，每天六位同学，这样听众不会太累。明明　十二月八日",
+   "new": "关于中文演讲比赛的报告。校长：您好！总的来说，这次比赛办得很成功，一共有十二位同学参加，礼堂里坐满了家长和低年级的同学。做得好的地方：每个人都配了图片或者实物，小朋友们听得很认真。可以改进的地方：比赛的时间太长了，最后几位同学讲的时候，很多小朋友已经坐不住了。我的建议是，明年把比赛分成两天，每天六位同学，这样听众不会太累。明明　十二月八日"
+  },
+  {
+   "path": "i_can.statements[1].zh",
+   "old": "我会用“首先、其次、例如、而且、总之”把话说得有顺序。",
+   "new": "我会用“首先、其次、例如、而且、总的来说”把话说得有顺序。"
+  },
+  {
+   "path": "i_can.statements[1].en",
+   "old": "I can order a talk with 首先, 其次, 例如, 而且 and 总之.",
+   "new": "I can order a talk with 首先, 其次, 例如, 而且 and 总的来说."
+  },
+  {
+   "path": "take_home.tracks[1].days[0].task_zh",
+   "old": "在课文里找出所有说顺序的词（先、再、第一个……），在下面画线。再找出“准备”“内容”“解释”“而且”“鼓励”，读一读它们所在的句子。",
+   "new": "在课文里找出所有说顺序的词（首先、其次、第一个……），在下面画线。再找出“准备”“内容”“解释”“而且”“鼓励”，读一读它们所在的句子。"
+  },
+  {
+   "path": "take_home.tracks[1].days[0].task_en",
+   "old": "Underline every sequencing word in the text (先, 再, 第一个 …). Then find 准备, 内容, 解释, 而且 and 鼓励, and read the sentences they are in.",
+   "new": "Underline every sequencing word in the text (首先, 其次, 第一个 …). Then find 准备, 内容, 解释, 而且 and 鼓励, and read the sentences they are in."
+  },
+  {
+   "path": "take_home.tracks[1].days[4].task_zh",
+   "old": "写演讲的最后一段（四五句）：用“总之”总结你的三点，再回到开头。",
+   "new": "写演讲的最后一段（四五句）：用“总的来说”总结你的三点，再回到开头。"
+  },
+  {
+   "path": "take_home.tracks[1].days[4].task_en",
+   "old": "Write the last paragraph of your talk (four or five sentences): sum up your three points with 总之, then return to your opening.",
+   "new": "Write the last paragraph of your talk (four or five sentences): sum up your three points with 总的来说, then return to your opening."
+  }
+ ],
+ "must_know": [
+  "演讲",
+  "演讲稿",
+  "准备",
+  "紧张",
+  "内容",
+  "总结",
+  "例子",
+  "清楚",
+  "顺序",
+  "根据",
+  "停顿",
+  "鼓励",
+  "讲话",
+  "讲故事",
+  "表演",
+  "解释",
+  "结果",
+  "总是",
+  "结束"
+ ],
+ "remove_rows": [
+  "结束"
+ ],
+ "add_rows": [
+  {
+   "word": "其次",
+   "pinyin": "qícì",
+   "meaning_en": "next; in the second place",
+   "tier": "core"
+  },
+  {
+   "word": "总的来说",
+   "pinyin": "zǒng de lái shuō",
+   "meaning_en": "on the whole; to sum up",
+   "tier": "core"
+  },
+  {
+   "word": "总之",
+   "pinyin": "zǒngzhī",
+   "meaning_en": "in short",
+   "tier": "L"
+  }
+ ],
+ "notes": [
+  "Apply together with ser_b4u1: 结束 is a row of B4U1 now, and here a must-know word that comes back through recycle_words.",
+  "Core sentence and exercise pairs: 各位……/为大家准备了 item 17, 首先……其次……最后 items 5, 8 and 17, 总的来说 items 17, 18 and 20."
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "unit": "B3U6",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[1]",
+   "old": "爸爸用电脑工作。他一天要用八九个小时，晚上还要看邮件。妈妈用手机买东西，也看天气。每周六，我们都跟中国的爷爷奶奶联系，用手机视频聊天：看得到人，也听得到声音。他们的手机号码，我记住了。",
+   "new": "爸爸用电脑工作，一天用八九个小时。妈妈用手机买东西，也看天气。每周六，我们都跟中国的爷爷奶奶联系，用手机视频聊天。他们在海的另一边，可是看得到人，也听得到声音。他们的手机号码，我记住了。"
+  },
+  {
+   "path": "text.paragraphs_zh[2]",
+   "old": "我用电脑做什么呢？上网搜中文的故事，一边看视频，一边学写字，有时候跟老师聊一聊。有不认识的字，我就查一查；想知道一件事，就搜一搜，很快就搜到了。",
+   "new": "我用电脑做什么呢？上网搜中文的故事，一边看视频，一边学写字。有不认识的字，我就查一查；想知道一件事，就搜一搜。"
+  },
+  {
+   "path": "text.paragraphs_zh[3]",
+   "old": "我最喜欢的是玩游戏。可是妈妈说，每天玩半个小时就够了。她的理由是：用得久了，对眼睛不好，人也坐得太久，动得太少。不过有时候，我还是玩到手机没电了，才去充电。",
+   "new": "我最喜欢玩游戏。妈妈说，游戏可以玩，不过每天半个小时就够了。她的理由是：用得久了，对眼睛不好，人也坐得太久，动得太少。可是有时候，我还是玩到手机没电了，才去充电。"
+  },
+  {
+   "path": "text.paragraphs_zh[5]",
+   "old": "我觉得科技改变了我们的生活。从前想见一个人，要走很远的路；现在打开电脑，就能看到他。可是我也知道，机器不能给我一个真的朋友。真的朋友，还是要见面。",
+   "new": "我觉得科技改变了我们的生活。有了电脑以后，很多事都方便多了。从前想见一个人，要走很远的路；现在打开电脑，就能看到他。可是我也知道，机器不能给我一个真的朋友。真的朋友，还是要见面。"
+  },
+  {
+   "path": "core_sentences[0].zh",
+   "old": "有了＿＿以后，我们的生活方便多了。",
+   "new": "有了＿＿以后，＿＿方便多了。"
+  },
+  {
+   "path": "core_sentences[0].pinyin",
+   "old": "Yǒule __ yǐhòu, wǒmen de shēnghuó fāngbiàn duō le.",
+   "new": "Yǒule __ yǐhòu, __ fāngbiàn duō le."
+  },
+  {
+   "path": "core_sentences[0].en",
+   "old": "Since we got __, our lives have become much more convenient.",
+   "new": "Since we got __, __ has become much more convenient."
+  },
+  {
+   "path": "core_sentences[0].pattern_note_en",
+   "old": "Describing change using 有了……以后 and 形容词 + 多了.",
+   "new": "Describing change with 有了……以后 and 方便多了."
+  },
+  {
+   "path": "core_sentences[1].zh",
+   "old": "我觉得小学生可以用＿＿，不过要有规定。",
+   "new": "游戏可以玩，不过每天＿＿就够了。"
+  },
+  {
+   "path": "core_sentences[1].pinyin",
+   "old": "Wǒ juéde xiǎoxuéshēng kěyǐ yòng __, búguò yào yǒu guīdìng.",
+   "new": "Yóuxì kěyǐ wán, búguò měi tiān __ jiù gòu le."
+  },
+  {
+   "path": "core_sentences[1].en",
+   "old": "I think primary students can use __, though there should be rules.",
+   "new": "You can play games, but __ a day is enough."
+  },
+  {
+   "path": "core_sentences[1].pattern_note_en",
+   "old": "Balanced opinion with 我觉得……，不过…….",
+   "new": "Allowing something but setting a limit: ……可以……，不过……就够了."
+  },
+  {
+   "path": "core_sentences[2].zh",
+   "old": "看屏幕时间太长对眼睛不好，所以要记得休息。",
+   "new": "手机用得太久，对眼睛不好，所以要让眼睛休息休息。"
+  },
+  {
+   "path": "core_sentences[2].pinyin",
+   "old": "Kàn píngmù shíjiān tài cháng duì yǎnjing bù hǎo, suǒyǐ yào jìde xiūxi.",
+   "new": "Shǒujī yòng de tài jiǔ, duì yǎnjing bù hǎo, suǒyǐ yào ràng yǎnjing xiūxi xiūxi."
+  },
+  {
+   "path": "core_sentences[2].en",
+   "old": "Looking at screens too long is bad for the eyes, so remember to rest.",
+   "new": "Using a phone for too long is bad for the eyes, so give them a rest."
+  },
+  {
+   "path": "core_sentences[2].pattern_note_en",
+   "old": "Cause-and-effect 对……不好，所以…….",
+   "new": "Cause and effect with 对……不好，所以……."
+  },
+  {
+   "path": "exercises.items[6].prompt_zh",
+   "old": "想一想晚上一家人在客厅里的样子，写六句话：三句用“有的……，有的……”，三句用“一边……，一边……”。",
+   "new": "想一想你家晚上的样子，写六句话：两句用“有的……，有的……”，两句用“一边……，一边……”，两句用“有了……以后，……方便多了”。"
+  },
+  {
+   "path": "exercises.items[6].prompt_en",
+   "old": "Imagine a family in the living room one evening and write six sentences: three with 有的……，有的…… and three with 一边……，一边…….",
+   "new": "Think of your home in the evening and write six sentences: two with 有的……，有的……, two with 一边……，一边…… and two with 有了……以后，……方便多了."
+  },
+  {
+   "path": "exercises.items[6].stem_zh",
+   "old": [
+    "家里的人有的＿＿，有的＿＿。",
+    "桌子上的东西有的＿＿，有的＿＿。",
+    "手机里的视频有的＿＿，有的＿＿。",
+    "爸爸一边＿＿，一边＿＿。",
+    "弟弟一边＿＿，一边＿＿。",
+    "我一边＿＿，一边＿＿。"
+   ],
+   "new": [
+    "家里的人有的＿＿，有的＿＿。",
+    "手机里的视频有的＿＿，有的＿＿。",
+    "爸爸一边＿＿，一边＿＿。",
+    "我一边＿＿，一边＿＿。",
+    "有了手机以后，奶奶＿＿方便多了。",
+    "有了电脑以后，我＿＿方便多了。"
+   ]
+  },
+  {
+   "path": "exercises.items[6].answer",
+   "old": [
+    "家里的人有的看电视，有的看手机。",
+    "桌子上的东西有的是爸爸的，有的是我的。",
+    "手机里的视频有的很有意思，有的没有意思。",
+    "爸爸一边看电视，一边吃水果。",
+    "弟弟一边听音乐，一边画画。",
+    "我一边做作业，一边听妈妈说话。"
+   ],
+   "new": [
+    "家里的人有的看电视，有的看手机。",
+    "手机里的视频有的很有意思，有的没有意思。",
+    "爸爸一边看电视，一边吃水果。",
+    "我一边画画，一边听妈妈说话。",
+    "有了手机以后，奶奶跟中国的家人聊天方便多了。",
+    "有了电脑以后，我查生词、找故事方便多了。"
+   ]
+  },
+  {
+   "path": "exercises.items[6].answer_note.zh",
+   "old": "参考答案。“有的……，有的……”要说同一类东西的两部分；“一边……，一边……”说一个人同时做两件事。",
+   "new": "参考答案。“有的……，有的……”要说同一类东西的两部分；“一边……，一边……”说一个人同时做两件事；“有了……以后，……方便多了”说有了一样东西，做哪一件事比以前方便。"
+  },
+  {
+   "path": "exercises.items[6].answer_note.en",
+   "old": "Sample answers. 有的……，有的…… splits one group into parts; 一边……，一边…… says one person does two things at the same time.",
+   "new": "Sample answers. 有的……，有的…… splits one group into parts; 一边……，一边…… says one person does two things at the same time; 有了……以后，……方便多了 says what has become easier since we got something."
+  },
+  {
+   "path": "exercises.items[8].passages[0].zh[0]",
+   "old": "我觉得小学生可以用手机，可是要有规定。第一，手机能帮我们学习，比如我用手机查生词、听中文故事。第二，有了手机，爸爸妈妈能找到我，比如下大雨的时候，我能给妈妈打电话。当然，玩得太久对眼睛不好，所以我每天只用一个小时。你们觉得呢？",
+   "new": "我觉得小学生可以用手机，不过要有规定。第一，手机能帮我们学习，比如我用手机查生词、听中文故事。第二，有了手机，爸爸妈妈能找到我，比如下大雨的时候，我能给妈妈打电话。当然，玩得太久对眼睛不好，所以我每天只用一个小时。你们觉得呢？"
+  },
+  {
+   "path": "exercises.items[8].answer[0]",
+   "old": "小学生可以用手机，可是要有规定。理由一：手机能帮我们学习，比如查生词、听中文故事；理由二：爸爸妈妈能找到我，比如下大雨的时候能给妈妈打电话。",
+   "new": "小学生可以用手机，不过要有规定。理由一：手机能帮我们学习，比如查生词、听中文故事；理由二：爸爸妈妈能找到我，比如下大雨的时候能给妈妈打电话。"
+  },
+  {
+   "path": "exercises.items[11].passages[0].zh[5]",
+   "old": "小红：我去不了，要去奶奶家。",
+   "new": "小红：我去不了，要去外婆家。"
+  },
+  {
+   "path": "exercises.items[13].questions_zh[2]",
+   "old": "你觉得多不多？为什么？",
+   "new": "你觉得多不多？每天用多长时间就够了？"
+  },
+  {
+   "path": "exercises.items[13].answer[2]",
+   "old": "有一点儿多，因为我睡觉睡得太晚了。",
+   "new": "有一点儿多，因为我睡觉睡得太晚了。手机可以用，不过每天一个小时就够了。"
+  },
+  {
+   "path": "exercises.items[14].stem_zh[2]",
+   "old": "我的新手机是红的，很好看。（＿＿）",
+   "new": "店里有两部手机，一部是红的，另一部是白的。（＿＿）"
+  },
+  {
+   "path": "exercises.items[14].stem_zh[3]",
+   "old": "各班的同学下课都看手机，就没有人一起打球了。（＿＿）",
+   "new": "各班的同学下课都看手机，就没有人一起打篮球了。（＿＿）"
+  },
+  {
+   "path": "exercises.items[14].answer_note.zh",
+   "old": "“手机是红的”“周日在家看电视”说的都是真的，可是跟“带不带手机上学”没关系，所以不是理由。做第16题以前，可以先选一个最好的理由。",
+   "new": "“店里有两部手机”“周日在家看电视”说的都是真的，可是跟“带不带手机上学”没关系，所以不是理由。做第16题以前，可以先选一个最好的理由。"
+  },
+  {
+   "path": "exercises.items[14].answer_note.en",
+   "old": "The phone being red and watching television on Sundays may both be true, but they say nothing about bringing phones to school, so they are not reasons. Students can pick the strongest reason to use in item 16.",
+   "new": "The two phones in the shop and watching television on Sundays may both be true, but they say nothing about bringing phones to school, so they are not reasons. Students can pick the strongest reason to use in item 16."
+  },
+  {
+   "path": "exercises.items[15].questions_zh[2]",
+   "old": "你说的……我同意，可是……",
+   "new": "你说的……我同意，不过……"
+  },
+  {
+   "path": "exercises.items[15].answer[2]",
+   "old": "你说的打电话很重要，我同意，可是学校的办公室也有电话。",
+   "new": "你说的打电话很重要，我同意，不过学校的办公室也有电话。"
+  },
+  {
+   "path": "exercises.items[17].prompt_zh",
+   "old": "计划你的博客。先选一个题目：“小学生能不能带手机上学？”或者“每天上网多长时间最好？”。用几个词写下：标题、你的看法、两个理由（每个都有“比如”）、一个“可是”、一个问读者的问题。",
+   "new": "计划你的博客。先选一个题目：“小学生能不能带手机上学？”或者“每天上网多长时间最好？”。用几个词写下：标题、你的看法、两个理由（每个都有“比如”，有一个用上“……对……不好”）、一个“可是”、一个问读者的问题。"
+  },
+  {
+   "path": "exercises.items[17].prompt_en",
+   "old": "Plan your blog post. Choose a topic: 小学生能不能带手机上学？ or 每天上网多长时间最好？ Write notes: a title, your view, two reasons each with 比如, one 可是, and a question to readers.",
+   "new": "Plan your blog post. Choose a topic: 小学生能不能带手机上学？ or 每天上网多长时间最好？ Write notes: a title, your view, two reasons each with 比如 (one of them using ……对……不好), one 可是, and a question to readers."
+  },
+  {
+   "path": "exercises.items[17].answer[3]",
+   "old": "理由二：要早睡觉，比如十点以前睡",
+   "new": "理由二：用得太久对眼睛不好，比如我玩到很晚，第二天眼睛疼"
+  },
+  {
+   "path": "exercises.items[17].answer_note.zh",
+   "old": "参考答案。只写关键词，不写整段。看法要放在最前面，两个理由都要帮着说明看法。",
+   "new": "参考答案。只写关键词，不写整段。看法要放在最前面，两个理由都要帮着说明看法，有一个用“……对……不好”。"
+  },
+  {
+   "path": "exercises.items[17].answer_note.en",
+   "old": "Sample answer. Notes only, not full sentences. The view comes first and both reasons support it.",
+   "new": "Sample answer. Notes only, not full sentences. The view comes first and both reasons support it, one of them with ……对……不好."
+  },
+  {
+   "path": "exercises.items[18].answer[0]",
+   "old": "一个小时就够了。我觉得小学生每天上网一个小时最好。第一，我们要多运动，比如放学以后去公园踢球、跑步，比坐在电脑前面好得多。第二，我们要早一点儿睡觉，比如我以前玩手机玩到十一点，第二天上课很累。而且时间长了眼睛会很累，所以我们要让眼睛休息休息。可是周末作业多的时候，上网查东西可以多用一点儿时间。你们每天上网多长时间？你们觉得多不多？",
+   "new": "一个小时就够了。我觉得小学生每天上网一个小时最好。第一，我们要多运动，比如放学以后去公园踢球、跑步，比坐在电脑前面好得多。第二，手机用得太久，对眼睛不好，比如我以前玩手机玩到十一点，第二天眼睛又红又疼，上课也很累。所以我们要早一点儿睡觉，也要让眼睛休息休息。可是周末作业多的时候，上网查东西可以多用一点儿时间。你们每天上网多长时间？你们觉得多不多？"
+  },
+  {
+   "path": "exercises.items[21].answer[0]",
+   "old": "大家好，今天我想说一说：小学生每天上网多长时间最好？我觉得一个小时就够了。第一，我们要多运动……第二，我们要早一点儿睡觉……可是周末可以多一点儿。你们觉得呢？在下面给我留言吧！",
+   "new": "大家好，今天我想说一说：小学生每天上网多长时间最好？我觉得一个小时就够了。第一，我们要多运动……第二，手机用得太久，对眼睛不好……可是周末可以多一点儿。你们觉得呢？在下面给我留言吧！"
+  },
+  {
+   "path": "speaking.model.zh",
+   "old": "大家好，欢迎来看我的视频！今天我想说一说：小学生能不能带手机上学？我觉得能，可是要有规定。第一，放学的时候，我们要跟家里人联系，比如足球课改了时间，我可以发信息告诉爸爸。第二，手机能帮我们找路，比如第一次去朋友家，可以看地图。可是上课的时候，手机要放在书包里，不能拿出来玩。我同意文文说的，看手机太久对眼睛不好，所以我每天只用一个小时。你们觉得呢？在下面给我留言吧！拜拜！",
+   "new": "大家好，欢迎来看我的视频！今天我想说一说：小学生能不能带手机上学？我觉得能，不过要有规定。第一，放学的时候，我们要跟家里人联系，比如足球课改了时间，我可以发信息告诉爸爸。第二，手机能帮我们找路，比如第一次去朋友家，可以看地图。可是上课的时候，手机要放在书包里，不能拿出来玩。我同意文文说的，看手机太久对眼睛不好，所以我每天只用一个小时。你们觉得呢？在下面给我留言吧！拜拜！"
+  },
+  {
+   "path": "speaking.model.pinyin",
+   "old": "Dàjiā hǎo, huānyíng lái kàn wǒ de shìpín! Jīntiān wǒ xiǎng shuō yi shuō: xiǎoxuéshēng néng bu néng dài shǒujī shàngxué? Wǒ juéde néng, kěshì yào yǒu guīdìng. Dì-yī, fàngxué de shíhou, wǒmen yào gēn jiā lǐ rén liánxì, bǐrú zúqiúkè gǎi le shíjiān, wǒ kěyǐ fā xìnxī gàosu bàba. Dì-èr, shǒujī néng bāng wǒmen zhǎo lù, bǐrú dì-yī cì qù péngyou jiā, kěyǐ kàn dìtú. Kěshì shàngkè de shíhou, shǒujī yào fàng zài shūbāo lǐ, bù néng ná chūlai wán. Wǒ tóngyì Wénwen shuō de, kàn shǒujī tài jiǔ duì yǎnjing bù hǎo, suǒyǐ wǒ měi tiān zhǐ yòng yí gè xiǎoshí. Nǐmen juéde ne? Zài xiàmiàn gěi wǒ liúyán ba! Báibái!",
+   "new": "Dàjiā hǎo, huānyíng lái kàn wǒ de shìpín! Jīntiān wǒ xiǎng shuō yi shuō: xiǎoxuéshēng néng bu néng dài shǒujī shàngxué? Wǒ juéde néng, búguò yào yǒu guīdìng. Dì-yī, fàngxué de shíhou, wǒmen yào gēn jiā lǐ rén liánxì, bǐrú zúqiúkè gǎi le shíjiān, wǒ kěyǐ fā xìnxī gàosu bàba. Dì-èr, shǒujī néng bāng wǒmen zhǎo lù, bǐrú dì-yī cì qù péngyou jiā, kěyǐ kàn dìtú. Kěshì shàngkè de shíhou, shǒujī yào fàng zài shūbāo lǐ, bù néng ná chūlai wán. Wǒ tóngyì Wénwen shuō de, kàn shǒujī tài jiǔ duì yǎnjing bù hǎo, suǒyǐ wǒ měi tiān zhǐ yòng yí gè xiǎoshí. Nǐmen juéde ne? Zài xiàmiàn gěi wǒ liúyán ba! Báibái!"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "先在课文里找出“号码、充电、联系、各种、够、理由、作者、改变”，圈出来，每个词读一读。再读一遍课文，在说科技好的句子前面画“＋”，说不好的句子前面画“－”。",
+   "new": "先在课文里找出“号码、充电、联系、各种、够、理由、作者、改变、另一边”，圈出来，每个词读一读。再读一遍课文，在说科技好的句子前面画“＋”，说不好的句子前面画“－”。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "First find and circle 号码, 充电, 联系, 各种, 够, 理由, 作者 and 改变 in the text, and read each one aloud. Then read the text again. Mark each sentence that says something good about technology with + and each that says something bad with −.",
+   "new": "First find and circle 号码, 充电, 联系, 各种, 够, 理由, 作者, 改变 and 另一边 in the text, and read each one aloud. Then read the text again. Mark each sentence that says something good about technology with + and each that says something bad with −."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "另一边",
+   "pinyin": "lìng yì biān",
+   "meaning_en": "the other side",
+   "tier": "core"
+  }
+ ],
+ "remove_rows": [],
+ "notes": []
+}

@@ -1,0 +1,503 @@
+{
+ "unit": "B4U3",
+ "set": [
+  {
+   "path": "core_sentences[0]",
+   "old": {
+    "zh": "我认为这个社会议题值得大家认真讨论。",
+    "pinyin": "Wǒ rènwéi zhège shèhuì yìtí zhídé dàjiā rènzhēn tǎolùn.",
+    "en": "I believe this social issue deserves serious discussion.",
+    "pattern_note_en": "Formal viewpoint framing with 我认为……值得……."
+   },
+   "new": {
+    "zh": "我认为这个议题值得大家认真讨论。",
+    "pinyin": "Wǒ rènwéi zhège yìtí zhídé dàjiā rènzhēn tǎolùn.",
+    "en": "I believe this issue deserves everyone’s serious discussion.",
+    "pattern_note_en": "Formal viewpoint framing with 我认为……值得……."
+   }
+  },
+  {
+   "path": "core_sentences[1]",
+   "old": {
+    "zh": "一方面我们要保障个人权利，另一方面也要承担社会责任。",
+    "pinyin": "Yì fāngmiàn wǒmen yào bǎozhàng gèrén quánlì, lìng yì fāngmiàn yě yào chéngdān shèhuì zérèn.",
+    "en": "On one hand we should protect individual rights; on the other we must take social responsibility.",
+    "pattern_note_en": "Dual-perspective balance using 一方面……，另一方面……."
+   },
+   "new": {
+    "zh": "一方面，政府有责任帮助穷人；另一方面，我们每个人也有自己的义务。",
+    "pinyin": "Yì fāngmiàn, zhèngfǔ yǒu zérèn bāngzhù qióngrén; lìng yì fāngmiàn, wǒmen měi gè rén yě yǒu zìjǐ de yìwù.",
+    "en": "On the one hand, the government has a responsibility to help the poor; on the other, each of us has a duty of our own.",
+    "pattern_note_en": "Dual-perspective balance using 一方面……，另一方面……."
+   }
+  },
+  {
+   "path": "core_sentences[2]",
+   "old": {
+    "zh": "我同意你的部分观点，不过从另一个角度看……",
+    "pinyin": "Wǒ tóngyì nǐ de bùfen guāndiǎn, búguò cóng lìng yí gè jiǎodù kàn……",
+    "en": "I agree with part of your view, though from another angle...",
+    "pattern_note_en": "Respectful debate turn-taking marker."
+   },
+   "new": {
+    "zh": "我同意你的看法，不过从另一个角度看，食物常常不够。",
+    "pinyin": "Wǒ tóngyì nǐ de kànfǎ, búguò cóng lìng yí gè jiǎodù kàn, shíwù chángcháng bú gòu.",
+    "en": "I agree with you, but looked at from another angle, there is often not enough food.",
+    "pattern_note_en": "Respectful debate turn-taking: agree first, then 不过从另一个角度看……."
+   }
+  },
+  {
+   "path": "text.turns[7].line_zh",
+   "old": "社区里已经有食物银行了。问题是食物常常不够，怎么分配才公平，也很难决定。",
+   "new": "我同意你的看法。不过从另一个角度看，食物银行已经有了，食物却常常不够，怎么分配才公平，也很难决定。"
+  },
+  {
+   "path": "text.turns[7].line_pinyin",
+   "old": "Shèqū lǐ yǐjīng yǒu shíwù yínháng le. Wèntí shì shíwù chángcháng bú gòu, zěnme fēnpèi cái gōngpíng, yě hěn nán juédìng.",
+   "new": "Wǒ tóngyì nǐ de kànfǎ. Búguò cóng lìng yí gè jiǎodù kàn, shíwù yínháng yǐjīng yǒu le, shíwù què chángcháng bú gòu, zěnme fēnpèi cái gōngpíng, yě hěn nán juédìng."
+  },
+  {
+   "path": "text.turns[12].line_zh",
+   "old": "这就是我们要讨论的。不过，只讨论解决不了问题。下个星期起，我们可以做什么？谁先提出一个办法？",
+   "new": "你问得好。一方面，政府有责任帮助穷人；另一方面，我们每个人也有自己的义务。我认为这个议题值得大家认真讨论。不过，只讨论解决不了问题。下个星期起，我们可以做什么？谁先提出一个办法？"
+  },
+  {
+   "path": "text.turns[12].line_pinyin",
+   "old": "Zhè jiù shì wǒmen yào tǎolùn de. Búguò, zhǐ tǎolùn jiějué bù liǎo wèntí. Xià gè xīngqī qǐ, wǒmen kěyǐ zuò shénme? Shéi xiān tíchū yí gè bànfǎ?",
+   "new": "Nǐ wèn de hǎo. Yì fāngmiàn, zhèngfǔ yǒu zérèn bāngzhù qióngrén; lìng yì fāngmiàn, wǒmen měi gè rén yě yǒu zìjǐ de yìwù. Wǒ rènwéi zhège yìtí zhídé dàjiā rènzhēn tǎolùn. Búguò, zhǐ tǎolùn jiějué bù liǎo wèntí. Xià gè xīngqī qǐ, wǒmen kěyǐ zuò shénme? Shéi xiān tíchū yí gè bànfǎ?"
+  },
+  {
+   "path": "exercises.items[4].stem_zh[0]",
+   "old": "我要你来打扫。＿＿",
+   "new": "我要你来帮忙。＿＿"
+  },
+  {
+   "path": "exercises.items[5].stem_zh",
+   "old": [
+    "你看见了，也不去做，这就是冷漠。",
+    "学校已经有垃圾桶了，是大家不用。",
+    "你一定要跟我们去打扫！"
+   ],
+   "new": [
+    "看见别人需要帮助，你却什么也不做，这就是冷漠。",
+    "你们超市有那么多面包，就是不愿意给人！",
+    "你一定要跟我们去食物银行！"
+   ]
+  },
+  {
+   "path": "exercises.items[5].answer",
+   "old": [
+    "我觉得，看见了就去做一点，是不是更好？",
+    "学校已经有垃圾桶了，我希望大家都能用起来。",
+    "我希望你也能跟我们一起去打扫。"
+   ],
+   "new": [
+    "我觉得，看见别人需要帮助就去帮一下，是不是更好？",
+    "能不能请你们超市把多出来的面包分一些给有需要的人？",
+    "我希望你也能跟我们一起去食物银行。"
+   ]
+  },
+  {
+   "path": "exercises.items[6].prompt_zh",
+   "old": "下面的问题应该由谁来管：政府、学校、超市，还是我们自己？两个人一组，每人选三个问题，说出你的决定和理由。同桌要问一句“为什么不是……？”，你再回答。",
+   "new": "下面的问题应该由谁来管：政府、学校、超市，还是我们自己？两个人一组，每人选三个问题，说出你的决定和理由，至少有一次用上“一方面……，另一方面……”。同桌要问一句“为什么不是……？”，你再回答。"
+  },
+  {
+   "path": "exercises.items[6].prompt_en",
+   "old": "Who should take charge of each problem: the government, the school, the supermarket or all of us? In pairs, each take three problems and give your decision with a reason. Your partner must ask 为什么不是……？ and you defend your answer.",
+   "new": "Who should take charge of each problem: the government, the school, the supermarket or all of us? In pairs, each take three problems and give your decision with a reason, using 一方面……，另一方面…… at least once. Your partner must ask 为什么不是……？ and you defend your answer."
+  },
+  {
+   "path": "exercises.items[6].stem_zh[5]",
+   "old": "公园里垃圾桶太少，一到周末，地上到处是垃圾。",
+   "new": "学校小卖部的午饭太贵，有的同学中午不吃饭。"
+  },
+  {
+   "path": "exercises.items[6].answer[1]",
+   "old": "我选第三个问题。我觉得这是我们自己的责任，买菜的时候多买一份，不难办。——为什么不是政府呢？——政府也有义务，不过不管政府做不做，邻居都应该帮忙。",
+   "new": "我选第三个问题。一方面，这是我们自己的责任，买菜的时候给老人多买一份，不难办；另一方面，政府也有义务，应该请人每个星期去看看他。——为什么不是超市呢？——超市可以把菜送到家，可是老人需要的不只是菜，还有人跟他说说话。"
+  },
+  {
+   "path": "exercises.items[6].answer_note",
+   "old": {
+    "zh": "开放题。看三点：说清楚由谁来管；理由和这个问题有关，不能每一个都说“这是大家的责任”；同桌问了以后，能再说一个新的理由，或者说“你说得对，不过……”。先不要写，说完再请两三组说给全班听。",
+    "en": "Open task. Check that the choice is clear, that the reason fits that problem (not 这是大家的责任 every time), and that the student answers the challenge with a new reason or with 你说得对，不过……. No writing first; afterwards two or three pairs perform for the class."
+   },
+   "new": {
+    "zh": "开放题。看三点：说清楚由谁来管；理由和这个问题有关，不能每一个都说“这是大家的责任”；同桌问了以后，能再说一个新的理由，或者说“你说得对，不过……”。“一方面……，另一方面……”要说出同一件事的两个方面，两边不能是一个意思。先不要写，说完再请两三组说给全班听。",
+    "en": "Open task. Check that the choice is clear, that the reason fits that problem (not 这是大家的责任 every time), and that the student answers the challenge with a new reason or with 你说得对，不过……. The two halves of 一方面……，另一方面…… must give two different sides of the same matter. No writing first; afterwards two or three pairs perform for the class."
+   }
+  },
+  {
+   "path": "exercises.items[8].passages[0].zh[2]",
+   "old": "最近，学校门口的地上常常有很多垃圾。学生会打算从下个月起，每个星期五下午三点半请同学们一起打扫校门口，每次两个班，十五分钟。",
+   "new": "我们社区有一个食物银行，最近去那里的人越来越多，食物常常不够。学生会打算从下个月起，每个星期五早上在校门口收食物，请每位同学带一份来。下午放学以后，再由两个班的同学送到食物银行去。"
+  },
+  {
+   "path": "exercises.items[8].passages[0].zh[3]",
+   "old": "我们想听听大家对这个办法的意见。请各班讨论以后，回答下面两个问题：第一，你支持这个办法吗？为什么？第二，除了打扫，同学们还可以做什么？垃圾是我们自己扔的，难道只能等别人来捡吗？",
+   "new": "我们认为这件事值得大家一起做，也想听听你们的意见。请各班讨论以后，回答下面两个问题：第一，你支持这个办法吗？为什么？第二，除了收食物，同学们还可以做什么？社区里有人吃不饱饭，难道只能等政府来解决吗？"
+  },
+  {
+   "path": "exercises.items[8].questions_zh[4]",
+   "old": "“讨论”的“讨”和“论”都有“讠”。猜一猜，这两个字和什么有关？",
+   "new": "“讨论”的“讨”和“论”都有“讠”（言字旁）。猜一猜，这两个字和什么有关？"
+  },
+  {
+   "path": "exercises.items[8].answer[0]",
+   "old": "学生会打算从下个月起，每个星期五下午三点半请同学们一起打扫校门口。",
+   "new": "学生会打算从下个月起，每个星期五早上在校门口收食物，放学以后送到食物银行去。"
+  },
+  {
+   "path": "exercises.items[8].answer[1]",
+   "old": "第一，你支持这个办法吗？为什么？第二，除了打扫，同学们还可以做什么？",
+   "new": "第一，你支持这个办法吗？为什么？第二，除了收食物，同学们还可以做什么？"
+  },
+  {
+   "path": "exercises.items[8].answer[3]",
+   "old": "是“难道只能等别人来捡吗？”写这句话是为了让大家想一想：垃圾是自己扔的，应该自己去做。",
+   "new": "是“难道只能等政府来解决吗？”写这句话是为了让大家想一想：这不只是政府的事，我们自己也可以出一份力。"
+  },
+  {
+   "path": "exercises.items[9].prompt_zh",
+   "old": "第9题的通知用了一个反问句：“难道只能等别人来捡吗？”把下面的话改成反问句，意思不变，口气更有力。括号里是要用的说法；最后一句你自己选。",
+   "new": "第9题的通知用了一个反问句：“难道只能等政府来解决吗？”把下面的话改成反问句，意思不变，口气更有力。括号里是要用的说法；最后一句你自己选。"
+  },
+  {
+   "path": "exercises.items[9].prompt_en",
+   "old": "The item 9 notice uses a rhetorical question: 难道只能等别人来捡吗？ Turn each statement into a rhetorical question with the same meaning and more force, using the form in brackets; choose your own form for the last one.",
+   "new": "The item 9 notice uses a rhetorical question: 难道只能等政府来解决吗？ Turn each statement into a rhetorical question with the same meaning and more force, using the form in brackets; choose your own form for the last one."
+  },
+  {
+   "path": "exercises.items[9].stem_zh",
+   "old": [
+    "垃圾是我们自己扔的。（不是……吗？）",
+    "我们不能看见了也不管。（怎么能……呢？）",
+    "大家都希望校门口干干净净。（难道……吗？）",
+    "谁都不喜欢从垃圾旁边走过。（谁……呢？）",
+    "每个人都有义务把自己的东西带走。"
+   ],
+   "new": [
+    "需要帮助的人就住在我们旁边。（不是……吗？）",
+    "我们不能看见了也不管。（怎么能……呢？）",
+    "大家都希望每个孩子吃得饱。（难道……吗？）",
+    "谁都不想饿着去上课。（谁……呢？）",
+    "每个人都有义务出一份力。"
+   ]
+  },
+  {
+   "path": "exercises.items[9].answer",
+   "old": [
+    "垃圾不是我们自己扔的吗？",
+    "我们怎么能看见了也不管呢？",
+    "难道大家不希望校门口干干净净吗？",
+    "谁喜欢从垃圾旁边走过呢？",
+    "每个人不是都有义务把自己的东西带走吗？（也可以：难道我们没有义务把自己的东西带走吗？）"
+   ],
+   "new": [
+    "需要帮助的人不是就住在我们旁边吗？",
+    "我们怎么能看见了也不管呢？",
+    "难道大家不希望每个孩子都吃得饱吗？",
+    "谁想饿着去上课呢？",
+    "每个人不是都有义务出一份力吗？（也可以：难道我们没有义务出一份力吗？）"
+   ]
+  },
+  {
+   "path": "exercises.items[9].answer_note",
+   "old": {
+    "zh": "反问句不用回答，意思和字面相反：有“不”，意思是“是”；没有“不”，意思是“不”。第1句“垃圾不是我们自己扔的吗？”意思是“垃圾就是我们自己扔的”。一封回复里用一两个就够了，用多了，读的人会觉得你在生气。",
+    "en": "A rhetorical question expects no answer and means the opposite of its surface: with 不 it means \"yes\"; without 不 it means \"no\". 垃圾不是我们自己扔的吗？ means \"we did drop it\". One or two in a reply is enough; more sounds angry."
+   },
+   "new": {
+    "zh": "反问句不用回答，意思和字面相反：有“不”，意思是“是”；没有“不”，意思是“不”。第1小题“不是就住在我们旁边吗？”意思是“就住在我们旁边”；第4小题“谁想饿着去上课呢？”意思是“谁都不想”。一封回复里用一两个就够了，用多了，读的人会觉得你在生气。",
+    "en": "A rhetorical question expects no answer and means the opposite of its surface: with 不 it means \"yes\"; without 不 it means \"no\". In Q1 不是就住在我们旁边吗？ means they do live right beside us; in Q4 谁想饿着去上课呢？ means nobody wants to. One or two in a reply is enough; more sounds angry."
+   }
+  },
+  {
+   "path": "exercises.items[10].prompt_zh",
+   "old": "听学生会开会的录音。主持人是李文，还有大卫和安娜两个人发言。老师读两遍。用中文回答问题。",
+   "new": "听学生会开会的录音。主持人是李天，还有大卫和安娜两个人发言。老师读两遍。用中文回答问题。"
+  },
+  {
+   "path": "exercises.items[10].prompt_en",
+   "old": "Listen to a recording of a student council meeting chaired by Li Wen, with David and Anna speaking. Your teacher reads it twice. Answer in Chinese.",
+   "new": "Listen to a recording of a student council meeting chaired by Li Tian, with David and Anna speaking. Your teacher reads it twice. Answer in Chinese."
+  },
+  {
+   "path": "exercises.items[10].script_zh",
+   "old": [
+    "李文：今天我们讨论一件事：学校想把午饭时间从四十分钟改成三十分钟。谁先说？……大卫，你先说吧。",
+    "大卫：我反对。三十分钟太短了，排队就要十分钟，饭都吃不完。",
+    "李文：好，谢谢大卫。安娜，你的看法呢？",
+    "安娜：我明白大卫的意思，不过学校说，午饭短一点，下午就能早一点放学。我觉得这也有好处。",
+    "大卫：可是……",
+    "李文：大卫，请等一下，让安娜先说完。",
+    "安娜：我说完了。我想，是不是可以先试一个月？",
+    "大卫：先试一个月，我同意。月底再问问大家吧。",
+    "李文：好。那我们今天就这样决定：先试一个月，月底再做一次调查。谢谢大家！"
+   ],
+   "new": [
+    "李天：今天我们讨论一件事：学校想把午饭时间从四十分钟改成三十分钟。谁先说？……大卫，你先说吧。",
+    "大卫：我反对。三十分钟太短了，排队就要十分钟，饭都吃不完。",
+    "李天：好，谢谢大卫。安娜，你的看法呢？",
+    "安娜：我明白大卫的意思，不过学校说，午饭短一点，下午就能早一点放学。我觉得这也有好处。",
+    "大卫：可是……",
+    "李天：大卫，请等一下。我们的规则是：一个人说的时候，别人先听完。安娜，你接着说。",
+    "安娜：谢谢。我想，是不是可以先试一个月？",
+    "大卫：先试一个月，我同意。月底再问问大家吧。",
+    "李天：好。那我们今天就这样决定：先试一个月，月底再做一次调查。谢谢大家！"
+   ]
+  },
+  {
+   "path": "exercises.items[10].questions_zh[3]",
+   "old": "主持人说了哪些话，让大家一个一个地说？写出两句。",
+   "new": "大卫有一次没有照规则做。是哪一次？主持人说了什么？"
+  },
+  {
+   "path": "exercises.items[10].answer[3]",
+   "old": "例如：“大卫，你先说吧。”“安娜，你的看法呢？”“大卫，请等一下，让安娜先说完。”（写出两句就可以。）",
+   "new": "安娜还没说完，大卫就说“可是……”。主持人说：“大卫，请等一下。我们的规则是：一个人说的时候，别人先听完。”"
+  },
+  {
+   "path": "exercises.items[10].answer_note",
+   "old": {
+    "zh": "第4小题要找出主持人请人说话或者让人先听完的话，写出两句就可以。听完可以说一说：这个会和课文里王老师说的两个规则有什么关系？",
+    "en": "Q4 needs any two of the chair’s lines that give the floor or ask someone to wait. Afterwards students can link the meeting to Ms Wang’s two discussion rules in the text."
+   },
+   "new": {
+    "zh": "第4小题两部分都要有：大卫没让安娜说完，主持人请他等一下，再说了一遍规则；主持人的话意思对就可以。听完可以说一说：这个规则和课文里王老师说的哪一个规则一样？",
+    "en": "Q4 needs both parts: David cuts in before Anna has finished, and the chair asks him to wait and repeats the rule (the gist is enough). Afterwards ask which of Ms Wang’s two rules in the text it matches."
+   }
+  },
+  {
+   "path": "exercises.items[11].prompt_zh",
+   "old": "四个人一组讨论第9题通知里的办法：一个人主持，两个人的看法不一样，一个人做记录。用课文里的两个讨论规则和第5题客气的说法，八分钟以内，大家要定下一个办法。",
+   "new": "四个人一组讨论第9题通知里的办法：一个人主持，两个人的看法不一样，一个人做记录。用课文里的两个讨论规则和第5题客气的说法；不同意的时候，至少说一次“我同意你的看法，不过从另一个角度看，……”。八分钟以内，大家要定下一个办法。"
+  },
+  {
+   "path": "exercises.items[11].prompt_en",
+   "old": "In groups of four, discuss the plan in the item 9 notice: one chairs, two take different views, one takes notes. Use the two discussion rules from the text and the polite forms from item 5, and agree on one plan within eight minutes.",
+   "new": "In groups of four, discuss the plan in the item 9 notice: one chairs, two take different views, one takes notes. Use the two discussion rules from the text and the polite forms from item 5; when you disagree, say 我同意你的看法，不过从另一个角度看，…… at least once. Agree on one plan within eight minutes."
+  },
+  {
+   "path": "exercises.items[11].questions_zh[1]",
+   "old": "除了打扫，我们还可以做什么？",
+   "new": "除了收食物，我们还可以做什么？"
+  },
+  {
+   "path": "exercises.items[11].answer",
+   "old": [
+    "我支持，因为垃圾是我们自己扔的。可是我希望每个班轮着来，这样比较公平。",
+    "我们可以在校门口多放两个垃圾桶，再做一块提示牌，话写得客气一点。",
+    "我们定下来：一个月打扫一次，再请美术课的同学做一块新的提示牌。"
+   ],
+   "new": [
+    "我支持，因为食物银行的食物常常不够，每人带一份并不难。——我同意你的看法，不过从另一个角度看，有的同学自己家里也不够吃，每个星期都要带，他们会觉得没面子。",
+    "我们可以几个人一起，星期天轮着去食物银行帮忙；也可以请超市把多出来的面包送给他们。",
+    "我们定下来：一个月收一次，箱子放在图书馆门口，带不带都不用写名字。"
+   ]
+  },
+  {
+   "path": "exercises.items[11].answer_note",
+   "old": {
+    "zh": "看三点：一个人说的时候，别人先听完；不同意的时候，用“我希望”“是不是……更好”这样的话；最后有一个大家都能同意的办法。",
+    "en": "Check that people let each other finish, disagree with 我希望 or 是不是……更好, and end with a plan everyone can accept."
+   },
+   "new": {
+    "zh": "看三点：一个人说的时候，别人先听完；不同意的时候，先说同意哪一点，再从“另一个角度”说出一个新的理由；最后有一个大家都能同意的办法。",
+    "en": "Check that people let each other finish, that a student who disagrees first says what they accept and then gives a new reason from 另一个角度, and that the group ends with a plan everyone can accept."
+   }
+  },
+  {
+   "path": "exercises.items[12].answer[0]",
+   "old": "我们组讨论了学生会打扫校门口的办法。开始的时候，有的同学觉得每个星期都要打扫，有的同学觉得应该请人来做。最后我们决定一个月打扫一次，再做一块话写得客气的提示牌，因为这样大家都愿意参加。",
+   "new": "我们组讨论了学生会收食物的办法。开始的时候，有的同学觉得每个星期都应该收，有的同学觉得一个星期一次太多了，因为有的家庭自己也不够吃。最后我们决定一个月收一次，把箱子放在图书馆门口，带不带都不用写名字，因为这样大家都愿意参加，也没有人会觉得没面子。"
+  },
+  {
+   "path": "exercises.items[13].answer[1]",
+   "old": "讨论内容：是否支持学生会每周五打扫校门口的办法；除了打扫，还可以做什么。",
+   "new": "讨论内容：是否支持学生会每周五收食物的办法；除了收食物，还可以做什么。"
+  },
+  {
+   "path": "exercises.items[13].answer[2]",
+   "old": "决定：一个月打扫一次；再做一块话写得客气的提示牌，放在校门口。",
+   "new": "决定：一个月收一次，箱子放在图书馆门口，不写名字；每个月有一组同学去食物银行当志愿者。"
+  },
+  {
+   "path": "exercises.items[15].passages[0].zh[1]",
+   "old": "我看了你们的通知。学生会打算从下个月起，每个星期五下午三点半请同学们一起打扫校门口，每次两个班，十五分钟。我支持。你们必须多买垃圾桶。",
+   "new": "我看了你们的通知。学生会打算从下个月起，每个星期五早上在校门口收食物，请每位同学带一份来。我支持。你们必须写清楚带什么食物。"
+  },
+  {
+   "path": "exercises.items[15].questions_zh[2]",
+   "old": "“你们必须多买垃圾桶”有什么问题？怎么说更好？",
+   "new": "“你们必须写清楚带什么食物”有什么问题？怎么说更好？"
+  },
+  {
+   "path": "exercises.items[15].answer[0]",
+   "old": "它没有回答第二个问题：除了打扫，同学们还可以做什么。它也没有说为什么支持。",
+   "new": "它没有回答第二个问题：除了收食物，同学们还可以做什么。它也没有说为什么支持。"
+  },
+  {
+   "path": "exercises.items[15].answer[1]",
+   "old": "“学生会打算从下个月起……十五分钟。”可以改成：我看了你们的通知，知道从下个月起，每个星期五下午要打扫校门口。",
+   "new": "“学生会打算从下个月起……带一份来。”可以改成：我看了你们的通知，知道下个月开始，大家星期五早上可以把食物带到学校来。"
+  },
+  {
+   "path": "exercises.items[15].answer[2]",
+   "old": "说得太直接，对方会没面子。可以说：我希望学校能多放几个垃圾桶。",
+   "new": "说得太直接，对方会没面子。可以说：能不能请你们写清楚，带什么食物最好？"
+  },
+  {
+   "path": "exercises.items[16].passages[3].zh",
+   "old": "学生会打扫校门口的办法，有好的地方：大家一起做，人人都会更小心。不过，每个星期都打扫，很多同学没有时间。我觉得，一个月一次更合适。",
+   "new": "同学们自己打扫校门口，这个办法一方面让大家更小心，不再乱扔垃圾；另一方面，每个星期都打扫，很多同学没有时间。我觉得，一个月一次更合适。"
+  },
+  {
+   "path": "exercises.items[16].questions_zh[2]",
+   "old": "D 段用了哪些话，先说好的地方，再说不好的地方？",
+   "new": "D 段用哪两个词语，把好的地方和不好的地方都说到了？"
+  },
+  {
+   "path": "exercises.items[16].answer[2]",
+   "old": "“有好的地方”和“不过”。",
+   "new": "“一方面”和“另一方面”：前面说好的地方，后面说不好的地方。"
+  },
+  {
+   "path": "exercises.items[18].stem_zh[2]",
+   "old": "你的看法和两个理由（用自己的话，和通知或者第12题的讨论有关）",
+   "new": "你的看法（用上“我认为……值得……”）和两个理由（用自己的话，和通知或者第12题的讨论有关）"
+  },
+  {
+   "path": "exercises.items[18].answer",
+   "old": [
+    "收件人：学生会　日期：十一月十二日　下午四点　学生会的同学们：你们好！我看了你们的通知，我支持打扫校门口，可是我希望不用每个星期都做。第一，垃圾是我们自己扔的，自己打扫，大家才会知道不能乱扔；第二，星期五下午很多同学要去上别的课，一个月一次大家都能来。除了打扫，我们还可以在校门口多放两个垃圾桶，再做一块话写得客气的提示牌，比如“请把垃圾带回家”。校门口是我们每天都走的地方，难道我们不想让它干净一点吗？祝工作顺利！明明"
+   ],
+   "new": [
+    "收件人：学生会　日期：十一月十二日　下午四点　学生会的同学们：你们好！我看了你们的通知。我认为这个办法值得支持，不过我希望改成一个月收一次。第一，食物银行的食物常常不够，全校每人带一份，就能帮上大忙；第二，有的同学自己家里也不够吃，每个星期都要带，他们会觉得没面子。除了收食物，我们还可以几个人一起，星期天轮着去食物银行帮忙。社区里有人吃不饱饭，难道我们能不管吗？能不能请你们在下一个通知里写清楚，带什么食物最好？祝工作顺利！明明"
+   ]
+  },
+  {
+   "path": "activity.title_zh",
+   "old": "校门口的新牌子",
+   "new": "食物箱上的牌子"
+  },
+  {
+   "path": "activity.title_en",
+   "old": "A New Sign for the School Gate",
+   "new": "A Sign for the Food Box"
+  },
+  {
+   "path": "activity.steps[0]",
+   "old": {
+    "zh": "四个人一组，给学校门口做一个新牌子：最多十个字，要客气，也要让人记得住。",
+    "en": "In groups of four, make a new sign for the school gate: ten characters at most, polite and easy to remember."
+   },
+   "new": {
+    "zh": "学校要收食物送给食物银行。四个人一组，给收食物的箱子做一块牌子：最多十个字，要客气，也要让人记得住。",
+    "en": "The school is collecting food for the food bank. In groups of four, make a sign for the food box: ten characters at most, polite and easy to remember."
+   }
+  },
+  {
+   "path": "activity.say_model",
+   "old": {
+    "zh": "我选第三组的牌子：“垃圾带回家，校门更干净。”因为它不说“不要”，读起来很客气，十个字也好记。",
+    "pinyin": "Wǒ xuǎn dì-sān zǔ de páizi: “Lājī dài huí jiā, xiàomén gèng gānjìng.” Yīnwèi tā bù shuō “bú yào”, dú qǐlai hěn kèqi, shí gè zì yě hǎo jì.",
+    "en": "I choose group three’s sign: “Take your rubbish home and the gate stays cleaner.” It doesn’t say “don’t”, so it reads politely, and ten characters are easy to remember."
+   },
+   "new": {
+    "zh": "我选第三组的牌子：“多带一份，人人吃得饱。”因为它不说“必须”，读起来很客气，九个字也好记。",
+    "pinyin": "Wǒ xuǎn dì-sān zǔ de páizi: “Duō dài yí fèn, rénrén chī de bǎo.” Yīnwèi tā bù shuō “bìxū”, dú qǐlai hěn kèqi, jiǔ gè zì yě hǎo jì.",
+    "en": "I choose group three’s sign: “Bring one extra, and everyone has enough to eat.” It doesn’t say “must”, so it reads politely, and nine characters are easy to remember."
+   }
+  },
+  {
+   "path": "speaking.model",
+   "old": {
+    "zh": "我最关心的社会议题是环境。我家门口有三个桶：一个放可回收物，一个放花园垃圾，一个放一般垃圾。可是很多人不知道哪个放什么，东西就被扔在一起。我的观点是：这不只是政府的责任，也是我们每个人的义务。有人反对我，他们说一个人做没有用。我不同意：一个人做，作用也许不大；很多人一起做，作用就大了。这个星期，我决定先把我自己家的三个桶分好，再教我的弟弟。他学会了，我们家就有两个人会分了。",
+    "pinyin": "Wǒ zuì guānxīn de shèhuì yìtí shì huánjìng. Wǒ jiā ménkǒu yǒu sān gè tǒng: yí gè fàng kěhuíshōuwù, yí gè fàng huāyuán lājī, yí gè fàng yìbān lājī. Kěshì hěn duō rén bù zhīdào nǎ gè fàng shénme, dōngxi jiù bèi rēng zài yìqǐ. Wǒ de guāndiǎn shì: zhè bù zhǐshì zhèngfǔ de zérèn, yě shì wǒmen měi gè rén de yìwù. Yǒu rén fǎnduì wǒ, tāmen shuō yí gè rén zuò méiyǒu yòng. Wǒ bù tóngyì: yí gè rén zuò, zuòyòng yěxǔ bú dà; hěn duō rén yìqǐ zuò, zuòyòng jiù dà le. Zhège xīngqī, wǒ juédìng xiān bǎ wǒ zìjǐ jiā de sān gè tǒng fēn hǎo, zài jiāo wǒ de dìdi. Tā xuéhuì le, wǒmen jiā jiù yǒu liǎng gè rén huì fēn le.",
+    "en": "The social issue I care about most is the environment. There are three bins outside my home: one for recyclables, one for garden waste and one for general rubbish. But a lot of people do not know what goes where, so everything ends up thrown in together. My view is that this is not only the government's responsibility; it is each of our duties too. Some people disagree with me: they say one person doing it makes no difference. I do not agree. One person doing it may not make much difference; many people doing it together makes a great deal. This week I have decided to start with my own three bins, then teach my little brother. Once he has learned, there will be two of us in the family who can sort them."
+   },
+   "new": {
+    "zh": "我最关心的社会议题是：为什么社区里有人吃不饱饭？上个月，我去食物银行当了一次志愿者。来的人里有老人，有大学生，还有刚没了工作的爸爸妈妈。东西越来越贵，谁都会有困难的时候。有人说，这是政府的责任，我们帮不了什么忙。我不太同意。一方面，政府应该多帮助穷人；另一方面，超市和我们每个家庭也可以把多出来的食物送过去。一个人带一袋米，作用不大；很多人一起带，作用就大了。这个星期天，我决定带弟弟一起去。",
+    "pinyin": "Wǒ zuì guānxīn de shèhuì yìtí shì: wèi shénme shèqū lǐ yǒu rén chī bù bǎo fàn? Shàng gè yuè, wǒ qù shíwù yínháng dāng le yí cì zhìyuànzhě. Lái de rén lǐ yǒu lǎorén, yǒu dàxuéshēng, hái yǒu gāng méi le gōngzuò de bàba māma. Dōngxi yuè lái yuè guì, shéi dōu huì yǒu kùnnan de shíhou. Yǒu rén shuō, zhè shì zhèngfǔ de zérèn, wǒmen bāng bù liǎo shénme máng. Wǒ bú tài tóngyì. Yì fāngmiàn, zhèngfǔ yīnggāi duō bāngzhù qióngrén; lìng yì fāngmiàn, chāoshì hé wǒmen měi gè jiātíng yě kěyǐ bǎ duō chūlái de shíwù sòng guòqù. Yí gè rén dài yí dài mǐ, zuòyòng bú dà; hěn duō rén yìqǐ dài, zuòyòng jiù dà le. Zhège xīngqītiān, wǒ juédìng dài dìdi yìqǐ qù.",
+    "en": "The social issue I care about most is this: why are there people in our community who cannot eat their fill? Last month I spent a day volunteering at the food bank. Among the people who came were older people, university students, and mums and dads who had just lost their jobs. Things are getting more and more expensive, and anyone can run into hard times. Some say this is the government’s responsibility and there is not much we can do. I do not quite agree. On the one hand, the government should do more to help the poor; on the other, supermarkets and each of our families can send along the food we have to spare. One person bringing a bag of rice does not make much difference; many people doing it together makes a great deal. This Sunday I have decided to take my little brother with me."
+   }
+  },
+  {
+   "path": "i_can.statements[1]",
+   "old": {
+    "zh": "我会读市政府和学生会的通知，认得“提出、需要、管理、分配”这些词，也找得出通知要我回答的问题。",
+    "en": "I can read notices from the council and the student council, recognise words such as 提出, 需要, 管理 and 分配, and find the questions I am asked to answer."
+   },
+   "new": {
+    "zh": "我会读市政府和学生会的通知，认得“提出、需要、管理、分配、规则”这些词，也找得出通知要我回答的问题。",
+    "en": "I can read notices from the council and the student council, recognise words such as 提出, 需要, 管理, 分配 and 规则, and find the questions I am asked to answer."
+   }
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "规则",
+   "pinyin": "guīzé",
+   "meaning_en": "a rule",
+   "tier": "core"
+  },
+  {
+   "word": "另一方面",
+   "pinyin": "lìng yì fāngmiàn",
+   "meaning_en": "on the other hand",
+   "tier": "core"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 8,
+   "id": "a",
+   "item": {
+    "kind": "listen_answer",
+    "prompt_zh": "听食物银行的马小姐给新来的志愿者介绍规则。老师读两遍，你可以记下要点。再想一想：照这些规则，下面的事应该怎么办？用中文回答问题。",
+    "prompt_en": "Listen to Ms Ma from the food bank explaining the rules to new volunteers. Your teacher reads it twice; take notes. Then decide what the rules say about each situation, and answer in Chinese.",
+    "script_zh": [
+     "大家早上好！我姓马，这个食物银行由我来管理。谢谢你们来帮忙。开门以前，请大家先听一听我们的三个规则。",
+     "第一，先问人数，再分配食物：一两口人的家庭拿一袋，三口人以上的拿两袋。所以客人来了，你们只要问一句：“您家里有几口人？”",
+     "第二，不要问客人为什么需要帮助。他想说，你就听；他不想说，你就别问。",
+     "第三，在这里看见了谁，回去以后不要告诉别人。",
+     "平时我们九点开门。今天雨很大，已经有人在外面等了，所以我们提早十五分钟开门。请大家互相配合，有问题就来找我。"
+    ],
+    "questions_zh": [
+     "王奶奶一个人住，高先生家有五口人。他们每家可以拿几袋食物？",
+     "今天几点开门？为什么和平时不一样？",
+     "一个志愿者问客人：“你为什么没钱买吃的？”他没有照哪一个规则做？",
+     "你在食物银行看见了一个同班同学。星期一回到学校，你应该怎么做？你觉得为什么要有这个规则？"
+    ],
+    "answer": [
+     "王奶奶可以拿一袋，高先生家可以拿两袋。",
+     "今天八点四十五分开门，因为雨很大，已经有人在外面等了。",
+     "第二个规则：不要问客人为什么需要帮助。",
+     "不告诉别人。例如：他可能不想让大家知道自己家的事。有了这个规则，来的人就不会觉得没面子。"
+    ],
+    "answer_note": {
+     "zh": "第1小题要自己算：一个人是“一两口人”，五口人是“三口人以上”。第2小题要从“九点”和“提早十五分钟”算出时间。第4小题的后一半是开放的，说出一个理由就可以；不用问学生自己家有没有去过食物银行。",
+     "en": "Q1 has to be worked out: one person falls under 一两口人, five under 三口人以上. In Q2 the time comes from 九点 and 提早十五分钟. The second half of Q4 is open; any sensible reason will do. Do not ask students whether their own family has used a food bank."
+    },
+    "stream": "core",
+    "purpose": "UL",
+    "skill": "听说",
+    "response_ui": "blank"
+   },
+   "map": {
+    "step": "listening for rules and applying them (round 10)",
+    "codes": [
+     "VC2LC10C03",
+     "VC2LC10U01"
+    ],
+    "builds_on": "the text (the food bank and the two rules of discussion) and this unit item 4 (how should food be shared out?)"
+   }
+  }
+ ],
+ "notes": [
+  "The school notice chain (items 9-14, 16, 19) is now a food collection for the food bank; items 2-3 (cleaning the gate, voice message), 8 (three signs), 15 (bins) and 17 (four styles) stay on litter: they work only with it, or keep the item 19 reply from being copied.",
+  "The activity makes a sign for the food box instead of a second school-gate litter sign."
+ ]
+}

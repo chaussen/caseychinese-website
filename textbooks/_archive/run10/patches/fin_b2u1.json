@@ -1,0 +1,216 @@
+{
+ "unit": "B2U1",
+ "set": [
+  {
+   "path": "exercises.items[0].prompt_zh",
+   "new": "听一听，指一指：老师说的是几点？再用你的纸钟做一做。",
+   "old": "听一听，指一指：老师说的是哪个钟？再用你的纸钟做一做。"
+  },
+  {
+   "path": "exercises.items[0].prompt_en",
+   "new": "Your teacher calls out a time. Point to it below. Then set your paper clock to the same time.",
+   "old": "Your teacher calls out a time. Point to the clock that shows it. Then set your paper clock to the time."
+  },
+  {
+   "path": "exercises.items[0].script_zh",
+   "new": [
+    "八点四十五分",
+    "两点",
+    "六点半",
+    "十二点",
+    "三点半"
+   ],
+   "old": [
+    "六点半",
+    "八点四十五分",
+    "十二点",
+    "三点半",
+    "两点"
+   ]
+  },
+  {
+   "path": "exercises.items[0].answer",
+   "new": [
+    "B 8:45",
+    "E 2:00",
+    "A 6:30",
+    "C 12:00",
+    "D 3:30"
+   ],
+   "old": [
+    "A 6:30",
+    "B 8:45",
+    "C 12:00",
+    "D 3:30",
+    "E 2:00"
+   ]
+  },
+  {
+   "path": "exercises.items[0].answer_note",
+   "new": {
+    "zh": "每个学生要有一个纸钟；没有纸钟，就在纸上画一个钟。老师说一个时间，学生先指时间，再在自己的钟上拨出来（或者画出来）。7:30、9:15、4:45 是干扰项，老师不读。",
+    "en": "Each child needs a paper clock; if you have none, children draw a clock face and add the hands. Call each time twice. Children point to the time, then set or draw it. 7:30, 9:15 and 4:45 are not called. Listen for 两点, not 二点."
+   },
+   "old": {
+    "zh": "老师说一个时间，学生指钟，再在自己的纸钟上拨出这个时间。7:30、9:15、4:45 是干扰项，老师不读。",
+    "en": "Call each time twice. Children point, then set their paper clocks. 7:30, 9:15 and 4:45 are not called. Listen for 两点, not 二点."
+   }
+  },
+  {
+   "path": "exercises.items[1].prompt_zh",
+   "new": "听老师读课文，把下面的八件事排一排，再说一说每件事是几点。",
+   "old": "听老师读课文，给八张小画排一排，再说一说每张画上是几点。"
+  },
+  {
+   "path": "exercises.items[1].prompt_en",
+   "new": "Listen to the text without looking at it. Put these eight things from Mingming's day in order, then say the time of each one if the text gives a time.",
+   "old": "Listen to the text with your book closed. Put the eight picture cards of Mingming's day in order, then say the time under each card if the text gives one."
+  },
+  {
+   "path": "exercises.items[1].answer_note.zh",
+   "new": "学生只看这八件事，不看课文，听老师读两遍。刷牙洗脸、写汉字，课文里没有说几点。",
+   "old": "书合上，老师读课文。刷牙洗脸、写汉字，课文里没有说几点。"
+  },
+  {
+   "path": "exercises.items[1].answer_note.en",
+   "new": "Children look only at the eight things, not at the text. Read at natural speed, twice. The text gives no time for 刷牙洗脸 or 写汉字: children say so rather than guess.",
+   "old": "Books closed. Read the text at natural speed, twice. The text gives no time for 刷牙洗脸 or 写汉字: children say so rather than guess."
+  },
+  {
+   "path": "exercises.items[2].prompt_zh",
+   "new": "连一连：这个词怎么读？说的是什么时候？",
+   "old": "连一连：这个词怎么读？这个时候，太阳在哪儿？"
+  },
+  {
+   "path": "exercises.items[2].prompt_en",
+   "new": "Match each word to its Pinyin and to the words that tell you when it is. Where is the sun at each time?",
+   "old": "Match each word to its Pinyin and to the sun picture (1 sun just up, 2 sun climbing, 3 sun overhead, 4 sun going down, 5 moon and stars). The last pair has no picture."
+  },
+  {
+   "path": "exercises.items[2].pairs",
+   "new": [
+    {
+     "left": "早上",
+     "right": "zǎoshang · 太阳出来了"
+    },
+    {
+     "left": "上午",
+     "right": "shàngwǔ · 中午以前"
+    },
+    {
+     "left": "中午",
+     "right": "zhōngwǔ · 太阳在头上"
+    },
+    {
+     "left": "下午",
+     "right": "xiàwǔ · 中午以后"
+    },
+    {
+     "left": "晚上",
+     "right": "wǎnshang · 太阳下去了"
+    },
+    {
+     "left": "昨天",
+     "right": "zuótiān · 今天的前一天"
+    }
+   ],
+   "old": [
+    {
+     "left": "早上",
+     "right": "zǎoshang · 1"
+    },
+    {
+     "left": "上午",
+     "right": "shàngwǔ · 2"
+    },
+    {
+     "left": "中午",
+     "right": "zhōngwǔ · 3"
+    },
+    {
+     "left": "下午",
+     "right": "xiàwǔ · 4"
+    },
+    {
+     "left": "晚上",
+     "right": "wǎnshang · 5"
+    },
+    {
+     "left": "昨天",
+     "right": "zuótiān · yesterday"
+    }
+   ]
+  },
+  {
+   "path": "exercises.items[3].prompt_zh",
+   "new": "找一找：哪些字里有“日”？圈出来。“日”在上面，还是在左边？想一想：说时间的字，为什么常常有“日”？",
+   "old": "找一找：哪些字里有“日”？圈出来。“日”在上面，还是在左边？"
+  },
+  {
+   "path": "exercises.items[5].prompt_zh",
+   "new": "看一看，写一写：几点了？",
+   "old": "看钟，写一写：几点了？"
+  },
+  {
+   "path": "exercises.items[6].stem_zh[0]",
+   "new": "A 我吃早饭七点半。　B 我七点半吃早饭。",
+   "old": "A 我七点半吃早饭。　B 我吃早饭七点半。"
+  },
+  {
+   "path": "exercises.items[6].answer",
+   "new": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "old": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A"
+   ]
+  },
+  {
+   "path": "exercises.items[10].script_zh",
+   "new": [
+    "明明，你好！我是奶奶。",
+    "现在中国是早上七点，我已经起床了，我在吃早饭。",
+    "今天是星期六，吃了早饭，我和爷爷要去朋友家。",
+    "你那里几点了？你在做什么呢？"
+   ],
+   "old": [
+    "明明，你好！我是奶奶。",
+    "现在中国是早上七点，我已经起床了，我在吃早饭。",
+    "今天是星期六，我和爷爷要去外面走一走。",
+    "你那里几点了？你在做什么呢？"
+   ]
+  },
+  {
+   "path": "exercises.items[10].questions_zh[2]",
+   "new": "吃了早饭，奶奶和谁去朋友家？",
+   "old": "吃了早饭，奶奶和谁去外面？"
+  },
+  {
+   "path": "extension.reading.after_tasks[1].zh",
+   "new": "说一说：奶奶那里晚上六点的时候，墨尔本几点了？",
+   "old": "说一说：奶奶晚上六点时，墨尔本几点了？"
+  },
+  {
+   "path": "extension.reading.after_tasks[2]",
+   "new": {
+    "zh": "看一看：日记的第一行写了什么？你今天写日记，第一行写什么？",
+    "en": "Take a look: what is on the first line of the diary? If you wrote a diary today, what would your first line say?"
+   },
+   "old": {
+    "zh": "看一看：日记第一行写了什么？（提示：星期和天气）",
+    "en": "Notice the genre: what is written on the first line of a diary entry? (Hint: day and weather.)"
+   }
+  }
+ ],
+ "notes": [
+  "Final read. Items 1, 2, 3, 6 now work without pictures. Item 11: Grandma walks before breakfast in the extension diary, so after breakfast she now visits a friend."
+ ]
+}

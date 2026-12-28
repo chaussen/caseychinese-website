@@ -1,0 +1,174 @@
+{
+ "unit": "B3U7",
+ "set": [
+  {
+   "path": "vocabulary.rows[30].tier",
+   "old": "core",
+   "new": "L"
+  },
+  {
+   "path": "vocabulary.rows[31].tier",
+   "old": "core",
+   "new": "L"
+  },
+  {
+   "path": "vocabulary.rows[32].tier",
+   "old": "core",
+   "new": "L"
+  },
+  {
+   "path": "vocabulary.rows[40].tier",
+   "old": "core",
+   "new": "L"
+  },
+  {
+   "path": "vocabulary.rows[46].tier",
+   "old": "core",
+   "new": "L"
+  },
+  {
+   "path": "vocabulary.rows[47].tier",
+   "old": "core",
+   "new": "L"
+  },
+  {
+   "path": "exercises.items[7].prompt_zh",
+   "old": "看五张图，用“把”写五句话，说我们把东西怎么样了。写完用英文说一说：用了“把”，句子的次序有什么变化？",
+   "new": "东西怎么样了？先读前半句，再用“把”写后半句，说我们把东西怎么样了。写完用英文说一说：用了“把”，句子的次序有什么变化？"
+  },
+  {
+   "path": "exercises.items[7].prompt_en",
+   "old": "Look at the five pictures and write five sentences with 把 about what we do to things. Then say in English how 把 changes the word order.",
+   "new": "What do we do to it? Read the situation in the first half of each line, then complete the second half with 把 to say what we do to the thing. Then say in English how 把 changes the word order."
+  },
+  {
+   "path": "exercises.items[7].stem_zh",
+   "old": [
+    "（图一：垃圾）＿＿把垃圾扔进＿＿。",
+    "（图二：灯）＿＿把灯＿＿。",
+    "（图三：水）＿＿把水＿＿。",
+    "（图四：果皮）＿＿把果皮放进＿＿。",
+    "（图五：草地上的纸）＿＿把纸＿＿。"
+   ],
+   "new": [
+    "吃完饭，桌子上有很多垃圾，＿＿把垃圾扔进＿＿。",
+    "要出门了，房间里的灯还开着，＿＿把灯＿＿。",
+    "洗完手，水还开着，＿＿把水＿＿。",
+    "妹妹吃完苹果，手里还有果皮，＿＿把果皮放进＿＿。",
+    "草地上有很多废纸，＿＿把废纸＿＿。"
+   ]
+  },
+  {
+   "path": "exercises.items[7].answer",
+   "old": [
+    "我们把垃圾扔进垃圾桶。",
+    "出门以前，我把灯关了。",
+    "用完水，我把水关了。",
+    "妹妹把果皮放进食物垃圾桶。",
+    "同学们把草地上的纸都收起来了。"
+   ],
+   "new": [
+    "吃完饭，桌子上有很多垃圾，我们把垃圾扔进垃圾桶。",
+    "要出门了，房间里的灯还开着，我把灯关了。",
+    "洗完手，水还开着，我把水关了。",
+    "妹妹吃完苹果，手里还有果皮，她把果皮放进食物垃圾桶。",
+    "草地上有很多废纸，同学们把废纸都收起来了。"
+   ]
+  },
+  {
+   "path": "exercises.items[8].script_zh[4]",
+   "old": "五、出门以前关灯，用完水就关好，这就是节约。",
+   "new": "五、出门以前关灯，洗完手就关水，这就是节约。"
+  },
+  {
+   "path": "exercises.items[12].prompt_en",
+   "old": "Read the extension text 'A Letter to the Principal: Adding Sorting Bins on Campus' and answer the questions below. Use the culture box for the last question.",
+   "new": "Read the extension text 'A Letter to the Principal: Adding Recycling Stations on Campus' and answer the questions below. Use the culture box for the last question."
+  },
+  {
+   "path": "exercises.items[13].prompt_zh",
+   "old": "垃圾大检查。两个人一组，拿一袋垃圾图片卡，按第3题的规定，一张一张地说：这个放哪个桶？难分的要说理由；不同意的时候说“不对吧，……”。",
+   "new": "垃圾大检查。两个人一组，先在小纸上写下面五样东西，一张写一样：牛奶盒、用过的纸巾、有油的比萨饼盒子、旧手机、太小的旧衣服。每人再加一样家里会扔的东西。然后一张一张地拿出来，按第3题的规定说：这个放哪个桶？难分的要说理由；不同意的时候说“不对吧，……”。"
+  },
+  {
+   "path": "exercises.items[13].prompt_en",
+   "old": "Rubbish audit. In pairs, go through a bag of rubbish picture cards one by one, following the rules in item 3: which bin does each go in? Give reasons for the hard ones; when you disagree, say 不对吧，…….",
+   "new": "Rubbish audit. In pairs, first write these five things on slips of paper, one on each: a milk carton, a used tissue, a greasy pizza box, an old mobile phone, old clothes that are too small. Each of you adds one more thing your family throws away. Then take the slips out one by one and, following the rules in item 3, say which bin each goes in. Give reasons for the hard ones; when you disagree, say 不对吧，……."
+  },
+  {
+   "path": "exercises.items[13].questions_zh",
+   "old": [
+    "这个牛奶盒放哪儿？",
+    "这张用过的纸巾呢？",
+    "比萨饼的盒子上有油，放哪儿？",
+    "这个旧手机呢？"
+   ],
+   "new": [
+    "这个牛奶盒放哪儿？",
+    "这张用过的纸巾呢？",
+    "比萨饼的盒子上有油，放哪儿？",
+    "这个旧手机呢？",
+    "太小的旧衣服呢？"
+   ]
+  },
+  {
+   "path": "exercises.items[13].answer",
+   "old": [
+    "我觉得放回收桶，因为它是纸做的。——可是里面还有牛奶，要先洗一洗。",
+    "我觉得放回收桶。——不对吧，用过的纸巾不能回收，要放一般垃圾桶。",
+    "有油的地方不能回收，放一般垃圾桶；干净的地方可以剪下来回收。",
+    "不能放进门口的桶，要送到回收点。"
+   ],
+   "new": [
+    "我觉得放回收桶，因为它是纸做的。——可是里面还有牛奶，要先洗一洗。",
+    "我觉得放回收桶。——不对吧，用过的纸巾不能回收，要放一般垃圾桶。",
+    "有油的地方不能回收，放一般垃圾桶；干净的地方可以剪下来回收。",
+    "不能放进门口的桶，要送到回收点。",
+    "旧衣服不是垃圾！洗干净，送到二手店，别人还能用。"
+   ]
+  },
+  {
+   "path": "exercises.items[14].prompt_zh",
+   "old": "开会的说法。四个人一组，拿角色卡：一个人是主席，三个人是组员。开三分钟的小会，题目是“教室里要不要放第四个桶？”主席要说开头、问大家、说决定；组员要提建议、同意、不太同意、问谁负责。",
+   "new": "开会的说法。四个人一组，先分好角色：一个人是主席，三个人是组员。开三分钟的小会，题目是“教室里要不要放第四个桶？”主席要说开头、问大家、说决定；组员要提建议、同意、不太同意、问谁负责。"
+  },
+  {
+   "path": "exercises.items[14].prompt_en",
+   "old": "Meeting moves. In fours, take role cards: one chair, three members. Hold a three-minute meeting on whether the classroom needs a fourth bin. The chair opens, asks everyone and states the decision; members suggest, agree, disagree politely and ask who is responsible.",
+   "new": "Meeting moves. In fours, share out the roles: one chair, three members. Hold a three-minute meeting on whether the classroom needs a fourth bin. The chair opens, asks everyone and states the decision; members suggest, agree, disagree politely and ask who is responsible."
+  },
+  {
+   "path": "activity.steps[1].zh",
+   "old": "想一想：这几个塑料袋，哪些能不用？用什么带回来？",
+   "new": "想一想：这几个塑料袋，哪些能不用？用什么代替？"
+  },
+  {
+   "path": "activity.steps[1].en",
+   "old": "Think: which of those bags could you do without? What would you carry things in instead?",
+   "new": "Think: which of those bags could you do without? What could you use instead?"
+  },
+  {
+   "path": "activity.say_model.zh",
+   "old": "今天我家用了四个塑料袋：买菜两个，买面包一个，还有一个是妈妈带回来的。我想，买菜的两个能不用，我们家有大袋子。面包的那一个有点难，因为店里就是这样给的。一个星期不要塑料袋，我想我能做到五天。",
+   "new": "今天我家用了四个塑料袋：买菜两个，买面包一个，还有一个是妈妈带回来的。我想，买菜的两个能不用，可以用我们家的大袋子代替。面包的那一个有点难，因为店里就是这样给的。一个星期不要塑料袋，我想我能做到五天。少用几个塑料袋，又节约，又能保护环境。"
+  },
+  {
+   "path": "activity.say_model.pinyin",
+   "old": "Jīntiān wǒ jiā yòng le sì gè sùliàodài: mǎi cài liǎng gè, mǎi miànbāo yí gè, hái yǒu yí gè shì māma dàihuílai de. Wǒ xiǎng, mǎi cài de liǎng gè néng bú yòng, wǒmen jiā yǒu dà dàizi. Miànbāo de nà yí gè yǒudiǎn nán, yīnwèi diàn lǐ jiù shì zhèyàng gěi de. Yí gè xīngqī bú yào sùliàodài, wǒ xiǎng wǒ néng zuòdào wǔ tiān.",
+   "new": "Jīntiān wǒ jiā yòng le sì gè sùliàodài: mǎi cài liǎng gè, mǎi miànbāo yí gè, hái yǒu yí gè shì māma dàihuílai de. Wǒ xiǎng, mǎi cài de liǎng gè néng bú yòng, kěyǐ yòng wǒmen jiā de dà dàizi dàitì. Miànbāo de nà yí gè yǒudiǎn nán, yīnwèi diàn lǐ jiù shì zhèyàng gěi de. Yí gè xīngqī bú yào sùliàodài, wǒ xiǎng wǒ néng zuòdào wǔ tiān. Shǎo yòng jǐ gè sùliàodài, yòu jiéyuē, yòu néng bǎohù huánjìng."
+  },
+  {
+   "path": "activity.say_model.en",
+   "old": "Our household used four plastic bags today: two for vegetables, one for bread, and one Mum brought home. I think the two for vegetables could go — we have a big bag at home. The bread one is harder, because that is just how the shop hands it over. A week with no plastic bags: I think I could manage five days.",
+   "new": "Our household used four plastic bags today: two for vegetables, one for bread, and one Mum brought home. I think the two for vegetables could go: we can use the big bag we have at home instead. The bread one is harder, because that is just how the shop hands it over. A week with no plastic bags: I think I could manage five days. Using a few fewer plastic bags saves things and protects the environment too."
+  },
+  {
+   "path": "extension.writing_task.scaffold_zh[2]",
+   "old": "出门的时候，我们……，也……。",
+   "new": "出门的时候，我们用……代替……，减少浪费；也……。"
+  }
+ ],
+ "notes": [
+  "Final read: see report."
+ ]
+}
