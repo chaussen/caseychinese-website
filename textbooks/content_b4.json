@@ -1879,8 +1879,8 @@
          "purpose": "UL",
          "skill": "听说",
          "stream": "core",
-         "prompt_zh": "听大卫和小红吃午饭的时候聊天。老师读两遍。注意他们是怎么把话接下去的。用中文回答问题，每个问题用一个完整的句子回答。",
-         "prompt_en": "Listen to David and Xiaohong chatting at lunchtime. Your teacher reads it twice. Notice how they keep the conversation going. Answer in Chinese, one full sentence for each question.",
+         "prompt_zh": "大卫也在学中文，吃午饭的时候常常用中文和小红聊天。听一段他们的聊天。老师读两遍。注意他们是怎么把话接下去的。用中文回答问题，每个问题用一个完整的句子回答。",
+         "prompt_en": "David is learning Chinese too, and he often chats with Xiaohong in Chinese at lunchtime. Listen to one of their chats. Your teacher reads it twice. Notice how they keep the conversation going. Answer in Chinese, one full sentence for each question.",
          "script_zh": [
           "小红：大卫，明年的课你选好了吗？",
           "大卫：还没有。这个……我想选美术，也想选电脑，可是只能选一个。",
@@ -1915,8 +1915,8 @@
         {
          "n": 6,
          "kind": "fill_blank",
-         "prompt_zh": "过了一个星期，大卫给小红发消息。他用手指在手机上写字，手机每次跳出两个样子差不多的字。帮他选对的那个，填一填。最后选一组，说说你是怎么分清这两个字的。",
-         "prompt_en": "A week later David messages Xiaohong. He writes with his finger on the phone, and each time it offers two characters that look alike. Fill each gap with the right one. Then choose one pair and say how you tell the two characters apart.",
+         "prompt_zh": "过了一个星期，大卫用中文给小红发消息。他用手指在手机上写字，手机每次跳出两个样子差不多的字。帮他选对的那个，填一填。最后选一组，说说你是怎么分清这两个字的。",
+         "prompt_en": "A week later David messages Xiaohong in Chinese. He writes with his finger on the phone, and each time it offers two characters that look alike. Fill each gap with the right one. Then choose one pair and say how you tell the two characters apart.",
          "stem_zh": [
           "小红，美术老师给我出了一个好＿＿意：先画十张画，再拿给爸爸看。（主／住）",
           "爸爸以前觉得画画没有用，可是这次他看完说：“画得不＿＿！”（错／借）",
@@ -1959,7 +1959,7 @@
             "三、大学路的“一家人”饭馆（到四点半）：学做三个菜。要站很久，手也要快。",
             "四、社区中心（到三点）：教小朋友读中文。说话要慢，要清楚。",
             "每个人只能选一个。请先想一想自己的长处和短处，不要只跟着朋友选。选错了，七月十七日以前可以改一次。还没有主意的同学，请星期四中午来找我聊一聊。那天来晚十五分钟以上，就算没有参加。",
-            "王老师　七月十四日"
+            "高老师　七月十四日"
            ]
           },
           {
@@ -1968,7 +1968,7 @@
             "安娜：我最喜欢狗，打算将来当动物医生。可是那天三点半，我要去学校接弟弟。我常常教他中文，他说我说得很慢，每个字都听得清楚。",
             "小海：我力气大，也不怕狗。短处是手很慢，也坐不住。",
             "浩然：我爱做菜，手很快。短处是一看见狗就怕。",
-            "李文：我坐得住，对电脑很有兴趣，可是画画不好看。还有，我说话太快，小孩子常常听不懂。"
+            "李文：我坐得住，对电脑很有兴趣，可是画得不好看。还有，我说话太快，小孩子常常听不懂。"
            ]
           }
          ],
@@ -1982,7 +1982,7 @@
          "answer": [
           "因为动物医院的活动四点才结束，她三点半要去接弟弟。她选社区中心最合适，因为三点就结束了，她说话又慢又清楚。",
           "小海选动物医院，因为他力气大，也不怕狗。浩然选饭馆，因为他爱做菜，手也快。李文选电脑动画课，因为他坐得住，对电脑也有兴趣。",
-          "可以改一次，可是要在七月十七日以前改。没有主意的同学可以在星期四中午去找王老师聊一聊。",
+          "可以改一次，可是要在七月十七日以前改。没有主意的同学可以在星期四中午去找高老师聊一聊。",
           "不算。通知里说：“来晚十五分钟以上，就算没有参加。”",
           "我会选饭馆。我的长处不是会说话，而是手快，站一个下午也不觉得累。"
          ],
@@ -1998,27 +1998,27 @@
         {
          "n": 8,
          "kind": "listen_answer",
-         "prompt_zh": "听电话留言。浩然选了第7题的饭馆活动，王老师打电话告诉他几件事。老师读两遍。第一遍听，第二遍看着通知听，再用中文回答问题。",
-         "prompt_en": "Listen to a phone message. Haoran chose the restaurant activity in item 7, and Ms Wang rings to tell him a few things. Your teacher reads it twice: listen first, then listen again with the notice in front of you. Answer in Chinese.",
+         "prompt_zh": "听电话留言。浩然选了第7题的饭馆活动，高老师打电话告诉他几件事。老师读两遍。第一遍听，第二遍看着通知听，再用中文回答问题。",
+         "prompt_en": "Listen to a phone message. Haoran chose the restaurant activity in item 7, and Ms Gao rings to tell him a few things. Your teacher reads it twice: listen first, then listen again with the notice in front of you. Answer in Chinese.",
          "follows": 7,
          "script_zh": [
-          "浩然，你好！我是王老师。我给“一家人”饭馆的主人打过电话，通知上有两个地方要改。",
+          "浩然，你好！我是高老师。我给“一家人”饭馆的主人打过电话，通知上有两个地方要改。",
           "第一，不是去大学路的那一家，而是去火车站旁边的新店。第二，时间短了半个小时，还是一点开始，可是四点就结束。",
           "还有，你写过，你的短处是怕狗。饭馆的主人家里有两只大狗，不过它们不会到店里来，你放心。",
-          "对了，你在纸上写错了手机号码，少写了一个八，我只好打到你家里来。请用短信把对的号码发给我。",
+          "对了，你在纸上写错了手机号码，少写了一个八，我只好打到你家里。请用短信把对的号码发给我。",
           "要是你改了主意，不想去饭馆了，星期五以前来跟我说一声。再见！"
          ],
          "questions_zh": [
           "通知上哪两个地方要改？改成什么？",
           "饭馆的主人有两只大狗，浩然为什么可以放心？",
-          "王老师为什么要浩然给她发短信？",
-          "浩然要是改了主意，什么时候、怎么告诉王老师？"
+          "高老师为什么要浩然给她发短信？",
+          "浩然要是改了主意，什么时候、怎么告诉高老师？"
          ],
          "answer": [
           "地方改了：不是去大学路的那一家，而是去火车站旁边的新店。时间也改了：四点结束，不是四点半。",
           "因为狗在主人家里，不会到店里来。",
           "因为他写错了手机号码，少写了一个八，要把对的号码发给她。",
-          "他要在星期五以前去跟王老师说一声。"
+          "他要在星期五以前去跟高老师说一声。"
          ],
          "answer_note": {
           "zh": "第1小题要写出地方和时间，开始的时间没有改。听完请学生把通知上的两个地方直接改过来，再说一遍：“不是……，而是……。”",
@@ -2195,14 +2195,14 @@
          "prompt_zh": "接话。下面是同桌说的话。照括号里的要求，写一句你的回应，再和同桌说一说。",
          "prompt_en": "Responding. These are things your partner says. Write a response to each as the brackets ask, then say them to your partner.",
          "stem_zh": [
-          "同桌：“我觉得学中文对将来很有用。”（同意，再加一个理由）",
+          "同桌：“我觉得学中文对将来很有用。”（同意，再用“不仅……，还……”说两个理由）",
           "同桌：“我打算明年每天跑步。”（问一个细节）",
           "同桌：“当老师太累了，我不想当。”（不完全同意，客气地说出你的看法）",
           "同桌：“我想做动画，可是爸爸不同意。”（说出你的感觉，再问对方打算怎么办）",
           "同桌：“好，我说完了。”（把话接过来，开始说你自己的）"
          ],
          "answer": [
-          "我也觉得很有用，而且会说中文，去中国旅行也方便。",
+          "我也觉得很有用。会说中文，不仅去中国旅行方便，还能交到很多朋友。",
           "你打算早上跑还是晚上跑？每天跑多长时间？",
           "我明白你的意思，不过我觉得当老师也很有意思，每天都能和学生在一起。",
           "那真不容易。那你打算怎么跟爸爸说呢？",
@@ -2349,7 +2349,7 @@
          ],
          "answer": [
           "我说得不顺的地方：“我想做……这个……那个……做画画，在电脑上。”　我可以说：“我想做动画。不对，我是说，我想在电脑上画动物。”",
-          "我说得不顺的地方：“嗯……嗯……对，对。”　我可以说：“我也觉得很有用，而且会说中文，去中国旅行也方便。”"
+          "我说得不顺的地方：“嗯……嗯……对，对。”　我可以说：“我也觉得很有用。会说中文，不仅去中国旅行方便，还能交到很多朋友。”"
          ],
          "answer_note": {
           "zh": "开放题。说得不顺的地方要照录音一字不差地写，“这个”“嗯”也要写上。“我可以说”要用上第14题（接话）或者第16题（“不对，我是说……”）的说法。重新录的两段要比原来顺。",
@@ -2399,7 +2399,7 @@
        "model": {
         "zh": "我叫小红。我将来想做老师，因为我从小就喜欢教别人东西。我知道这条路不好走，也不一定有很多钱，可是我愿意。我今年的目标不大：教我弟弟读一本中文书，一个星期教两次，一次十五分钟。教的时候我才知道，我自己会，他不一定会，只能一点一点来。一个学期下来，他学会了很多字。我离一个真的老师还很远，可是我知道要做什么了：先把小事做好，再想大的事情。",
         "pinyin": "Wǒ jiào Xiǎohóng. Wǒ jiānglái xiǎng zuò lǎoshī, yīnwèi wǒ cóngxiǎo jiù xǐhuan jiāo biéren dōngxi. Wǒ zhīdào zhè tiáo lù bù hǎo zǒu, yě bù yídìng yǒu hěn duō qián, kěshì wǒ yuànyì. Wǒ jīnnián de mùbiāo bú dà: jiāo wǒ dìdi dú yì běn Zhōngwén shū, yí gè xīngqī jiāo liǎng cì, yí cì shíwǔ fēnzhōng. Jiāo de shíhou wǒ cái zhīdào, wǒ zìjǐ huì, tā bù yídìng huì, zhǐ néng yì diǎn yì diǎn lái. Yí gè xuéqī xiàlái, tā xuéhuì le hěn duō zì. Wǒ lí yí gè zhēn de lǎoshī hái hěn yuǎn, kěshì wǒ zhīdào yào zuò shénme le: xiān bǎ xiǎoshì zuò hǎo, zài xiǎng dà de shìqing.",
-        "en": "My name is Xiaohong. In future I want to be a teacher, because I have liked teaching people things since I was small. I know it is a hard road and does not always pay well, but I am willing. My goal this year is a small one: to teach my little brother to read a Chinese book, twice a week, fifteen minutes a time. Teaching it, I found out that just because I can do something, he cannot — the only way is a little at a time. After one term he had learned a lot of characters. I am still a long way from being a real teacher, but now I know what to do: get the small things right first, then think about the big ones."
+        "en": "My name is Xiaohong. In future I want to be a teacher, because I have liked teaching people things since I was small. I know it is a hard road and does not always pay well, but I am willing. My goal this year is a small one: to teach my little brother to read a Chinese book, twice a week, fifteen minutes a time. Teaching him, I found out that being able to do something myself does not mean that he can; the only way is a little at a time. After one term he had learned a lot of characters. I am still a long way from being a real teacher, but now I know what to do: get the small things right first, then think about the big ones."
        }
       },
       {
@@ -2875,10 +2875,10 @@
      ],
      "s_support": [
       "专",
-      "且",
       "乎",
       "习",
       "亲",
+      "仅",
       "代",
       "例",
       "修",
@@ -4060,7 +4060,7 @@
         "en": "A short article in the Chinese class's school magazine, written by Mingming."
        },
        "paragraphs_zh": [
-        "星期一早上，我在手机上看到一条新闻：一个学生用电脑画了一幅明星的图，一天里就有很多粉丝转发。我马上把它拿给小红看。小红看了看，问我：“这是哪个台播的？是谁写的？”我一个问题也答不上来，因为这条新闻是我在网络上看见的。",
+        "星期六早上，我在手机上看到一条新闻：一个学生用电脑画了一幅明星的图，一天里就有很多粉丝转发。我马上把它拿给小红看。小红看了看，问我：“这是哪个台播的？是谁写的？”我一个问题也答不上来，因为这条新闻是我在网络上看见的。",
         "小红的两个问题，让我想了很久：我们每天看到的新闻，怎么知道它是真的还是假的？",
         "小红说，要先看是哪家媒体：电视台、报纸、杂志……电视台和报纸的新闻，发布前有编辑逐条核对；网上的东西，谁都可以发。这就是媒体和个人的不同。虽然网上的新闻很快，电视台的新闻要到晚上才有，但是快的不一定是真的。",
         "有的人写假新闻，就是要你赶快转发给别人。看的人多了，他就能赚钱。有的假新闻还配上了流行音乐和明星的画面，会影响大众，特别是影迷和球迷。",
@@ -4241,7 +4241,7 @@
           "说明媒体和个人的不同"
          ],
          "stem_zh": [
-          "第一段：星期一早上，我在手机上看到一条新闻……＿＿",
+          "第一段：星期六早上，我在手机上看到一条新闻……＿＿",
           "第二段：小红的两个问题，让我想了很久……＿＿",
           "第三段：小红说，要先看是哪家媒体……＿＿",
           "第四段：有的人写假新闻，就是要你赶快转发给别人……＿＿",
@@ -4446,21 +4446,21 @@
          "purpose": "WS",
          "skill": "读写",
          "stream": "core",
-         "prompt_zh": "你的同学没看过第7题的新闻。给这个同学写一个小结：先用一句概括的话说出这条新闻主要说什么，再写两个具体的事实。用自己的话写。",
-         "prompt_en": "A classmate has not read the item 7 report. Write a summary for them: one general sentence on what the report is mainly about, then two specific facts. Use your own words.",
+         "prompt_zh": "你的同学没看过第7题的新闻。给这个同学写一个小结：先用一句概括的话说出这条新闻主要说什么，用上“表面上……，其实……”；再写两个具体的事实。用自己的话写。",
+         "prompt_en": "A classmate has not read the item 7 report. Write a summary for them: one general sentence on what the report is mainly about, using 表面上……，其实……, then two specific facts. Use your own words.",
          "stem_zh": [
           "这条新闻主要说的是：……",
           "具体的事实一：……",
           "具体的事实二：……"
          ],
          "answer": [
-          "这条新闻主要说的是：网上很流行的一幅明星画，原来是一家电脑公司的广告。",
+          "这条新闻主要说的是：网上流行的那幅明星图，表面上只是一幅画，其实是一家电脑公司的广告。",
           "具体的事实一：两天里，这幅画的转发量超过了三万次。",
           "具体的事实二：画画的是一个高中生，他只把画放在了自己的网页上。"
          ],
          "answer_note": {
-          "zh": "参考答案。第一句要概括，不能只写一个细节；两个事实要具体（数字、人、地方），而且要是新闻里有的。",
-          "en": "Sample answers. The first line must generalise, not give one detail; the two facts must be specific (numbers, people, places) and come from the report."
+          "zh": "参考答案。第一句要概括，不能只写一个细节：“表面上”后面写大家看到的，“其实”后面写真正的情况；两个事实要具体（数字、人、地方），而且要是新闻里有的。",
+          "en": "Sample answers. The first line must generalise, not give one detail: after 表面上 comes what people saw, after 其实 what it really was; the two facts must be specific (numbers, people, places) and come from the report."
          },
          "response_ui": "grid"
         },
@@ -4644,7 +4644,7 @@
           "我觉得……"
          ],
          "answer": [
-          "我问了三个同学。虽然他们都在手机上看新闻，但是只有一个人转发过新闻。我觉得大家转发新闻很小心。"
+          "我问了三个同学。虽然他们都在手机上看新闻，但是只有一个人转发过新闻。我觉得大家转发新闻的时候都很小心。"
          ],
          "answer_note": {
           "zh": "看是否说出了真正的不同，“虽然”和“但是”前后是否构成转折或对比。",
@@ -5251,6 +5251,7 @@
       }
      ],
      "s_support": [
+      "且",
       "丝",
       "举",
       "乱",
@@ -5260,6 +5261,7 @@
       "免",
       "内",
       "冒",
+      "况",
       "准",
       "则",
       "创",
@@ -5383,8 +5385,8 @@
        ],
        "say_prompts": [
         {
-         "zh": "上一课你说了一个你喜欢的明星。为什么很多人喜欢他？",
-         "en": "Last unit you talked about a star you like. Why do so many people like them?"
+         "zh": "你最喜欢哪一个明星？为什么很多人喜欢这个明星？",
+         "en": "Which star do you like best? Why do so many people like this star?"
         },
         {
          "zh": "你在网上看到过假新闻吗？你是怎么发现的？",
@@ -5400,8 +5402,8 @@
         }
        ],
        "find_task": {
-        "zh": "读上一课的课文，找出用“可是”“所以”各一句，写下来。",
-        "en": "Read the last unit's text; find one sentence with 可是 and one with 所以, and write them out."
+        "zh": "读上一课的课文，找出用了“可是”和“所以”的句子，各写一句。",
+        "en": "Read the last unit's text; find sentences with 可是 and 所以, and write out one of each."
        },
        "recycle_words": [
         "希望",
@@ -6420,8 +6422,8 @@
         {
          "speaker_zh": "明明",
          "speaker_pinyin": "Míngming",
-         "line_zh": "可是我们家并没有浪费食物。",
-         "line_pinyin": "Kěshì wǒmen jiā bìng méiyǒu làngfèi shíwù."
+         "line_zh": "可是这不是我们家的责任。",
+         "line_pinyin": "Kěshì zhè bú shì wǒmen jiā de zérèn."
         },
         {
          "speaker_zh": "小红",
@@ -6522,7 +6524,7 @@
       {
        "type": "culture",
        "body_zh": "在第三册我们了解过上海的垃圾分类，其实在这项政策推进的第一年，真正让它落地的是千千万万的社区志愿者。许多退休老人和学生守在垃圾投放点旁，耐心示范、解答疑问；遇到争执时，大家通过居民议事会坐下来沟通、修改规则。很多志愿者一早就站在桶旁边，看到有人放错了，不批评，只是笑着告诉对方应该放在哪里。在澳大利亚，社区里同样活跃着环保义工、食物银行志愿者和青年议会代表。解决一个社会议题，单靠一纸规定远远不够，更需要公民的理性讨论、换位思考和共同行动。从身边的小事做起，比如放学以后一起捡垃圾、给邻居老人送一顿饭，也是在解决社会问题。",
-       "body_en": "In Book 3 we looked at Shanghai's waste-sorting rollout, yet in its first year what truly made the policy work was millions of community volunteers. Many retirees and students stood beside collection points, patiently demonstrating and answering questions; when disagreements arose, residents met through neighbourhood councils to talk things through and revise the rules. Many volunteers stood by the bins early in the morning; when someone put something in the wrong one, they did not scold, but smiled and showed where it should go. In Australia, communities rely just as heavily on environmental volunteers, food-bank helpers and youth council representatives. Solving any social issue takes far more than a rule on paper — it requires rational civic dialogue, perspective-taking and shared action. Starting with small things close to home, like picking up litter together after school or taking a meal to an elderly neighbour, is also a way of solving social problems.",
+       "body_en": "In Book 3 we looked at Shanghai's waste-sorting rollout, yet in its first year what truly made the policy work was countless community volunteers. Many retirees and students stood beside collection points, patiently demonstrating and answering questions; when disagreements arose, residents met through neighbourhood councils to talk things through and revise the rules. Many volunteers stood by the bins early in the morning; when someone put something in the wrong one, they did not scold, but smiled and showed where it should go. In Australia, communities rely just as heavily on environmental volunteers, food-bank helpers and youth council representatives. Solving any social issue takes far more than a rule on paper — it requires rational civic dialogue, perspective-taking and shared action. Starting with small things close to home, like picking up litter together after school or taking a meal to an elderly neighbour, is also a way of solving social problems.",
        "terms": [
         {
          "zh": "垃圾分类",
@@ -7727,7 +7729,6 @@
       "沟",
       "派",
       "测",
-      "浪",
       "涨",
       "滚",
       "漠",
@@ -9195,8 +9196,8 @@
         {
          "n": 6,
          "kind": "write_sentence",
-         "prompt_zh": "用“不但……而且……”把两句话连成一句。",
-         "prompt_en": "Join each pair of sentences into one with 不但……而且…….",
+         "prompt_zh": "用“不但……而且……”把两句话连成一句。第4小题用“不仅……，也……”，这个说法更书面一点。",
+         "prompt_en": "Join each pair of sentences into one with 不但……而且……. In Q4 use 不仅……，也……, which is a little more formal.",
          "stem_zh": [
           "丝绸之路把丝绸带了出去。丝绸之路也把新的东西带到了中国。",
           "唐人街的饭馆很多。唐人街很多饭馆都开了几十年。",
@@ -9207,11 +9208,11 @@
           "丝绸之路不但把丝绸带了出去，而且把新的东西带到了中国。",
           "唐人街不但饭馆很多，而且很多饭馆都开了几十年。",
           "兵马俑不但很多，而且每一个都不一样。",
-          "秦朝不但统一了文字，而且统一了货币。"
+          "秦朝不仅统一了文字，也统一了货币。"
          ],
          "answer_note": {
-          "zh": "两句说的是同一个人或者同一样东西，它放在“不但”前面，只说一次。“货币”就是钱。",
-          "en": "When both sentences are about the same person or thing, it comes once, before 不但. 货币 means currency (money)."
+          "zh": "两句说的是同一个人或者同一样东西，它放在“不但”“不仅”前面，只说一次。“货币”就是钱。",
+          "en": "When both sentences are about the same person or thing, it comes once, before 不但 or 不仅. 货币 means currency (money)."
          },
          "stream": "L",
          "purpose": "FG",
@@ -9234,7 +9235,7 @@
           "后来，……"
          ],
          "answer": [
-          "一八五〇年代，维多利亚发现了金矿，很多华人从广东坐船来到这里。当时，维多利亚在一八五五年通过了一条法律：船上每有一个中国人，船长就要交十英镑的人头税。为了不交这笔钱，很多船开到了南澳的罗布。一八五七年，一年里就有一万多人在罗布上岸。他们从罗布走到金矿，有四百多公里，有的人直到第五个星期才走到。后来，他们在本迪戈建了庙，有一座今天还在。"
+          "一八五〇年代，维多利亚发现了金矿，很多华人从广东坐船来到这里。当时，来的人越来越多，维多利亚就在一八五五年通过了一条法律：船上每有一个中国人，船长就要交十英镑的人头税。为了不交这笔钱，很多船开到了南澳的罗布。一八五七年，一年里就有一万多人在罗布上岸。他们从罗布走到金矿，走了四百多公里，有的人直到第五个星期才走到。后来，他们在本迪戈建了庙，有一座今天还在。"
          ],
          "answer_note": {
           "zh": "开放题。看三点：数字说得对、听得清（一八五五年、十英镑、一八五七年、一万多人、四百多公里、五个星期）；用“当时”“后来”“直到……才……”把事情按顺序说出来；同桌听得懂。最后一句“后来”可以说自己知道的事，比如金矿城里留下的庙。",
@@ -9273,8 +9274,8 @@
           "坐得上，因为火车四点四十分才开；可是他没有听导游的话，导游请大家四点二十分以前到。"
          ],
          "answer_note": {
-          "zh": "先记次序，听第二遍再记理由。第1小题常见的错是把金矿写在前面：导游先说的是本来的计划。金龙博物馆的老龙叫 Loong，一九〇一年在本迪戈和墨尔本都上街表演过。",
-          "en": "Note the order on the first reading and the reasons on the second. The usual slip in Q1 is to put the gold mine first, because the guide mentions the original plan before the change. The old dragon in the Golden Dragon Museum is Loong, which paraded in both Bendigo and Melbourne in 1901."
+          "zh": "先记次序，听第二遍再记理由。第1小题常见的错是把金矿写在前面：导游先说的是本来的计划。金龙博物馆的老龙叫 Loong，一九〇一年在墨尔本上街表演过。",
+          "en": "Note the order on the first reading and the reasons on the second. The usual slip in Q1 is to put the gold mine first, because the guide mentions the original plan before the change. The old dragon in the Golden Dragon Museum is Loong, which paraded in Melbourne in 1901, in the Federation celebrations."
          },
          "stream": "core",
          "purpose": "UL",
@@ -10232,8 +10233,8 @@
          "en": "What do you want to do when you grow up, and why that?"
         },
         {
-         "zh": "从本课词汇中任选三个，口头说说你对学习规划或第一份兼职的想法。",
-         "en": "Pick three words above and share your thoughts on study planning or a first part-time job."
+         "zh": "从上面的词里选三个，说一说：你想不想在书店工作？为什么？",
+         "en": "Pick three of the words above and say whether you would like to work in a bookshop, and why."
         }
        ],
        "find_task": {
@@ -11242,7 +11243,7 @@
        "paragraphs_zh": [
         "书店店长：您好！",
         "我叫明明，今年十五岁，在中文学校学习中文。我在书店门口看到了你们的招聘启事，想申请周末店员这份工作。",
-        "启事上说，这份工作要会说中文和英文，做事认真，能和人合作。我还把我的简历放在信里了。我想从三个方面，说一说我为什么适合这份工作。",
+        "启事上说，这份工作要会说中文和英文，做事认真，能和人合作。我把简历也放在信里了。我想从三个方面，说一说我为什么适合这份工作。",
         "第一，我学过什么：我学了很多年中文，也学英文，能用中英文和客人沟通。第二，我做过什么：以前我常常在妈妈的店里帮忙，知道怎么跟客人说话，怎么找钱。第三，我会做什么：我读书读得快，也会用电脑，书放在哪里，我很快就能记住。",
         "虽然我没有在书店工作过，经验不多，但是经验是自己做出来的，只要有人教我，我就会认真地学。我知道书店不是大公司，每个人要做很多事，从整理书架到打扫书店，我都愿意做。我踢过一年足球，在球队里学会了怎么和别人合作。",
         "我想在书店工作，是因为我觉得书店不只是卖书的地方，也是让人找到好书、知道新想法的地方。我还不知道将来选择什么职业，往哪个方向走，但是我想先在书店学一学。",
@@ -11276,8 +11277,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "在中国传统文化里，读书与做事常被看成一件事的两面。古代国家通过“科举”考试选拔人才，无论贫富都可以应考，农家子弟只要书读得好就有机会做官——不过当时不许女性参加。考中第一名的人叫“状元”。古人常说“十年寒窗”，形容一个人为了几天的考试苦读十年。科举虽已废除，但重视教育的传统延续到了今天的“高考”。相比之下，澳大利亚没有全国统一的高考，十二年级一整年的平时成绩和考试都会计入总分；除了上大学，不少人还会选择学习一门实用手艺。在澳大利亚的很多华人家庭里，大人也还是这样想：书读好了，路就开了。无论哪种道路，踏实学习、不断提升自己，始终是走向未来的底气。",
-       "body_en": "In China, study and work have long been two sides of one thing. For centuries the state found the people it needed through a single great examination, the 科举. The remarkable part was that it did not ask whether your family had money: a farming household's son could sit it, and if he did well enough he could enter government service. Women were not allowed to sit the imperial examinations. The candidate placed first was the 状元. People spoke of 十年寒窗 — ten years at a desk in a cold little room, all for a handful of days. The examinations were abolished more than a century ago, but what they left is still here: Chinese people take examinations seriously, and still believe that reading opens the road. Today's 高考 is sat by enormous numbers every year. In Australia there is no gaokao. Here a whole year of Year 12 work, school assessments and exams together, ends in a single score, and the universities take students according to that score. Plenty of people do not go to university at all, and learn a trade instead. In Chinese households in Australia, many adults still think the same way — get the study right first, and the work will follow. Whichever path one chooses, steady learning and constant self-improvement remain the true foundation for the future.",
+       "body_zh": "在中国传统文化里，读书与做事常被看成一件事的两面。古代国家通过“科举”考试选拔人才，无论贫富都可以应考，农家子弟只要书读得好就有机会做官——不过当时不许女性参加。考中第一名的人叫“状元”。古人常说“十年寒窗”，形容一个人为了几天的考试苦读十年。科举虽已废除，但重视教育的传统延续到了今天的“高考”。相比之下，澳大利亚没有全国统一的高考，十二年级一整年的平时成绩和考试都会计入总分；除了上大学，不少人还会选择学习一门实用手艺。在澳大利亚的很多华人家庭里，大人也还是这样想：书读好了，路就开了。其实路不只有一条。不管走哪一条，学到的东西都要自己动手做过，才真正是自己的。",
+       "body_en": "In China, study and work have long been two sides of one thing. For centuries the state found the people it needed through a single great examination, the 科举. The remarkable part was that it did not ask whether your family had money: a farming household's son could sit it, and if he did well enough he could enter government service. Women were not allowed to sit the imperial examinations. The candidate placed first was the 状元. People spoke of 十年寒窗 — ten years at a desk in a cold little room, all for a handful of days. The examinations were abolished more than a century ago, but what they left is still here: Chinese people take examinations seriously, and still believe that reading opens the road. Today's 高考 is sat by enormous numbers every year. In Australia there is no gaokao. Here a whole year of Year 12 work, school assessments and exams together, ends in a single score, and the universities take students according to that score. Plenty of people do not go to university at all, and learn a trade instead. In Chinese households in Australia, many adults still think the same way — get the study right first, and the work will follow. In fact there is more than one road, and whichever you take, what you learn is only really yours once you have put it to use yourself.",
        "terms": [
         {
          "zh": "科举",
@@ -11358,16 +11359,16 @@
             "我店招聘周末店员一名。",
             "时间：星期六下午一点到五点、星期天上午十点到下午四点。",
             "要求：一、会说中文和英文；二、做事认真；三、能和别人合作。",
-            "有意者请于八月二十日前把申请信和简历交到本店，或发电子邮件至 mingyue@bookshop.com.au。",
+            "有意者请于八月二十日前把申请信和简历交到本店，或发电子邮件至 mingyue@example.com。",
             "联系人：陈店长"
            ]
           }
          ],
          "questions_zh": [
-          "启事上要的第三点是“能和别人合作”。明明在信里举了什么例子？",
+          "启事上的第三个要求是“能和别人合作”。明明在信里举了什么例子？",
           "申请这份工作要交什么？最晚哪一天交？",
           "明明的信是在哪一天写的？他的信来得及交吗？",
-          "信的开头和结尾是怎么写的？写电子邮件的时候，日期应该放在哪儿？"
+          "信的开头和结尾是怎么写的？看一看拓展阅读里的电子邮件：日期写在哪儿？"
          ],
          "answer": [
           "明明说他踢过一年足球，在球队里学会了怎么和别人合作。",
@@ -11973,8 +11974,8 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "我第一次找工作的时候，只想着薪水。我看招聘，先看每小时多少块，别的都不看。后来我做了几个月才知道，一份工作里最难的不是做的那件事，是人：你要听人说话，你要等，你要和不一样的人合作。这些书上没有写，也没有人教我，是我自己做出来的。现在我再看招聘，先看它要什么样的人，再看钱。工作和人是要合的：合了，一年也不长；不合，一个上午都很久。",
-        "pinyin": "Wǒ dì-yī cì zhǎo gōngzuò de shíhou, zhǐ xiǎng zhe xīnshuǐ. Wǒ kàn zhāopìn, xiān kàn měi xiǎoshí duōshao kuài, biéde dōu bú kàn. Hòulái wǒ zuò le jǐ gè yuè cái zhīdào, yí fèn gōngzuò lǐ zuì nán de bú shì zuò de nà jiàn shì, shì rén: nǐ yào tīng rén shuōhuà, nǐ yào děng, nǐ yào hé bù yíyàng de rén hézuò. Zhèxiē shū shàng méiyǒu xiě, yě méiyǒu rén jiāo wǒ, shì wǒ zìjǐ zuòchūlai de. Xiànzài wǒ zài kàn zhāopìn, xiān kàn tā yào shénme yàng de rén, zài kàn qián. Gōngzuò hé rén shì yào hé de: hé le, yì nián yě bù cháng; bù hé, yí gè shàngwǔ dōu hěn jiǔ.",
+        "zh": "我第一次找工作的时候，只想着薪水。我看招聘，先看每小时多少块，别的都不看。后来我做了几个月才知道，一份工作里最难的不是做的那件事，是人：你要听人说话，你要等，你要和不一样的人合作。这些书上没有写，也没有人教我，是我自己做出来的。现在我再看招聘，先看它要什么样的人，再看钱。工作要适合人，人也要适合工作：合适的话，一年过得很快；不合适，一个上午都觉得很长。",
+        "pinyin": "Wǒ dì-yī cì zhǎo gōngzuò de shíhou, zhǐ xiǎng zhe xīnshuǐ. Wǒ kàn zhāopìn, xiān kàn měi xiǎoshí duōshao kuài, biéde dōu bú kàn. Hòulái wǒ zuò le jǐ gè yuè cái zhīdào, yí fèn gōngzuò lǐ zuì nán de bú shì zuò de nà jiàn shì, shì rén: nǐ yào tīng rén shuōhuà, nǐ yào děng, nǐ yào hé bù yíyàng de rén hézuò. Zhèxiē shū shàng méiyǒu xiě, yě méiyǒu rén jiāo wǒ, shì wǒ zìjǐ zuòchūlai de. Xiànzài wǒ zài kàn zhāopìn, xiān kàn tā yào shénme yàng de rén, zài kàn qián. Gōngzuò yào shìhé rén, rén yě yào shìhé gōngzuò: héshì de huà, yì nián guò de hěn kuài; bù héshì, yí gè shàngwǔ dōu juéde hěn cháng.",
         "en": "The first time I looked for work, all I thought about was the pay. I'd read an advertisement, check the hourly rate, and ignore everything else. It took me a few months on the job to learn that the hard part isn't the task — it's the people. You have to listen, you have to wait, you have to work with people who aren't like you. None of that was in a book and nobody taught it to me; I got it by doing it. Now when I read an advertisement I look first at what sort of person it wants, and only then at the money. A job and a person have to fit. When they fit, a year goes quickly; when they don't, a single morning is a long time."
        }
       },
@@ -12458,7 +12459,6 @@
      "s_support": [
       "乙",
       "兼",
-      "况",
       "刻",
       "升",
       "厨",
@@ -12494,7 +12494,6 @@
       "贝",
       "赏",
       "践",
-      "踏",
       "辅",
       "迟",
       "阵",
@@ -12544,8 +12543,8 @@
          "en": "What do you find hardest about a job interview?"
         },
         {
-         "zh": "从本课词汇中任选三个，口头描述一段关于双语或跨文化身份的经历。",
-         "en": "Pick three words above and describe one moment from your bilingual or cross-cultural life."
+         "zh": "从上面的词里选三个，说一说你在家里说的话和在学校说的话有什么不一样。",
+         "en": "Pick three of the words above and say how the way you speak at home differs from the way you speak at school."
         }
        ],
        "find_task": {
@@ -12589,7 +12588,6 @@
         "平安",
         "需要",
         "提出",
-        "经历",
         "文化",
         "汉字",
         "墨尔本",
@@ -12614,7 +12612,6 @@
         "",
         "",
         "bìyè",
-        "",
         "",
         "",
         "",
@@ -13563,7 +13560,7 @@
        },
        "paragraphs_zh": [
         "学校开运动会那天，我在场边等着比赛，旁边一个同学问我：“你是哪里人？”我说：“我是澳大利亚人。”他说：“我不是问这个，我是说，你本来是哪里人？”我想说话，可是一句也没有说出来。",
-        "星期六，我把这件事告诉了王老师。小红说，她也常常被人这样问。她在北京出生，七岁来到这里，回中国的时候，亲戚说她是澳大利亚来的，在这里，又有人说她是中国来的。所以她觉得：“两边都对，两边也都不太对。”",
+        "星期六，我把这件事告诉了王老师。小红说，她也常常被人这样问。她在北京出生，七岁来到这里。回中国的时候，亲戚说她是澳大利亚来的；在这里，又有人说她是中国来的。所以她觉得：“两边都对，两边也都不太对。”",
         "王老师在纸上写了三个词：华人、华侨、华裔。“华人”说的是文化上的中国人，住在哪个国家都可以。“华侨”是定居在外国、还是中国国籍的中国人；加入了外国国籍，就是“外籍华人”。不过，生活里很多人说“老华侨”，说的是很早就来到这里、住了很久的中国人。来读几年书就回去的留学生，不算华侨。“华裔”是有中国血统、国籍不是中国的人。我们大多数人是华裔。",
         "我问她，我的中文没有小红好，过年也只是一起吃个饭，这样也是华裔吗？王老师说，身份不是一张证书，不需要你去考试，也不需要谁给你打分。你既在这里长大，也从那边来，不用选一个，你应该为这两样感到骄傲。",
         "她又让我们想一想树。树的根在土里，我们看不见，可是根没有了，上面的树就活不了；人也一样，说的话、家里的饭、过的节日，都是根。她在三个词的旁边写上两个字：融合。融合不是把一个东西变成另一个东西，而是两样东西合在一起，产生一样新的东西。我们就是这样长大的，两样都是我们的，两样都要尊重。",
@@ -13595,7 +13592,7 @@
       },
       {
        "type": "culture",
-       "body_zh": "一八五〇年代，澳大利亚发现了金矿。那时候中国广东有很多人坐船过来，他们把这里叫“新金山”——美国加州先发现了金子，华人叫那里“金山”；这里在后，所以是“新”的，加州的“金山”从此叫“旧金山”。先来的人大多是从广东的几个地方来的，那几个地方后来就叫“侨乡”。他们大多是一个人来的，家里还有父母和妻子；他们一年一年地把钱寄回家。一八五五年，维多利亚通过法律，向上岸的中国人征收一笔很高的人头税。船主为了避开这笔钱，就把人送到南澳的罗布上岸；从罗布到金矿要走四百多公里，他们走了好几个星期才到。今天在这些老城里，还看得见他们建的房子和小庙。你们家里第一个来到这里的人，有的是祖父母，有的是父母，也有的就是你自己。来到的年代不同，坐的是飞机不是船，带的是书不是行李卷。可是走的还是同一条路：从一个家，到另一个家。",
+       "body_zh": "一八五〇年代，澳大利亚发现了金矿。那时候中国广东有很多人坐船过来，他们把这里叫“新金山”——美国加州先发现了金子，华人叫那里“金山”；这里在后，所以是“新”的，加州的“金山”从此叫“旧金山”。先来的人大多是从广东的几个地方来的，那几个地方后来就叫“侨乡”。他们大多是一个人来的，家里还有父母和妻子；他们一年一年地把钱寄回家。一八五五年，维多利亚通过法律，向上岸的中国人征收一笔很高的人头税。船主为了避开这笔钱，就把人送到南澳的罗布上岸；从罗布到金矿要走四百多公里，他们走了好几个星期才到。今天在这些老城里，还看得见他们建的房子和小庙。你们家里第一个来到这里的人，有的是祖父母，有的是父母，也有的就是你自己。来的年代不同，坐的是飞机不是船，带的是书不是行李卷。可是走的还是同一条路：从一个家，到另一个家。",
        "body_en": "In the 1850s gold was discovered in Australia. Large numbers of people came by ship from Guangdong, and they called this place 新金山, New Gold Mountain — California, where gold was found first, was 金山, and since this came later it was the new one; the one in California then became 旧金山, the old one, which is still the Chinese name for San Francisco. Most of the early arrivals came from a handful of districts in Guangdong, which afterwards became known as 侨乡, emigrant home districts. Nearly all of them came alone, leaving parents and wives at home and sending money back year after year. In 1855 Victoria began levying a heavy poll tax on every Chinese passenger landed in the colony, so the shipowners put them ashore at Robe, in South Australia, instead; from Robe to the goldfields was more than four hundred kilometres, and they walked it over several weeks. In the old goldfield towns you can still see the buildings and the small temples they put up. The first person in your family to come here might have been a grandparent, a parent, or you yourself. They came in a different era: by plane, not by ship, carrying books rather than a bedroll. But the road was the same road: from one home to another.",
        "terms": [
         {
@@ -13738,7 +13735,7 @@
         {
          "n": 2,
          "kind": "write_sentence",
-         "prompt_zh": "不查词典，看看这些词在课文或文化短文里的句子和字的部件，用英文写出意思，再说什么帮你猜的。最后查词典核对。",
+         "prompt_zh": "不查词典，看看这些词在课文或文化短文里的句子和字的部件，用英文写出意思，再说说是什么帮你猜出来的。最后查词典核对。",
          "prompt_en": "These words are all in the text or the culture box. Without a dictionary, read the sentence each one is in, look at the parts of the characters, and write your guess in English and what helped you guess. Then check in a dictionary.",
          "stem_zh": [
           "定居",
@@ -13866,8 +13863,8 @@
         {
          "n": 6,
          "kind": "choose",
-         "prompt_zh": "第5题的“外婆”和“姥姥”说的是同一个人。下面这些词也是同一样东西的不同说法。它们常在哪儿听到？从框里选，每个地方用两次。先想一想：哪两个词是从英语的音来的？哪两个词你在课本里学过？",
-         "prompt_en": "In item 5, 外婆 and 姥姥 mean the same person. These words are also different names for the same things. Where are you most likely to hear each one? Choose from the box; use each place twice. Think first: which two words come from the sound of English? Which two have you learnt in these books?",
+         "prompt_zh": "第5题的“外婆”和“姥姥”说的是同一个人。下面这些词也是同一样东西的不同说法。它们常在哪儿听到？从框里选，每个地方用两次。先想一想：哪两个词是从英语的音来的？",
+         "prompt_en": "In item 5, 外婆 and 姥姥 mean the same person. These words are also different names for the same things. Where are you most likely to hear each one? Choose from the box; use each place twice. Think first: which two words come from the sound of English?",
          "follows": 5,
          "options": [
           "中国大陆",
@@ -13891,8 +13888,8 @@
           "香港"
          ],
          "answer_note": {
-          "zh": "这些说法也会走到别的地方：广东人也说“的士”，很多地方的年轻人也说“打的”。我们这里的华人从不同的地方来，所以说法也不一样，没有哪一个是错的。",
-          "en": "These words travel: people in Guangdong also say 的士, and 打的 is widely used. Chinese speakers here come from many places, so they say things differently, and none of them is wrong."
+          "zh": "从英语的音来的是“的士”（taxi）和“巴士”（bus）。这些说法也会走到别的地方：广东人也说“的士”，很多地方的年轻人也说“打的”。我们这里的华人从不同的地方来，所以说法也不一样，没有哪一个是错的。",
+          "en": "的士 (taxi) and 巴士 (bus) come from the sound of English. These words travel: people in Guangdong also say 的士, and 打的 is widely used. Chinese speakers here come from many places, so they say things differently, and none of them is wrong."
          },
          "stream": "L",
          "purpose": "FW",
@@ -13947,16 +13944,16 @@
            "label_zh": "奶奶的留言",
            "zh": [
             "安安，下个星期六奶奶过七十岁生日，亲人们都从外地回来，晚上一起吃饭。你父母说你那几天要考试，奶奶明白，考试也重要，吃完饭你就早点儿回去，没关系。",
-            "奶奶只有两个希望。第一，吃饭的时候跟大家说中文，有几位长辈听不懂英语。第二，听说你想带大卫来，好啊！可是他不知道我们家的习惯，你先跟他说一说，好不好？"
+            "奶奶只有两个希望。第一，吃饭的时候跟大家说中文，有几位长辈听不懂英语。第二，听说你想带马可来，好啊！可是他不知道我们家的习惯，你先跟他说一说，好不好？"
            ]
           },
           {
            "label_zh": "安安的四种回复",
            "zh": [
             "回复一：奶奶，我下个星期要考试，就不来了。祝您生日快乐！",
-            "回复二：奶奶，我一定来！大卫听不懂中文，我就不叫他了。考试的事，您别管了。",
-            "回复三：奶奶，祝您生日快乐！我星期五就考完了，星期六和大卫一起来。我会跟长辈说中文，也会先跟大卫说一说我们家的习惯，再用英语告诉他大家在说什么。",
-            "回复四：奶奶，我和大卫都来。大卫不会说中文，大家都说英语吧，这样简单一点儿。"
+            "回复二：奶奶，我一定来！马可听不懂中文，我就不叫他了。考试的事，您别管了。",
+            "回复三：奶奶，祝您生日快乐！我星期五就考完了，星期六和马可一起来。我会跟长辈说中文，也会先跟马可说一说我们家的习惯，再用英语告诉他大家在说什么。",
+            "回复四：奶奶，我和马可都来。他不会说中文，大家都说英语吧，这样简单一点儿。"
            ]
           }
          ],
@@ -13968,11 +13965,11 @@
           "安安如果想发回复四，你会怎么对她说，让她明白问题在哪儿？"
          ],
          "answer": [
-          "第一，希望安安吃饭的时候跟大家说中文；第二，希望安安先跟大卫说一说家里的习惯。",
-          "回复三。安安说会跟长辈说中文，尊重了奶奶和长辈；她先跟大卫说家里的习惯，还用英语告诉他大家在说什么，也想到了朋友。考试星期五就考完了，她自己的事也没有忘。",
-          "回复一只想到考试，忘了奶奶的生日。回复二想到了奶奶，可是忘了朋友，也没有好好说考试的事。回复四忘了有几位长辈听不懂英语。",
+          "第一，希望安安吃饭的时候跟大家说中文；第二，希望安安先跟马可说一说家里的习惯。",
+          "回复三。安安说会跟长辈说中文，尊重了奶奶和长辈；她先跟马可说家里的习惯，还用英语告诉他大家在说什么，也想到了朋友。考试星期五就考完了，她自己的事也没有忘。",
+          "回复一只想到考试，忘了奶奶说过吃完饭可以早点儿回去，也没有说朋友来不来。回复二想到了奶奶，可是忘了朋友，也没有好好说考试的事。回复四忘了有几位长辈听不懂英语。",
           "“考试也重要，吃完饭你就早点儿回去，没关系。”",
-          "可以这样说：“大家说英语，你和大卫是简单了，可是长辈就听不懂了。说中文是对他们的尊重，大卫听不懂的地方，你可以帮他。”"
+          "可以这样说：“大家说英语，对你和马可来说是简单了，可是长辈就听不懂了。说中文是对他们的尊重，马可听不懂的地方，你可以帮他。”"
          ],
          "answer_note": {
           "zh": "第2、第3小题要用留言和回复里的话来说明。第5小题是开放题，看学生能不能替两边说话：长辈听不懂英语，说中文是尊重；朋友听不懂中文，也要有人帮他。",
@@ -13986,8 +13983,8 @@
         {
          "n": 9,
          "kind": "speak",
-         "prompt_zh": "第8题里，安安要先跟大卫说一说家里的习惯。今天晚上，你也有一个朋友来家里吃饭。进门以前，用一分钟跟他说一个你们家的习惯：是什么习惯，为什么有这个习惯，他可以怎么做。同桌做这个朋友，听完问你一个问题。可以说自己家，也可以说一个想出来的家。",
-         "prompt_en": "In item 8, An’an has to tell David about her family’s habits. Tonight a friend is coming to eat at your home too. Before you go in, take one minute to tell them about one habit in your family: what it is, where it comes from and what they can do. Your partner plays the friend and asks one question at the end. It can be your own family or an invented one.",
+         "prompt_zh": "第8题里，安安要先跟马可说一说家里的习惯。今天晚上，你也有一个朋友来家里吃饭。进门以前，用一分钟跟他说一个你们家的习惯：是什么习惯，为什么有这个习惯，他可以怎么做。同桌做这个朋友，听完问你一个问题。可以说自己家，也可以说一个想出来的家。",
+         "prompt_en": "In item 8, An’an has to tell Marco about her family’s habits. Tonight a friend is coming to eat at your home too. Before you go in, take one minute to tell them about one habit in your family: what it is, where it comes from and what they can do. Your partner plays the friend and asks one question at the end. It can be your own family or an invented one.",
          "follows": 8,
          "stem_zh": [
           "在我们家，……",
@@ -14584,7 +14581,7 @@
           {
            "word": "祖国",
            "pinyin": "zǔguó",
-           "meaning_en": "ancestral country"
+           "meaning_en": "one's own country; motherland"
           },
           {
            "word": "祖先",
@@ -14907,8 +14904,8 @@
          "en": "In your favourite song, which line of the words do you still remember today?"
         },
         {
-         "zh": "从本课词汇中任选三个，口头评析一句你喜欢的诗句、歌词或艺术作品。",
-         "en": "Pick three words above and briefly comment on a poem line, lyric, or artwork you like."
+         "zh": "从上面的词里选三个，说一说你看过的一幅画。",
+         "en": "Pick three of the words above and talk about a painting you have seen."
         }
        ],
        "find_task": {
@@ -14933,6 +14930,7 @@
         "真的",
         "节目",
         "马上",
+        "一幅画",
         "虽然",
         "问题",
         "题目",
@@ -14954,6 +14952,7 @@
         "拿"
        ],
        "recycle_pinyin": [
+        "",
         "",
         "",
         "",
@@ -15223,7 +15222,7 @@
          ],
          "example_sentence": {
           "zh": "我想说的意思，这一句还没有表达出来。",
-          "pinyin": "Wǒ xiǎng shuō de yìsi, zhè yí jù hái méiyǒu biǎodáchūlai.",
+          "pinyin": "Wǒ xiǎng shuō de yìsi, zhè yí jù hái méiyǒu biǎodá chūlai.",
           "en": "This sentence still does not express what I mean."
          },
          "status": "W"
@@ -15922,7 +15921,7 @@
        },
        "paragraphs_zh": [
         "王老师上课，先写了一个题目：好在哪儿？她说：“你们背过很多古诗。今天我问的是：一篇优秀的作品，好在哪儿？”明明说：“老师，诗我读得懂，可是要我说出它好在哪儿，我一个字也说不出。”小红说：“我也一样。书上说好，我就在旁边写一个‘好’。”",
-        "王老师说：“今天说三样：描写、比喻、韵律。”她先说描写，写了两句话：“他很想家。”“已经很晚了，他还没有睡，看见床前一片白，以为是霜。”“这两句说的是一件事。第一句把话说完了，你听过就走开；第二句没有说想家，可是你好像看见了那一片月光，自己想起了家。好的描写不是把话说完，是让读的人自己去想象那个情景。”",
+        "王老师说：“今天说三样：描写、比喻、韵律。”她先说描写，写了两句话：“他很想家。”“已经很晚了，他还没有睡，看见床前一片白，以为是霜。”“这两句说的是一件事。第一句把话说完了，你听过就算了；第二句没有说想家，可是你好像看见了那一片月光，自己想起了家。好的描写不是把话说完，是让读的人自己去想象那个情景。”",
         "明明说：“那比喻呢？”王老师说：“比喻是把一样东西说成别的东西，把心里的意思说出来。你说‘他跑得很快’，这只是一句话；你说‘他跑起来好像风一样’，我就看见了。”小红说：“歌词里也有很多比喻。我听的一首歌里说‘我的心是一间空房子’。”王老师说：“对。歌词也是词。宋朝的词本来也是唱的：先有曲子，再照着曲子写词。”",
         "“第三样是韵律。古诗为什么好背？因为它押韵，声音好听，又有节奏，这就是韵律。散文不押韵，也不用格律，可是句子有长有短，段落和段落之间要停一停，这也是节奏。”",
         "明明说：“老师，我们不是诗人，学这些做什么？”王老师说：“哪怕只是给朋友写一句话，也要斟酌用词。你说‘我很难过’，和你说‘那天我一个人在球场上坐到人都走了’——哪一句更能打动人心？好的句子，是把你心里有过的感觉写出来。写诗是一种艺术，也是一种表达。你会说了，你就多了一个自己。”下课以前，小红在本子上写了一行字：“好”是说得出道理的。"
@@ -17171,8 +17170,8 @@
        ],
        "say_prompts": [
         {
-         "zh": "上一课你写的作品，好在哪儿？好在描写、比喻，还是韵律？",
-         "en": "In the work you wrote about last unit, what made it good: the description, the comparisons, or the rhythm?"
+         "zh": "上一课你推荐的作品，好在哪儿？好在描写、比喻，还是韵律？",
+         "en": "What made the work you recommended last unit good: the description, the comparisons, or the rhythm?"
         },
         {
          "zh": "“他很想家”和“他看见床前一片白”——为什么第二句让人看得见？",
@@ -17183,12 +17182,12 @@
          "en": "Have you ever spoken in front of a lot of people? How did you feel inside that time?"
         },
         {
-         "zh": "从本课词汇中任选三个，口头做一个半分钟的小开场，引出你想讲的话题。",
-         "en": "Pick three words above and deliver a 30-second opening that introduces a topic you care about."
+         "zh": "从上面的词里选三个，用半分钟说一说你关心的一件事。",
+         "en": "Pick three of the words above and talk for half a minute about something you care about."
         }
        ],
        "find_task": {
-        "zh": "读上一课的课文，找出王老师写的那两句话，写下来，再把能让你看到画面的那一句画下来。",
+        "zh": "读上一课的课文，找出王老师写的那两句话，写下来，再在能让你看到画面的那一句下面画线。",
         "en": "Read the last unit's text; find the two sentences Ms Wang writes, write them out, and underline the one that lets you see something."
        },
        "recycle_words": [
@@ -17223,6 +17222,7 @@
         "看法",
         "应该",
         "政府",
+        "关心",
         "提出",
         "经历",
         "文化",
@@ -17283,6 +17283,7 @@
         "",
         "",
         "lùyīn",
+        "",
         "",
         "",
         "",
@@ -17742,8 +17743,8 @@
           }
          ],
          "example_sentence": {
-          "zh": "你的话我听不明白，你说一个例子。",
-          "pinyin": "Nǐ de huà wǒ tīng bu míngbai, nǐ shuō yí gè lìzi.",
+          "zh": "你的话我没听明白，你举一个例子吧。",
+          "pinyin": "Nǐ de huà wǒ méi tīng míngbai, nǐ jǔ yí gè lìzi ba.",
           "en": "I don't follow — give me an example."
          },
          "status": "W"
@@ -18200,12 +18201,6 @@
          "tier": "L"
         },
         {
-         "word": "降落",
-         "pinyin": "jiàngluò",
-         "meaning_en": "to land, to descend",
-         "tier": "L"
-        },
-        {
          "word": "片",
          "pinyin": "piàn",
          "meaning_en": "a piece; a flat slice",
@@ -18258,7 +18253,7 @@
         "各位老师，各位同学，大家好！",
         "去年，奶奶从中国来看我们。有一天她生病了，我们送她去医院。医生说的话，奶奶一句也听不懂。医院的翻译还没有来，是我一句一句解释给她听的。",
         "那一天我才知道，中文对我来说，不只是星期六的一门课。今天，我为大家准备了三个例子，说一说我为什么学中文。我的演讲稿只有一页纸，内容不多，我按这个顺序说：先家人，再朋友，最后是将来。（停一下）",
-        "第一个例子，是语言和家人。我的爷爷奶奶住在中国，我们每个星期都用手机说话。我的中文不好的时候，他们听不懂我；我的中文好一点，他们就笑得多一点。（停一下）",
+        "第一个例子，是语言和家人。我的爷爷奶奶住在中国，我们每个星期都用手机说话。我的中文不好的时候，他们听不懂我说什么；我的中文好一点了，他们就笑得多一点。（停一下）",
         "第二个例子，是语言和朋友。小红的中文比我好，她教我写字，我教她打球。有时候她写错字，我笑她；有时候我说错话，她也笑我。我们用两种话说笑话，别人听不懂，我们自己笑得最大声。（停一下）",
         "第三个例子，是语言和将来。我想做动画，而且想让中国和澳洲的人都看得懂。如果我会用两种话讲故事，就会有更多的人看到我画的东西。我现在每天画一张画，一边画，一边用中文给自己讲一个小故事。（停一下）",
         "最后，我想总结一下，再回到医院的那一天。我始终记得，其实那天我很紧张，可是我还是把话说完了。奶奶出院的时候，对我说：“你的中文，比药还有用。”这句话一直鼓励着我。清楚比好听更重要，所以今天我只举了三个例子，想把每一个都说清楚。我想，学中文不只是为了考试，也是为了在应该开口的时候，有话可说。谢谢大家！"
@@ -18846,10 +18841,10 @@
          ],
          "answer": [
           "我选拜年，因为每年春节我总是第一个给奶奶拜年，这是我最喜欢的一件事。",
-          "您是说，在澳大利亚长大的孩子还拜不拜年吗？……还拜。在墨尔本，很多人家初一也给老人拜年，有的人还用手机拜年。"
+          "您是说，在澳大利亚长大的孩子还会拜年吗？……会。在墨尔本，很多人家初一也给老人拜年，有的人还用手机拜年。"
          ],
          "answer_note": {
-          "zh": "参考答案。对家长用“您”；回答先说结论，再说一个例子；没听明白不要乱答，先问清楚。",
+          "zh": "参考答案。对家长用“您”；回答先说结论，再举一个例子；没听明白不要乱答，先问清楚。",
           "en": "Sample answers. Use 您 with the parent; answer first, then give an example; check rather than guess when unsure."
          },
          "stream": "core",
@@ -18897,7 +18892,7 @@
           "……做得不错，不过如果……就更好了。"
          ],
          "answer": [
-          "小红的演讲题目是《我家的中秋节》。内容很清楚，她讲了月饼、赏月和打电话给外婆三个例子。顺序也很好，她用了“首先”“其次”“总之”。她拿着一个月饼讲，大家都看得见。可是她讲得太快，例子后面没有停，结果听的人来不及想。小红做得不错，不过如果每讲完一个例子停一下，就更好了。我想鼓励她再讲一次。"
+          "小红的演讲题目是《我家的中秋节》。内容很清楚，她讲了月饼、赏月和打电话给奶奶三个例子。顺序也很好，她用了“首先”“其次”“总之”。她拿着一个月饼讲，大家都看得见。可是她讲得太快，例子后面没有停，结果听的人来不及想。小红做得不错，不过如果每讲完一个例子停一下，就更好了。我想鼓励她再讲一次。"
          ],
          "answer_note": {
           "zh": "开放题。要用通知里的三个方面；先说好的地方，再说一个要改的地方和怎么改；口气要尊重同学。",
@@ -18997,9 +18992,9 @@
       },
       {
        "model": {
-        "zh": "我第一次上台的时候，把稿子背了三十遍。我以为背得多，上去就不会紧张。上去以后我才知道，问题不在稿子上。我一开口，就只想着下一句是什么，下面坐着的几十个人，我一个也没有看见。说完我下来，同学问我：你说的第二个例子是什么？我自己都想不起来了。后来王老师给了我一句话：你不是去说给他们听的，你是去和他们说话的。第二次上台，我只准备了三个例子，没有一句一句地写。我看着前面的一个同学说，说完一句，就停一下。三分钟以后我下来，手还是冷的，可是我记得我说过什么，我也记得他一直在点头。",
-        "pinyin": "Wǒ dì-yī cì shàng tái de shíhou, bǎ gǎozi bèi le sānshí biàn. Wǒ yǐwéi bèi de duō, shàngqu jiù bú huì jǐnzhāng. Shàngqu yǐhòu wǒ cái zhīdào, wèntí bú zài gǎozi shàng. Wǒ yì kāikǒu, jiù zhǐ xiǎng zhe xià yí jù shì shénme, xiàmiàn zuò zhe de jǐshí gè rén, wǒ yí gè yě méiyǒu kànjiàn. Shuōwán wǒ xiàlai, tóngxué wèn wǒ: nǐ shuō de dì-èr gè lìzi shì shénme? Wǒ zìjǐ dōu xiǎngbuqǐlai le. Hòulái Wáng lǎoshī gěi le wǒ yí jù huà: nǐ bú shì qù shuō gěi tāmen tīng de, nǐ shì qù hé tāmen shuōhuà de. Dì-èr cì shàng tái, wǒ zhǐ zhǔnbèi le sān gè lìzi, méiyǒu yí jù yí jù de xiě. Wǒ kàn zhe qiánmiàn de yí gè tóngxué shuō, shuōwán yí jù, jiù tíng yíxià. Sān fēnzhōng yǐhòu wǒ xiàlai, shǒu háishi lěng de, kěshì wǒ jìde wǒ shuō guò shénme, wǒ yě jìde tā yìzhí zài diǎntóu.",
-        "en": "The first time I went up I had learnt the script by heart thirty times over. I thought that if I knew it well enough I would not be nervous. Once I was up there I found the trouble was not in the script. From my first word I was only thinking about the next sentence, and of the several dozen people sitting in front of me I did not see one. When I came down a classmate asked me what my second example had been, and I could not remember it myself. Afterwards Ms Wang gave me a sentence: you are not going up to say it at them, you are going up to talk with them. The second time I only prepared three examples and did not write it out sentence by sentence. I spoke to one student near the front, and after each sentence I stopped. When I came down three minutes later my hands were still cold, but I remembered what I had said, and I remembered that he had been nodding all the way through."
+        "zh": "我第一次上台的时候，把稿子背了三十遍。我以为背得多，上去就不会紧张。上去以后我才知道，问题不在稿子上。我一开口，就只想着下一句是什么，下面坐着的几十个人，我一个也没有看见。说完我下来，同学问我：你说的第二个例子是什么？我自己都想不起来了。后来王老师对我说了一句话：你不是去说给他们听的，你是去和他们说话的。第二次上台，我只准备了三个例子，没有一句一句地写。我看着前面的一个同学说，说完一句，就停一下。三分钟以后我下来，手还是冷的，可是我记得我说过什么，我也记得他一直在点头。",
+        "pinyin": "Wǒ dì-yī cì shàng tái de shíhou, bǎ gǎozi bèi le sānshí biàn. Wǒ yǐwéi bèi de duō, shàngqu jiù bú huì jǐnzhāng. Shàngqu yǐhòu wǒ cái zhīdào, wèntí bú zài gǎozi shàng. Wǒ yì kāikǒu, jiù zhǐ xiǎng zhe xià yí jù shì shénme, xiàmiàn zuò zhe de jǐshí gè rén, wǒ yí gè yě méiyǒu kànjiàn. Shuōwán wǒ xiàlai, tóngxué wèn wǒ: nǐ shuō de dì-èr gè lìzi shì shénme? Wǒ zìjǐ dōu xiǎngbuqǐlai le. Hòulái Wáng lǎoshī duì wǒ shuō le yí jù huà: nǐ bú shì qù shuō gěi tāmen tīng de, nǐ shì qù hé tāmen shuōhuà de. Dì-èr cì shàng tái, wǒ zhǐ zhǔnbèi le sān gè lìzi, méiyǒu yí jù yí jù de xiě. Wǒ kàn zhe qiánmiàn de yí gè tóngxué shuō, shuōwán yí jù, jiù tíng yíxià. Sān fēnzhōng yǐhòu wǒ xiàlai, shǒu háishi lěng de, kěshì wǒ jìde wǒ shuō guò shénme, wǒ yě jìde tā yìzhí zài diǎntóu.",
+        "en": "The first time I went up I had learnt the script by heart thirty times over. I thought that if I knew it well enough I would not be nervous. Once I was up there I found the trouble was not in the script. From my first word I was only thinking about the next sentence, and of the several dozen people sitting in front of me I did not see one. When I came down a classmate asked me what my second example had been, and I could not remember it myself. Afterwards Ms Wang said one thing to me: you are not going up to say it at them, you are going up to talk with them. The second time I only prepared three examples and did not write it out sentence by sentence. I spoke to one student near the front, and after each sentence I stopped. When I came down three minutes later my hands were still cold, but I remembered what I had said, and I remembered that he had been nodding all the way through."
        },
        "type": "speaking"
       },
@@ -19499,7 +19494,6 @@
       "财",
       "躲",
       "阶",
-      "降",
       "颗",
       "默"
      ]
@@ -22953,16 +22947,6 @@
        "unit": 1
       },
       {
-       "word": "降落",
-       "pinyin": "jiàngluò",
-       "meaning_en": "to land, to descend",
-       "tier": "L",
-       "units": [
-        8
-       ],
-       "unit": 8
-      },
-      {
        "word": "简历",
        "pinyin": "jiǎnlì",
        "meaning_en": "a CV; résumé",
@@ -25851,10 +25835,10 @@
        "unit": 1,
        "characters": [
         "专",
-        "且",
         "乎",
         "习",
         "亲",
+        "仅",
         "代",
         "例",
         "修",
@@ -25986,10 +25970,10 @@
        ],
        "pinyin": [
         "zhuān",
-        "qiě",
         "hū",
         "xí",
         "qīn",
+        "jǐn",
         "dài",
         "lì",
         "xiū",
@@ -26123,6 +26107,7 @@
       {
        "unit": 2,
        "characters": [
+        "且",
         "丝",
         "举",
         "乱",
@@ -26132,6 +26117,7 @@
         "免",
         "内",
         "冒",
+        "况",
         "准",
         "则",
         "创",
@@ -26225,6 +26211,7 @@
         "龄"
        ],
        "pinyin": [
+        "qiě",
         "sī",
         "jǔ",
         "luàn",
@@ -26234,6 +26221,7 @@
         "miǎn",
         "nèi",
         "mào",
+        "kuàng",
         "zhǔn",
         "zé",
         "chuàng",
@@ -26391,7 +26379,6 @@
         "沟",
         "派",
         "测",
-        "浪",
         "涨",
         "滚",
         "漠",
@@ -26498,7 +26485,6 @@
         "gōu",
         "pài",
         "cè",
-        "làng",
         "zhǎng",
         "gǔn",
         "mò",
@@ -26746,7 +26732,6 @@
        "characters": [
         "乙",
         "兼",
-        "况",
         "刻",
         "升",
         "厨",
@@ -26782,7 +26767,6 @@
         "贝",
         "赏",
         "践",
-        "踏",
         "辅",
         "迟",
         "阵",
@@ -26792,7 +26776,6 @@
        "pinyin": [
         "yǐ",
         "jiān",
-        "kuàng",
         "kè",
         "shēng",
         "chú",
@@ -26828,7 +26811,6 @@
         "bèi",
         "shǎng",
         "jiàn",
-        "tà",
         "fǔ",
         "chí",
         "zhèn",
@@ -27052,7 +27034,6 @@
         "财",
         "躲",
         "阶",
-        "降",
         "颗",
         "默"
        ],
@@ -27090,7 +27071,6 @@
         "cái",
         "duǒ",
         "jiē",
-        "jiàng",
         "kē",
         "mò"
        ]
@@ -27101,9 +27081,9 @@
       "extension_W": 48,
       "band_W_total": 152,
       "recognise_R": 96,
-      "vocabulary_rows": 411,
+      "vocabulary_rows": 410,
       "distinct_W_cumulative_end_of_band": 467,
-      "s_support_declared": 596
+      "s_support_declared": 594
      }
     },
     "review": {
