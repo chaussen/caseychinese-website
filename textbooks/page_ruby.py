@@ -46,7 +46,7 @@ def _taught():
 
 
 # words of the page furniture and the notes that no word list prints with pinyin
-MORE_WORDS = {'本书', '原创', '当代', '听说', '读写', '核心', '句型', '写作', '部首', '组词', '例句', '题目', '附录', '目录', '索引'}
+MORE_WORDS = {'本书', '原创', '当代', '听说', '读写', '核心', '句型', '写作', '部首', '组词', '例句', '题目', '附录', '目录', '索引', '词典', '汉字'}
 
 
 @functools.lru_cache(maxsize=None)
@@ -105,6 +105,7 @@ def pinyin_line(text):
             out += ' '
         out += ' · ' if c == '·' else c.translate(_PY_PUNCT)
         i += 1
+    out = re.sub(r'\bdì (?=(?:yī|èr|sān|sì|wǔ|liù|qī|bā|jiǔ|shí)\b)', 'dì-', out)      # 第一册: dì-yī cè
     return re.sub(r'\s+', ' ', out).strip()
 
 

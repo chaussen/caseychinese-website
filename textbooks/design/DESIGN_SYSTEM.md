@@ -257,7 +257,7 @@ No faux bold on Kai (one weight is bundled). Emphasis in Kai is colour (deep) or
 
 | Role | Production face | CSS stack (proof fallbacks last) |
 |---|---|---|
-| KAI — all learnable Chinese | **LXGW WenKai** 霞鹜文楷, bundled (`fonts/`, SIL OFL 1.1) | `"CFCSKai", "KaiTi", "STKaiti", serif` (`CFCSKai` is the bundled file) |
+| KAI — all learnable Chinese | **LXGW WenKai GB** 霞鹜文楷 GB, bundled (`fonts/`, SIL OFL 1.1) | `"CFCSKai", "KaiTi", "STKaiti", serif` (`CFCSKai` is the bundled file) |
 | SONG — Chinese titles and headings | Source Han Serif SC Heavy / Bold | `"Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "WenQuanYi Zen Hei", serif` |
 | HEI — Chinese labels | Source Han Sans SC Medium | `"Source Han Sans SC", "Noto Sans CJK SC", "WenQuanYi Zen Hei", sans-serif` |
 | PY — pinyin | Andika (single-storey ɑ ɡ, stacked ǖǘǚǜ) | `"Andika", "Andika New Basic", "DejaVu Sans", sans-serif` |
@@ -265,7 +265,7 @@ No faux bold on Kai (one weight is bundled). Emphasis in Kai is colour (deep) or
 | ENB — English body | Books 1–2 Andika; Books 3–4 Source Serif 4 (the original's body face, more mature for teens) | B1–2 `"Andika", "DejaVu Sans", sans-serif`; B3–4 `"Source Serif 4", "DejaVu Serif", "Liberation Serif", serif` |
 | NUM — stroke-order numerals in the stroke cell | Schibsted Grotesk 800 (as `stroke-cell.js`) | `"Schibsted Grotesk", "Inter", sans-serif` (Inter ExtraBold is installed) |
 
-**The CFCS kai font is LXGW WenKai, for all four books, print and reading edition (John, 28 Dec 2026).** It replaces AR PL UKai CN and 方正楷体 everywhere in these documents; no comparison face is kept. The edition is one constant, `KAI_FONT_FILE` in `../render_r5.py`. Stroke cells and trace strokes drawn from `strokes/stroke-data.json` keep their own outlines.
+**The CFCS kai font is LXGW WenKai (the bundled file is its GB edition), for all four books, print and reading edition (John, 28 Dec 2026).** It replaces AR PL UKai CN and 方正楷体 everywhere in these documents; no comparison face is kept. The edition is one constant, `KAI_FONT_FILE` in `../render_r5.py`. Stroke cells and trace strokes drawn from `strokes/stroke-data.json` keep their own outlines.
 
 **What the proof machine has (20 Dec 2026), and so what the proof PDF embeds.** The production faces in the table stay the specification for print; the proof uses the first installed face of each stack, honestly, without faking a style it lacks:
 

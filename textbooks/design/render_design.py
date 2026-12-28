@@ -2743,7 +2743,7 @@ def ican_box(b, key, cls=''):
 
 def b_ican(b, u=None, key=None):
     key = key or (f'ican{u["unit_number"]}' if u else 'icanback')
-    return keep(header('i_can', kept=False), 41 if S('ruby') else 26) + ican_box(b, key, 'ican-free')
+    return keep(header('i_can', kept=False), 43 if S('ruby') else 26) + ican_box(b, key, 'ican-free')
 
 
 def b_home(b, u):
@@ -4293,9 +4293,10 @@ def _english_chinese(tok, unit):
             out.append(pre + span % '')
             last = end
             continue
-        py = pinyin_line(text)
+        py = pinyin_line(text).strip('《》')
         want = _letters(py)
-        after = re.match(r"([\s（(“\"]*)([A-Za-z\u00c0-\u024f’' \-]+)", tok[end:])
+        # 哥哥 (gēge) | 一 is yī on its own | 谁 is written shéi
+        after = re.match(r"((?:\s+is(?:\s+written)?\s+)?[\s（(“\"]*)([A-Za-z\u00c0-\u024f’' \-]+)", tok[end:])
         given = None
         if after:
             w = after.group(2)

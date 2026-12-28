@@ -68,7 +68,7 @@ The kai font is in the repository: nothing to install. **To change its edition**
 
 | Role | Production face | Proof fallback |
 |---|---|---|
-| All learnable Chinese (课文, cards, vocabulary, exercises, culture, take-home …) | **LXGW WenKai** (霞鹜文楷), the CFCS kai font for all four books (John, 28 Dec 2026): bundled in `fonts/` with its licence `fonts/OFL.txt` (SIL OFL 1.1), embedded as `CFCSKai` | The same file; a render stops if it is missing |
+| All learnable Chinese (课文, cards, vocabulary, exercises, culture, take-home …) | **LXGW WenKai GB** (霞鹜文楷 GB, mainland standard forms), the CFCS kai font for all four books (John, 28 Dec 2026): bundled in `fonts/` with its licence `fonts/OFL.txt` (SIL OFL 1.1), embedded as `CFCSKai` | The same file; a render stops if it is missing |
 | Chinese titles and headings (cover title, unit titles, block tabs, section titles) | Source Han Serif SC Heavy / Bold | WenQuanYi Zen Hei |
 | Chinese labels (pills, chips, table heads) | Source Han Sans SC Medium | WenQuanYi Zen Hei |
 | Pinyin | Andika | Andika (installed 20 Dec 2026, embedded in the proofs) |
