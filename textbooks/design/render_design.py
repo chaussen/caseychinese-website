@@ -84,8 +84,8 @@ SIZES = {
             exs=13, rec_cell=13, rec_g=24, rec_py=9, voc_w=15, voc_py=9.5, voc_en=8.5, prompt=14, prompt_en=8.5,
             stem=15, cult=14, cult_en=9, body=14, body_en=8.5, home=13, home_py=8.5, home_en=8, en_body=9.5,
             en_lead=13, label=8.5, box=14, gap=5, pad=3, cards=2, voc_cols=2, ncirc=7, ncirc_pt=10,
-            op_circ=20, op_h=120, chip=9, chip_pt=18, trace_n=(2, 4), trace_box=12, card_pad=2.5, min_pt=8,
-            narrow_stem=18, two_max=14, review_circ=12, review_g=22, text_lh=2.15, lh=1.5),
+            op_circ=20, op_h=120, chip=9, chip_pt=18, trace_n=(2, 4), trace_box=12, card_pad=1.7, min_pt=8,
+            narrow_stem=15, two_max=14, review_circ=10.5, review_g=20, text_lh=2.15, lh=1.5),
     4: dict(ruby=False, unit_zh=26, unit_en=13, tab_zh=12, tab_en=8.5, text=12, text_title=14, speaker=10.5,
             recite=15, cell=24, num_pt=7, card_py=10.5, card_en=8, ety_zh=9.5, ety_en=7.5, cmp=11, cmp_py=7.5,
             exs=11, rec_cell=10, rec_g=16, rec_py=7.5, voc_w=11.5, voc_py=8, voc_en=8, prompt=11.5, prompt_en=8,
@@ -381,6 +381,31 @@ def brush_edge():
     return '<img class="brush" src="images_print/brush_edge.png" alt="">' if os.path.exists(edge) else ''
 
 
+@functools.lru_cache(maxsize=None)
+def ink_rows(path):
+    """(width / height of a picture, the top and bottom of what is drawn in it as shares of its height)."""
+    from PIL import Image
+    with Image.open(path) as im:
+        w, h = im.size
+        im = im.convert('RGBA')
+        im.thumbnail((400, 400))
+        bg = Image.new('RGBA', im.size, (255, 255, 255, 255))
+        g = Image.alpha_composite(bg, im).convert('L').point(lambda v: 255 if v < 232 else 0)
+        rows = [k for k in range(g.size[1]) if sum(1 for v in g.crop((0, k, g.size[0], k + 1)).tobytes() if v) >= 2]
+    return w / h, rows[0] / g.size[1] if rows else 0, (rows[-1] + 1) / g.size[1] if rows else 1
+
+
+def trimmed(img_id, w):
+    """round 10: a wide exercise picture at width w: its height without the blank paper above and below what is drawn
+    (some left half the slot empty), and the object-position that shows that part."""
+    ar, a, b = ink_rows(os.path.join(G['DIR'], _html.unescape(img_src(img_id))))
+    full = w / ar
+    top, bot = max(0, a - .035) * full, min(1, b + .035) * full
+    if bot - top > .93 * full:
+        return round(full, 1), 50
+    return round(bot - top, 1), round(top / (full - (bot - top)) * 100, 1)
+
+
 def fig(img_id, cls='', size=None, shrunk=False):
     """The image at its printed size (size overrides it for reuses such as 11 mm thumbnails; shrunk: a
     picture card the fill planner sets smaller, same art, so its label keeps the art's own pixel size)."""
@@ -392,6 +417,10 @@ def fig(img_id, cls='', size=None, shrunk=False):
         # instruction's hanging indent, so it is fitted to the body width, same aspect
         k = (W('full') - hang()) / w
         w, h = round(w * k, 1), round(h * k, 1)
+    pos = ''
+    if e['placement'] == 'wide' and e['block'] == 'exercises' and has_png(img_id):
+        h, y = trimmed(img_id, w)
+        pos = f' style="object-position: 50% {y}%"'
     pl = e['placement']
     pw, ph = e['pixel_size']
     alt = f"{e.get('alt_zh', '')} / {e.get('alt_en', '')}"
@@ -402,7 +431,7 @@ def fig(img_id, cls='', size=None, shrunk=False):
     fid = f' id="f-{esc(img_id)}"' if pl == 'inset' else ''      # the fill planner finds insets by id (layout review 3)
     out = [f'<figure class="{classes}"{fid} data-img="{esc(img_id)}" style="width:{w}mm;height:{h}mm">']
     if has:
-        out.append(f'<img src="{img_src(img_id)}" alt="{esc(alt)}" '
+        out.append(f'<img src="{img_src(img_id)}" alt="{esc(alt)}"{pos} '
                    "onerror=\"this.parentNode.classList.add('broken')\">")
     out.append(f'<div class="ph{" ph-sm" if small else ""}{" ph-xs" if tiny else ""}" title="{esc(img_id)} · {esc(brief(e))}" '
                f'role="img" aria-label="{esc(alt)}">')
@@ -1124,9 +1153,13 @@ def zh_lines(text, py=None, size=None, cls='', lead='', row=False):
         nxt = min((s for i, s, _ in al if i >= b), default=len(py)) if al else 0
         pys.append(py[here[0][0]:nxt].strip() if here else None)
     if row and all(re.match(r'[A-Z]\s', x) for x in lines):
-        w = round(100 / len(lines), 2)
+        cut = lambda q: re.sub(r'^[A-Z]\s+', '', q or '') or None
+        if py and not al:          # the letters A, B keep a line from aligning: one pinyin line a part
+            ps = re.split(r5.FULL_SPACE + '+', py.strip())
+            pys = ps if len(ps) == len(lines) else pys
         return ('<table class="abrow"><tr>' + (f'<td class="ab-n">{lead}</td>' if lead else '')
-                + ''.join(f'<td style="width:{w}%">' + zh(x, q, size) + '</td>' for x, q in zip(lines, pys)) + '</tr></table>')
+                + ''.join(f'<td class="ab-l">{x[0]}</td><td>' + zh(x[1:].strip(), cut(q), size) + '</td>' for x, q in zip(lines, pys))
+                + '</tr></table>')
     sig = r5.is_signature(lines)
     return ''.join(zh(x, q, size, cls=cls + (' zh-sig' if sig and k == len(lines) - 1 else ''), lead=lead if k == 0 else '')
                    for k, (x, q) in enumerate(zip(lines, pys)))
@@ -1506,7 +1539,10 @@ def measure():
     G['ETY_FLOW'] = sorted(ety_flow)
     # run 6: a card taller than the book's limit (CARD_LIMIT) is laid out again with its text flowing
     # from column to column (cc-flow); the flowing height is kept when it is lower
+    # round 10: in Books 1-2 also a card too tall for four rows a page
     lim = CARD_LIMIT[G['BOOK']]
+    if G['BOOK'] <= 2:
+        lim = min(lim, (TEXT_H + ROW_GAP) / 4 - ROW_GAP)
     over_keys = set()
     over = [(key, n, c) for (n, t), keys in G['CARD_KEYS'].items() for key in keys
             for c in [CARD_OF[key]] if h.get(key, 0) > lim]
@@ -2219,6 +2255,8 @@ def ex_body(i, n, width):
         p = wpics[0]
         w0, h0 = G['IMAGES'][p]['print_size_mm']
         wv = round(W('two3') - hang(), 1)
+        longest = max([label_mm(x.replace('＿＿', '（　　）'), S('stem')) for x in as_list(i.get('stem_zh')) if isinstance(x, str)] + [0])
+        wv = max(85.0, min(wv, round(width - 4 - longest - SUBIND - 3, 1)))      # round 10: no stem wraps beside the picture
         if reorder_tiles_only(i):
             wv = 100.0          # run 6: a 排一排's tiles need about 67 mm beside the picture (3-4 rows)
         side, size = [p], {p: (wv, round(h0 * wv / w0, 1))}
@@ -2294,8 +2332,11 @@ def ex_body_core(i, n, width, skip=False):
                and G['IMAGES'][p]['placement'] in ('card', 'avatar')]
     for iid in ([] if skip else ex_pics(i, n)):
         if iid not in inpanel:
-            out.append(fig(iid, 'ex-wide'))
+            sc = plan(f'wsc-x{n}-{i["n"]}')          # round 10: the planner may set a wide picture a little smaller
+            wv = round((W('full') - hang()) * sc, 1) if isinstance(sc, float) and sc > 0 and G['IMAGES'][iid]['placement'] == 'wide' else 0
+            out.append(f'<div class="wsc">{fig(iid, size=(wv, 0))}</div>' if wv else fig(iid, 'ex-wide'))
     out.append(pre_x)
+    lines_ = item_space(i, n)[1] if item_space(i, n)[0] == 'lines' else 0
     if kind == 'listen_point':
         card_ids = card_strip_ids(n, i)
         labs = card_labels(opts, opy)
@@ -2312,10 +2353,22 @@ def ex_body_core(i, n, width, skip=False):
                     f'{fig(c, size=(sz, sz), shrunk=True)}{labs[card_ids.index(c)]}</span>' for k, c in enumerate(r)) + '</div>'
                 for r in rows) + '</div>')
         elif card_ids:
+            # round 10: up to eight cards stand in one row when they stay 20 mm wide or more (with their words under
+            # them two rows took a third of a page)
+            nc, A = len(card_ids), width - 1
+            one = min(CARD_MM, math.floor((A - (nc - 1) * 1.5) / nc * 10) / 10)
+            fit1 = one if 20 <= one < CARD_MM or (one == CARD_MM and nc * (CARD_MM + CARD_GAP) > A) else None
+            if plan(f'pc2-x{n}-{i["n"]}') == 1:
+                fit1 = None          # the planner: two rows at full size fill the page better
+            if fit1:
+                card_html = [f'<span class="pcard" style="margin:0 {0 if k == nc - 1 else 1.5}mm 1mm 0">{fig(c, size=(fit1, fit1), shrunk=True)}{labs[k]}</span>'
+                             for k, c in enumerate(card_ids)]
+                out.append('<div class="cardstrip nowr">' + ''.join(card_html) + '</div>')
             # run 6b (L18): rows of picture cards balanced (4 + 3, not 6 + 1)
             ws = [G['IMAGES'][c]['print_size_mm'][0] + CARD_GAP for c in card_ids]
-            out.append('<div class="cardstrip">' + join_rows([f'<span class="pcard">{fig(c)}{labs[k]}</span>' for k, c in enumerate(card_ids)],
-                                                             balanced_rows(ws, width - hang() - 1)) + '</div>')
+            if not fit1:
+                out.append('<div class="cardstrip">' + join_rows([f'<span class="pcard">{fig(c)}{labs[k]}</span>' for k, c in enumerate(card_ids)],
+                                                                 balanced_rows(ws, width - hang() - 1)) + '</div>')
         elif opts:
             out.append(opt_tiles(opts, opy, swatch=(G['BOOK'] == 1 and n == 3), avail=width - hang() - 1))
         if stems:      # run 4: rows the child circles in (tone rows, picture-word rows)
@@ -2329,7 +2382,8 @@ def ex_body_core(i, n, width, skip=False):
                     rr.append('<li class="si">' + zh_lines(x, spy[k] if k < len(spy) else None, st, cls='sub', lead=lead, row=True) + '</li>')
                 else:      # pinyin-only rows (tones): printed as pinyin, not as learner Chinese
                     rr.append(f'<li class="si"><p class="pyl stem-py tone-row sub" lang="zh-Latn-pinyin">{lead}{esc(x)}</p></li>')
-            out.append('<ol class="stems">' + ''.join(rr) + '</ol>')
+            tones = len(rr) >= 6 and width > 100 and all('tone-row' in x for x in rr)
+            out.append(f'<ol class="stems{" two" if tones else ""}">' + ''.join(rr) + '</ol>')
     elif kind == 'listen_answer' and is_pairing(i):
         out.append(pairing_table(i, n, width))
     elif kind == 'listen_answer':
@@ -2348,11 +2402,16 @@ def ex_body_core(i, n, width, skip=False):
             A = width - hang() - 1
             if any(any(need(o)) for k, o in enumerate(opts) if not (k < len(opy) and opy[k])):
                 opy = [opy[k] if k < len(opy) and opy[k] else pinyin_line(o) if any(need(o)) else '' for k, o in enumerate(opts)]
-            cws = []
+            cws, psz = [], None
+            if any(pics) and width > 100:
+                # round 10: picture chips all in one row when each picture stays 19 mm or more
+                sz = math.floor((A - 1.5 * len(opts)) / len(opts) * 10) / 10 - .1
+                if 19 <= sz < CARD_MM:
+                    psz = (sz, sz)
             for k, o in enumerate(opts):
                 lw = 5.8 + label_mm(o, st) + .5
                 p = opy[k] if k < len(opy) else ''
-                cws.append(max(G['IMAGES'][pics[k]]['print_size_mm'][0] if pics[k] else 0, lw, py_mm(p, 8.5) if p else 0))
+                cws.append(max(psz[0] if psz and pics[k] else G['IMAGES'][pics[k]]['print_size_mm'][0] if pics[k] else 0, 0 if psz else lw, py_mm(p, 8.5) if p else 0))
             if sum(cws) + 3.5 * len(opts) > A:
                 if any(pics) and sum(cws) + 1.5 * len(opts) <= A:
                     gap = 1.5
@@ -2360,7 +2419,7 @@ def ex_body_core(i, n, width, skip=False):
                     ch = balanced_rows([w + 3.5 for w in cws], A)
             for k, o in enumerate(opts):
                 iid = pics[k]
-                pic = fig(iid) if iid else ''
+                pic = fig(iid, size=psz, shrunk=bool(psz)) if iid else ''
                 p = opy[k] if k < len(opy) else ''
                 st_ = f' style="margin-right:{gap}mm"' if gap is not None else ''
                 if gap is not None and k == len(opts) - 1:
@@ -2373,7 +2432,9 @@ def ex_body_core(i, n, width, skip=False):
         qen = as_list(i.get('questions_en'))
         tot = len(qs) + len(qen)
         ui = resolve_response_ui(i, default='none' if opts else 'grid')
-        if not opts and qs and ui != 'none':
+        if not opts and qs and lines_:
+            qrows = [q[:-5] + enl(k, tot, lines_) + '</li>' for k, q in enumerate(qrows)]
+        elif not opts and qs and ui != 'none':
             ans = as_list(i.get('answer'))
             for k in range(len(qrows)):
                 a = ans[k] if k < len(ans) and isinstance(ans[k], str) else ''
@@ -2420,7 +2481,9 @@ def ex_body_core(i, n, width, skip=False):
         nblank = sum(s.count('＿＿') for s in stems if isinstance(s, str))
         styles = []
         if len(ans) == nblank:     # the answer is read for its length only, never printed
-            styles = ['box1' if isinstance(a, str) and len(a) == 1 else 'line' for a in ans]
+            # one kind of blank an item: a box beside lines would tell the child which answer is one character
+            one_ = all(isinstance(a, str) and len(a) == 1 for a in ans)
+            styles = ['box1' if one_ else 'line' for a in ans]
         k0, rows = 0, []
         for k, s in enumerate(stems):
             c = s.count('＿＿')
@@ -2453,9 +2516,10 @@ def ex_body_core(i, n, width, skip=False):
                 continue
             if len(toks) >= 8:
                 # many cards (the twelve animals): the child numbers them, so each has a box for its number
+                half = math.ceil(len(toks) / 2) if len(toks) <= 12 else len(toks)
                 rows.append('<li class="si"><div class="tiles ntiles">' + ''.join(
-                    f'<span class="ntile"><span class="rtile">{hz(t, "", st + 3, force=any(any(need(x)) for x in toks))}</span>'
-                    '<span class="nbox"></span></span>' for t in toks) + '</div></li>')
+                    ('<br>' if j == half else '') + f'<span class="ntile"><span class="rtile">{hz(t, "", st + 3, force=any(any(need(x)) for x in toks))}</span>'
+                    '<span class="nbox"></span></span>' for j, t in enumerate(toks)) + '</div></li>')
                 continue
             ft = any(any(need(t)) for t in toks)
             a = ans[k] if k < len(ans) and isinstance(ans[k], str) else ''.join(toks)
@@ -2498,7 +2562,12 @@ def ex_body_core(i, n, width, skip=False):
             rows.append(f'<li class="si">{line}{sp}</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_paragraph':
-        out.append('<div class="scaffold">' + ''.join(zh(s, None, st - 1, tag='span', cls='scf') for s in stems) + '</div>')
+        sbox = item_space(i, n)[0] == 'box' and width > 100
+        if sbox:           # the lines to use, one under the other, beside the drawing box
+            out.append('<table class="exside rdraw"><tr><td class="exs-b"><div class="scaffold">' + ''.join(zh(s, None, st, cls='scf-l') for s in stems)
+                       + f'</div></td><td class="exs-p" style="width:92mm">{space_html(i, n)}</td></tr></table>')
+        else:
+            out.append('<div class="scaffold">' + ''.join(zh(s, None, st - 1, tag='span', cls='scf') for s in stems) + '</div>')
         ui = resolve_response_ui(i, default='grid')
         if ui == 'none':
             pass
@@ -2519,7 +2588,8 @@ def ex_body_core(i, n, width, skip=False):
                 nrows = 6
             nrows += plan(f'grow-x{n}-{i["n"]}')          # rows the fill planner adds (L1)
             out.append(boxes(nrows * per, width))
-        out.append(space_html(i, n))
+        if not sbox:
+            out.append(space_html(i, n))
     elif kind == 'draw_label':
         # round 10: the directions stand above an EMPTY box, numbered, with their pinyin; a row of words to use (头　手)
         # above it too; sentences to finish (这是我的＿＿) under it. An item with its own picture has no box; lines
@@ -2534,7 +2604,10 @@ def ex_body_core(i, n, width, skip=False):
         if dirs:
             out.append(numbered([x for x, _ in dirs], [p for _, p in dirs], st))
         for x, p in bank:
-            out.append('<div class="wbank">' + zh(x, p, st - 1) + '</div>')
+            segs = re.split(r5.FULL_SPACE + '+', x.strip())
+            ps = re.split(r5.FULL_SPACE + r'+|\s{2,}', p.strip()) if p else []
+            out.append('<div class="wbank">' + ''.join(zh(z, ps[k] if len(ps) == len(segs) else None, st - 1, tag='span', cls='wb')
+                                                       for k, z in enumerate(segs)) + '</div>')
         if not pic:
             # the planner may shrink (to 60 mm) or grow the box; 60 mm is the least a child can draw a hand in
             dh = max(60, 70 + plan(f'grow-x{n}-{i["n"]}'))
@@ -2555,6 +2628,12 @@ def ex_body_core(i, n, width, skip=False):
         for k, s in enumerate(stems_en, len(rows)):
             rows.append(f'<li class="si"><p class="stem-en sub" lang="en-AU">{subn(k + 1)}{icon("speech", "ic-s say-ic")}{esc(s)}</p></li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
+    elif kind == 'ask_answer' and item_space(i, n)[0] == 'box' and width > 100 and not stems:
+        # the questions at the left, the box to draw in at the right
+        qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
+        out.append('<table class="exside rdraw"><tr><td class="exs-b">' + ''.join(
+            '<div class="bubble">' + zh(q, qpy[k] if k < len(qpy) else None, st) + '</div>' for k, q in enumerate(qs))
+            + f'</td><td class="exs-p" style="width:92mm">{space_html(i, n)}</td></tr></table>')
     elif kind == 'ask_answer':
         if i.get('questions_zh') and stems:
             out.append(numbered([x if isinstance(x, str) else ' · '.join(x) for x in stems], spy + [None] * (len(stems) - len(spy)), st))
@@ -2593,9 +2672,14 @@ def ex_body_core(i, n, width, skip=False):
         out.append('<table class="tft">' + ''.join(rows) + '</table>')
     elif kind == 'read_answer':
         if stems:
-            out.append('<div class="passage">' + ''.join(zh_lines(x, P(spy[k]) if k < len(spy) else None, st, cls='para')
-                                                        for k, x in enumerate(stems)) + '</div>')
-        out.append(space_html(i, n))
+            ptxt = ('<div class="passage">' + ''.join(zh_lines(x, P(spy[k]) if k < len(spy) else None, st, cls='para')
+                                                      for k, x in enumerate(stems)) + '</div>')
+            if item_space(i, n)[0] == 'box' and width > 100:
+                # read and draw: the box stands beside its text, never on another page
+                ptxt = f'<table class="exside rdraw"><tr><td class="exs-b">{ptxt}</td><td class="exs-p" style="width:82mm">{space_html(i, n)}</td></tr></table>'
+            out.append(ptxt)
+        else:
+            out.append(space_html(i, n))
         # run 4: two or more labelled texts on one subtopic (通知, 电子邮件, 新闻 …), each in its own panel
         # run 4: a card-size picture goes in the panel whose text holds a pinyin word of its anchor (the menu
         # line it illustrates), else in the first panel, floated at the panel's right
@@ -2685,10 +2769,12 @@ def stem_list(rows, stems, width):
 # move). Every row must match exactly one item: main() prints CHECK FAILS for one that no longer does.
 #   box mm        an empty drawing box       faces n      n circles for faces, a line for the name under each
 #   tally c r     a ruled table: head row, r tally rows, count row, c columns (the child writes the heads)
+#   lines n       n ruled lines under each question (the prompt says 写 but the item has no response_ui)
 #   bag           the outline of a schoolbag to draw in      nbox      a box for a number under each option
 SPACES = {1: [
     (1, 'ask_answer', '画一个笑脸', 'faces', 4),
-    (2, 'ask_answer', '把同学的家人画出来', 'box', 60),
+    (2, 'ask_answer', '把同学的家人画出来', 'box', 52),
+    (3, 'listen_answer', '听老师读（或听录音），写一写', 'lines', 1),
     (3, 'ask_answer', '画一张颜色表', 'tally', (6, 1)),
     (4, 'ask_answer', '画一张表：左手、右手', 'tally', (2, 1)),
     (4, 'read_answer', '把大头画出来', 'box', 62),
@@ -2759,12 +2845,17 @@ def numbered(rows, spy, st, first=1, cls='stems'):
 def passage_panels(i, n, pics=None):
     """The labelled texts of a reading item, each in its own panel; pics: panel index -> picture ids."""
     out = []
-    for k, ps in enumerate(i.get('passages') or []):
+    pss = i.get('passages') or []
+    ls = [ps['zh'] if isinstance(ps.get('zh'), list) else [ps.get('zh') or ''] for ps in pss]
+    lists = len(pss) == 2 and all(len(x) >= 3 and max(map(hanlen, x)) <= 12 for x in ls)      # a menu: its two lists side by side
+    for k, ps in enumerate(pss):
         lab = ps.get('label_zh') or ''
         paras = ps.get('zh') if isinstance(ps.get('zh'), list) else [ps.get('zh') or '']
         pic = ''.join(fig(p, 'ex-pic') for p in (pics or {}).get(k, []))
         out.append('<div class="passage">' + pic + (f'<p class="pslab">{hz(lab, size=S("stem"))}</p>' if lab else '')
                    + ''.join(zh_lines(x, None, S('stem'), cls='para') for x in paras) + '<div class="clear"></div></div>')
+    if lists:
+        return '<table class="menu2"><tr>' + ''.join(f'<td>{x}</td>' for x in out) + '</tr></table>'
     return ''.join(out)
 
 
@@ -3119,6 +3210,7 @@ def core_sentences_box(u):
     if not cs:
         return ''
     cells = []
+    cs_pt = 20 if S('ruby') and not any(b['type'] == 'review' for b in u['blocks']) else max(10.5, S('body') - 1.5)
     for item in cs:
         z_txt = (item.get('zh') or '').replace('__', '＿＿')
         py_txt = P(item.get('pinyin'))
@@ -3128,12 +3220,17 @@ def core_sentences_box(u):
         note_html = f'<div class="cs-note" lang="en-AU">{esc(note)}</div>' if note else ''
         cells.append(
             f'<div class="cs-item">'
-            f'<div class="cs-zh">{zh(z_txt, py_txt, max(10.5, S("body") - 1.5), blank="line", tag="span")}{ext_tag}</div>'
-            f'<div class="cs-en" lang="en-AU">{esc(item.get("en") or "")}</div>'
-            f'{note_html}'
+            f'<div class="cs-zh">{zh(z_txt, py_txt, cs_pt, blank="line", tag="span")}{ext_tag}</div>'
+            + (f'<div class="cs-en" lang="en-AU">{esc(item.get("en") or "")} <span class="cs-note">{esc(note)}</span></div>' if S('ruby')
+               else f'<div class="cs-en" lang="en-AU">{esc(item.get("en") or "")}</div>{note_html}') +
             f'</div>'
         )
     rows = []
+    if not any(b['type'] == 'review' for b in u['blocks']):
+        # Unit 1 has no review: its key sentences stand one under the other, larger, and fill the opening page
+        big = ''.join(f'<tr><td class="cs-c">{c}</td></tr>' for c in cells)
+        return ('<div class="cs-box cs-big"><div class="cs-head"><span class="cs-hz">' + furn('核心句型') + '</span>'
+                f'<span class="cs-hd-en" lang="en-AU"> · Key Sentences</span></div><table class="cs-grid">{big}</table></div>')
     for k in range(0, len(cells), 2):
         left = cells[k]
         right = cells[k + 1] if k + 1 < len(cells) else ''
@@ -3598,7 +3695,9 @@ def page_css(spare=0):
                 out.append(f'#{css_id(i)} {{ margin-bottom: {base.get(i[0], 0) + v}mm !important; }}')
     for t, (z, e, _) in HEAD.items():
         r5.CURRENT_UNIT[0] = 0
-        lab = f'▍{z} {FURN_PY.get(z) or pinyin_line(z)} · {e}, continued' if S('ruby') else f'▍{z}（续） {e}, continued'
+        # the longest one leaves out its English: beside the unit's own title it ran into it (B1 pp. 11, 13)
+        e_ = '' if t == 'characters_core' else f' · {e}'
+        lab = f'▍{z} {FURN_PY.get(z) or pinyin_line(z)}{e_}, continued' if S('ruby') else f'▍{z}（续） {e}, continued'
         out.append(f'.cm-{t} {{ string-set: cont "{lab}"; }}')
     return '\n'.join(out)
 
@@ -3647,6 +3746,8 @@ def css():
     d['op_strip'] = OP_STRIP
     d['rv_w'], d['rv_py'] = (13, 7.5) if G['BOOK'] <= 2 else (11, 7)
     d['card_trace'] = round(s['card_pad'] + 1.5 + s['box'], 2)       # room for the trace row at a card's foot
+    d['op_top'] = 2 if s['ruby'] else 3
+    d['ccrow'] = '.5mm 0 0; line-height: 1.27' if s['ruby'] else '1mm 0 0; line-height: 1.35'
     d['trace_sp'] = round(1.5 + s['box'], 2)
     d['match_lh'] = 1.0 if s['ruby'] else 1.15       # Book 1 连一连 rows 7.0 → 6.2 mm (layout review 3, B1 p59)
     return kai_font_face_css() + CSS_TEMPLATE % d
@@ -3809,9 +3910,12 @@ ol.stems > li > .tzrows.tz-out { margin-left: -%(subind)smm; }
 .op-art { position: relative; margin: -3mm -18mm 0; height: %(op_h)smm; }
 .op-art .brush { position: absolute; left: 0; bottom: -0.4mm; width: 216mm; height: 9mm; }
 .op-art .fig { width: 216mm !important; }
-table.op-band { width: 100%%; table-layout: fixed; margin-top: 3mm; border-bottom: 1pt solid %(ac)s; }
-table.op-band td { vertical-align: middle; padding-bottom: 3mm; }
+table.op-band { width: 100%%; table-layout: fixed; margin-top: %(op_top)smm; border-bottom: 1pt solid %(ac)s; }
+table.op-band td { vertical-align: middle; padding-bottom: %(op_top)smm; }
 .cs-box { margin: 2.2mm 0 1mm; padding: 2mm 3mm; background: %(paper2)s; border: .75pt solid %(ar)s; border-radius: 2.5mm; break-inside: avoid; }
+.cs-big { padding: 3mm 5mm; }
+.cs-big table.cs-grid td.cs-c { width: 100%%; padding: 3mm 0; }
+.cs-big .cs-en, .cs-big .cs-note { font-size: 10pt; }
 .cs-head { font: bold %(label)spt %(HEI)s; color: %(ad)s; margin-bottom: 1.2mm; border-bottom: .4pt solid %(rule)s; padding-bottom: 0.7mm; }
 .cs-hd-en { font: %(label)spt %(ENH)s; color: %(soft)s; }
 table.cs-grid { width: 100%%; table-layout: fixed; border-collapse: collapse; }
@@ -3842,7 +3946,7 @@ td.op-strip { width: %(op_strip)smm; }
 /* review */
 .review .fr { margin-left: 4mm; }
 .rrow { margin: 0 0 1.5mm; }
-.rcirc { display: inline-block; text-align: center; margin: 0 1.2mm 1mm 0; vertical-align: top; }
+.rcirc { display: inline-block; text-align: center; margin: 0 1.2mm .7mm 0; vertical-align: top; }
 .rc-o { display: block; width: %(rec_cell)smm; height: %(rec_cell)smm; border-radius: 50%%; background: #fff; border: .75pt solid %(ac)s; }
 .rc-g { display: block; font-size: %(rec_g)spt; line-height: %(rec_cell)smm; }
 .rc-py { display: block; font: %(rec_py)spt %(PY)s; color: %(soft)s; margin-top: .3mm; }
@@ -3857,7 +3961,7 @@ td.op-strip { width: %(op_strip)smm; }
 .rv-panel .chip { font-size: %(rv_w)spt; line-height: 1.15; padding: .2mm 1.1mm .3mm; margin: 0 .8mm .8mm 0; border-width: .4pt; }
 .rv-panel .chip-py { font-size: %(rv_py)spt; line-height: 1.15; }
 .rv-panel .rrow { margin-bottom: .5mm; }
-.rv-say { margin: 2mm 0 0; }
+.rv-say { margin: 1.2mm 0 0; }
 .rv-say .saychip { background: %(at)s; }
 .rv-say .pill { margin-bottom: .5mm; }
 .rv-find { margin: .5mm 0 0; }
@@ -3914,7 +4018,7 @@ td.cc-cellw { width: %(cellw)smm; padding-right: 3mm; }
 .scell::after { content: ""; position: absolute; top: 0; bottom: 0; left: 50%%; border-left: .5pt dashed %(ar)s; }
 .scell svg { position: absolute; left: 0; top: 0; width: 100%%; height: 100%%; z-index: 1; }
 .scell-g { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-size: 60pt; line-height: %(cellmm)smm; z-index: 1; }
-.cc-cols { column-count: %(cc_cols)s; column-gap: 5mm; }
+.cc-cols { column-count: %(cc_cols)s; column-gap: 4mm; }
 .cc-cols > div, .cc-cols > p { break-inside: avoid; }
 .cc-flow .cc-cols > .ety, .cc-flow .cc-cols > .ety-en { break-inside: auto; orphans: 2; widows: 2; }
 .cc-flow .cc-cols > .ety { break-before: avoid; }
@@ -3926,7 +4030,7 @@ td.cc-cellw { width: %(cellw)smm; padding-right: 3mm; }
 .ety-lab .ic-s { width: 3mm; height: 3mm; }
 .ety-en { font-size: %(ety_en)spt; line-height: 1.3; margin: .3mm 0 0; }
 .ety .ety-en { margin: 0; line-height: 1.35; }
-.cc-row { margin: 1mm 0 0; line-height: 1.35; }
+.cc-row { margin: %(ccrow)s; }
 .cmp { margin: 0 1.5mm 0 0; }
 .cmp-w, .cmp-py { white-space: nowrap; }
 .cmp-py { font: %(cmp_py)spt %(PY)s; color: %(ad)s; margin-left: .8mm; }
@@ -4066,7 +4170,11 @@ td.exc + td.exc { padding-right: 0; padding-left: 3mm; }
    first row, and a row never stands alone on either page */
 .ex-split.kind-write_sentence ol.stems > li, .ex-split.kind-read_answer ol.stems > li { break-inside: auto; page-break-inside: auto; }
 .si > p + .tzrows, .si > .rtiles + .tzrows { break-before: avoid; page-break-before: avoid; }
+/* round 10: a split item never sends its last sub-item over alone */
+.ex-split ol.stems > li:last-child:nth-child(n+3) { break-before: avoid; page-break-before: avoid; }
 .pcard { display: inline-block; margin: 0 2.4mm 2.4mm 0; vertical-align: top; }
+.wsc .fig { margin: 0 auto 1mm; }
+.nowr { white-space: nowrap; }
 .pcrow { line-height: 0; white-space: nowrap; break-inside: avoid; page-break-inside: avoid; }
 .pcrow .ph { line-height: 1.15; white-space: normal; }
 .cs-fit .pcard { margin-bottom: 0; }
@@ -4129,7 +4237,7 @@ td.exs-p .fig { margin: 0 0 2mm; }
 .passage .ex-pic { float: right; margin: 0 0 1mm 3mm; }
 .fig.ex-wide + table.exside, .fig.ex-wide + .fig { margin-top: 4mm; }   /* run 4 layout review (B1 p120): stacked pictures keep the item gap */
 .enq { margin: 0.6mm 0 0; }
-.enq-u { font-size: 9pt; margin: 0 0 .3mm; }
+.enq-u { font-size: 9pt; margin: 0 0 .3mm; break-before: avoid; page-break-before: avoid; }
 /* round 10: room to work in */
 .nbox { display: inline-block; width: 9mm; height: 9mm; border: .75pt solid %(soft)s; border-radius: 1.2mm; background: #fff; vertical-align: middle; text-indent: 0; }
 .ochip > .nbox { display: block; margin: 1mm auto 0; }
@@ -4140,9 +4248,12 @@ td.sl-n { width: 13mm; }
 td.sl-l { width: 9mm; font: 800 12pt %(ENH)s; color: %(ad)s; vertical-align: top !important; padding-top: 3mm !important; }
 .nrow { margin: 1mm 0 1mm 9mm; }
 .flip { transform: scaleX(-1); margin: 0 1.5mm; color: %(ad)s; }
-.ntile { display: inline-block; text-align: center; margin: 0 2.5mm 2mm 0; }
+.ntile { display: inline-block; text-align: center; margin: 0 7mm 2mm 0; }
 .ntile .rtile { display: block; margin: 0 auto 1mm; min-width: 11mm; }
 .ntile .nbox { display: block; margin: 0 auto; }
+table.menu2 { width: 100%%; table-layout: fixed; border-collapse: collapse; }
+table.menu2 td { vertical-align: top; padding: 0 2mm 0 0; } table.menu2 td + td { padding: 0 0 0 2mm; }
+.wb { display: inline-block; margin: 0 4mm; }
 .wbank { background: %(paper2)s; border-radius: 2mm; padding: 1mm 3mm; margin: .5mm 0 1.5mm; text-align: center; }
 table.draw4 { width: 100%%; table-layout: fixed; border-collapse: separate; border-spacing: 0; margin: 1mm 0 1.5mm; }
 table.draw4 tr:first-child td { border: .9pt solid %(ar)s; border-left-width: 0; vertical-align: top; padding: 1.5mm; background: #fff; }
@@ -4160,6 +4271,7 @@ tr.ty-h td { height: 10mm; } tr.ty-b td { height: 18mm; }
 .bag { width: 78mm; height: 60mm; }
 table.abrow { width: 100%%; table-layout: fixed; border-collapse: collapse; margin-left: -%(subind)smm; }
 table.abrow td { vertical-align: bottom; padding: 0; }
+td.ab-l { width: 6mm; font: 800 11pt %(ENH)s; color: %(ad)s; padding-bottom: 1mm !important; }
 td.ab-n { width: %(subind)smm; }
 .zh-sig { text-align: right; }
 .pclab { display: block; text-align: center; margin-top: .8mm; line-height: 1.25; white-space: nowrap; }
@@ -4873,6 +4985,11 @@ def plan_unit(n, pages, plan, notes):
         here, there = set(pages[0]['ids']), set(pages[1]['ids'])
         if n in tries:
             blk, whole = tries.pop(n)
+            # round 10: a review that is still a line or two too long tries once more with a lower picture
+            if whole and S('ruby') and plan.get(f'opart-{n}') == 38 and blk in here and blk in there:
+                plan[f'opart-{n}'] = 49
+                tries[n] = (blk, whole)
+                return _structural(plan, here, [i for f in pages for i in f['ids']], n)
             # run 6 (B1 U5): a review that still runs over keeps the cut when the opener page now ends within
             # the 30 mm rule (more of the review's prompt rows came up)
             if not (blk in here and (blk not in there or not whole or pages[0]['gap'] <= FILL_MM - 4)):
@@ -4882,7 +4999,7 @@ def plan_unit(n, pages, plan, notes):
             split = f'b{n}-review' in here and f'b{n}-review' in there
             pushed = next((x for x in pages[1]['chain'] if x.startswith(f'b{n}-') and x not in here), None)
             if split or (pages[0]['gap'] > PLAN_MM and pushed):
-                plan[f'opart-{n}'] = 32 if S('ruby') else 20
+                plan[f'opart-{n}'] = 38 if S('ruby') else 20
                 tries[n] = (f'b{n}-review', True) if split else (pushed, False)
                 return _structural(plan, here, [i for f in pages for i in f['ids']], n)
         # round 10: a review that runs over whatever the picture does (the sight row takes a row or two): 诵读 follows
@@ -4931,6 +5048,12 @@ def plan_unit(n, pages, plan, notes):
         on = [k for k, f in enumerate(pages) if x in f['ids']]
         if on != [k0]:
             plan['wside-' + x] = -1
+            return _structural(plan, [i for f in pages for i in f['ids']], (), n)
+    sc_ = G.setdefault('SCTRY', {})
+    if n in sc_:
+        x, k0 = sc_.pop(n)
+        if [k for k, f in enumerate(pages) if x in f['ids']] != [k0]:
+            plan['wsc-' + x] = -1
             return _structural(plan, [i for f in pages for i in f['ids']], (), n)
     nw = G.setdefault('NWTRY', {})
     if n in nw:
@@ -5059,6 +5182,8 @@ def plan_unit(n, pages, plan, notes):
                         and not any(x.startswith(f'r{n}-') and x == 'r' + prev[1:] for x in here)):
                     plan['pair-' + prev] = 1
                     return _structural(plan, here, later, n)
+            if i.get('kind') == 'ask_answer' and (item_space(i, n)[0] or nsub <= 3):
+                nsub = 0            # round 10: the box, table or outline stays with the questions it belongs to
             if i.get('kind') == 'speak':
                 nsub = 0            # run 4: a speaking model is one framed box, which never breaks (L4)
             if nsub >= 2 and not plan.get('split-' + item):
@@ -5103,6 +5228,17 @@ def plan_unit(n, pages, plan, notes):
                 G.setdefault('WSTRY', {})[n] = (item, k)
                 wsf[item] = f['gap']        # tried with this much space: tried again only with more (run 6)
                 return _structural(plan, here, later, n)
+            # round 10 (B1 U4 item 9): ... or prints it at down to 65 % of its size above them, when that is enough
+            ih_ = nxt.get('span', {}).get(item)
+            if (len(wp) == 1 and plan.get('wsc-' + item) is None and full_width(item, items, plan) and ih_
+                    and not any(item in g['ids'] for g in pages[k + 2:]) and plan.get('wside-' + item) != 1):
+                ph_ = trimmed(wp[0], W('full') - hang())[0] if has_png(wp[0]) else 76
+                free = f['gap'] + sum(plan.get('vj-' + x, 0) for x in here if x not in there)
+                sc = math.floor((1 - (ih_ + 8 - free) / ph_) * 100) / 100
+                if .65 <= sc < 1:
+                    plan['wsc-' + item] = sc
+                    G.setdefault('SCTRY', {})[n] = (item, k)
+                    return _structural(plan, here, later, n)
             # layout review 4 (B2, B1 pp. 74, 90, 123): ... and a picture-card strip on this page is set
             # smaller (26 mm down to an 18 mm floor, rows rebalanced), by just enough to bring the item up
             ih = nxt.get('span', {}).get(item)
@@ -5186,9 +5322,14 @@ def plan_unit(n, pages, plan, notes):
         for x in [x for x in sorted(here, key=_nat, reverse=True) if x in items and x not in there]:
             if gap - 8 < row_mm:
                 break
+            if gap >= 46 and items[x].get('kind') == 'listen_point' and plan.get('pc2-' + x) is None and 7 <= len(card_strip_ids(n, items[x]) or []) <= 8:
+                plan['pc2-' + x] = 1          # round 10: its picture cards in two rows at full size
+                gap -= 43
+                changed = True
+                continue
             kind = items[x].get('kind')
-            if item_space(items[x], n)[0] == 'box' and plan.get('sbox-' + x, 0) < 30 and gap - 8 >= 3:
-                add = min(30 - plan.get('sbox-' + x, 0), int(gap - 8))       # round 10: a drawing box of SPACES
+            if item_space(items[x], n)[0] == 'box' and plan.get('sbox-' + x, 0) < 12 and gap - 8 >= 3:
+                add = min(12 - plan.get('sbox-' + x, 0), int(gap - 8))       # round 10: a drawing box of SPACES
                 plan['sbox-' + x] = plan.get('sbox-' + x, 0) + add
                 gap -= add
                 changed = True
@@ -5292,7 +5433,7 @@ def plan_unit(n, pages, plan, notes):
         cards = [x for x in sorted(here, key=_nat) if x.startswith(f'cr{n}-') and x not in there]
         if cards:
             lim = {1: 82, 2: 82, 3: 75, 4: 75}[G['BOOK']]
-            room = [min(14 - plan.get('cg-' + x, 0), lim - card_base(n, x, plan) - plan.get('cg-' + x, 0)) for x in cards]
+            room = [min(11 - plan.get('cg-' + x, 0), lim - card_base(n, x, plan) - plan.get('cg-' + x, 0)) for x in cards]
             each = min([(gap - 10) / len(cards)] + room)
             if each >= 1:
                 for x in cards:

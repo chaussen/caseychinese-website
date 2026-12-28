@@ -33,6 +33,9 @@ NOT_PRINTED = {'type', 'form', 'text_type', 'kind', 'status', 'tier', 'stream', 
                'speaker_pinyin'}
 
 
+TONED = re.compile(r"[A-Za-zÀ-ɏ'’]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ][A-Za-zÀ-ɏ'’]*")
+
+
 def strings(x):
     if isinstance(x, dict):
         for v in x.values():
@@ -57,7 +60,7 @@ def letters(s):
 class Text:
     """The printed text of an element: its characters (without the pinyin over them) and its pinyin."""
     def __init__(self, els):
-        zh, py = [], []
+        zh, py, bare = [], [], []          # bare: without the pinyin a renderer puts after Chinese quoted in English
         for el in els:
             for n in el.find_all(string=True):
                 if isinstance(n, (Comment, Doctype)):
@@ -69,18 +72,25 @@ class Text:
                     py.append(str(n))
                     if any(a.name == 'rt' or 'rt' in (a.get('class') or []) for a in anc):
                         continue
+                else:
+                    bare.append(str(n))
                 zh.append(str(n))
         self.zh, self.raw = plain(''.join(zh)), plain(''.join(zh), False)
+        self.bare = plain(''.join(bare))
+        self.untoned = plain(TONED.sub('', ''.join(zh)))
+        self.lat = ''.join(zh).lower()
         self.py = letters(''.join(py) + '|')
         self.words = {letters(w) for x in py for w in re.split(r'[\s·/,.?!:;“”"]+', x)}
 
     def has(self, s):
         k = plain(s)
-        return k in self.zh if k else plain(s, False) in self.raw
+        return k in self.zh or k in self.bare or plain(TONED.sub('', s)) in self.untoned if k else plain(s, False) in self.raw
 
     def has_py(self, s):
         k = letters(s)
-        return k in self.py or all(letters(w) in self.py for w in re.split(r'\s+|(?<=[.?!:,])', s))
+        # word by word: a Latin word of the line itself (他说 “hello”) is printed as text, without pinyin
+        return k in self.py or all(letters(w) in self.py or w.strip('.,:;?!“”"()') .lower() in self.lat
+                                   for w in re.split(r'[\s…]+|(?<=[.?!:,;])', s))
 
 
 def walk(b, path=''):
@@ -134,6 +144,8 @@ def check(book, path):
                 py = k.endswith('pinyin')
                 if py and book >= 3 and not re.search(r'cards|rows|terms|glossed|glossary|family|compounds', p):
                     continue
+                if k.startswith('recycle_') and book <= 2 and 'design' in os.path.basename(path):
+                    continue                       # Books 1-2 in print: the carried-over words are not listed (round 9)
                 n += 1
                 if not (T.has_py(s) if py else T.has(s)):
                     fails.append((un, b['type'], p, s))

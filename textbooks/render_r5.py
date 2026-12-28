@@ -67,6 +67,10 @@ def text_lines(text):
     (爷爷、奶奶：　新年快乐！……　小红). The lines, when the string holds whole sentences; a row of words or
     numbers set apart by such spaces (左手　右手　手心) stays one line."""
     text = text or ''
+    # a short message with its greeting and its writer's name run in: 明明：……很好找。小红
+    m = re.match(r'^([^：。！？“]{1,8}：)(?!“)(.*[。！？])([\u4e00-\u9fff]{2,3})$', text.strip())
+    if m:
+        return list(m.groups())
     if FULL_SPACE not in text.strip() or not re.search('[。！？]', text):
         return [text]
     return [x for x in re.split(FULL_SPACE + '+', text.strip()) if x]
