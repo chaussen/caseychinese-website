@@ -59,6 +59,28 @@ def h(tag, text, cls=None):
 def p(text, cls=None):
     return h('p', esc(text), cls)
 
+FULL_SPACE = '\u3000'
+
+
+def text_lines(text):
+    """A stem or a short message is one string in the content, with full-width spaces where its lines break
+    (爷爷、奶奶：　新年快乐！……　小红). The lines, when the string holds whole sentences; a row of words or
+    numbers set apart by such spaces (左手　右手　手心) stays one line."""
+    text = text or ''
+    if FULL_SPACE not in text.strip() or not re.search('[。！？]', text):
+        return [text]
+    return [x for x in re.split(FULL_SPACE + '+', text.strip()) if x]
+
+
+def is_signature(lines):
+    """True when the last line of a message is the writer's name alone (小红)."""
+    return len(lines) > 1 and not re.search('[。！？：，A-Z]', lines[-1])
+
+
+def esc_lines(text):
+    return '<br>'.join(esc(x) for x in text_lines(text))
+
+
 def pyline(text):
     if not text:
         return ''
@@ -301,9 +323,67 @@ def render_chars(b):
         out.append('</div>')
     return '\n'.join(out)
 
+def core_sentences(u):
+    """核心句型, at the head of the unit (as on the opener of the print design)."""
+    cs = u.get('core_sentences') or []
+    if not cs:
+        return ''
+    out = ['<div class="block core_sentences">', h('h2', '核心句型 / Key sentences')]
+    for x in cs:
+        zh = (x.get('zh') or '').replace('__', '＿＿')
+        out.append(zh_block(zh, P(x.get('pinyin'))) + p(x.get('en', ''), 'en'))
+        if x.get('pattern_note_en'):
+            out.append(p(x['pattern_note_en'], 'en small'))
+    out.append('</div>')
+    return '\n'.join(out)
+
+
+def register_contrast(rc):
+    """The two ways of saying one thing (casual / polite in Book 2, spoken / formal in Books 3-4)."""
+    if not rc:
+        return ''
+    out = ['<div class="register">', h('h3', esc(rc.get('title_zh', '')))]
+    rows = []
+    for k, zh, e in (('casual', '日常说法', 'Casual'), ('polite', '礼貌说法', 'Polite'),
+                     ('spoken', '口语', 'Spoken'), ('formal', '书面语', 'Written, formal')):
+        if rc.get(k + '_zh'):
+            rows.append([f'{zh}<br><span class="en">{e}</span>',
+                         esc(rc[k + '_zh']) + f'<br><span class="en">{esc(rc.get(k + "_en", ""))}</span>'])
+    out.append('<table class="reg"><tbody>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows)
+               + '</tbody></table>')
+    out.append(p(rc.get('intercultural_note_zh', '')) + p(rc.get('intercultural_note_en', ''), 'en'))
+    out.append('</div>')
+    return '\n'.join(out)
+
+
+def stretch_reading(sr):
+    """The optional longer reading of Book 4, after the unit's own 拓展阅读."""
+    if not sr:
+        return ''
+    out = ['<div class="stretch">', h('h3', esc(sr.get('label_zh', '')) + ' / ' + esc(sr.get('label_en', '')))]
+    if sr.get('form_label_zh'):
+        out.append(p(sr['form_label_zh'] + ' · ' + sr.get('form_label_en', ''), 'meta'))
+    out.append(h('h3', esc(sr.get('title_zh', '')) + ' <span class="en">' + esc(sr.get('title_en', '')) + '</span>'))
+    out += [p(z, 'zh') for z in sr.get('paragraphs_zh') or []]
+    gl = sr.get('glossary') or []
+    if gl:
+        out.append(h('h3', '词语注释 / Glossary'))
+        out.append(table(['词', '拼音', 'English', '说明'], [pair(g.get('term_zh', ''), g.get('pinyin', '')) + [esc(g.get('en', '')), esc(g.get('note_zh', ''))]
+                                                       for g in gl]))
+    if sr.get('after_tasks'):
+        out.append('<p class="endtext">阅读完 · End of reading</p>')
+        out.append(h('h3', '阅读问题 / Questions about the reading'))
+    for k, t in enumerate(sr.get('after_tasks') or [], 1):
+        out.append(zh_block(f'{k}. {t.get("prompt_zh", "")}') + p(t.get('prompt_en', ''), 'en')
+                   + '<div class="wline"></div>' * (2 if t.get('response_ui') != 'none' else 0))
+    out.append('</div>')
+    return '\n'.join(out)
+
+
 def render_vocab(b):
     out = [h('h2', '词语 / Vocabulary')]
-    rows = [pair(r.get('word',''), r.get('pinyin','')) + [esc(r.get('meaning_en','')), f'<span class="tier">{esc(TIER_ZH.get(r.get("tier",""), r.get("tier","")))}</span>'] for r in b.get('rows', [])]
+    rows = [pair(r.get('word',''), r.get('pinyin','')) + [esc(r.get('meaning_en','')) + (f'<br><span class="small">{esc(r["note_en"])}</span>' if r.get('note_en') else ''),
+                                                                 f'<span class="tier">{esc(TIER_ZH.get(r.get("tier",""), r.get("tier","")))}</span>'] for r in b.get('rows', [])]
     out.append(table(['词', '拼音', 'English', '层级'], rows))
     if b.get('must_know'):
         out.append(p('必会：' + '、'.join(b['must_know']), 'must'))
@@ -345,6 +425,7 @@ def render_culture(b):
     gl = b.get('glossed', []) or []
     if gl:
         out.append(table(['词', '拼音', 'English'], [pair(x.get('zh',''), x.get('pinyin','')) + [esc(x.get('en',''))] for x in gl]))
+    out.append(register_contrast(b.get('register_contrast')))
     return '\n'.join(out)
 
 KIND_ZH = {
@@ -396,8 +477,8 @@ TIER_ZH = {'core': '核心', 'L': '拓展'}
 def line_with_py(mark, zh, py):
     """A stem or question with its pinyin line, or with readings on its characters."""
     if covered(zh, py):
-        return f'<p class="stem" data-py="1">{mark}{esc(zh)}</p><p class="py stem">{esc(py)}</p>'
-    return f'<p class="stem">{mark}{esc(zh)}</p>'
+        return f'<p class="stem" data-py="1">{mark}{esc_lines(zh)}</p><p class="py stem">{esc(py)}</p>'
+    return f'<p class="stem">{mark}{esc_lines(zh)}</p>'
 
 
 def render_exercises(b):
@@ -410,6 +491,7 @@ def render_exercises(b):
         if i.get('stem_zh'):
             stems = i['stem_zh'] if isinstance(i['stem_zh'], list) else [i['stem_zh']]
             spy = i.get('stem_pinyin') or []
+            spy = spy if isinstance(spy, list) else [spy]
             for k, s in enumerate(stems):
                 if isinstance(s, list):
                     # reorder: a list of word tokens, shown as separate tiles
@@ -543,6 +625,9 @@ def render_home(b):
                 zh += f'<div class="py">{esc(d["task_pinyin"])}</div>'
             rows.append([esc(d.get('day','')), zh, esc(d.get('task_en',''))])
         out.append(table(['Day', '任务', 'English'], rows))
+    pc = b.get('parent_card_convention') or {}
+    if pc.get('note_zh'):
+        out.append(p(pc['note_zh']) + p(pc.get('note_en', ''), 'en'))
     return '\n'.join(out)
 
 def render_extension(b):
@@ -566,7 +651,7 @@ def render_extension(b):
             out.append('<div class="small">' + ' · '.join(f'<span>{both(x.get("character",""), x.get("pinyin",""))}</span> {esc(x.get("meaning_en",""))}' for x in fam) + '</div>')
     rd = b.get('reading')
     if rd:
-        out.append(h('h3', '拓展阅读 · ' + esc(rd.get('title_zh',''))))
+        out.append(h('h3', '拓展阅读 · ' + esc(rd.get('title_zh','')) + (f' <span class="en">{esc(rd["title_en"])}</span>' if rd.get('title_en') else '')))
         pys = rd.get('paragraphs_pinyin') or []
         for i, z in enumerate(rd.get('paragraphs_zh', [])):
             out.append(zh_block(z, pys[i] if i < len(pys) else None))
@@ -574,7 +659,9 @@ def render_extension(b):
             out.append('<p class="endtext">阅读完 · End of reading</p>')
             out.append(h('h3', '阅读问题 / Questions about the reading'))
         for i, q in enumerate(rd.get('after_tasks', []), 1):
-            out.append(zh_block(f'{i}. {q.get("zh","")}', P(q.get('pinyin'))) + p(q.get('en',''), 'en'))
+            # Book 4 Unit 6 names these fields prompt_zh / prompt_en
+            out.append(zh_block(f'{i}. {q.get("zh") or q.get("prompt_zh") or ""}', P(q.get('pinyin')))
+                       + p(q.get('en') or q.get('prompt_en') or '', 'en'))
         nt = rd.get('notes')
         if nt:
             out.extend(zh_en_list(nt if isinstance(nt, list) else [nt]))
@@ -584,6 +671,7 @@ def render_extension(b):
         out.append(zh_block(wt.get('zh',''), P(wt.get('pinyin'))) + p(wt.get('en',''), 'en'))
         if wt.get('scaffold_zh'):
             out.append('<ul class="scaffold">' + ''.join(f'<li>{esc(x)}</li>' for x in wt['scaffold_zh']) + '</ul>')
+    out.append(stretch_reading(b.get('stretch_reading')))
     return '\n'.join(out)
 
 RENDERERS = {
@@ -598,6 +686,7 @@ def render_unit(u, band_no):
     out = [f'<section class="unit" id="u{u["unit_number"]}" data-unit="{u["unit_number"]}">']
     out.append(f'<div class="unitno">第 {u["unit_number"]} 课 · Unit {u["unit_number"]}</div>')
     out.append(h('h1', esc(u.get('title_zh','')) + ' <span class="en">' + esc(u.get('title_en','')) + '</span>'))
+    out.append(core_sentences(u))
     for b in u.get('blocks', []):
         fn = RENDERERS.get(b.get('type'))
         if fn:
@@ -713,6 +802,9 @@ th { background: #f5f5f5; font-weight: 600; }
 .opt .cpy { display: block; font-size: .7rem; color: #555; text-align: center; }
 .draftbanner { border: 2px solid #b00; color: #b00; padding: .5rem .8rem; margin: 0 0 1rem; font-size: .9rem; }
 .scaffold { color: #333; }
+.register, .stretch { border: 1px solid #ccc; padding: .2rem .8rem .5rem; margin: .8rem 0; }
+.stretch { border-style: dashed; }
+table.reg td:first-child { width: 7.5rem; }
 .radical { font-size: 2rem; }
 .unit, .appendix, .backreview, .answerkey { page-break-before: always; }
 .unit:first-of-type { page-break-before: auto; }

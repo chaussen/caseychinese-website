@@ -44,6 +44,9 @@ th { background: #f5f5f5; font-weight: 600; }
 .opt .cpy { display: block; font-size: .7rem; color: #555; text-align: center; }
 .draftbanner { border: 2px solid #b00; color: #b00; padding: .5rem .8rem; margin: 0 0 1rem; font-size: .9rem; }
 .scaffold { color: #333; }
+.register, .stretch { border: 1px solid #ccc; padding: .2rem .8rem .5rem; margin: .8rem 0; }
+.stretch { border-style: dashed; }
+table.reg td:first-child { width: 7.5rem; }
 .radical { font-size: 2rem; }
 .unit, .appendix, .backreview, .answerkey { page-break-before: always; }
 .unit:first-of-type { page-break-before: auto; }
@@ -189,6 +192,15 @@ table.lexicon td { font-size: 1.05rem; }
 <section class="unit" id="u1" data-unit="1">
 <div class="unitno">第 1 课 · Unit 1</div>
 <h1>我的未来 <span class="en">My Future</span></h1>
+<div class="block core_sentences">
+<h2><ruby>核<rt>hé</rt></ruby>心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">我希望将来能从事＿＿工作，因为＿＿。</p><p class="en">I hope to pursue a career in __ in the future because __.</p>
+<p class="en small">Formal career aspiration using 将来能从事…….</p>
+<p class="zh">实现梦想不<ruby>仅<rt>jǐn</rt></ruby>要有目标，还要脚<ruby>踏<rt>tà</rt></ruby>实地地努力。</p><p class="en">Realising a dream requires not only goals, but also steady effort.</p>
+<p class="en small">Correlative conjunction 不仅……，还…….</p>
+<p class="zh"><ruby>遇<rt>yù</rt></ruby>到挑战的时候，我会先冷静下来，再想<ruby>办<rt>bàn</rt></ruby><ruby>法<rt>fǎ</rt></ruby><ruby>解<rt>jiě</rt></ruby><ruby>决<rt>jué</rt></ruby>。</p><p class="en">When facing a challenge, I calm down first and then find a way to solve it.</p>
+<p class="en small">Problem-solving sequence with 先……，再…….</p>
+</div>
 <div class="block review"><h2>复<ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">除</span><span class="box">夕</span><span class="box">饺</span><span class="box">拜</span><span class="box">俗</span><span class="box">联</span><span class="box">庆</span><span class="box">祝</span><span class="box">送</span><span class="box">礼</span><span class="box">物</span><span class="box">宵</span><span class="box">庙</span><span class="box">舞</span><span class="box">狮</span><span class="box">压</span></div>
@@ -198,7 +210,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">你最喜欢上什么课？为什么？</p><p class="en">Which subject do you like best? Why?</p>
 <p class="zh">你会做的事里，哪一样你做得最好？</p><p class="en">Of the things you can do, which do you do best?</p>
 <p class="zh">你家过春节的时候，都做些什么？</p><p class="en">What does your family do at Spring Festival?</p>
-<p class="zh">回想第三<ruby>册<rt>cè</rt></ruby>最后一课，写下你还记得的一<ruby>句<rt>jù</rt></ruby>话，再读一读。</p><p class="en">Think back to the last unit of Book 3: write down one sentence you still remember, then read it aloud.</p></div>
+<p class="zh">回想第三<ruby>册<rt>cè</rt></ruby>最后一课，写下你还记得的一句话，再读一读。</p><p class="en">Think back to the last unit of Book 3: write down one sentence you still remember, then read it aloud.</p></div>
 <div class="block recite"><h2><ruby>诵<rt>sòng</rt></ruby>读 / Recite</h2>
 <h3><ruby>登<rt>dēng</rt></ruby>飞来<ruby>峰<rt>fēng</rt></ruby> · Climbing Feilai Peak</h3>
 <p class="meta">王安<ruby>石<rt>shí</rt></ruby> · <ruby>宋<rt>sòng</rt></ruby> · classical</p>
@@ -382,7 +394,7 @@ table.lexicon td { font-size: 1.05rem; }
 <th>English</th>
 <th>层<ruby>级<rt>jí</rt></ruby></th>
 </tr></thead><tbody>
-<tr><td><span>将来</span></td><td><span lang="zh-Latn-pinyin">jiānglái</span></td><td>the future</td><td><span class="tier"><ruby>核<rt>hé</rt></ruby>心</span></td></tr>
+<tr><td><span>将来</span></td><td><span lang="zh-Latn-pinyin">jiānglái</span></td><td>the future</td><td><span class="tier">核心</span></td></tr>
 <tr><td><span>未来</span></td><td><span lang="zh-Latn-pinyin">wèilái</span></td><td>the future; future (adj.)</td><td><span class="tier">核心</span></td></tr>
 <tr><td><span>希望</span></td><td><span lang="zh-Latn-pinyin">xīwàng</span></td><td>to hope; hope</td><td><span class="tier">核心</span></td></tr>
 <tr><td><span>愿望</span></td><td><span lang="zh-Latn-pinyin">yuànwàng</span></td><td>a wish</td><td><span class="tier">核心</span></td></tr>
@@ -452,7 +464,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="turn"><span class="speaker">王老师</span>：画画和电脑放在一起，是在电脑上画画；再用电脑画动物、做动画，三样就在一起了。</p>
 <p class="turn"><span class="speaker">明明</span>：老师，这个主意真不错！我打算这半年里画二十个动物，再选出最好的十个。这就是我的目标。</p>
 <p class="turn"><span class="speaker">小红</span>：我的目标是教弟弟读一本中文书。</p>
-<p class="turn"><span class="speaker">王老师</span>：很好。大的梦想，要有一个小的计划。一年以后，我们再一起看一看。记住，梦想可以很大，可是要从每天的小事做起。小事做多了，才能一步一步<ruby>靠<rt>kào</rt></ruby>近梦想。还有一件事。你们很快就要选课了，那是你们第一次真正为自己做<ruby>决<rt>jué</rt></ruby>定。有的人上大学，有的人先去学一门手艺——走得通的那一条，才是好路。这对你们来说是一个挑战。</p>
+<p class="turn"><span class="speaker">王老师</span>：很好。大的梦想，要有一个小的计划。一年以后，我们再一起看一看。记住，梦想可以很大，可是要从每天的小事做起。小事做多了，才能一步一步<ruby>靠<rt>kào</rt></ruby>近梦想。还有一件事。你们很快就要选课了，那是你们第一次真正为自己做决定。有的人上大学，有的人先去学一门手艺——走得通的那一条，才是好路。这对你们来说是一个挑战。</p>
 <p class="turn"><span class="speaker">明明</span>：老师，我不怕。只要我每天画一点，就一定能画完。</p>
 <p class="endtext">课文完 · End of text</p>
 <h3>课文问题 / Questions about the text</h3>
@@ -477,7 +489,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>出息</span></td><td><span lang="zh-Latn-pinyin">chūxi</span></td><td>prospects; how well one does in life (有出息 &#x27;to do well in life&#x27;)</td></tr>
 <tr><td><span>起名字</span></td><td><span lang="zh-Latn-pinyin">qǐ míngzi</span></td><td>to give a child a name</td></tr>
 <tr><td><span>小名</span></td><td><span lang="zh-Latn-pinyin">xiǎomíng</span></td><td>the childhood name a family uses at home</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>口语与书面语 · <ruby>跨<rt>kuà</rt></ruby>文化对比</h3>
+<table class="reg"><tbody><tr><td>口语<br><span class="en">Spoken</span></td><td>我长大想干<ruby>嘛<rt>má</rt></ruby>还没想好，爸妈老怕我找不到好工作。<br><span class="en">I still haven&#x27;t figured out what I want to do, and my parents keep worrying I won&#x27;t find a good job.</span></td></tr><tr><td>书面语<br><span class="en">Written, formal</span></td><td>我对未来的职业方<ruby>向<rt>xiàng</rt></ruby><ruby>仍<rt>réng</rt></ruby>在<ruby>探<rt>tàn</rt></ruby><ruby>索<rt>suǒ</rt></ruby>之中，家长希望我<ruby>兼<rt>jiān</rt></ruby><ruby>顾<rt>gù</rt></ruby>兴趣与<ruby>稳<rt>wěn</rt></ruby>定。<br><span class="en">I am still exploring my future career direction; my parents hope I can balance interest with stability.</span></td></tr></tbody></table>
+<p>在<ruby>墨<rt>mò</rt></ruby><ruby>尔<rt>ěr</rt></ruby>本校园，选课常<ruby>强<rt>qiáng</rt></ruby><ruby>调<rt>diào</rt></ruby>“兴趣与<ruby>特<rt>tè</rt></ruby>长”；中文家庭<ruby>讨<rt>tǎo</rt></ruby><ruby>论<rt>lùn</rt></ruby>未来时也常提到“安稳与<ruby>责<rt>zé</rt></ruby><ruby>任<rt>rèn</rt></ruby>”，书面表<ruby>达<rt>dá</rt></ruby>可用“兼顾”“长远”体现<ruby>尊<rt>zūn</rt></ruby>重而不生<ruby>硬<rt>yìng</rt></ruby>。</p><p class="en">Australian school career talk often foregrounds passion and strengths, while many Chinese-background families also weigh stability and duty. Formal Chinese bridges both smoothly with words like 兼顾 (balance both).</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby>习 / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
@@ -542,7 +559,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">过了一个星期，大卫给小红发消息。他用手<ruby>指<rt>zhǐ</rt></ruby>在手机上写字，手机每次跳出两个样子差不多的字。帮他选对的那个，填一填。最后选一<ruby>组<rt>zǔ</rt></ruby>，说说你是怎么分清这两个字的。</p><p class="en">A week later David messages Xiaohong. He writes with his finger on the phone, and each time it offers two characters that look alike. Fill each gap with the right one. Then choose one pair and say how you tell the two characters apart.</p>
 <p class="stem">· 小红，<ruby>美<rt>měi</rt></ruby><ruby>术<rt>shù</rt></ruby>老师给我出了一个好＿＿意：先画十<ruby>张<rt>zhāng</rt></ruby>画，再拿给爸爸看。（主／住）</p>
 <p class="stem">· 爸爸以前觉得画画没有用，可是这次他看完说：“画得不＿＿！”（错／借）</p>
-<p class="stem">· 我<ruby>告<rt>gào</rt></ruby>诉他，我的长＿＿是画得快，也常常有新想<ruby>法<rt>fǎ</rt></ruby>。（处／外）</p>
+<p class="stem">· 我<ruby>告<rt>gào</rt></ruby>诉他，我的长＿＿是画得快，也常常有新想法。（处／外）</p>
 <p class="stem">· 我还说，我不是不喜欢电脑，＿＿是更想学美术。（而／面）</p>
 <p class="stem">· 他同意了！我打＿＿明年选美术，电脑在家里自己学。（算／笑）</p>
 <p class="stem">· 对了，你上次的回信太＿＿了，这次多写几句吧！（短／知）</p>
@@ -554,7 +571,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">“我的未来”活动日</p>
 <p class="stem">各位同学：</p>
 <p class="stem">七月二十四日（星期五）下午是“我的未来”活动日。那天我们不在教室上课，而是去外面看一看别人怎么工作。四个活动都是一点开<ruby>始<rt>shǐ</rt></ruby>：</p>
-<p class="stem">一、动物医院（到四点）：照<ruby>顾<rt>gù</rt></ruby>动物，还要<ruby>搬<rt>bān</rt></ruby>东西。怕狗的同学请不要选。</p>
+<p class="stem">一、动物医院（到四点）：照顾动物，还要<ruby>搬<rt>bān</rt></ruby>东西。怕狗的同学请不要选。</p>
 <p class="stem">二、电脑动画课（到三点）：不会画画没关系，可是要坐得住。</p>
 <p class="stem">三、大学路的“一家人”饭馆（到四点半）：学做三个菜。要站很久，手也要快。</p>
 <p class="stem">四、社区中心（到三点）：教小朋友读中文。说话要慢，要<ruby>清<rt>qīng</rt></ruby><ruby>楚<rt>chu</rt></ruby>。</p>
@@ -652,7 +669,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="wline"></div>
 <p class="stem">· 同桌：“当老师太累了，我不想当。”（不完全同意，客气地说出你的看法）</p>
 <div class="wline"></div>
-<p class="stem">· 同桌：“我想做动画，可是爸爸不同意。”（说出你的感觉，再问对方打算怎么<ruby>办<rt>bàn</rt></ruby>）</p>
+<p class="stem">· 同桌：“我想做动画，可是爸爸不同意。”（说出你的感觉，再问对方打算怎么办）</p>
 <div class="wline"></div>
 <p class="stem">· 同桌：“好，我说完了。”（把话接过来，开始说你自己的）</p>
 <div class="wline"></div>
@@ -735,7 +752,7 @@ table.lexicon td { font-size: 1.05rem; }
 <table class="">
 <thead><tr>
 <th>Day</th>
-<th><ruby>任<rt>rèn</rt></ruby><ruby>务<rt>wù</rt></ruby></th>
+<th>任<ruby>务<rt>wù</rt></ruby></th>
 <th>English</th>
 </tr></thead><tbody>
 <tr><td>1</td><td>把课文读两遍。第二遍只读王老师的话，听一听她是怎么开头、怎么结尾的。</td><td>Read the text aloud twice. The second time read only Ms Wang&#x27;s lines, and listen to how she opens and how she closes.</td></tr>
@@ -756,7 +773,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>把第18题的计划写在一张纸上，贴在门上。每做完一件事，就在它旁边画一个小红点。</td><td>Write your item 18 plan on a sheet of paper and stick it on your door. Each time you do one of the actions, draw a small red dot beside it.</td></tr>
 <tr><td>4</td><td>写三句话，说这个星期你为计划做了什么、哪一件没做到、为什么：用上“打算”“只要……就……”“可是”。</td><td>Write three sentences about what you did for your plan this week, what you did not manage and why, using 打算, 只要……就…… and 可是.</td></tr>
 <tr><td>5</td><td>给十年以后的自己写信（八到十句）：先问好，再说你现在是什么样的人、有什么计划，最后问那时候的自己一个问题。</td><td>Write a short letter (eight to ten sentences) to yourself in ten years: greet your future self, say who you are now and what you plan, and end with one question for that future self.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本<ruby>单<rt>dān</rt></ruby>元的练习可以自己完成。想和家人一起练，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、聊一聊。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2>拓展 / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>愿</span></div><div class="pinyin" lang="zh-Latn-pinyin">yuàn</div><div>wish; willing</div><div class="meta">部首 <span class="part" data-part="1">心</span> 心字底</div>
@@ -802,21 +820,21 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="en">This plan is a good one; let&#x27;s do it this way.</p>
 </div>
 </div>
-<h3>拓展阅读 · 致十年级同学的一封信：王老师的两条路</h3>
+<h3>拓展阅读 · 致十年级同学的一封信：王老师的两条路 <span class="en">A Letter to Year 10 Students: Ms Wang&#x27;s Two Roads</span></h3>
 <p class="zh">亲爱的十年级同学们：</p>
-<p class="zh">你们好！最近大家都在<ruby>讨<rt>tǎo</rt></ruby><ruby>论<rt>lùn</rt></ruby>高中选课和将来的方<ruby>向<rt>xiàng</rt></ruby>，我看得出来，不少同学心里<ruby>既<rt>jì</rt></ruby>有期<ruby>待<rt>dài</rt></ruby>，也有一点<ruby>焦<rt>jiāo</rt></ruby><ruby>虑<rt>lǜ</rt></ruby>。今天我想写一封信，跟你们聊聊我自己走过的路。</p>
-<p class="zh"><ruby>其<rt>qí</rt></ruby>实，我八岁的时候，梦想<ruby>并<rt>bìng</rt></ruby>不是当老师，而是当画家。那时候家里条件一<ruby>般<rt>bān</rt></ruby>，但妈妈每年还是会给我买一大沓画纸，我几<ruby>乎<rt>hū</rt></ruby>每天晚上都要画很久。到了大学，我<ruby>却<rt>què</rt></ruby>没有选美术，而是选了中文。因为我后来发现，自己最喜欢的不是画画这件事本身，而是把心里的想法表<ruby>达<rt>dá</rt></ruby>出来，让别人看见。画是一条路，教也是一条路，两条路其实都走得通。</p>
+<p class="zh">你们好！最近大家都在讨论高中选课和将来的方向，我看得出来，不少同学心里<ruby>既<rt>jì</rt></ruby>有期<ruby>待<rt>dài</rt></ruby>，也有一点<ruby>焦<rt>jiāo</rt></ruby><ruby>虑<rt>lǜ</rt></ruby>。今天我想写一封信，跟你们聊聊我自己走过的路。</p>
+<p class="zh"><ruby>其<rt>qí</rt></ruby>实，我八岁的时候，梦想<ruby>并<rt>bìng</rt></ruby>不是当老师，而是当画家。那时候家里条件一<ruby>般<rt>bān</rt></ruby>，但妈妈每年还是会给我买一大沓画纸，我几<ruby>乎<rt>hū</rt></ruby>每天晚上都要画很久。到了大学，我<ruby>却<rt>què</rt></ruby>没有选美术，而是选了中文。因为我后来发现，自己最喜欢的不是画画这件事本身，而是把心里的想法表达出来，让别人看见。画是一条路，教也是一条路，两条路其实都走得通。</p>
 <p class="zh">大学毕业以后，我也<ruby>绕<rt>rào</rt></ruby>过不少<ruby>弯<rt>wān</rt></ruby>路：在饭馆打过工，在书店卖过书，也教过小朋友画画。<ruby>直<rt>zhí</rt></ruby>到三十岁那年，我才真正站上中文课<ruby>堂<rt>táng</rt></ruby>的讲<ruby>台<rt>tái</rt></ruby>。我的将来并不是一天就定下来的，而是一步一步选出来的。大二时，我一度觉得中文太难，差点换专业。当时我的老师告诉我：“难的东西，学会了才是你的。”这句话我一直记到现在，今天也想送给你们。</p>
 <p class="zh">我的书房里至今还放着小时候的一大本画册。它不是没用的过去，而是我将来的一半。记住：你认真学过的东西，没有一样会白<ruby>费<rt>fèi</rt></ruby>。</p>
 <p class="zh">祝你们勇敢<ruby>尝<rt>cháng</rt></ruby>试，走好自己的路！</p>
-<p class="zh">王老师　于<ruby>墨<rt>mò</rt></ruby><ruby>尔<rt>ěr</rt></ruby>本</p>
+<p class="zh">王老师　于墨尔本</p>
 <p class="zh">2026年5月18日</p>
 <p class="endtext">阅读完 · End of reading</p>
 <h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 王老师为什么要给十年级同学写这封信？她看出同学们心里有什么样的感觉？</p><p class="en">Why does Ms Wang write this letter to Year 10 students, and what feelings does she notice in them?</p>
 <p class="zh">2. 她大学时为什么从画画改选了中文？毕业后做过哪三件事？</p><p class="en">Why did she choose Chinese over art at university, and what three jobs did she do after graduating?</p>
 <p class="zh">3. 大二想放<ruby>弃<rt>qì</rt></ruby>时，哪一句话让她留了下来？你同意“没有一样会白费”吗？</p><p class="en">Which sentence kept her from quitting in second year? Do you agree that nothing genuinely learned is wasted?</p>
-<p class="zh">4. 这封信的开头、<ruby>署<rt>shǔ</rt></ruby>名和日期各有什么<ruby>特<rt>tè</rt></ruby>点？如果改成口头聊天，哪些句子会更<ruby>随<rt>suí</rt></ruby>便？</p><p class="en">What features mark this text as a formal-warm letter (salutation, sign-off, date)? Which sentences would sound more casual in spoken chat?</p>
+<p class="zh">4. 这封信的开头、<ruby>署<rt>shǔ</rt></ruby>名和日期各有什么特点？如果改成口头聊天，哪些句子会更<ruby>随<rt>suí</rt></ruby>便？</p><p class="en">What features mark this text as a formal-warm letter (salutation, sign-off, date)? Which sentences would sound more casual in spoken chat?</p>
 <h3>写一写 / Writing</h3>
 <p class="zh">给表哥写一封电子邮件（200—240字），回应他<ruby>刚<rt>gāng</rt></ruby>决定的新计划：先<ruby>肯<rt>kěn</rt></ruby>定他的想法，结合你自己对未来选科或职业的打算提出一条具体<ruby>建<rt>jiàn</rt></ruby><ruby>议<rt>yì</rt></ruby>，并<ruby>询<rt>xún</rt></ruby>问两个现实问题（如费用、时间或<ruby>备<rt>bèi</rt></ruby>选方案）。</p><p class="en">Write a personal/informative email (200–240 characters) replying to your older cousin&#x27;s new plan: acknowledge his idea, offer one concrete suggestion linked to your own future subject/career plans, and ask two practical questions (cost, timeline, or backup plan).</p>
 <ul class="scaffold"><li>收</li><li>件</li><li>人</li><li>：</li><li>表</li><li>哥</li><li> </li><li>/</li><li> </li><li>主</li><li>题</li><li>：</li><li>关</li><li>于</li><li>你</li><li>的</li><li>新</li><li>计</li><li>划</li><li>
@@ -826,11 +844,49 @@ table.lexicon td { font-size: 1.05rem; }
 </li><li>另</li><li>外</li><li>，</li><li>我</li><li>还</li><li>有</li><li>两</li><li>个</li><li>问</li><li>题</li><li>想</li><li>问</li><li>你</li><li>：</li><li>第</li><li>一</li><li>，</li><li>…</li><li>…</li><li>？</li><li>第</li><li>二</li><li>，</li><li>…</li><li>…</li><li>？</li><li>
 </li><li>祝</li><li>一</li><li>切</li><li>顺</li><li>利</li><li>！</li><li>
 </li><li>[</li><li>署</li><li>名</li><li>]</li><li>
-</li><li>[</li><li>日</li><li>期</li><li>]</li></ul></div>
+</li><li>[</li><li>日</li><li>期</li><li>]</li></ul>
+<div class="stretch">
+<h3>进<ruby>阶<rt>jiē</rt></ruby>阅读 / Stretch Reading (Optional)</h3>
+<p class="meta">议论文 · Opinion Essay</p>
+<h3>兴趣与现实：选专业到底听谁的？ <span class="en">Passion vs Reality: Who Should Decide Your Future?</span></h3>
+<p class="zh">上周在家里吃晚饭，妈妈把一<ruby>份<rt>fèn</rt></ruby>大学热门专业<ruby>榜<rt>bǎng</rt></ruby>单<ruby>推<rt>tuī</rt></ruby>到我面前，说：“选稳一点的，将来不吃<ruby>亏<rt>kuī</rt></ruby>。”我没<ruby>反<rt>fǎn</rt></ruby><ruby>驳<rt>bó</rt></ruby>，只是把筷子放下了。类<ruby>似<rt>sì</rt></ruby>的对话，<ruby>恐<rt>kǒng</rt></ruby>怕不少十年级同学都听过。</p>
+<p class="zh">家长<ruby>担<rt>dān</rt></ruby>心我们走弯路，这份出发点当然可以理解。就业市场变化快，早做<ruby>准<rt>zhǔn</rt></ruby>备也没错。不过，如果把“稳定”当成<ruby>唯<rt>wéi</rt></ruby>一标准，结果往往适得其反——谁能保<ruby>证<rt>zhèng</rt></ruby>今天最热门的行业，十年后<ruby>依<rt>yī</rt></ruby>然吃香？</p>
+<p class="zh">与其<ruby>急<rt>jí</rt></ruby>着给自己贴上<ruby>某<rt>mǒu</rt></ruby>个职业标签，不如<ruby>趁<rt>chèn</rt></ruby>中学阶段多留一点试错的空间：选一门真正好<ruby>奇<rt>qí</rt></ruby>的课，参加一次校外体<ruby>验<rt>yàn</rt></ruby>，哪怕只是发现“这条路不太适合我”，也是宝贵的收<ruby>获<rt>huò</rt></ruby>。</p>
+<p class="zh">未来不是一张填好答案的选择题。学会<ruby>判<rt>pàn</rt></ruby><ruby>断<rt>duàn</rt></ruby>、敢于调整方向，比提前<ruby>押<rt>yā</rt></ruby>对一个专业更重要。</p>
+<h3>词语注<ruby>释<rt>shì</rt></ruby> / Glossary</h3>
+<table class="">
+<thead><tr>
+<th>词</th>
+<th>拼音</th>
+<th>English</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr><td><span>榜单</span></td><td><span lang="zh-Latn-pinyin">bǎngdān</span></td><td>ranking list</td><td>指<ruby>按<rt>àn</rt></ruby>热度或收<ruby>入<rt>rù</rt></ruby><ruby>排<rt>pái</rt></ruby>名的专业<ruby>列<rt>liè</rt></ruby>表。</td></tr>
+<tr><td><span>出发点</span></td><td><span lang="zh-Latn-pinyin">chūfādiǎn</span></td><td>starting point; intention</td><td>常指做决定或提建议的<ruby>初<rt>chū</rt></ruby><ruby>衷<rt>zhōng</rt></ruby>。</td></tr>
+<tr><td><span>适得其反</span></td><td><span lang="zh-Latn-pinyin">shìdé qífǎn</span></td><td>to backfire; produce the opposite result</td><td>成语，结果与原本愿望相反。</td></tr>
+<tr><td><span>标签</span></td><td><span lang="zh-Latn-pinyin">biāoqiān</span></td><td>label</td><td>比<ruby>喻<rt>yù</rt></ruby>过早给人或自己定下的<ruby>固<rt>gù</rt></ruby>定身份。</td></tr>
+<tr><td><span>试错</span></td><td><span lang="zh-Latn-pinyin">shìcuò</span></td><td>trial and error</td><td>通过尝试和调整来<ruby>积<rt>jī</rt></ruby>累经验。</td></tr>
+<tr><td><span>调整方向</span></td><td><span lang="zh-Latn-pinyin">tiáozhěng fāngxiàng</span></td><td>to adjust direction</td><td><ruby>根<rt>gēn</rt></ruby><ruby>据<rt>jù</rt></ruby>现实变化<ruby>灵<rt>líng</rt></ruby>活修改计划。</td></tr>
+</tbody></table>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
+<p class="zh">1. 作者用哪一个家庭晚餐的场<ruby>景<rt>jǐng</rt></ruby><ruby>引<rt>yǐn</rt></ruby>入话题？<ruby>母<rt>mǔ</rt></ruby>亲和作者的<ruby>态<rt>tài</rt></ruby>度有什么不同？</p><p class="en">What family dinner scene opens the essay? How do the mother&#x27;s and author&#x27;s attitudes differ?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">2. 作者为什么认为把“稳定”当成唯一标准可能会“适得其反”？</p><p class="en">Why does the author argue that treating &#x27;stability&#x27; as the sole criterion can backfire?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">3. 结合你自己的选科或兴趣<ruby>规<rt>guī</rt></ruby>划，你是<ruby>否<rt>fǒu</rt></ruby>同意“试错”比提前押对专业更重要？请写出理由。</p><p class="en">With reference to your own subject or interest planning, do you agree that trial and error matters more than picking the &#x27;right&#x27; major early? Explain.</p><div class="wline"></div><div class="wline"></div>
+</div></div>
 </section>
 <section class="unit" id="u2" data-unit="2">
 <div class="unitno">第 2 课 · Unit 2</div>
 <h1>媒体和流行文化 <span class="en">Media &amp; Pop Culture</span></h1>
+<div class="block core_sentences">
+<h2>核心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">看到网上的新闻后，我们不要<ruby>急<rt>jí</rt></ruby>着转发，先核对来<ruby>源<rt>yuán</rt></ruby>。</p><p class="en">After seeing news online, don&#x27;t rush to forward it; check the source first.</p>
+<p class="en small">Media literacy advice with 不要急着……，先…….</p>
+<p class="zh">这<ruby>篇<rt>piān</rt></ruby>文<ruby>章<rt>zhāng</rt></ruby><ruby>表<rt>biǎo</rt></ruby>面上是在分<ruby>享<rt>xiǎng</rt></ruby>经<ruby>验<rt>yàn</rt></ruby>，<ruby>其<rt>qí</rt></ruby>实是一个软广告。</p><p class="en">On the surface this article shares experience, but it is actually a disguised advertisement.</p>
+<p class="en small">Contrasting appearance vs reality with 表面上……，其实…….</p>
+<p class="zh">短视频<ruby>虽<rt>suī</rt></ruby>然有趣，但<ruby>容<rt>róng</rt></ruby><ruby>易<rt>yì</rt></ruby>让人分<ruby>散<rt>sàn</rt></ruby><ruby>注<rt>zhù</rt></ruby>意力。</p><p class="en">Although short videos are fun, they easily distract people.</p>
+<p class="en small">Balanced media critique with 虽然……，但…….</p>
+</div>
 <div class="block review"><h2>复<ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">将</span><span class="box">来</span><span class="box">希</span><span class="box">望</span><span class="box">未</span><span class="box">努</span><span class="box">力</span><span class="box">功</span><span class="box">想</span><span class="box">梦</span><span class="box">业</span><span class="box">选</span><span class="box">择</span><span class="box">愿</span><span class="box">标</span><span class="box">实</span><span class="box">现</span><span class="box">计</span><span class="box">划</span></div>
@@ -843,7 +899,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">你每天用手机做什么？说三样。</p><p class="en">What do you do on your phone every day? Name three things.</p>
 <p class="zh">你家里人晚上看什么？</p><p class="en">What do the people at home watch in the evening?</p>
 <p class="zh">用手机有什么好处？有什么不好的地方？</p><p class="en">What are the benefits of using a phone? What is not so good about it?</p>
-<p class="zh">读上一课的课文，找出王老师说“梦想”和“计划”的那一<ruby>句<rt>jù</rt></ruby>，写下来。</p><p class="en">Read the last unit&#x27;s text; find the sentence where Ms Wang talks about dreams and plans, and write it out.</p></div>
+<p class="zh">读上一课的课文，找出王老师说“梦想”和“计划”的那一句，写下来。</p><p class="en">Read the last unit&#x27;s text; find the sentence where Ms Wang talks about dreams and plans, and write it out.</p></div>
 <div class="block recite"><h2><ruby>诵<rt>sòng</rt></ruby>读 / Recite</h2>
 <h3><ruby>题<rt>tí</rt></ruby>西<ruby>林<rt>lín</rt></ruby><ruby>壁<rt>bì</rt></ruby> · Written on the Wall of Xilin Temple</h3>
 <p class="meta"><ruby>苏<rt>sū</rt></ruby><ruby>轼<rt>shì</rt></ruby> · <ruby>宋<rt>sòng</rt></ruby> · classical</p>
@@ -855,7 +911,7 @@ table.lexicon td { font-size: 1.05rem; }
 <h3>跟着读 / Read along</h3>
 <p class="zh">同一座山，为什么“横看”和“侧看”不一样？</p><p class="en">Why does the same mountain look different head-on and from the side?</p>
 <p class="zh">作者为什么看不<ruby>清<rt>qīng</rt></ruby>这座山？</p><p class="en">Why can the poet not see the mountain clearly?</p>
-<p class="zh">读三遍：第一遍<ruby>注<rt>zhù</rt></ruby>意山色远近变化；第二遍在“只缘”“此山中”处轻<ruby>停<rt>tíng</rt></ruby>；第三遍<ruby>试<rt>shì</rt></ruby>着<ruby>脱<rt>tuō</rt></ruby><ruby>稿<rt>gǎo</rt></ruby><ruby>背<rt>bèi</rt></ruby>诵。</p><p class="en">Read three times: notice the shifting mountain views; pause lightly before 只缘 and 此山中; recite from memory on the third.</p>
+<p class="zh">读三遍：第一遍注意山色远近变化；第二遍在“只缘”“此山中”处轻<ruby>停<rt>tíng</rt></ruby>；第三遍<ruby>试<rt>shì</rt></ruby>着<ruby>脱<rt>tuō</rt></ruby><ruby>稿<rt>gǎo</rt></ruby><ruby>背<rt>bèi</rt></ruby>诵。</p><p class="en">Read three times: notice the shifting mountain views; pause lightly before 只缘 and 此山中; recite from memory on the third.</p>
 <h3>想一想 / Think about it</h3>
 <p class="zh">同一件事，为什么每个人看见的都不一样？网上的新闻是不是也这样？说一说你是怎么想的。</p><p class="en">Why does the same event look different to different people? Does the same hold for news online? Say what you think.</p></div>
 <div class="block characters_core"><h2>写字 / Characters</h2>
@@ -1080,7 +1136,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="must"><ruby>必<rt>bì</rt></ruby>会：媒体、新闻、电视台、报纸、网上、广告、流行、电影、影响、明星、粉丝、假新闻、电视、杂志、网络、直播、播出、音乐</p></div>
 <div class="block text"><h2>课文 / Text</h2>
 <h3>真的还是假的</h3>
-<p class="zh">学校中文班小杂志上的一<ruby>篇<rt>piān</rt></ruby>短文，作者是明明。</p><p class="en">A short article in the Chinese class&#x27;s school magazine, written by Mingming.</p>
+<p class="zh">学校中文班小杂志上的一篇短文，作者是明明。</p><p class="en">A short article in the Chinese class&#x27;s school magazine, written by Mingming.</p>
 <p class="zh">星期一早上，我在手机上看到一条新闻：一个学生用电脑画了一幅明星的图，一天里就有很多粉丝转发。我马上把它拿给小红看。小红看了看，问我：“这是哪个台播的？是谁写的？”我一个问题也答不上来，因为这条新闻是我在网络上看见的。</p>
 <p class="zh">小红的两个问题，让我想了很久：我们每天看到的新闻，怎么知道它是真的还是假的？</p>
 <p class="zh">小红说，要先看是哪家媒体：电视台、报纸、杂志……电视台和报纸的新闻，发布前有编辑逐条核对；网上的东西，谁都可以发。这就是媒体和个人的不同。虽然网上的新闻很快，电视台的新闻要到晚上才有，但是快的不一定是真的。</p>
@@ -1120,7 +1176,12 @@ table.lexicon td { font-size: 1.05rem; }
 </tr></thead><tbody>
 <tr><td><span>回放</span></td><td><span lang="zh-Latn-pinyin">huífàng</span></td><td>a replay; to watch something back</td></tr>
 <tr><td><span>音译</span></td><td><span lang="zh-Latn-pinyin">yīnyì</span></td><td>a loanword borrowed by sound</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>口语与书面语 · <ruby>跨<rt>kuà</rt></ruby>文化对比</h3>
+<table class="reg"><tbody><tr><td>口语<br><span class="en">Spoken</span></td><td>我刷短视频刷得停不下来，第二天<ruby>啥<rt>shá</rt></ruby>也记不住。<br><span class="en">I can&#x27;t stop scrolling short videos and remember nothing the next day.</span></td></tr><tr><td>书面语<br><span class="en">Written, formal</span></td><td>过度<ruby>浏<rt>liú</rt></ruby><ruby>览<rt>lǎn</rt></ruby>短视频容易分散注意力，<ruby>导<rt>dǎo</rt></ruby><ruby>致<rt>zhì</rt></ruby>信息记<ruby>忆<rt>yì</rt></ruby><ruby>碎<rt>suì</rt></ruby>片化。<br><span class="en">Excessive short-video browsing easily scatters attention and fragments recall.</span></td></tr></tbody></table>
+<p>澳式同<ruby>辈<rt>bèi</rt></ruby>聊天<ruby>偏<rt>piān</rt></ruby>好轻<ruby>松<rt>sōng</rt></ruby>自<ruby>嘲<rt>cháo</rt></ruby>；写校<ruby>刊<rt>kān</rt></ruby>评<ruby>论<rt>lùn</rt></ruby>或论<ruby>坛<rt>tán</rt></ruby><ruby>总<rt>zǒng</rt></ruby>结时，中文书面语会把“啥也记不住”收束为“信息碎片化”，语气更客<ruby>观<rt>guān</rt></ruby>理<ruby>性<rt>xìng</rt></ruby>。</p><p class="en">Peer chat in Melbourne often uses light self-deprecation; in a school column or balanced discussion, formal Chinese reframes personal habit objectively (e.g. 信息碎片化).</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby>习 / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
@@ -1264,16 +1325,16 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="ex" data-ex="14">
 <div class="exhead">14. 写一写 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">有的标<ruby>题<rt>tí</rt></ruby>为了让人快点打开看，把话说大了。先拿标<ruby>题<rt>tí</rt></ruby>和新闻核对，<ruby>圈<rt>quān</rt></ruby>出说大了的<ruby>词<rt>cí</rt></ruby>，再写一个真实的标<ruby>题<rt>tí</rt></ruby>，不超过十五个字。</p><p class="en">Some headlines exaggerate so that people will click. Check each headline against the news, circle the words that go too far, then write an accurate headline of no more than fifteen characters.</p>
-<p class="stem">· 标<ruby>题<rt>tí</rt></ruby>：全世界都在看！中学生直播红了！　新闻：上个星期六，三个中学生在网络上直播包饺子，一共有四百人看。　真实的标<ruby>题<rt>tí</rt></ruby>：……</p>
+<p class="stem">· 标<ruby>题<rt>tí</rt></ruby>：全世界都在看！中学生直播红了！<br>新闻：上个星期六，三个中学生在网络上直播包饺子，一共有四百人看。<br>真实的标<ruby>题<rt>tí</rt></ruby>：……</p>
 <div class="wline"></div>
-<p class="stem">· 标<ruby>题<rt>tí</rt></ruby>：以后再也没有报纸了！　新闻：墨尔本一家小报说，从下个月起，星期日不出报纸，当天的新闻只放在网络上。　真实的标<ruby>题<rt>tí</rt></ruby>：……</p>
+<p class="stem">· 标<ruby>题<rt>tí</rt></ruby>：以后再也没有报纸了！<br>新闻：墨尔本一家小报说，从下个月起，星期日不出报纸，当天的新闻只放在网络上。<br>真实的标<ruby>题<rt>tí</rt></ruby>：……</p>
 <div class="wline"></div>
-<p class="stem">· 标<ruby>题<rt>tí</rt></ruby>：喝了这种茶，<ruby>考<rt>kǎo</rt></ruby>试一定得一百分！　新闻：这是一家茶店的广告。店主说，他女儿<ruby>考<rt>kǎo</rt></ruby>试以前喝过这种茶，得了九十五分。　真实的标<ruby>题<rt>tí</rt></ruby>：……</p>
+<p class="stem">· 标<ruby>题<rt>tí</rt></ruby>：喝了这种茶，<ruby>考<rt>kǎo</rt></ruby>试一定得一百分！<br>新闻：这是一家茶店的广告。店主说，他女儿<ruby>考<rt>kǎo</rt></ruby>试以前喝过这种茶，得了九十五分。<br>真实的标<ruby>题<rt>tí</rt></ruby>：……</p>
 <div class="wline"></div>
 </div>
 <div class="ex" data-ex="15">
 <div class="exhead">15. 问一问，答一答 · 核心 · <span class="skill">听说</span></div>
-<p class="zh">小<ruby>调<rt>diào</rt></ruby>查。问三个同学下面的问题，把他们的回答记在一<ruby>张<rt>zhāng</rt></ruby><ruby>表<rt>biǎo</rt></ruby>里。</p><p class="en">Mini survey. Ask three classmates these questions and record their answers in a table.</p>
+<p class="zh">小<ruby>调<rt>diào</rt></ruby>查。问三个同学下面的问题，把他们的回答记在一<ruby>张<rt>zhāng</rt></ruby>表里。</p><p class="en">Mini survey. Ask three classmates these questions and record their answers in a table.</p>
 <p class="stem">? 你常常在哪儿看新闻？</p>
 <p class="stem">? 你每天看多长时间？</p>
 <p class="stem">? 你转发过新闻吗？为什么？</p>
@@ -1295,7 +1356,7 @@ table.lexicon td { font-size: 1.05rem; }
 </div>
 <div class="ex" data-ex="18">
 <div class="exhead">18. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
-<p class="zh">你的朋友在网上看到了这幅“明星画”，可是不会中文。读课文《真的还是假的》（文<ruby>章<rt>zhāng</rt></ruby>）和第7题的新闻，用英文回答朋友的问题。</p><p class="en">Your friend saw the &quot;celebrity picture&quot; online but reads no Chinese. Read the text 真的还是假的 (the article) and the report in item 7, and answer your friend’s questions in English.</p>
+<p class="zh">你的朋友在网上看到了这幅“明星画”，可是不会中文。读课文《真的还是假的》（文章）和第7题的新闻，用英文回答朋友的问题。</p><p class="en">Your friend saw the &quot;celebrity picture&quot; online but reads no Chinese. Read the text 真的还是假的 (the article) and the report in item 7, and answer your friend’s questions in English.</p>
 <p class="stem en">? What happened to the picture online?</p>
 <div class="wline"></div>
 <p class="stem en">? What does each text say about who made the picture and who spread it?</p>
@@ -1311,7 +1372,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="exhead">19. 问一问，答一答 · 核心 · <span class="skill">听说</span></div>
 <p class="zh">角色<ruby>扮<rt>bàn</rt></ruby><ruby>演<rt>yǎn</rt></ruby>。两个人一组：一个人做爷爷或者奶奶，想把一条消息转发到家里的<ruby>群<rt>qún</rt></ruby>里；一个人做<ruby>孙<rt>sūn</rt></ruby>子或者孙女，客气地<ruby>劝<rt>quàn</rt></ruby>对方先查一查。说三分钟，再换过来。</p><p class="en">Role-play. In pairs: one plays a grandparent who wants to forward a message to the family group chat; the other plays the grandchild and politely persuades them to check it first. Three minutes, then swap.</p>
 <p class="stem">? 爷爷：你看，这条消息说，转发给十个人，就能拿到一张<ruby>免<rt>miǎn</rt></ruby><ruby>费<rt>fèi</rt></ruby>的机票！</p>
-<p class="stem">? 你：爷爷，您先别<ruby>急<rt>jí</rt></ruby>。这条消息是谁发的？</p>
+<p class="stem">? 你：爷爷，您先别急。这条消息是谁发的？</p>
 <p class="stem">? 爷爷：我也不知道。可是你看，已经有很多人转发了。</p>
 <p class="stem">? 你：<ruby>虽<rt>suī</rt></ruby>然很多人转发了，但是……</p>
 </div>
@@ -1364,10 +1425,11 @@ table.lexicon td { font-size: 1.05rem; }
 </tr></thead><tbody>
 <tr><td>1</td><td>再读一遍课文，圈出“编辑”“核对”“报纸”“杂志”“网络”“广告”，每个词读一读。然后在本子上开始记《我的媒体日记》：写下日期、看了什么、在哪儿看的、看了多长时间。</td><td>Read the text again, circle 编辑, 核对, 报纸, 杂志, 网络 and 广告, and read each word aloud. Then start a &#x27;My Media Diary&#x27; in your exercise book: note the date, what you watched or read, where, and for how long.</td></tr>
 <tr><td>2</td><td>记《我的媒体日记》的第二天。</td><td>Fill in day two of your media diary.</td></tr>
-<tr><td>3</td><td>读拓展<ruby>阅<rt>yuè</rt></ruby>读《校园<ruby>论<rt>lùn</rt></ruby><ruby>坛<rt>tán</rt></ruby>：短视频越看越多，我们还记得什么？》，回答后面的问题。别<ruby>忘<rt>wàng</rt></ruby>了记媒体日记的第三天。</td><td>Read the extension text &#x27;School Forum: The More Short Videos We Watch, What Do We Still Remember?&#x27; and answer its questions. Remember to fill in day three of your media diary.</td></tr>
+<tr><td>3</td><td>读拓展<ruby>阅<rt>yuè</rt></ruby>读《校园论坛：短视频越看越多，我们还记得什么？》，回答后面的问题。别<ruby>忘<rt>wàng</rt></ruby>了记媒体日记的第三天。</td><td>Read the extension text &#x27;School Forum: The More Short Videos We Watch, What Do We Still Remember?&#x27; and answer its questions. Remember to fill in day three of your media diary.</td></tr>
 <tr><td>4</td><td>看一看你三天的媒体日记，写三句话：你用得最多的是哪一种媒体？一天用多长时间？你觉得太多了吗？</td><td>Look over your three-day diary and write three sentences: which medium you used most, for how long a day, and whether you think it is too much.</td></tr>
 <tr><td>5</td><td>给班里的同学写一段短评（六到八句），说一个你常看的节目：它哪一点做得好？举一个例子，再说谁会喜欢它。</td><td>Write a short comment (six to eight sentences) for your classmates on a programme you often watch: what it does well, with one example, and who would enjoy it.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本单元的练习可以自己完成。想和家人一起练，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、聊一聊。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2>拓展 / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>娱</span></div><div class="pinyin" lang="zh-Latn-pinyin">yú</div><div>amusement; entertainment</div><div class="meta">部首 <span class="part" data-part="1">女</span> 女字旁</div>
@@ -1413,34 +1475,71 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="en">After seeing the film, many people rate it online.</p>
 </div>
 </div>
-<h3>拓展阅读 · 校园论坛：短视频越看越多，我们还记得什么？</h3>
+<h3>拓展阅读 · 校园论坛：短视频越看越多，我们还记得什么？ <span class="en">School Forum: The More Short Videos We Watch, What Do We Still Remember?</span></h3>
 <p class="zh">发<ruby>帖<rt>tiē</rt></ruby>人：林安（10B）｜主题：你们昨天刷过的视频，今天还记得几个？</p>
-<p class="zh">主帖：昨晚睡前我本来只想放<ruby>松<rt>sōng</rt></ruby>十分钟，结果一刷就是一个半小时。今天早上起来，除了一个<ruby>搞<rt>gǎo</rt></ruby>笑猫视频，我什么都想不起来。我爷爷七十岁了，每天晚上七点准时看半小时电视新闻，看完还会跟我爸<ruby>争<rt>zhēng</rt></ruby>几句；我妈<ruby>则<rt>zé</rt></ruby>在手机上看四十集的电视剧，一星期就能<ruby>追<rt>zhuī</rt></ruby>完，看以前还要先查评分。<ruby>突<rt>tū</rt></ruby>然有点好<ruby>奇<rt>qí</rt></ruby>：大家平时都怎么看内容？怎么<ruby>避<rt>bì</rt></ruby>免“看得多却记不住”？</p>
+<p class="zh">主帖：昨晚睡前我本来只想放松十分钟，结果一刷就是一个半小时。今天早上起来，除了一个<ruby>搞<rt>gǎo</rt></ruby>笑猫视频，我什么都想不起来。我爷爷七十岁了，每天晚上七点准时看半小时电视新闻，看完还会跟我爸<ruby>争<rt>zhēng</rt></ruby>几句；我妈<ruby>则<rt>zé</rt></ruby>在手机上看四十集的电视剧，一星期就能<ruby>追<rt>zhuī</rt></ruby>完，看以前还要先查评分。<ruby>突<rt>tū</rt></ruby>然有点好<ruby>奇<rt>qí</rt></ruby>：大家平时都怎么看内容？怎么<ruby>避<rt>bì</rt></ruby>免“看得多却记不住”？</p>
 <p class="zh">回复一（小周）：同<ruby>感<rt>gǎn</rt></ruby>！我以前也是停不下来。后来爷爷问我：“你今天看的东西里，哪一个明天还记得？”我<ruby>愣<rt>lèng</rt></ruby>住了。他说，他们那个年<ruby>代<rt>dài</rt></ruby>一天只有半小时新闻，<ruby>反<rt>fǎn</rt></ruby>而条条记得住；现在信息太多，我们得学会自己选，而不是让算法<ruby>替<rt>tì</rt></ruby>我们选。</p>
-<p class="zh">回复二（Maya）：我觉得短视频本身也有好处，比如学做菜、看墨尔本周末展<ruby>览<rt>lǎn</rt></ruby><ruby>推<rt>tuī</rt></ruby><ruby>荐<rt>jiàn</rt></ruby>，只要<ruby>控<rt>kòng</rt></ruby><ruby>制<rt>zhì</rt></ruby>时间就行。我现在把提醒<ruby>设<rt>shè</rt></ruby>成二十分钟，而<ruby>且<rt>qiě</rt></ruby>只关注几个真正有内容的<ruby>创<rt>chuàng</rt></ruby>作者，<ruby>效<rt>xiào</rt></ruby><ruby>率<rt>lǜ</rt></ruby>比以前高多了。</p>
-<p class="zh">回复三（林安）：谢谢两位！<ruby>受<rt>shòu</rt></ruby>小周爷爷的<ruby>启<rt>qǐ</rt></ruby>发，我决定试一个小实<ruby>验<rt>yàn</rt></ruby>：每晚只看三个短视频，看完写一句话记下它好在哪儿。下星期再回来跟大家<ruby>汇<rt>huì</rt></ruby>报结果！</p>
+<p class="zh">回复二（Maya）：我觉得短视频本身也有好处，比如学做菜、看墨尔本周末展览<ruby>推<rt>tuī</rt></ruby><ruby>荐<rt>jiàn</rt></ruby>，只要<ruby>控<rt>kòng</rt></ruby><ruby>制<rt>zhì</rt></ruby>时间就行。我现在把提醒<ruby>设<rt>shè</rt></ruby>成二十分钟，而<ruby>且<rt>qiě</rt></ruby>只关注几个真正有内容的<ruby>创<rt>chuàng</rt></ruby>作者，<ruby>效<rt>xiào</rt></ruby><ruby>率<rt>lǜ</rt></ruby>比以前高多了。</p>
+<p class="zh">回复三（林安）：谢谢两位！<ruby>受<rt>shòu</rt></ruby>小周爷爷的<ruby>启<rt>qǐ</rt></ruby>发，我决定试一个小实验：每晚只看三个短视频，看完写一句话记下它好在哪儿。下星期再回来跟大家<ruby>汇<rt>huì</rt></ruby>报结果！</p>
 <p class="endtext">阅读完 · End of reading</p>
 <h3>阅读问题 / Questions about the reading</h3>
-<p class="zh">1. 主帖里，爷爷、妈妈和林安的<ruby>观<rt>guān</rt></ruby>看习<ruby>惯<rt>guàn</rt></ruby>各有什么不同？</p><p class="en">In the original post, how do Grandpa&#x27;s, Mum&#x27;s and Lin An&#x27;s viewing habits differ?</p>
+<p class="zh">1. 主帖里，爷爷、妈妈和林安的观看习<ruby>惯<rt>guàn</rt></ruby>各有什么不同？</p><p class="en">In the original post, how do Grandpa&#x27;s, Mum&#x27;s and Lin An&#x27;s viewing habits differ?</p>
 <p class="zh">2. 小周和Maya对短视频的看法有什么相同点和不同点？</p><p class="en">How do Xiao Zhou&#x27;s and Maya&#x27;s views on short videos agree and differ?</p>
 <p class="zh">3. 林安最后决定做什么“小实验”？你觉得这个方法对你有用吗？</p><p class="en">What &#x27;small experiment&#x27; does Lin An decide to try? Would it work for you?</p>
 <p class="zh">4. 校园论坛的<ruby>讨<rt>tǎo</rt></ruby>论和一篇文章有什么不同？发帖人用了哪些词来回应别人？</p><p class="en">How does a forum thread differ from a single essay, and which phrases show participants responding to one another?</p>
 <h3>写一写 / Writing</h3>
-<p class="zh">为学校《青春视角》杂志写一篇评论文章（250—300字），标题自<ruby>拟<rt>nǐ</rt></ruby>：比较你这一代与<ruby>父<rt>fù</rt></ruby><ruby>母<rt>mǔ</rt></ruby>一<ruby>辈<rt>bèi</rt></ruby>在媒体或短视频消费习惯上的差<ruby>异<rt>yì</rt></ruby>，分<ruby>析<rt>xī</rt></ruby>各自的利与<ruby>弊<rt>bì</rt></ruby>，<ruby>并<rt>bìng</rt></ruby>提出一个合理的平<ruby>衡<rt>héng</rt></ruby><ruby>建<rt>jiàn</rt></ruby><ruby>议<rt>yì</rt></ruby>。</p><p class="en">Write an evaluative magazine article (250–300 characters) for the school magazine &#x27;Youth Perspective&#x27; with your own title: compare your generation&#x27;s media/short-video habits with your parents&#x27;, weigh the pros and cons of each, and suggest a balanced approach.</p>
+<p class="zh">为学校《青春视角》杂志写一篇评论文章（250—300字），标题自<ruby>拟<rt>nǐ</rt></ruby>：比较你这一代与<ruby>父<rt>fù</rt></ruby><ruby>母<rt>mǔ</rt></ruby>一辈在媒体或短视频消费习惯上的差<ruby>异<rt>yì</rt></ruby>，分<ruby>析<rt>xī</rt></ruby>各自的利与<ruby>弊<rt>bì</rt></ruby>，<ruby>并<rt>bìng</rt></ruby>提出一个合理的平<ruby>衡<rt>héng</rt></ruby><ruby>建<rt>jiàn</rt></ruby><ruby>议<rt>yì</rt></ruby>。</p><p class="en">Write an evaluative magazine article (250–300 characters) for the school magazine &#x27;Youth Perspective&#x27; with your own title: compare your generation&#x27;s media/short-video habits with your parents&#x27;, weigh the pros and cons of each, and suggest a balanced approach.</p>
 <ul class="scaffold"><li>《</li><li>青</li><li>春</li><li>视</li><li>角</li><li>》</li><li>
 </li><li>标</li><li>题</li><li>：</li><li>…</li><li>…</li><li>
 </li><li>笔</li><li>名</li><li>：</li><li>…</li><li>…</li><li>
 </li><li>如</li><li>今</li><li>，</li><li>年</li><li>轻</li><li>人</li><li>与</li><li>父</li><li>母</li><li>接</li><li><ruby>触<rt>chù</rt></ruby></li><li>媒</li><li>体</li><li>的</li><li>方</li><li>式</li><li><ruby>截<rt>jié</rt></ruby></li><li>然</li><li>不</li><li>同</li><li>…</li><li>…</li><li>
 </li><li>不</li><li>可</li><li><ruby>忽<rt>hū</rt></ruby></li><li>视</li><li>的</li><li>是</li><li>，</li><li>…</li><li>…</li><li>也</li><li>有</li><li><ruby>积<rt>jī</rt></ruby></li><li><ruby>极<rt>jí</rt></ruby></li><li>的</li><li>一</li><li>面</li><li>；</li><li>然</li><li>而</li><li>…</li><li>…</li><li>
-</li><li>在</li><li>我</li><li>看</li><li>来</li><li>，</li><li>真</li><li>正</li><li>健</li><li>康</li><li>的</li><li>做</li><li>法</li><li>是</li><li>…</li><li>…</li></ul></div>
+</li><li>在</li><li>我</li><li>看</li><li>来</li><li>，</li><li>真</li><li>正</li><li>健</li><li>康</li><li>的</li><li>做</li><li>法</li><li>是</li><li>…</li><li>…</li></ul>
+<div class="stretch">
+<h3>进<ruby>阶<rt>jiē</rt></ruby>阅读 / Stretch Reading (Optional)</h3>
+<p class="meta">评论文章 · Evaluative Article</p>
+<h3>短视频时代，我们还有<ruby>耐<rt>nài</rt></ruby>心读完一本书吗？ <span class="en">In the Short-Video Era, Do We Still Have the Patience to Finish a Book?</span></h3>
+<p class="zh">晚上十一点，我妈推门进来提醒我睡觉，<ruby>顺<rt>shùn</rt></ruby>手扫了一眼我的手机屏：“又是十五秒一条的视频？看多了脑子会变<ruby>懒<rt>lǎn</rt></ruby>。”我<ruby>刚<rt>gāng</rt></ruby>想<ruby>辩<rt>biàn</rt></ruby>解，却发现她自己手机里正外放着一段一分钟的做菜短视频。</p>
+<p class="zh">其实，两代人刷屏的方式不同，但对<ruby>即<rt>jí</rt></ruby>时信息的<ruby>吸<rt>xī</rt></ruby>引力，谁也没有完全免<ruby>疫<rt>yì</rt></ruby>。短视频把复杂知识<ruby>拆<rt>chāi</rt></ruby>成小块，通<ruby>勤<rt>qín</rt></ruby>路上<ruby>随<rt>suí</rt></ruby>手就能学到一点新东西；问题出在算法太懂人了，它总把你爱看的内容一条接一条推上来，让人不知不觉忘了时间。</p>
+<p class="zh">长文章和<ruby>纪<rt>jì</rt></ruby>录片节<ruby>奏<rt>zòu</rt></ruby>慢，却能锻炼耐心和<ruby>独<rt>dú</rt></ruby>立思考。刷视频本身没什么原<ruby>罪<rt>zuì</rt></ruby>，关<ruby>键<rt>jiàn</rt></ruby>在于谁<ruby>掌<rt>zhǎng</rt></ruby><ruby>握<rt>wò</rt></ruby><ruby>遥<rt>yáo</rt></ruby>控器——是算法决定你看什么，还是你自己在<ruby>需<rt>xū</rt></ruby>要的时候点开、在看够的时候放下。</p>
+<h3>词语注<ruby>释<rt>shì</rt></ruby> / Glossary</h3>
+<table class="">
+<thead><tr>
+<th>词</th>
+<th>拼音</th>
+<th>English</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr><td><span>即时信息</span></td><td><span lang="zh-Latn-pinyin">jíshí xìnxī</span></td><td>instant information</td><td>随时可以快<ruby>速<rt>sù</rt></ruby><ruby>获<rt>huò</rt></ruby>取的短内容。</td></tr>
+<tr><td><span>免疫</span></td><td><span lang="zh-Latn-pinyin">miǎnyì</span></td><td>immune (to something)</td><td>文中比<ruby>喻<rt>yù</rt></ruby>难以<ruby>抵<rt>dǐ</rt></ruby><ruby>挡<rt>dǎng</rt></ruby>短视频的吸引。</td></tr>
+<tr><td><span>通勤</span></td><td><span lang="zh-Latn-pinyin">tōngqín</span></td><td>commuting</td><td>日常上下班或上下学的往<ruby>返<rt>fǎn</rt></ruby>路<ruby>程<rt>chéng</rt></ruby>。</td></tr>
+<tr><td><span>算法</span></td><td><span lang="zh-Latn-pinyin">suànfǎ</span></td><td>algorithm</td><td>平台<ruby>根<rt>gēn</rt></ruby><ruby>据<rt>jù</rt></ruby>用<ruby>户<rt>hù</rt></ruby>偏好推荐内容的机制。</td></tr>
+<tr><td><span>独立思考</span></td><td><span lang="zh-Latn-pinyin">dúlì sīkǎo</span></td><td>independent thinking</td><td>不<ruby>盲<rt>máng</rt></ruby>从他人或推荐，自己分析判断。</td></tr>
+<tr><td><span>遥控器</span></td><td><span lang="zh-Latn-pinyin">yáokòngqì</span></td><td>remote control</td><td>比喻控制媒体<ruby>使<rt>shǐ</rt></ruby>用时间的主动<ruby>权<rt>quán</rt></ruby>。</td></tr>
+</tbody></table>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
+<p class="zh">1. 文中妈妈一边提醒作者少看短视频，一边自己在做什么？这个细节想说明什么？</p><p class="en">What is the mother doing on her own phone while warning the author about short videos? What point does this irony make?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">2. 根据文章，短视频有什么<ruby>优<rt>yōu</rt></ruby>点，又为什么容易让人“忘了时间”？</p><p class="en">According to the article, what is one strength of short videos, and why do they make viewers lose track of time?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">3. 作者把自控权比喻成“遥控器”，你觉得怎样才能真正掌握自己的屏<ruby>幕<rt>mù</rt></ruby>时间？</p><p class="en">The author compares self-control to holding the &#x27;remote control&#x27;. How can teenagers manage their screen time effectively?</p><div class="wline"></div><div class="wline"></div>
+</div></div>
 </section>
 <section class="unit" id="u3" data-unit="3">
 <div class="unitno">第 3 课 · Unit 3</div>
 <h1>社会议题 <span class="en">Social Issues</span></h1>
+<div class="block core_sentences">
+<h2>核心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">我<ruby>认<rt>rèn</rt></ruby>为这个社会议题<ruby>值<rt>zhí</rt></ruby>得大家认真讨论。</p><p class="en">I believe this social issue deserves serious discussion.</p>
+<p class="en small">Formal viewpoint framing with 我认为……值得…….</p>
+<p class="zh">一方面我们要保<ruby>障<rt>zhàng</rt></ruby>个人权利，<ruby>另<rt>lìng</rt></ruby>一方面也要<ruby>承<rt>chéng</rt></ruby><ruby>担<rt>dān</rt></ruby>社会责任。</p><p class="en">On one hand we should protect individual rights; on the other we must take social responsibility.</p>
+<p class="en small">Dual-perspective balance using 一方面……，另一方面…….</p>
+<p class="zh">我同意你的<ruby>部<rt>bù</rt></ruby>分观点，不过从另一个角度看……</p><p class="en">I agree with part of your view, though from another angle...</p>
+<p class="en small">Respectful debate turn-taking marker.</p>
+</div>
 <div class="block review"><h2>复<ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">媒</span><span class="box">闻</span><span class="box">流</span><span class="box">音</span><span class="box">影</span><span class="box">响</span><span class="box">台</span><span class="box">播</span><span class="box">星</span><span class="box">迷</span><span class="box">假</span><span class="box">真</span><span class="box">众</span><span class="box">娱</span><span class="box">剧</span><span class="box">集</span><span class="box">版</span><span class="box">粉</span><span class="box">评</span></div>
-<h3><ruby>认<rt>rèn</rt></ruby>一认 · Know these by sight</h3>
+<h3>认一认 · Know these by sight</h3>
 <div class="boxes sight"><span class="box">幅</span><span class="box">报</span><span class="box">杂</span><span class="box">志</span><span class="box">编</span><span class="box">辑</span><span class="box">逐</span><span class="box">核</span><span class="box">广</span><span class="box">告</span><span class="box">络</span><span class="box">直</span><span class="box">扫</span><span class="box">贴</span><span class="box">倒</span><span class="box">鞭</span><span class="box">炮</span><span class="box">谜</span><span class="box">香</span><span class="box">念</span><span class="box">汤</span><span class="box">祥</span><span class="box">穿</span><span class="box">轻</span><span class="box">拿</span><span class="box">至</span></div>
 <p class="en small">Read each one. Not sure? Look it up at the back.</p>
 <h3>再认一认 / Words seen again</h3>
@@ -1449,7 +1548,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">你在网上看到过假新闻吗？你是怎么发现的？</p><p class="en">Have you ever seen fake news online? How did you work it out?</p>
 <p class="zh">你们社区里，有什么事让你不高兴？说一件。</p><p class="en">Is there anything in your community that bothers you? Name one thing.</p>
 <p class="zh">从上面的<ruby>词<rt>cí</rt></ruby>里选三个，说一说最近你关心的一件事。</p><p class="en">Pick three of the words above and talk about something you have been thinking about lately.</p>
-<p class="zh">读上一课的课文，找出用“可是”“所以”各一<ruby>句<rt>jù</rt></ruby>，写下来。</p><p class="en">Read the last unit&#x27;s text; find one sentence with 可是 and one with 所以, and write them out.</p></div>
+<p class="zh">读上一课的课文，找出用“可是”“所以”各一句，写下来。</p><p class="en">Read the last unit&#x27;s text; find one sentence with 可是 and one with 所以, and write them out.</p></div>
 <div class="block recite"><h2><ruby>诵<rt>sòng</rt></ruby>读 / Recite</h2>
 <h3><ruby>悯<rt>mǐn</rt></ruby><ruby>农<rt>nóng</rt></ruby>（<ruby>其<rt>qí</rt></ruby>一） · Pity the Farmer (I)</h3>
 <p class="meta">李<ruby>绅<rt>shēn</rt></ruby> · <ruby>唐<rt>táng</rt></ruby> · classical</p>
@@ -1470,7 +1569,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="char"><span>议</span></div>
 <div class="pinyin" lang="zh-Latn-pinyin">yì</div>
 <div>to discuss; opinion</div>
-<div class="meta">5画 · <ruby>部<rt>bù</rt></ruby>首 <span class="part" data-part="1">讠</span> <ruby>言<rt>yán</rt></ruby>字旁</div>
+<div class="meta">5画 · 部首 <span class="part" data-part="1">讠</span> <ruby>言<rt>yán</rt></ruby>字旁</div>
 <p class="zhnote"><ruby>繁<rt>fán</rt></ruby>体是“<ruby>議<rt>yì</rt></ruby>”，讠旁：大家开口商<ruby>量<rt>liáng</rt></ruby>，就是“讨论”“议题”。</p>
 <p class="en small">议 (traditional 議): people talking something over; 议题 is the topic under discussion.</p>
 <div class="small"><span><span>议题</span> <span lang="zh-Latn-pinyin">yìtí</span></span> item for discussion; issue<br><span><span>会议</span> <span lang="zh-Latn-pinyin">huìyì</span></span> a meeting</div>
@@ -1738,7 +1837,12 @@ table.lexicon td { font-size: 1.05rem; }
 <th>English</th>
 </tr></thead><tbody>
 <tr><td><span>守</span></td><td><span lang="zh-Latn-pinyin">shǒu</span></td><td>to stand by, to keep watch</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>口语与书面语 · <ruby>跨<rt>kuà</rt></ruby>文化对比</h3>
+<table class="reg"><tbody><tr><td>口语<br><span class="en">Spoken</span></td><td>我觉得去帮忙<ruby>挺<rt>tǐng</rt></ruby>好的，别把人家想得太<ruby>惨<rt>cǎn</rt></ruby>。<br><span class="en">Helping out is great, just don’t go thinking of people as poor things.</span></td></tr><tr><td>书面语<br><span class="en">Written, formal</span></td><td>参与社区志愿服务应<ruby>秉<rt>bǐng</rt></ruby>持平等与<ruby>尊<rt>zūn</rt></ruby>重的原则，<ruby>维<rt>wéi</rt></ruby>护受助者的尊<ruby>严<rt>yán</rt></ruby>。<br><span class="en">Community volunteering should uphold equality and respect, safeguarding recipients&#x27; dignity.</span></td></tr></tbody></table>
+<p><ruby>墨<rt>mò</rt></ruby><ruby>尔<rt>ěr</rt></ruby>本食物银行和社区公益非常强调“a fair go”和平等<ruby>互<rt>hù</rt></ruby>助；中文书面语用“平等”“尊重”“尊严”来表<ruby>达<rt>dá</rt></ruby>同样的社区<ruby>价<rt>jià</rt></ruby>值观。</p><p class="en">Melbourne community volunteering reflects the local &#x27;fair go&#x27; ethos; formal Chinese captures this with 平等 (equality), 尊重 (respect), and 尊严 (dignity).</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby>习 / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
@@ -1779,7 +1883,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">C：超市每天都扔<ruby>掉<rt>diào</rt></ruby>很多面包。放进冰<ruby>箱<rt>xiāng</rt></ruby>里，穷人吃得上，垃圾也少了。</p>
 <p class="stem">D：谁先来谁先拿，来得晚的人什么也拿不到。这样分配不公平。</p>
 <p class="stem">E：帮助穷人是政府的义务，不应该让居<ruby>民<rt>mín</rt></ruby>来做。</p>
-<p class="stem">F：我们这条街上的几家人可以管。早上一家，晚上一家，看见<ruby>坏<rt>huài</rt></ruby>了的就拿走。大家<ruby>互<rt>hù</rt></ruby>相配合，并不难办。</p>
+<p class="stem">F：我们这条街上的几家人可以管。早上一家，晚上一家，看见<ruby>坏<rt>huài</rt></ruby>了的就拿走。大家互相配合，并不难办。</p>
 <p class="stem">? 市政府打算做什么？它想听居<ruby>民<rt>mín</rt></ruby>说哪两件事？</p>
 <p class="stem">? 哪几条留言支持这个办法？哪几条反对？</p>
 <p class="stem">? B 提出的问题，哪一条留言给了办法？是什么办法？</p>
@@ -1986,12 +2090,13 @@ table.lexicon td { font-size: 1.05rem; }
 <th>任务</th>
 <th>English</th>
 </tr></thead><tbody>
-<tr><td>1</td><td>读拓展<ruby>阅<rt>yuè</rt></ruby>读《<ruby>墨<rt>mò</rt></ruby><ruby>尔<rt>ěr</rt></ruby>本社区食物银行：周日志愿者<ruby>招<rt>zhāo</rt></ruby><ruby>募<rt>mù</rt></ruby>通知》，找出“需要”“分配”“管理”“配合”，在下面画线，把有这些词的句子读出来，再回答后面的问题。</td><td>Read the extension text &#x27;Melbourne Community Food Bank: Sunday Volunteer Notice&#x27;. Underline 需要, 分配, 管理 and 配合, read aloud the sentences they are in, then answer the questions.</td></tr>
+<tr><td>1</td><td>读拓展<ruby>阅<rt>yuè</rt></ruby>读《墨尔本社区食物银行：周日志愿者<ruby>招<rt>zhāo</rt></ruby><ruby>募<rt>mù</rt></ruby>通知》，找出“需要”“分配”“管理”“配合”，在下面画线，把有这些词的句子读出来，再回答后面的问题。</td><td>Read the extension text &#x27;Melbourne Community Food Bank: Sunday Volunteer Notice&#x27;. Underline 需要, 分配, 管理 and 配合, read aloud the sentences they are in, then answer the questions.</td></tr>
 <tr><td>2</td><td>在你家附近找一个牌子（英文的也可以），<ruby>拍<rt>pāi</rt></ruby>下来或者画下来。</td><td>Find a sign near your home (English is fine) and photograph or draw it.</td></tr>
 <tr><td>3</td><td>把第二天的牌子改成一个客气的中文牌子：不说“不要……”，说“请……”。再写一句：为什么这样写更好？</td><td>Rewrite the day 2 sign as a polite Chinese sign: no &quot;do not&quot;, say &quot;please&quot;. Add one sentence on why this is better.</td></tr>
 <tr><td>4</td><td>家里要做一个决定（比如周末去哪儿、谁洗碗）。开一个家庭小会，用中文写三行会议记录：时间、讨论了什么、决定了什么。</td><td>Your family has a decision to make (where to go at the weekend, who washes up). Hold a small family meeting and write three lines of minutes in Chinese: time, what was discussed, what was decided.</td></tr>
 <tr><td>5</td><td>用第四天的会议记录，写一张给家里人的小通知，贴在门上：什么时间、谁做什么，最后用“请……”结尾。</td><td>From your day 4 minutes, write a short notice for the family to stick on the door: when, who does what, ending with 请…….</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本单元的练习可以自己完成。想和家人一起练，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、聊一聊。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2>拓展 / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>讨</span></div><div class="pinyin" lang="zh-Latn-pinyin">tǎo</div><div>to seek; to discuss</div><div class="meta">部首 <span class="part" data-part="1">讠</span> 言字旁</div>
@@ -2037,12 +2142,12 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="en">Which side do you support?</p>
 </div>
 </div>
-<h3>拓展阅读 · 墨尔本社区食物银行：周日志愿者招募通知</h3>
+<h3>拓展阅读 · 墨尔本社区食物银行：周日志愿者招募通知 <span class="en">Melbourne Community Food Bank: Sunday Volunteer Notice</span></h3>
 <p class="zh">活动名称：社区食物银行（Sunday Food Bank）周日分<ruby>装<rt>zhuāng</rt></ruby>与<ruby>派<rt>pài</rt></ruby>发志愿服务</p>
 <p class="zh">时间与地点：每周日上午 9:00–12:00｜社区活动中心一号厅（靠近火车站，步行五分钟）</p>
 <p class="zh">为什么需要你：不少人以为澳大利亚人人衣食无<ruby>忧<rt>yōu</rt></ruby>，其实我们身边也有不少<ruby>独<rt>dú</rt></ruby>居老人、在读学生和单<ruby>亲<rt>qīn</rt></ruby>家庭正面<ruby>临<rt>lín</rt></ruby><ruby>暂<rt>zàn</rt></ruby>时的生活困难。生病、<ruby>失<rt>shī</rt></ruby>业或物价上<ruby>涨<rt>zhǎng</rt></ruby>，都可能让一个家庭一下子<ruby>陷<rt>xiàn</rt></ruby><ruby>入<rt>rù</rt></ruby>困境。</p>
 <p class="zh">志愿者工作内容：将大米、面粉、蔬果和日用<ruby>品<rt>pǐn</rt></ruby>分类装袋，<ruby>按<rt>àn</rt></ruby>每家的人数分配，<ruby>协<rt>xié</rt></ruby>助现场管理，并向来<ruby>领<rt>lǐng</rt></ruby>物资的居民问好、<ruby>递<rt>dì</rt></ruby>送物品。请大家互相配合。每次服务约三小时，高中生可计入社区服务时长。</p>
-<p class="zh">服务原则：我们强调<ruby>尊<rt>zūn</rt></ruby>重与平等。递东西时，请看着对方的眼睛，自然地说一句“你好”。来领取帮助的人想要的不只是物资，更是被人当成平等的社区成员看<ruby>待<rt>dài</rt></ruby>。</p>
+<p class="zh">服务原则：我们强调尊重与平等。递东西时，请看着对方的眼睛，自然地说一句“你好”。来领取帮助的人想要的不只是物资，更是被人当成平等的社区成员看<ruby>待<rt>dài</rt></ruby>。</p>
 <p class="zh">报名方式：请于每周三下午五点前发送邮件至社区青年部，写明姓名、年级<ruby>及<rt>jí</rt></ruby>可服务日期。名额有<ruby>限<rt>xiàn</rt></ruby>，欢<ruby>迎<rt>yíng</rt></ruby>结<ruby>伴<rt>bàn</rt></ruby>报名！</p>
 <p class="endtext">阅读完 · End of reading</p>
 <h3>阅读问题 / Questions about the reading</h3>
@@ -2059,13 +2164,51 @@ table.lexicon td { font-size: 1.05rem; }
 </li><li>为</li><li><ruby>此<rt>cǐ</rt></ruby></li><li>，</li><li>我</li><li>提</li><li>出</li><li>以</li><li>下</li><li>两</li><li>项</li><li>建</li><li>议</li><li>：</li><li>第</li><li>一</li><li>…</li><li>…</li><li>第</li><li>二</li><li>…</li><li>…</li><li>
 </li><li><ruby>恳<rt>kěn</rt></ruby></li><li>请</li><li>您</li><li><ruby>予<rt>yǔ</rt></ruby></li><li>以</li><li>重</li><li>视</li><li>。</li><li>
 </li><li>　</li><li>　</li><li>此</li><li><ruby>致<rt>zhì</rt></ruby></li><li>
-</li><li>敬</li><li>礼</li><li>！</li><li>（</li><li>格</li><li>式</li><li>提</li><li><ruby>醒<rt>xǐng</rt></ruby></li><li>：</li><li>“</li><li>此</li><li>致</li><li>”</li><li>前</li><li>空</li><li>两</li><li>格</li><li>，</li><li>“</li><li>敬</li><li>礼</li><li>！</li><li>”</li><li><ruby>另<rt>lìng</rt></ruby></li><li>起</li><li>一</li><li>行</li><li><ruby>顶<rt>dǐng</rt></ruby></li><li>格</li><li>写</li><li>。</li><li>）</li><li>
+</li><li>敬</li><li>礼</li><li>！</li><li>（</li><li>格</li><li>式</li><li>提</li><li><ruby>醒<rt>xǐng</rt></ruby></li><li>：</li><li>“</li><li>此</li><li>致</li><li>”</li><li>前</li><li>空</li><li>两</li><li>格</li><li>，</li><li>“</li><li>敬</li><li>礼</li><li>！</li><li>”</li><li>另</li><li>起</li><li>一</li><li>行</li><li><ruby>顶<rt>dǐng</rt></ruby></li><li>格</li><li>写</li><li>。</li><li>）</li><li>
 </li><li>[</li><li>姓</li><li>名</li><li>]</li><li>
-</li><li>[</li><li>日</li><li>期</li><li>]</li></ul></div>
+</li><li>[</li><li>日</li><li>期</li><li>]</li></ul>
+<div class="stretch">
+<h3>进<ruby>阶<rt>jiē</rt></ruby>阅读 / Stretch Reading (Optional)</h3>
+<p class="meta"><ruby>演<rt>yǎn</rt></ruby><ruby>讲<rt>jiǎng</rt></ruby>稿 · Formal Speech</p>
+<h3>多一份留心，少一个人<ruby>挨<rt>ái</rt></ruby>饿——给全校同学的<ruby>倡<rt>chàng</rt></ruby>议 <span class="en">Look Closer, Leave No One Hungry — An Appeal to Our School</span></h3>
+<p class="zh">老师们、同学们，大家好！</p>
+<p class="zh">提起“<ruby>饥<rt>jī</rt></ruby>饿”，很多人以为那是新闻里<ruby>遥<rt>yáo</rt></ruby>远的地方。可上个月我去社区食物银行做义工，亲眼看见<ruby>排<rt>pái</rt></ruby><ruby>队<rt>duì</rt></ruby>领面包的人里，有刚下班的年轻人，也有<ruby>牵<rt>qiān</rt></ruby>着孩子的妈妈。生活成本涨得太快，困难往往就<ruby>藏<rt>cáng</rt></ruby>在我们身边。</p>
+<p class="zh">你可能会问：我们还是学生，能改变什么？力量<ruby>确<rt>què</rt></ruby>实有限，但行动从来不需要等自己长大。</p>
+<p class="zh">下周开始，学生会将在教学楼大厅设<ruby>置<rt>zhì</rt></ruby>“爱心食品角”。请大家<ruby>检<rt>jiǎn</rt></ruby>查一下家里的<ruby>储<rt>chǔ</rt></ruby>藏<ruby>柜<rt>guì</rt></ruby>，带一<ruby>罐<rt>guàn</rt></ruby>耐放的<ruby>豆<rt>dòu</rt></ruby>子、一袋意面，或者利用周日早上来帮两小时忙。</p>
+<p class="zh">多一份留心，少一个人挨饿。谢谢大家！</p>
+<h3>词语<ruby>注<rt>zhù</rt></ruby><ruby>释<rt>shì</rt></ruby> / Glossary</h3>
+<table class="">
+<thead><tr>
+<th>词</th>
+<th>拼音</th>
+<th>English</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr><td><span>食物银行</span></td><td><span lang="zh-Latn-pinyin">shíwù yínháng</span></td><td>food bank</td><td>向有需要居民<ruby>免<rt>miǎn</rt></ruby>费提供<ruby>基<rt>jī</rt></ruby>本食品的公益机<ruby>构<rt>gòu</rt></ruby>。</td></tr>
+<tr><td><span>义工</span></td><td><span lang="zh-Latn-pinyin">yìgōng</span></td><td>volunteer</td><td>无<ruby>偿<rt>cháng</rt></ruby>为社区服务的人。</td></tr>
+<tr><td><span>生活成本</span></td><td><span lang="zh-Latn-pinyin">shēnghuó chéngběn</span></td><td>cost of living</td><td>日常饮食、住房、交通等开支。</td></tr>
+<tr><td><span>储藏柜</span></td><td><span lang="zh-Latn-pinyin">chǔcángguì</span></td><td>pantry; storage cupboard</td><td>家里存放耐放食品的柜子。</td></tr>
+<tr><td><span>耐放</span></td><td><span lang="zh-Latn-pinyin">nàifàng</span></td><td>non-perishable; long-lasting</td><td>适合存放较长时间的食物，如罐头和意面。</td></tr>
+</tbody></table>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
+<p class="zh">1. 演讲者在社区食物银行做义工时看到了什么？这打<ruby>破<rt>pò</rt></ruby>了大家对“饥饿”的什么<ruby>印<rt>yìn</rt></ruby><ruby>象<rt>xiàng</rt></ruby>？</p><p class="en">What did the speaker witness while volunteering at the community food bank? How does that challenge assumptions about hunger?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">2. 学生会在教学楼大厅<ruby>准<rt>zhǔn</rt></ruby><ruby>备<rt>bèi</rt></ruby>开展什么活动？同学们可以怎样参与？</p><p class="en">What initiative is the student council launching in the school foyer, and how can students participate?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">3. 这<ruby>篇<rt>piān</rt></ruby>演讲<ruby>使<rt>shǐ</rt></ruby>用了哪些语言手段来打动同学、号<ruby>召<rt>zhào</rt></ruby>大家立<ruby>刻<rt>kè</rt></ruby>行动？请<ruby>举<rt>jǔ</rt></ruby>出两<ruby>例<rt>lì</rt></ruby>。</p><p class="en">Identify two persuasive techniques the speaker uses to move peers and urge immediate action.</p><div class="wline"></div><div class="wline"></div>
+</div></div>
 </section>
 <section class="unit" id="u4" data-unit="4">
 <div class="unitno">第 4 课 · Unit 4</div>
 <h1>历史和文化 <span class="en">History &amp; Culture</span></h1>
+<div class="block core_sentences">
+<h2>核心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">这些文物不<ruby>仅<rt>jǐn</rt></ruby>见<ruby>证<rt>zhèng</rt></ruby>了古老的历史，也展现了古代工<ruby>匠<rt>jiàng</rt></ruby>的<ruby>智<rt>zhì</rt></ruby><ruby>慧<rt>huì</rt></ruby>。</p><p class="en">These relics not only witness ancient history, but also showcase the wisdom of ancient artisans.</p>
+<p class="en small">Academic register with 不仅……，也…….</p>
+<p class="zh">丝绸之路把中国和世界<ruby>连<rt>lián</rt></ruby>接起来，<ruby>促<rt>cù</rt></ruby>进了<ruby>贸<rt>mào</rt></ruby><ruby>易<rt>yì</rt></ruby>和文化交流。</p><p class="en">The Silk Road linked China and the world, fostering trade and cultural exchange.</p>
+<p class="en small">Historical impact with 把……连接起来 and 促进.</p>
+<p class="zh">从以前到现在，传统一直在变化，但它的核心<ruby>价<rt>jià</rt></ruby><ruby>值<rt>zhí</rt></ruby><ruby>仍<rt>réng</rt></ruby>然保留着。</p><p class="en">From the past to the present, tradition has evolved, yet its core values remain.</p>
+<p class="en small">Temporal continuity using 从……到现在 and 仍然.</p>
+</div>
 <div class="block review"><h2>复<ruby>习<rt>xí</rt></ruby> / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">议</span><span class="box">题</span><span class="box">论</span><span class="box">解</span><span class="box">决</span><span class="box">被</span><span class="box">该</span><span class="box">应</span><span class="box">平</span><span class="box">等</span><span class="box">权</span><span class="box">利</span><span class="box">法</span><span class="box">讨</span><span class="box">观</span><span class="box">争</span><span class="box">持</span><span class="box">反</span><span class="box">支</span></div>
@@ -2076,7 +2219,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="chips"><span class="chip">希望</span><span class="chip">努力</span><span class="chip">兴趣</span><span class="chip">计划</span><span class="chip">一定</span><span class="chip">以后</span><span class="chip">别人</span><span class="chip">同意</span><span class="chip">发现</span><span class="chip">名字</span><span class="chip">饭馆</span><span class="chip">而是</span><span class="chip">网上</span><span class="chip">音乐</span><span class="chip"><span>录音</span><span class="cpy">lùyīn</span></span><span class="chip">影响</span><span class="chip">粉丝</span><span class="chip">真的</span><span class="chip">手机</span><span class="chip">社会</span><span class="chip">议题</span><span class="chip">社会议题</span><span class="chip">讨论</span><span class="chip">会议</span><span class="chip">问题</span><span class="chip">题目</span><span class="chip">了解</span><span class="chip">办法</span><span class="chip">看法</span><span class="chip">应该</span><span class="chip">责任</span><span class="chip">政府</span><span class="chip">支持</span><span class="chip">反对</span><span class="chip">需要</span></div>
 <p class="zh">上一课你讨论的社会议题是什么？你支持还是反对？这件事是谁的责任？</p><p class="en">Which social issue did you discuss last unit? Do you support it or oppose it? Whose responsibility is this?</p>
 <p class="zh">你家里最老的东西是什么？它是从哪儿来的？</p><p class="en">What is the oldest thing in your home? Where did it come from?</p>
-<p class="zh">你同意“我看见了，就有了责任”这<ruby>句<rt>jù</rt></ruby>话吗？为什么？</p><p class="en">Do you agree with &quot;once I have seen it, it is my responsibility&quot;? Why?</p>
+<p class="zh">你同意“我看见了，就有了责任”这句话吗？为什么？</p><p class="en">Do you agree with &quot;once I have seen it, it is my responsibility&quot;? Why?</p>
 <p class="zh">从上面的<ruby>词<rt>cí</rt></ruby>里选三个，说一说你最<ruby>感<rt>gǎn</rt></ruby>兴趣的一个地方。</p><p class="en">Pick three of the words above and talk about a place that interests you most.</p>
 <p class="zh">读上一课的课文，找出王老师说的两条讨论<ruby>规<rt>guī</rt></ruby><ruby>则<rt>zé</rt></ruby>，写下来。</p><p class="en">Read the last unit&#x27;s text; find the two rules for a discussion that Ms Wang gives, and write them out.</p></div>
 <div class="block recite"><h2><ruby>诵<rt>sòng</rt></ruby>读 / Recite</h2>
@@ -2340,7 +2483,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">4. “文化不是一个人自己长出来的”是什么意思？</p><p class="en">What does &#x27;a culture does not grow up on its own&#x27; mean?</p>
 <p class="zh">5. “温故而知新”是什么意思？王老师说，我们为什么要读史书？你同意吗？</p><p class="en">What does 温故而知新 (go over the old and you learn something new) mean? Why, according to Ms Wang, should we read history books? Do you agree?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">一九七四年，西安的几位<ruby>农<rt>nóng</rt></ruby>民在地里打<ruby>井<rt>jǐng</rt></ruby>，意外<ruby>挖<rt>wā</rt></ruby>出了一个<ruby>陶<rt>táo</rt></ruby><ruby>制<rt>zhì</rt></ruby>的人头。后来<ruby>考<rt>kǎo</rt></ruby>古发现，地下<ruby>整<rt>zhěng</rt></ruby><ruby>齐<rt>qí</rt></ruby><ruby>排<rt>pái</rt></ruby><ruby>列<rt>liè</rt></ruby>着的陶兵陶马，<ruby>估<rt>gū</rt></ruby>计有八千多<ruby>尊<rt>zūn</rt></ruby>——这就是<ruby>沉<rt>chén</rt></ruby>睡了两千多年的秦始皇兵马俑。最<ruby>令<rt>lìng</rt></ruby>人<ruby>惊<rt>jīng</rt></ruby><ruby>叹<rt>tàn</rt></ruby>的是，已经出土的兵俑没有两个长得一<ruby>模<rt>mó</rt></ruby>一样：有的高大，有的<ruby>清<rt>qīng</rt></ruby>瘦，有的面带<ruby>微<rt>wēi</rt></ruby>笑，<ruby>据<rt>jù</rt></ruby>说是工<ruby>匠<rt>jiàng</rt></ruby>们照着身边的人逐一塑造出来的。如今这里建起了<ruby>宏<rt>hóng</rt></ruby><ruby>伟<rt>wěi</rt></ruby>的博物馆，并被列入世界文化遗产，部分兵俑还<ruby>曾<rt>céng</rt></ruby>远<ruby>赴<rt>fù</rt></ruby>澳大利亚展出。<ruby>其<rt>qí</rt></ruby>实历史并不只在<ruby>遥<rt>yáo</rt></ruby>远的古代或博物馆里。早在十九世纪五十年代，大<ruby>批<rt>pī</rt></ruby>来自广东的华工远<ruby>渡<rt>dù</rt></ruby><ruby>重<rt>zhòng</rt></ruby><ruby>洋<rt>yáng</rt></ruby>来到维多利亚州的金矿淘金。墨尔本的小<ruby>柏<rt>bó</rt></ruby><ruby>克<rt>kè</rt></ruby>街唐人街成为南半球最古老的唐人街之一；本迪戈有一座十九世纪的华人古庙，一直保<ruby>存<rt>cún</rt></ruby>到今天；在巴拉瑞特和本迪戈的老公墓里，还看得到当年华人的墓碑——这些海外华人的<ruby>印<rt>yìn</rt></ruby>记，我们将在第六课<ruby>继<rt>jì</rt></ruby><ruby>续<rt>xù</rt></ruby><ruby>探<rt>tàn</rt></ruby><ruby>索<rt>suǒ</rt></ruby>。</p>
+<p class="zh">一九七四年，西安的几位<ruby>农<rt>nóng</rt></ruby>民在地里打<ruby>井<rt>jǐng</rt></ruby>，意外<ruby>挖<rt>wā</rt></ruby>出了一个<ruby>陶<rt>táo</rt></ruby><ruby>制<rt>zhì</rt></ruby>的人头。后来<ruby>考<rt>kǎo</rt></ruby>古发现，地下<ruby>整<rt>zhěng</rt></ruby><ruby>齐<rt>qí</rt></ruby><ruby>排<rt>pái</rt></ruby><ruby>列<rt>liè</rt></ruby>着的陶兵陶马，<ruby>估<rt>gū</rt></ruby>计有八千多<ruby>尊<rt>zūn</rt></ruby>——这就是<ruby>沉<rt>chén</rt></ruby>睡了两千多年的秦始皇兵马俑。最<ruby>令<rt>lìng</rt></ruby>人<ruby>惊<rt>jīng</rt></ruby><ruby>叹<rt>tàn</rt></ruby>的是，已经出土的兵俑没有两个长得一<ruby>模<rt>mó</rt></ruby>一样：有的高大，有的<ruby>清<rt>qīng</rt></ruby>瘦，有的面带<ruby>微<rt>wēi</rt></ruby>笑，<ruby>据<rt>jù</rt></ruby>说是工匠们照着身边的人逐一塑造出来的。如今这里建起了<ruby>宏<rt>hóng</rt></ruby><ruby>伟<rt>wěi</rt></ruby>的博物馆，并被列入世界文化遗产，部分兵俑还<ruby>曾<rt>céng</rt></ruby>远<ruby>赴<rt>fù</rt></ruby>澳大利亚展出。<ruby>其<rt>qí</rt></ruby>实历史并不只在<ruby>遥<rt>yáo</rt></ruby>远的古代或博物馆里。早在十九世纪五十年代，大<ruby>批<rt>pī</rt></ruby>来自广东的华工远<ruby>渡<rt>dù</rt></ruby><ruby>重<rt>zhòng</rt></ruby><ruby>洋<rt>yáng</rt></ruby>来到维多利亚州的金矿淘金。墨尔本的小<ruby>柏<rt>bó</rt></ruby><ruby>克<rt>kè</rt></ruby>街唐人街成为南半球最古老的唐人街之一；本迪戈有一座十九世纪的华人古庙，一直保<ruby>存<rt>cún</rt></ruby>到今天；在巴拉瑞特和本迪戈的老公墓里，还看得到当年华人的墓碑——这些海外华人的<ruby>印<rt>yìn</rt></ruby>记，我们将在第六课<ruby>继<rt>jì</rt></ruby><ruby>续<rt>xù</rt></ruby><ruby>探<rt>tàn</rt></ruby><ruby>索<rt>suǒ</rt></ruby>。</p>
 <p class="en">In 1974, farmers digging a well near Xi&#x27;an accidentally uncovered a terracotta head. Archaeologists later found clay soldiers and horses standing in neat ranks underground, an estimated eight thousand or more — the Terracotta Army of Emperor Qin Shi Huang, silent for over two millennia. What amazes visitors most is that no two of the soldiers unearthed so far look exactly alike: some are tall, some slender, some wear faint smiles, said to have been sculpted after real people the artisans knew. Today a grand museum stands on the site, listed as a World Heritage landmark, and selected figures have even travelled to Australia for exhibition. History does not live only in ancient tombs or museums. As early as the 1850s, large numbers of workers from Guangdong crossed the oceans to Victoria&#x27;s goldfields. Melbourne&#x27;s Little Bourke Street Chinatown became one of the oldest in the Southern Hemisphere, a nineteenth-century Chinese temple still stands in Bendigo, and the old cemeteries of Ballarat and Bendigo still hold the gravestones of the Chinese who came in those days — heritage we will explore further in Unit 6.</p>
 <h3>词语</h3>
 <table class="">
@@ -2374,7 +2517,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>古老</span></td><td><span lang="zh-Latn-pinyin">gǔlǎo</span></td><td>ancient, long-established</td></tr>
 <tr><td><span>当年</span></td><td><span lang="zh-Latn-pinyin">dāngnián</span></td><td>in those days</td></tr>
 <tr><td><span>打井</span></td><td><span lang="zh-Latn-pinyin">dǎ jǐng</span></td><td>to dig a well</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>口语与书面语 · <ruby>跨<rt>kuà</rt></ruby>文化对比</h3>
+<table class="reg"><tbody><tr><td>口语<br><span class="en">Spoken</span></td><td>这老东西留了好久，放家里比放博物馆好。<br><span class="en">This old thing has been around forever—better at home than in a museum.</span></td></tr><tr><td>书面语<br><span class="en">Written, formal</span></td><td>这件历经百年的传家之物<ruby>承<rt>chéng</rt></ruby><ruby>载<rt>zài</rt></ruby>着家族记<ruby>忆<rt>yì</rt></ruby>，是活<ruby>态<rt>tài</rt></ruby>的文化遗产。<br><span class="en">This century-old heirloom carries family memory and represents living cultural heritage.</span></td></tr></tbody></table>
+<p>中文把家传物件<ruby>称<rt>chēng</rt></ruby>为“传家<ruby>宝<rt>bǎo</rt></ruby>”或“老物件”，<ruby>既<rt>jì</rt></ruby>有温度又有历史感；对比澳洲博物馆对文物的公众展<ruby>示<rt>shì</rt></ruby>，书面语能自然连接“个人记忆”与“公共遗产”。</p><p class="en">Chinese frames heirlooms warmly as 传家宝 or 老物件 while museums frame artefacts for the public; formal writing connects personal memory with shared heritage.</p>
+</div></div>
 <div class="block exercises"><h2><ruby>练<rt>liàn</rt></ruby>习 / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
@@ -2384,7 +2532,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">? 从上课到下课，明明对学历史的看法有什么变化？</p>
 </div>
 <div class="ex" data-ex="2">
-<div class="exhead">2. <ruby>连<rt>lián</rt></ruby>一连 · 核心 · <span class="skill">读写</span></div>
+<div class="exhead">2. 连一连 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">墨尔本唐人街的老牌子常用繁体字。看一看字的部件，猜一猜意思，连一连，再在旁边写出<ruby>简<rt>jiǎn</rt></ruby>体字。</p><p class="en">Old signs in Chinatown often use full-form characters. Use the parts to guess, match each word to its meaning, then write the simplified form beside it.</p>
 <table class="">
 <thead><tr>
@@ -2535,7 +2683,7 @@ table.lexicon td { font-size: 1.05rem; }
 </div>
 <div class="ex" data-ex="16">
 <div class="exhead">16. 说一说 · 拓展 · <span class="skill">听说</span></div>
-<p class="zh">做一分钟的小导游：拿着第15题的地图，带同学“走”一遍。每到一个地方，说一句它是什么，再说一句为什么<ruby>值<rt>zhí</rt></ruby>得看。</p><p class="en">Be a guide for one minute: with your item 15 map, “walk” your classmates through the route. At each stop, say what it is and why it is worth seeing.</p>
+<p class="zh">做一分钟的小导游：拿着第15题的地图，带同学“走”一遍。每到一个地方，说一句它是什么，再说一句为什么值得看。</p><p class="en">Be a guide for one minute: with your item 15 map, “walk” your classmates through the route. At each stop, say what it is and why it is worth seeing.</p>
 <p class="stem">· 大家好，欢<ruby>迎<rt>yíng</rt></ruby>来到……！</p>
 <p class="stem">· 我们的第一站是……</p>
 <p class="stem">· 接下来，……</p>
@@ -2621,7 +2769,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>读拓展<ruby>阅<rt>yuè</rt></ruby>读《奶奶的一块丝绸》，回答后面的问题。</td><td>Read the extension text &#x27;Grandma&#x27;s Piece of Silk&#x27; and answer its questions.</td></tr>
 <tr><td>4</td><td>找一个写着繁体字的牌子（在店里、在东西的包<ruby>装<rt>zhuāng</rt></ruby>上，或者和大人一起在网上找），写下它的简体字，再写一句话：这个牌子在哪儿？说的是什么？</td><td>Find a sign in full-form characters (in a shop, on a packet, or online with an adult). Write its simplified form and one sentence on where it is and what it says.</td></tr>
 <tr><td>5</td><td>用中文写一份采访记录：记下第四天你问的三个问题和听到的回答，最后写一句你的感想。</td><td>Write an interview record in Chinese: the three questions you asked on day 4 and the answers you heard, with one sentence on what you think.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本单元的练习可以自己完成。想和家人一起练，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、聊一聊。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2>拓展 / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>皇</span></div><div class="pinyin" lang="zh-Latn-pinyin">huáng</div><div>imperial; august</div><div class="meta">部首 <span class="part" data-part="1">白</span> 白字头</div>
@@ -2667,7 +2816,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="en">There are many historic sites here.</p>
 </div>
 </div>
-<h3>拓展阅读 · 奶奶的一块丝绸</h3>
+<h3>拓展阅读 · 奶奶的一块丝绸 <span class="en">Grandma&#x27;s Piece of Silk</span></h3>
 <p class="zh">我家有一块红绸子，一直放在奶奶的一个小袋子里。它不大，也不好看了，上面有几个小口子。可是奶奶说，这是我们家最珍贵的一件东西。</p>
 <p class="zh">这块绸子不是奶奶买的，是她妈妈给她的。她妈妈也不是买的，是她的妈妈给的。奶奶说，一块绸子走过三个人的手，就走了一百年。当时家里的东西不多，这一块只有过年才拿出来给大家看一看。</p>
 <p class="zh">我问奶奶：“为什么不放到博物馆里去？”奶奶笑着说：“博物馆里的东西，是给大家看的；我这一块，是给你看的。”</p>
@@ -2687,11 +2836,48 @@ table.lexicon td { font-size: 1.05rem; }
 </li><li>今</li><li>天</li><li>，</li><li>我</li><li>和</li><li>…</li><li>…</li><li>去</li><li>了</li><li>…</li><li>…</li><li>
 </li><li>让</li><li>我</li><li>印</li><li><ruby>象<rt>xiàng</rt></ruby></li><li>最</li><li><ruby>深<rt>shēn</rt></ruby></li><li>的</li><li>是</li><li>…</li><li>…</li><li>（</li><li>细</li><li>节</li><li>/</li><li>对</li><li>话</li><li>）</li><li>
 </li><li>当</li><li>时</li><li>，</li><li>我</li><li>心</li><li>里</li><li><ruby>忍<rt>rěn</rt></ruby></li><li>不</li><li>住</li><li>想</li><li>…</li><li>…</li><li>
-</li><li>原</li><li>来</li><li>，</li><li>历</li><li>史</li><li>并</li><li>不</li><li>是</li><li>遥</li><li>远</li><li>的</li><li>过</li><li>去</li><li>，</li><li>它</li><li>就</li><li>…</li><li>…</li></ul></div>
+</li><li>原</li><li>来</li><li>，</li><li>历</li><li>史</li><li>并</li><li>不</li><li>是</li><li>遥</li><li>远</li><li>的</li><li>过</li><li>去</li><li>，</li><li>它</li><li>就</li><li>…</li><li>…</li></ul>
+<div class="stretch">
+<h3>进<ruby>阶<rt>jiē</rt></ruby>阅读 / Stretch Reading (Optional)</h3>
+<p class="meta">文化<ruby>随<rt>suí</rt></ruby>笔 · Cultural Essay</p>
+<h3>玻璃<ruby>罩<rt>zhào</rt></ruby>之外：活在街角与<ruby>乡<rt>xiāng</rt></ruby>音里的历史 <span class="en">Beyond the Glass Case: History Living on the Corner and in a Mother Tongue</span></h3>
+<p class="zh">博物馆二楼的展柜里，静静躺着一块<ruby>暗<rt>àn</rt></ruby>红的织<ruby>锦<rt>jǐn</rt></ruby><ruby>残<rt>cán</rt></ruby>片。灯光压得很低，走近才能看清细<ruby>密<rt>mì</rt></ruby>的丝线——两千年前，<ruby>某<rt>mǒu</rt></ruby>位工匠把手<ruby>指<rt>zhǐ</rt></ruby><ruby>磨<rt>mó</rt></ruby>得生<ruby>疼<rt>téng</rt></ruby>，一<ruby>梭<rt>suō</rt></ruby>一梭织出这道花<ruby>纹<rt>wén</rt></ruby>。</p>
+<p class="zh">走出展厅，街角一家老面包房<ruby>正<rt>zhèng</rt></ruby>在出<ruby>炉<rt>lú</rt></ruby>热气<ruby>腾<rt>téng</rt></ruby>腾的<ruby>豆<rt>dòu</rt></ruby><ruby>沙<rt>shā</rt></ruby>包。玻璃<ruby>窗<rt>chuāng</rt></ruby>上<ruby>蒙<rt>mēng</rt></ruby>着一层水<ruby>雾<rt>wù</rt></ruby>，老板<ruby>娘<rt>niáng</rt></ruby>用不太流利的英文<ruby>招<rt>zhāo</rt></ruby><ruby>呼<rt>hu</rt></ruby>客人，转身又用<ruby>粤<rt>yuè</rt></ruby>语<ruby>叮<rt>dīng</rt></ruby><ruby>嘱<rt>zhǔ</rt></ruby><ruby>孙<rt>sūn</rt></ruby>女别<ruby>碰<rt>pèng</rt></ruby><ruby>烫<rt>tàng</rt></ruby><ruby>盘<rt>pán</rt></ruby>。</p>
+<p class="zh">那一<ruby>刻<rt>kè</rt></ruby>我<ruby>忽<rt>hū</rt></ruby>然明白，文物只是把过去<ruby>封<rt>fēng</rt></ruby>存在玻璃罩里，而真正让文化活着的，是这一双手接过那一双手、一代人<ruby>延<rt>yán</rt></ruby>续另一代人的日常细节。老物件值得保护，街角的热气和乡音同样值得记住。</p>
+<h3>词语注释 / Glossary</h3>
+<table class="">
+<thead><tr>
+<th>词</th>
+<th>拼音</th>
+<th>English</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr><td><span>织锦</span></td><td><span lang="zh-Latn-pinyin">zhījǐn</span></td><td>brocade; woven silk</td><td>带有花纹的传统丝织品。</td></tr>
+<tr><td><span>工匠</span></td><td><span lang="zh-Latn-pinyin">gōngjiàng</span></td><td>artisan; craftsperson</td><td><ruby>擅<rt>shàn</rt></ruby>长手工制作传统器物的人。</td></tr>
+<tr><td><span>热气腾腾</span></td><td><span lang="zh-Latn-pinyin">rèqì téngténg</span></td><td>steaming hot</td><td>形<ruby>容<rt>róng</rt></ruby><ruby>刚<rt>gāng</rt></ruby>出炉的食物充<ruby>满<rt>mǎn</rt></ruby>生活气息。</td></tr>
+<tr><td><span>叮嘱</span></td><td><span lang="zh-Latn-pinyin">dīngzhǔ</span></td><td>to remind warmly; urge</td><td>长辈对晚辈的细心交代。</td></tr>
+<tr><td><span>封存</span></td><td><span lang="zh-Latn-pinyin">fēngcún</span></td><td>to seal and preserve</td><td>指静态地保存在展柜或<ruby>档<rt>dàng</rt></ruby>案中。</td></tr>
+<tr><td><span>乡音</span></td><td><span lang="zh-Latn-pinyin">xiāngyīn</span></td><td>hometown accent / dialect</td><td>文中指老板娘使用的粤语。</td></tr>
+</tbody></table>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
+<p class="zh">1. 作者先后<ruby>描<rt>miáo</rt></ruby>写了哪两个场<ruby>景<rt>jǐng</rt></ruby>？它们在光线、<ruby>声<rt>shēng</rt></ruby>音或温度上有什么对比？</p><p class="en">What two scenes does the author juxtapose, and how do they contrast in sensory detail?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">2. 老板娘用英文招呼客人，又用粤语叮嘱孙女，这个细节<ruby>表<rt>biǎo</rt></ruby><ruby>达<rt>dá</rt></ruby>了怎样的文化传承？</p><p class="en">What does the bakery owner speaking English to customers and Cantonese to her granddaughter reveal about living heritage?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">3. 你同意作者说“老物件值得保护，街角的热气和乡音同样值得记住”吗？请<ruby>结<rt>jié</rt></ruby>合<ruby>例<rt>lì</rt></ruby>子<ruby>谈<rt>tán</rt></ruby>谈。</p><p class="en">Do you agree that everyday warmth and hometown language deserve preserving alongside museum artefacts? Support with an example.</p><div class="wline"></div><div class="wline"></div>
+</div></div>
 </section>
 <section class="unit" id="u5" data-unit="5">
 <div class="unitno">第 5 课 · Unit 5</div>
 <h1>学习和工作 <span class="en">Study &amp; Work</span></h1>
+<div class="block core_sentences">
+<h2>核心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">这份<ruby>兼<rt>jiān</rt></ruby>职工作<ruby>既<rt>jì</rt></ruby>能锻炼<ruby>沟<rt>gōu</rt></ruby>通能力，又能<ruby>积<rt>jī</rt></ruby>累社会经验。</p><p class="en">This part-time job both develops communication skills and builds real-world experience.</p>
+<p class="en small">Listing job benefits with 既能……，又能…….</p>
+<p class="zh">在申请工作之前，应该把简历整理得<ruby>清<rt>qīng</rt></ruby><ruby>楚<rt>chu</rt></ruby>、有条理。</p><p class="en">Before applying for a job, you should organise your résumé clearly and logically.</p>
+<p class="en small">Formal preparation clause with 在……之前 and 把 + 得.</p>
+<p class="zh">不管将来走哪条路，持<ruby>续<rt>xù</rt></ruby>学习的能力都非常<ruby>重<rt>zhòng</rt></ruby>要。</p><p class="en">No matter which path you take in the future, the ability to keep learning is essential.</p>
+<p class="en small">Inclusive conditional 不管……，都…….</p>
+</div>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">历</span><span class="box">史</span><span class="box">化</span><span class="box">统</span><span class="box">展</span><span class="box">代</span><span class="box">朝</span><span class="box">帝</span><span class="box">丝</span><span class="box">绸</span><span class="box">古</span><span class="box">遗</span><span class="box">产</span><span class="box">皇</span><span class="box">秦</span><span class="box">唐</span><span class="box">汉</span><span class="box">纪</span><span class="box">迹</span></div>
@@ -2703,7 +2889,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">上一课你说的那件老物件，是你们家传下来的吗？它有多少年的历史？</p><p class="en">Was the old thing you talked about last unit something your family passed down? How many years of history does it have?</p>
 <p class="zh">你家里的大人做什么工作？说一说他们一天做些什么。</p><p class="en">What work do the adults in your family do? Say what their day is like.</p>
 <p class="zh">你长大了想做什么？为什么想做这个？</p><p class="en">What do you want to do when you grow up, and why that?</p>
-<p class="zh">从本课<ruby>词<rt>cí</rt></ruby><ruby>汇<rt>huì</rt></ruby>中任选三个，口头说说你对学习<ruby>规<rt>guī</rt></ruby>划或第一份<ruby>兼<rt>jiān</rt></ruby>职的想法。</p><p class="en">Pick three words above and share your thoughts on study planning or a first part-time job.</p>
+<p class="zh">从本课<ruby>词<rt>cí</rt></ruby><ruby>汇<rt>huì</rt></ruby>中任选三个，口头说说你对学习<ruby>规<rt>guī</rt></ruby>划或第一份兼职的想法。</p><p class="en">Pick three words above and share your thoughts on study planning or a first part-time job.</p>
 <p class="zh">读上一课的课文，找出王老师写的四个朝代，写下来。</p><p class="en">Read the last unit&#x27;s text; find the four dynasties Ms Wang writes down, and write them out.</p></div>
 <div class="block recite"><h2><ruby>诵<rt>sòng</rt></ruby>读 / Recite</h2>
 <h3>冬夜读书<ruby>示<rt>shì</rt></ruby>子聿 · Written for My Son Ziyu, Reading on a Winter Night</h3>
@@ -2716,9 +2902,9 @@ table.lexicon td { font-size: 1.05rem; }
 <h3>跟着读 / Read along</h3>
 <p class="zh">“少壮”是什么时候？“老”是什么时候？中间那些年，人在做什么？</p><p class="en">When is 少壮, and when is 老? What is a person doing in all the years between?</p>
 <p class="zh">“纸上得来”和“躬行”，哪一个是读书，哪一个是做事？</p><p class="en">Of 纸上得来 and 躬行, which one is reading and which one is doing?</p>
-<p class="zh">读三遍：第一遍读出冬夜静思的<ruby>沉<rt>chén</rt></ruby><ruby>稳<rt>wěn</rt></ruby>；第二遍<ruby>重<rt>zhòng</rt></ruby>读“纸上”“躬行”；第三遍试着<ruby>脱<rt>tuō</rt></ruby><ruby>稿<rt>gǎo</rt></ruby><ruby>背<rt>bèi</rt></ruby>诵。</p><p class="en">Read three times: calmly to reflect a quiet winter study night; emphasise 纸上 and 躬行; recite from memory on the third.</p>
+<p class="zh">读三遍：第一遍读出冬夜静思的<ruby>沉<rt>chén</rt></ruby><ruby>稳<rt>wěn</rt></ruby>；第二遍重读“纸上”“躬行”；第三遍试着<ruby>脱<rt>tuō</rt></ruby><ruby>稿<rt>gǎo</rt></ruby><ruby>背<rt>bèi</rt></ruby>诵。</p><p class="en">Read three times: calmly to reflect a quiet winter study night; emphasise 纸上 and 躬行; recite from memory on the third.</p>
 <h3>想一想 / Think about it</h3>
-<p class="zh">陆游写这首<ruby>诗<rt>shī</rt></ruby>的时候，是一个老人在冬天的晚上写给自己儿子的。他没有说“你要用功”，他说的是“我做了一<ruby>辈<rt>bèi</rt></ruby>子，我知道”。想一想：同样一<ruby>句<rt>jù</rt></ruby>话，老师说和一个做过的人说，为什么不一样？再想一想你自己会的一件事——骑车、做饭、打球——你是在纸上学会的，还是做出来的？</p><p class="en">Lu You wrote this on a winter night as an old man, for his own son. He does not say &#x27;work harder&#x27;; he says &#x27;I have done it all my life, and I know&#x27;. Think about why the same sentence lands differently from a teacher and from someone who has done the thing. Then think of something you can do — ride a bike, cook, play a sport. Did you learn it off the page, or by doing it?</p></div>
+<p class="zh">陆游写这首<ruby>诗<rt>shī</rt></ruby>的时候，是一个老人在冬天的晚上写给自己儿子的。他没有说“你要用功”，他说的是“我做了一<ruby>辈<rt>bèi</rt></ruby>子，我知道”。想一想：同样一句话，老师说和一个做过的人说，为什么不一样？再想一想你自己会的一件事——骑车、做饭、打球——你是在纸上学会的，还是做出来的？</p><p class="en">Lu You wrote this on a winter night as an old man, for his own son. He does not say &#x27;work harder&#x27;; he says &#x27;I have done it all my life, and I know&#x27;. Think about why the same sentence lands differently from a teacher and from someone who has done the thing. Then think of something you can do — ride a bike, cook, play a sport. Did you learn it off the page, or by doing it?</p></div>
 <div class="block characters_core"><h2>写字 / Characters</h2>
 <div class="cards">
 <div class="card">
@@ -2946,7 +3132,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">书店店长：您好！</p>
 <p class="zh">我叫明明，今年十五岁，在中文学校学习中文。我在书店门口看到了你们的招聘启事，想申请周末店员这份工作。</p>
 <p class="zh">启事上说，这份工作要会说中文和英文，做事认真，能和人合作。我还把我的简历放在信里了。我想从三个方面，说一说我为什么适合这份工作。</p>
-<p class="zh">第一，我学过什么：我学了很多年中文，也学英文，能用中英文和客人<ruby>沟<rt>gōu</rt></ruby>通。第二，我做过什么：以前我常常在妈妈的店里帮忙，知道怎么跟客人说话，怎么找钱。第三，我会做什么：我读书读得快，也会用电脑，书放在哪里，我很快就能记住。</p>
+<p class="zh">第一，我学过什么：我学了很多年中文，也学英文，能用中英文和客人沟通。第二，我做过什么：以前我常常在妈妈的店里帮忙，知道怎么跟客人说话，怎么找钱。第三，我会做什么：我读书读得快，也会用电脑，书放在哪里，我很快就能记住。</p>
 <p class="zh">虽然我没有在书店工作过，经验不多，但是经验是自己做出来的，只要有人教我，我就会认真地学。我知道书店不是大公司，每个人要做很多事，从整理书架到打扫书店，我都愿意做。我踢过一年足球，在球队里学会了怎么和别人合作。</p>
 <p class="zh">我想在书店工作，是因为我觉得书店不只是卖书的地方，也是让人找到好书、知道新想法的地方。我还不知道将来选择什么职业，往哪个方向走，但是我想先在书店学一学。</p>
 <p class="zh">我觉得找工作是双向的：你适合它，它也要适合你。我很喜欢书，也喜欢帮别人找到想看的书，所以我觉得这份工作适合我。星期六我上午有中文课，十二点下课，一点上班，赶得上；星期天上午十点到下午四点，我也可以来。薪水不是我最在意的，我更想学东西。</p>
@@ -2960,7 +3146,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">4. 明明说他经验不多。他是怎么说“经验”的？</p><p class="en">Mingming says he has little experience. How does he describe where experience comes from?</p>
 <p class="zh">5. “你适合它，它也要适合你”是什么意思？你同意吗？</p><p class="en">What does &#x27;you suit it and it has to suit you&#x27; mean? Do you agree?</p></div>
 <div class="block culture"><h2>文化 / Culture</h2>
-<p class="zh">在中国传统文化里，读书与做事常被看成一件事的两面。古代国家通过“科<ruby>举<rt>jǔ</rt></ruby>”<ruby>考<rt>kǎo</rt></ruby>试选<ruby>拔<rt>bá</rt></ruby>人才，无论<ruby>贫<rt>pín</rt></ruby><ruby>富<rt>fù</rt></ruby>都可以应考，<ruby>农<rt>nóng</rt></ruby>家子弟只要书读得好就有机会做<ruby>官<rt>guān</rt></ruby>——不过当时不<ruby>许<rt>xǔ</rt></ruby>女<ruby>性<rt>xìng</rt></ruby>参加。考中第一名的人叫“<ruby>状<rt>zhuàng</rt></ruby>元”。古人常说“十年<ruby>寒<rt>hán</rt></ruby><ruby>窗<rt>chuāng</rt></ruby>”，<ruby>形<rt>xíng</rt></ruby><ruby>容<rt>róng</rt></ruby>一个人为了几天的考试<ruby>苦<rt>kǔ</rt></ruby>读十年。科举虽已废除，但重视教<ruby>育<rt>yù</rt></ruby>的传统<ruby>延<rt>yán</rt></ruby><ruby>续<rt>xù</rt></ruby>到了今天的“高考”。相比之下，澳大利亚没有全国统一的高考，十二年级一整年的平时成<ruby>绩<rt>jì</rt></ruby>和考试都会计入<ruby>总<rt>zǒng</rt></ruby>分；除了上大学，不少人还会选择学习一门实用手艺。在澳大利亚的很多<ruby>华<rt>huá</rt></ruby>人家<ruby>庭<rt>tíng</rt></ruby>里，大人也还是这样想：书读好了，路就开了。无论哪种道路，<ruby>踏<rt>tà</rt></ruby>实学习、不<ruby>断<rt>duàn</rt></ruby>提<ruby>升<rt>shēng</rt></ruby>自己，始终是走向未来的底气。</p>
+<p class="zh">在中国传统文化里，读书与做事常被看成一件事的两面。古代国家通过“科<ruby>举<rt>jǔ</rt></ruby>”<ruby>考<rt>kǎo</rt></ruby>试选<ruby>拔<rt>bá</rt></ruby>人才，无论<ruby>贫<rt>pín</rt></ruby><ruby>富<rt>fù</rt></ruby>都可以应考，<ruby>农<rt>nóng</rt></ruby>家子弟只要书读得好就有机会做<ruby>官<rt>guān</rt></ruby>——不过当时不<ruby>许<rt>xǔ</rt></ruby>女<ruby>性<rt>xìng</rt></ruby>参加。考中第一名的人叫“<ruby>状<rt>zhuàng</rt></ruby>元”。古人常说“十年<ruby>寒<rt>hán</rt></ruby><ruby>窗<rt>chuāng</rt></ruby>”，<ruby>形<rt>xíng</rt></ruby><ruby>容<rt>róng</rt></ruby>一个人为了几天的考试<ruby>苦<rt>kǔ</rt></ruby>读十年。科举虽已废除，但重视教<ruby>育<rt>yù</rt></ruby>的传统<ruby>延<rt>yán</rt></ruby>续到了今天的“高考”。相比之下，澳大利亚没有全国统一的高考，十二年级一整年的平时成<ruby>绩<rt>jì</rt></ruby>和考试都会计入<ruby>总<rt>zǒng</rt></ruby>分；除了上大学，不少人还会选择学习一门实用手艺。在澳大利亚的很多<ruby>华<rt>huá</rt></ruby>人家<ruby>庭<rt>tíng</rt></ruby>里，大人也还是这样想：书读好了，路就开了。无论哪种道路，<ruby>踏<rt>tà</rt></ruby>实学习、不<ruby>断<rt>duàn</rt></ruby>提<ruby>升<rt>shēng</rt></ruby>自己，始终是走向未来的底气。</p>
 <p class="en">In China, study and work have long been two sides of one thing. For centuries the state found the people it needed through a single great examination, the 科举. The remarkable part was that it did not ask whether your family had money: a farming household&#x27;s son could sit it, and if he did well enough he could enter government service. Women were not allowed to sit the imperial examinations. The candidate placed first was the 状元. People spoke of 十年寒窗 — ten years at a desk in a cold little room, all for a handful of days. The examinations were abolished more than a century ago, but what they left is still here: Chinese people take examinations seriously, and still believe that reading opens the road. Today&#x27;s 高考 is sat by enormous numbers every year. In Australia there is no gaokao. Here a whole year of Year 12 work, school assessments and exams together, ends in a single score, and the universities take students according to that score. Plenty of people do not go to university at all, and learn a trade instead. In Chinese households in Australia, many adults still think the same way — get the study right first, and the work will follow. Whichever path one chooses, steady learning and constant self-improvement remain the true foundation for the future.</p>
 <h3>词语</h3>
 <table class="">
@@ -2986,7 +3172,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>女性</span></td><td><span lang="zh-Latn-pinyin">nǚxìng</span></td><td>women; female</td></tr>
 <tr><td><span>手艺</span></td><td><span lang="zh-Latn-pinyin">shǒuyì</span></td><td>a trade, a craft skill</td></tr>
 <tr><td><span>参加</span></td><td><span lang="zh-Latn-pinyin">cānjiā</span></td><td>to take part in</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>口语与书面语 · <ruby>跨<rt>kuà</rt></ruby>文化对比</h3>
+<table class="reg"><tbody><tr><td>口语<br><span class="en">Spoken</span></td><td>李老师，我第一天找错钱了，还好老板没<ruby>凶<rt>xiōng</rt></ruby>我。<br><span class="en">Ms Li, I gave the wrong change on day one—lucky the boss didn&#x27;t yell at me.</span></td></tr><tr><td>书面语<br><span class="en">Written, formal</span></td><td>李老师您好！<ruby>初<rt>chū</rt></ruby>入职场时我因经验不足出现找零<ruby>失<rt>shī</rt></ruby><ruby>误<rt>wù</rt></ruby>，店主<ruby>耐<rt>nài</rt></ruby>心<ruby>指<rt>zhǐ</rt></ruby><ruby>导<rt>dǎo</rt></ruby>了我。<br><span class="en">Dear Ms Li, I made a change error early on due to limited experience, and the owner guided me patiently.</span></td></tr></tbody></table>
+<p>澳大利亚职场常直<ruby>呼<rt>hu</rt></ruby><ruby>其<rt>qí</rt></ruby>名、语气<ruby>随<rt>suí</rt></ruby>意；用中文给师长或未来<ruby>雇<rt>gù</rt></ruby>主发邮件时，宜用“您”“您好”开头，<ruby>结<rt>jié</rt></ruby>尾用“<ruby>敬<rt>jìng</rt></ruby>上”或“祝好”，既礼<ruby>貌<rt>mào</rt></ruby>又不<ruby>僵<rt>jiāng</rt></ruby><ruby>硬<rt>yìng</rt></ruby>。</p><p class="en">Australian part-time workplaces are often first-name and casual; formal Chinese emails to teachers or employers retain 您/您好 and a polite sign-off such as 祝好 or 敬上.</p>
+</div></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
@@ -3028,7 +3219,7 @@ table.lexicon td { font-size: 1.05rem; }
 </div>
 <div class="ex" data-ex="4">
 <div class="exhead">4. 说一说 · 拓展 · <span class="skill">听说</span></div>
-<p class="zh">现在你是第2题里的<ruby>陈<rt>chén</rt></ruby>店长。你给<ruby>另<rt>lìng</rt></ruby>一个要来面试的学生小红打电话，说面试改了时间，可是她没有接。给她留<ruby>言<rt>yán</rt></ruby>：说话要客气、<ruby>清<rt>qīng</rt></ruby><ruby>楚<rt>chu</rt></ruby>，要用“请”，时间要说得<ruby>准<rt>zhǔn</rt></ruby><ruby>确<rt>què</rt></ruby>。</p><p class="en">Now you are the manager from item 2. You ring another applicant, Xiaohong, to say the interview time has changed, but she does not answer. Leave her a voicemail: be polite and clear, use 请, and give the times exactly.</p>
+<p class="zh">现在你是第2题里的<ruby>陈<rt>chén</rt></ruby>店长。你给<ruby>另<rt>lìng</rt></ruby>一个要来面试的学生小红打电话，说面试改了时间，可是她没有接。给她留<ruby>言<rt>yán</rt></ruby>：说话要客气、清楚，要用“请”，时间要说得<ruby>准<rt>zhǔn</rt></ruby><ruby>确<rt>què</rt></ruby>。</p><p class="en">Now you are the manager from item 2. You ring another applicant, Xiaohong, to say the interview time has changed, but she does not answer. Leave her a voicemail: be polite and clear, use 请, and give the times exactly.</p>
 <p class="stem">· ……你好！我是……</p>
 <p class="stem">· 我们本来约好……，可是……，所以……</p>
 <p class="stem">· 来的时候，请……</p>
@@ -3121,7 +3312,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="stem">二、先问好：“店长您好！”等对方请你坐，再坐下。</p>
 <p class="stem">三、把简历给对方的时候，用两只手，字朝着对方，这样对方马上就能看。</p>
 <p class="stem">四、回答问题的时候，眼睛看着对方，说话不要太快。不知道的事，不要<ruby>乱<rt>luàn</rt></ruby>说，可以说：“这个我还不太<ruby>清<rt>qīng</rt></ruby><ruby>楚<rt>chu</rt></ruby>，不过我愿意学。”</p>
-<p class="stem">五、在澳大利亚，面试的人常常会和你<ruby>握<rt>wò</rt></ruby>手，叫你的名字；在中国，<ruby>称<rt>chēng</rt></ruby><ruby>呼<rt>hu</rt></ruby>对方的时候，更常用“您”和对方的职务，比如“<ruby>陈<rt>chén</rt></ruby>店长”。两个地方一样的是：要<ruby>准<rt>zhǔn</rt></ruby>时，要有礼<ruby>貌<rt>mào</rt></ruby>。</p>
+<p class="stem">五、在澳大利亚，面试的人常常会和你<ruby>握<rt>wò</rt></ruby>手，叫你的名字；在中国，<ruby>称<rt>chēng</rt></ruby>呼对方的时候，更常用“您”和对方的职务，比如“<ruby>陈<rt>chén</rt></ruby>店长”。两个地方一样的是：要<ruby>准<rt>zhǔn</rt></ruby>时，要有礼<ruby>貌<rt>mào</rt></ruby>。</p>
 <p class="stem">六、最后别<ruby>忘<rt>wàng</rt></ruby>了说：“谢谢您给我这个机会。”</p>
 <p class="stem">? 进了房间以后，什么时候可以坐下？</p>
 <p class="stem">? 把简历给店长的时候，要怎么给？为什么要这样给？</p>
@@ -3139,15 +3330,15 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="ex" data-ex="13">
 <div class="exhead">13. 写一写 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">帮小东改简历。店长看一份简历，只用半分钟，所以每一句都要短，要说出做过的事。先看小东写的话，再看他真正做过的事，把每一句改成合适的简历句子。</p><p class="en">Fix Xiaodong’s résumé. A manager spends half a minute on each one, so every line must be short and say something he has really done. Read what he wrote, then what he tells you, and rewrite each line for a résumé.</p>
-<p class="stem">· 小东写的：我觉得我很会整理东西。　小东说：“去年，每个星期三中午，我都在学校图书馆，把同学还回来的书放回书架上。”</p>
+<p class="stem">· 小东写的：我觉得我很会整理东西。<br>小东说：“去年，每个星期三中午，我都在学校图书馆，把同学还回来的书放回书架上。”</p>
 <div class="wline"></div>
-<p class="stem">· 小东写的：我这个人从来不<ruby>迟<rt>chí</rt></ruby>到！　小东说：“我在学校足球队两年了。比赛常常在早上八点，我每次都赶在八点以前到。”</p>
+<p class="stem">· 小东写的：我这个人从来不<ruby>迟<rt>chí</rt></ruby>到！<br>小东说：“我在学校足球队两年了。比赛常常在早上八点，我每次都赶在八点以前到。”</p>
 <div class="wline"></div>
-<p class="stem">· 小东写的：什么工作我都能做。　小东说：“爸爸的公司忙的时候，我用电脑帮他做过几张简单的<ruby>表<rt>biǎo</rt></ruby>格。”</p>
+<p class="stem">· 小东写的：什么工作我都能做。<br>小东说：“爸爸的公司忙的时候，我用电脑帮他做过几张简单的<ruby>表<rt>biǎo</rt></ruby>格。”</p>
 <div class="wline"></div>
-<p class="stem">· 小东写的：虽说我没打过工，可是我很会卖东西。　小东说：“中秋节学校有活动，我和两个同学一起卖月饼，一天就卖了三百块。”</p>
+<p class="stem">· 小东写的：虽说我没打过工，可是我很会卖东西。<br>小东说：“中秋节学校有活动，我和两个同学一起卖月饼，一天就卖了三百块。”</p>
 <div class="wline"></div>
-<p class="stem">· 小东写的：我的中文还可以吧。　小东说：“我常常用中文给外公写信，他都看得懂。”</p>
+<p class="stem">· 小东写的：我的中文还可以吧。<br>小东说：“我常常用中文给外公写信，他都看得懂。”</p>
 <div class="wline"></div>
 </div>
 <div class="ex" data-ex="14">
@@ -3260,7 +3451,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>想一想：看了你的广告的家长，最可能问哪三个问题？写下来，每个问题后面写一句你的回答。</td><td>Think about the three questions a parent who reads your advertisement is most likely to ask. Write them down, each with a one-sentence answer.</td></tr>
 <tr><td>4</td><td>一个家长看了你的广告，发电子邮件说想让孩子跟你学。给这个家长写回信（六到八句），回答第三天的三个问题。</td><td>A parent has emailed to say their child would like to learn with you. Write a reply (six to eight sentences) that answers the three questions from day 3.</td></tr>
 <tr><td>5</td><td>读一读第四天的回信，自己改一改：称呼、日期和结尾对不对？有没有说得不客气的地方？改好以后，再写一遍。</td><td>Reread your day 4 reply and correct it yourself: are the greeting, date and closing right? Is anything impolite? Then write out the corrected version.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本单元的练习可以自己完成。想和家人一起练，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、聊一聊。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2>拓展 / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>简</span></div><div class="pinyin" lang="zh-Latn-pinyin">jiǎn</div><div>a bamboo slip; simple</div><div class="meta">部首 <span class="part" data-part="1">⺮</span> <ruby>竹<rt>zhú</rt></ruby>字头</div>
@@ -3306,16 +3498,16 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="en">We&#x27;ve worked two hours — let&#x27;s take a break.</p>
 </div>
 </div>
-<h3>拓展阅读 · 邮件：我的第一份兼职感想</h3>
+<h3>拓展阅读 · 邮件：我的第一份兼职感想 <span class="en">Email: Reflections on My First Part-Time Job</span></h3>
 <p class="zh">发件人：陈明亮｜收件人：李老师（职业规划<ruby>顾<rt>gù</rt></ruby>问）｜日期：五月十一日｜主题：第一份兼职工作六周小结</p>
 <p class="zh">李老师：</p>
 <p class="zh">您好！前<ruby>阵<rt>zhèn</rt></ruby>子按您的建议，我写了一份简单的简历，<ruby>填<rt>tián</rt></ruby>好表格，申请了街角面包店的周六下午兼职，现在已经工作六个星期了，想跟您汇报一下近<ruby>况<rt>kuàng</rt></ruby>。</p>
 <p class="zh">面试时只有三个问题，最后一个至今<ruby>印<rt>yìn</rt></ruby><ruby>象<rt>xiàng</rt></ruby>很<ruby>深<rt>shēn</rt></ruby>：“客人问你不知道的东西，怎么办？”我回答：“我去问会的人。”老板点点头说：“对了。不会可以学，不问才容<ruby>易<rt>yì</rt></ruby>出错。”</p>
 <p class="zh">第一天上班，我以为只要把面包<ruby>递<rt>dì</rt></ruby>给客人就行，结果一半问题都答不上来。有位客人赶时间，我一急，还多找了十块钱。好在老板没有责怪我，只说了四个字：“再算一遍。”下班回家累得一句话都不想说，但我晚上把店里的<ruby>货<rt>huò</rt></ruby>品和做事的顺<ruby>序<rt>xù</rt></ruby>认真整理了一遍，第二个星期六再去，明<ruby>显<rt>xiǎn</rt></ruby>顺手多了。</p>
 <p class="zh">上星期我<ruby>领<rt>lǐng</rt></ruby>到了第一份工资。这笔收入虽然不多，<ruby>却<rt>què</rt></ruby>是靠自己双手<ruby>挣<rt>zhēng</rt></ruby>来的。我给奶奶看时，她说：“这是你自己的钱。”这六周让我真正明白，书本上学到的和工作里要用的确实不一样，但只要<ruby>肯<rt>kěn</rt></ruby>问、肯回想总结，就能慢慢跟上。</p>
-<p class="zh">下周二课间我可以把工作日志带给您看吗？谢谢老师一直以来的<ruby>指<rt>zhǐ</rt></ruby><ruby>导<rt>dǎo</rt></ruby>！</p>
+<p class="zh">下周二课间我可以把工作日志带给您看吗？谢谢老师一直以来的指导！</p>
 <p class="zh">祝好！</p>
-<p class="zh">学生 陈明亮　<ruby>敬<rt>jìng</rt></ruby>上</p>
+<p class="zh">学生 陈明亮　敬上</p>
 <p class="endtext">阅读完 · End of reading</p>
 <h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 陈明亮是通过什么步<ruby>骤<rt>zhòu</rt></ruby>得到这份兼职的？邮件有没有提到他每周工作多少小时？</p><p class="en">What steps did Chen Mingliang take to get this part-time job? Does the email say how many hours a week he works?</p>
@@ -3323,16 +3515,60 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">3. 六周下来，陈明亮对“书本”和“工作”有了什么新的体会？</p><p class="en">After six weeks, what new insight did he gain about classroom learning versus real work?</p>
 <p class="zh">4. 这封邮件里哪些用语体现了学生对老师的礼貌和<ruby>尊<rt>zūn</rt></ruby>重？（提示：找称呼和结尾。）</p><p class="en">Which expressions in the email show politeness and respect from a student to a teacher?</p>
 <h3>写一写 / Writing</h3>
-<p class="zh">就一次你在课外完成的实<ruby>践<rt>jiàn</rt></ruby>经历（兼职、义工或社团管理），给十年级升学与职业<ruby>辅<rt>fǔ</rt></ruby>导老师提交一份简短报告（250—300字）：说明任务<ruby>内<rt>nèi</rt></ruby>容与时间，比较“<ruby>初<rt>chū</rt></ruby>上手时”与“<ruby>熟<rt>shú</rt></ruby>练后”的表现变化，总结两<ruby>项<rt>xiàng</rt></ruby>书本上学不到的职场技能，再给学弟学妹提一点建议。</p><p class="en">Write an informative and evaluative report (250–300 characters) for the Year 10 Careers Coordinator about a real-world experience (part-time job, volunteering, or club leadership): describe the role and timeline, compare your performance at the start versus later, highlight two workplace skills not learned in textbooks, and give advice to younger students.</p>
+<p class="zh">就一次你在课外完成的实<ruby>践<rt>jiàn</rt></ruby>经历（兼职、义工或社团管理），给十年级升学与职业<ruby>辅<rt>fǔ</rt></ruby>导老师提交一份简短报告（250—300字）：说明任务<ruby>内<rt>nèi</rt></ruby>容与时间，比较“初上手时”与“<ruby>熟<rt>shú</rt></ruby>练后”的表现变化，总结两<ruby>项<rt>xiàng</rt></ruby>书本上学不到的职场技能，再给学弟学妹提一点建议。</p><p class="en">Write an informative and evaluative report (250–300 characters) for the Year 10 Careers Coordinator about a real-world experience (part-time job, volunteering, or club leadership): describe the role and timeline, compare your performance at the start versus later, highlight two workplace skills not learned in textbooks, and give advice to younger students.</p>
 <ul class="scaffold"><li>关</li><li>于</li><li>…</li><li>…</li><li>实</li><li>践</li><li>经</li><li>历</li><li>的</li><li>报</li><li>告</li><li>
 </li><li>报</li><li>告</li><li>人</li><li>：</li><li>…</li><li>…</li><li> </li><li>/</li><li> </li><li>日</li><li>期</li><li>：</li><li>…</li><li>…</li><li>
 </li><li>一</li><li>、</li><li>实</li><li>践</li><li>背</li><li><ruby>景<rt>jǐng</rt></ruby></li><li>：</li><li>…</li><li>…</li><li>
 </li><li>二</li><li>、</li><li>成</li><li>长</li><li>与</li><li>挑</li><li>战</li><li>：</li><li>起</li><li>初</li><li>…</li><li>…</li><li>后</li><li>来</li><li>…</li><li>…</li><li>
-</li><li>三</li><li>、</li><li>收</li><li><ruby>获<rt>huò</rt></ruby></li><li>与</li><li>建</li><li>议</li><li>：</li><li>这</li><li>次</li><li>经</li><li>历</li><li>教</li><li>会</li><li>我</li><li>…</li><li>…</li></ul></div>
+</li><li>三</li><li>、</li><li>收</li><li><ruby>获<rt>huò</rt></ruby></li><li>与</li><li>建</li><li>议</li><li>：</li><li>这</li><li>次</li><li>经</li><li>历</li><li>教</li><li>会</li><li>我</li><li>…</li><li>…</li></ul>
+<div class="stretch">
+<h3>进<ruby>阶<rt>jiē</rt></ruby>阅读 / Stretch Reading (Optional)</h3>
+<p class="meta">正式建议信 · Formal Proposal Letter</p>
+<h3>关于<ruby>丰<rt>fēng</rt></ruby>富“社区与职场体验周”活动的建议信 <span class="en">Suggestion Letter: Enriching Our Community and Workplace Experience Week</span></h3>
+<p class="zh">尊敬的李校长：</p>
+<p class="zh">您好！我是十年级三班的<ruby>林<rt>lín</rt></ruby>子<ruby>涵<rt>hán</rt></ruby>。写这封信，是希望就本校十年级“社区与职场体验周”提出一点具体建议。</p>
+<p class="zh">去年参加<ruby>模<rt>mó</rt></ruby><ruby>拟<rt>nǐ</rt></ruby>面试时，许多同学反<ruby>映<rt>yìng</rt></ruby>自己对本地常见行业<ruby>缺<rt>quē</rt></ruby><ruby>乏<rt>fá</rt></ruby>直观了解。为此，我提出以下两项<ruby>设<rt>shè</rt></ruby>想：</p>
+<p class="zh">第一，<ruby>邀<rt>yāo</rt></ruby>请校友和周边社区的小店主、图书馆管理员到校举办半小时午间分<ruby>享<rt>xiǎng</rt></ruby>，让同学们听听真实的日常工作内容。</p>
+<p class="zh">第二，与<ruby>墨<rt>mò</rt></ruby><ruby>尔<rt>ěr</rt></ruby>本本地公<ruby>益<rt>yì</rt></ruby>机<ruby>构<rt>gòu</rt></ruby>合作，<ruby>允<rt>yǔn</rt></ruby>许学生在家长同意的前提下，利用周末完成一次半天的志愿跟<ruby>岗<rt>gǎng</rt></ruby>。</p>
+<p class="zh">以上建议<ruby>若<rt>ruò</rt></ruby>能<ruby>采<rt>cǎi</rt></ruby><ruby>纳<rt>nà</rt></ruby>，相信有助于同学们更务实地规划高中选科与未来方向。<ruby>恳<rt>kěn</rt></ruby>请校长在百忙之中<ruby>予<rt>yǔ</rt></ruby>以考<ruby>虑<rt>lǜ</rt></ruby>。</p>
+<p class="zh">此<ruby>致<rt>zhì</rt></ruby></p>
+<p class="zh">敬礼！</p>
+<p class="zh">十年级 林子涵</p>
+<p class="zh">2026年10月15日</p>
+<h3>词语注<ruby>释<rt>shì</rt></ruby> / Glossary</h3>
+<table class="">
+<thead><tr>
+<th>词</th>
+<th>拼音</th>
+<th>English</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr><td><span>模拟面试</span></td><td><span lang="zh-Latn-pinyin">mónǐ miànshì</span></td><td>mock interview</td><td>学校帮助学生练习求职交流的活动。</td></tr>
+<tr><td><span>直观了解</span></td><td><span lang="zh-Latn-pinyin">zhíguān liǎojiě</span></td><td>first-hand understanding</td><td>通过直接接<ruby>触<rt>chù</rt></ruby>而获得的真实认<ruby>识<rt>shi</rt></ruby>。</td></tr>
+<tr><td><span>校友</span></td><td><span lang="zh-Latn-pinyin">xiàoyǒu</span></td><td>alumni</td><td><ruby>曾<rt>céng</rt></ruby>在同一所学校就读的<ruby>毕<rt>bì</rt></ruby>业生。</td></tr>
+<tr><td><span>公益机构</span></td><td><span lang="zh-Latn-pinyin">gōngyì jīgòu</span></td><td>non-profit / charity organisation</td><td>以服务社区而非营利为目标的机构。</td></tr>
+<tr><td><span>跟岗</span></td><td><span lang="zh-Latn-pinyin">gēngǎng</span></td><td>job shadowing</td><td>跟随在职人员体验实<ruby>际<rt>jì</rt></ruby>工作流<ruby>程<rt>chéng</rt></ruby>。</td></tr>
+<tr><td><span>务实</span></td><td><span lang="zh-Latn-pinyin">wùshí</span></td><td>pragmatic; practical</td><td>脚踏实地、结合实际情况做决定。</td></tr>
+</tbody></table>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
+<p class="zh">1. 林子涵在给李校长的正式信中提出了哪两项具体建议？</p><p class="en">What two concrete proposals does Lin Zihan present in the formal letter to Principal Li?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">2. 这封信的称呼、正文分段以及“此致／敬礼！”的结尾体现了哪些正式中文书信格式？</p><p class="en">How do the salutation, structured paragraphs and &#x27;此致 / 敬礼！&#x27; closing follow formal Chinese letter conventions?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">3. 如果你是校长，你会先采纳哪一项建议？为什么？需要考虑哪些现实条件？</p><p class="en">If you were the principal, which proposal would you adopt first, and what practical factors would you consider?</p><div class="wline"></div><div class="wline"></div>
+</div></div>
 </section>
 <section class="unit" id="u6" data-unit="6">
 <div class="unitno">第 6 课 · Unit 6</div>
 <h1>跨文化身份 <span class="en">Intercultural Identity</span></h1>
+<div class="block core_sentences">
+<h2>核心<ruby>句<rt>jù</rt></ruby><ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">在多元文化的环境里成长，让我学会从不同角度看问题。</p><p class="en">Growing up in a multicultural environment taught me to see issues from different perspectives.</p>
+<p class="en small">Reflective identity statement with 让 + result.</p>
+<p class="zh">尊重彼此的习惯和背<ruby>景<rt>jǐng</rt></ruby>，是跨文化交流的<ruby>基<rt>jī</rt></ruby><ruby>础<rt>chǔ</rt></ruby>。</p><p class="en">Respecting each other&#x27;s customs and backgrounds is the foundation of intercultural communication.</p>
+<p class="en small">Abstract noun subject + 是……的基础.</p>
+<p class="zh">不管住在哪个国家，我们都为自己的文化身份<ruby>感<rt>gǎn</rt></ruby>到骄傲。</p><p class="en">No matter which country we live in, we are proud of our cultural identity.</p>
+<p class="en small">Expressing pride with 为……感到骄傲.</p>
+</div>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">习</span><span class="box">工</span><span class="box">作</span><span class="box">职</span><span class="box">找</span><span class="box">司</span><span class="box">经</span><span class="box">验</span><span class="box">聘</span><span class="box">薪</span><span class="box">份</span><span class="box">适</span><span class="box">合</span><span class="box">简</span><span class="box">申</span><span class="box">请</span><span class="box">资</span><span class="box">退</span><span class="box">休</span></div>
@@ -3355,7 +3591,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">遍插茱萸少一人</p><p class="py">biàn chā zhū yú shǎo yì rén</p>
 <p class="en">Alone in a distant land, a stranger there, I miss my family all the more on every festival day. From afar I know my brothers climb the heights, each wearing a dogwood sprig — with one person missing. (Note: In Tang usage, 山东 means &#x27;east of Mt Hua&#x27; — Wang Wei&#x27;s home region in modern Shanxi — not modern Shandong Province.)</p>
 <h3>跟着读 / Read along</h3>
-<p class="zh">哪一<ruby>句<rt>jù</rt></ruby>说：每到过节，就更想家里人？</p><p class="en">Which line says that on every festival he misses his family even more?</p>
+<p class="zh">哪一句说：每到过节，就更想家里人？</p><p class="en">Which line says that on every festival he misses his family even more?</p>
 <p class="zh">兄弟们登高的时候，少了谁？</p><p class="en">When the brothers climb the heights, who is missing?</p>
 <p class="zh">读三遍：第一遍放慢节<ruby>奏<rt>zòu</rt></ruby>，读出异乡思亲的<ruby>牵<rt>qiān</rt></ruby><ruby>挂<rt>guà</rt></ruby>；第二遍在“独在”“每逢”处<ruby>停<rt>tíng</rt></ruby><ruby>顿<rt>dùn</rt></ruby>；第三遍试着<ruby>脱<rt>tuō</rt></ruby><ruby>稿<rt>gǎo</rt></ruby><ruby>吟<rt>yín</rt></ruby>诵。</p><p class="en">Read three times: slowly to express longing from afar; pause at 独在 and 每逢; recite from memory on the third.</p>
 <h3>想一想 / Think about it</h3>
@@ -3411,7 +3647,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="pinyin" lang="zh-Latn-pinyin">shǔ</div>
 <div>to belong to</div>
 <div class="meta">12画 · 部首 <span class="part" data-part="1">尸</span> <ruby>尸<rt>shī</rt></ruby>字头</div>
-<p class="zhnote">繁体是“<ruby>屬<rt>shǔ</rt></ruby>”。“属于”说的是你是哪一边的；“<ruby>归<rt>guī</rt></ruby>属<ruby>感<rt>gǎn</rt></ruby>”是觉得自己是这里的一分子。</p>
+<p class="zhnote">繁体是“<ruby>屬<rt>shǔ</rt></ruby>”。“属于”说的是你是哪一边的；“<ruby>归<rt>guī</rt></ruby>属感”是觉得自己是这里的一分子。</p>
 <p class="en small">属 (traditional 屬): 属于 is to belong to; 归属感 is the feeling of being part of a place.</p>
 <div class="small"><span><span>属于</span> <span lang="zh-Latn-pinyin">shǔyú</span></span> to belong to<br><span><span>家属</span> <span lang="zh-Latn-pinyin">jiāshǔ</span></span> family members</div>
 <p class="zh example">这本书属于图书馆，不是我的。</p><p class="py">Zhè běn shū shǔyú túshūguǎn, bú shì wǒ de.</p>
@@ -3627,7 +3863,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>向</span></td><td><span lang="zh-Latn-pinyin">xiàng</span></td><td>towards; on (in 向…征收: to levy on)</td></tr>
 <tr><td><span>通过</span></td><td><span lang="zh-Latn-pinyin">tōngguò</span></td><td>to pass (a law)</td></tr>
 <tr><td><span>法律</span></td><td><span lang="zh-Latn-pinyin">fǎlǜ</span></td><td>law</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>口语与书面语 · 跨文化对比</h3>
+<table class="reg"><tbody><tr><td>口语<br><span class="en">Spoken</span></td><td>我有两个名字，在学校叫英文的，回家叫中文的。<br><span class="en">I have two names—English at school, Chinese at home.</span></td></tr><tr><td>书面语<br><span class="en">Written, formal</span></td><td>在跨文化成长环境中，中英文姓名共同<ruby>构<rt>gòu</rt></ruby>成了我的双重文化身份。<br><span class="en">Growing up across cultures, my Chinese and English names together shape my bicultural identity.</span></td></tr></tbody></table>
+<p>墨尔本多元文化校园里，越来越多同学会主动教老师<ruby>正<rt>zhèng</rt></ruby><ruby>确<rt>què</rt></ruby>读自己的本名；中文里“<ruby>辈<rt>bèi</rt></ruby>分字”和名字<ruby>寓<rt>yù</rt></ruby>意更是家<ruby>庭<rt>tíng</rt></ruby>跨代联系的<ruby>缩<rt>suō</rt></ruby>影。</p><p class="en">Across multicultural Melbourne schools, more and more students show their teachers how to say their heritage name correctly; in Chinese, generational characters and the meaning of a name also reflect the ties between generations.</p>
+</div></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
@@ -3660,7 +3901,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="exhead">4. 读一读，答一答 · 核心 · <span class="skill">读写</span></div>
 <p class="zh">有的词语，英文里没有一样的说法。读一读这篇短文，用完整的中文句子回答问题。</p><p class="en">Some expressions have no English equivalent. Read this short text and answer in full Chinese sentences.</p>
 <p class="stem">【短文《<ruby>落<rt>luò</rt></ruby><ruby>叶<rt>yè</rt></ruby>归根和落地生根》】</p>
-<p class="stem">“落叶归根”说的是：树叶落下来，回到树根旁边。以前，很多到外国做工的中国人，心里想的就是这四个字：在外面<ruby>辛<rt>xīn</rt></ruby><ruby>苦<rt>kǔ</rt></ruby>一<ruby>辈<rt>bèi</rt></ruby>子，老了一定要回到家乡去。</p>
+<p class="stem">“落叶归根”说的是：树叶落下来，回到树根旁边。以前，很多到外国做工的中国人，心里想的就是这四个字：在外面<ruby>辛<rt>xīn</rt></ruby><ruby>苦<rt>kǔ</rt></ruby>一辈子，老了一定要回到家乡去。</p>
 <p class="stem">后来，在外国住下来的人越来越多，他们的孩子在那里出生、上学、工作。大家开始说另一句话：“落地生根”。种子落到哪里，就在哪里长出根来。</p>
 <p class="stem">这不是<ruby>忘<rt>wàng</rt></ruby>了家乡，而是把家乡带到了新的地方：家里说的话、过年吃的菜，都跟着人一起，在新的土地上长了出来。</p>
 <p class="stem">? “落叶归根”里的“根”<ruby>指<rt>zhǐ</rt></ruby>的是什么？</p>
@@ -3836,7 +4077,7 @@ table.lexicon td { font-size: 1.05rem; }
 </div>
 <div class="ex" data-ex="20">
 <div class="exhead">20. 写一写 · 拓展 · <span class="skill">读写</span></div>
-<p class="zh">写完第19题的文章，先自己<ruby>检<rt>jiǎn</rt></ruby>查。下面每一句都有一个写错的字，找出来改<ruby>正<rt>zhèng</rt></ruby>。再用同样的办法查一遍你的文章：特别看“的、得、地”“在、再”“字、子”。</p><p class="en">When you have written your item 19 article, check it yourself. Each sentence below has one wrong character: find it and correct it. Then check your own article the same way, looking especially at 的/得/地, 在/再 and 字/子.</p>
+<p class="zh">写完第19题的文章，先自己<ruby>检<rt>jiǎn</rt></ruby>查。下面每一句都有一个写错的字，找出来改正。再用同样的办法查一遍你的文章：特别看“的、得、地”“在、再”“字、子”。</p><p class="en">When you have written your item 19 article, check it yourself. Each sentence below has one wrong character: find it and correct it. Then check your own article the same way, looking especially at 的/得/地, 在/再 and 字/子.</p>
 <p class="stem">· 我的名子是奶奶给我起的。</p>
 <div class="wline"></div>
 <p class="stem">· 我以后还会再中文学校学中文。</p>
@@ -3890,7 +4131,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>用第二天的树写三句话，每条根一句：为什么它是你的根？</td><td>Using your day 2 tree, write three sentences, one per root: why is it one of your roots?</td></tr>
 <tr><td>4</td><td>给第12题的读者来信写一<ruby>封<rt>fēng</rt></ruby>回信（八到十句）：先说你同意或者不同意哪一点，再说理由，最后说你自己的办法。</td><td>Write a reply (eight to ten sentences) to the reader&#x27;s letter in item 12: say which point you agree or disagree with, give reasons, and end with your own suggestion.</td></tr>
 <tr><td>5</td><td>给第四天的回信加两句：如果你是写信人的孩子，你会怎么想？加好以后再读一遍，看看<ruby>称<rt>chēng</rt></ruby><ruby>呼<rt>hu</rt></ruby>、日期和结尾对不对。</td><td>Add two sentences to your day 4 reply: if you were the letter writer&#x27;s child, how would you feel? Then read it through and check that the greeting, date and closing are right.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本单元的练习可以自己完成。想和家人一起练，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、聊一聊。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2>拓展 / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>裔</span></div><div class="pinyin" lang="zh-Latn-pinyin">yì</div><div>a descendant</div><div class="meta">部首 <span class="part" data-part="1">衣</span> 衣字头</div>
@@ -3936,7 +4178,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="en">I was born here, and so this is my home too.</p>
 </div>
 </div>
-<h3>拓展阅读 · 校刊专访：一个名字，两条根</h3>
+<h3>拓展阅读 · 校刊专访：一个名字，两条根 <span class="en">School Magazine Interview: One Name, Two Roots</span></h3>
 <p class="zh">受访者：十年级学生周同学｜采访：校刊记者</p>
 <p class="zh">问：你在学校和在家里用的是同一个名字吗？</p>
 <p class="zh">答：是的。我叫周望远，上学第一天就用这个名字，从来没有<ruby>换<rt>huàn</rt></ruby>过。名字是祖父起的，三个字里，中间那个“望”字是他对我的<ruby>盼<rt>pàn</rt></ruby>望。</p>
@@ -3950,21 +4192,59 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">答：我先慢慢念一遍，再告诉他们“远”是“远方”的“远”。上周一位转学生听完，认真地说：“再来一次，我想学对。”那一<ruby>刻<rt>kè</rt></ruby>我觉得，在澳大利亚长大和记得自己从哪里来，一点儿也不<ruby>冲<rt>chōng</rt></ruby><ruby>突<rt>tū</rt></ruby>。</p>
 <p class="endtext">阅读完 · End of reading</p>
 <h3>阅读问题 / Questions about the reading</h3>
-<p class="zh">1. </p><p class="en"></p>
-<p class="zh">2. </p><p class="en"></p>
-<p class="zh">3. </p><p class="en"></p>
-<p class="zh">4. </p><p class="en"></p>
+<p class="zh">1. 周望远的名字是谁起的？“望”字表示什么？</p><p class="en">Who chose Zhou Wangyuan&#x27;s name, and what does the character 望 express?</p>
+<p class="zh">2. 刚上学时发生了什么事？爷爷听了以后说了什么？</p><p class="en">What happened when he first started school, and what did his grandfather say?</p>
+<p class="zh">3. 他为什么最后没有取英文名？他怎么看取英文名的朋友？</p><p class="en">Why did he not take an English name in the end, and how does he see friends who do?</p>
+<p class="zh">4. 爷爷说“名字丢了，就很难找回来”，你同意吗？为什么？</p><p class="en">His grandfather says a lost name is hard to get back. Do you agree? Why?</p>
 <h3>写一写 / Writing</h3>
-<p class="zh">在双语青少年论<ruby>坛<rt>tán</rt></ruby>发一篇<ruby>帖<rt>tiē</rt></ruby>文（260—320字）：分<ruby>享<rt>xiǎng</rt></ruby>一件体现你家<ruby>庭<rt>tíng</rt></ruby>文化背景的物<ruby>品<rt>pǐn</rt></ruby>、习俗或语言习惯，描述它在学校与家庭之间带来的真实<ruby>困<rt>kùn</rt></ruby><ruby>惑<rt>huò</rt></ruby>或骄傲，最后向网友提出一个开放式问题，<ruby>邀<rt>yāo</rt></ruby>请大家留言讨论。</p><p class="en">Write a reflective forum post (260–320 characters) for a bilingual Australian-Chinese youth community: share an object, custom or language habit reflecting your family background, describe a real moment of tension or pride between school and home, and end with an open question inviting comments.</p>
+<p class="zh">在双语青少年论<ruby>坛<rt>tán</rt></ruby>发一篇<ruby>帖<rt>tiē</rt></ruby>文（260—320字）：分<ruby>享<rt>xiǎng</rt></ruby>一件体现你家庭文化背景的物<ruby>品<rt>pǐn</rt></ruby>、习俗或语言习惯，描述它在学校与家庭之间带来的真实<ruby>困<rt>kùn</rt></ruby><ruby>惑<rt>huò</rt></ruby>或骄傲，最后向网友提出一个开放式问题，<ruby>邀<rt>yāo</rt></ruby>请大家留言讨论。</p><p class="en">Write a reflective forum post (260–320 characters) for a bilingual Australian-Chinese youth community: share an object, custom or language habit reflecting your family background, describe a real moment of tension or pride between school and home, and end with an open question inviting comments.</p>
 <ul class="scaffold"><li>[</li><li>论</li><li>坛</li><li>板</li><li>块</li><li>：</li><li>双</li><li>语</li><li>生</li><li>活</li><li>]</li><li> </li><li>/</li><li> </li><li>标</li><li>题</li><li>：</li><li>…</li><li>…</li><li> </li><li>/</li><li> </li><li>发</li><li>帖</li><li>人</li><li>：</li><li>…</li><li>…</li><li>
 </li><li>大</li><li>家</li><li>有</li><li>没</li><li>有</li><li>过</li><li>这</li><li>样</li><li>的</li><li>时</li><li>刻</li><li>：</li><li>…</li><li>…</li><li>？</li><li>
 </li><li>在</li><li>我</li><li>们</li><li>家</li><li>，</li><li>…</li><li>…</li><li>一</li><li>直</li><li>是</li><li>…</li><li>…</li><li>
 </li><li>以</li><li>前</li><li>我</li><li>有</li><li>时</li><li>会</li><li>觉</li><li>得</li><li>…</li><li>…</li><li>，</li><li>但</li><li>现</li><li>在</li><li>我</li><li>更</li><li>觉</li><li>得</li><li>…</li><li>…</li><li>
-</li><li>你</li><li>们</li><li>家</li><li>有</li><li>类</li><li><ruby>似<rt>sì</rt></ruby></li><li>的</li><li>“</li><li>文</li><li>化</li><li><ruby>密<rt>mì</rt></ruby></li><li>码</li><li>”</li><li>吗</li><li>？</li><li>欢</li><li><ruby>迎<rt>yíng</rt></ruby></li><li>在</li><li>评</li><li>论</li><li>区</li><li>聊</li><li>聊</li><li>！</li></ul></div>
+</li><li>你</li><li>们</li><li>家</li><li>有</li><li>类</li><li><ruby>似<rt>sì</rt></ruby></li><li>的</li><li>“</li><li>文</li><li>化</li><li><ruby>密<rt>mì</rt></ruby></li><li>码</li><li>”</li><li>吗</li><li>？</li><li>欢</li><li><ruby>迎<rt>yíng</rt></ruby></li><li>在</li><li>评</li><li>论</li><li>区</li><li>聊</li><li>聊</li><li>！</li></ul>
+<div class="stretch">
+<h3>进<ruby>阶<rt>jiē</rt></ruby>阅读 / Stretch Reading (Optional)</h3>
+<p class="meta">论坛帖文 · Reflective Forum Post</p>
+<h3>从不敢打开饭<ruby>盒<rt>hé</rt></ruby>到朋友求带饭：<ruby>梅<rt>méi</rt></ruby>菜肉包教会我的事 <span class="en">From Hiding My Lunchbox to Friends Asking for Buns: What Steamed Pork Buns Taught Me</span></h3>
+<p class="zh">兄弟姐妹们，你们有没有在学校打开饭盒的<ruby>瞬<rt>shùn</rt></ruby>间突然<ruby>犹<rt>yóu</rt></ruby><ruby>豫<rt>yù</rt></ruby>过？</p>
+<p class="zh">我上小学时天天带奶奶包的梅菜肉包，结果有次被同桌<ruby>盯<rt>dīng</rt></ruby>了半天，小<ruby>声<rt>shēng</rt></ruby>问：“这黑黑的是什么？”那天回家我就跟妈说：“明天给我换火腿三明<ruby>治<rt>zhì</rt></ruby>吧。”</p>
+<p class="zh"><ruby>奇<rt>qí</rt></ruby>怪的是，上了十年级，我反而开始<ruby>馋<rt>chán</rt></ruby>那一口咸香。上周六我第一次拉着奶奶教我<ruby>揉<rt>róu</rt></ruby>面，<ruby>蒸<rt>zhēng</rt></ruby>出来<ruby>歪<rt>wāi</rt></ruby>歪<ruby>扭<rt>niǔ</rt></ruby>扭，发到朋友群里，结果好几个同学留言问我能不能带一个去学校<ruby>尝<rt>cháng</rt></ruby>尝。</p>
+<p class="zh"><ruby>原<rt>yuán</rt></ruby>来以前<ruby>纠<rt>jiū</rt></ruby>结的“不一样”，长大一点才发现<ruby>挺<rt>tǐng</rt></ruby><ruby>酷<rt>kù</rt></ruby>的。你们家有没有哪样食物或者习惯，让你从“不好意思”变成“真香”的？评论区聊聊！</p>
+<h3>词语<ruby>注<rt>zhù</rt></ruby>释 / Glossary</h3>
+<table class="">
+<thead><tr>
+<th>词</th>
+<th>拼音</th>
+<th>English</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr><td><span>犹豫</span></td><td><span lang="zh-Latn-pinyin">yóuyù</span></td><td>to hesitate</td><td>拿不定主意、心里有点纠结。</td></tr>
+<tr><td><span>梅菜肉包</span></td><td><span lang="zh-Latn-pinyin">méicài ròubāo</span></td><td>preserved-vegetable pork bun</td><td>带有<ruby>浓<rt>nóng</rt></ruby><ruby>郁<rt>yù</rt></ruby>咸香<ruby>味<rt>wèi</rt></ruby>道的传统包子。</td></tr>
+<tr><td><span>咸香</span></td><td><span lang="zh-Latn-pinyin">xiánxiāng</span></td><td>savoury and fragrant</td><td><ruby>形<rt>xíng</rt></ruby>容传统家常食物的香气。</td></tr>
+<tr><td><span>歪歪扭扭</span></td><td><span lang="zh-Latn-pinyin">wāiwāi niǔniǔ</span></td><td>crooked; lopsided</td><td>形容第一次学包包子时形<ruby>状<rt>zhuàng</rt></ruby>不够整<ruby>齐<rt>qí</rt></ruby>。</td></tr>
+<tr><td><span>纠结</span></td><td><span lang="zh-Latn-pinyin">jiūjié</span></td><td>conflicted; tangled up</td><td>口语常用词，形容心里反复权<ruby>衡<rt>héng</rt></ruby>或<ruby>尴<rt>gān</rt></ruby><ruby>尬<rt>gà</rt></ruby>。</td></tr>
+<tr><td><span>真香</span></td><td><span lang="zh-Latn-pinyin">zhēn xiāng</span></td><td>turned out to love it (slang)</td><td>网络流行语，指<ruby>态<rt>tài</rt></ruby>度从<ruby>嫌<rt>xián</rt></ruby><ruby>弃<rt>qì</rt></ruby>变成喜爱。</td></tr>
+</tbody></table>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
+<p class="zh">1. 发帖人小学时和十年级时，对奶奶包的梅菜肉包态度发生了怎样的变化？</p><p class="en">How did the poster&#x27;s attitude toward Grandma&#x27;s buns change between primary school and Year 10?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">2. 为什么同学们的留言让发帖人觉得“不一样”<ruby>其<rt>qí</rt></ruby>实挺酷的？</p><p class="en">Why did classmates&#x27; comments help the poster see being &#x27;different&#x27; as something positive?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">3. 这篇论坛帖文用了哪些口语和互动写法，使其不同于正式的说理文章？</p><p class="en">What conversational and interactive features distinguish this forum post from a formal essay?</p><div class="wline"></div><div class="wline"></div>
+</div></div>
 </section>
 <section class="unit" id="u7" data-unit="7">
 <div class="unitno">第 7 课 · Unit 7</div>
 <h1>文学和艺术 <span class="en">Literature &amp; Art</span></h1>
+<div class="block core_sentences">
+<h2>核心句<ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">这首诗通过描<ruby>绘<rt>huì</rt></ruby>雨景，表达了诗人思乡的心情。</p><p class="en">Through describing the rainy scene, this poem expresses the poet&#x27;s homesickness.</p>
+<p class="en small">Literary analysis using 通过……表达…….</p>
+<p class="zh">中国山水画里的“留白”，让观者自己去想象云雾和水<ruby>波<rt>bō</rt></ruby>。</p><p class="en">The &#x27;blank space&#x27; in Chinese landscape painting invites viewers to imagine clouds and water.</p>
+<p class="en small">Discussing artistic technique and reader/viewer response.</p>
+<p class="zh">虽然这首歌的歌词很简单，读起来<ruby>却<rt>què</rt></ruby>韵<ruby>味<rt>wèi</rt></ruby>十足。</p><p class="en">Although the lyrics of this song are simple, they carry rich resonance.</p>
+<p class="en small">Literary appreciation with 虽然……，却…….</p>
+</div>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">跨</span><span class="box">认</span><span class="box">识</span><span class="box">己</span><span class="box">属</span><span class="box">既</span><span class="box">根</span><span class="box">融</span><span class="box">移</span><span class="box">民</span><span class="box">籍</span><span class="box">华</span><span class="box">侨</span><span class="box">裔</span><span class="box">异</span><span class="box">乡</span><span class="box">祖</span><span class="box">彼</span><span class="box">此</span></div>
@@ -4244,7 +4524,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>毛笔</span></td><td><span lang="zh-Latn-pinyin">máobǐ</span></td><td>a writing brush</td></tr>
 <tr><td><span>艺术</span></td><td><span lang="zh-Latn-pinyin">yìshù</span></td><td>art</td></tr>
 <tr><td><span>描写</span></td><td><span lang="zh-Latn-pinyin">miáoxiě</span></td><td>description</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>口语与书面语 · 跨文化对比</h3>
+<table class="reg"><tbody><tr><td>口语<br><span class="en">Spoken</span></td><td>这首诗没什么难词，可是读着<ruby>挺<rt>tǐng</rt></ruby><ruby>扎<rt>zhā</rt></ruby>心的。<br><span class="en">This poem has no fancy words, but it really hits home.</span></td></tr><tr><td>书面语<br><span class="en">Written, formal</span></td><td>这首短诗语言<ruby>朴<rt>pǔ</rt></ruby><ruby>素<rt>sù</rt></ruby>却情感真<ruby>挚<rt>zhì</rt></ruby>，留白处<ruby>尤<rt>yóu</rt></ruby>为动人。<br><span class="en">This short poem uses plain language yet conveys sincere emotion, with its restraint especially moving.</span></td></tr></tbody></table>
+<p>英文<ruby>赏<rt>shǎng</rt></ruby>析常直接<ruby>夸<rt>kuā</rt></ruby><ruby>赞<rt>zàn</rt></ruby>“strong imagery”；中文<ruby>审<rt>shěn</rt></ruby>美更看重“朴素”“真挚”和“留白”——话不必说满，留出想象空间。</p><p class="en">English commentary often praises vivid imagery directly; Chinese aesthetics also prize 留白 (restraint/empty space) and 朴素 (plain sincerity) that let readers feel the rest.</p>
+</div></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
@@ -4514,7 +4799,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>收集三个好句子（中文书、歌词、广告里的都可以），写在三张小纸上，每张后面写一句你为什么喜欢它。</td><td>Collect three good sentences (from Chinese books, songs or adverts). Write each on a slip of paper and add one sentence on what makes it good.</td></tr>
 <tr><td>4</td><td>选一首你喜欢的英文歌，把其中两句翻译成中文。再写一句话：翻译的时候，什么东西没有了？</td><td>Choose an English song you like and translate two lines into Chinese. Then write one sentence on what was lost in translation.</td></tr>
 <tr><td>5</td><td>找一张家里的老照片，写一个小故事（六到八句）：前面几句只写照片上看得见的东西，最后一句写一样看不见的东西。</td><td>Find an old family photo and write a short story (six to eight sentences): the first sentences show only what can be seen in it, and the last names something that cannot be seen.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本单元的练习可以自己完成。想和家人一起练，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、聊一聊。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2>拓展 / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char">散</div><div class="pinyin" lang="zh-Latn-pinyin">sàn / sǎn</div><div>to scatter (sàn); loose, not tied (sǎn)</div><div class="meta">部首 <span class="part" data-part="1">攵</span> 反文旁</div>
@@ -4560,7 +4846,7 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="en">I wrote a paragraph of my own on the model of this one.</p>
 </div>
 </div>
-<h3>拓展阅读 · 我写的第一首诗</h3>
+<h3>拓展阅读 · 我写的第一首诗 <span class="en">The First Poem I Wrote</span></h3>
 <p class="zh">学校要出一本小书，每班选三篇。我想写一首诗。</p>
 <p class="zh">第一次我写了八行，没有押韵，用的都是别人用过的词：里面有“美丽的月光”，有“满天的星”，有“心里的歌”。我自己读了一遍，觉得很好看。王老师看完，什么也没有说，只问了我一句：“这首诗里，哪一样是你自己看见的？”我说不出来。那八行字，我一样也没有真的看见过。</p>
 <p class="zh">王老师说：“回去看一样东西，看很久，再写。”</p>
@@ -4577,17 +4863,53 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="zh">4. “我”重读到第四行时，为什么会“鼻子一酸，半天说不出话”？</p><p class="en">When the writer rereads the fourth line, their nose prickles and for a long while no words come. Why do you think that is?</p>
 <p class="zh">5. 你身边有没有一样你天天看见、可是从来没有看过很久的东西？说一说。</p><p class="en">Is there something you see every day and have never really looked at? Say what it is.</p>
 <h3>写一写 / Writing</h3>
-<p class="zh">为《校园文学集》写一篇短故事（280—340字），题目自<ruby>拟<rt>nǐ</rt></ruby>：<ruby>围<rt>wéi</rt></ruby><ruby>绕<rt>rào</rt></ruby>一件天天看见<ruby>却<rt>què</rt></ruby>有<ruby>独<rt>dú</rt></ruby>特<ruby>痕<rt>hén</rt></ruby>迹的<ruby>普<rt>pǔ</rt></ruby>通物品展开情节（<ruby>避<rt>bì</rt></ruby><ruby>免<rt>miǎn</rt></ruby>只写“美丽”“好看”等空<ruby>泛<rt>fàn</rt></ruby><ruby>形<rt>xíng</rt></ruby><ruby>容<rt>róng</rt></ruby>词），写出至少一个<ruby>无<rt>wú</rt></ruby>人察觉的<ruby>细<rt>xì</rt></ruby>节，<ruby>并<rt>bìng</rt></ruby>用留白式<ruby>结<rt>jié</rt></ruby>尾<ruby>呼<rt>hu</rt></ruby>应主题。</p><p class="en">Write an imaginative short story (280–340 characters) for the school literary anthology with your own title: centre the plot on an ordinary everyday object bearing a unique mark (avoid vague adjectives like &#x27;beautiful&#x27;), include one overlooked detail, and close with restrained implication (留白).</p>
+<p class="zh">为《校园文学集》写一篇短故事（280—340字），题目自<ruby>拟<rt>nǐ</rt></ruby>：<ruby>围<rt>wéi</rt></ruby><ruby>绕<rt>rào</rt></ruby>一件天天看见却有<ruby>独<rt>dú</rt></ruby>特<ruby>痕<rt>hén</rt></ruby>迹的<ruby>普<rt>pǔ</rt></ruby>通物品展开情节（<ruby>避<rt>bì</rt></ruby><ruby>免<rt>miǎn</rt></ruby>只写“美丽”“好看”等空<ruby>泛<rt>fàn</rt></ruby><ruby>形<rt>xíng</rt></ruby><ruby>容<rt>róng</rt></ruby>词），写出至少一个<ruby>无<rt>wú</rt></ruby>人察觉的<ruby>细<rt>xì</rt></ruby>节，<ruby>并<rt>bìng</rt></ruby>用留白式<ruby>结<rt>jié</rt></ruby>尾<ruby>呼<rt>hu</rt></ruby>应主题。</p><p class="en">Write an imaginative short story (280–340 characters) for the school literary anthology with your own title: centre the plot on an ordinary everyday object bearing a unique mark (avoid vague adjectives like &#x27;beautiful&#x27;), include one overlooked detail, and close with restrained implication (留白).</p>
 <ul class="scaffold"><li>《</li><li>校</li><li>园</li><li>文</li><li>学</li><li>集</li><li>》</li><li>
 </li><li>标</li><li>题</li><li>：</li><li>…</li><li>…</li><li> </li><li>/</li><li> </li><li>作</li><li>者</li><li>：</li><li>…</li><li>…</li><li>
 </li><li>[</li><li>开</li><li>头</li><li><ruby>切<rt>qiè</rt></ruby></li><li>入</li><li>场</li><li>景</li><li>与</li><li>物</li><li>品</li><li>痕</li><li>迹</li><li>]</li><li>
 </li><li>[</li><li>中</li><li>间</li><li>发</li><li>生</li><li>的</li><li>一</li><li>件</li><li>小</li><li>事</li><li>或</li><li>对</li><li>话</li><li>]</li><li>
 </li><li>[</li><li>转</li><li>折</li><li>：</li><li>为</li><li>什</li><li>么</li><li>它</li><li>只</li><li>有</li><li>在</li><li>我</li><li>这</li><li>里</li><li>才</li><li>有</li><li>意</li><li>义</li><li>]</li><li>
-</li><li>[</li><li>留</li><li>白</li><li>结</li><li>尾</li><li>，</li><li>不</li><li>直</li><li>白</li><li>说</li><li>教</li><li>]</li></ul></div>
+</li><li>[</li><li>留</li><li>白</li><li>结</li><li>尾</li><li>，</li><li>不</li><li>直</li><li>白</li><li>说</li><li>教</li><li>]</li></ul>
+<div class="stretch">
+<h3>进<ruby>阶<rt>jiē</rt></ruby>阅读 / Stretch Reading (Optional)</h3>
+<p class="meta">文艺评论 · Literary Commentary</p>
+<h3>好故事为什么不需要把道理全说<ruby>透<rt>tòu</rt></ruby>？ <span class="en">Why Don&#x27;t Good Stories Spell Out Every Moral?</span></h3>
+<p class="zh">第一次读《九月九日<ruby>忆<rt>yì</rt></ruby>山东<ruby>兄<rt>xiōng</rt></ruby>弟》，我<ruby>总<rt>zǒng</rt></ruby>觉得最后一句写得太<ruby>省<rt>shěng</rt></ruby>力了：王维没有说自己流<ruby>泪<rt>lèi</rt></ruby>，也没说异乡有多冷，只写了远方兄弟“遍<ruby>插<rt>chā</rt></ruby><ruby>茱<rt>zhū</rt></ruby><ruby>萸<rt>yú</rt></ruby>少一人”。</p>
+<p class="zh">后来在一个秋天的<ruby>傍<rt>bàng</rt></ruby>晚，我在手机里翻到家里去年拍的团圆照。大家笑得<ruby>挤<rt>jǐ</rt></ruby>在一起，只有右上角空着一把椅子——那是去年冬天<ruby>搬<rt>bān</rt></ruby>走的爷爷常坐的位<ruby>置<rt>zhì</rt></ruby>。<ruby>盯<rt>dīng</rt></ruby>着那把空椅子看了几<ruby>秒<rt>miǎo</rt></ruby>，我<ruby>忽<rt>hū</rt></ruby>然读懂了王维。</p>
+<p class="zh">把情绪全写满，读者看完就放下了；留出一小块空白，每个人反而会把自己最想念的人<ruby>填<rt>tián</rt></ruby>进去。好诗也好，好文章也好，最打动人的地方，往往<ruby>藏<rt>cáng</rt></ruby>在没说出口的那半句里。</p>
+<h3>词语注<ruby>释<rt>shì</rt></ruby> / Glossary</h3>
+<table class="">
+<thead><tr>
+<th>词</th>
+<th>拼音</th>
+<th>English</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr><td><span>省力</span></td><td><span lang="zh-Latn-pinyin">shěnglì</span></td><td>economical; effortless</td><td>文中起初指诗人“写得太简单”，后转为赞赏<ruby>克<rt>kè</rt></ruby><ruby>制<rt>zhì</rt></ruby>。</td></tr>
+<tr><td><span>异乡</span></td><td><span lang="zh-Latn-pinyin">yìxiāng</span></td><td>foreign / unfamiliar land</td><td>远离故乡的地方。</td></tr>
+<tr><td><span>团圆照</span></td><td><span lang="zh-Latn-pinyin">tuányuán zhào</span></td><td>family reunion photo</td><td>全家人团<ruby>聚<rt>jù</rt></ruby>时拍下的合影。</td></tr>
+<tr><td><span>留出</span></td><td><span lang="zh-Latn-pinyin">liúchū</span></td><td>to leave open / reserve</td><td><ruby>引<rt>yǐn</rt></ruby>申为文学<ruby>创<rt>chuàng</rt></ruby>作中的“留白”。</td></tr>
+<tr><td><span>打动人</span></td><td><span lang="zh-Latn-pinyin">dǎdòng rén</span></td><td>moving; emotionally resonant</td><td>能引起读者共<ruby>鸣<rt>míng</rt></ruby>。</td></tr>
+</tbody></table>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
+<p class="zh">1. 作者为什么起初觉得王维最后一句“写得太省力了”？后来是什么画面让他<ruby>突<rt>tū</rt></ruby>然读懂？</p><p class="en">Why did the author initially find Wang Wei&#x27;s closing line &#x27;too effortless&#x27;, and what image changed their mind?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">2. 团圆照里“右上角空着一把椅子”和诗句“遍插茱萸少一人”有什么相<ruby>似<rt>sì</rt></ruby>的表达<ruby>效<rt>xiào</rt></ruby>果？</p><p class="en">How does the empty chair in the reunion photo mirror the effect of &#x27;one person is missing&#x27; in Wang Wei&#x27;s poem?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">3. 你认同“最打动人的地方，往往藏在没说出口的那半句里”吗？请结合一首歌或一部作品<ruby>谈<rt>tán</rt></ruby>谈。</p><p class="en">Do you agree that the most moving part of art lies in what is left unsaid? Discuss using a song, poem or story.</p><div class="wline"></div><div class="wline"></div>
+</div></div>
 </section>
 <section class="unit" id="u8" data-unit="8">
 <div class="unitno">第 8 课 · Unit 8</div>
 <h1>演讲和表达 <span class="en">Presentation &amp; Speaking</span></h1>
+<div class="block core_sentences">
+<h2>核心句<ruby>型<rt>xíng</rt></ruby> / Key sentences</h2>
+<p class="zh">各位老师、同学，今天我演讲的主题是＿＿。</p><p class="en">Teachers and classmates, the topic of my speech today is __.</p>
+<p class="en small">Formal speech opening addressing the audience.</p>
+<p class="zh">首先，我想举一个身边的例子；其次，再来分<ruby>析<rt>xī</rt></ruby>背后的<ruby>原<rt>yuán</rt></ruby>因。</p><p class="en">First, I&#x27;d like to give an example from everyday life; next, let&#x27;s analyse the reason behind it.</p>
+<p class="en small">Signposting discourse markers 首先……；其次…….</p>
+<p class="zh">总的来说，只要我们认真准备、勇敢表达，就一定能越说越好。</p><p class="en">In summary, as long as we prepare carefully and speak boldly, we will keep improving.</p>
+<p class="en small">Closing summary with 总的来说 and 只要……，就…….</p>
+</div>
 <div class="block review"><h2>复习 / Review</h2>
 <h3>读一读</h3>
 <div class="boxes"><span class="box">诗</span><span class="box">词</span><span class="box">表</span><span class="box">达</span><span class="box">描</span><span class="box">艺</span><span class="box">术</span><span class="box">情</span><span class="box">景</span><span class="box">意</span><span class="box">美</span><span class="box">句</span><span class="box">段</span><span class="box">散</span><span class="box">篇</span><span class="box">韵</span><span class="box">律</span><span class="box">喻</span><span class="box">仿</span></div>
@@ -4622,7 +4944,7 @@ table.lexicon td { font-size: 1.05rem; }
 <div class="pinyin" lang="zh-Latn-pinyin">yǎn</div>
 <div>to perform; to act out</div>
 <div class="meta">14画 · <ruby>部<rt>bù</rt></ruby>首 <span class="part" data-part="1">氵</span> 三点水</div>
-<p class="zhnote">三点水旁，<ruby>原<rt>yuán</rt></ruby>来说水长长地流。把一件事一步一步说给人看，就是“演讲”“表演”。</p>
+<p class="zhnote">三点水旁，原来说水长长地流。把一件事一步一步说给人看，就是“演讲”“表演”。</p>
 <p class="en small">Water radical: water flowing on. Setting something out step by step before people is 演讲 or 表演.</p>
 <div class="small"><span><span>演讲</span> <span lang="zh-Latn-pinyin">yǎnjiǎng</span></span> to give a talk; a speech<br><span><span>表演</span> <span lang="zh-Latn-pinyin">biǎoyǎn</span></span> to perform; a performance</div>
 <p class="zh example">下个月学校有一个演讲比赛。</p><p class="py">Xià gè yuè xuéxiào yǒu yí gè yǎnjiǎng bǐsài.</p>
@@ -4879,7 +5201,12 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td><span>辩论</span></td><td><span lang="zh-Latn-pinyin">biànlùn</span></td><td>a debate</td></tr>
 <tr><td><span>演讲比赛</span></td><td><span lang="zh-Latn-pinyin">yǎnjiǎng bǐsài</span></td><td>a speech competition</td></tr>
 <tr><td><span>之</span></td><td><span lang="zh-Latn-pinyin">zhī</span></td><td>literary possessive particle: of</td></tr>
-</tbody></table></div>
+</tbody></table>
+<div class="register">
+<h3>口语与书面语 · 跨文化对比</h3>
+<table class="reg"><tbody><tr><td>口语<br><span class="en">Spoken</span></td><td>上去之前我超紧张，怕说不好<ruby>丢<rt>diū</rt></ruby>人。<br><span class="en">I&#x27;m super nervous before going on stage—scared of messing up.</span></td></tr><tr><td>书面语<br><span class="en">Written, formal</span></td><td><ruby>登<rt>dēng</rt></ruby>台前我难<ruby>免<rt>miǎn</rt></ruby>紧张，但只要<ruby>立<rt>lì</rt></ruby>足真实经历、把<ruby>握<rt>wò</rt></ruby>停顿，便能<ruby>赢<rt>yíng</rt></ruby>得听众共<ruby>鸣<rt>míng</rt></ruby>。<br><span class="en">Some nervousness before speaking is natural; grounding a talk in real experience and clear pauses wins audience rapport.</span></td></tr></tbody></table>
+<p>澳式演讲重视轻松<ruby>互<rt>hù</rt></ruby>动和<ruby>幽<rt>yōu</rt></ruby><ruby>默<rt>mò</rt></ruby>开场；中文传统<ruby>曲<rt>qǔ</rt></ruby>艺（如说书、相声）同样讲究“气口”与故事<ruby>钩<rt>gōu</rt></ruby>子——两者在“真<ruby>诚<rt>chéng</rt></ruby><ruby>沟<rt>gōu</rt></ruby>通”上其实相通。</p><p class="en">Australian talks favour relaxed rapport and a light hook; traditional Chinese storytelling also relies on breath pauses (气口) and narrative openings—both prize authentic connection.</p>
+</div></div>
 <div class="block exercises"><h2>练习 / Exercises</h2>
 <div class="ex" data-ex="1">
 <div class="exhead">1. 听一听，答一答 · 核心 · <span class="skill">听说</span></div>
@@ -5148,7 +5475,8 @@ table.lexicon td { font-size: 1.05rem; }
 <tr><td>3</td><td>把第13题的提纲改成一张演讲小卡片：只留十个关键词，再标出要停的地方。</td><td>Turn your item 13 outline into a cue card: keep only ten key words, and mark where to pause.</td></tr>
 <tr><td>4</td><td>练过以后，把你的三个开头再写一遍，选出最好的一个，写一句为什么。</td><td>After rehearsing, rewrite your three openings, choose the best one and write one sentence on why.</td></tr>
 <tr><td>5</td><td>写演讲的最后一段（四五句）：用“总之”总结你的三点，再回到开头。</td><td>Write the last paragraph of your talk (four or five sentences): sum up your three points with 总之, then return to your opening.</td></tr>
-</tbody></table></div>
+</tbody></table>
+<p>本单元的练习可以自己完成。想和家人一起练，可以请家里人<ruby>陪<rt>péi</rt></ruby>你读一读、聊一聊。</p><p class="en">You can do this unit&#x27;s exercises on your own. If you want to practise with your family, ask someone at home to read and talk with you.</p></div>
 <div class="block extension"><h2>拓展 / Extension</h2>
 <div class="cards">
 <div class="card small"><div class="char"><span>稿</span></div><div class="pinyin" lang="zh-Latn-pinyin">gǎo</div><div>a draft; a script</div><div class="meta">部首 <span class="part" data-part="1">禾</span> <ruby>禾<rt>hé</rt></ruby>木旁</div>
@@ -5194,12 +5522,12 @@ table.lexicon td { font-size: 1.05rem; }
 <p class="en">The pause here matters more than a sentence would.</p>
 </div>
 </div>
-<h3>拓展阅读 · 校刊专栏：上台之前，我学会了数三下</h3>
+<h3>拓展阅读 · 校刊专栏：上台之前，我学会了数三下 <span class="en">School Magazine Column: Before Stepping On Stage, I Learned to Count to Three</span></h3>
 <p class="zh">文／十年级 <ruby>沈<rt>shěn</rt></ruby><ruby>嘉<rt>jiā</rt></ruby><ruby>琪<rt>qí</rt></ruby>｜校园表达专栏</p>
 <p class="zh">从小到大，我最怕的就是站在全班面前发言。老师提问时，我心里明明有答<ruby>案<rt>àn</rt></ruby>，嘴<ruby>却<rt>què</rt></ruby>像被<ruby>粘<rt>zhān</rt></ruby>住了一样。有一次被点到名字，我站起来结结巴巴把同一句话说了三遍都没说完，下课后一个人<ruby>躲<rt>duǒ</rt></ruby>在走<ruby>廊<rt>láng</rt></ruby>里脸红了半天。</p>
 <p class="zh">转<ruby>折<rt>zhé</rt></ruby>出现在第二年的口语展<ruby>示<rt>shì</rt></ruby>。老师要求每人上台讲一分钟自己拿手的事。我想了三天，既不会跳舞也不会画画，最后只好写了一份稿子：我会给四岁的弟弟讲故事。上台那天手心冰<ruby>凉<rt>liáng</rt></ruby>，我<ruby>深<rt>shēn</rt></ruby>吸一口气，在心里数了三下，才说出第一句：“我弟弟四岁，每天晚上要听三个故事，一个也不能少。”台下几十个人一下子安静下来，接着有人会心地笑了——那不是<ruby>嘲<rt>cháo</rt></ruby>笑，而是被故事吸引住了。</p>
-<p class="zh">走下讲台时，我<ruby>忽<rt>hū</rt></ruby>然想明白两件事。第一，我们<ruby>害<rt>hài</rt></ruby>怕的往往不是“开口”，而是“怕说得不够好”；那天我语<ruby>速<rt>sù</rt></ruby>不快，中间还停顿了两次，听众依然认真听到了最后。第二，真正打动听众的不是华<ruby>丽<rt>lì</rt></ruby>的词<ruby>藻<rt>zǎo</rt></ruby>，而是真<ruby>诚<rt>chéng</rt></ruby>——只要讲的是你自己的真实经历，慢一点也没有人会急着走开。</p>
-<p class="zh">现在的我上台前还是会紧张，还是习惯在心里<ruby>默<rt>mò</rt></ruby>默数三下。但我不再反复<ruby>追<rt>zhuī</rt></ruby>问“我会不会出错”，而是换一个问题问自己：这三分钟，我想留给大家什么？</p>
+<p class="zh">走下讲台时，我<ruby>忽<rt>hū</rt></ruby>然想明白两件事。第一，我们<ruby>害<rt>hài</rt></ruby>怕的往往不是“开口”，而是“怕说得不够好”；那天我语<ruby>速<rt>sù</rt></ruby>不快，中间还停顿了两次，听众依然认真听到了最后。第二，真正打动听众的不是华<ruby>丽<rt>lì</rt></ruby>的词<ruby>藻<rt>zǎo</rt></ruby>，而是真诚——只要讲的是你自己的真实经历，慢一点也没有人会急着走开。</p>
+<p class="zh">现在的我上台前还是会紧张，还是习惯在心里默默数三下。但我不再反复<ruby>追<rt>zhuī</rt></ruby>问“我会不会出错”，而是换一个问题问自己：这三分钟，我想留给大家什么？</p>
 <p class="endtext">阅读完 · End of reading</p>
 <h3>阅读问题 / Questions about the reading</h3>
 <p class="zh">1. 作者以前在全班面前发言，<ruby>遇<rt>yù</rt></ruby>到过什么<ruby>尴<rt>gān</rt></ruby><ruby>尬<rt>gà</rt></ruby>的事？</p><p class="en">What embarrassing experience did the writer once have speaking in front of the class?</p>
@@ -5213,7 +5541,36 @@ table.lexicon td { font-size: 1.05rem; }
 </li><li>上</li><li>台</li><li>前</li><li>，</li><li>我</li><li>满</li><li>脑</li><li>子</li><li>都</li><li>是</li><li>…</li><li>…</li><li>；</li><li>可</li><li>是</li><li>当</li><li>我</li><li>真</li><li>正</li><li>…</li><li>…</li><li>
 </li><li>这</li><li>次</li><li>经</li><li>历</li><li>让</li><li>我</li><li>明</li><li>白</li><li>：</li><li>…</li><li>…</li><li>
 </li><li>同</li><li>学</li><li>们</li><li>，</li><li>下</li><li>次</li><li>再</li><li>遇</li><li>到</li><li>…</li><li>…</li><li>时</li><li>，</li><li>不</li><li><ruby>妨<rt>fáng</rt></ruby></li><li>试</li><li>试</li><li>…</li><li>…</li><li>
-</li><li>谢</li><li>谢</li><li>大</li><li>家</li><li>！</li></ul></div>
+</li><li>谢</li><li>谢</li><li>大</li><li>家</li><li>！</li></ul>
+<div class="stretch">
+<h3>进阶阅读 / Stretch Reading (Optional)</h3>
+<p class="meta">说服演讲 · Persuasive Speech</p>
+<h3>别怕“说错”：先开口，听众愿意等你 <span class="en">Don&#x27;t Fear Missteps: Speak First, and the Audience Will Wait for You</span></h3>
+<p class="zh">各位老师、同学们，大家好！</p>
+<p class="zh">还记得七年级那次朗诵比赛吗？我背了整整两个星期，结果站上台，灯一照，脑子里“<ruby>嗡<rt>wēng</rt></ruby>”的一声——第一句就<ruby>忘<rt>wàng</rt></ruby>了。</p>
+<p class="zh">台上安静了大<ruby>概<rt>gài</rt></ruby>五<ruby>秒<rt>miǎo</rt></ruby>，但我觉得像过了一年。手心全是<ruby>汗<rt>hàn</rt></ruby>，耳朵发<ruby>烫<rt>tàng</rt></ruby>。我干<ruby>脆<rt>cuì</rt></ruby>吸了口气，<ruby>苦<rt>kǔ</rt></ruby>笑着对台下说：“对不起，我太紧张了，能不能重来？”台下先是一<ruby>愣<rt>lèng</rt></ruby>，接着响起一片<ruby>善<rt>shàn</rt></ruby>意的笑声和掌声。</p>
+<p class="zh">从那以后我慢慢想明白，听众<ruby>并<rt>bìng</rt></ruby>不是来打分的机器。你不需要声音像播音员，也不必保证一个字都不错；只要你真诚地开口，大家就愿意停下来听。</p>
+<p class="zh">同学们，下一次小组发言，别等准备到满分再举手。先开口说第一句，哪怕有点<ruby>抖<rt>dǒu</rt></ruby>，也没关系。谢谢大家！</p>
+<h3>词语注释 / Glossary</h3>
+<table class="">
+<thead><tr>
+<th>词</th>
+<th>拼音</th>
+<th>English</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr><td><span>朗诵</span></td><td><span lang="zh-Latn-pinyin">lǎngsòng</span></td><td>recitation; reading aloud</td><td><ruby>富<rt>fù</rt></ruby>有感情地公开念诵诗歌或文章。</td></tr>
+<tr><td><span>发烫</span></td><td><span lang="zh-Latn-pinyin">fātàng</span></td><td>burning hot</td><td>描写上台紧张时耳朵发热的生理反应。</td></tr>
+<tr><td><span>苦笑</span></td><td><span lang="zh-Latn-pinyin">kǔxiào</span></td><td>wry smile</td><td>有点尴尬又带点自嘲的笑容。</td></tr>
+<tr><td><span>善意</span></td><td><span lang="zh-Latn-pinyin">shànyì</span></td><td>goodwill; kindness</td><td>友好、包容的<ruby>态<rt>tài</rt></ruby>度。</td></tr>
+<tr><td><span>播音员</span></td><td><span lang="zh-Latn-pinyin">bōyīnyuán</span></td><td>newsreader; broadcaster</td><td>文中用来代表“完美无错”的表达标准。</td></tr>
+</tbody></table>
+<p class="endtext">阅读完 · End of reading</p>
+<h3>阅读问题 / Questions about the reading</h3>
+<p class="zh">1. 演讲者在七年级朗诵比赛上发生了什么意外？演讲者是怎么化解尴尬的？</p><p class="en">What went wrong during the speaker&#x27;s Year 7 recitation, and how did they handle the moment?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">2. 台下同学为什么报以“善意的笑声和掌声”？这说明听众真正看重什么？</p><p class="en">Why did the audience respond with kind laughter and applause, and what does that reveal about listeners?</p><div class="wline"></div><div class="wline"></div>
+<p class="zh">3. 演讲最后建议同学“先开口说第一句，哪怕有点抖，也没关系”。你觉得这种真实开场有<ruby>效<rt>xiào</rt></ruby>吗？</p><p class="en">Evaluate the speaker&#x27;s closing advice to speak up even when nervous. Would this approach work for your class?</p><div class="wline"></div><div class="wline"></div>
+</div></div>
 </section>
 <section class="appendix" data-backmatter="1">
 <h1>附录 / Appendix</h1>
