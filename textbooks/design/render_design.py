@@ -325,6 +325,18 @@ def brief(e):
     return m.group(1) if m else s
 
 
+def img_src(img_id):
+    """the print copy (paper removed, soft edges; soften_images.py) when there is one, else the original"""
+    printed = os.path.join(os.path.dirname(G['IMG_DIR'].rstrip('/')), 'images_print', img_id + '.png')
+    return ('images_print/' if os.path.exists(printed) else 'images/') + esc(img_id) + '.png'
+
+
+def brush_edge():
+    """the brushed lower edge laid over a unit opener (soften_images.py draws it)"""
+    edge = os.path.join(os.path.dirname(G['IMG_DIR'].rstrip('/')), 'images_print', 'brush_edge.png')
+    return '<img class="brush" src="images_print/brush_edge.png" alt="">' if os.path.exists(edge) else ''
+
+
 def fig(img_id, cls='', size=None, shrunk=False):
     """The image at its printed size (size overrides it for reuses such as 11 mm thumbnails; shrunk: a
     picture card the fill planner sets smaller, same art, so its label keeps the art's own pixel size)."""
@@ -346,7 +358,7 @@ def fig(img_id, cls='', size=None, shrunk=False):
     fid = f' id="f-{esc(img_id)}"' if pl == 'inset' else ''      # the fill planner finds insets by id (layout review 3)
     out = [f'<figure class="{classes}"{fid} data-img="{esc(img_id)}" style="width:{w}mm;height:{h}mm">']
     if has:
-        out.append(f'<img src="images/{esc(img_id)}.png" alt="{esc(alt)}" '
+        out.append(f'<img src="{img_src(img_id)}" alt="{esc(alt)}" '
                    "onerror=\"this.parentNode.classList.add('broken')\">")
     out.append(f'<div class="ph{" ph-sm" if small else ""}{" ph-xs" if tiny else ""}" title="{esc(img_id)} · {esc(brief(e))}" '
                f'role="img" aria-label="{esc(alt)}">')
@@ -485,6 +497,7 @@ def _names():
                 for i in b['items']:
                     for o, p in zip(i.get('options') or [], i.get('options_pinyin') or []):
                         nm.setdefault(o, p)
+    nm.setdefault('文文', 'Wénwén')   # on the cast page though no 课文 turn or option carries the name
     return nm
 
 
@@ -1427,6 +1440,10 @@ def say_table(sp):
         return ''.join('<tr>' + (f'<td class="sp2" colspan="2">{cs[i]}</td>' if len(cs[i:i + 2]) < 2
                                  else ''.join(f'<td>{c}</td>' for c in cs[i:i + 2])) + '</tr>'
                        for i in range(0, len(cs), 2))
+    if len(cells) == 3:
+        # three prompts in one row, so the review and its 读写 task stay on the unit's opening page
+        return (f'<div class="keepgrp">{pill("听说")}<table class="say-t say-3"><tr>'
+                + ''.join(f'<td>{c}</td>' for c in cells) + '</tr></table></div>')
     first = f'<div class="keepgrp">{pill("听说")}<table class="say-t">{rows(cells[:2])}</table></div>'
     return first + (f'<table class="say-t">{rows(cells[2:])}</table>' if len(cells) > 2 else '')
 
@@ -1446,11 +1463,15 @@ def b_review(b, u):
     or stretch."""
     n = u['unit_number']
     left = [char_circles(b.get('read_chars') or [], cls='rcirc rv')]
-    rw = b.get('recycle_words') or []
+    # Books 1-2: the carried-over words are not listed. The unit meets them again anyway, and the list
+    # pushed the review on to a near-empty page (round 9)
+    rw = [] if S('ruby') else (b.get('recycle_words') or [])
+    rp = b.get('recycle_pinyin') or []
     if rw:
-        left.append(recycle_chips(rw, b.get('recycle_pinyin') or []))
+        left.append(recycle_chips(rw, rp))
     pics = imgs(n, 'review')
-    side = ''.join(fig(p, 'fr') for p in pics)
+    # the panel is as tall as its picture: at 30 mm it pushed the last task off the opening page
+    side = ''.join(fig(p, 'fr', size=(16, 16) if S('ruby') else None) for p in pics)
     key = f'rev{n}'
     panel = f'<div class="box-tint review rv-panel {bxc(key)}" id="m-{key}">{side}{"".join(left)}<div class="clear"></div></div>'
     out = [f'<div class="keepgrp">{header("review", kept=False)}{panel}</div>']
@@ -2211,7 +2232,8 @@ def ex_body_core(i, n, width, skip=False):
             elif ui == 'blank' or i.get('answer_lang') == 'en':
                 sp = enl(k, len(stems), 2)
             elif ui == 'trace':
-                sp = trace_boxes(a or s, width)
+                # a bracketed note in the answer (一（1笔）) is for the teacher, never traced
+                sp = trace_boxes(re.sub(r'（[^）]*）', '', a or s), width)
             else:
                 sp = answer_boxes(nbox, width, mk(k, len(stems)))
             rows.append(f'<li class="si">{line}{sp}</li>')
@@ -2706,9 +2728,9 @@ def opener(u):
     art = ''.join(fig(p, size=(G['IMAGES'][p]['print_size_mm'][0], G['IMAGES'][p]['print_size_mm'][1] - cut) if cut else None)
                   for p in imgs(n, 'opener'))
     if cut:
-        art = f'<div class="op-art" style="height:{S("op_h") - cut}mm">{art}</div>'
+        art = f'<div class="op-art" style="height:{S("op_h") - cut}mm">{art}{brush_edge()}</div>'
     else:
-        art = f'<div class="op-art">{art}</div>'
+        art = f'<div class="op-art">{art}{brush_edge()}</div>'
     cc = (B.get('characters_core') or {}).get('cards') or []
     rec = B.get('recite') or {}
     tx = B.get('text') or {}
@@ -2810,11 +2832,10 @@ def imprint():
             f'<dl class="imp-dl" lang="en-AU">'
             f'<dt>School</dt><dd>{esc(SCHOOL_EN)}, Melbourne, Victoria</dd>'
             f'<dt>Series</dt><dd>中文课本 Chinese Language Series, Books 1–4</dd>'
-            f'<dt>Edition</dt><dd>Student edition · design proof, round 2 (December 2026)</dd>'
+            f'<dt>Edition</dt><dd>Student edition (December 2026)</dd>'
             f'<dt>ISBN</dt><dd>to be assigned</dd>'
             f'<dt>Years</dt><dd>{esc(c["years"])}</dd>'
             f'<dt>Stroke order</dt><dd>Stroke outlines from Make Me a Hanzi (hanzi-writer-data), Arphic Public License.</dd>'
-            f'<dt>Pictures</dt><dd>Placeholders mark where each illustration goes; see PROMPT_PACKAGE.md.</dd>'
             f'</dl></section>')
 
 
@@ -3218,7 +3239,7 @@ table { border-collapse: collapse; } td, th { vertical-align: top; padding: 0; }
 .bl-line { display: inline-block; width: 3em; border-bottom: .8pt solid %(ink)s; height: 1em; vertical-align: baseline; }
 .bl-paren { white-space: nowrap; }
 .bl-gap { display: inline-block; width: 2.2em; }
-.bl-box { display: inline-block; white-space: nowrap; vertical-align: middle; line-height: 0; text-indent: 0; margin: 0 .6mm; }
+.bl-box { display: inline-block; white-space: nowrap; vertical-align: middle; position: relative; top: -.8mm; line-height: 0; text-indent: 0; margin: 0 .6mm; }
 /* L21 (layout review 2): an inline-block inherits the paragraph's text-indent for its own first line, so in a
    hanging .sub/.hang paragraph the box was drawn one indent to the left, over the character before it */
 
@@ -3313,7 +3334,8 @@ ol.stems > li > .tzrows.tz-out { margin-left: -%(subind)smm; }
 
 /* opener (§8) */
 .opener { margin: 0 0 %(gap)smm; }
-.op-art { margin: -3mm -18mm 0; height: %(op_h)smm; }
+.op-art { position: relative; margin: -3mm -18mm 0; height: %(op_h)smm; }
+.op-art .brush { position: absolute; left: 0; bottom: -0.4mm; width: 216mm; height: 9mm; }
 .op-art .fig { width: 216mm !important; }
 table.op-band { width: 100%%; table-layout: fixed; margin-top: 3mm; border-bottom: 1pt solid %(ac)s; }
 table.op-band td { vertical-align: middle; padding-bottom: 3mm; }
@@ -3368,6 +3390,7 @@ table.say-t { width: 100%%; table-layout: fixed; border-collapse: separate; bord
 table.say-t td { width: 50%%; padding-right: 2mm; } table.say-t td + td { padding: 0 0 0 2mm; }
 table.say-t tr { break-inside: avoid; page-break-inside: avoid; }
 table.say-t td.sp2 { width: 100%%; padding: 0; }
+table.say-3 td { width: 33.3%%; padding: 0 0 0 2mm; } table.say-3 td:first-child { padding-left: 0; }
 .saychip { background: #fff; border-radius: 2mm; padding: 1.2mm 2.5mm; margin: 0 0 1.5mm; break-inside: avoid; border: .5pt solid %(ar)s; break-inside: avoid; }
 .find .pill { margin-right: 2mm; }
 .bubble { background: #fff; border-radius: 3mm; padding: 1.2mm 3mm; margin: 0 0 1.5mm; border: .5pt solid %(ar)s;
@@ -3665,7 +3688,7 @@ td.rc-spot { width: 34mm; } td.rc-rad { width: 24mm; text-align: center; padding
 .rc-lab span[lang="en-AU"] { font: %(label)spt %(ENH)s; color: %(soft)s; }
 .radc { display: inline-block; width: 18mm; height: 18mm; border-radius: 9mm; border: 1.2pt solid %(ar)s; background: #fff; color: %(ad)s;
         font-size: 36pt; line-height: 18mm; text-align: center; }
-.radc.top > span { position: relative; top: 0; }
+.radc.top > span { position: relative; top: -3.6mm; }
 .fchip { display: inline-block; text-align: center; border: .5pt solid %(ar)s; border-radius: 1.5mm; padding: .5mm 1mm; margin: 0 1.5mm 1.5mm 0; background: #fff; vertical-align: top; width: 27mm; }
 .fc-g { display: block; font-size: 16pt; line-height: 1.2; } .fc-py { display: block; font: 7.5pt %(PY)s; color: %(ad)s; } .fc-en { display: block; font: 7pt/1.15 %(ENB)s; color: %(soft)s; overflow-wrap: break-word; hyphens: auto; }
 .ext-reading { margin: 0 0 3mm; }
@@ -4229,7 +4252,7 @@ def plan_unit(n, pages, plan, notes):
     changed = False
     tries = G.setdefault('OPTRY', {})
     # 0. the opener page (layout review 2): when the review runs over to the next page, or the block after it
-    #    is pushed and leaves the opener page short, the opener picture is cut by up to 25 mm (Book 1) / 20 mm
+    #    is pushed and leaves the opener page short, the opener picture is cut by up to 32 mm (Book 1) / 20 mm
     #    (Book 4), its top and bottom cropped equally. Kept only if the review (or the pushed block) then
     #    starts and ends on the opener page; otherwise taken back (-1: tried).
     if len(pages) > 1:
@@ -4245,7 +4268,7 @@ def plan_unit(n, pages, plan, notes):
             split = f'b{n}-review' in here and f'b{n}-review' in there
             pushed = next((x for x in pages[1]['chain'] if x.startswith(f'b{n}-') and x not in here), None)
             if split or (pages[0]['gap'] > PLAN_MM and pushed):
-                plan[f'opart-{n}'] = 25 if S('ruby') else 20
+                plan[f'opart-{n}'] = 32 if S('ruby') else 20
                 tries[n] = (f'b{n}-review', True) if split else (pushed, False)
                 return _structural(plan, here, [i for f in pages for i in f['ids']], n)
     # an inset set one size up on the last pass (step 5): kept only if everything that ended on its page

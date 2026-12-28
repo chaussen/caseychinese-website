@@ -23,6 +23,8 @@ Student edition only: no answers, answer notes, listening scripts, exercise purp
 
 ## Render
 
+After adding or changing a picture, make its print copy first: `python3 textbooks/design/soften_images.py --book 1`. It writes `book1/images_print/` (paper colour removed, soft edges, and the brushed edge used under each unit opener); `images/` keeps the originals.
+
 From the repository root (`--book` defaults to 1):
 
 ```bash
