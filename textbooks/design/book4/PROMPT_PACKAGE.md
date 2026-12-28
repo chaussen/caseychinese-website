@@ -149,7 +149,7 @@ No `wide`, `spot`, `card`, `icon` or `avatar` pictures in Book 4.
    python3 textbooks/design/render_design.py --book 4 --status   # which ids still have no picture
    ```
 
-   It rebuilds the Book 4 HTML and A4 PDF (see `textbooks/design/README.md`). One-time setup and fonts as in Book 1's package: `pip install weasyprint pypinyin Pillow`, and install the production fonts before a print render (方正楷体 FZKai-Z03S for all learnable Chinese, Source Han Serif SC, Source Han Sans SC, Andika, Nunito, Source Serif 4; `../DESIGN_SYSTEM.md` §3.2; the proof uses AR PL UKai CN).
+   It rebuilds the Book 4 HTML and A4 PDF (see `textbooks/design/README.md`). One-time setup and fonts as in Book 1's package: `pip install weasyprint pypinyin Pillow`, and install the production fonts before a print render (Source Han Serif SC, Source Han Sans SC, Andika, Nunito, Source Serif 4; `../DESIGN_SYSTEM.md` §3.2; the kai font for all learnable Chinese, LXGW WenKai, is bundled in `../fonts/`).
 3. The script embeds every image that exists and draws a labelled placeholder (id, size, one-line brief) for every one that does not, so you can add pictures a few at a time. In the HTML a broken or missing file also falls back to the placeholder.
 4. To change a prompt, edit `illustrations/manifest.json` (the source of truth), then rebuild `prompts.csv`:
 

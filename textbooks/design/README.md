@@ -54,17 +54,21 @@ Each run prints:
 
 **Fill planner (layout round 3).** Before the PDF, a full run lays each unit out alone (four at a time), finds every page that ends more than 26 mm short (4 mm inside the 30 mm rule, since a measure of the ink finds a page 1–3 mm shorter than the box tree) and makes the smallest in-order change that fills it (DESIGN_SYSTEM §4.2: steps 0–7, from cutting the opener picture to growing the unit's last writing grid), repeating until nothing changes. The decisions are written to `bookN/layout_plan.json`; `--html-only` reads that file, so the HTML is byte-identical with or without a PDF run, and twice in a row. `--units` skips the planner.
 
-The HTML is deterministic: rendering twice gives byte-identical HTML. `--units 1,4` renders only those units (a proofing aid; the output is then partial, so re-run without it before handing a book on).
+**Readings on characters not yet taught (round 10, John 28 Dec 2026).** Books 1–2 print a reading on every occurrence of a character the book has not taught by that unit, page furniture included. The rule and the readings live in `../page_ruby.py` (which reads `../page_readings.py`); here `zh()` and `hz()` set them, `furn()` and `tag2()` do headings, labels and tags, and `kai_wrap()` puts pinyin after Chinese quoted in English and catches anything no builder set (the run prints a line when it does). Radicals are named from `../radical_names.json`. Check the HTML with `python3 textbooks/page_reading_check.py --book 1 textbooks/design/book1/book1_design.html`: it must be at 0. Books 3–4 of the print design do not carry the per-unit first-occurrence readings yet; the reading edition does.
+
+**Proofing some units.** `--units 1,2` writes `bookN_proof.html/.pdf` (not committed) from the saved plan and leaves the book's own files alone; add `--plan` to run the fill planner for just those units.
+
+The HTML is deterministic: rendering twice gives byte-identical HTML. 
 
 On another machine: `pip install weasyprint pypinyin Pillow` (WeasyPrint also needs Pango: `brew install pango` on macOS, the GTK runtime on Windows), then run the same commands with `python3` in place of the path above.
 
 ### Fonts
 
-Install these before a print render; otherwise the PDF falls back to whatever the machine has. The proof renders use the fallbacks in brackets.
+The kai font is in the repository: nothing to install. **To change its edition**, put the file in `fonts/` and change one line, `KAI_FONT_FILE` in `../render_r5.py`; the print design, the reading edition and the Book 4 preview all read it. Install the others before a print render; otherwise the PDF falls back to whatever the machine has.
 
 | Role | Production face | Proof fallback |
 |---|---|---|
-| All learnable Chinese (课文, cards, vocabulary, exercises, culture, take-home …) | **方正楷体简体 FZKai-Z03S** (licensed for print; or 华文楷体 STKaiti) | AR PL UKai CN (`fonts-arphic-ukai`). Never LXGW WenKai: its forms follow a Japanese base in places. |
+| All learnable Chinese (课文, cards, vocabulary, exercises, culture, take-home …) | **LXGW WenKai** (霞鹜文楷), the CFCS kai font for all four books (John, 28 Dec 2026): bundled in `fonts/` with its licence `fonts/OFL.txt` (SIL OFL 1.1), embedded as `CFCSKai` | The same file; a render stops if it is missing |
 | Chinese titles and headings (cover title, unit titles, block tabs, section titles) | Source Han Serif SC Heavy / Bold | WenQuanYi Zen Hei |
 | Chinese labels (pills, chips, table heads) | Source Han Sans SC Medium | WenQuanYi Zen Hei |
 | Pinyin | Andika | Andika (installed 20 Dec 2026, embedded in the proofs) |

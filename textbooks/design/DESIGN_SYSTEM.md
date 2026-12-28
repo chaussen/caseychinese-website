@@ -6,13 +6,28 @@ Sources: John's round-2 notes (19 Dec 2026, in `/home/user/run3/design/DESIGN2_B
 
 ---
 
+## 0h. Round 10 (28 Dec 2026): readings, radical names, 认一认 cards, the kai font
+
+John's rulings of 28 Dec 2026, and how the page carries them.
+
+| Ruling | On the page |
+|---|---|
+| Books 1–2: a reading on every occurrence of a character not taught by that unit | Running text: a line with authored pinyin keeps its word ruby; a line without carries a reading over each untaught character only, and its taught characters keep an empty pinyin row, so the line spacing never jumps. Tiles and chips: pinyin under the word, on the whole set. Headings, labels, tabs: pinyin after the Chinese at 7.5–9 pt. Skill tags and the 拓展 mark: pinyin over the characters inside the tag. Chinese quoted in English: pinyin after it on the line. Running heads: pinyin after the Chinese. Contents page and unit titles: a pinyin line. |
+| Notes in English only (Books 1–2) | 字源 / 记一记 print as **Where it comes from** / **Memory tip** with `etymology.en`; the radical corner prints `explain_en`. Books 3–4 keep both languages. |
+| Radicals are named, never read | `../radical_names.json`: 亻 单人旁 dānrénpáng standing person, by position on the card (和 口字旁, 台 口字底). The glyph sits in an element with `data-part="1"`. |
+| 认一认 | One card a character (`recognise_cards`): reading, character, then a word with its pinyin and English. At most eight a row; 11–16 cards make two rows, the second at most one card short. |
+| Review | `recognise_chars` in their own dashed row, without readings: "Read each one. Not sure? Look it up at the back." |
+| Kai font | LXGW WenKai (§3.2). |
+
+Pinyin is never set below 7.5 pt. `ruby_layout()` now takes the kai font's real width for “ ” ‘ ’ · and the space (.35 em; it took 1 em, so readings beside a quotation mark could touch).
+
 ## 0. What changed from round 1, and why
 
 | John's point (19 Dec 2026) | Round 1 | Round 2 |
 |---|---|---|
 | 1. Look at the original design | Not used | The original is the source for the covers (§6), the band colours (§2), the character card and its rainbow stroke cell (§7), the extension's ink frame and the take-home track bars (§8). |
 | 2. Old cover, editable; one band colour and one character per band; keep round-1 numbering, headings and tags, merged with the band colour | Full-bleed illustrated cover, cfcs-red title; a different accent per unit; skill pills in fixed teal and brown, 拓展 in purple | The original cover rebuilt in HTML/CSS per band (gradient in the band colour, school name, pigment mark 朱/青/靛/黛, big title 启蒙/初级/中级/高级, years bar), with **one child** in an arch-topped picture window as a placeholder image (§6). One band colour runs the whole book: unit numbers, header tabs and rules, exercise numbers, pills, tints, folios (§2, §5). Round-1 numbering, header tabs, tag shapes and running heads are kept as they were, recoloured. Per-unit accents are dropped. |
-| 3. Kaiti for everything a student learns; print fonts only for titles and headings | Kai only in some blocks; proofs fell back to Hei (WenQuanYi) because no Kai was installed | Every learnable Chinese string is set in Kaiti (`AR PL UKai CN` in proofs; 方正楷体 in production). Song/Hei only for the cover title, unit titles, block-header tabs, section titles, table headers and labels (§3). LXGW WenKai is not used for learnable Chinese. |
+| 3. Kaiti for everything a student learns; print fonts only for titles and headings | Kai only in some blocks; proofs fell back to Hei (WenQuanYi) because no Kai was installed | Every learnable Chinese string is set in Kaiti (since 28 Dec 2026 LXGW WenKai, §3.2). Song/Hei only for the cover title, unit titles, block-header tabs, section titles, table headers and labels (§3). |
 | 4. Rainbow stroke order on all character cards, as in the original | Empty numbered boxes ("to come") | Every core and extension card carries the original rainbow stroke cell, generated as static SVG in Python from `strokes/stroke-data.json`, exactly as `stroke-cell.js` draws it (§7). |
 | 5. Pages too sparse, poster-like; organise for more content, smaller pictures | One column, 20 pt body, cards 2.5 pages, exercises 8+ pages, forced verso openers with blank pages; about 30 pages a unit, 265 in the book | Two-column grid, cards two to a row with the rainbow cell (Book 4 trace boxes under the cell), vocabulary in two or three columns, exercises paired in two columns, culture text beside its picture, take-home as one compact table; smaller picture classes (opener ≤ 120 mm high, 课文 scene one column); no blank padding pages. Measured: Book 1 15–20 pages a unit, Book 4 15–18 (§10 gives the numbers and why the first targets of 12–14 and 10–12 are not met). |
 | 6. Render Book 1 and Book 4 to compare the two ends | — | Sizes, card grids, picture classes and page targets are specified for both ends (§3.3, §8, §9, §10). |
@@ -224,7 +239,7 @@ Kaiti (learnable) — every Chinese string from these content fields, at any siz
 
 - 课文: `line_zh`, `paragraphs_zh`, the 课文 title and setting line, `speaker_zh` in the dialogue rows, `after_tasks`.
 - Recite: `title_zh`, `lines`, `follow_along` Chinese, `appreciation_prompt` (Book 4).
-- Character cards: the trace glyphs, the 组词 compounds, `example_sentence.zh`, `etymology.zh`; the recognise row; radical-corner characters, `explain_zh` and family chips. (The big stroke cell is drawn from Make Me a Hanzi outlines, which are themselves Kai shapes from Arphic UKai/UMing, so it matches.)
+- Character cards: the trace glyphs, the 组词 compounds, `example_sentence.zh`, `etymology.zh` (Books 3–4); the 认一认 cards; radical names; radical-corner characters, `explain_zh` (Books 3–4) and family chips. (The big stroke cell is drawn from Make Me a Hanzi outlines, which are themselves Kai shapes from Arphic UKai/UMing, so it matches.)
 - Vocabulary words; picture-card labels; 词语 chips in word banks.
 - Exercises: `label_zh`, `prompt_zh`, stems, options, word banks, questions, reorder tiles, true/false labels 对/不对, model sentences.
 - Culture `body_zh`, `terms`, `glossed`; activity `title_zh`, steps, `say_model`, `minimum`; speaking `model.zh`; I-can statements and `closing_line_zh`; take-home `task_zh`; extension reading title and paragraphs, writing task and scaffold; review `read_chars`, `say_prompts`, `find_task`, `recycle_words`.
@@ -236,13 +251,13 @@ Hei (labels, production Source Han Sans SC Medium): skill pills 听说/读写, �
 
 **Latin inside Kai (run 6b).** Pinyin or English typed inside learner Chinese (a word bank, a menu line, a pinyin option tile, a name or email in a sentence) never prints in the Kai face's own Latin: pinyin takes the pinyin face at .8 em, English the English face at .85 em (§0g).
 
-No faux bold on Kai (UKai has one weight). Emphasis in Kai is colour (deep) or size. `must_know` words are marked by a small star, not by weight.
+No faux bold on Kai (one weight is bundled). Emphasis in Kai is colour (deep) or size. `must_know` words are marked by a small star, not by weight.
 
 ### 3.2 Font stacks
 
 | Role | Production face | CSS stack (proof fallbacks last) |
 |---|---|---|
-| KAI — all learnable Chinese | **方正楷体简体 FZKai-Z03S** (licensed for print; alternative 华文楷体 STKaiti) | `"FZKai-Z03S", "FZKai-Z03", "STKaiti", "KaiTi", "AR PL UKai CN", serif` |
+| KAI — all learnable Chinese | **LXGW WenKai** 霞鹜文楷, bundled (`fonts/`, SIL OFL 1.1) | `"CFCSKai", "KaiTi", "STKaiti", serif` (`CFCSKai` is the bundled file) |
 | SONG — Chinese titles and headings | Source Han Serif SC Heavy / Bold | `"Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "WenQuanYi Zen Hei", serif` |
 | HEI — Chinese labels | Source Han Sans SC Medium | `"Source Han Sans SC", "Noto Sans CJK SC", "WenQuanYi Zen Hei", sans-serif` |
 | PY — pinyin | Andika (single-storey ɑ ɡ, stacked ǖǘǚǜ) | `"Andika", "Andika New Basic", "DejaVu Sans", sans-serif` |
@@ -250,13 +265,13 @@ No faux bold on Kai (UKai has one weight). Emphasis in Kai is colour (deep) or s
 | ENB — English body | Books 1–2 Andika; Books 3–4 Source Serif 4 (the original's body face, more mature for teens) | B1–2 `"Andika", "DejaVu Sans", sans-serif`; B3–4 `"Source Serif 4", "DejaVu Serif", "Liberation Serif", serif` |
 | NUM — stroke-order numerals in the stroke cell | Schibsted Grotesk 800 (as `stroke-cell.js`) | `"Schibsted Grotesk", "Inter", sans-serif` (Inter ExtraBold is installed) |
 
-`AR PL UKai CN` gives standard mainland forms and is the proof Kai. **Never use LXGW WenKai for learnable Chinese**: its forms follow a Japanese base in places.
+**The CFCS kai font is LXGW WenKai, for all four books, print and reading edition (John, 28 Dec 2026).** It replaces AR PL UKai CN and 方正楷体 everywhere in these documents; no comparison face is kept. The edition is one constant, `KAI_FONT_FILE` in `../render_r5.py`. Stroke cells and trace strokes drawn from `strokes/stroke-data.json` keep their own outlines.
 
 **What the proof machine has (20 Dec 2026), and so what the proof PDF embeds.** The production faces in the table stay the specification for print; the proof uses the first installed face of each stack, honestly, without faking a style it lacks:
 
 | Role | Proof face (installed) |
 |---|---|
-| KAI | AR PL UKai CN |
+| KAI | LXGW WenKai (bundled, embedded) |
 | SONG, HEI | WenQuanYi Zen Hei (headings and labels only) |
 | PY pinyin | **Andika** (installed for round 3; single-storey ɑ ɡ) |
 | ENH | Inter (Nunito is not installed). Block-header English is set in capitals with letter-spacing, not `small-caps`, so no small capitals are synthesised. |
@@ -286,7 +301,7 @@ Books 2 and 3 are provisional: Book 2 takes Book 1's sizes less about 1 pt for K
 | Card pinyin (Andika bold, deep) / meaning en | 13 pt / 9 pt | 10.5 pt / 8 pt |
 | Card etymology zh / en | Kai 10.5 pt / 8 pt | Kai 9.5 pt / 7.5 pt |
 | Card compounds / example | Kai 13 pt, pinyin 8.5 pt / Kai 13 pt, ruby 8.5 pt | Kai 11 pt, pinyin 7.5 pt / Kai 11 pt |
-| Recognise row glyph | Kai 24 pt in 13 mm circles, pinyin 9 pt | Kai 16 pt in 10 mm circles, pinyin 7.5 pt |
+| 认一认 card glyph | Kai 24 pt, reading 9 pt above; word 13 pt with 7.5 pt pinyin | Kai 16 pt, reading 7.5 pt above; word 11 pt with 7.5 pt pinyin |
 | Vocabulary word / pinyin / en | Kai 15 pt / 9.5 pt / 8.5 pt | Kai 11.5 pt / 8 pt / 8 pt |
 | Exercise prompt zh / en | Kai 14 pt, ruby 9 pt / 8.5 pt italic | Kai 11.5 pt / 8 pt italic |
 | Exercise stems, options | Kai 15 pt, pinyin 9 pt | Kai 11.5 pt |
@@ -400,7 +415,7 @@ The extension header is the original's dark **ink** section bar (full width, whi
 - **Skill tags** 听说 and 读写: one outlined shape (white ground, .6 pt deep outline, deep text, radius 2.5 mm, Hei), told apart by the icon (ear, pencil), right after the number. Equal weight: no tag looks heavier than another. Keyed in the front matter (怎么用这本书) with the same graphics: 听说 "Listen and speak", 读写 "Read and write" (layout review 2).
 - **拓展 mark:** ink text and stair icon in a square-cornered box with a dashed ink outline, unfilled; on `stream: "L"` items (once, after the skill tag), `tier: "L"` vocabulary rows, and the appendix word index. Explained in the front-matter key with the same graphic. No "Stream L" on any student page: the take-home 读写 column head reads "Read & Write · if asked, or for more" (one line, as the 听说 head).
 - **Answer boxes** (对/不对, tick boxes): at the right edge of the column, reached by a dotted leader from the statement (L13).
-- **Card chips:** `N画` and `部首 X` on tint2, Hei 8.5 pt. `字源` (documented etymology, seal icon) or `记一记` (mnemonic, bulb icon): never one for the other.
+- **Card chips:** `N画` and `部首 X` on tint2, Hei 8.5 pt, the radical's name beside it (单人旁; Books 1–2 with its pinyin and English, on a line of its own). `字源` (documented etymology, seal icon) or `记一记` (mnemonic, bulb icon): never one for the other.
 - **Key-character mark:** a small accent anchor at the top-left of the unit's anchor card (the character the unit is built around), keyed in the front matter. Not a star: the star means "must know" (vocabulary) and nothing else; 这一课我会 has a tick-box icon, like the boxes of its own statements (layout review 3). Both are keyed in 怎么用这本书.
 - **Inline answer boxes** (one-character blanks, the closing line's three boxes): in the text flow after the character before them, .6 mm clear each side; never over a character or a sub-item number (checked on every render).
 

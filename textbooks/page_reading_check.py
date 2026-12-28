@@ -15,7 +15,7 @@ It reads the RENDERED HTML, never the content file or any field that claims supp
   G5  a character part (radical glyph) is printed with a reading, or a card's radical has no name
   G6  a write card that comes later than the unit that uses it has a bare occurrence before its card
 
-A character has a reading when it is inside a ruby (or the design's .rw/.rp with .rt), or when the pinyin
+A character has a reading when it is inside a ruby (or the design's .rw with .rt), or when the pinyin
 printed with its line (an element of class py, cpy, rc-py, vpy ... or lang zh-Latn-pinyin, up to four levels
 up) spells the text the character stands in.
 """
@@ -88,10 +88,9 @@ def has_ruby(node):
         if a.name == 'ruby':
             rt = a.find('rt')
             return bool(rt and rt.get_text(strip=True))
-        if any(c in ('rw', 'rp') for c in cls(a)):
+        if 'rw' in cls(a):          # the one ruby word; .rp is the whole paragraph, whose first reading is not this one's
             rt = a.find(class_='rt')
-            if rt is not None and rt.get_text(strip=True):
-                return True
+            return rt is not None and bool(rt.get_text(strip=True))
     return False
 
 
