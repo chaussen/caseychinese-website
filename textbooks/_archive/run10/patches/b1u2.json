@@ -1,0 +1,454 @@
+{
+ "unit": "B1U2",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[4]",
+   "old": "这是我爷爷，这是我奶奶。他们都是中国人，住在澳大利亚。爷爷叫我“明明”。",
+   "new": "这是我爷爷和奶奶。他们都是中国人，住在澳大利亚。我爸爸是他们的儿子。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[4]",
+   "old": "Zhè shì wǒ yéye, zhè shì wǒ nǎinai. Tāmen dōu shì Zhōngguórén, zhù zài Àodàlìyà. Yéye jiào wǒ “Míngming”.",
+   "new": "Zhè shì wǒ yéye hé nǎinai. Tāmen dōu shì Zhōngguórén, zhù zài Àodàlìyà. Wǒ bàba shì tāmen de érzi."
+  },
+  {
+   "path": "text.paragraphs_zh[6]",
+   "old": "你家有几口人？你有没有哥哥、姐姐？请你来说一说。",
+   "new": "你呢？你家有几口人？你有没有哥哥、姐姐？请你来说一说。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[6]",
+   "old": "Nǐ jiā yǒu jǐ kǒu rén? Nǐ yǒu méiyǒu gēge, jiějie? Qǐng nǐ lái shuō yi shuō.",
+   "new": "Nǐ ne? Nǐ jiā yǒu jǐ kǒu rén? Nǐ yǒu méiyǒu gēge, jiějie? Qǐng nǐ lái shuō yi shuō."
+  },
+  {
+   "path": "extension.reading.paragraphs_zh",
+   "old": [
+    "我叫明明。我妈妈是澳大利亚人。妈妈的爸爸是我外公，妈妈的妈妈是我外婆。",
+    "外公、外婆不说中文。我说“外公好！外婆好！”，他们都很高兴。",
+    "外公叫我 Ming，我叫他“外公”，也叫他 Grandpa。",
+    "我有爷爷、奶奶，也有外公、外婆。我很喜欢他们。"
+   ],
+   "new": [
+    "我叫明明。我妈妈的爸爸是我外公，妈妈的妈妈是我外婆。他们有两个女儿，我妈妈是姐姐。",
+    "外公、外婆是哪国人？他们是澳大利亚人，不说中文。我说“外公好！外婆好！”，他们都很高兴。",
+    "外公叫我 Ming，我叫他“外公”，也叫他 Grandpa。我很喜欢他们。"
+   ]
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin",
+   "old": [
+    "Wǒ jiào Míngming. Wǒ māma shì Àodàlìyàrén. Māma de bàba shì wǒ wàigōng, māma de māma shì wǒ wàipó.",
+    "Wàigōng, wàipó bù shuō Zhōngwén. Wǒ shuō “Wàigōng hǎo! Wàipó hǎo!”, tāmen dōu hěn gāoxìng.",
+    "Wàigōng jiào wǒ Ming, wǒ jiào tā “wàigōng”, yě jiào tā Grandpa.",
+    "Wǒ yǒu yéye, nǎinai, yě yǒu wàigōng, wàipó. Wǒ hěn xǐhuan tāmen."
+   ],
+   "new": [
+    "Wǒ jiào Míngming. Wǒ māma de bàba shì wǒ wàigōng, māma de māma shì wǒ wàipó. Tāmen yǒu liǎng gè nǚ'ér, wǒ māma shì jiějie.",
+    "Wàigōng, wàipó shì nǎ guó rén? Tāmen shì Àodàlìyàrén, bù shuō Zhōngwén. Wǒ shuō “Wàigōng hǎo! Wàipó hǎo!”, tāmen dōu hěn gāoxìng.",
+    "Wàigōng jiào wǒ Ming, wǒ jiào tā “wàigōng”, yě jiào tā Grandpa. Wǒ hěn xǐhuan tāmen."
+   ]
+  },
+  {
+   "path": "review.find_task.zh",
+   "old": "在上一课的字里找一找：哪些字有“亻”？圈出来。",
+   "new": "在上一课的字里找一找：哪些字有单人旁？圈出来。"
+  },
+  {
+   "path": "review.find_task.en",
+   "old": "Look back at the last unit's characters: which ones have 亻? Circle them.",
+   "new": "Look back at the last unit's characters: which ones have 亻, the 'standing person' (单人旁)? Circle them."
+  },
+  {
+   "path": "review.find_task.pinyin",
+   "old": "Zài shàng yí kè de zì lǐ zhǎo yi zhǎo: nǎ xiē zì yǒu “rén”? Quān chūlai.",
+   "new": "Zài shàng yí kè de zì lǐ zhǎo yi zhǎo: nǎxiē zì yǒu dānrénpáng? Quān chūlai."
+  },
+  {
+   "path": "vocabulary.rows[22].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "exercises.items[3].prompt_zh",
+   "old": "找一找：哪些字有“女”？圈出来。",
+   "new": "找一找：哪些字有女字旁？圈出来。"
+  },
+  {
+   "path": "exercises.items[3].prompt_pinyin",
+   "old": "Zhǎo yi zhǎo: nǎ xiē zì yǒu “nǚ”? Quān chūlai.",
+   "new": "Zhǎo yi zhǎo: nǎxiē zì yǒu nǚzìpáng? Quān chūlai."
+  },
+  {
+   "path": "exercises.items[3].prompt_en",
+   "old": "Which characters have 女? Circle them. Then say what the people in those characters have in common.",
+   "new": "Which characters have 女 on the left (女字旁)? Circle them. Then say what the people in those characters have in common."
+  },
+  {
+   "path": "i_can.statements",
+   "old": [
+    {
+     "zh": "我会说爸爸、妈妈、哥哥、姐姐、弟弟、妹妹、爷爷、奶奶。",
+     "en": "I can name the people in a family.",
+     "pinyin": "Wǒ huì shuō bàba, māma, gēge, jiějie, dìdi, mèimei, yéye, nǎinai."
+    },
+    {
+     "zh": "我会说“我家有＿口人”。",
+     "en": "I can say how many people there are in my family.",
+     "pinyin": "Wǒ huì shuō “wǒ jiā yǒu ＿ kǒu rén”."
+    },
+    {
+     "zh": "我会说“我有＿＿，我没有＿＿”。",
+     "en": "I can say who I have and who I do not have.",
+     "pinyin": "Wǒ huì shuō “wǒ yǒu ＿＿, wǒ méiyǒu ＿＿”."
+    },
+    {
+     "zh": "我会找有“女”的字。",
+     "en": "I can find 女 in a character and say what it tells me.",
+     "pinyin": "Wǒ huì zhǎo yǒu “nǚ” de zì."
+    },
+    {
+     "zh": "我会把家人画出来，写上他们是谁。",
+     "en": "I can draw my family and label each person.",
+     "pinyin": "Wǒ huì bǎ jiārén huà chūlai, xiě shàng tāmen shì shéi."
+    }
+   ],
+   "new": [
+    {
+     "zh": "我会说爸爸、妈妈、哥哥、姐姐、弟弟、妹妹、爷爷、奶奶。",
+     "en": "I can name the people in a family.",
+     "pinyin": "Wǒ huì shuō bàba, māma, gēge, jiějie, dìdi, mèimei, yéye, nǎinai."
+    },
+    {
+     "zh": "我会说“我家有＿口人”。",
+     "en": "I can say how many people there are in my family.",
+     "pinyin": "Wǒ huì shuō “wǒ jiā yǒu ＿ kǒu rén”."
+    },
+    {
+     "zh": "我会说“我有＿＿，我没有＿＿”。",
+     "en": "I can say who I have and who I do not have.",
+     "pinyin": "Wǒ huì shuō “wǒ yǒu ＿＿, wǒ méiyǒu ＿＿”."
+    },
+    {
+     "zh": "我会找有女字旁的字。",
+     "en": "I can find 女 in a character and say what it tells me.",
+     "pinyin": "Wǒ huì zhǎo yǒu nǚzìpáng de zì."
+    },
+    {
+     "zh": "我认得“爷爷、奶奶、外婆、阿姨、妹妹”。",
+     "en": "I can read these family words: 爷爷, 奶奶, 外婆, 阿姨, 妹妹.",
+     "pinyin": "Wǒ rènde “yéye, nǎinai, wàipó, āyí, mèimei”."
+    },
+    {
+     "zh": "我会把家人画出来，写上他们是谁。",
+     "en": "I can draw my family and label each person.",
+     "pinyin": "Wǒ huì bǎ jiārén huà chūlai, xiě shàng tāmen shì shéi."
+    }
+   ]
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，圈出“爸爸”“妈妈”“哥哥”“弟弟”。",
+   "new": "在课文里找“爷爷”“奶奶”“阿姨”“妹妹”，圈出来，读给家里人听。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text and circle 爸爸, 妈妈, 哥哥 and 弟弟.",
+   "new": "Find 爷爷, 奶奶, 阿姨 and 妹妹 in the text. Circle them and read them to someone at home."
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_pinyin",
+   "old": "Dú kèwén, quān chū “bàba” “māma” “gēge” “dìdi”.",
+   "new": "Zài kèwén lǐ zhǎo “yéye” “nǎinai” “āyí” “mèimei”, quān chūlai, dú gěi jiālirén tīng."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "阿姨",
+   "pinyin": "āyí",
+   "meaning_en": "aunty (a woman about your parents' age)",
+   "tier": "core"
+  },
+  {
+   "word": "叔叔",
+   "pinyin": "shūshu",
+   "meaning_en": "uncle (a man about your parents' age)",
+   "tier": "L"
+  },
+  {
+   "word": "哪国人",
+   "pinyin": "nǎ guó rén",
+   "meaning_en": "(a person) from which country",
+   "tier": "core"
+  },
+  {
+   "word": "和",
+   "pinyin": "hé",
+   "meaning_en": "and (between people or things)",
+   "tier": "core"
+  }
+ ],
+ "approve_support": [
+  {
+   "character": "旁",
+   "reason": "only in the names of character parts (单人旁, 女字旁), which the books now print by name"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 6,
+   "id": "a",
+   "item": {
+    "kind": "choose",
+    "label_zh": "哪家的人",
+    "prompt_zh": "他们是爸爸家的人，还是妈妈家的人？选一选。",
+    "prompt_pinyin": "Tāmen shì bàba jiā de rén, háishi māma jiā de rén? Xuǎn yi xuǎn.",
+    "prompt_en": "Dad's side or Mum's side? Read each one and sort it into 爸爸家 or 妈妈家.",
+    "stem_zh": [
+     "外婆 ＿＿",
+     "爷爷 ＿＿",
+     "爸爸的妹妹 ＿＿",
+     "外公 ＿＿",
+     "妈妈的姐姐 ＿＿",
+     "奶奶 ＿＿",
+     "外公和外婆的儿子 ＿＿",
+     "爷爷和奶奶的儿子 ＿＿"
+    ],
+    "stem_pinyin": [
+     "wàipó ＿＿",
+     "yéye ＿＿",
+     "bàba de mèimei ＿＿",
+     "wàigōng ＿＿",
+     "māma de jiějie ＿＿",
+     "nǎinai ＿＿",
+     "wàigōng hé wàipó de érzi ＿＿",
+     "yéye hé nǎinai de érzi ＿＿"
+    ],
+    "options": [
+     "爸爸家",
+     "妈妈家"
+    ],
+    "options_pinyin": [
+     "bàba jiā",
+     "māma jiā"
+    ],
+    "answer": [
+     "妈妈家",
+     "爸爸家",
+     "爸爸家",
+     "妈妈家",
+     "妈妈家",
+     "爸爸家",
+     "妈妈家",
+     "爸爸家"
+    ],
+    "answer_note": {
+     "zh": "外公、外婆都有“外”字，他们是妈妈家的人。读“爸爸的妹妹”，先看“的”前面是谁。最后两个想一想：外公和外婆的儿子，是妈妈的哥哥或者弟弟；爷爷和奶奶的儿子，可以是爸爸。",
+     "en": "外公 and 外婆 share 外: both are on Mum's side. For a phrase such as 爸爸的妹妹, look first at who comes before 的. The last two need a moment's thought: the son of 外公 and 外婆 is one of Mum's brothers; the son of 爷爷 and 奶奶 is Dad or one of his brothers. Do not teach the special names for aunts and uncles here."
+    },
+    "stream": "core",
+    "purpose": "RM",
+    "skill": "读写",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2U03",
+     "VC2LC2U05"
+    ],
+    "builds_on": "this unit item 5 (family words) and item 6 (的 riddles)"
+   }
+  },
+  {
+   "after": 11,
+   "id": "c",
+   "item": {
+    "kind": "speak",
+    "label_zh": "你呢？",
+    "prompt_zh": "大家站成一圈，一个接一个说，再问下一个同学：“你呢？”",
+    "prompt_pinyin": "Dàjiā zhàn chéng yì quān, yí gè jiē yí gè shuō, zài wèn xià yí gè tóngxué: “Nǐ ne?”",
+    "prompt_en": "Stand in a circle. Say which brothers and sisters you have and which you do not have, then turn to the next person and ask 你呢？ Keep it going all the way round. Read the first two lines together as a model.",
+    "stem_zh": [
+     "我有一个弟弟，没有妹妹。你呢？",
+     "我没有哥哥，我有两个妹妹。你呢？",
+     "我有＿＿，没有＿＿。你呢？"
+    ],
+    "stem_pinyin": [
+     "Wǒ yǒu yí gè dìdi, méiyǒu mèimei. Nǐ ne?",
+     "Wǒ méiyǒu gēge, wǒ yǒu liǎng gè mèimei. Nǐ ne?",
+     "Wǒ yǒu ＿＿, méiyǒu ＿＿. Nǐ ne?"
+    ],
+    "answer": [
+     "（跟老师读一读。）",
+     "（跟老师读一读。）",
+     "（例）我有两个哥哥，没有姐姐。你呢？"
+    ],
+    "answer_note": {
+     "zh": "“两个妹妹”说“两”，不说“二”。家里只有一个孩子的同学可以说：“我没有哥哥，也没有姐姐。”",
+     "en": "Before 个, two is 两, not 二: 两个妹妹. An only child can say 我没有哥哥，也没有姐姐。 Checklist: 有 and 没有 right for their own family; 你呢 said to the next person, looking at them."
+    },
+    "stream": "core",
+    "purpose": "SP",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C01",
+     "VC2LC2C02"
+    ],
+    "builds_on": "this unit item 10 (有 or 没有) and item 11 (写 我有……。我没有……。)"
+   }
+  },
+  {
+   "after": 12,
+   "id": "b",
+   "item": {
+    "kind": "true_false",
+    "label_zh": "明明的家人",
+    "prompt_zh": "再读课文《我的家》，选一选：对 / 不对。",
+    "prompt_pinyin": "Zài dú kèwén 《Wǒ de jiā》, xuǎn yi xuǎn: duì / bú duì.",
+    "prompt_en": "Read 'My Family' again. Choose 对 (true) or 不对 (false).",
+    "stem_zh": [
+     "明明没有姐姐，也没有妹妹。",
+     "明明有两个弟弟。",
+     "明明的弟弟还小。",
+     "阿姨是明明妈妈的妹妹。",
+     "爷爷和奶奶都是澳大利亚人。",
+     "爸爸是爷爷和奶奶的儿子。"
+    ],
+    "stem_pinyin": [
+     "Míngming méiyǒu jiějie, yě méiyǒu mèimei.",
+     "Míngming yǒu liǎng gè dìdi.",
+     "Míngming de dìdi hái xiǎo.",
+     "Āyí shì Míngming māma de mèimei.",
+     "Yéye hé nǎinai dōu shì Àodàlìyàrén.",
+     "Bàba shì yéye hé nǎinai de érzi."
+    ],
+    "options": [
+     "对",
+     "不对"
+    ],
+    "answer": [
+     "对",
+     "不对",
+     "对",
+     "不对",
+     "不对",
+     "对"
+    ],
+    "answer_note": {
+     "zh": "不对的句子，请学生在课文里找到对的话，读一读：明明有一个弟弟；阿姨是妈妈的朋友；爷爷、奶奶是中国人。",
+     "en": "For each false line, children find the true one in the text and read it: Mingming has one younger brother (and one older); 阿姨 is Mum's friend, not her sister; Grandpa and Grandma are Chinese and live in Australia."
+    },
+    "stream": "core",
+    "purpose": "UT",
+    "skill": "读写",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C03"
+    ],
+    "builds_on": "this unit item 12 (reading the 课文 and marking the picture)"
+   }
+  },
+  {
+   "after": 14,
+   "id": "d",
+   "item": {
+    "kind": "fill_blank",
+    "label_zh": "两个朋友",
+    "prompt_zh": "填一填：都 · 两 · 哪 · 和 · 呢（每个用一次）",
+    "prompt_pinyin": "Tián yi tián: dōu · liǎng · nǎ · hé · ne (měi gè yòng yí cì)",
+    "prompt_en": "Xiaohong and Wenwen are talking. Fill in the missing words. Use each word once, then read the talk with a partner.",
+    "stem_zh": [
+     "小红：“文文，你是＿＿国人？”",
+     "文文：“我是澳大利亚人。你＿＿？”",
+     "小红：“我是中国人。我爷爷＿＿奶奶也是中国人。”",
+     "文文：“我家有＿＿个学生：姐姐是学生，我也是学生。”",
+     "小红：“你学中文，我也学中文，我们＿＿学中文！”"
+    ],
+    "stem_pinyin": [
+     "Xiǎohóng: “Wénwen, nǐ shì ＿＿ guó rén?”",
+     "Wénwen: “Wǒ shì Àodàlìyàrén. Nǐ ＿＿?”",
+     "Xiǎohóng: “Wǒ shì Zhōngguórén. Wǒ yéye ＿＿ nǎinai yě shì Zhōngguórén.”",
+     "Wénwen: “Wǒ jiā yǒu ＿＿ gè xuésheng: jiějie shì xuésheng, wǒ yě shì xuésheng.”",
+     "Xiǎohóng: “Nǐ xué Zhōngwén, wǒ yě xué Zhōngwén, wǒmen ＿＿ xué Zhōngwén!”"
+    ],
+    "answer": [
+     "哪",
+     "呢",
+     "和",
+     "两",
+     "都"
+    ],
+    "answer_note": {
+     "zh": "“你呢？”就是“你是哪国人？”，不用再说一遍。“和”放在两个人中间：爷爷和奶奶。",
+     "en": "你呢？ saves repeating the whole question: here it means 你是哪国人？ 和 stands between two people or things: 爷爷和奶奶. 都 comes after the people it sums up: 我们都学中文."
+    },
+    "stream": "core",
+    "purpose": "FC",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2U03",
+     "VC2LC2U04"
+    ],
+    "builds_on": "this unit item 9 (的 or 有) and the 拓展阅读"
+   }
+  },
+  {
+   "after": 15,
+   "id": "e",
+   "item": {
+    "kind": "ask_answer",
+    "label_zh": "他们是哪国人",
+    "prompt_zh": "看同学在第十五题画的家人，问一问：他们是哪国人？",
+    "prompt_pinyin": "Kàn tóngxué zài dì-shíwǔ tí huà de jiārén, wèn yi wèn: tāmen shì nǎ guó rén?",
+    "prompt_en": "Look at the family your partner drew in item 15. Ask which country the people are from. Point to someone else and ask again with 呢. Then swap.",
+    "questions_zh": [
+     "你是哪国人？",
+     "你妈妈是哪国人？",
+     "外公和外婆呢？"
+    ],
+    "questions_pinyin": [
+     "Nǐ shì nǎ guó rén?",
+     "Nǐ māma shì nǎ guó rén?",
+     "Wàigōng hé wàipó ne?"
+    ],
+    "answer": [
+     "我是澳大利亚人。",
+     "我妈妈是中国人。",
+     "外公和外婆也是中国人。／我外公是……人，外婆是……人。"
+    ],
+    "follows": 15,
+    "answer_note": {
+     "zh": "参考答案。“妈妈”“外公和外婆”可以换成画里的别的人。别的国家怎么说，老师先教一教，写在黑板上。",
+     "en": "Sample answers. Children may ask about any people in the drawing: 你爸爸呢？ 你姐姐呢？ Teach the country names your class needs and leave them on the board with Pinyin. A child with two answers can say 我是澳大利亚人，也是……人。"
+    },
+    "stream": "core",
+    "purpose": "SI",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C01",
+     "VC2LC2U05"
+    ],
+    "builds_on": "this unit item 14 (asking about a family) and item 15 (the drawing)"
+   }
+  }
+ ],
+ "notes": [
+  "Five new items, not four: nine recognise characters had no real work before.",
+  "The 课文 loses 爷爷叫我“明明” and gains 我爸爸是他们的儿子 and 你呢？; the 拓展阅读 gains 两个女儿 and 哪国人.",
+  "和 now has its word row here, so the row 和 in B1U3 must go (r5_check: repeats B1U2).",
+  "pedagogy_check D13-T (呢 before B2): grammar_sequence.json proposes Book 2, but the frozen schedule teaches 呢 here. Only 你呢？ and 外公和外婆呢？ are used; the registry should move to B1U2.",
+  "女儿 stays an L row and out of the closed exercises: otherwise 女 meets the promotion rule (P2) with no place in Book 1.",
+  "The find_task and item 4 name the part (单人旁, 女字旁) in the Chinese; the glyph is in the English line, because pinyin_align reads a bare 亻 as rén and rewrites the pinyin."
+ ]
+}

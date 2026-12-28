@@ -1,0 +1,404 @@
+{
+ "unit": "B1U6",
+ "set": [
+  {
+   "path": "text.turns[0].line_zh",
+   "old": "菜做好了。我做了三个菜：一个是鱼，一个是牛肉，还有一个是青菜。我们吃米饭。",
+   "new": "菜做好了，我们吃饭吧！今天我做了三个菜：一个是鱼，一个是牛肉，还有一个是青菜。我们吃米饭。"
+  },
+  {
+   "path": "text.turns[0].line_pinyin",
+   "old": "Cài zuò hǎo le. Wǒ zuò le sān gè cài: yí gè shì yú, yí gè shì niúròu, hái yǒu yí gè shì qīngcài. Wǒmen chī mǐfàn.",
+   "new": "Cài zuò hǎo le, wǒmen chīfàn ba! Jīntiān wǒ zuò le sān gè cài: yí gè shì yú, yí gè shì niúròu, hái yǒu yí gè shì qīngcài. Wǒmen chī mǐfàn."
+  },
+  {
+   "path": "text.turns[3].line_zh",
+   "old": "我最爱吃鱼。",
+   "new": "我最爱吃鱼。妈妈常常让我多吃青菜。"
+  },
+  {
+   "path": "text.turns[3].line_pinyin",
+   "old": "Wǒ zuì ài chī yú.",
+   "new": "Wǒ zuì ài chī yú. Māma chángcháng ràng wǒ duō chī qīngcài."
+  },
+  {
+   "path": "text.turns[4].line_zh",
+   "old": "鱼好吃，肉也好吃，你可以都吃一点。",
+   "new": "鱼好吃，肉好吃，青菜也好吃，你可以都吃一点。"
+  },
+  {
+   "path": "text.turns[4].line_pinyin",
+   "old": "Yú hǎochī, ròu yě hǎochī, nǐ kěyǐ dōu chī yìdiǎn.",
+   "new": "Yú hǎochī, ròu hǎochī, qīngcài yě hǎochī, nǐ kěyǐ dōu chī yìdiǎn."
+  },
+  {
+   "path": "text.turns[5].line_zh",
+   "old": "吃完饭，我们吃水果：苹果一人一个。你们想喝点什么？",
+   "new": "吃完饭，我们就吃水果：苹果一人一个。你们想喝点什么？有水、有牛奶，还有茶。"
+  },
+  {
+   "path": "text.turns[5].line_pinyin",
+   "old": "Chīwán fàn, wǒmen chī shuǐguǒ: píngguǒ yì rén yí gè. Nǐmen xiǎng hē diǎn shénme?",
+   "new": "Chīwán fàn, wǒmen jiù chī shuǐguǒ: píngguǒ yì rén yí gè. Nǐmen xiǎng hē diǎn shénme? Yǒu shuǐ, yǒu niúnǎi, hái yǒu chá."
+  },
+  {
+   "path": "vocabulary.rows[31]",
+   "old": {
+    "word": "让",
+    "pinyin": "ràng",
+    "meaning_en": "to let someone do something",
+    "tier": "L"
+   },
+   "new": {
+    "word": "让",
+    "pinyin": "ràng",
+    "meaning_en": "to let; to ask someone to do something",
+    "tier": "core"
+   }
+  },
+  {
+   "path": "vocabulary.rows[35].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "exercises.items[9].questions_zh",
+   "old": [
+    "明明最爱吃什么？",
+    "明明喝什么？小红喝什么？",
+    "吃了饭，他们吃什么？"
+   ],
+   "new": [
+    "明明最爱吃什么？",
+    "明明喝什么？小红喝什么？",
+    "吃了饭，他们吃什么？",
+    "明明的妈妈常常让他多吃什么？"
+   ]
+  },
+  {
+   "path": "exercises.items[9].questions_pinyin",
+   "old": [
+    "Míngming zuì ài chī shénme?",
+    "Míngming hē shénme? Xiǎohóng hē shénme?",
+    "Chī le fàn, tāmen chī shénme?"
+   ],
+   "new": [
+    "Míngming zuì ài chī shénme?",
+    "Míngming hē shénme? Xiǎohóng hē shénme?",
+    "Chī le fàn, tāmen chī shénme?",
+    "Míngming de māma chángcháng ràng tā duō chī shénme?"
+   ]
+  },
+  {
+   "path": "exercises.items[9].answer",
+   "old": [
+    "明明最爱吃鱼。",
+    "明明喝水，小红喝牛奶。",
+    "他们吃苹果，一人一个。"
+   ],
+   "new": [
+    "明明最爱吃鱼。",
+    "明明喝水，小红喝牛奶。",
+    "他们吃苹果，一人一个。",
+    "妈妈常常让他多吃青菜。"
+   ]
+  },
+  {
+   "path": "exercises.items[9].answer_note.zh",
+   "old": "答案在课文里：鱼；明明喝水、小红喝牛奶；苹果。",
+   "new": "答案在课文里：鱼；明明喝水、小红喝牛奶；苹果；青菜。"
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[0]",
+   "old": "明明的爸爸会做面。他做的面很长，又香又好吃。",
+   "new": "明明的爸爸会做面。他做的面很长，又香又好吃。明明用筷子吃，吃了一大碗！"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[0]",
+   "old": "Míngming de bàba huì zuò miàn. Tā zuò de miàn hěn cháng, yòu xiāng yòu hǎochī.",
+   "new": "Míngming de bàba huì zuò miàn. Tā zuò de miàn hěn cháng, yòu xiāng yòu hǎochī. Míngming yòng kuàizi chī, chī le yí dà wǎn!"
+  },
+  {
+   "path": "review.find_task.zh",
+   "old": "在上一课里找一找：哪些字里有“犭”？圈出来，读一遍。",
+   "new": "在上一课里找一找：哪些字里有反犬旁？圈出来，读一遍。"
+  },
+  {
+   "path": "review.find_task.pinyin",
+   "old": "Zài shàng yí kè lǐ zhǎo yi zhǎo: nǎ xiē zì lǐ yǒu “quǎn”? Quān chūlai, dú yí biàn.",
+   "new": "Zài shàng yí kè lǐ zhǎo yi zhǎo: nǎ xiē zì lǐ yǒu fǎnquǎnpáng? Quān chūlai, dú yí biàn."
+  },
+  {
+   "path": "exercises.items[0].script_zh",
+   "old": [
+    "我做了三个菜：一个是鱼，一个是牛肉，还有一个是青菜。我们吃米饭。",
+    "吃完饭，我们吃水果：苹果一人一个。",
+    "我喝水。我喝牛奶。"
+   ],
+   "new": [
+    "今天我做了三个菜：一个是鱼，一个是牛肉，还有一个是青菜。我们吃米饭。",
+    "吃完饭，我们就吃水果：苹果一人一个。",
+    "我喝水。我喝牛奶。"
+   ]
+  },
+  {
+   "path": "exercises.items[2].prompt_zh",
+   "old": "找一找：哪些字有“艹”？哪个字有竹字头“⺮”？",
+   "new": "找一找：哪些字有草字头？哪个字有竹字头？"
+  },
+  {
+   "path": "exercises.items[2].prompt_pinyin",
+   "old": "Zhǎo yi zhǎo: nǎ xiē zì yǒu “cǎo”? Nǎge zì yǒu zhúzìtóu “⺮”?",
+   "new": "Zhǎo yi zhǎo: nǎ xiē zì yǒu cǎozìtóu? Nǎge zì yǒu zhúzìtóu?"
+  },
+  {
+   "path": "i_can.statements[2]",
+   "old": {
+    "zh": "我会在菜单上找到吃的、喝的。",
+    "en": "I can find food and drinks on a Chinese menu.",
+    "pinyin": "Wǒ huì zài càidān shàng zhǎodào chī de, hē de."
+   },
+   "new": {
+    "zh": "我会读中文菜单，认得“米饭、青菜、牛肉面、茶”。",
+    "en": "I can read a Chinese menu and know 米饭, 青菜, 牛肉面 and 茶 by sight.",
+    "pinyin": "Wǒ huì dú Zhōngwén càidān, rènde “mǐfàn, qīngcài, niúròumiàn, chá”."
+   }
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，圈出所有吃的和喝的。",
+   "new": "读课文，圈出所有吃的和喝的，再把圈出来的词读给家里人听。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_pinyin",
+   "old": "Dú kèwén, quān chū suǒyǒu chī de hé hē de.",
+   "new": "Dú kèwén, quān chū suǒyǒu chī de hé hē de, zài bǎ quān chūlai de cí dú gěi jiālǐ rén tīng."
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text and circle everything to eat or drink.",
+   "new": "Read the text and circle everything to eat or drink. Then read the words you circled to someone at home."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "吧",
+   "pinyin": "ba",
+   "meaning_en": "let's …; how about … (at the end of a sentence)",
+   "tier": "core"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 4,
+   "id": "a",
+   "item": {
+    "kind": "fill_blank",
+    "label_zh": "今天买什么",
+    "prompt_zh": "奶奶去买菜。填一填：鸡蛋 · 茶 · 筷子 · 苹果 · 青菜（每个用一次）",
+    "prompt_pinyin": "Nǎinai qù mǎi cài. Tián yi tián: jīdàn · chá · kuàizi · píngguǒ · qīngcài (měi gè yòng yí cì)",
+    "prompt_en": "Grandma's shopping note. What does the family need? Fill each blank. Use each word once.",
+    "stem_zh": [
+     "爷爷爱喝＿＿，家里没有了。",
+     "弟弟最爱吃水果，要四个＿＿。",
+     "今天吃面，要用＿＿。",
+     "妈妈说：“面里要有菜。”要一点＿＿。",
+     "哥哥爱吃蛋，他要两个＿＿。"
+    ],
+    "stem_pinyin": [
+     "Yéye ài hē ＿＿, jiālǐ méiyǒu le.",
+     "Dìdi zuì ài chī shuǐguǒ, yào sì gè ＿＿.",
+     "Jīntiān chī miàn, yào yòng ＿＿.",
+     "Māma shuō: “Miàn lǐ yào yǒu cài.” Yào yìdiǎn ＿＿.",
+     "Gēge ài chī dàn, tā yào liǎng gè ＿＿."
+    ],
+    "answer": [
+     "茶",
+     "苹果",
+     "筷子",
+     "青菜",
+     "鸡蛋"
+    ],
+    "answer_note": {
+     "zh": "先在每句话里找一个词：喝、水果、用、菜、蛋。写不出来的字，可以照着上面的词写。",
+     "en": "Each line has a clue: 喝 (a drink), 水果 (fruit), 用 (a thing you use), 菜, 蛋. Children may copy the characters from the word bank."
+    },
+    "stream": "core",
+    "purpose": "FW",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C03",
+     "VC2LC2U03"
+    ],
+    "builds_on": "this unit item 4 (吃 or 喝)"
+   }
+  },
+  {
+   "after": 9,
+   "id": "b",
+   "item": {
+    "kind": "listen_answer",
+    "label_zh": "谁吃哪个",
+    "prompt_zh": "这儿有四份饭。听老师读，连一连：谁吃哪个？",
+    "prompt_pinyin": "Zhèr yǒu sì fèn fàn. Tīng lǎoshī dú, lián yi lián: shéi chī nǎge?",
+    "prompt_en": "Four meals are on the table. Read them first. Then listen to what each person says and match the person to the right meal.",
+    "script_zh": [
+     "爷爷说：“我不吃肉。我想吃米饭，喝一点茶。”",
+     "小红说：“今天我想吃面。我会用筷子！”",
+     "明明说：“我不用筷子，我用手吃！吃完，我还要吃水果。”",
+     "奶奶说：“我吃一点就好。我不喝茶，也不喝牛奶。”"
+    ],
+    "questions_zh": [
+     "爷爷吃哪个？",
+     "小红吃哪个？",
+     "明明吃哪个？",
+     "奶奶吃哪个？"
+    ],
+    "questions_pinyin": [
+     "Yéye chī nǎge?",
+     "Xiǎohóng chī nǎge?",
+     "Míngming chī nǎge?",
+     "Nǎinai chī nǎge?"
+    ],
+    "options": [
+     "两个包子、苹果、牛奶",
+     "一碗米饭、青菜、茶",
+     "面包、鸡蛋、水",
+     "一碗鸡肉面、筷子"
+    ],
+    "options_pinyin": [
+     "liǎng gè bāozi, píngguǒ, niúnǎi",
+     "yì wǎn mǐfàn, qīngcài, chá",
+     "miànbāo, jīdàn, shuǐ",
+     "yì wǎn jīròumiàn, kuàizi"
+    ],
+    "answer": [
+     "一碗米饭、青菜、茶",
+     "一碗鸡肉面、筷子",
+     "两个包子、苹果、牛奶",
+     "面包、鸡蛋、水"
+    ],
+    "answer_note": {
+     "zh": "先读四份饭，再听。小红没有说“鸡肉面”，只说“吃面”；明明说“用手吃”，奶奶说“不喝茶，也不喝牛奶”，学生要想一想。",
+     "en": "Children read the four meals before they listen. Some clues need thinking: Mingming eats with his hands (buns, not noodles); Grandma drinks neither tea nor milk, so hers is the meal with water. Read each speaker twice."
+    },
+    "stream": "core",
+    "purpose": "UL",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C03",
+     "VC2LC2C02"
+    ],
+    "builds_on": "this unit item 5 (one speaker, single foods); here four speakers and whole meals"
+   }
+  },
+  {
+   "after": 10,
+   "id": "c",
+   "item": {
+    "kind": "ask_answer",
+    "label_zh": "今天吃什么",
+    "prompt_zh": "两个人一起想一想：今天吃什么？用“吧”说一说。",
+    "prompt_pinyin": "Liǎng gè rén yìqǐ xiǎng yi xiǎng: jīntiān chī shénme? Yòng “ba” shuō yi shuō.",
+    "prompt_en": "Plan today's lunch with a partner. One asks; the other suggests something with 吧: 吃＿＿吧！ Say 好吧！ if you agree. If you don't, suggest something else. Agree on one meal, then tell the class.",
+    "questions_zh": [
+     "今天我们吃什么？有鸡肉饭、青菜面和牛肉包子。",
+     "我们喝什么？有茶、牛奶和水。",
+     "还有苹果，我们吃不吃？"
+    ],
+    "questions_pinyin": [
+     "Jīntiān wǒmen chī shénme? Yǒu jīròufàn, qīngcàimiàn hé niúròu bāozi.",
+     "Wǒmen hē shénme? Yǒu chá, niúnǎi hé shuǐ.",
+     "Hái yǒu píngguǒ, wǒmen chī bu chī?"
+    ],
+    "answer": [
+     "吃青菜面吧！",
+     "我不想吃面。吃鸡肉饭吧！",
+     "好吧！",
+     "喝茶吧！",
+     "好，我们一人吃一个吧！"
+    ],
+    "answer_note": {
+     "zh": "参考答案。课文里小红的妈妈说：“我们吃饭吧！”学生用“吧”请同学一起做。两个人都说“好吧”，就告诉大家：“今天我们吃＿＿，喝＿＿。”",
+     "en": "Sample answers. In the text Xiaohong's mum says 我们吃饭吧！ 吧 turns a sentence into a suggestion. When both say 好吧, the pair tells the class 今天我们吃＿＿，喝＿＿。"
+    },
+    "stream": "core",
+    "purpose": "SI",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C02",
+     "VC2LC2C01"
+    ],
+    "builds_on": "this unit item 10 (课文 我们吃饭吧！) and item 9 (accept or refuse politely)"
+   }
+  },
+  {
+   "after": 13,
+   "id": "d",
+   "item": {
+    "kind": "write_sentence",
+    "label_zh": "我家吃饭的时候",
+    "prompt_zh": "你家吃饭的时候，是什么样的？把句子补完整，再读给同学听。",
+    "prompt_pinyin": "Nǐ jiā chīfàn de shíhou, shì shénme yàng de? Bǎ jùzi bǔ wánzhěng, zài dú gěi tóngxué tīng.",
+    "prompt_en": "What happens at mealtimes in your home? Complete each sentence with your own words, write it out, then read it to a classmate.",
+    "stem_zh": [
+     "吃饭以前，妈妈让我＿＿。",
+     "今天的饭有＿＿，我最爱吃＿＿。",
+     "吃完饭，我就可以＿＿。"
+    ],
+    "stem_pinyin": [
+     "Chīfàn yǐqián, māma ràng wǒ ＿＿.",
+     "Jīntiān de fàn yǒu ＿＿, wǒ zuì ài chī ＿＿.",
+     "Chīwán fàn, wǒ jiù kěyǐ ＿＿."
+    ],
+    "answer": [
+     "吃饭以前，妈妈让我洗手。",
+     "今天的饭有米饭、青菜和鸡肉，我最爱吃鸡肉。",
+     "吃完饭，我就可以吃苹果。"
+    ],
+    "answer_note": {
+     "zh": "参考答案。写自己家的事；“妈妈”可以换成别的家人。不会写的字，可以写拼音。",
+     "en": "Sample answers. Each child writes about their own home; 妈妈 may become another person. Pinyin is fine for any character a child cannot yet write."
+    },
+    "stream": "core",
+    "purpose": "WS",
+    "skill": "读写",
+    "response_ui": "grid"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C05",
+     "VC2LC2U04"
+    ],
+    "builds_on": "课文 妈妈常常让我多吃青菜 and 吃完饭，我们就吃水果; Unit 4 洗手"
+   }
+  }
+ ],
+ "approve_support": [
+  {
+   "character": "反",
+   "reason": "反犬旁, the name of the character part 犭 (radical named, not read as a character)"
+  },
+  {
+   "character": "旁",
+   "reason": "反犬旁, 单人旁: names of character parts"
+  }
+ ],
+ "notes": [
+  "Item 2 match (few pairs WARN): left as it is. Its six options are the pictures; pairs would print pinyin beside its English answer or break the picture tie.",
+  "课文: 今天, 吧, 让, 就 and 茶 now in the dialogue; item 1 script follows the new wording, its options, count and answer are unchanged.",
+  "The lead's lean 'write_sentence about breakfast' became mealtimes at home: take-home day 4 already asks 我早饭吃＿＿, and 早 in a written item would meet the promotion rule (P2; 早 is taught at B2U1).",
+  "The lean 'read a small menu and order' became planning lunch with 吧: items 12, 15, 17 and 18 (original numbering) already order from a menu.",
+  "Radicals named 草字头, 竹字头, 反犬旁 in the Chinese and the pinyin; the glyph is in the English line.",
+  "No new picture is needed."
+ ]
+}

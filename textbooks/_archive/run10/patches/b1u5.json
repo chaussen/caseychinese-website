@@ -1,0 +1,539 @@
+{
+ "unit": "B1U5",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[1]",
+   "old": "我的猫很小，是一只白猫。它最爱吃鱼，看见小鱼就跑过来。",
+   "new": "我的猫很小，是一只白猫。它爱吃鱼，一看见小鱼就跑过来。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[1]",
+   "old": "Wǒ de māo hěn xiǎo, shì yì zhī báimāo. Tā zuì ài chī yú, kànjiàn xiǎoyú jiù pǎo guòlái.",
+   "new": "Wǒ de māo hěn xiǎo, shì yì zhī báimāo. Tā ài chī yú, yí kànjiàn xiǎoyú jiù pǎo guòlái."
+  },
+  {
+   "path": "text.paragraphs_zh[4]",
+   "old": "小红家有鱼，还有一只小虫子。她说：“虫子也是动物，也是我的好朋友！”",
+   "new": "小红家有鱼，还有一只小虫子。虫子是不是动物？我不知道。小红说：“虫子也是动物，也是我的好朋友！”"
+  },
+  {
+   "path": "text.paragraphs_pinyin[4]",
+   "old": "Xiǎohóng jiā yǒu yú, hái yǒu yì zhī xiǎo chóngzi. Tā shuō: “Chóngzi yě shì dòngwù, yě shì wǒ de hǎo péngyou!”",
+   "new": "Xiǎohóng jiā yǒu yú, hái yǒu yì zhī xiǎo chóngzi. Chóngzi shì bu shì dòngwù? Wǒ bù zhīdào. Xiǎohóng shuō: “Chóngzi yě shì dòngwù, yě shì wǒ de hǎo péngyou!”"
+  },
+  {
+   "path": "text.paragraphs_zh[5]",
+   "old": "我还爱马。马很大很大，会走会跑。",
+   "new": "我还爱马。马很大很大，会走会跑。在动物园，我爱看老虎、蛇和袋鼠。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[5]",
+   "old": "Wǒ hái ài mǎ. Mǎ hěn dà hěn dà, huì zǒu huì pǎo.",
+   "new": "Wǒ hái ài mǎ. Mǎ hěn dà hěn dà, huì zǒu huì pǎo. Zài dòngwùyuán, wǒ ài kàn lǎohǔ, shé hé dàishǔ."
+  },
+  {
+   "path": "exercises.items[9].questions_zh",
+   "old": [
+    "王老师家有什么动物？",
+    "小红家有什么动物？",
+    "明明的狗，尾巴是什么样的？",
+    "鸟儿会做什么？"
+   ],
+   "new": [
+    "王老师家有什么动物？",
+    "小红家有什么动物？",
+    "明明的狗，尾巴是什么样的？",
+    "鸟儿会做什么？",
+    "虫子是不是动物？小红说什么？"
+   ]
+  },
+  {
+   "path": "exercises.items[9].questions_pinyin",
+   "old": [
+    "Wáng lǎoshī jiā yǒu shénme dòngwù?",
+    "Xiǎohóng jiā yǒu shénme dòngwù?",
+    "Míngming de gǒu, wěiba shì shénmeyàng de?",
+    "Niǎor huì zuò shénme?"
+   ],
+   "new": [
+    "Wáng lǎoshī jiā yǒu shénme dòngwù?",
+    "Xiǎohóng jiā yǒu shénme dòngwù?",
+    "Míngming de gǒu, wěiba shì shénmeyàng de?",
+    "Niǎor huì zuò shénme?",
+    "Chóngzi shì bu shì dòngwù? Xiǎohóng shuō shénme?"
+   ]
+  },
+  {
+   "path": "exercises.items[9].answer",
+   "old": [
+    "王老师家有两只小鸟。",
+    "小红家有鱼，还有一只小虫子。",
+    "明明的狗，尾巴很长。",
+    "鸟儿会叫，也会飞。"
+   ],
+   "new": [
+    "王老师家有两只小鸟。",
+    "小红家有鱼，还有一只小虫子。",
+    "明明的狗，尾巴很长。",
+    "鸟儿会叫，也会飞。",
+    "小红说：“虫子也是动物，也是我的好朋友！”"
+   ]
+  },
+  {
+   "path": "culture.glossed",
+   "old": [
+    {
+     "zh": "一轮",
+     "pinyin": "yì lún",
+     "en": "one full cycle"
+    },
+    {
+     "zh": "考拉",
+     "pinyin": "kǎolā",
+     "en": "koala"
+    },
+    {
+     "zh": "袋鼠",
+     "pinyin": "dàishǔ",
+     "en": "kangaroo"
+    },
+    {
+     "zh": "澳大利亚",
+     "pinyin": "Àodàlìyà",
+     "en": "Australia"
+    },
+    {
+     "zh": "中国",
+     "pinyin": "Zhōngguó",
+     "en": "China"
+    },
+    {
+     "zh": "以前",
+     "pinyin": "yǐqián",
+     "en": "before; in the past"
+    },
+    {
+     "zh": "有利",
+     "pinyin": "yǒulì",
+     "en": "favourable, beneficial"
+    },
+    {
+     "zh": "和",
+     "pinyin": "hé",
+     "en": "and"
+    },
+    {
+     "zh": "阿德莱德",
+     "pinyin": "Ādéláidé",
+     "en": "Adelaide"
+    },
+    {
+     "zh": "动物园",
+     "pinyin": "dòngwùyuán",
+     "en": "zoo"
+    }
+   ],
+   "new": [
+    {
+     "zh": "一轮",
+     "pinyin": "yì lún",
+     "en": "one full cycle"
+    },
+    {
+     "zh": "考拉",
+     "pinyin": "kǎolā",
+     "en": "koala"
+    },
+    {
+     "zh": "袋鼠",
+     "pinyin": "dàishǔ",
+     "en": "kangaroo"
+    },
+    {
+     "zh": "澳大利亚",
+     "pinyin": "Àodàlìyà",
+     "en": "Australia"
+    },
+    {
+     "zh": "中国",
+     "pinyin": "Zhōngguó",
+     "en": "China"
+    },
+    {
+     "zh": "以前",
+     "pinyin": "yǐqián",
+     "en": "before; in the past"
+    },
+    {
+     "zh": "和",
+     "pinyin": "hé",
+     "en": "and"
+    },
+    {
+     "zh": "阿德莱德",
+     "pinyin": "Ādéláidé",
+     "en": "Adelaide"
+    },
+    {
+     "zh": "动物园",
+     "pinyin": "dòngwùyuán",
+     "en": "zoo"
+    }
+   ]
+  },
+  {
+   "path": "vocabulary.rows[17].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "vocabulary.rows[21].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "vocabulary.rows[32].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "exercises.items[1].prompt_zh",
+   "old": "找一找：哪些字有“犭”？圈出来。",
+   "new": "找一找：哪些字有反犬旁？圈出来。"
+  },
+  {
+   "path": "exercises.items[1].prompt_pinyin",
+   "old": "Zhǎo yi zhǎo: nǎ xiē zì yǒu “quǎn”? Quān chūlai.",
+   "new": "Zhǎo yi zhǎo: nǎ xiē zì yǒu fǎnquǎnpáng? Quān chūlai."
+  },
+  {
+   "path": "exercises.items[1].prompt_en",
+   "old": "Which characters have 犭 (the animal part)? Circle them.",
+   "new": "Which characters have 犭 (反犬旁, the animal part)? Circle them."
+  },
+  {
+   "path": "i_can.statements",
+   "old": [
+    {
+     "zh": "我会说小狗的叫声：中文是“汪汪”，英文是 woof。",
+     "en": "I can say how a dog 'speaks' in Chinese and in English.",
+     "pinyin": "Wǒ huì shuō xiǎogǒu de jiàoshēng: Zhōngwén shì “wāngwāng”, Yīngwén shì woof."
+    },
+    {
+     "zh": "我会说“一只猫”“一条鱼”，也会说为什么用“条”。",
+     "en": "I can say 一只猫 and 一条鱼, and explain 条.",
+     "pinyin": "Wǒ huì shuō “yì zhī māo” “yì tiáo yú”, yě huì shuō wèi shénme yòng “tiáo”."
+    },
+    {
+     "zh": "我会说“我属＿＿”。",
+     "en": "I can say my zodiac animal.",
+     "pinyin": "Wǒ huì shuō “wǒ shǔ ＿＿”."
+    },
+    {
+     "zh": "我会写动物谜语，也会读给同学听。",
+     "en": "I can write a riddle with three clue sentences and read it aloud.",
+     "pinyin": "Wǒ huì xiě dòngwù míyǔ, yě huì dú gěi tóngxué tīng."
+    }
+   ],
+   "new": [
+    {
+     "zh": "我会说小狗的叫声：中文是“汪汪”，英文是 woof。",
+     "en": "I can say how a dog 'speaks' in Chinese and in English.",
+     "pinyin": "Wǒ huì shuō xiǎogǒu de jiàoshēng: Zhōngwén shì “wāngwāng”, Yīngwén shì woof."
+    },
+    {
+     "zh": "我会说“一只猫”“一条鱼”，也会说为什么用“条”。",
+     "en": "I can say 一只猫 and 一条鱼, and explain 条.",
+     "pinyin": "Wǒ huì shuō “yì zhī māo” “yì tiáo yú”, yě huì shuō wèi shénme yòng “tiáo”."
+    },
+    {
+     "zh": "我会说“我属＿＿”。",
+     "en": "I can say my zodiac animal.",
+     "pinyin": "Wǒ huì shuō “wǒ shǔ ＿＿”."
+    },
+    {
+     "zh": "我会写动物谜语，也会读给同学听。",
+     "en": "I can write a riddle with three clue sentences and read it aloud.",
+     "pinyin": "Wǒ huì xiě dòngwù míyǔ, yě huì dú gěi tóngxué tīng."
+    },
+    {
+     "zh": "我认得动物园的牌子：老虎、蛇、袋鼠、小猪。",
+     "en": "I can read the animal names on zoo signs: 老虎, 蛇, 袋鼠 and 小猪.",
+     "pinyin": "Wǒ rènde dòngwùyuán de páizi: lǎohǔ, shé, dàishǔ, xiǎozhū."
+    }
+   ]
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，圈出所有的动物。",
+   "new": "在课文里找一找“动物、朋友、尾巴、常常、知道”，圈出来，再读给家里人听。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_pinyin",
+   "old": "Dú kèwén, quān chū suǒyǒu de dòngwù.",
+   "new": "Zài kèwén lǐ zhǎo yi zhǎo “dòngwù, péngyou, wěiba, chángcháng, zhīdào”, quān chūlai, zài dú gěi jiālǐ rén tīng."
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text and circle every animal.",
+   "new": "Find 动物, 朋友, 尾巴, 常常 and 知道 in the text. Circle them, then read them to someone at home."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "袋鼠",
+   "pinyin": "dàishǔ",
+   "meaning_en": "kangaroo",
+   "tier": "core"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 3,
+   "id": "a",
+   "item": {
+    "kind": "listen_point",
+    "label_zh": "有几只脚",
+    "prompt_zh": "听老师问，指一指：是哪个动物？有的问题要指很多个！",
+    "prompt_pinyin": "Tīng lǎoshī wèn, zhǐ yi zhǐ: shì nǎge dòngwù? Yǒu de wèntí yào zhǐ hěn duō gè!",
+    "prompt_en": "Sort the animals by ear. Your teacher asks a question. Point to every animal word that fits. Sometimes there is more than one!",
+    "script_zh": [
+     "哪个动物会飞？",
+     "哪些动物没有脚？",
+     "哪些动物有四只脚？",
+     "它有四只脚，耳朵长长的，尾巴小小的。它是谁？",
+     "它有四只脚，身体很大，是黄色和黑色的。它是谁？",
+     "它有四只脚，它会叫：“哞哞！”它是谁？",
+     "它有四只脚，尾巴很长，看见猫就跑。它是谁？"
+    ],
+    "options": [
+     "老虎",
+     "小鸟",
+     "蛇",
+     "小猪",
+     "鱼",
+     "老鼠",
+     "兔子",
+     "牛"
+    ],
+    "options_pinyin": [
+     "lǎohǔ",
+     "xiǎoniǎo",
+     "shé",
+     "xiǎozhū",
+     "yú",
+     "lǎoshǔ",
+     "tùzi",
+     "niú"
+    ],
+    "answer": [
+     "小鸟",
+     "蛇、鱼",
+     "老虎、小猪、老鼠、兔子、牛",
+     "兔子",
+     "老虎",
+     "牛",
+     "老鼠"
+    ],
+    "answer_note": {
+     "zh": "前三个问题给动物分组：会飞的、没有脚的、有四只脚的。后面四个问题都说有四只脚的动物，一次只指一个。",
+     "en": "Questions 1 to 3 sort the animals (can fly; no feet; four feet). Questions 4 to 7 each pick one of the four-footed animals. There are no pictures: children find the written word. Ask how many feet a bird has (两只)."
+    },
+    "stream": "core",
+    "purpose": "RL",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C03",
+     "VC2LC2E02"
+    ],
+    "builds_on": "this unit item 1 (animals by their sounds); Unit 4 body words (脚, 耳朵, 尾巴)"
+   }
+  },
+  {
+   "after": 9,
+   "id": "b",
+   "item": {
+    "kind": "speak",
+    "label_zh": "演一演，猜一猜",
+    "prompt_zh": "两个人玩：一个人选一张卡片，不说话，演一演；一个人猜。",
+    "prompt_pinyin": "Liǎng gè rén wán: yí gè rén xuǎn yì zhāng kǎpiàn, bù shuōhuà, yǎn yi yǎn; yí gè rén cāi.",
+    "prompt_en": "Animal charades. Read the cards. Choose one in secret and act it without a word. Your partner says 我知道！你是＿＿！ or 我不知道。 Swap after each card.",
+    "stem_zh": [
+     "你是老虎。你的牙很大，你走一走！",
+     "你是一条蛇。你没有脚，走一走！",
+     "你是小猪。你的鼻子很大，你爱吃！",
+     "你是袋鼠。你的口袋里有一只小袋鼠。",
+     "你是小老鼠。你看见了一只大猫！",
+     "猜的人说：“我知道！你是＿＿！”"
+    ],
+    "stem_pinyin": [
+     "Nǐ shì lǎohǔ. Nǐ de yá hěn dà, nǐ zǒu yi zǒu!",
+     "Nǐ shì yì tiáo shé. Nǐ méiyǒu jiǎo, zǒu yi zǒu!",
+     "Nǐ shì xiǎozhū. Nǐ de bízi hěn dà, nǐ ài chī!",
+     "Nǐ shì dàishǔ. Nǐ de kǒudai lǐ yǒu yì zhī xiǎo dàishǔ.",
+     "Nǐ shì xiǎo lǎoshǔ. Nǐ kànjiàn le yì zhī dà māo!",
+     "Cāi de rén shuō: “Wǒ zhīdào! Nǐ shì ＿＿!”"
+    ],
+    "answer": [
+     "我知道！你是老虎！",
+     "我知道！你是蛇！",
+     "我知道！你是小猪！",
+     "我知道！你是袋鼠！",
+     "我知道！你是老鼠！",
+     "我不知道。你是什么动物？"
+    ],
+    "answer_note": {
+     "zh": "参考答案。先一起读五张卡片，再两个人玩。猜的人要说整句“我知道！你是＿＿！”；猜不出，就说“我不知道”。",
+     "en": "Sample answers. Read the five cards together first. The guesser says the whole sentence 我知道！你是＿＿！, or 我不知道 when stuck, and the actor tries again."
+    },
+    "stream": "core",
+    "purpose": "SI",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2E04",
+     "VC2LC2C02"
+    ],
+    "builds_on": "this unit items 9 (what each animal has and can do); 课文 我不知道"
+   }
+  },
+  {
+   "after": 12,
+   "id": "c",
+   "item": {
+    "kind": "read_answer",
+    "label_zh": "动物园的牌子",
+    "prompt_zh": "这些牌子在动物园里。读一读，回答问题。",
+    "prompt_pinyin": "Zhèxiē páizi zài dòngwùyuán lǐ. Dú yi dú, huídá wèntí.",
+    "prompt_en": "You are at the zoo. Read the four signs, then answer the questions. What do the signs tell you to do?",
+    "passages": [
+     {
+      "label_zh": "老虎",
+      "zh": [
+       "小心！老虎的牙很大，也很长。"
+      ]
+     },
+     {
+      "label_zh": "蛇",
+      "zh": [
+       "这儿有两条蛇，一条绿的，一条黑的。你看见它们了没有？"
+      ]
+     },
+     {
+      "label_zh": "袋鼠",
+      "zh": [
+       "袋鼠妈妈和小袋鼠都在这儿。不要跑，不要叫！"
+      ]
+     },
+     {
+      "label_zh": "小猪和小羊",
+      "zh": [
+       "我们爱小朋友！看了我们，要洗手！"
+      ]
+     }
+    ],
+    "questions_zh": [
+     "看什么动物要小心？",
+     "这儿有几条蛇？是什么颜色的？",
+     "看袋鼠，我们可以跑，也可以叫。对不对？",
+     "看了小猪和小羊，你做什么？"
+    ],
+    "questions_pinyin": [
+     "Kàn shénme dòngwù yào xiǎoxīn?",
+     "Zhèr yǒu jǐ tiáo shé? Shì shénme yánsè de?",
+     "Kàn dàishǔ, wǒmen kěyǐ pǎo, yě kěyǐ jiào. Duì bu duì?",
+     "Kàn le xiǎozhū hé xiǎoyáng, nǐ zuò shénme?"
+    ],
+    "answer": [
+     "看老虎要小心。",
+     "有两条蛇：一条是绿色的，一条是黑色的。",
+     "不对。不要跑，也不要叫。",
+     "洗手。"
+    ],
+    "answer_note": {
+     "zh": "牌子上的字，学生自己读。第一小题找“小心”，第三小题找“不要”，第四小题找“洗手”。",
+     "en": "Children read the signs by themselves first. The words to find: 小心 (question 1), 不要 (question 3), 洗手 (question 4). Short answers are fine. Then ask in English why zoos ask for quiet and clean hands."
+    },
+    "stream": "core",
+    "purpose": "UR",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C03"
+    ],
+    "builds_on": "this unit item 11 (kangaroo passage); Unit 4 小心 and 洗手"
+   }
+  },
+  {
+   "after": 13,
+   "id": "d",
+   "item": {
+    "kind": "draw_label",
+    "label_zh": "三个动物朋友",
+    "prompt_zh": "读一读，画一画：把这三个动物朋友画出来，再给它们起名字。",
+    "prompt_pinyin": "Dú yi dú, huà yi huà: bǎ zhè sān gè dòngwù péngyou huà chūlai, zài gěi tāmen qǐ míngzi.",
+    "prompt_en": "Read, then draw exactly what the lines say. Who is big? Whose tail is long? Where is the mouse? Then give each friend a name and write it.",
+    "stem_zh": [
+     "老虎和小猪是好朋友。",
+     "老虎很大，尾巴很长。小猪很小，尾巴也很小，鼻子很大。",
+     "小老鼠也是它们的朋友，它常常在老虎的头上！",
+     "老虎叫＿＿，小猪叫＿＿，小老鼠叫＿＿。"
+    ],
+    "stem_pinyin": [
+     "Lǎohǔ hé xiǎozhū shì hǎo péngyou.",
+     "Lǎohǔ hěn dà, wěiba hěn cháng. Xiǎozhū hěn xiǎo, wěiba yě hěn xiǎo, bízi hěn dà.",
+     "Xiǎo lǎoshǔ yě shì tāmen de péngyou, tā chángcháng zài lǎohǔ de tóu shàng!",
+     "Lǎohǔ jiào ＿＿, xiǎozhū jiào ＿＿, xiǎo lǎoshǔ jiào ＿＿."
+    ],
+    "answer": [
+     "画老虎（大，尾巴长）、小猪（小，鼻子大，尾巴小），小老鼠在老虎的头上。",
+     "老虎叫大黄，小猪叫小白，小老鼠叫一一。"
+    ],
+    "answer_note": {
+     "zh": "参考答案。看看画：老虎尾巴长，小猪鼻子大，小老鼠在老虎头上。名字可以写汉字，也可以写拼音。",
+     "en": "Sample answer. Check the drawing against the lines: a long tail on the tiger, a big nose on the pig, the mouse on the tiger's head. Names may be in Hanzi or Pinyin."
+    },
+    "stream": "core",
+    "purpose": "DL",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C03",
+     "VC2LC2C05"
+    ],
+    "builds_on": "this unit item 10 (课文 details: tail, size); Unit 1 我叫＿＿"
+   }
+  }
+ ],
+ "approve_support": [
+  {
+   "character": "反",
+   "reason": "反犬旁, the name of the character part 犭 (radical named, not read as a character)"
+  },
+  {
+   "character": "旁",
+   "reason": "反犬旁, 单人旁: names of character parts"
+  },
+  {
+   "character": "牌",
+   "reason": "牌子 (sign) at the zoo: B1U5 reading task; the natural word, no thinner one"
+  }
+ ],
+ "notes": [
+  "the bare glyph 犭 in a Chinese prompt makes the tool write its pinyin as quǎn, so the prompts say 反犬旁 and the English line shows the glyph.",
+  "课文: 最 removed (it is taught in Unit 6); 我不知道 and the zoo line (老虎、蛇、袋鼠) added so that these characters are met in the text.",
+  "Item 10 (original numbering) has one more question on the changed line of the 课文.",
+  "牌 approved as support: no word row for 牌子 here, because Unit 7 may teach it (a word is taught once in a book).",
+  "culture.glossed: 有利 removed; the word is not in the unit.",
+  "No new picture is needed."
+ ]
+}

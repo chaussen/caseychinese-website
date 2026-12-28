@@ -1,0 +1,467 @@
+{
+ "unit": "B1U1",
+ "set": [
+  {
+   "path": "text.turns[0].line_zh",
+   "old": "你们好！我是中文老师。",
+   "new": "你们好！我是中文老师。你叫什么名字？"
+  },
+  {
+   "path": "text.turns[0].line_pinyin",
+   "old": "Nǐmen hǎo! Wǒ shì Zhōngwén lǎoshī.",
+   "new": "Nǐmen hǎo! Wǒ shì Zhōngwén lǎoshī. Nǐ jiào shénme míngzi?"
+  },
+  {
+   "path": "text.turns[7].line_zh",
+   "old": "老师，您叫什么名字？",
+   "new": "老师，您姓什么？"
+  },
+  {
+   "path": "text.turns[7].line_pinyin",
+   "old": "Lǎoshī, nín jiào shénme míngzi?",
+   "new": "Lǎoshī, nín xìng shénme?"
+  },
+  {
+   "path": "text.turns[10].line_zh",
+   "old": "明明、小红，下课了，我们下次见！",
+   "new": "好了，下课了！明明、小红，我们下次见！"
+  },
+  {
+   "path": "text.turns[10].line_pinyin",
+   "old": "Míngming, Xiǎohóng, xiàkè le, wǒmen xià cì jiàn!",
+   "new": "Hǎo le, xiàkè le! Míngming, Xiǎohóng, wǒmen xià cì jiàn!"
+  },
+  {
+   "path": "text.turns[11].line_zh",
+   "old": "王老师再见！小红，再见！",
+   "new": "谢谢老师！老师再见！小红，再见！"
+  },
+  {
+   "path": "text.turns[11].line_pinyin",
+   "old": "Wáng lǎoshī zàijiàn! Xiǎohóng, zàijiàn!",
+   "new": "Xièxie lǎoshī! Lǎoshī zàijiàn! Xiǎohóng, zàijiàn!"
+  },
+  {
+   "path": "core_sentences[2].pinyin",
+   "old": "Wǒ shì xuéshēng.",
+   "new": "Wǒ shì xuésheng."
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[3]",
+   "old": "放学时，我们说：“老师再见！同学再见！”",
+   "new": "放学时，我们说：“谢谢老师！老师再见！同学再见！”"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[3]",
+   "old": "Fàngxué shí, wǒmen shuō: “Lǎoshī zàijiàn! Tóngxué zàijiàn!”",
+   "new": "Fàngxué shí, wǒmen shuō: “Xièxie lǎoshī! Lǎoshī zàijiàn! Tóngxué zàijiàn!”"
+  },
+  {
+   "path": "vocabulary.rows[10].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "exercises.items[3].pairs",
+   "old": [
+    {
+     "left": "你好",
+     "right": "nǐ hǎo"
+    },
+    {
+     "left": "老师",
+     "right": "lǎoshī"
+    },
+    {
+     "left": "再见",
+     "right": "zàijiàn"
+    },
+    {
+     "left": "同学",
+     "right": "tóngxué"
+    },
+    {
+     "left": "谢谢",
+     "right": "xièxie"
+    },
+    {
+     "left": "请",
+     "right": "qǐng"
+    }
+   ],
+   "new": [
+    {
+     "left": "你好",
+     "right": "nǐ hǎo"
+    },
+    {
+     "left": "学生",
+     "right": "xuésheng"
+    },
+    {
+     "left": "再见",
+     "right": "zàijiàn"
+    },
+    {
+     "left": "我们",
+     "right": "wǒmen"
+    },
+    {
+     "left": "谢谢",
+     "right": "xièxie"
+    },
+    {
+     "left": "什么",
+     "right": "shénme"
+    }
+   ]
+  },
+  {
+   "path": "exercises.items[4].stem_zh",
+   "old": [
+    "nǐ hǎo ＿＿",
+    "老师 ＿＿",
+    "hello ＿＿",
+    "lǎoshī ＿＿",
+    "teacher ＿＿",
+    "你好 ＿＿"
+   ],
+   "new": [
+    "nǐ hǎo ＿＿",
+    "学生 ＿＿",
+    "hello ＿＿",
+    "xuésheng ＿＿",
+    "student ＿＿",
+    "你好 ＿＿"
+   ]
+  },
+  {
+   "path": "i_can.statements",
+   "old": [
+    {
+     "zh": "我会说“你好”“您好”“老师好”和“再见”。",
+     "en": "I can say hello, the polite hello, hello to my teacher, and goodbye.",
+     "pinyin": "Wǒ huì shuō “nǐ hǎo” “nín hǎo” “lǎoshī hǎo” hé “zàijiàn”."
+    },
+    {
+     "zh": "我会问“你叫什么名字？”，也会说“我叫……”。",
+     "en": "I can ask someone's name and say my own.",
+     "pinyin": "Wǒ huì wèn “Nǐ jiào shénme míngzi?”, yě huì shuō “Wǒ jiào ……”."
+    },
+    {
+     "zh": "我会听声调，用手画出来。",
+     "en": "I can hear a tone and show it with my arms.",
+     "pinyin": "Wǒ huì tīng shēngdiào, yòng shǒu huà chūlai."
+    },
+    {
+     "zh": "我会分清汉字和拼音。",
+     "en": "I can tell Hanzi from Pinyin.",
+     "pinyin": "Wǒ huì fēnqīng Hànzì hé pīnyīn."
+    },
+    {
+     "zh": "我会写“你、好、我”。",
+     "en": "I can write 你, 好 and 我 in the right stroke order.",
+     "pinyin": "Wǒ huì xiě “nǐ, hǎo, wǒ”."
+    }
+   ],
+   "new": [
+    {
+     "zh": "我会说“你好”“您好”“老师好”和“再见”。",
+     "en": "I can say hello, the polite hello, hello to my teacher, and goodbye.",
+     "pinyin": "Wǒ huì shuō “nǐ hǎo” “nín hǎo” “lǎoshī hǎo” hé “zàijiàn”."
+    },
+    {
+     "zh": "我会问“你叫什么名字？”，也会说“我叫……”。",
+     "en": "I can ask someone's name and say my own.",
+     "pinyin": "Wǒ huì wèn “Nǐ jiào shénme míngzi?”, yě huì shuō “Wǒ jiào ……”."
+    },
+    {
+     "zh": "我会听声调，用手画出来。",
+     "en": "I can hear a tone and show it with my arms.",
+     "pinyin": "Wǒ huì tīng shēngdiào, yòng shǒu huà chūlai."
+    },
+    {
+     "zh": "我会分清汉字和拼音。",
+     "en": "I can tell Hanzi from Pinyin.",
+     "pinyin": "Wǒ huì fēnqīng Hànzì hé pīnyīn."
+    },
+    {
+     "zh": "我认得“学生”“我们”“什么”“谁”“谢谢”。",
+     "en": "I can read 学生, 我们, 什么, 谁 and 谢谢 without Pinyin.",
+     "pinyin": "Wǒ rènde “xuésheng” “wǒmen” “shénme” “shéi” “xièxie”."
+    },
+    {
+     "zh": "我会写“你、好、我”。",
+     "en": "I can write 你, 好 and 我 in the right stroke order.",
+     "pinyin": "Wǒ huì xiě “nǐ, hǎo, wǒ”."
+    }
+   ]
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，圈出每一个“好”。",
+   "new": "在课文里找“学生”“什么”“谁”“我们”，圈出来，读给家里人听。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text and circle every 好.",
+   "new": "Find 学生, 什么, 谁 and 我们 in the text. Circle them and read them to someone at home."
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_pinyin",
+   "old": "Dú kèwén, quān chū měi yí gè “hǎo”.",
+   "new": "Zài kèwén lǐ zhǎo “xuésheng” “shénme” “shéi” “wǒmen”, quān chūlai, dú gěi jiālirén tīng."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "这",
+   "pinyin": "zhè",
+   "meaning_en": "this",
+   "tier": "core"
+  },
+  {
+   "word": "也",
+   "pinyin": "yě",
+   "meaning_en": "also, too",
+   "tier": "core"
+  },
+  {
+   "word": "好了",
+   "pinyin": "hǎo le",
+   "meaning_en": "all right; all done",
+   "tier": "core"
+  },
+  {
+   "word": "下课了",
+   "pinyin": "xiàkè le",
+   "meaning_en": "class is over",
+   "tier": "L"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 5,
+   "id": "a",
+   "item": {
+    "kind": "listen_point",
+    "label_zh": "找一找",
+    "prompt_zh": "听老师读，快快找到这个词，指一指。",
+    "prompt_pinyin": "Tīng lǎoshī dú, kuàikuài zhǎodào zhège cí, zhǐ yi zhǐ.",
+    "prompt_en": "Your teacher reads a word. Find it quickly and point to it. Look closely: 你们, 我们 and 他们 are nearly the same!",
+    "script_zh": [
+     "我们",
+     "学生",
+     "谢谢",
+     "谁",
+     "你们",
+     "不是",
+     "什么",
+     "他们"
+    ],
+    "options": [
+     "他们",
+     "谁",
+     "不是",
+     "学生",
+     "我们",
+     "什么",
+     "谢谢",
+     "你们"
+    ],
+    "options_pinyin": [
+     "tāmen",
+     "shéi",
+     "bú shì",
+     "xuésheng",
+     "wǒmen",
+     "shénme",
+     "xièxie",
+     "nǐmen"
+    ],
+    "answer": [
+     "我们",
+     "学生",
+     "谢谢",
+     "谁",
+     "你们",
+     "不是",
+     "什么",
+     "他们"
+    ],
+    "answer_note": {
+     "zh": "先一个词一个词地读，再读短句，学生指出句子里的词：“我们是学生。”“他们不是学生。”最后请一个同学来读。",
+     "en": "Read the words one at a time. Then read a short sentence and children point to every card they hear: 我们是学生。 他们不是学生。 Finish with a child as the caller. 你们, 我们 and 他们 share 们: ask which part is different."
+    },
+    "stream": "core",
+    "purpose": "RL",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2E03",
+     "VC2LC2U03"
+    ],
+    "builds_on": "this unit item 5 (telling Hanzi from Pinyin), now telling one written word from another"
+   }
+  },
+  {
+   "after": 10,
+   "id": "b",
+   "item": {
+    "kind": "choose",
+    "label_zh": "选一句回答",
+    "prompt_zh": "读一读，选一句来回答。每句用一次。",
+    "prompt_pinyin": "Dú yi dú, xuǎn yí jù lái huídá. Měi jù yòng yí cì.",
+    "prompt_en": "Read what each person says, then choose the best reply. Use each reply once.",
+    "stem_zh": [
+     "王老师：“你是不是学生？”——“＿＿”",
+     "明明：“这是谁？”——“＿＿”",
+     "小红：“她叫什么名字？”——“＿＿”",
+     "文文：“你姓什么？”——“＿＿”",
+     "王老师：“小红是不是澳大利亚人？”——“＿＿”",
+     "王老师：“好了，下课了！”——“＿＿”"
+    ],
+    "stem_pinyin": [
+     "Wáng lǎoshī: “Nǐ shì bu shì xuésheng?” —— “＿＿”",
+     "Míngming: “Zhè shì shéi?” —— “＿＿”",
+     "Xiǎohóng: “Tā jiào shénme míngzi?” —— “＿＿”",
+     "Wénwen: “Nǐ xìng shénme?” —— “＿＿”",
+     "Wáng lǎoshī: “Xiǎohóng shì bu shì Àodàlìyàrén?” —— “＿＿”",
+     "Wáng lǎoshī: “Hǎo le, xiàkè le!” —— “＿＿”"
+    ],
+    "options": [
+     "我姓王。",
+     "谢谢老师，再见！",
+     "是，我是学生。",
+     "不是，她是中国人。",
+     "这是王老师。",
+     "她叫文文。"
+    ],
+    "options_pinyin": [
+     "Wǒ xìng Wáng.",
+     "Xièxie lǎoshī, zàijiàn!",
+     "Shì, wǒ shì xuésheng.",
+     "Bú shì, tā shì Zhōngguórén.",
+     "Zhè shì Wáng lǎoshī.",
+     "Tā jiào Wénwen."
+    ],
+    "answer": [
+     "是，我是学生。",
+     "这是王老师。",
+     "她叫文文。",
+     "我姓王。",
+     "不是，她是中国人。",
+     "谢谢老师，再见！"
+    ],
+    "answer_note": {
+     "zh": "问“是不是”，先回答“是”或“不是”；问“谁”，说人；问“什么”，说出名字。选完，两个人一问一答读一读。",
+     "en": "Help children look at the key word in each question: 是不是 is answered with 是 or 不是, 谁 with a person, 什么 with a name. The last one is what the class says at the end of a lesson. Then read the six pairs aloud with a partner."
+    },
+    "stream": "core",
+    "purpose": "FW",
+    "skill": "读写",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2U03",
+     "VC2LC2C03"
+    ],
+    "builds_on": "this unit item 6 (the right greeting) and the 课文"
+   }
+  },
+  {
+   "after": 12,
+   "id": "c",
+   "item": {
+    "kind": "ask_answer",
+    "label_zh": "猜猜我是谁",
+    "prompt_zh": "拿一张名字卡：王老师、明明、小红。同学问一问，猜猜你是谁。",
+    "prompt_pinyin": "Ná yì zhāng míngzi kǎ: Wáng lǎoshī, Míngming, Xiǎohóng. Tóngxué wèn yi wèn, cāicai nǐ shì shéi.",
+    "prompt_en": "Make three name cards: 王老师, 明明 and 小红. Take one and hide it. Now you are that person! Your partner asks questions, then guesses who you are. Swap.",
+    "questions_zh": [
+     "你是不是学生？",
+     "你是不是澳大利亚人？",
+     "你是明明，对不对？"
+    ],
+    "questions_pinyin": [
+     "Nǐ shì bu shì xuésheng?",
+     "Nǐ shì bu shì Àodàlìyàrén?",
+     "Nǐ shì Míngming, duì bu duì?"
+    ],
+    "answer": [
+     "是，我是学生。／不是，我是老师。",
+     "是，我是澳大利亚人。／不是，我是中国人。",
+     "对，我是明明！／不对，我不是明明。"
+    ],
+    "answer_note": {
+     "zh": "参考答案。看课文就能猜出来：不是学生，就是王老师；是学生，也是澳大利亚人，就是明明；是学生，不是澳大利亚人，就是小红。",
+     "en": "Sample answers. The 课文 gives the clues: not a student is Ms Wang; a student who is Australian is Mingming; a student who is not Australian is Xiaohong. If the first answer is 不是, the partner can guess straight away. Listen for 是不是 and 对不对 said as one smooth piece."
+    },
+    "stream": "core",
+    "purpose": "SI",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C02",
+     "VC2LC2C01"
+    ],
+    "builds_on": "this unit item 12 (true or false about the 课文)"
+   }
+  },
+  {
+   "after": 13,
+   "id": "d",
+   "item": {
+    "kind": "draw_label",
+    "label_zh": "读一读，画一画",
+    "prompt_zh": "读一读，画出这四个人，在下面写“他”“她”或“我”。",
+    "prompt_pinyin": "Dú yi dú, huà chū zhè sì gè rén, zài xiàmiàn xiě “tā” “tā” huò “wǒ”.",
+    "prompt_en": "Read the four lines. Draw the four people in a row, in order. Write 他, 她 or 我 under each one.",
+    "stem_zh": [
+     "① 她是老师，她姓王。",
+     "② 他是学生，他不是中国人。",
+     "③ 她也是学生，她叫小红。",
+     "④ 这是谁？这是我！"
+    ],
+    "stem_pinyin": [
+     "① Tā shì lǎoshī, tā xìng Wáng.",
+     "② Tā shì xuésheng, tā bú shì Zhōngguórén.",
+     "③ Tā yě shì xuésheng, tā jiào Xiǎohóng.",
+     "④ Zhè shì shéi? Zhè shì wǒ!"
+    ],
+    "answer": [
+     "① 画王老师，写“她”。",
+     "② 画明明，写“他”。",
+     "③ 画小红，写“她”。",
+     "④ 画自己，写“我”。"
+    ],
+    "answer_note": {
+     "zh": "画得简单一点，画头和脸就可以。画完，指着画说：“她是老师。”“这是我！”",
+     "en": "Heads and faces are enough. Any boy who is not Chinese is right for line 2; most children will draw Mingming from the 课文. Afterwards children point and say who each one is."
+    },
+    "stream": "core",
+    "purpose": "DL",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC2C03",
+     "VC2LC2C05"
+    ],
+    "builds_on": "this unit item 13 (reading a short introduction)"
+   }
+  }
+ ],
+ "notes": [
+  "课文: Ms Wang now asks 你叫什么名字？ and Mingming asks 您姓什么？ (a child does not ask a teacher her full name); 好了，下课了 and 谢谢老师 bring in 了 and 谢.",
+  "pedagogy_check D13-T (了 before B1U3) stays: 下课了 was already in the 课文 and the frozen schedule teaches 了 here; it is used only in the set phrases 好了 and 下课了.",
+  "下课 is a core row in Unit 7; Unit 1 lists the whole phrase 下课了 as an L row so the first lesson has its meaning.",
+  "Item 17 (new d) needs four faces in one drawing box; a numbered list above the box would read better than lines inside it. No picture needed."
+ ]
+}

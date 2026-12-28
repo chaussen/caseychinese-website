@@ -1,0 +1,316 @@
+{
+ "unit": "B4U3",
+ "set": [
+  {
+   "path": "text.turns[4].line_zh",
+   "old": "看到身边有困难的人却什么也不做，这也是一种冷漠。",
+   "new": "不管是谁的责任，有困难的人都需要帮助。看见了却什么也不做，这也是一种冷漠。"
+  },
+  {
+   "path": "text.turns[4].line_pinyin",
+   "old": "Kàndào shēnbiān yǒu kùnnan de rén què shénme yě bú zuò, zhè yě shì yì zhǒng lěngmò.",
+   "new": "Bùguǎn shì shéi de zérèn, yǒu kùnnan de rén dōu xūyào bāngzhù. Kànjiàn le què shénme yě bú zuò, zhè yě shì yì zhǒng lěngmò."
+  },
+  {
+   "path": "text.turns[7].line_zh",
+   "old": "社区里已经有食物银行了，问题是食物常常不够，也需要更多志愿者来帮忙分类。",
+   "new": "社区里已经有食物银行了。问题是食物常常不够，怎么分配才公平，也很难决定。"
+  },
+  {
+   "path": "text.turns[7].line_pinyin",
+   "old": "Shèqū lǐ yǐjīng yǒu shíwù yínháng le, wèntí shì shíwù chángcháng bú gòu, yě xūyào gèng duō zhìyuànzhě lái bāngmáng fēnlèi.",
+   "new": "Shèqū lǐ yǐjīng yǒu shíwù yínháng le. Wèntí shì shíwù chángcháng bú gòu, zěnme fēnpèi cái gōngpíng, yě hěn nán juédìng."
+  },
+  {
+   "path": "text.turns[12].line_zh",
+   "old": "这就是我们要讨论的。讨论最后要有一个办法。下个星期六起，我们可以做什么？",
+   "new": "这就是我们要讨论的。不过，只讨论解决不了问题。下个星期起，我们可以做什么？谁先提出一个办法？"
+  },
+  {
+   "path": "text.turns[12].line_pinyin",
+   "old": "Zhè jiùshì wǒmen yào tǎolùn de. Tǎolùn zuìhòu yào yǒu yí gè bànfǎ. Xià gè xīngqīliù qǐ, wǒmen kěyǐ zuò shénme?",
+   "new": "Zhè jiùshì wǒmen yào tǎolùn de. Búguò, zhǐ tǎolùn jiějué bù liǎo wèntí. Xià gè xīngqī qǐ, wǒmen kěyǐ zuò shénme? Shéi xiān tíchū yí gè bànfǎ?"
+  },
+  {
+   "path": "text.turns[13].line_zh",
+   "old": "食物银行需要更多人帮忙。我们四个人一组，星期天早上一起去社区食物银行当两个小时志愿者，帮着整理和分发食物。",
+   "new": "食物银行需要更多人帮忙。我们四个人一组，星期天早上一起去当两个小时志愿者，帮着整理和分发食物。"
+  },
+  {
+   "path": "text.turns[13].line_pinyin",
+   "old": "Shíwù yínháng xūyào gèng duō rén bāngmáng. Wǒmen sì gè rén yì zǔ, xīngqītiān zǎoshang yìqǐ qù shèqū shíwù yínháng dāng liǎng gè xiǎoshí zhìyuànzhě, bāngzhe zhěnglǐ hé fēnfā shíwù.",
+   "new": "Shíwù yínháng xūyào gèng duō rén bāngmáng. Wǒmen sì gè rén yì zǔ, xīngqītiān zǎoshang yìqǐ qù dāng liǎng gè xiǎoshí zhìyuànzhě, bāngzhe zhěnglǐ hé fēnfā shíwù."
+  },
+  {
+   "path": "text.after_tasks[3].zh",
+   "old": "“写在纸上，和真的做到，常常不一样”是什么意思？",
+   "new": "“写在纸上和真的做到，常常不一样”是什么意思？"
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[3]",
+   "old": "志愿者工作内容：将大米、面粉、蔬果和日用品分类装袋，协助现场指引，并向来领物资的居民问好、递送物品。每次服务约三小时，高中生可计入社区服务时长。",
+   "new": "志愿者工作内容：将大米、面粉、蔬果和日用品分类装袋，按每家的人数分配，协助现场管理，并向来领物资的居民问好、递送物品。请大家互相配合。每次服务约三小时，高中生可计入社区服务时长。"
+  },
+  {
+   "path": "review.say_prompts[3]",
+   "old": {
+    "zh": "从本课词汇中任选三个，口头谈谈你对一个社区现象的看法。",
+    "en": "Pick three words above and state your view on one local community issue."
+   },
+   "new": {
+    "zh": "从上面的词里选三个，说一说最近你关心的一件事。",
+    "en": "Pick three of the words above and talk about something you have been thinking about lately."
+   }
+  },
+  {
+   "path": "vocabulary.rows[42].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "vocabulary.rows[43]",
+   "old": {
+    "word": "公平分配",
+    "pinyin": "gōngpíng fēnpèi",
+    "meaning_en": "fair distribution",
+    "tier": "core"
+   },
+   "new": {
+    "word": "分配",
+    "pinyin": "fēnpèi",
+    "meaning_en": "to share out; to distribute",
+    "tier": "core"
+   }
+  },
+  {
+   "path": "vocabulary.rows[31]",
+   "old": {
+    "word": "贫穷",
+    "pinyin": "pínqióng",
+    "meaning_en": "poor; poverty",
+    "tier": "core"
+   },
+   "new": {
+    "word": "穷人",
+    "pinyin": "qióngrén",
+    "meaning_en": "the poor",
+    "tier": "core"
+   }
+  },
+  {
+   "path": "vocabulary.rows[32]",
+   "old": {
+    "word": "穷人",
+    "pinyin": "qióngrén",
+    "meaning_en": "the poor",
+    "tier": "core"
+   },
+   "new": {
+    "word": "贫穷",
+    "pinyin": "pínqióng",
+    "meaning_en": "poor; poverty",
+    "tier": "L"
+   }
+  },
+  {
+   "path": "exercises.items[0].answer_note.zh",
+   "old": "第1、2题看法和理由都要有。第3题要写出明明的原话，或者用自己的话说出“看见了，就有了责任”。",
+   "new": "第1、2小题看法和理由都要有。第3小题要写出明明的原话，或者用自己的话说出“看见了，就有了责任”。"
+  },
+  {
+   "path": "exercises.items[1].answer_note.zh",
+   "old": "每个人都要写看法和理由。第3题要写出“不是每个星期，是一个月一次”；第4题时间和地点都要有。",
+   "new": "每个人都要写看法和理由。第3小题要写出“不是每个星期，是一个月一次”；第4小题时间和地点都要有。"
+  },
+  {
+   "path": "exercises.items[6].answer_note.zh",
+   "old": "第4题要找出那个不用回答的问题（反问句），还要说出它的作用。",
+   "new": "第4小题要找出那个不用回答的问题（反问句），还要说出它的作用。"
+  },
+  {
+   "path": "exercises.items[8].answer_note.zh",
+   "old": "第4题要找出主持人请人说话或者让人先听完的话，写出两句就可以。听完可以说一说：这个会和课文里王老师说的两个规则有什么关系？",
+   "new": "第4小题要找出主持人请人说话或者让人先听完的话，写出两句就可以。听完可以说一说：这个会和课文里王老师说的两个规则有什么关系？"
+  },
+  {
+   "path": "exercises.items[13].answer_note.zh",
+   "old": "先看第1题：回复一定要回答通知里所有的问题。第2题改写要用自己的话，不能只换一两个字。",
+   "new": "先看第1小题：回复一定要回答通知里所有的问题。第2小题改写要用自己的话，不能只换一两个字。"
+  },
+  {
+   "path": "i_can.statements[1]",
+   "old": {
+    "zh": "我会读一份通知，找出它要我回答的问题。",
+    "en": "I can read a notice and find the questions it wants me to answer."
+   },
+   "new": {
+    "zh": "我会读市政府和学生会的通知，认得“提出、需要、管理、分配”这些词，也找得出通知要我回答的问题。",
+    "en": "I can read notices from the council and the student council, recognise words such as 提出, 需要, 管理 and 分配, and find the questions I am asked to answer."
+   }
+  },
+  {
+   "path": "take_home.tracks[1].days[0]",
+   "old": {
+    "day": 1,
+    "task_zh": "在你家附近找一个牌子（英文的也可以），拍下来或者画下来。",
+    "task_en": "Find a sign near your home (English is fine) and photograph or draw it.",
+    "purpose": "HM"
+   },
+   "new": {
+    "day": 1,
+    "task_zh": "读拓展阅读《墨尔本社区食物银行：周日志愿者招募通知》，找出“需要”“分配”“管理”“配合”，在下面画线，把有这些词的句子读出来，再回答后面的问题。",
+    "task_en": "Read the extension text 'Melbourne Community Food Bank: Sunday Volunteer Notice'. Underline 需要, 分配, 管理 and 配合, read aloud the sentences they are in, then answer the questions.",
+    "purpose": "HF"
+   }
+  },
+  {
+   "path": "take_home.tracks[1].days[1]",
+   "old": {
+    "day": 2,
+    "task_zh": "读拓展阅读《墨尔本社区食物银行：周日志愿者招募通知》，回答后面的问题。",
+    "task_en": "Read the extension text 'Melbourne Community Food Bank: Sunday Volunteer Notice' and answer its questions.",
+    "purpose": "HE"
+   },
+   "new": {
+    "day": 2,
+    "task_zh": "在你家附近找一个牌子（英文的也可以），拍下来或者画下来。",
+    "task_en": "Find a sign near your home (English is fine) and photograph or draw it.",
+    "purpose": "HM"
+   }
+  },
+  {
+   "path": "take_home.tracks[1].days[2].task_zh",
+   "old": "把第一天的牌子改成一个客气的中文牌子：不说“不要……”，说“请……”。再写一句：为什么这样写更好？",
+   "new": "把第二天的牌子改成一个客气的中文牌子：不说“不要……”，说“请……”。再写一句：为什么这样写更好？"
+  },
+  {
+   "path": "take_home.tracks[1].days[2].task_en",
+   "old": "Rewrite the day 1 sign as a polite Chinese sign: no \"do not\", say \"please\". Add one sentence on why this is better.",
+   "new": "Rewrite the day 2 sign as a polite Chinese sign: no \"do not\", say \"please\". Add one sentence on why this is better."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "需要",
+   "pinyin": "xūyào",
+   "meaning_en": "to need; a need",
+   "tier": "core"
+  },
+  {
+   "word": "提出",
+   "pinyin": "tíchū",
+   "meaning_en": "to put forward; to raise",
+   "tier": "core"
+  },
+  {
+   "word": "配合",
+   "pinyin": "pèihé",
+   "meaning_en": "to work together; to cooperate",
+   "tier": "L"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 3,
+   "id": "a",
+   "item": {
+    "kind": "read_answer",
+    "prompt_zh": "市政府想听听居民的意见。读通知和六条留言，看看每个人站在哪一边，再回答问题。",
+    "prompt_en": "The council wants to hear from residents. Read the notice and the six comments, work out which side each person is on, and answer the questions.",
+    "passages": [
+     {
+      "label_zh": "市政府通知",
+      "zh": [
+       "不少居民提出，我们社区需要一个大家都能用的“社区冰箱”。市政府打算把它放在社区中心门口：谁家有多出来的食物，都可以放进去；谁需要，谁就可以拿，不用写名字。",
+       "冰箱由谁来管理？食物怎么分配？请在五月三十日以前到市政府网站上写下你的意见。"
+      ]
+     },
+     {
+      "label_zh": "居民留言",
+      "zh": [
+       "A：谁都会有困难的时候。拿的人不用写名字，就不会觉得没面子。这个办法好。",
+       "B：没有人天天去看，食物坏了怎么办？有人吃了生病，是谁的责任？",
+       "C：超市每天都扔掉很多面包。放进冰箱里，穷人吃得上，垃圾也少了。",
+       "D：谁先来谁先拿，来得晚的人什么也拿不到。这样分配不公平。",
+       "E：帮助穷人是政府的义务，不应该让居民来做。",
+       "F：我们这条街上的几家人可以管。早上一家，晚上一家，看见坏了的就拿走。大家互相配合，并不难办。"
+      ]
+     }
+    ],
+    "questions_zh": [
+     "市政府打算做什么？它想听居民说哪两件事？",
+     "哪几条留言支持这个办法？哪几条反对？",
+     "B 提出的问题，哪一条留言给了办法？是什么办法？",
+     "E 的看法和课文里谁一开始的看法差不多？你会怎么回答 E？",
+     "给 D 出一个主意：食物怎么分配，大家才会觉得公平？"
+    ],
+    "answer": [
+     "市政府打算在社区中心门口放一个“社区冰箱”。它想听居民说冰箱由谁来管理、食物怎么分配。",
+     "支持的是 A、C、F，反对的是 B、D、E。",
+     "F 给了办法：街上的几家人一起管，早上一家，晚上一家，看见坏了的食物就拿走。",
+     "和明明一开始的看法差不多。例如：政府有政府的义务，可是我们家里多出来的食物，只有我们自己能拿出来。",
+     "例如：在冰箱上贴一张纸，请每家每次只拿一天需要的食物；早上和晚上各放一次，来得晚的人也拿得到。"
+    ],
+    "answer_note": {
+     "zh": "第2小题要看理由，不能只找“好”“不”这样的字：B 没有说“反对”，可是问的两个问题都是反对的理由。第4小题的前一半在课文里找，后一半和第5小题是开放的，有理由就可以。",
+     "en": "For Q2 students must read the reasons, not hunt for 好 or 不: B never says 反对, but both of B’s questions are arguments against. The first half of Q4 comes from the text; the second half and Q5 are open, provided there is a reason."
+    },
+    "stream": "core",
+    "purpose": "UR",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC10C03",
+     "VC2LC10C02"
+    ],
+    "builds_on": "the 课文 (who should act on a social problem; 分配, 办法, 提出) and this unit item 1"
+   }
+  },
+  {
+   "after": 5,
+   "id": "b",
+   "item": {
+    "kind": "speak",
+    "prompt_zh": "下面的问题应该由谁来管：政府、学校、超市，还是我们自己？两个人一组，每人选三个问题，说出你的决定和理由。同桌要问一句“为什么不是……？”，你再回答。",
+    "prompt_en": "Who should take charge of each problem: the government, the school, the supermarket or all of us? In pairs, each take three problems and give your decision with a reason. Your partner must ask 为什么不是……？ and you defend your answer.",
+    "stem_zh": [
+     "车站旁边的灯坏了两个星期，晚上很黑，还没有人来管。",
+     "超市每天晚上都扔掉很多还能吃的面包。",
+     "一位老人自己住，走路不方便，需要有人帮着买菜。",
+     "早上校门口的车太多，学生过马路不安全。",
+     "食物银行的东西分配得不公平，来得晚的家庭常常拿不到。",
+     "公园里垃圾桶太少，一到周末，地上到处是垃圾。"
+    ],
+    "answer": [
+     "我选第一个问题。我认为应该由政府来管，因为换灯需要钱，也需要会做的人。——为什么不是住在那里的人呢？——他们换不了，可是他们可以给市政府打电话，把问题提出来。",
+     "我选第三个问题。我觉得这是我们自己的责任，买菜的时候多买一份，不难办。——为什么不是政府呢？——政府也有义务，不过不管政府做不做，邻居都应该帮忙。"
+    ],
+    "answer_note": {
+     "zh": "开放题。看三点：说清楚由谁来管；理由和这个问题有关，不能每一个都说“这是大家的责任”；同桌问了以后，能再说一个新的理由，或者说“你说得对，不过……”。先不要写，说完再请两三组说给全班听。",
+     "en": "Open task. Check that the choice is clear, that the reason fits that problem (not 这是大家的责任 every time), and that the student answers the challenge with a new reason or with 你说得对，不过……. No writing first; afterwards two or three pairs perform for the class."
+    },
+    "stream": "core",
+    "purpose": "SP",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC10C02",
+     "VC2LC10U01"
+    ],
+    "builds_on": "this unit item 5 (polite forms) and the 课文 (不管……都，责任)"
+   }
+  }
+ ],
+ "approve_support": [],
+ "notes": [
+  "Three 课文 lines rewritten (不管……都, 分配, 解决/提出), so item 8 no longer relies on a pattern no 课文 has.",
+  "Row 公平分配 became 分配; 穷人 now stands before 贫穷 (贫穷 is L), so the card word of 穷 is one the student can read.",
+  "供 is untaught: 提供 stays in the text but has no word row; the word for 提 is 提出.",
+  "Take-home read_write: day 1 now reads the 拓展阅读 and finds the recognise words (HF), the sign hunt is day 2, day 3 points to day 2.",
+  "vcaa/units/b4u03.json culminating_task.exercise_items [10, 17] is a list of numbers the tool does not renumber: it should become [12, 19]."
+ ]
+}
