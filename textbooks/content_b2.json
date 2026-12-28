@@ -1674,7 +1674,7 @@
          "n": 2,
          "kind": "listen_answer",
          "label_zh": "听课文，排一排",
-         "prompt_zh": "听老师读课文，把下面的八件事排一排，再说一说每件事是几点。",
+         "prompt_zh": "听老师读课文，把下面的八件事排一排，再说一说每件事是几点。课文没说几点的，就不用说。",
          "prompt_en": "Listen to the text without looking at it. Put these eight things from Mingming's day in order, then say the time of each one if the text gives a time.",
          "script_zh": [
           "早上六点半，我就起床了。起床以后，我先刷牙，再洗脸。",
@@ -1984,7 +1984,7 @@
          "passages": [
           {
            "label_zh": "王老师的星期六",
-           "zh": "星期六，王老师早上六点就起床了。她先吃早饭，然后去中文学校。七点半，她就到学校了。她先看一看我们的中文书，再写一写今天上课要用的中文字。八点四十五分，同学们来了。上午，王老师和我们一起读中文。中午十二点，同学们回家了。王老师还在学校里，她要看我们写的中文字。下午一点，王老师才回家。晚上十点，她上床睡觉。王老师的星期六，从早忙到晚。"
+           "zh": "星期六，王老师早上六点就起床了。她先吃早饭，然后去中文学校。七点半，她就到学校了。她先看一看我们的中文书，再写一写今天上课要用的中文字。八点四十五分，我们上课了。上午，王老师和我们一起读中文。中午十二点，同学们回家了。王老师还在学校里，她要看我们写的中文字。下午一点，王老师才回家。晚上十点，她上床睡觉。王老师的星期六，从早忙到晚。"
           }
          ],
          "questions_zh": [
@@ -2068,7 +2068,7 @@
           "Nǎinai, nín jīntiān ＿＿ diǎn shuìjiào?"
          ],
          "answer": [
-          "奶奶，您好！我是小红。",
+          "奶奶，您好！我是明明。",
           "我们这里现在是上午十点。",
           "我已经吃早饭了，还没吃午饭。",
           "昨天我看了一本新书。今天我先去中文学校，然后和妈妈一起做晚饭。",
@@ -3050,7 +3050,7 @@
          "pinyin": "wèi yǒu yuán tóu huó shuǐ lái."
         }
        ],
-       "gloss_en": "Half an acre of square pond lies open like a mirror. The light of the sky and the shadows of the clouds move about together on its face. Ask the pond how it stays as clear as that, and the answer is this: somewhere up at its head there is a spring, and living water keeps coming down. A mind that goes on reading stays clear the same way.",
+       "gloss_en": "Half a mu of square pond, smaller than a basketball court, lies open like a mirror. The light of the sky and the shadows of the clouds move about together on its face. Ask the pond how it stays as clear as that, and the answer is this: somewhere up at its head there is a spring, and living water keeps coming down. A mind that goes on reading stays clear the same way.",
        "gloss_signed_off": true,
        "follow_along": [
         {
@@ -4957,8 +4957,8 @@
        ],
        "radical_corner": {
         "radical": "讠",
-        "explain_zh": "“讠”是“言”写在字里的样子。“言”本来画的是一张嘴，上面一点一点的，是说出来的话。带“讠”的字大多和嘴、说话有关：说、话、请、读、课，还有“谁”。看到“讠”，你可以先想一想：这个字，是不是要用嘴？写“讠”的时候，两笔：上面一点，下面一个弯。它常常在字的左边。",
-        "explain_en": "讠 is what 言, speech, looks like when it goes inside another character. 言 first drew a mouth with marks rising out of it — words on their way out. Characters carrying it are mostly to do with the mouth and with talking: 说, 话, 请, 读, 课, and 谁 as well. When you meet a 讠, ask yourself whether the character needs a mouth. It is two strokes, a dot above a curve, and it usually sits on the left.",
+        "explain_zh": "“讠”是“言”写在字里的样子。“言”本来画的是一张嘴，上面一点一点的，是说出来的话。带“讠”的字大多和嘴、说话有关：说、话、请、读、课，还有“谁”。看到“讠”，你可以先想一想：这个字，是不是要用嘴？写“讠”的时候，两笔：先写点，再写横折提。它常常在字的左边。",
+        "explain_en": "讠 is what 言, speech, looks like when it goes inside another character. 言 first drew a mouth with marks rising out of it — words on their way out. Characters carrying it are mostly to do with the mouth and with talking: 说, 话, 请, 读, 课, and 谁 as well. When you meet a 讠, ask yourself whether the character needs a mouth. It is two strokes: a dot, then one stroke (横折提) that goes across, turns down and flicks up. It usually sits on the left.",
         "family": [
          {
           "character": "说",
@@ -5637,8 +5637,8 @@
           }
          ],
          "example_sentence": {
-          "zh": "北京的冬天常常下大雪，墨尔本不下雪。",
-          "pinyin": "Běijīng de dōngtiān chángcháng xià dà xuě, Mò'ěrběn bú xià xuě.",
+          "zh": "北京的冬天有时候下雪，墨尔本不下雪。",
+          "pinyin": "Běijīng de dōngtiān yǒu shíhou xià xuě, Mò'ěrběn bú xià xuě.",
           "en": "Beijing often has heavy snow in winter; it does not snow in Melbourne."
          },
          "status": "W"
@@ -7032,7 +7032,7 @@
          "prompt_en": "Choose three places from the chart in item 12 and write your weather forecast. The chart shows tomorrow's weather, so what is today's date?",
          "stem_zh": [
           "大家好！今天是＿＿月＿＿日。下面说一说明天的天气。",
-          "明天＿＿是＿＿，＿＿度。",
+          "明天＿＿（地方）＿＿（天气），＿＿度。",
           "＿＿很冷，＿＿更冷。／＿＿最热。",
           "因为＿＿，所以＿＿。",
           "明天见！"
@@ -8748,7 +8748,7 @@
         "在学校，下课的时候我们都出去玩。有人打球，有人跑步，有人跳绳。",
         "我最爱打球。我跟同学一起打篮球、踢足球。",
         "我跑得不快，可是我跳得很高。我们班有一个同学跑得最快，一次也没有输过。",
-        "小红不喜欢打球。她喜欢唱歌，也喜欢画画。她画得很好，画完了给我们看。",
+        "小红不喜欢打篮球。她喜欢唱歌，也喜欢画画。她画得很好，画完了给我们看。",
         "她告诉我：“唱歌也是一种运动，因为唱歌要用气，也要用力。”",
         "星期六下午，爸爸带我去练跑步。我们跑了很远才回家，两个人都很累。",
         "星期天没事的时候，我就去游泳。水有一点冷，可是很好玩。",
@@ -8760,7 +8760,7 @@
         "Zài xuéxiào, xiàkè de shíhou wǒmen dōu chūqù wán. Yǒu rén dǎ qiú, yǒu rén pǎobù, yǒu rén tiàoshéng.",
         "Wǒ zuì ài dǎ qiú. Wǒ gēn tóngxué yìqǐ dǎ lánqiú, tī zúqiú.",
         "Wǒ pǎo de bú kuài, kěshì wǒ tiào de hěn gāo. Wǒmen bān yǒu yí gè tóngxué pǎo de zuì kuài, yí cì yě méiyǒu shūguo.",
-        "Xiǎohóng bù xǐhuan dǎ qiú. Tā xǐhuan chànggē, yě xǐhuan huà huà. Tā huà de hěn hǎo, huàwán le gěi wǒmen kàn.",
+        "Xiǎohóng bù xǐhuan dǎ lánqiú. Tā xǐhuan chànggē, yě xǐhuan huà huà. Tā huà de hěn hǎo, huà wán le gěi wǒmen kàn.",
         "Tā gàosu wǒ: “Chànggē yě shì yì zhǒng yùndòng, yīnwèi chànggē yào yòng qì, yě yào yòng lì.”",
         "Xīngqīliù xiàwǔ, bàba dài wǒ qù liàn pǎobù. Wǒmen pǎo le hěn yuǎn cái huí jiā, liǎng gè rén dōu hěn lèi.",
         "Xīngqītiān méi shì de shíhou, wǒ jiù qù yóuyǒng. Shuǐ yǒu yìdiǎn lěng, kěshì hěn hǎowán.",
@@ -8988,8 +8988,8 @@
           "水——氵：游、泳"
          ],
          "answer_note": {
-          "zh": "“扌”就是“手”，“𧾷”就是“足”，“氵”就是“水”。写了“跟”也对，它也有足字旁。",
-          "en": "扌 is 手 (hand), 𧾷 is 足 (foot), 氵 is 水 (water), each written narrower on the left. 跟 is also right for 𧾷; children read it in this unit but do not have to write it."
+          "zh": "“扌”就是“手”，“𧾷”就是“足”，“氵”就是“水”。写了“跟”和“活”也对：“跟”有足字旁，“活”有三点水。",
+          "en": "扌 is 手 (hand), 𧾷 is 足 (foot), 氵 is 水 (water), each written narrower on the left. 跟 is also right for 𧾷 and 活 for 氵; children read them in this unit but do not have to write them."
          },
          "stream": "core",
          "purpose": "RC",
@@ -9105,7 +9105,7 @@
           "A 他跑得很快。　B 他跑很快。",
           "A 她画很好。　B 她画得很好。",
           "A 我跳得不高。　B 我不跳得高。",
-          "方方跳起来，手能打到门的上面。他跳得＿＿。",
+          "方方跳起来，手能打到门的上面。她跳得＿＿。",
           "我们都到家了，小狗还在后面走一走、看一看。小狗跑得＿＿。",
           "小红唱歌的时候，我们都不说话，都想听。小红唱得＿＿。"
          ],
@@ -9307,7 +9307,7 @@
          ],
          "answer_note": {
           "zh": "答案可以不一样。先用“要/不要”“是/不是”简单回答，也可以补充一句短话。",
-          "en": "Sample exchange. The partner answers only with the verb or 不 + verb (要／不要，是／不是)."
+          "en": "Sample exchange. The partner answers with the verb or 不 + verb (要／不要，是／不是) and may add a short phrase."
          },
          "stream": "core",
          "purpose": "SI",
@@ -10108,8 +10108,8 @@
          "en": "Say it: which sport do you like best, and who do you do it with?"
         },
         {
-         "zh": "说一说：星期六早上，你在家里还是在外面？",
-         "en": "Say it: on Saturday morning, are you at home or out?"
+         "zh": "说一说：星期天早上，你在家里还是在外面？",
+         "en": "Say it: on Sunday morning, are you at home or out?"
         },
         {
          "zh": "问一问同学：你跑得快还是跳得高？",
@@ -11305,7 +11305,7 @@
         "公园里有一条小河，河里有鱼，还能看到水鸟。",
         "从我家到学校，走路要十分钟。爸爸开车上班，二十分钟才到。",
         "学校在我家的北边，公园在南边。大海离我家不远，开车半个小时就到。",
-        "星期六，我们去海边。我在海边跑，弟弟在水里玩。",
+        "星期天，我们去海边。我在海边跑，弟弟在水里玩。",
         "澳大利亚有很多山。山不高，山上长满了树，还能见到袋鼠。",
         "王老师说，中国也有大城市，也有大山大河。",
         "我很喜欢我住的地方。"
@@ -11319,7 +11319,7 @@
         "Gōngyuán lǐ yǒu yì tiáo xiǎo hé, hé lǐ yǒu yú, hái néng kàndào shuǐniǎo.",
         "Cóng wǒ jiā dào xuéxiào, zǒulù yào shí fēnzhōng. Bàba kāi chē shàngbān, èrshí fēnzhōng cái dào.",
         "Xuéxiào zài wǒ jiā de běibian, gōngyuán zài nánbian. Dàhǎi lí wǒ jiā bù yuǎn, kāi chē bàn gè xiǎoshí jiù dào.",
-        "Xīngqīliù, wǒmen qù hǎibiān. Wǒ zài hǎibiān pǎo, dìdi zài shuǐ lǐ wán.",
+        "Xīngqītiān, wǒmen qù hǎibiān. Wǒ zài hǎibiān pǎo, dìdi zài shuǐ lǐ wán.",
         "Àodàlìyà yǒu hěn duō shān. Shān bù gāo, shān shàng zhǎngmǎn le shù, hái néng jiàndào dàishǔ.",
         "Wáng lǎoshī shuō, Zhōngguó yě yǒu dà chéngshì, yě yǒu dà shān dà hé.",
         "Wǒ hěn xǐhuan wǒ zhù de dìfang."
@@ -11582,18 +11582,18 @@
           "出门走五分钟，就到了公园。公园里有草，有花，还有不少树。",
           "公园里有一条小河，河里有鱼，还能看到水鸟。",
           "学校在我家的北边，公园在南边。",
-          "星期六，我们去海边。我在海边跑，弟弟在水里玩。"
+          "星期天，我们去海边。我在海边跑，弟弟在水里玩。"
          ],
          "questions_zh": [
           "学校在明明家的哪边？",
           "公园在哪边？离他家远不远？",
           "公园里有什么？",
-          "星期六，明明一家去哪儿？"
+          "星期天，明明一家去哪儿？"
          ],
          "answer": [
           "北边。",
           "南边。不远，走五分钟就到了。",
-          "有草，有花，还有不少树，还有一条小河，河里有鱼。",
+          "有草，有花，有不少树，还有一条小河，河里有鱼，还能看到水鸟。",
           "去海边。"
          ],
          "answer_note": {
@@ -12953,7 +12953,7 @@
          "radical": "乛",
          "etymology": {
           "kind": "documented",
-          "zh": "从前的“买”写成“買”：上面是一张网，下面是“贝”——贝壳，古代曾拿它当钱用。拿网把钱一样的贝收进来，那是“买”。今天写成“买”，上面那一画，就是从那一张网来的。",
+          "zh": "从前的“买”写成“買”：上面是一张网，下面是“貝”（今天写成“贝”）——贝壳，古代曾拿它当钱用。拿网把钱一样的贝收进来，那是“买”。今天写成“买”，上面那一画，就是从那一张网来的。",
           "en": "买 used to be written 買: a net on top and 貝, a cowrie shell, underneath — shells were the earliest money. Drawing a netful of shells in is what buying looked like. Today it is written 买, and the stroke across the top is what is left of that net."
          },
          "compounds": [
@@ -13881,8 +13881,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "中国的钱叫人民币。写出来是“元”“角”“分”，说话的时候是“块”“毛”“分”：一块是一元，一毛是一角，十毛就是一块。你在店里问“多少钱”，对方会说“三块五”，那就是三元五角。还记得春节的红包吗？过年的时候，大人在红包里放上钱，送给孩子。红色代表吉利。从前在市场上买东西，价钱不是一说就定的：你说太贵了，他说便宜一点，一来一去，最后两个人都说“好”，这叫“讨价还价”，很有意思。今天的中国，很多人不带钱包了，买东西时，用手机扫一扫就能付款。在澳洲，我们也说“块”，说的是澳元；澳元下面是“分”，一百分是一块，中间没有“角”。一块澳元，不是一块人民币。",
-       "body_en": "Chinese money is called 人民币, renminbi. In writing the units are 元, 角 and 分; in speech they are 块, 毛 and 分. One 块 is one 元, one 毛 is one 角, and ten 毛 make one 块. Ask 多少钱 in a shop and if the answer is 三块五, that is three yuan fifty. Remember the red packets at Spring Festival? At New Year adults put money inside a red envelope and give it to the children; red stands for good fortune. In a market the price was never simply announced and accepted: you say it is too dear, the seller offers a little off, back and forth until both sides say 好. That exchange is called 讨价还价, haggling, and it is half the fun. In China today a great many people no longer carry a wallet at all — they scan a code with their phone and the bill is paid. In Australia we say 块 too, but we mean Australian dollars; under the dollar come cents, and one hundred cents make a dollar, with no 角 in between. And one Australian dollar is not one Chinese yuan — they are different money.",
+       "body_zh": "中国的钱叫人民币。写出来是“元”“角”“分”，说话的时候是“块”“毛”“分”：一块是一元，一毛是一角，十毛就是一块。你在店里问“多少钱”，对方会说“三块五”，那就是三元五角。还记得春节的红包吗？过年的时候，大人在红包里放上钱，送给孩子。红色代表吉利。从前在市场上买东西，价钱不是一说就定的：你说太贵了，他说便宜一点，一来一去，最后两个人都说“好”，这叫“讨价还价”，很有意思。今天的中国，很多人不带钱包了，买东西时，用手机扫一扫就能付款。在澳洲，我们也说“块”，说的是澳元；澳元下面是“分”，一百分是一块，钱上没有“角”这个字；可是这里说中文的人，还是常把五十分说成“五毛”，写成“五角”。一块澳元，不是一块人民币。",
+       "body_en": "Chinese money is called 人民币, renminbi. In writing the units are 元, 角 and 分; in speech they are 块, 毛 and 分. One 块 is one 元, one 毛 is one 角, and ten 毛 make one 块. Ask 多少钱 in a shop and if the answer is 三块五, that is three yuan fifty. Remember the red packets at Spring Festival? At New Year adults put money inside a red envelope and give it to the children; red stands for good fortune. In a market the price was never simply announced and accepted: you say it is too dear, the seller offers a little off, back and forth until both sides say 好. That exchange is called 讨价还价, haggling, and it is half the fun. In China today a great many people no longer carry a wallet at all — they scan a code with their phone and the bill is paid. In Australia we say 块 too, but we mean Australian dollars; under the dollar come cents, and one hundred cents make a dollar, and there is no 角 printed on the money; but Chinese speakers here still often say 五毛 for fifty cents and write it 五角. And one Australian dollar is not one Chinese yuan — they are different money.",
        "terms": [
         {
          "zh": "人民币",
@@ -15844,8 +15844,8 @@
          "radical": "口",
          "etymology": {
           "kind": "documented",
-          "zh": "“吗”从前写成“嗎”：左边是“口”，说的是这个字要用口说出来；右边的“马”提示读音。字里有“口”的，很多都是说话的时候用的。“吗”本身不单独代表东西，放在句子最后，这句话就变成问题了。",
-          "en": "吗 was written 嗎: 口 on the left says this is something the mouth does, and 马 on the right gives the sound. A great many characters with 口 in them are words for speaking. 吗 means nothing on its own, but put it at the end of a sentence and the sentence becomes a question."
+          "zh": "“吗”从前写成“嗎”：左边是“口”，说的是这个字要用口说出来；右边的“馬”（今天写成“马”）提示读音。字里有“口”的，很多都是说话的时候用的。“吗”本身不单独代表东西，放在句子最后，这句话就变成问题了。",
+          "en": "吗 was written 嗎: 口 on the left says this is something the mouth does, and 馬 (马 today) on the right gives the sound. A great many characters with 口 in them are words for speaking. 吗 means nothing on its own, but put it at the end of a sentence and the sentence becomes a question."
          },
          "compounds": [
           {
@@ -16227,7 +16227,7 @@
         {
          "word": "五月五日",
          "pinyin": "wǔyuè wǔrì",
-         "meaning_en": "the fifth of the fifth month",
+         "meaning_en": "the fifth of May (the fifth of the fifth lunar month is 五月初五)",
          "tier": "core"
         },
         {
@@ -16497,7 +16497,7 @@
       {
        "type": "culture",
        "body_zh": "端午节和中秋节是中国的两个大节日，一个在夏天，一个在秋天。端午节在五月初五；中秋节在八月十五。这两个日子用的是农历，不是我们平时用的阳历。阳历看太阳，农历看月亮：月亮圆一次，就是一个月。八月十五在中间，所以那一天的月亮差不多都是最圆的。农历每个月的前十天，说的时候都加一个“初”字，从初一到初十。中秋节吃月饼，一家人在一起，这就叫团圆；不能回家的人就看月亮，因为大家看到的是同一个月亮。老人还说：月亮上住着一个人，她叫嫦娥。有的地方，中秋节的晚上，孩子们拿着红色的灯笼出去玩；灯笼上写着灯谜，大家一起猜。端午节吃粽子，看赛龙舟。粽子是用米做的，有咸的（里面包肉），也有甜的。还记得第三课说过的南北半球季节相反吗？春节在澳洲是夏天；中秋节中国是秋天、我们是春天；端午节中国是夏天、我们是冬天。",
-       "body_en": "Two of China's big festivals fall in summer and autumn: 端午节, the Dragon Boat Festival, on the fifth day of the fifth month (五月五日, also called 五月初五), and 中秋节, Mid-Autumn, on the fifteenth of the eighth. Both dates are counted on the 农历, the lunar calendar, not the 阳历, the solar calendar we use every day. The solar calendar follows the sun; the lunar calendar follows the moon: one full cycle is one month, and the fifteenth sits in the middle of that cycle, which is why the moon on that night is at its roundest nearly always. The first ten days of a lunar month are said with 初 in front, from 初一 to 初十. At Mid-Autumn people eat mooncakes and gather as a family, which is 团圆; anyone who cannot get home looks at the moon instead, because it is the same moon everyone else is looking at. Older people will tell you there is someone living up there — 嫦娥, Chang'e — and in some places children go out with red lanterns, 灯笼, on Mid-Autumn night. Riddles, 灯谜, are written on the lanterns, and everyone guesses together. At the Dragon Boat Festival people eat 粽子 and watch the dragon boats race; the dumplings are made of rice, some with meat inside and some sweet. Remember from Unit 3 that the seasons are the other way round here? Spring Festival falls in summer in Australia; Mid-Autumn is autumn in China and spring here; the Dragon Boat Festival is summer in China and winter here.",
+       "body_en": "Two of China's big festivals fall in summer and autumn: 端午节, the Dragon Boat Festival, on the fifth day of the fifth month (五月初五), and 中秋节, Mid-Autumn, on the fifteenth of the eighth. Both dates are counted on the 农历, the lunar calendar, not the 阳历, the solar calendar we use every day. The solar calendar follows the sun; the lunar calendar follows the moon: one full cycle is one month, and the fifteenth sits in the middle of that cycle, which is why the moon on that night is at its roundest nearly always. The first ten days of a lunar month are said with 初 in front, from 初一 to 初十. At Mid-Autumn people eat mooncakes and gather as a family, which is 团圆; anyone who cannot get home looks at the moon instead, because it is the same moon everyone else is looking at. Older people will tell you there is someone living up there — 嫦娥, Chang'e — and in some places children go out with red lanterns, 灯笼, on Mid-Autumn night. Riddles, 灯谜, are written on the lanterns, and everyone guesses together. At the Dragon Boat Festival people eat 粽子 and watch the dragon boats race; the dumplings are made of rice, some with meat inside and some sweet. Remember from Unit 3 that the seasons are the other way round here? Spring Festival falls in summer in Australia; Mid-Autumn is autumn in China and spring here; the Dragon Boat Festival is summer in China and winter here.",
        "terms": [
         {
          "zh": "中秋节",
@@ -16635,7 +16635,7 @@
           "月亮最圆。",
           "我们去河边看赛龙舟。",
           "一家人一起吃月饼。",
-          "这一天是五月五日。",
+          "这一天是五月初五。",
           "小朋友拿着灯笼。",
           "我们要记住屈原。",
           "这一天是八月十五。"
@@ -16803,12 +16803,12 @@
          "questions_zh": [
           "你坐着吗？",
           "你拿着东西吗？",
-          "你在包粽子吗？"
+          "你在想外婆吗？"
          ],
          "questions_pinyin": [
           "Nǐ zuòzhe ma?",
           "Nǐ názhe dōngxi ma?",
-          "Nǐ zài bāo zòngzi ma?"
+          "Nǐ zài xiǎng wàipó ma?"
          ],
          "answer": [
           "是啊，我坐着。",
@@ -17380,7 +17380,7 @@
           },
           {
            "day": 4,
-           "task_zh": "问家里的一个人三个问题：你看过赛龙舟吗？你喜欢吃甜的东西吗？你家里有灯笼吗？（可以用英文回答）",
+           "task_zh": "问家里的一个人三个问题：你看过赛龙舟吗？你喜欢吃甜的东西吗？你做过灯笼吗？（可以用英文回答）",
            "task_en": "Ask someone at home three questions with 吗 (they can answer in English).",
            "purpose": "HQ"
           },
@@ -17469,8 +17469,8 @@
           }
          ],
          "example_sentence": {
-          "zh": "端午节是五月五日。",
-          "pinyin": "Duānwǔjié shì wǔyuè wǔrì.",
+          "zh": "端午节是五月初五。",
+          "pinyin": "Duānwǔjié shì wǔyuè chūwǔ.",
           "en": "The Dragon Boat Festival falls on the fifth day of the fifth month."
          },
          "status": "W"
@@ -19386,7 +19386,7 @@
          "n": 5,
          "kind": "speak",
          "label_zh": "谁比谁高？",
-         "prompt_zh": "一组同学，每人拿一张卡，按中文的次序站成一行。拿英文卡“taller than”的同学，走到英文里它该放的地方。",
+         "prompt_zh": "一组同学，每人拿一张卡，按中文的次序站成一行。再请一个同学拿英文卡（“taller than”“colder than”或者“faster than”），走到英文里它该放的地方。三行都做完了，用英文说一说：“高”“冷”“快”这样的词，中文放在哪儿？英文放在哪儿？",
          "prompt_en": "Human sentences. In groups, take one row of word cards below; each child holds one card and the group stands in Chinese order. Then a child holding the English card ('taller than', 'colder than' or 'faster than') steps to where English puts it. Do all three rows, then say in English where the describing word goes in each language.",
          "stem_zh": [
           [
@@ -19591,12 +19591,12 @@
          ],
          "questions_zh": [
           "他们两个人都喜欢什么？说三样。",
-          "Leo 问了小红一个什么问题？",
+          "Leo 问小红：“你喜欢＿＿吗？”",
           "星期六他们要做什么？"
          ],
          "answer": [
           "画画、吃甜的、唱歌。",
-          "你喜欢唱歌吗？",
+          "唱歌。",
           "一起画画。"
          ],
          "answer_note": {
@@ -20233,8 +20233,8 @@
        ],
        "radical_corner": {
         "radical": "又",
-        "explain_zh": "“又”本来画的是一只右手，上面像手指，下面像手臂。汉字里看到“又”，往往藏着手在做事的意思：“友”是两只手一起帮忙，“对”从前是一只手拿着东西应答，“发”下面的“又”也是手，“欢”左边的“又”则是后来简化后形成的写法。",
-        "explain_en": "又 began as a drawing of a right hand, with the fingers at the top and the arm below. Whenever 又 turns up inside a character it is worth asking whether there is a hand at work in it. 友 is two hands, one above the other, on the same job; 对 was once a hand holding something out in reply; the 又 at the foot of 发 is a hand as well; and the 又 on the left of 欢 arrived when the character was cut down to fewer strokes. So in the first three it is a real hand, each doing a different job; in 欢 it is only a quicker way of writing the old left side.",
+        "explain_zh": "“又”本来画的是一只右手，上面像手指，下面像手臂。汉字里看到“又”，往往藏着手在做事的意思：“友”是两只手一起帮忙，“发”下面的“又”也是手。可是有的“又”不是手，是后来简化后的写法：“欢”左边的“又”是这样，“对”左边的“又”也是这样。“对”里也有一只手，是右边的“寸”。",
+        "explain_en": "又 began as a drawing of a right hand, with the fingers at the top and the arm below. Whenever 又 turns up inside a character it is worth asking whether there is a hand at work in it. 友 is two hands, one above the other, on the same job, and the 又 at the foot of 发 is a hand as well. But not every 又 is a hand: the 又 on the left of 欢 and the 又 on the left of 对 arrived when those characters were cut down to fewer strokes. 对 does have a hand in it, but it is the 寸 on the right.",
         "family": [
          {
           "character": "友",
@@ -25853,7 +25853,7 @@
       {
        "word": "五月五日",
        "pinyin": "wǔyuè wǔrì",
-       "meaning_en": "the fifth of the fifth month",
+       "meaning_en": "the fifth of May (the fifth of the fifth lunar month is 五月初五)",
        "tier": "core",
        "units": [
         7

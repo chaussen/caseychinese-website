@@ -21,11 +21,11 @@ John's own rulings of that day are in `CFCS_John_Observations.md`, O33–O36: ch
 | 9 | 王老师 is Ms Wang in English throughout | One name for one person |
 | 10 | One pinyin spelling for each word: jiā lǐ, nǎxiē, wèishénme, Míngming | The books spelled them in two ways |
 | 11 | 喂 and 沙 are taught in no book. Phone calls in B2U8 open with 你好; 沙拉 (B3U2) is a culture word with its English | Neither has a place in the schedule |
-| 12 | Twelve dated additions to the frozen schedule: B1U8 闹 挂; B4U1 束 级; B4U2 费 原; B4U3 规 另; B4U5 练; B4U6 族; B4U7 部 叶. Seventeen more wait in `pending_wave2` for Books 2 and 3 (刻 迎 刚 靠 具 初 介 绍 互 颗 忘 换 正 堂 男 敬 旧). 练 belongs in B2U4 when Book 2 is worked on again | The plan's rule counted one book at a time. These characters are used once or twice in each of several books, so it never caught them. `promotion_check.py` now also counts across the series (P14) and guards the must-know words (P13) |
+| 12 | Twenty-nine dated additions to the frozen schedule: B1U8 闹 挂; B2U1 刻, U2 迎, U3 刚, U4 练, U5 靠, U6 具, U7 初, U8 介 绍; B3U1 互, U2 颗, U3 忘 换, U4 正 堂, U5 男, U6 另, U7 敬, U8 旧; B4U1 束 级, U2 费 原, U3 规, U6 族, U7 部 叶. 练 stood in B4U5 and 另 in B4U3 for one day while Book 2 was stopped; both moved to the first unit that uses them in earnest. The four books now teach 122, 105, 122 and 104 recognise characters | The plan's rule counted one book at a time. These characters are used once or twice in each of several books, so it never caught them. `promotion_check.py` now also counts across the series (P14) and guards the must-know words (P13) |
 | 13 | 排 and 组 stay untaught, with a reading | The version 5 audit took them out: they stand in instructions (排一排, 两个人一组). So do the sounds in foreign names: 林 克 坡 隆 士 湾 江 港 |
-| 14 | Thirty-one words that a core exercise needs are core words, not extension words, in Books 1 and 4 (for example 下课了, 除夕, 转发, 金矿, 应聘, 总之) | A student who skips the extension words must still be able to answer every core exercise |
+| 14 | Words that a core exercise needs are core words, not extension words: 31 in Books 1 and 4, 41 in Books 2 and 3 (for example 下课了, 除夕, 转发, 金矿, 应聘, 总之) | A student who skips the extension words must still be able to answer every core exercise |
 | 15 | B1U8 exercise 12 keeps 爷爷 giving the red packet. Its fourth picture seems to show 奶奶 and needs a redraw when page work starts again | The text says 爷爷 |
-| 16 | The generated lists of Books 2 and 3 (earlier characters, reviews, support lists) still show the places before decision 12. `build_backmatter.py` renews them when wave 2 starts; run on a copy, all four books pass | John stopped wave 2, so the two files stay as they were |
+| 16 | B2U2 poem: 半亩 is 'half a mu, smaller than a basketball court' in the English, not 'half an acre' | Half a mu is about 330 square metres, a twelfth of an acre. This gloss had been signed off, so it is listed here for John |
 
 ### After the second and third layers of the audit (29 Dec 2026)
 

@@ -1,0 +1,171 @@
+[
+ {
+  "unit": "B2U5",
+  "path": "review.say_prompts[1].zh",
+  "severity": "P2",
+  "quote": "说一说：星期六早上，你在家里还是在外面？",
+  "fault": "Saturday morning is Chinese school (B2U1, B2U2), so home-or-out has only one answer for this class; ask about Sunday.",
+  "new": "说一说：星期天早上，你在家里还是在外面？",
+  "also": [
+   {
+    "path": "review.say_prompts[1].en",
+    "quote": "Say it: on Saturday morning, are you at home or out?",
+    "new": "Say it: on Sunday morning, are you at home or out?"
+   }
+  ]
+ },
+ {
+  "unit": "B2U5",
+  "path": "text.paragraphs_zh[8]",
+  "severity": "P2",
+  "quote": "星期六，我们去海边。我在海边跑，弟弟在水里玩。",
+  "fault": "A family day at the sea on 星期六 clashes with Mingming's Saturday Chinese school (B2U1, B2U2); the 海 card in this unit already says 星期天.",
+  "new": "星期天，我们去海边。我在海边跑，弟弟在水里玩。",
+  "also": [
+   {
+    "path": "exercises.items[3].script_zh[3]",
+    "quote": "星期六，我们去海边。我在海边跑，弟弟在水里玩。",
+    "new": "星期天，我们去海边。我在海边跑，弟弟在水里玩。"
+   },
+   {
+    "path": "exercises.items[3].questions_zh[3]",
+    "quote": "星期六，明明一家去哪儿？",
+    "new": "星期天，明明一家去哪儿？"
+   }
+  ]
+ },
+ {
+  "unit": "B2U5",
+  "path": "exercises.items[3].answer[2]",
+  "severity": "P2",
+  "quote": "有草，有花，还有不少树，还有一条小河，河里有鱼。",
+  "fault": "The script names water birds in the park (还能看到水鸟) and children are told to draw what is in the park, but the key leaves them out.",
+  "new": "有草，有花，有不少树，还有一条小河，河里有鱼，还能看到水鸟。",
+  "also": []
+ },
+ {
+  "unit": "B2U6",
+  "path": "culture.body_zh",
+  "severity": "P2",
+  "quote": "中国的钱叫人民币。写出来是“元”“角”“分”，说话的时候是“块”“毛”“分”：一块是一元，一毛是一角，十毛就是一块。你在店里问“多少钱”，对方会说“三块五”，那就是三元五角。还记得春节的红包吗？过年的时候，大人在红包里放上钱，送给孩子。红色代表吉利。从前在市场上买东西，价钱不是一说就定的：你说太贵了，他说便宜一点，一来一去，最后两个人都说“好”，这叫“讨价还价”，很有意思。今天的中国，很多人不带钱包了，买东西时，用手机扫一扫就能付款。在澳洲，我们也说“块”，说的是澳元；澳元下面是“分”，一百分是一块，中间没有“角”。一块澳元，不是一块人民币。",
+  "fault": "The culture box says Australian money has no 角, but the 课文 receipt in Mingming's market says 六十元五角; one clause is needed so the two do not contradict.",
+  "new": "中国的钱叫人民币。写出来是“元”“角”“分”，说话的时候是“块”“毛”“分”：一块是一元，一毛是一角，十毛就是一块。你在店里问“多少钱”，对方会说“三块五”，那就是三元五角。还记得春节的红包吗？过年的时候，大人在红包里放上钱，送给孩子。红色代表吉利。从前在市场上买东西，价钱不是一说就定的：你说太贵了，他说便宜一点，一来一去，最后两个人都说“好”，这叫“讨价还价”，很有意思。今天的中国，很多人不带钱包了，买东西时，用手机扫一扫就能付款。在澳洲，我们也说“块”，说的是澳元；澳元下面是“分”，一百分是一块，钱上没有“角”这个字；可是这里说中文的人，还是常把五十分说成“五毛”，写成“五角”。一块澳元，不是一块人民币。",
+  "also": [
+   {
+    "path": "culture.body_en",
+    "quote": "Chinese money is called 人民币, renminbi. In writing the units are 元, 角 and 分; in speech they are 块, 毛 and 分. One 块 is one 元, one 毛 is one 角, and ten 毛 make one 块. Ask 多少钱 in a shop and if the answer is 三块五, that is three yuan fifty. Remember the red packets at Spring Festival? At New Year adults put money inside a red envelope and give it to the children; red stands for good fortune. In a market the price was never simply announced and accepted: you say it is too dear, the seller offers a little off, back and forth until both sides say 好. That exchange is called 讨价还价, haggling, and it is half the fun. In China today a great many people no longer carry a wallet at all — they scan a code with their phone and the bill is paid. In Australia we say 块 too, but we mean Australian dollars; under the dollar come cents, and one hundred cents make a dollar, with no 角 in between. And one Australian dollar is not one Chinese yuan — they are different money.",
+    "new": "Chinese money is called 人民币, renminbi. In writing the units are 元, 角 and 分; in speech they are 块, 毛 and 分. One 块 is one 元, one 毛 is one 角, and ten 毛 make one 块. Ask 多少钱 in a shop and if the answer is 三块五, that is three yuan fifty. Remember the red packets at Spring Festival? At New Year adults put money inside a red envelope and give it to the children; red stands for good fortune. In a market the price was never simply announced and accepted: you say it is too dear, the seller offers a little off, back and forth until both sides say 好. That exchange is called 讨价还价, haggling, and it is half the fun. In China today a great many people no longer carry a wallet at all — they scan a code with their phone and the bill is paid. In Australia we say 块 too, but we mean Australian dollars; under the dollar come cents, and one hundred cents make a dollar, and there is no 角 printed on the money; but Chinese speakers here still often say 五毛 for fifty cents and write it 五角. And one Australian dollar is not one Chinese yuan — they are different money."
+   }
+  ]
+ },
+ {
+  "unit": "B2U6",
+  "path": "characters_core.cards[0].etymology.zh",
+  "severity": "P2",
+  "quote": "从前的“买”写成“買”：上面是一张网，下面是“贝”——贝壳，古代曾拿它当钱用。拿网把钱一样的贝收进来，那是“买”。今天写成“买”，上面那一画，就是从那一张网来的。",
+  "fault": "Describing the traditional form 買, the note prints its lower part as the simplified 贝; the English note rightly has 貝.",
+  "new": "从前的“买”写成“買”：上面是一张网，下面是“貝”（今天写成“贝”）——贝壳，古代曾拿它当钱用。拿网把钱一样的贝收进来，那是“买”。今天写成“买”，上面那一画，就是从那一张网来的。",
+  "also": []
+ },
+ {
+  "unit": "B2U7",
+  "path": "extension.cards[0].example_sentence.zh",
+  "severity": "P1",
+  "quote": "端午节是五月五日。",
+  "fault": "B2U1 teaches 五月五日 as \"the fifth of May\"; here it is given as the date of 端午节, while this unit's own table says 五月初五 = 9 June 2027 and that the first ten lunar days take 初.",
+  "new": "端午节是五月初五。",
+  "also": [
+   {
+    "path": "exercises.items[1].script_zh[4]",
+    "quote": "这一天是五月五日。",
+    "new": "这一天是五月初五。"
+   },
+   {
+    "path": "vocabulary.rows[40].meaning_en",
+    "quote": "the fifth of the fifth month",
+    "new": "the fifth of May (the fifth of the fifth lunar month is 五月初五)"
+   }
+  ]
+ },
+ {
+  "unit": "B2U7",
+  "path": "exercises.items[6].questions_zh[2]",
+  "severity": "P2",
+  "quote": "你在包粽子吗？",
+  "fault": "The sample guess does not fit its own clue: the mime has just said 没拿东西, but someone wrapping zongzi is holding one; 看着月亮想外婆 is the card that fits.",
+  "new": "你在想外婆吗？",
+  "also": []
+ },
+ {
+  "unit": "B2U7",
+  "path": "take_home.tracks[0].days[3].task_zh",
+  "severity": "P2",
+  "quote": "问家里的一个人三个问题：你看过赛龙舟吗？你喜欢吃甜的东西吗？你家里有灯笼吗？（可以用英文回答）",
+  "fault": "The child is told to ask someone in their own home 你家里有灯笼吗, which makes no sense inside one household.",
+  "new": "问家里的一个人三个问题：你看过赛龙舟吗？你喜欢吃甜的东西吗？你做过灯笼吗？（可以用英文回答）",
+  "also": []
+ },
+ {
+  "unit": "B2U7",
+  "path": "characters_core.cards[8].etymology.zh",
+  "severity": "P2",
+  "quote": "“吗”从前写成“嗎”：左边是“口”，说的是这个字要用口说出来；右边的“马”提示读音。字里有“口”的，很多都是说话的时候用的。“吗”本身不单独代表东西，放在句子最后，这句话就变成问题了。",
+  "fault": "Describing the traditional form 嗎, both notes print its right-hand part as the simplified 马.",
+  "new": "“吗”从前写成“嗎”：左边是“口”，说的是这个字要用口说出来；右边的“馬”（今天写成“马”）提示读音。字里有“口”的，很多都是说话的时候用的。“吗”本身不单独代表东西，放在句子最后，这句话就变成问题了。",
+  "also": [
+   {
+    "path": "characters_core.cards[8].etymology.en",
+    "quote": "吗 was written 嗎: 口 on the left says this is something the mouth does, and 马 on the right gives the sound. A great many characters with 口 in them are words for speaking. 吗 means nothing on its own, but put it at the end of a sentence and the sentence becomes a question.",
+    "new": "吗 was written 嗎: 口 on the left says this is something the mouth does, and 馬 (马 today) on the right gives the sound. A great many characters with 口 in them are words for speaking. 吗 means nothing on its own, but put it at the end of a sentence and the sentence becomes a question."
+   }
+  ]
+ },
+ {
+  "unit": "B2U8",
+  "path": "extension.radical_corner.explain_zh",
+  "severity": "P1",
+  "quote": "“又”本来画的是一只右手，上面像手指，下面像手臂。汉字里看到“又”，往往藏着手在做事的意思：“友”是两只手一起帮忙，“对”从前是一只手拿着东西应答，“发”下面的“又”也是手，“欢”左边的“又”则是后来简化后形成的写法。",
+  "fault": "Wrong character history: the 又 in 对 is not a hand. The hand in 對 is the 寸 on the right; the left-hand 又 is a modern short form, exactly as in 欢, yet the English says it is \"a real hand\".",
+  "new": "“又”本来画的是一只右手，上面像手指，下面像手臂。汉字里看到“又”，往往藏着手在做事的意思：“友”是两只手一起帮忙，“发”下面的“又”也是手。可是有的“又”不是手，是后来简化后的写法：“欢”左边的“又”是这样，“对”左边的“又”也是这样。“对”里也有一只手，是右边的“寸”。",
+  "also": [
+   {
+    "path": "extension.radical_corner.explain_en",
+    "quote": "又 began as a drawing of a right hand, with the fingers at the top and the arm below. Whenever 又 turns up inside a character it is worth asking whether there is a hand at work in it. 友 is two hands, one above the other, on the same job; 对 was once a hand holding something out in reply; the 又 at the foot of 发 is a hand as well; and the 又 on the left of 欢 arrived when the character was cut down to fewer strokes. So in the first three it is a real hand, each doing a different job; in 欢 it is only a quicker way of writing the old left side.",
+    "new": "又 began as a drawing of a right hand, with the fingers at the top and the arm below. Whenever 又 turns up inside a character it is worth asking whether there is a hand at work in it. 友 is two hands, one above the other, on the same job, and the 又 at the foot of 发 is a hand as well. But not every 又 is a hand: the 又 on the left of 欢 and the 又 on the left of 对 arrived when those characters were cut down to fewer strokes. 对 does have a hand in it, but it is the 寸 on the right."
+   }
+  ]
+ },
+ {
+  "unit": "B2U8",
+  "path": "exercises.items[4].prompt_zh",
+  "severity": "P2",
+  "quote": "一组同学，每人拿一张卡，按中文的次序站成一行。拿英文卡“taller than”的同学，走到英文里它该放的地方。",
+  "fault": "prompt_zh sends only the \"taller than\" card to its place, but rows 2 and 3 need \"colder than\" and \"faster than\", and the closing question is only in the English.",
+  "new": "一组同学，每人拿一张卡，按中文的次序站成一行。再请一个同学拿英文卡（“taller than”“colder than”或者“faster than”），走到英文里它该放的地方。三行都做完了，用英文说一说：“高”“冷”“快”这样的词，中文放在哪儿？英文放在哪儿？",
+  "also": []
+ },
+ {
+  "unit": "B2U8",
+  "path": "exercises.items[9].questions_zh[1]",
+  "severity": "P2",
+  "quote": "Leo 问了小红一个什么问题？",
+  "fault": "Leo asks more than one question in the script (你呢？ and 真的吗？ as well as 你喜欢唱歌吗？), so \"which question did Leo ask\" has other right answers.",
+  "new": "Leo 问小红：“你喜欢＿＿吗？”",
+  "also": [
+   {
+    "path": "exercises.items[9].answer[1]",
+    "quote": "你喜欢唱歌吗？",
+    "new": "唱歌。"
+   }
+  ]
+ },
+ {
+  "unit": "B2U4",
+  "path": "exercises.items[6].stem_zh[3]",
+  "severity": "P2",
+  "quote": "方方跳起来，手能打到门的上面。他跳得＿＿。",
+  "fault": "Found while cross-checking (not one of my units): Fangfang is 她 in B1U2, B2U7 and B2U8 but 他 here.",
+  "new": "方方跳起来，手能打到门的上面。她跳得＿＿。",
+  "also": []
+ }
+]

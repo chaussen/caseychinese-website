@@ -1,0 +1,104 @@
+[
+ {
+  "unit": "B2U1",
+  "path": "exercises.items[1].prompt_zh",
+  "severity": "P2",
+  "quote": "听老师读课文，把下面的八件事排一排，再说一说每件事是几点。",
+  "fault": "Asks for the time of all eight things, but the text gives none for 刷牙洗脸 or 写汉字; the English prompt has the condition, the Chinese does not.",
+  "new": "听老师读课文，把下面的八件事排一排，再说一说每件事是几点。课文没说几点的，就不用说。",
+  "also": []
+ },
+ {
+  "unit": "B2U1",
+  "path": "exercises.items[9].passages[0].zh",
+  "severity": "P2",
+  "quote": "星期六，王老师早上六点就起床了。她先吃早饭，然后去中文学校。七点半，她就到学校了。她先看一看我们的中文书，再写一写今天上课要用的中文字。八点四十五分，同学们来了。上午，王老师和我们一起读中文。中午十二点，同学们回家了。王老师还在学校里，她要看我们写的中文字。下午一点，王老师才回家。晚上十点，她上床睡觉。王老师的星期六，从早忙到晚。",
+  "fault": "The key says one shared point is 八点四十五分上课, but the passage only says the students arrive at 8:45, not that class starts.",
+  "new": "星期六，王老师早上六点就起床了。她先吃早饭，然后去中文学校。七点半，她就到学校了。她先看一看我们的中文书，再写一写今天上课要用的中文字。八点四十五分，我们上课了。上午，王老师和我们一起读中文。中午十二点，同学们回家了。王老师还在学校里，她要看我们写的中文字。下午一点，王老师才回家。晚上十点，她上床睡觉。王老师的星期六，从早忙到晚。",
+  "also": []
+ },
+ {
+  "unit": "B2U1",
+  "path": "exercises.items[11].answer[0]",
+  "severity": "P2",
+  "quote": "奶奶，您好！我是小红。",
+  "fault": "Grandma's message in item 11 is addressed to 明明 (明明，你好！我是奶奶), but the sample reply to her is from 小红.",
+  "new": "奶奶，您好！我是明明。",
+  "also": []
+ },
+ {
+  "unit": "B2U2",
+  "path": "recite.gloss_en",
+  "severity": "P2",
+  "quote": "Half an acre of square pond lies open like a mirror. The light of the sky and the shadows of the clouds move about together on its face. Ask the pond how it stays as clear as that, and the answer is this: somewhere up at its head there is a spring, and living water keeps coming down. A mind that goes on reading stays clear the same way.",
+  "fault": "亩 is not an acre: 半亩 is about 330 square metres, roughly a twelfth of an acre, so the gloss gives a wrong size (the gloss is marked signed off, so John should see the change).",
+  "new": "Half a mu of square pond, smaller than a basketball court, lies open like a mirror. The light of the sky and the shadows of the clouds move about together on its face. Ask the pond how it stays as clear as that, and the answer is this: somewhere up at its head there is a spring, and living water keeps coming down. A mind that goes on reading stays clear the same way.",
+  "also": []
+ },
+ {
+  "unit": "B2U2",
+  "path": "extension.radical_corner.explain_zh",
+  "severity": "P2",
+  "quote": "“讠”是“言”写在字里的样子。“言”本来画的是一张嘴，上面一点一点的，是说出来的话。带“讠”的字大多和嘴、说话有关：说、话、请、读、课，还有“谁”。看到“讠”，你可以先想一想：这个字，是不是要用嘴？写“讠”的时候，两笔：上面一点，下面一个弯。它常常在字的左边。",
+  "fault": "The second stroke of 讠 is 横折提, an angular stroke with a flick, not a curve (弯).",
+  "new": "“讠”是“言”写在字里的样子。“言”本来画的是一张嘴，上面一点一点的，是说出来的话。带“讠”的字大多和嘴、说话有关：说、话、请、读、课，还有“谁”。看到“讠”，你可以先想一想：这个字，是不是要用嘴？写“讠”的时候，两笔：先写点，再写横折提。它常常在字的左边。",
+  "also": [
+   {
+    "path": "extension.radical_corner.explain_en",
+    "quote": "讠 is what 言, speech, looks like when it goes inside another character. 言 first drew a mouth with marks rising out of it — words on their way out. Characters carrying it are mostly to do with the mouth and with talking: 说, 话, 请, 读, 课, and 谁 as well. When you meet a 讠, ask yourself whether the character needs a mouth. It is two strokes, a dot above a curve, and it usually sits on the left.",
+    "new": "讠 is what 言, speech, looks like when it goes inside another character. 言 first drew a mouth with marks rising out of it — words on their way out. Characters carrying it are mostly to do with the mouth and with talking: 说, 话, 请, 读, 课, and 谁 as well. When you meet a 讠, ask yourself whether the character needs a mouth. It is two strokes: a dot, then one stroke (横折提) that goes across, turns down and flicks up. It usually sits on the left."
+   }
+  ]
+ },
+ {
+  "unit": "B2U3",
+  "path": "exercises.items[19].stem_zh[1]",
+  "severity": "P1",
+  "quote": "明天＿＿是＿＿，＿＿度。",
+  "fault": "The frame 明天＿＿是＿＿ makes a child write 北京是下雪 / 悉尼是下雨 for four of the five cities in the item 12 chart; the model answer has no 是.",
+  "new": "明天＿＿（地方）＿＿（天气），＿＿度。",
+  "also": []
+ },
+ {
+  "unit": "B2U3",
+  "path": "characters_core.cards[5].example",
+  "severity": "P2",
+  "quote": "北京的冬天常常下大雪，墨尔本不下雪。",
+  "fault": "Not true: Beijing winters are dry, and heavy snow there is uncommon.",
+  "new": "北京的冬天有时候下雪，墨尔本不下雪。",
+  "also": []
+ },
+ {
+  "unit": "B2U4",
+  "path": "text.paragraphs_zh[4]",
+  "severity": "P1",
+  "quote": "小红不喜欢打球。她喜欢唱歌，也喜欢画画。她画得很好，画完了给我们看。",
+  "fault": "The text says 小红 does not like ball games, but in item 6 she asks 明明 to play 乒乓球 and in the speaking model she says 好的 to it (item 20 also invites her to it); naming basketball only in the text removes the contradiction in all three places.",
+  "new": "小红不喜欢打篮球。她喜欢唱歌，也喜欢画画。她画得很好，画完了给我们看。",
+  "also": []
+ },
+ {
+  "unit": "B2U4",
+  "path": "exercises.items[2].answer_note.zh",
+  "severity": "P2",
+  "quote": "“扌”就是“手”，“𧾷”就是“足”，“氵”就是“水”。写了“跟”也对，它也有足字旁。",
+  "fault": "活 (活动) is also a character of this unit with 氵 and is a correct answer for the third line, but the key and note leave it out.",
+  "new": "“扌”就是“手”，“𧾷”就是“足”，“氵”就是“水”。写了“跟”和“活”也对：“跟”有足字旁，“活”有三点水。",
+  "also": [
+   {
+    "path": "exercises.items[2].answer_note.en",
+    "quote": "扌 is 手 (hand), 𧾷 is 足 (foot), 氵 is 水 (water), each written narrower on the left. 跟 is also right for 𧾷; children read it in this unit but do not have to write it.",
+    "new": "扌 is 手 (hand), 𧾷 is 足 (foot), 氵 is 水 (water), each written narrower on the left. 跟 is also right for 𧾷 and 活 for 氵; children read them in this unit but do not have to write them."
+   }
+  ]
+ },
+ {
+  "unit": "B2U4",
+  "path": "exercises.items[11].answer_note.en",
+  "severity": "P2",
+  "quote": "Sample exchange. The partner answers only with the verb or 不 + verb (要／不要，是／不是).",
+  "fault": "The English note says the partner answers only with the verb or 不 + verb; the Chinese note allows a short extra phrase, and the sample answers use one (不用手，用脚).",
+  "new": "Sample exchange. The partner answers with the verb or 不 + verb (要／不要，是／不是) and may add a short phrase.",
+  "also": []
+ }
+]

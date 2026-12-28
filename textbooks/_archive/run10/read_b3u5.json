@@ -1,0 +1,80 @@
+[
+ {
+  "unit": "B3U7",
+  "path": "extension.radical_corner.explain_zh",
+  "severity": "P1",
+  "quote": "“土”写在左边，叫土字旁，和泥土、地上的东西有关。这一课的“垃”“圾”都有“土”：垃圾本来就是地上不要的东西。学过的“地”“城”也有“土”。写的时候，最后一横短一点，给右边让出地方。",
+  "fault": "When 土 is written on the left (地, 城, 垃, 圾, 境) its last stroke becomes a rising 提; the note calls it a shortened 横, which teaches the wrong stroke.",
+  "new": "“土”写在左边，叫土字旁，和泥土、地上的东西有关。这一课的“垃”“圾”都有“土”：垃圾本来就是地上不要的东西。学过的“地”“城”也有“土”。写的时候，最后一笔不写横，写成“提”，从左下往右上，给右边让出地方。",
+  "also": [
+   {
+    "path": "extension.radical_corner.explain_en",
+    "quote": "土 on the left is the earth radical, for soil and things on the ground. This unit’s 垃 and 圾 both take it: rubbish is what is left on the ground. 地 and 城, which you know, take it too. Shorten the last horizontal stroke to leave room on the right.",
+    "new": "土 on the left is the earth radical, for soil and things on the ground. This unit’s 垃 and 圾 both take it: rubbish is what is left on the ground. 地 and 城, which you know, take it too. On the left, the last stroke is no longer a horizontal but a rising stroke (提), from lower left to upper right, which leaves room on the right."
+   }
+  ]
+ },
+ {
+  "unit": "B3U7",
+  "path": "exercises.items[9].stem_zh[3]",
+  "severity": "P2",
+  "quote": "★最后，我们送袋子，送到学校门口的垃圾桶旁边。",
+  "fault": "Step 4 of 5 opens with 最后 (\"finally\"), but step 5 (回到教室……) follows it, although the prompt says the steps are in order.",
+  "new": "★接着，我们送袋子，送到学校门口的垃圾桶旁边。",
+  "also": [
+   {
+    "path": "exercises.items[9].answer[1]",
+    "quote": "最后，我们把袋子送到学校门口的垃圾桶旁边。",
+    "new": "接着，我们把袋子送到学校门口的垃圾桶旁边。"
+   }
+  ]
+ },
+ {
+  "unit": "B3U7",
+  "path": "exercises.items[19].answer[0]",
+  "severity": "P2",
+  "quote": "尊敬的王校长：您好！我们是六年级二班的学生。最近我们发现，操场旁边的草地上有很多垃圾。上个星期六，我们在那儿捡了三大袋，里面有很多塑料袋和饮料瓶。风一大，塑料袋就会飞到河里，鸟和鱼吃了会生病。为了保护环境，我们想在下个月办一个清洁日：先分组去捡垃圾，每组请一位老师帮忙，再把垃圾分成三类，然后在早会上告诉大家我们捡了多少。希望您能在每个教室放三个分类的垃圾桶，让大家每天都能把垃圾分好。谢谢您！此致　敬礼！六年级二班　十月十五日",
+  "fault": "The prompt, scaffold and marking note all ask for a name and a date, but the model letter is signed only 六年级二班, with no name; adding one keeps it within 180–220 characters.",
+  "new": "尊敬的王校长：您好！我们是六年级二班的学生。最近我们发现，操场旁边的草地上有很多垃圾。上个星期六，我们在那儿捡了三大袋，里面有很多塑料袋和饮料瓶。风一大，塑料袋就会飞到河里，鸟和鱼吃了会生病。为了保护环境，我们想在下个月办一个清洁日：先分组去捡垃圾，每组请一位老师帮忙，再把垃圾分成三类，然后在早会上告诉大家我们捡了多少。希望您能在每个教室放三个分类的垃圾桶，让大家每天都能把垃圾分好。谢谢您！此致　敬礼！六年级二班　小文　十月十五日",
+  "also": []
+ },
+ {
+  "unit": "B3U5",
+  "path": "take_home.tracks[0].days[1].task_zh",
+  "severity": "P2",
+  "quote": "大声读课文两遍：第一遍读奶奶的话，第二遍读小红的话。“故事、东西、知道”的第二个字读轻。",
+  "fault": "东西 does not occur anywhere in the 课文 (only 河东/河西), so the student cannot find the word to read lightly; 奶奶 is in it throughout and has a light second syllable.",
+  "new": "大声读课文两遍：第一遍读奶奶的话，第二遍读小红的话。“故事、奶奶、知道”的第二个字读轻。",
+  "also": [
+   {
+    "path": "take_home.tracks[0].days[1].task_en",
+    "quote": "Read the text aloud twice, Grandma's lines the first time and Xiaohong's the second, keeping the second syllable of 故事, 东西 and 知道 light.",
+    "new": "Read the text aloud twice, Grandma's lines the first time and Xiaohong's the second, keeping the second syllable of 故事, 奶奶 and 知道 light."
+   }
+  ]
+ },
+ {
+  "unit": "B3U5",
+  "path": "exercises.items[18].answer[1]",
+  "severity": "P2",
+  "quote": "我们让叶公住在墨尔本，他最喜欢的不是龙，是鲨鱼，好不好？",
+  "fault": "The sample cast list has 大卫演龙 and then swaps the dragon for a shark without recasting him, and its last scene (跳上车就跑) is not the one in item 20, whose script is meant to be written from this list (shark role; 叶公往家里跑).",
+  "new": "我们让叶公住在墨尔本，他最喜欢的不是龙，是鲨鱼。大卫改演鲨鱼，好不好？",
+  "also": [
+   {
+    "path": "exercises.items[18].answer[3]",
+    "quote": "真鲨鱼来了，叶公跳上车就跑。",
+    "new": "真鲨鱼来了，叶公转身就往家里跑。"
+   }
+  ]
+ },
+ {
+  "unit": "B3U6",
+  "path": "exercises.items[7].stem_zh[4]",
+  "severity": "P2",
+  "quote": "我把手机上的字改成了英文，现在看不懂了，想改回来。＿＿",
+  "fault": "A student in Melbourne sets their own phone to English and then cannot read it: not believable for these learners. A grandparent who cannot read the English is, and the matching search (手机　怎么改成　中文) stays the same.",
+  "new": "外婆手机上的字都是英文，她看不懂，想改一改。＿＿",
+  "also": []
+ }
+]

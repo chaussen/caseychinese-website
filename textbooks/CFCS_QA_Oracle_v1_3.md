@@ -37,7 +37,7 @@ ruled and applied. Six things in this document changed as a result; everything e
    confirmations and every change John declined. Read Part I with it.
 
 **Series inventory.** Confirm these before starting; a mismatch means the package is incomplete.
-4 bands · 32 units · 464 Write characters · 436 distinct Recognise characters · 677 exercise items
+4 bands · 32 units · 464 Write characters · 453 distinct Recognise characters · 677 exercise items
 (180 + 164 + 174 + 159) · 320 daily take-home tasks · 32 recite pieces · 2,077 words carry a gloss
 somewhere in the series, across 3,179 glossed occurrences on 28 Dec 2026 (vocabulary rows, card compounds, culture terms and culture
 glosses). The older figure — "188 words recur as vocabulary rows" — counted vocabulary rows only and

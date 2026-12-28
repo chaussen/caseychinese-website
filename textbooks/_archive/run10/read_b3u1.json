@@ -1,0 +1,35 @@
+[
+ {
+  "unit": "B3U3",
+  "path": "exercises.items[8].script_zh[0]",
+  "severity": "P1",
+  "quote": "您好，我是广州机场的工作人员。我们这儿有一件蓝色的大行李，没有跟您一起转机。里面有几包茶，对吗？明天早上的飞机会把它送到墨尔本。",
+  "fault": "The script only says tomorrow morning's plane will carry the bag from Guangzhou, a flight of about nine hours, so it cannot reach Melbourne in the morning; the key to Q1 (什么时候到墨尔本？) says 明天早上到.",
+  "new": "您好，我是广州机场的工作人员。我们这儿有一件蓝色的大行李，没有跟您一起转机。里面有几包茶，对吗？我们今天晚上送它上飞机，明天早上就到墨尔本。",
+  "also": []
+ },
+ {
+  "unit": "B3U2",
+  "path": "extension.cards[0].etymology.zh",
+  "severity": "P1",
+  "quote": "左边的“火”表示和火有关；繁体写作“煉”，简化后右边写成“东”。用火把金属反复烧炼，让它更结实，就是“炼”；锻炼身体，就是坚持运动，让身体更结实。",
+  "fault": "The right side of 炼 is not 东 (it has a turning hook where 东 has a vertical hook), so the note teaches a very common miswriting.",
+  "new": "左边的“火”表示和火有关；繁体写作“煉”，简化后右边很像“东”，可是不是“东”，写的时候要看清楚。用火把金属反复烧炼，让它更结实，就是“炼”；锻炼身体，就是坚持运动，让身体更结实。",
+  "also": [
+   {
+    "path": "extension.cards[0].etymology.en",
+    "quote": "火 means using fire; the right side gives the sound. Heating metal again and again to make it better: to refine. 锻炼 is training the body the same way, again and again.",
+    "new": "火 means using fire; the right side gives the sound. It looks like 东 but is not the same, so look closely when you write it. Heating metal again and again to make it better: to refine. 锻炼 is training the body the same way, again and again."
+   }
+  ]
+ },
+ {
+  "unit": "B3U1",
+  "path": "exercises.items[8].passages[0].zh[0]",
+  "severity": "P2",
+  "quote": "明明：今天妈妈要工作，请你和爸爸做四件事：",
+  "fault": "The errands are on a Saturday and Mingming leaves home at 11.30, but in this series he is at Chinese school on Saturday mornings until 12 (Book 2 Unit 2; B3U4 also says he learns Chinese on Saturdays); one clause removes the clash.",
+  "new": "明明：今天中文学校不上课，妈妈要工作，请你和爸爸做四件事：",
+  "also": []
+ }
+]
