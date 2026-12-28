@@ -69,9 +69,10 @@ def spelled(node, ch, unit_root):
         for p in _cache[key]:
             lp = letters(p)
             han = ''.join(HAN.findall(text))
-            k = (han, lp)
+            k = (text, lp)
             if k not in _cache:
-                al = align(han, p) if len(han) < 60 else None
+                # any length: a long line is aligned too, with its Latin words (布努隆（Bunurong）) as printed
+                al = align(han, p) or align(text, p)
                 if al is None:                      # the line may hold more than this text node
                     from pypinyin import lazy_pinyin
                     al = letters(''.join(lazy_pinyin(han))) in lp
