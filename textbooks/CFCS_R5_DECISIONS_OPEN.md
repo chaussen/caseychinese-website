@@ -26,6 +26,9 @@ John's own rulings of that day are in `CFCS_John_Observations.md`, O33–O36: ch
 | 14 | Words that a core exercise needs are core words, not extension words: 31 in Books 1 and 4, 41 in Books 2 and 3 (for example 下课了, 除夕, 转发, 金矿, 应聘, 总之) | A student who skips the extension words must still be able to answer every core exercise |
 | 15 | B1U8 exercise 12 keeps 爷爷 giving the red packet. Its fourth picture seems to show 奶奶 and needs a redraw when page work starts again | The text says 爷爷 |
 | 16 | B2U2 poem: 半亩 is 'half a mu, smaller than a basketball court' in the English, not 'half an acre' | Half a mu is about 330 square metres, a twelfth of an acre. This gloss had been signed off, so it is listed here for John |
+| 17 | Round 11 exercise fixes (29 Dec, both independent reviews): 80 exercises and 2 word cards changed. In Book 1 a small extra question that only the English asked now sits in the teacher's note (23 exercises); the Chinese and English lines of an exercise ask for the same task | Students see one task in both languages, and Book 1 keeps its Chinese lines short. Left as they were: P2-19, P2-31, P2-35 (false alarms), the colon in B1U8 ex 22 (the card's first line is ＿＿：), B2U1 ex 18 |
+| 18 | B1U7 ex 9 prints 包 and 面 for the student | The finding said they were never taught. They are extension characters in B1U6, so some children have written them and some have not; a core exercise can't need them. The teacher's note now says this |
+| 19 | Pay in B4U5 is $35 an hour in the advertisement and on the 资 card | The old $22 and $25 were below the adult casual minimum from 1 July 2026 |
 
 ### After the second and third layers of the audit (29 Dec 2026)
 
