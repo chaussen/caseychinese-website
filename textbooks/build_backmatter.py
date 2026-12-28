@@ -196,8 +196,8 @@ _fm['instruction_page'] = {
     "generated": True,
     "title_zh": "题目里的字",
     "title_en": "The characters in the instructions",
-    "note_zh": "这些字只用来说清楚要你做什么。它们每次都带拼音，你不用会写。",
-    "note_en": "These characters tell you what to do. They carry pinyin everywhere they appear, and you never have to write them.",
+    "note_zh": "这些字只用来说清楚要你做什么。它们每次都带拼音；有的字后面会学写。",
+    "note_en": "These characters tell you what to do. They carry pinyin everywhere they appear. Some of these you will learn to write later.",
     "rows": [{"zh": c, "pinyin": _ipy.get(c, "")} for c in _lex],
 }
 
@@ -491,7 +491,7 @@ REVIEW = {
  4: {
   "title_zh": "第四册 复习", "title_en": "Book 4 Review",
   "say_prompts": [
-    {"zh": "八课的名，你说得出几个？说出来，再说一说那一课说的是什么。",
+    {"zh": "这八课的标题，你说得出几个？说出来，再说说每一课讲的是什么。",
      "en": "How many of the eight unit titles can you name? Name them, and say what each one was about."},
     {"zh": "这一册里，哪一课最难？难在哪儿？说三句话。",
      "en": "Which unit in this book was the hardest, and what made it hard? Say three sentences."},
@@ -508,20 +508,20 @@ REVIEW = {
      "en": "I can talk about my future: what work I want, why, and how I will get there step by step."},
     {"zh": "我会说媒体对我们有什么影响，也会看一条新闻是真的还是假的。",
      "en": "I can say how the media affect us, and judge whether a news item is true or false."},
-    {"zh": "我会说一个社会上的问题，说出两边的看法，再说我自己的。",
+    {"zh": "我会说一个社会上的问题，说出两边的看法，再说说我自己的想法。",
      "en": "I can describe a social issue, give both sides, and then give my own view."},
     {"zh": "我会说中国历史上的一个朝代，也会说一样中国的文化遗产。",
      "en": "I can talk about one Chinese dynasty and one piece of Chinese cultural heritage."},
     {"zh": "我会写简历，也会在面试里回答问题。",
      "en": "I can write a CV and answer questions in an interview."},
-    {"zh": "我会说我是谁：我的根在哪儿，我在哪儿长大，两样怎么放在一起。",
+    {"zh": "我会说我是谁：我的根在哪儿，我在哪儿长大，以及怎么把这两种文化融在一起。",
      "en": "I can say who I am: where my roots are, where I grew up, and how the two fit together."},
     {"zh": "我会读一首诗、一段散文，说出它好在哪儿。",
      "en": "I can read a poem or a piece of prose and say what makes it good."},
     {"zh": "我会做一个三分钟的演讲：有开头，有例子，有总结。",
      "en": "I can give a three-minute presentation with an opening, examples and a conclusion."},
-    {"zh": "我会写这一册的一百零四个字；做了拓展的，还会多四十八个。",
-     "en": "I can write this book's hundred and four characters; with the extension work, forty-eight more."}],
+    {"zh": "我会写这一册的一百零四个核心字；如果做了拓展，还能多写四十八个。",
+     "en": "I can write this book's hundred and four core characters; with the extension work, forty-eight more."}],
   "closing_line_zh": "这一册，我最喜欢的是："},
 }
 
@@ -551,7 +551,9 @@ band['back_matter']['review'] = {
    "units": [{"unit": n,
               "title_zh": units[n - 1]['title_zh'],
               "words": [{"word": w,
-                         "pinyin": next((r['pinyin'] for r in blk(units[n - 1], 'vocabulary')['rows']
+                         # a must-know word may have been taught by an earlier unit
+                         "pinyin": next((r['pinyin'] for u in units[n - 1::-1]
+                                         for r in blk(u, 'vocabulary')['rows']
                                          if r['word'] == w), "")}
                         for w in blk(units[n - 1], 'vocabulary')['must_know']]}
              for n in range(1, len(units) + 1)]},

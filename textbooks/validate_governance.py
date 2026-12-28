@@ -15,6 +15,8 @@ import json, re, sys, os, subprocess, tempfile, shutil
 
 HAN = re.compile(r'[一-鿿]')
 DIGIT = re.compile(r'^\s*\d')
+# a written date (10月18日, 2026年5月18日) is correct Chinese in a letter
+DATE = re.compile(r'^(\d{4}年)?\d{1,2}月\d{1,2}日$')
 
 
 def h(s):
@@ -105,7 +107,8 @@ def strict_strings(u):
         out += t['paragraphs_zh']
     else:
         out.append((t.get('setting') or {}).get('zh', ''))
-        for turn in t['turns']:
+        out += t.get('paragraphs_zh') or []
+        for turn in t.get('turns') or []:
             out += [turn['speaker_zh'], turn['line_zh']]
     out += [a['zh'] for a in t['after_tasks']]
 
@@ -147,7 +150,7 @@ def strict_strings(u):
     rd = e['reading']
     out.append(rd.get('title_zh') or '')
     out += rd['paragraphs_zh']
-    out += [x['zh'] for x in rd['after_tasks']]
+    out += [x.get('zh') or x.get('prompt_zh', '') for x in rd['after_tasks']]
     out.append(e['writing_task']['zh'])
     out += e['writing_task'].get('scaffold_zh', [])
     return [s for s in out if s]
@@ -350,8 +353,10 @@ def main():
                 else:
                     if t.get('paragraphs_pinyin') is not None:
                         errs.append(f"{tag}: paragraphs_pinyin must be null in B3–B4")
-            else:
+            elif t.get('turns'):
                 tz = ''.join(x['line_zh'] for x in t['turns'])
+            else:
+                tz = ''.join(t.get('paragraphs_zh') or [])
             nt = len(hlist(tz))
             if not (E['text'][0] <= nt <= E['text'][1]):
                 errs.append(f"{tag}: 课文 {nt} 汉字 outside {E['text']}")
@@ -433,7 +438,7 @@ def main():
 
             # 11 hygiene
             for s in strict:
-                if DIGIT.match(s):
+                if DIGIT.match(s) and not DATE.match(s):
                     errs.append(f"{tag}: zh field starts with a digit: {s[:20]}")
 
             rows.append((tag, len(core), len(ext), len(rr), nv, ne, nt, nr,

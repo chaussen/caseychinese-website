@@ -405,6 +405,11 @@ def render_answer_key(band_no, units):
     for u in units:
         out.append(h('h2', f'第 {u["unit_number"]} 课 · {esc(u.get("title_zh",""))}'))
         for blk in u.get('blocks', []):
+            if blk.get('type') == 'activity' and blk.get('teacher_claims'):
+                out.append(f'<div class="ex"><div class="exhead">活动：{esc(blk.get("title_zh",""))}</div>')
+                out.append(table(['老师读', '谁说的', '答案'], [[esc(c['claim_zh']), esc(c['source_zh']), esc(c['answer_zh'])]
+                                                        for c in blk['teacher_claims']]))
+                out.append('</div>')
             if blk.get('type') != 'exercises':
                 continue
             for i in blk.get('items', []):
