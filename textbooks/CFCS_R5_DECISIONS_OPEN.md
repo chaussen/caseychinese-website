@@ -2,7 +2,31 @@
 
 Date: 14 December 2026. This file is the live list of decisions that have been taken but not yet applied to `content_b1..b4.json`, so that no session has to reconstruct them from chat. When an item lands in the content, it moves from **Open** to **Done** here and its ledger entry changes disposition.
 
-**Status at the end of this fix pass: every Round 5 decision in the questionnaire has been applied.** Both gates are green on all four books: `validate_governance.py` reports `0 error(s), 0 warning(s)` and `r5_check.py` reports `0 failure(s)` for each band.
+**Every Round 5 decision in the questionnaire has been applied.** Newest first: the round 10 decisions and the ledger text waiting for John come next; older rounds follow.
+
+## Round 10 decisions (28 Dec 2026)
+
+John's own rulings of that day are in `CFCS_John_Observations.md`, O33–O36: characters used enough must be taught, the pinyin rule, "通过，可以冻结 v5 并开始重建", and the kai font. The points below were decided by Claude while carrying them out. John can overrule any of them. All new Chinese is unsigned.
+
+| # | What Claude decided | Why |
+|---|---|---|
+| 1 | Units carry more exercise items than the floor asks: Book 1 22–23 a unit, Book 2 20–21, Book 3 21–22, Book 4 19–20. The floors are 22 / 20 / 21 / 18. | John: always the higher number |
+| 2 | Must-know words changed: B4U5 练习 → 合作, B4U6 民族 → 语言, B4U8 结束 → 解释 | 练, 族 and 束 are taught in no book. 练习 and 结束 keep their word rows; 民族 stays as an example on the 民 card |
+| 3 | Must-know word changed: B4U1 做梦 → 打算 | 打算 carries 算, a recognise character of that unit. 做梦 keeps its word row |
+| 4 | 字源, 记一记 and 偏旁 notes print in English only in Books 1 and 2 | The Chinese notes are full of characters the child has not met |
+| 5 | A character part such as 亻 is named (单人旁) and gets no pinyin | It is not a word and has no reading of its own |
+| 6 | Book 1 Unit 3 text now has three green cards and no blue one | To match its approved picture |
+| 7 | Book 1 Unit 7: 明明 sits in the front row, 小红 behind him | To match its approved picture |
+| 8 | Book 4 Unit 5 dates moved to August and September | So the unit falls in term 3 |
+| 9 | 王老师 is Ms Wang in English throughout | One name for one person |
+| 10 | One pinyin spelling for each word: jiā lǐ, nǎxiē, wèishénme, Míngming | The books spelled them in two ways |
+| 11 | 喂 and 沙 are taught in no book. Phone calls in B2U8 open with 你好; 沙拉 (B3U2) is a culture word with its English | Neither has a place in the schedule |
+
+## Ready to paste
+
+Draft wording to replace the P7 part of LEDGER-0323. **Only John writes the ledger.** The other parts of that entry (P11, P14) stay.
+
+> P7: S is cumulative within a band only and derived by script. A character is "taught" when it is W or R at or before the unit it appears in. In Bands 1 and 2 a reading is printed on every occurrence of an untaught character on every student page. In Bands 3 and 4 a reading is printed at the first occurrence of an untaught character in each unit, and wherever one appears in an exercise answer. LEDGER-0318 stands: Bands 3 and 4 do not render line_pinyin as ruby under the 课文; these readings are per character.
 
 ## Closed in this round
 
@@ -18,7 +42,7 @@ Date: 14 December 2026. This file is the live list of decisions that have been t
 | Item | What is now in the books and the tooling | Ledger |
 |---|---|---|
 | P2, P5, P13, P15 | 195 repeated vocabulary rows removed and regenerated as `review.recycle_words`; `must_know` 12/14/16/18 in every unit; 384 `optional` keys removed; Stream S skip-L rule printed in every book; canonical exercise kinds, `listen_answer` with `script_zh` in B2–B4, `listen_point` kept in B1, B4 item 12 `write_paragraph`; review reads the previous unit's core + extension across book boundaries, with a labelled Book-2 recap in B3U1/U2 | 0322 |
-| P7, P11, P14 | S support cumulative within a band; every supported character carries a printed reading; identical, generated front matter in all four books (support page and one-page instruction lexicon with 指 and 字); B3 gains the 书上跟你说话的字 convention; B1 take-home, I-can, exercise prompts, review and culture prose carry pinyin produced by the F2 method | 0323 |
+| P7, P11, P14 | S support cumulative within a band; every supported character carries a printed reading (replaced on 28 Dec 2026, see "Ready to paste"); identical, generated front matter in all four books (support page and one-page instruction lexicon with 指 and 字); B3 gains the 书上跟你说话的字 convention; B1 take-home, I-can, exercise prompts, review and culture prose carry pinyin produced by the F2 method | 0323 |
 | P4, P6, P8, P9, P10, P12 | Flat culture/speaking floors on all eight B3/B4 units; B4 writing ramp 10–12 / 12–14 / 14–16; every ask-family task self-contained and read-to-family tasks gain *or record yourself*; L streams 2/3/4/4 with twelve items per unit; repeated radicals replaced and B4 radical hunts removed; never-taught characters handled per occurrence with pinyin support and culture glosses; all 88 proposed findings applied | 0324 |
 | LEDGER-0317 | B3U4 keeps 回乡偶书 with the signed English title; B4U6 now recites 王维《九月九日忆山东兄弟》 with an unsigned gloss and matching I-can and homework | 0317 closed, 0325 |
 
@@ -295,5 +319,3 @@ Q9: `pedagogy_check.py` gains M10 (must-know words read or practised in their un
 ## 28 Dec 2026: folder consolidation (asked by John in chat, UNSIGNED)
 
 Path references in the reviewer briefs and this file were updated to match; no rule text changed except AGENTS.md rule 6 (PDFs are not committed). The list of moves is in `README.md`, "Where things moved". Retired files were moved out of the repository, not deleted.
-
-**Found while checking, not fixed (needs a content session).** On the content now in `main`, `validate_governance.py` crashes on B1, B3 and B4 (`KeyError: turns`: it expects every 课文 to be a dialogue, and some are now prose, diary, article, report, letter or speech) and fails on B2, and `r5_check.py` reports stale generated back matter (`build_backmatter.py` has not been run since the v7.4 / v8.3 promotion) plus B3 culture-length and repeated-vocabulary fails. Rule 2 wants both at zero.

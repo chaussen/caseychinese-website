@@ -272,7 +272,7 @@
   {
    "step": 5,
    "stage": "practise",
-   "what_students_do": "Sentence slider: slide three strips (老师 / 我们 / 明明 — 教 / 读 / 写 / 问 — 中文 / 课文 / 汉字 / 问题) to make five true sentences about our class, then read them aloud.",
+   "what_students_do": "Order word cards into five sentences about our class (王老师教我们中文。我们一起读课文。……), then read them aloud.",
    "suggested_kind": "reorder",
    "purpose": "FG",
    "skill": "读写",
@@ -309,7 +309,7 @@
   {
    "step": 8,
    "stage": "understand",
-   "what_students_do": "Read Ms Wang's note to the class (the model note: greeting, message, her name, the date): who is it to, what must we bring, when, who wrote it, where is the date? Mark the four parts.",
+   "what_students_do": "Read Ms Wang's note to the class (the model note: greeting, message, her name, the date): who is it to, who is the new student, what must the class do before the lesson, who wrote it and when? Mark the four parts.",
    "suggested_kind": "read_answer",
    "purpose": "UR",
    "skill": "读写",
@@ -446,6 +446,34 @@
     "VC2LC4C03/e9"
    ],
    "builds_on": "this unit steps 8 and 16"
+  },
+  {
+   "step": 19,
+   "stage": "understand",
+   "what_students_do": "Ms Wang’s bookshelf has two rows with three books in each. Read the clues and write the letter of each book in its place. One book has no clue: where must it go?",
+   "suggested_kind": "read_answer",
+   "purpose": "UR",
+   "skill": "读写",
+   "codes": [
+    "VC2LC4C03",
+    "VC2LC4U02"
+   ],
+   "builds_on": "this unit item 6 (在 for where things are)",
+   "added": "round 10"
+  },
+  {
+   "step": 20,
+   "stage": "guided use",
+   "what_students_do": "One of you reads a situation aloud; the other says what they would say, in Chinese. Swap after three. When you have done all six, make up a seventh for another pair.",
+   "suggested_kind": "ask_answer",
+   "purpose": "SI",
+   "skill": "听说",
+   "codes": [
+    "VC2LC4C01",
+    "VC2LC4C04"
+   ],
+   "builds_on": "this unit item 13 (requests with 请) and item 14 (请再说一遍)",
+   "added": "round 10"
   }
  ],
  "text_changes": [
@@ -551,7 +579,7 @@
   },
   {
    "n": 8,
-   "step": "recognition practice (round 10)",
+   "step": 19,
    "codes": [
     "VC2LC4C03",
     "VC2LC4U02"
@@ -635,7 +663,7 @@
   },
   {
    "n": 15,
-   "step": "recognition practice (round 10)",
+   "step": 20,
    "codes": [
     "VC2LC4C01",
     "VC2LC4C04"

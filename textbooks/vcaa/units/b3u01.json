@@ -232,7 +232,7 @@
   {
    "step": 1,
    "stage": "notice",
-   "what_students_do": "Before you listen, read the title of the text and guess three places Xiaohong will show Mingming. Then close your book, listen to your teacher read the text, draw their route on the blank map and label five places.",
+   "what_students_do": "Before you listen, read the title of the text and guess three places Xiaohong will show Mingming. Then close your book, listen to your teacher read the text, draw where the places are on the blank map and label five of them.",
    "kind": "listen_answer",
    "purpose": "UL",
    "skill": "听说",
@@ -306,7 +306,7 @@
     "VC2LC8U04",
     "VC2LC6U02"
    ],
-   "builds_on": "B1U1 step 4 (你好 or 您好 for the person); B2U8 step 4 (哥哥 for an older friend)",
+   "builds_on": "B1U1 step 4 (你好 or 您好 for the person); B2U8 step 4 (which word for which friend)",
    "spine_step": 5
   },
   {
@@ -388,7 +388,7 @@
     "VC2LC8C03/e2",
     "VC2LC8C03"
    ],
-   "builds_on": "B2U4 step 5 (a voicemail with details); now a request to act on, using this unit items 10 and 12",
+   "builds_on": "B2U4 step 6 (a voicemail with details); now a request to act on, using this unit items 10 and 12",
    "spine_step": 10
   },
   {
@@ -521,6 +521,70 @@
    ],
    "builds_on": "this unit items 15, 16 and 21",
    "spine_step": 18
+  },
+  {
+   "step": 19,
+   "stage": "notice",
+   "what_students_do": "Where are they? Your teacher reads six short exchanges, twice, without naming the place. Choose the place from the box and write one word that gave it away. Two places are not used. Be careful: one exchange mentions other places.",
+   "kind": "listen_answer",
+   "purpose": "UL",
+   "skill": "听说",
+   "stream": "core",
+   "codes": [
+    "VC2LC6C03",
+    "VC2LC8C03"
+   ],
+   "builds_on": "this unit item 3 (what you do at each place); now the place is worked out by ear from what people say there",
+   "spine_step": null,
+   "added": "round 10"
+  },
+  {
+   "step": 20,
+   "stage": "practise",
+   "what_students_do": "Mingming is texting his grandfather and types in Pinyin. For each sound the phone offers two characters. Choose the right one and write it in the brackets. Then pick three of the characters you did not use and say a word with each, for example 进——进门.",
+   "kind": "choose",
+   "purpose": "FC",
+   "skill": "读写",
+   "stream": "core",
+   "codes": [
+    "VC2LC6U02",
+    "VC2LC8U02"
+   ],
+   "builds_on": "this unit item 2 (what a part of a character tells you); now meaning, not sound, decides between characters",
+   "spine_step": null,
+   "added": "round 10"
+  },
+  {
+   "step": 21,
+   "stage": "understand",
+   "what_students_do": "Four things to do on Saturday. Read the note from Mum and the signs on four doors, and help Mingming and his dad decide where to go first and where to go next.",
+   "kind": "read_answer",
+   "purpose": "UR",
+   "skill": "读写",
+   "stream": "core",
+   "codes": [
+    "VC2LC6C03",
+    "VC2LC8C03"
+   ],
+   "builds_on": "this unit item 3 and item 4 (places and what people do there); two short real-life texts are now read together to make a plan",
+   "spine_step": null,
+   "added": "round 10"
+  },
+  {
+   "step": 22,
+   "stage": "guided use",
+   "what_students_do": "How do you put it politely? In pairs, act out each situation: one of you speaks first, and the other plays the person spoken to and answers in a line or two. Say it so that nobody is offended. Then swap.",
+   "kind": "ask_answer",
+   "purpose": "SI",
+   "skill": "听说",
+   "stream": "core",
+   "codes": [
+    "VC2LC6C01",
+    "VC2LC8C01"
+   ],
+   "builds_on": "this unit item 16 (what a sign says); now the same rule, and other everyday requests, have to be put politely to a person",
+   "spine_step": null,
+   "added": "round 10"
   }
  ],
  "text_changes": [
@@ -802,7 +866,7 @@
   },
   {
    "n": 4,
-   "step": "recognition practice (round 10)",
+   "step": 19,
    "codes": [
     "VC2LC6C03",
     "VC2LC8C03"
@@ -836,11 +900,11 @@
     "VC2LC8U04/e3",
     "VC2LC6U02/e1"
    ],
-   "builds_on": "B1U1 step 4 (你好 or 您好 for the person); B2U8 step 4 (哥哥 for an older friend)"
+   "builds_on": "B1U1 step 4 (你好 or 您好 for the person); B2U8 step 4 (which word for which friend)"
   },
   {
    "n": 7,
-   "step": "recognition practice (round 10)",
+   "step": 20,
    "codes": [
     "VC2LC6U02",
     "VC2LC8U02"
@@ -864,7 +928,7 @@
   },
   {
    "n": 9,
-   "step": "recognition practice (round 10)",
+   "step": 21,
    "codes": [
     "VC2LC6C03",
     "VC2LC8C03"
@@ -923,7 +987,7 @@
    "elaborations": [
     "VC2LC8C03/e2"
    ],
-   "builds_on": "B2U4 step 5 (a voicemail with details); now a request to act on, using this unit items 10 and 12"
+   "builds_on": "B2U4 step 6 (a voicemail with details); now a request to act on, using this unit items 10 and 12"
   },
   {
    "n": 14,
@@ -967,7 +1031,7 @@
   },
   {
    "n": 17,
-   "step": "recognition practice (round 10)",
+   "step": 22,
    "codes": [
     "VC2LC6C01",
     "VC2LC8C01"

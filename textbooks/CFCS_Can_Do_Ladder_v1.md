@@ -1,6 +1,6 @@
 # CFCS can-do ladder, v1 (operative for the run; unsigned)
 
-Date: 2026-12-19. Status: **operative for the upgrade run, unsigned** (AGENTS.md rule 7). John's rulings J1–J8 (2026-12-19) are applied in §7. This file edits no book, no rule file, no ledger entry.
+Date: 2026-12-19. Status: **operative for the upgrade run, unsigned** (AGENTS.md rule 7). John's rulings J1–J8 (2026-12-19) are applied in §7. **Item counts changed on 28 Dec 2026 (round 10):** the floors are now 22 / 20 / 21 / 18 items a unit for Books 1 to 4; the baseline figures below are the December 19 count and stay as history. This file edits no book, no rule file, no ledger entry.
 Baseline: `main` at `d9d9244`, as it stands. B1 at 18 items per unit and the language-agent wording are part of the baseline (John, 2026-12-19). Counts come from `cfcs_band_profile.py` and `_archive/qa_rounds/CFCS_Diagnostic_Band_Profile_2026-12-19.md`. A count is a count; "natural", "adequate" and "appropriate" are not claimed anywhere below.
 
 Band map: B1 = F–2, B2 = 3–5, B3 = 6–8, B4 = 9–10 (J1: B4 is Years 9–10, not VCE). **Overlap rule (J4):** neighbouring books may overlap by up to one VCAA level and must never leave a gap; a book may reach into the adjacent level. Applied: B1 reaches into L3 in its last units; B2 covers L3–4 and the first half of L5–6; B3 covers the second half of L5–6 and L7–8; B4 covers L9–10 and reaches back into L8 in its first units. Leading document: the VCAA **F–10 Sequence (v2.0)** (J7); the 7–10 Sequence is a secondary cross-check only.
@@ -32,13 +32,15 @@ Counting convention is the profiler's: receptive / controlled / open, by exercis
 | | B1 | B2 | B3 | B4 |
 |---|---|---|---|---|
 | Items per unit, baseline | 18 | 12 | 12 | 12 |
-| **Target items per unit (J3)** | 18 (hold) | 15 | 15 | 16 |
+| **Floor, items per unit (J3, raised in round 10)** | 22 | 20 | 21 | 18 |
+| Items per unit, 28 Dec 2026 | 22–23 | 20–21 | 21–22 | 19–20 |
 | Open items per unit, baseline | 6 (33%) | 2 (17%) | 2 (17%) | 3 (25%) |
 | Open kinds present | write_sentence ×4, ask_answer ×2 | write_sentence, ask_answer | write_sentence, ask_answer | write_sentence, ask_answer, write_paragraph |
-| **Target open share** | hold 33% (6 of 18) | ≥ 33% (5 of 15) | ≥ 33% (5 of 15) | ≥ 44% (7 of 16) |
+| **Target open share** | ≥ 33% | ≥ 33% | ≥ 33% | ≥ 44% |
+| Open share, 28 Dec 2026 | 34% | 40% | 43% | 48% |
 | Target: must include | copy, label, sentence from model | one sentence-from-model and one 3–4-sentence connected text per unit | one exchange written or spoken and one sequenced paragraph per unit | one extended response in a named text type per unit |
 
-Why these numbers: share must not fall from one band to the next. B1 is at 33% (`ask_answer` counts as open, J5), so B2 and B3 at 17% was a fall. J3 asks for more items per band but **not** for copying B1's exercise content: the added items are open production items written for the band (3 in B2 and B3, 4 in B4 on top of the 12 baseline), and the existing 12 stay. B2 and B3 grow from 2 to 5 open items, B4 from 3 to 7. Rebuild_Workflow_v4 sets only a floor of 12 items; the amounts here are unsigned. Pacing (J8): 36 weeks is a guideline only, so amounts are per unit and nothing here assumes weeks.
+Why the 19 December numbers: share must not fall from one band to the next. B1 is at 33% (`ask_answer` counts as open, J5), so B2 and B3 at 17% was a fall. J3 asks for more items per band but **not** for copying B1's exercise content: the added items are open production items written for the band (3 in B2 and B3, 4 in B4 on top of the 12 baseline), and the existing 12 stay. B2 and B3 grow from 2 to 5 open items, B4 from 3 to 7. The floors are kept in `Rebuild_Workflow_v4.md`. Pacing (J8): 36 weeks is a guideline only, so amounts are per unit and nothing here assumes weeks.
 
 New task kinds the schema lacks for B3 and B4 (proposal R2, **not used in this run**: the run builds with existing kinds so renderer and validator stay untouched): `write_dialogue` or `role_play`, `summarise`, `rewrite_register`, `give_opinion`, `interpret_poem`, `extended_response`. B4 has one extended kind now (`write_paragraph`, guided, one per unit). Within existing kinds, the run raises extended writing by adding `write_paragraph` items that name a text type in the prompt (letter, speech, report).
 
@@ -109,7 +111,7 @@ Baseline, counted, mean 汉字 per sentence by unit:
 | R3 | `Content_Schema_v2_1.md` | `text_type` enum, `setting` required for prose, `interaction` flag (section 3). |
 | R4 | `CFCS_QA_Oracle_v1_3.md` | New D11 text as communication (declared form against perceived form, speaker, situation, function, one point per sentence), D12 vertical progression (sections 2, 3, 5), D13 grammar and function load (section 4). |
 | R5 | `validate_governance.py` | Count-only checks for open share by band, text-type spread, interaction share, sentence-ramp slope and exercise-only patterns. The checks count and locate; verdicts stay with readers (Oracle Part II). |
-| R6 | `Rebuild_Workflow_v4.md` | Exercise floor stays 12 per unit; add per-band amounts B1 18, B2 15, B3 15, B4 16 and the open-share targets (J3). |
+| R6 | `Rebuild_Workflow_v4.md` | Done, then raised in round 10: floors 22 / 20 / 21 / 18 and the open-share targets (J3). |
 | R7 | `Rebuild_Workflow_v4.md`, pacing | Record that 36 weeks per year is a guideline, not a rule (J8). |
 
 ## 7. Rulings applied (John, 2026-12-19)
@@ -118,7 +120,7 @@ Baseline, counted, mean 汉字 per sentence by unit:
 |---|---|---|
 | J1 | B4 = 9–10 | Band map; R1 now removes the VCE register assumption from Oracle D3 and Workflow (proposal). VCE bridge is out of the core. |
 | J2 | Everything reopened, no locks | Ledger-ruled locators may be edited by this run, and every such edit is logged in `_archive/run1/changed_strings.jsonl` for John's packet. The ledger itself is not edited (AGENTS.md rule 5, only John writes it). |
-| J3 | More exercises as needed, not B1's content | Amounts B2 15, B3 15, B4 16 (§2). New items are written for each band. |
+| J3 | More exercises as needed, not B1's content | Floors in §2. New items are written for each band. |
 | J4 | Claude decides; overlap yes, gaps no | Overlap rule in §0. |
 | J5 | `ask_answer` is open | Used in the open-share counts. |
 | J6 | Culture and comparison targets | §1, culture paragraph. |

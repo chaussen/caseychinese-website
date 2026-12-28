@@ -19,7 +19,7 @@ ruled and applied. Six things in this document changed as a result; everything e
 
 1. **The culture-block palette is relaxed.** `culture.body_zh` may use the correct word even when it
    sits outside the cumulative W/R/S set, provided the word appears in the block's new
-   `culture.glossed` list with pinyin and English. `validate.py` enforces it. Do not report a
+   `culture.glossed` list with pinyin and English. `validate_governance.py` enforces it. Do not report a
    glossed culture term as a palette breach — report it only if it is *not* glossed, or if the
    block reached for a simpler word where a correct one exists. See D7 below.
 2. **The density ceilings carry a 10% tolerance.** The printed windows in Standard v2 §2 are a floor
@@ -28,7 +28,7 @@ ruled and applied. Six things in this document changed as a result; everything e
 3. **`answer_note` is a new exercise field.** Teacher-facing marking criteria live there, in teacher
    register, and are exempt from the student palette. An `ask_answer` item whose `answer` holds a
    frame is correct if it also carries an `answer_note`.
-4. **D9 has a back-matter currency check.** `validate.py` now regenerates the generated blocks in
+4. **D9 has a back-matter currency check.** `validate_governance.py` regenerates the generated blocks in
    memory and fails on any diff. Staleness in contents / appendix / review / s_support is a build
    error, not a finding.
 5. **A fourth severity trigger: register.** See D3 and the new D10 note. Language that is *correct*
@@ -37,9 +37,9 @@ ruled and applied. Six things in this document changed as a result; everything e
    confirmations and every change John declined. Read Part I with it.
 
 **Series inventory.** Confirm these before starting; a mismatch means the package is incomplete.
-4 bands · 32 units · 464 Write characters · 254 distinct Recognise characters · 384 exercise items ·
-320 daily take-home tasks · 32 recite pieces · 1,781 words carry a gloss somewhere in the series,
-across 2,957 glossed occurrences (vocabulary rows, card compounds, culture terms and culture
+4 bands · 32 units · 464 Write characters · 424 distinct Recognise characters · 674 exercise items
+(180 + 164 + 174 + 156) · 320 daily take-home tasks · 32 recite pieces · 2,077 words carry a gloss
+somewhere in the series, across 3,179 glossed occurrences on 28 Dec 2026 (vocabulary rows, card compounds, culture terms and culture
 glosses). The older figure — "188 words recur as vocabulary rows" — counted vocabulary rows only and
 under-described the D4 surface; a D4 pass must read compounds and culture terms as well.
 
@@ -103,11 +103,12 @@ is not named in a given unit is not a defect).
 
 **3. R-then-W is correct, not an inconsistency.**
 A character may be taught as Recognise in one band and as Write in a later band. This is 认写分流
-and it is deliberate. 25 such pairs exist in Band 2 alone. What is illegal is W-then-R, or W twice.
+and it is deliberate. 59 characters of the recognise schedule are written later. What is illegal is W-then-R, or W twice.
 Do not report the legal pattern.
 
 **4. New-character budgets are band-scaled.**
-7+3 / 9+4 / 11+5 / 13+6 core+extension, 8 recognise, per unit, for Bands 1/2/3/4. A flat "≤7 new
+7+3 / 9+4 / 11+5 / 13+6 core+extension per unit for Bands 1/2/3/4 (B1U3 has 10 core). Recognise characters
+follow `recognise_schedule.json`: 11–16 a unit in Book 1 (average 15), then 12 / 14 / 12. A flat "≤7 new
 characters per lesson" is a Band 1 figure and is wrong everywhere else.
 
 **5. CEFR is not the yardstick.** The governing frame is VCAA Victorian Curriculum F–10 Chinese
@@ -116,8 +117,10 @@ A1→B2.
 
 **6. The rubric register is exempt by construction.**
 Exercise instructions (`prompt_zh`), 字源 etymology prose, `radical_corner.explain_zh`, poem lines
-and `review.find_task` are printed with pinyin support. Characters appearing *only* there are not
-premature. The per-band instruction lexicon is listed in the reference pack.
+and `review.find_task` are outside the palette. Characters appearing *only* there are not
+premature. Books 1–2 print the 字源 and 偏旁 notes in English only. Elsewhere an untaught character
+prints with a reading: every time in Books 1–2; at first use in each unit and in exercise answers in
+Books 3–4 (John, 28 Dec 2026). `page_reading_check.py` checks the pages. The per-band instruction lexicon is listed in the reference pack.
 
 **7. Structural conformance is already guaranteed. Do not re-audit it.**
 Block order, per-unit budgets, 汉字 count windows, pinyin-paragraph alignment, exercise numbering,
@@ -173,7 +176,7 @@ single unit and run as separate passes once all 32 unit passes in that round are
 | 10 | Recurring figures; pedagogical load and streams | D5, D8 |
 | 11 | Front and back matter | D9 |
 
-D2 dominates batches 1–8: 48 exercise items per batch, each read twice under the two-phase rule.
+D2 dominates batches 1–8: 78 to 91 exercise items per batch, each read twice under the two-phase rule.
 Expect it to take longer than everything else in the batch combined. That is correct and should not
 be compressed.
 
@@ -186,11 +189,13 @@ be compressed.
 - Is each unit's set of 9/13 core characters **coherent with its own text**, or are some carried
   only because a slot needed filling?
 - Does the anchor character genuinely anchor the unit's theme?
-- Is the recognise row doing real work in this unit, or is it a parking lot?
+- Is the recognise row doing real work in this unit: is each character read in the text and used in an exercise?
+- Does a word the unit depends on still sit in support? A character that meets the promotion rule
+  (`S_Tier_Policy.md`) must be taught or have a named later unit. The place itself is fixed by the schedule.
 - Where a character is R now and W later, is the earlier exposure actually useful?
 
 ### D2 · Exercise validity — the heaviest dimension
-*Per unit, per item. 384 items series-wide. Two-phase rule mandatory.*
+*Per unit, per item. 674 items series-wide. Two-phase rule mandatory.*
 
 For each item, after the cold pass, apply this checklist:
 
@@ -227,7 +232,7 @@ preference. Two specific patterns to look for, both raised in Round 1:
 - *Palette-driven simplification.* A concept is expressed in a roundabout child's paraphrase because
   the exact word is outside the palette — 用完了会伤人的东西 for 有害垃圾, 手上的本事 for 手艺,
   最后有一个数 for 最后得到一个分数. In culture blocks this is now always wrong: use the term and gloss
-  it. Elsewhere, weigh it — s_support exists for exactly this.
+  it. Elsewhere, weigh it — a one-off word may print with a reading, but a word the book keeps using must be taught.
 - *Task level below cohort.* A Band 4 item that tests something the series settled in Band 1 — radical
   recognition is the example — is a finding at `major`, regardless of whether the item is well formed.
 
@@ -235,7 +240,8 @@ File these under D3 and say which of the two it is.
 
 ### D4 · Cross-band consistency
 *Cross-cutting pass.* Same word, different English gloss in different bands — the reference pack's
-`vocabulary_index` lists all 188 words appearing in more than one unit, with the gloss used at each.
+`vocabulary_index` lists the words appearing in more than one unit, with the gloss used at each (the committed
+pack dates from 19 Dec 2026, before the round 10 rewrite: check every locator against the content).
 Divergence is the finding; repetition itself is desirable. Also: the same grammar pattern explained
 two ways; scene settings (school, home, community) that drift between bands.
 
@@ -272,7 +278,7 @@ directions —
 
 - a correct term mutated into a simpler one to satisfy the palette is a **defect** (this is what the
   block is exempt from);
-- an out-of-palette term with no gloss is a **defect** (`validate.py` already fails on it, so if you
+- an out-of-palette term with no gloss is a **defect** (`validate_governance.py` already fails on it, so if you
   find one, the file was not validated).
 
 A glossed term is neither. Do not report it.

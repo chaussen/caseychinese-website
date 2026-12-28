@@ -227,7 +227,7 @@
   {
    "step": 2,
    "stage": "notice",
-   "what_students_do": "Picture characters: match the old drawings to 目, 耳, 手, 足, 人, 口; then make 大 with arms and legs stretched and 小 by crouching when the teacher calls them.",
+   "what_students_do": "Picture characters: match the old drawings to 目, 耳, 手, 足, 人, 口.",
    "suggested_kind": "match",
    "purpose": "RC",
    "skill": "读写",
@@ -277,7 +277,7 @@
   {
    "step": 6,
    "stage": "understand",
-   "what_students_do": "Read the 课文 and 我们不一样: tick what is the same and what is different about Mingming and Xiaohong (hair, hands, teeth).",
+   "what_students_do": "Read the 课文 and 我们不一样: answer what is the same and what is different about Mingming and Xiaohong.",
    "suggested_kind": "read_answer",
    "purpose": "UT",
    "skill": "读写",
@@ -417,6 +417,76 @@
    ],
    "builds_on": "this unit item 17 (的 descriptions written about two real people; now read about a puppet); it rehearses item 23 from reading",
    "added_run5": true
+  },
+  {
+   "step": 17,
+   "stage": "understand",
+   "what_students_do": "Read each riddle and choose the body word that solves it. Then point to it on yourself.",
+   "suggested_kind": "choose",
+   "purpose": "UR",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2C04",
+    "VC2LC2C03"
+   ],
+   "builds_on": "this unit item 6 (which body part does what)",
+   "added": "round 10"
+  },
+  {
+   "step": 18,
+   "stage": "guided use",
+   "what_students_do": "Which hand do you write with? Draw a table with two columns, 左手 and 右手. Ask four classmates, make a tally mark for each one, then count: how many for each?",
+   "suggested_kind": "ask_answer",
+   "purpose": "SI",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2C02",
+    "VC2LC2C01"
+   ],
+   "builds_on": "the 课文 (左手和右手); B1U3 item 20 (the colour survey of four classmates)",
+   "added": "round 10"
+  },
+  {
+   "step": 19,
+   "stage": "freer use",
+   "what_students_do": "Draw the hand you do not write with. Draw a red heart in the palm. Is it your left hand or your right hand? Finish the sentence with 左手 or 右手.",
+   "suggested_kind": "draw_label",
+   "purpose": "DL",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2C05",
+    "VC2LC2C03"
+   ],
+   "builds_on": "this unit item 10 (left hand or right hand)",
+   "added": "round 10"
+  },
+  {
+   "step": 20,
+   "stage": "understand",
+   "what_students_do": "Some of these sentences are silly! Choose 对 (true) or 不对 (false). Then say each silly one the right way.",
+   "suggested_kind": "true_false",
+   "purpose": "UR",
+   "skill": "读写",
+   "codes": [
+    "VC2LC2C03",
+    "VC2LC2U03"
+   ],
+   "builds_on": "this unit item 6 (which body part does what)",
+   "added": "round 10"
+  },
+  {
+   "step": 21,
+   "stage": "guided use",
+   "what_students_do": "At the doctor. One of you is the doctor and calls the next patient. The other points and says what hurts: choose your own body words. The doctor looks and gives some advice. Then swap.",
+   "suggested_kind": "ask_answer",
+   "purpose": "SI",
+   "skill": "听说",
+   "codes": [
+    "VC2LC2C02",
+    "VC2LC2C01"
+   ],
+   "builds_on": "this unit word list (疼, 身体, 一位) and the 课文 (请一位同学)",
+   "added": "round 10"
   }
  ],
  "text_changes": [],
@@ -505,13 +575,13 @@
   },
   {
    "n": 7,
-   "step": "recognition practice (round 10)",
+   "step": 17,
    "codes": [
     "VC2LC2C04",
     "VC2LC2C03"
    ],
    "elaborations": [],
-   "builds_on": "this unit, which body part does what (用什么做)"
+   "builds_on": "this unit item 6 (which body part does what)"
   },
   {
    "n": 8,
@@ -536,23 +606,23 @@
   },
   {
    "n": 10,
-   "step": "recognition practice (round 10)",
+   "step": 18,
    "codes": [
     "VC2LC2C02",
     "VC2LC2C01"
    ],
    "elaborations": [],
-   "builds_on": "the 课文 (左手和右手); B1U3, the colour survey of four classmates"
+   "builds_on": "the 课文 (左手和右手); B1U3 item 20 (the colour survey of four classmates)"
   },
   {
    "n": 11,
-   "step": "recognition practice (round 10)",
+   "step": 19,
    "codes": [
     "VC2LC2C05",
     "VC2LC2C03"
    ],
    "elaborations": [],
-   "builds_on": "the item before it (left hand or right hand)"
+   "builds_on": "this unit item 10 (left hand or right hand)"
   },
   {
    "n": 12,
@@ -592,13 +662,13 @@
   },
   {
    "n": 15,
-   "step": "recognition practice (round 10)",
+   "step": 20,
    "codes": [
     "VC2LC2C03",
     "VC2LC2U03"
    ],
    "elaborations": [],
-   "builds_on": "this unit, which body part does what (用什么做)"
+   "builds_on": "this unit item 6 (which body part does what)"
   },
   {
    "n": 16,
@@ -627,7 +697,7 @@
   },
   {
    "n": 18,
-   "step": "recognition practice (round 10)",
+   "step": 21,
    "codes": [
     "VC2LC2C02",
     "VC2LC2C01"

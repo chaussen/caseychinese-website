@@ -57,7 +57,7 @@ A unit's set moves from noticing, to controlled practice, to understanding, to g
 
 `ME` may be `读写` when the item asks for a written answer (翻译成中文, 写出来).
 
-**Run 4 changes (20 Dec 2026, VCAA upgrade).** John: "standardized templates are NOT applicable any more." ED3 (one item per purpose) and ED4 (fixed purpose-to-stage order) are retired: they were template rules. ED5 now requires only an understanding item, spoken interaction (`SI`) and written production (`WS`/`WT`). New ED13 (fail): a unit whose sequence of exercise kinds equals another unit's in the same book. Item counts follow each unit's outcomes (governance floor 12; John's J3 per-book counts are reported by `cfcs_ladder_check.py`, not enforced, until he rules). The purpose codes in §4 still label items; the order of a unit comes from its Unit of Work record (`vcaa/units/`).
+**Run 4 changes (20 Dec 2026, VCAA upgrade).** John: "standardized templates are NOT applicable any more." ED3 (one item per purpose) and ED4 (fixed purpose-to-stage order) are retired: they were template rules. ED5 now requires only an understanding item, spoken interaction (`SI`) and written production (`WS`/`WT`). New ED13 (fail): a unit whose sequence of exercise kinds equals another unit's in the same book. Item counts follow each unit's outcomes and never go below the floors in `Rebuild_Workflow_v4.md` (22 / 20 / 21 / 18 for Books 1 to 4 since round 10; `validate_governance.py` fails a unit below them). The purpose codes in §4 still label items; the order of a unit comes from its Unit of Work record (`vcaa/units/`).
 
 ## 5. What it checks
 
@@ -67,9 +67,8 @@ Machine checks are run by `exercise_check.py` (locate-only: it finds, the review
 |---|---|---|
 | ED1 | fail | An item has no `purpose` or `skill`, a code outside §4, or a skill that does not fit its purpose. |
 | ED2 | fail | The same question or task line (ignoring punctuation, blanks and spaces) appears in two items of one unit. This is the B1U1 item 10 / item 16 defect. A `follows` item names the earlier item instead of reprinting it. |
-| ED3 | fail | Two items in a unit share a purpose, unless the later one has `follows` pointing at the earlier one. No purpose appears more than twice. |
-| ED4 | fail | The printed order goes back a stage (for example a copy task after a free-writing task). Items are numbered in stage order. |
-| ED5 | fail | A unit lacks one of: a notice item (stage 1), a practice item (stage 2), an understanding item (stage 3), spoken interaction (`SI`), written production (`WS` or `WT`), or a spoken production beyond interaction (`SP` or `ME`). |
+| ED3, ED4 | retired | Template rules, retired in run 4 (see §4). |
+| ED5 | fail | A unit lacks an understanding item, spoken interaction (`SI`) or written production (`WS` or `WT`). |
 | ED6 | fail | Fewer than one third of a unit's items (rounded down) are `听说`, or fewer than two fifths are `读写`. |
 | ED7 | fail | A `follows` link points at a missing or later item, or its prompt does not name 第N题; or any 第N题 in the unit (answer notes, take-home) points at an item that does not exist or no longer fits. |
 | ED8 | advisory | Two question lines in different items of one unit are near-duplicates (character-bigram overlap 0.6 or more). The reviewer decides: different practice, or a repeat in disguise. Verdicts go in `exercise_design_waivers.json`. |
@@ -77,11 +76,15 @@ Machine checks are run by `exercise_check.py` (locate-only: it finds, the review
 | ED10 | advisory | The key of a closed item (fill, choose, reorder, read or listen and answer, translate) is printed in another item of the unit, so a student can look it up. |
 | ED11 | fail | An exercise asks a question that the unit already asks in its 课文 questions, 拓展阅读 questions, extension writing task or take-home tasks. A task that names the item it builds on (用第十三题的问题，问家里的每个人…) is a stated sequence, not a repeat (run 3b). Added in run 3 after the independent readers found the B1U1 repeat between items and the unit's other blocks (the checker had read the exercise block alone). |
 | ED12 | advisory | An exercise asks a question that the unit's activity or review prompts also ask. Often intended (the activity uses what the item practised); the reader decides. |
+| ED13 | fail | A unit's sequence of exercise kinds equals another unit's in the same book. |
+
+`promotion_check.py` fails a recognise character that no exercise of its unit uses (P8). Whether an exercise makes the student read a supported character unaided is for the reader to judge.
 
 Beyond the machine checks, the reviewer reads each unit's set as a teacher would and records findings under these headings:
 
 - **Purpose.** Can a teacher say in one line what each item is for, and does the item actually train that? (A "listening" item that the student can answer by reading the page is mislabelled.)
 - **Progression.** Does each stage prepare the next? Does the speaking or writing at the end use what the earlier items practised?
+- **No giveaway.** Untaught characters print with their reading (Books 1–2 always; Books 3–4 at first use in a unit and in answers). An item that asks for a character's reading, or matches characters to pinyin, may use only taught characters.
 - **Task design.** Is the answer checkable? Does each question have one clear task? Are distractors fair? Are open items open (answers vary) and closed items closed? Is a fill-in word list the right length for its blanks?
 - **The whole unit.** Read the exercises beside the 课文 questions, the 拓展阅读 and its writing task, the activity, the speaking model and the take-home. The same task set twice in one unit is a repeat wherever the two copies sit.
 - **Balance and variety.** Do the four skills each get real practice? Does the same item shape repeat across units so often that students stop reading the prompt?
