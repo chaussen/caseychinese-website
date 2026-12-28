@@ -1,18 +1,46 @@
 {
- "version": "1.0",
+ "version": "1.1",
  "frozen": "2026-12-28",
  "plan": "recommendation version 5, 28 December 2026",
  "purpose": "The one schedule of recognise characters for all four books: which character is taught for reading in which unit. The write cards stay in character_progression_v2.json, unchanged. content_bN.json characters_core.recognise_row must equal this file (promotion_check.py). Change it only by a signed change listed in changes.",
  "per_unit_target": {
   "1": "11 to 16, average 15",
-  "2": 12,
-  "3": 14,
-  "4": 12
+  "2": "13 or 14",
+  "3": "15 or 16",
+  "4": "12 to 14"
  },
  "changes": [
   {
    "date": "2026-12-28",
    "what": "readings of 差 干 兴 挑 give the reading of the word each hangs on first (差异, 干净, 兴趣, 挑战); late_outcomes states the unit where a moved recognise card now is. No character changed place."
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Dated additions to version 5: 31 characters get a place. The version 5 rule counts one book at a time, so a character used once or twice in each of several books was never caught, and three must-know words of Book 4 (练习, 结束, 民族) had been swapped out because 练 束 族 had no place. The rule now also counts across the series (promotion_check.py P14): 4 units, or 3 for a character on the VCE Second Language list. Names and sound-words for foreign names stay out (林 克 坡 隆 士 湾 江 港).",
+   "added": {
+    "B1U8": "闹挂",
+    "B2U1": "刻",
+    "B2U2": "迎",
+    "B2U3": "刚",
+    "B2U4": "练",
+    "B2U5": "靠",
+    "B2U6": "具",
+    "B2U7": "初",
+    "B2U8": "介绍",
+    "B3U1": "排互",
+    "B3U2": "颗",
+    "B3U3": "忘换",
+    "B3U4": "正堂",
+    "B3U5": "男",
+    "B3U6": "另",
+    "B3U7": "组敬",
+    "B3U8": "旧",
+    "B4U1": "束级",
+    "B4U2": "费原",
+    "B4U3": "规",
+    "B4U6": "族",
+    "B4U7": "叶部"
+   }
   }
  ],
  "units": {
@@ -630,6 +658,18 @@
     "character": "您",
     "pinyin": "nín",
     "place": "kept"
+   },
+   {
+    "character": "闹",
+    "pinyin": "nào",
+    "place": "new",
+    "added": "2026-12-28"
+   },
+   {
+    "character": "挂",
+    "pinyin": "guà",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B2U1": [
@@ -692,6 +732,12 @@
     "character": "留",
     "pinyin": "liú",
     "place": "new"
+   },
+   {
+    "character": "刻",
+    "pinyin": "kè",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B2U2": [
@@ -754,6 +800,12 @@
     "character": "懂",
     "pinyin": "dǒng",
     "place": "new"
+   },
+   {
+    "character": "迎",
+    "pinyin": "yíng",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B2U3": [
@@ -816,6 +868,12 @@
     "character": "雷",
     "pinyin": "léi",
     "place": "new"
+   },
+   {
+    "character": "刚",
+    "pinyin": "gāng",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B2U4": [
@@ -878,6 +936,12 @@
     "character": "诉",
     "pinyin": "sù",
     "place": "new"
+   },
+   {
+    "character": "练",
+    "pinyin": "liàn",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B2U5": [
@@ -940,6 +1004,12 @@
     "character": "尼",
     "pinyin": "ní",
     "place": "new"
+   },
+   {
+    "character": "靠",
+    "pinyin": "kào",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B2U6": [
@@ -1002,6 +1072,12 @@
     "character": "购",
     "pinyin": "gòu",
     "place": "new"
+   },
+   {
+    "character": "具",
+    "pinyin": "jù",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B2U7": [
@@ -1064,6 +1140,12 @@
     "character": "孩",
     "pinyin": "hái",
     "place": "new"
+   },
+   {
+    "character": "初",
+    "pinyin": "chū",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B2U8": [
@@ -1126,6 +1208,18 @@
     "character": "接",
     "pinyin": "jiē",
     "place": "new"
+   },
+   {
+    "character": "介",
+    "pinyin": "jiè",
+    "place": "new",
+    "added": "2026-12-28"
+   },
+   {
+    "character": "绍",
+    "pinyin": "shào",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B3U1": [
@@ -1198,6 +1292,18 @@
     "character": "借",
     "pinyin": "jiè",
     "place": "new"
+   },
+   {
+    "character": "排",
+    "pinyin": "pái",
+    "place": "new",
+    "added": "2026-12-28"
+   },
+   {
+    "character": "互",
+    "pinyin": "hù",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B3U2": [
@@ -1270,6 +1376,12 @@
     "character": "酸",
     "pinyin": "suān",
     "place": "new"
+   },
+   {
+    "character": "颗",
+    "pinyin": "kē",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B3U3": [
@@ -1342,6 +1454,18 @@
     "character": "陆",
     "pinyin": "lù",
     "place": "new"
+   },
+   {
+    "character": "忘",
+    "pinyin": "wàng",
+    "place": "new",
+    "added": "2026-12-28"
+   },
+   {
+    "character": "换",
+    "pinyin": "huàn",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B3U4": [
@@ -1414,6 +1538,18 @@
     "character": "冰",
     "pinyin": "bīng",
     "place": "new"
+   },
+   {
+    "character": "正",
+    "pinyin": "zhèng",
+    "place": "new",
+    "added": "2026-12-28"
+   },
+   {
+    "character": "堂",
+    "pinyin": "táng",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B3U5": [
@@ -1486,6 +1622,12 @@
     "character": "往",
     "pinyin": "wǎng",
     "place": "new"
+   },
+   {
+    "character": "男",
+    "pinyin": "nán",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B3U6": [
@@ -1558,6 +1700,12 @@
     "character": "周",
     "pinyin": "zhōu",
     "place": "new"
+   },
+   {
+    "character": "另",
+    "pinyin": "lìng",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B3U7": [
@@ -1630,6 +1778,18 @@
     "character": "负",
     "pinyin": "fù",
     "place": "new"
+   },
+   {
+    "character": "组",
+    "pinyin": "zǔ",
+    "place": "new",
+    "added": "2026-12-28"
+   },
+   {
+    "character": "敬",
+    "pinyin": "jìng",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B3U8": [
@@ -1702,6 +1862,12 @@
     "character": "至",
     "pinyin": "zhì",
     "place": "new"
+   },
+   {
+    "character": "旧",
+    "pinyin": "jiù",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B4U1": [
@@ -1764,6 +1930,18 @@
     "character": "主",
     "pinyin": "zhǔ",
     "place": "new"
+   },
+   {
+    "character": "束",
+    "pinyin": "shù",
+    "place": "new",
+    "added": "2026-12-28"
+   },
+   {
+    "character": "级",
+    "pinyin": "jí",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B4U2": [
@@ -1826,6 +2004,18 @@
     "character": "直",
     "pinyin": "zhí",
     "place": "kept"
+   },
+   {
+    "character": "费",
+    "pinyin": "fèi",
+    "place": "new",
+    "added": "2026-12-28"
+   },
+   {
+    "character": "原",
+    "pinyin": "yuán",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B4U3": [
@@ -1888,6 +2078,12 @@
     "character": "配",
     "pinyin": "pèi",
     "place": "new"
+   },
+   {
+    "character": "规",
+    "pinyin": "guī",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B4U4": [
@@ -2074,6 +2270,12 @@
     "character": "背",
     "pinyin": "bèi",
     "place": "new"
+   },
+   {
+    "character": "族",
+    "pinyin": "zú",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B4U7": [
@@ -2136,6 +2338,18 @@
     "character": "满",
     "pinyin": "mǎn",
     "place": "new"
+   },
+   {
+    "character": "叶",
+    "pinyin": "yè",
+    "place": "new",
+    "added": "2026-12-28"
+   },
+   {
+    "character": "部",
+    "pinyin": "bù",
+    "place": "new",
+    "added": "2026-12-28"
    }
   ],
   "B4U8": [
@@ -2842,6 +3056,12 @@
    "character": "讲",
    "needed_from_book": 3,
    "taught": "B4U8",
+   "as": "write"
+  },
+  {
+   "character": "达",
+   "needed_from_book": 3,
+   "taught": "B4U7",
    "as": "write"
   }
  ],

@@ -19,6 +19,11 @@
   P8  a recognise character is used in no exercise of its unit
   P9  a recognise character is met only once in its unit outside the character list and word list
   P10 a recognise character does not come back in the review of two later units
+  P13 a must_know word has a character that is taught only in a later book with no named
+      outcome (late_outcomes), or a must_know
+      word of round 9 was dropped although its characters could have been taught (must_know_kept)
+  P14 a character is taught nowhere, although the four books together use it in 4 units (3 if it is on
+      the VCE Second Language character list): the book by book rule cannot see such a character
   P12 a recognise character's printed reading is not the one its word shows, or the word is missing
   P11 a number of characters typed in the front matter is not the number the book teaches
 
@@ -40,6 +45,10 @@ from pinyin_align import align
 HERE = os.path.dirname(os.path.abspath(__file__))
 COLOURS = '红黄蓝绿白黑'
 NAME_CHARS = set('尔墨娜陈迪嫦娥羿汪伦屈杭')
+SOUND_CHARS = {'林': 'a name (林小雨, 桂林)', '克': 'only in sound words (巧克力, 罗布 and the like)', '坡': '新加坡', '隆': '布努隆, 唐人街 names',
+               '士': 'only in sound words (的士, 巴士, 贴士, 博士山)', '湾': '台湾 and place names', '江': 'river and street names', '港': '香港'}
+# must_know words that must stay: the plan once swapped them out because a character had no place
+MUST_KEEP = {(4, 5): ['练习'], (4, 6): ['民族'], (4, 8): ['结束']}
 NAMES = ['林小雨', '李小萌', '周望远', '白文文', '刘禹锡', '王之涣', '贺知章', '王安石', '花木兰', '秦始皇', '孟浩然',
          '小红', '明明', '小东', '大卫', '文文', '小美', '小冰', '小阳', '李文', '小文', '小明', '李明', '林安', '小萌',
          '安娜', '安迪', '小宇', '小海', '方方', '东东', '浩浩', '乐乐', '浩然', '佳佳', '豆豆', '小周', '小华', '陈明',
@@ -215,8 +224,14 @@ def check(books=(1, 2, 3, 4), T=None):
                     F('P4', w, f'support character {c} is not in support_approved.json')
             for m in u.B['vocabulary']['must_know']:
                 for c in HAN.findall(m if isinstance(m, str) else m.get('word', '')):
-                    if T.first(c) is None and c not in NAME_CHARS:
+                    f = T.first(c)
+                    if f is None and c not in NAME_CHARS:
                         F('P3', w, f'must_know {m}: {c} is taught nowhere in the series')
+                    elif f and f[0] > b and c not in late:
+                        F('P13', w, f'must_know {m}: {c} is taught only at B{f[0]}U{f[1]}')
+            for m in MUST_KEEP.get((b, u.n), []):
+                if m not in u.B['vocabulary']['must_know']:
+                    F('P13', w, f'must_know word {m} was dropped')
         chars = {c for u in units for c in HAN.findall(u.title + u.lesson + u.words + u.exercises)}
         for c in sorted(chars):
             f = T.first(c)
@@ -230,6 +245,15 @@ def check(books=(1, 2, 3, 4), T=None):
             F('P2', f'B{b}', f'{c} meets the rule ({why}) and has no scheduled place' + (f' (taught only at B{f[0]}U{f[1]})' if f else ''))
         for msg in typed_numbers(docs[b], b, units):
             F('P11', f'B{b}', msg)
+    if set(books) == {1, 2, 3, 4}:                     # the series as a whole
+        vce = set(json.load(open(os.path.join(HERE, 'vcaa', 'vce_chinese_sl.json'), encoding='utf-8'))['character_list'])
+        every = [u for b in (1, 2, 3, 4) for u in allu[b]]
+        for c in sorted({c for u in every for c in HAN.findall(u.title + u.lesson + u.words + u.exercises)}):
+            if T.first(c) or c in COMPONENTS or c in NAME_CHARS or c in SOUND_CHARS:
+                continue
+            us = [f'B{u.book}U{u.n}' for u in every if u.count(c)]
+            if len(us) >= (3 if c in vce else 4):
+                F('P14', 'series', f'{c} is used in {len(us)} units ({" ".join(us)}) and taught in none')
     return fails
 
 
