@@ -17,3 +17,12 @@ Thumbs.db
 
 # makemeahanzi data cache (scripts/build-char-data.py)
 .cache/
+
+# Textbook local-only files: render outputs, backups and transfer bundles
+_backup_before_*/
+/book1_git_audit.txt
+/book1_illustrated_preview/
+/book1_render_bundle.*
+textbooks/LOCAL_AGENT_*.md
+textbooks/design/*/kai_probe/
+textbooks/design/*/imageless_preview/
