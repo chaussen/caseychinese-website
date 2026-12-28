@@ -213,8 +213,10 @@ _fm['instruction_page'] = {
     "generated": True,
     "title_zh": "题目里的字",
     "title_en": "The characters in the instructions",
-    "note_zh": "这些字只用来说清楚要你做什么。它们每次都带拼音；有的字后面会学写。",
-    "note_en": "These characters tell you what to do. They carry pinyin everywhere they appear. Some of these you will learn to write later.",
+    "note_zh": ("这些字用来说清楚要你做什么。还没学过的，都带拼音；有的字后面会学写。" if bn <= 2 else
+                "这些字用来说清楚要你做什么。还没学过的，每一课第一次出现时带拼音；有的字后面会学写。"),
+    "note_en": ("These characters tell you what to do. They carry pinyin until the unit that teaches them. Some of these you will learn to write later." if bn <= 2 else
+                "These characters tell you what to do. One you have not learned carries pinyin the first time it appears in a unit. Some of these you will learn to write later."),
     "rows": [{"zh": c, "pinyin": _ipy.get(c, "")} for c in _lex],
 }
 

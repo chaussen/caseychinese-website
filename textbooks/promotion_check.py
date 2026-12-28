@@ -19,6 +19,7 @@
   P8  a recognise character is used in no exercise of its unit
   P9  a recognise character is met only once in its unit outside the character list and word list
   P10 a recognise character does not come back in the review of two later units
+  P12 a recognise character's printed reading is not the one its word shows, or the word is missing
   P11 a number of characters typed in the front matter is not the number the book teaches
 
 The rule (plan version 5, section 6): in one book, 3 units or 15 uses in lesson text, word list, titles
@@ -31,8 +32,10 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 from page_readings import COMPONENTS, HAN, Taught
+from pinyin_align import align
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 COLOURS = '红黄蓝绿白黑'
@@ -194,8 +197,19 @@ def check(books=(1, 2, 3, 4), T=None):
                 k = seq.index((b, u.n))
                 later = seq[k + 1:]
                 back = sum(1 for y in later if c in review[y])
-                if back < min(2, len(later)):
+                if len(later) < 3:                     # the last units also come back in the book's own review
+                    back += c in (docs[b]['bands'][0]['back_matter']['review']['blocks'][0].get('recognise_chars') or [])
+                if back < min(2, len(later) + 1):
                     F('P10', w, f'{c}: comes back in the review of {back} later unit(s)')
+            for x in u.B['characters_core'].get('recognise_cards') or []:
+                if not x['word']:
+                    continue
+                al = align(x['word'], x['word_pinyin'])
+                got = {re.sub(r"['\u2019]", '', x['word_pinyin'][a:z]).lower() for i, a, z in al or [] if x['word'][i] == x['character']}
+                own = {r.strip().lower() for r in x['pinyin'].split('/')}
+                plain = {unicodedata.normalize('NFD', r).encode('ascii', 'ignore').decode() for r in own}   # 朋友 péngyou: a light tone is fine
+                if got and not got & own and not got & plain and not (x['character'] in '一不' and got <= {'yí', 'yì', 'bú', 'yi', 'bu'}):
+                    F('P12', w, f"{x['character']}: card reading {x['pinyin']}, but its word {x['word']} reads {x['word_pinyin']}")
             for c in sorted(set(u.u.get('s_support') or [])):
                 if c not in (appr.get(str(b)) or {}):
                     F('P4', w, f'support character {c} is not in support_approved.json')
@@ -211,7 +225,7 @@ def check(books=(1, 2, 3, 4), T=None):
             why = meets(units, b, c)
             if not why:
                 continue
-            if c in late and f and late[c]['taught'] == f'B{f[0]}U{f[1]}':
+            if c in late and f and late[c]['taught'] == f'B{f[0]}U{f[1]}':   # a named later unit
                 continue
             F('P2', f'B{b}', f'{c} meets the rule ({why}) and has no scheduled place' + (f' (taught only at B{f[0]}U{f[1]})' if f else ''))
         for msg in typed_numbers(docs[b], b, units):
@@ -239,7 +253,7 @@ def typed_numbers(doc, b, units):
     total = sum(len(u.row) for u in units)
     sizes = sorted({len(u.row) for u in units})
     zh = ''.join(fm['dear_student']['paragraphs'])
-    en = fm['dear_student']['en'] + ' ' + next((c['en'] for c in fm['conventions'] if c['zh'] == '认一认'), '')
+    en = fm['dear_student']['en'] + ' ' + ' '.join(c['en'] for c in fm['conventions'] if c['zh'] in ('认一认', '会认 (R)'))
     out = []
     if cn(total) not in zh and str(total) not in zh:
         out.append(f'the letter to the student does not say {cn(total)} (the number of characters to recognise)')

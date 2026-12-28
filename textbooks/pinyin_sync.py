@@ -42,7 +42,8 @@ def pairs(o, path=()):
                 base = k[:-6].rstrip('_')
                 cands = [(base + '_zh') if base else 'zh', base, base + 'zh']
                 if k == 'pinyin':
-                    cands += ['word', 'character']
+                    # a recognise card and an appendix row give the character's own reading beside a word (round 10)
+                    cands += ['character', 'word'] if 'character' in o else ['word']
                 for cand in cands:
                     if cand and cand in o and cand != k:
                         zh, py = o[cand], o[k]
