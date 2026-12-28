@@ -157,9 +157,11 @@ def main():
         r = subprocess.run([sys.executable, os.path.join(BASE, 'pinyin_sync.py')] +
                            [f'content_b{b}.json' for b in books], capture_output=True, text=True, cwd=BASE)
         for line in r.stdout.splitlines():
-            m = re.match(r'(content_b\d)\.json: \d+ pairs, (\d+) sandhi change\(s\), (\d+) drifted', line)
-            if m and (m.group(2) != '0' or m.group(3) != '0'):
-                fail(m.group(1), f'pinyin out of step with the Chinese ({m.group(2)} sandhi, {m.group(3)} drifted) - run pinyin_sync.py --fix')
+            m = re.match(r'(content_b\d)\.json: \d+ pairs, (\d+) sandhi change\(s\), (\d+) drifted string\(s\), (\d+) not handled', line)
+            if m and any(m.group(g) != '0' for g in (2, 3, 4)):
+                fail(m.group(1), f'pinyin out of step with the Chinese ({m.group(2)} sandhi, {m.group(3)} drifted, {m.group(4)} not handled) - run pinyin_sync.py --fix')
+        if len(re.findall(r'(?m)^content_b\d\.json: .* not handled', r.stdout)) != len(books):
+            fail('pinyin', f'pinyin_sync.py gave no result for every book: {(r.stderr or r.stdout)[-200:]}')
         # 8 -- what the sync tool cannot see: it accepts any reading a character can have
         from pinyin_sync import pairs
         from pinyin_align import align
