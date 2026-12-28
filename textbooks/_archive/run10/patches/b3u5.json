@@ -1,0 +1,437 @@
+{
+ "unit": "B3U5",
+ "set": [
+  {
+   "path": "text.setting",
+   "old": {
+    "zh": "星期六下午，中文课上完了。小红坐在奶奶旁边，想听一个老故事。",
+    "en": "Saturday afternoon, Chinese class over. Xiaohong sits beside her grandmother and asks for an old story."
+   },
+   "new": {
+    "zh": "星期六下午，中文课上完了。奶奶在家里织毛衣，小红坐在她旁边，想听一个老故事。",
+    "en": "Saturday afternoon, Chinese class over. Grandma is at home knitting a jumper; Xiaohong sits beside her and asks for an old story."
+   }
+  },
+  {
+   "path": "text.turns[0].line_zh",
+   "old": "奶奶，你能给我说一个中国的老故事吗？",
+   "new": "奶奶，先放下毛线吧。你能给我说一个中国的老故事吗？"
+  },
+  {
+   "path": "text.turns[5].line_zh",
+   "old": "好。从前天上有一位仙女，叫织女，她在天上织云彩，织得最巧，天上的云都是她织出来的；地上有一个放牛的人，叫牛郎。后来织女下到人间，和牛郎成了一家人。",
+   "new": "好。从前天上有一位仙女，叫织女。奶奶织毛衣，她织云彩，织得最巧，天上的云都是她织出来的。地上有一个放牛的人，叫牛郎。后来织女下到人间，牛郎当了新郎，两个人成了一家人。"
+  },
+  {
+   "path": "text.turns[9].line_zh",
+   "old": "见得到。每年七月初七，天上的鸟飞过来，搭成一座桥，他们就能见一次面。那条大河，我们叫它“天河”。",
+   "new": "见得到。每年七月初七，天上的鸟飞过来，搭成一座桥，他们终于能见一次面。那条大河，我们叫它“天河”。"
+  },
+  {
+   "path": "text.turns[11].line_zh",
+   "old": "有。里面有一个猴王，很勇敢，也很会变：能变成鸟，能变成鱼，还能变成一座山。",
+   "new": "有。那本书是几百年前写的，里面有一个猴王，很勇敢，也很会变：能变成鸟，能变成鱼，还能变成一座山。"
+  },
+  {
+   "path": "text.turns[13].line_zh",
+   "old": "因为大家心里想的东西，都放到故事里去了。故事说的是天上的事，想的还是地上的人。",
+   "new": "因为大家都想改变自己的命运，就把心里想的放到故事里去了。故事说的是天上的事，想的还是地上的人。"
+  },
+  {
+   "path": "text.turns[0].line_pinyin",
+   "old": "Nǎinai, nǐ néng gěi wǒ shuō yí gè Zhōngguó de lǎo gùshi ma?",
+   "new": "Nǎinai, xiān fàngxià máoxiàn ba. Nǐ néng gěi wǒ shuō yí gè Zhōngguó de lǎo gùshi ma?"
+  },
+  {
+   "path": "text.turns[5].line_pinyin",
+   "old": "Hǎo. Cóngqián tiānshàng yǒu yí wèi xiānnǚ, jiào Zhīnǚ, tā zài tiānshàng zhī yúncai, zhī de zuì qiǎo, tiānshàng de yún dōu shì tā zhīchūlai de; dìshang yǒu yí gè fàng niú de rén, jiào Niúláng. Hòulái Zhīnǚ xià dào rénjiān, hé Niúláng chéng le yìjiārén.",
+   "new": "Hǎo. Cóngqián tiānshàng yǒu yí wèi xiānnǚ, jiào Zhīnǚ. Nǎinai zhī máoyī, tā zhī yúncai, zhī de zuì qiǎo, tiānshàng de yún dōu shì tā zhīchūlai de. Dìshang yǒu yí gè fàng niú de rén, jiào Niúláng. Hòulái Zhīnǚ xià dào rénjiān, Niúláng dāngle xīnláng, liǎng gè rén chéngle yìjiārén."
+  },
+  {
+   "path": "text.turns[9].line_pinyin",
+   "old": "Jiàn de dào. Měi nián qīyuè chū qī, tiānshàng de niǎo fēi guòlai, dā chéng yí zuò qiáo, tāmen jiù néng jiàn yí cì miàn. Nà tiáo dà hé, wǒmen jiào tā “tiānhé”.",
+   "new": "Jiàn de dào. Měi nián qīyuè chū qī, tiānshàng de niǎo fēi guòlai, dā chéng yí zuò qiáo, tāmen zhōngyú néng jiàn yí cì miàn. Nà tiáo dà hé, wǒmen jiào tā “tiānhé”."
+  },
+  {
+   "path": "text.turns[11].line_pinyin",
+   "old": "Yǒu. Lǐmiàn yǒu yí gè hóuwáng, hěn yǒnggǎn, yě hěn huì biàn: néng biànchéng niǎo, néng biànchéng yú, hái néng biànchéng yí zuò shān.",
+   "new": "Yǒu. Nà běn shū shì jǐ bǎi nián qián xiě de, lǐmiàn yǒu yí gè hóuwáng, hěn yǒnggǎn, yě hěn huì biàn: néng biànchéng niǎo, néng biànchéng yú, hái néng biànchéng yí zuò shān."
+  },
+  {
+   "path": "text.turns[13].line_pinyin",
+   "old": "Yīnwèi dàjiā xīnli xiǎng de dōngxi, dōu fàng dào gùshi lǐ qù le. Gùshi shuō de shì tiānshàng de shì, xiǎng de háishi dìshang de rén.",
+   "new": "Yīnwèi dàjiā dōu xiǎng gǎibiàn zìjǐ de mìngyùn, jiù bǎ xīnli xiǎng de fàng dào gùshi lǐ qù le. Gùshi shuō de shì tiānshàng de shì, xiǎng de háishi dìshang de rén."
+  },
+  {
+   "path": "culture.body_zh",
+   "old": "每年农历七月七日是七夕，这个节日来自牛郎织女的传说。夏夜星空里，有一条又长又亮的星带。中国人很久以前就叫它“天河”或“银河”，在英文里，它叫 Milky Way，意思是“牛奶路”。传说每年七月七日，喜鹊会在天河上搭起一座桥，让牛郎和织女见一面，这座桥叫“鹊桥”。后来人们也常常用“鹊桥”来比喻帮两个人认识的机会。同一条星带，在不同文化里长出了不同的浪漫故事。在古代，七夕又叫“乞巧节”，姑娘们会在月光下穿针引线、祈求心灵手巧。中国有不少成语也源于古老的故事，很多已有两千多年的历史。另一个家喻户晓的故事是《西游记》，里面的孙悟空既勇敢又机灵，还会七十二变。",
+   "new": "每年农历七月七日是七夕，这个节日来自牛郎织女的传说。夏夜星空里，有一条又长又亮的星带。中国人很久以前就叫它“天河”或“银河”，在英文里，它叫 Milky Way，意思是“牛奶路”。传说每年七月七日，喜鹊会在天河上搭起一座桥，让牛郎和织女见一面，这座桥叫“鹊桥”。后来人们也常常用“鹊桥”来比喻帮两个人认识的机会。同一条星带，在不同文化里长出了不同的浪漫故事。在古代，七夕又叫“乞巧节”，姑娘们会在月光下用红线穿针，希望自己的手也像织女那样巧。中国有不少成语也源于古老的故事，很多已有两千多年的历史。另一个家喻户晓的故事是《西游记》，里面的孙悟空既勇敢又机灵，还会七十二变。"
+  },
+  {
+   "path": "culture.body_en",
+   "old": "The seventh day of the seventh lunar month is Qixi, a festival inspired by the legend of the Cowherd and the Weaver Maid. Across the summer night sky runs a long bright band of stars. Chinese people long called it the Heavenly River or Silver River (天河 / 银河), while Western people called it the Milky Way. Legend has it that on this day every year magpies build a bridge across the Heavenly River so that the Cowherd and the Weaver Maid can meet once; it is called the Magpie Bridge (鹊桥). People later often used “magpie bridge” for any chance that brings two people together. The same band of stars sparked different romantic stories in different cultures. In ancient times Qixi was also known as the Festival of Begging for Skill, when young women threaded needles by moonlight wishing for clever hands. Many Chinese idioms also come from old stories that are more than two thousand years old. Another beloved classic is Journey to the West, starring the brave, clever Monkey King Sun Wukong, who can perform seventy-two transformations.",
+   "new": "The seventh day of the seventh lunar month is Qixi, a festival inspired by the legend of the Cowherd and the Weaver Maid. Across the summer night sky runs a long bright band of stars. Chinese people long called it the Heavenly River or Silver River (天河 / 银河), while Western people called it the Milky Way. Legend has it that on this day every year magpies build a bridge across the Heavenly River so that the Cowherd and the Weaver Maid can meet once; it is called the Magpie Bridge (鹊桥). People later often used “magpie bridge” for any chance that brings two people together. The same band of stars sparked different romantic stories in different cultures. In ancient times Qixi was also known as the Festival of Begging for Skill, when young women threaded needles with red thread by moonlight, hoping for hands as skilful as the Weaver Maid's. Many Chinese idioms also come from old stories that are more than two thousand years old. Another beloved classic is Journey to the West, starring the brave, clever Monkey King Sun Wukong, who can perform seventy-two transformations."
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[3]",
+   "old": "龙的头进了门，长长的身子还在外面，门口一下子就黑了。叶公一看，吓得转身就跑，跑出门去，跑到山上，晚上才敢回家。",
+   "new": "龙的头进了门，长长的身子还在外面，门口一下子就黑了。叶公一看，吓得大叫：“救命啊！”转身就从后门往外跑，跑到山上，晚上才敢回家。"
+  },
+  {
+   "path": "exercises.items[9].answer[3]",
+   "old": "“叶公一看，吓得转身就跑……”或者“后来，大家才知道：叶公爱的不是真龙，是画上的龙。”",
+   "new": "“叶公一看，吓得大叫：‘救命啊！’转身就从后门往外跑……”或者“后来，大家才知道：叶公爱的不是真龙，是画上的龙。”"
+  },
+  {
+   "path": "exercises.items[9].prompt_zh",
+   "old": "叶公好龙。老师一边给大家看图，一边讲这个故事。先合上书听，回答第1到3题；再读拓展阅读《叶公好龙》，做第4题。",
+   "new": "叶公好龙。老师一边给大家看图，一边讲这个故事。先合上书听，回答第1到第3小题；再读拓展阅读《叶公好龙》，做第4小题。"
+  },
+  {
+   "path": "exercises.items[9].answer_note.zh",
+   "old": "“叶”在这里读 Yè，“好”读 hào。第4题抄一句就可以，要能说明叶公怕真龙。",
+   "new": "“叶”在这里读 Yè，“好”读 hào。第4小题抄一句就可以，要能说明叶公怕真龙。"
+  },
+  {
+   "path": "exercises.items[0].answer_note.zh",
+   "old": "第4题听到“从前”“后来”就对。这一题不分神话和传说，只听故事。",
+   "new": "第4小题听到“从前”“后来”就对。这一题不分神话和传说，只听故事。"
+  },
+  {
+   "path": "exercises.items[8].answer_note.zh",
+   "old": "第5题说出“很多人说”就是传说的意思就可以，跟课文里奶奶说的“有的是真的，有的是后来大家添上去的”一样。（端午节比屈原还早就有了。）",
+   "new": "第5小题说出“很多人说”就是传说的意思就可以，跟课文里奶奶说的“有的是真的，有的是后来大家添上去的”一样。（端午节比屈原还早就有了。）"
+  },
+  {
+   "path": "i_can.statements",
+   "old": [
+    {
+     "zh": "我会用“从前、有一天、后来、结果、最后”讲一个故事。",
+     "en": "I can tell a story with 从前, 有一天, 后来, 结果 and 最后."
+    },
+    {
+     "zh": "我会看一个字的“纟”和句子，先猜意思，再查一查。",
+     "en": "I can guess a character's meaning from 纟 and its sentence, then check."
+    },
+    {
+     "zh": "我会说屈原的故事里，哪些是真的事，哪些是后来添上去的。",
+     "en": "I can say which parts of Qu Yuan's story are fact and which were added later."
+    },
+    {
+     "zh": "我会写一篇角色日记，也会写一个真人的小传。",
+     "en": "I can write a diary entry as a character and a short biography of a real person."
+    },
+    {
+     "zh": "我会在小组的短剧里演一个角色，有声音、有表情。",
+     "en": "I can play a part in our group's play with voice and feeling."
+    },
+    {
+     "zh": "我会说“叶公好龙”是什么意思，什么时候用。",
+     "en": "I can explain what 叶公好龙 means and when to use it."
+    },
+    {
+     "zh": "我会背《乞巧》。",
+     "en": "I can recite 乞巧."
+    }
+   ],
+   "new": [
+    {
+     "zh": "我会用“从前、有一天、后来、结果、最后”讲一个故事。",
+     "en": "I can tell a story with 从前, 有一天, 后来, 结果 and 最后."
+    },
+    {
+     "zh": "我读得懂故事里的词，比如勇敢、终于、救命、几百年、往外跑。",
+     "en": "I can read story words such as brave, finally, help!, hundreds of years and run outside."
+    },
+    {
+     "zh": "我会看一个字的“纟”和句子，先猜意思，再查一查。",
+     "en": "I can guess a character's meaning from 纟 and its sentence, then check."
+    },
+    {
+     "zh": "我会说屈原的故事里，哪些是真的事，哪些是后来添上去的。",
+     "en": "I can say which parts of Qu Yuan's story are fact and which were added later."
+    },
+    {
+     "zh": "我会写一篇角色日记，也会写一个真人的小传。",
+     "en": "I can write a diary entry as a character and a short biography of a real person."
+    },
+    {
+     "zh": "我会在小组的短剧里演一个角色，有声音、有表情。",
+     "en": "I can play a part in our group's play with voice and feeling."
+    },
+    {
+     "zh": "我会说“叶公好龙”是什么意思，什么时候用。",
+     "en": "I can explain what 叶公好龙 means and when to use it."
+    },
+    {
+     "zh": "我会背《乞巧》。",
+     "en": "I can recite 乞巧."
+    }
+   ]
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，把讲故事的词（从前、后来……）和“变”字都圈出来。",
+   "new": "读课文和《叶公好龙》，找出“毛线、最巧、新郎、终于、几百年、命运、救命、往外跑”，圈出来，每个词读一读。再用另一种颜色圈出讲故事的词（从前、后来……）。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text and circle the story words (从前, 后来 …) and every 变.",
+   "new": "Read the text and 叶公好龙. Find and circle 毛线, 最巧, 新郎, 终于, 几百年, 命运, 救命 and 往外跑, and read each one aloud. Then circle the story words (从前, 后来 …) in another colour."
+  },
+  {
+   "path": "vocabulary.rows[42]",
+   "old": {
+    "word": "乞巧",
+    "pinyin": "qǐqiǎo",
+    "meaning_en": "praying for skill (Qixi custom)",
+    "tier": "L"
+   },
+   "new": {
+    "word": "手巧",
+    "pinyin": "shǒu qiǎo",
+    "meaning_en": "clever with one's hands",
+    "tier": "core"
+   }
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "织毛衣",
+   "pinyin": "zhī máoyī",
+   "meaning_en": "to knit a jumper",
+   "tier": "core"
+  },
+  {
+   "word": "毛线",
+   "pinyin": "máoxiàn",
+   "meaning_en": "knitting wool; yarn",
+   "tier": "core"
+  },
+  {
+   "word": "乞巧",
+   "pinyin": "qǐqiǎo",
+   "meaning_en": "praying for skill (Qixi custom)",
+   "tier": "L"
+  },
+  {
+   "word": "新郎",
+   "pinyin": "xīnláng",
+   "meaning_en": "bridegroom",
+   "tier": "core"
+  },
+  {
+   "word": "几百年",
+   "pinyin": "jǐ bǎi nián",
+   "meaning_en": "several hundred years",
+   "tier": "core"
+  },
+  {
+   "word": "往外跑",
+   "pinyin": "wǎng wài pǎo",
+   "meaning_en": "to run outside",
+   "tier": "core"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 2,
+   "id": "c",
+   "item": {
+    "kind": "match",
+    "prompt_zh": "两半句话。先读左边的半句，想一想接下来会怎么样，再到右边找到另一半，连成一句。连好以后，选一句，说一说前面可能发生了什么事。",
+    "prompt_en": "Two halves. Read each half on the left, think what might come next, and find its other half on the right. Then choose one sentence and say what may have happened just before it.",
+    "pairs": [
+     {
+      "left": "奶奶的手很巧，",
+      "right": "一个星期就织好了一件毛衣。"
+     },
+     {
+      "left": "这本书是几百年前写的，",
+      "right": "可是今天的人还爱看。"
+     },
+     {
+      "left": "我们在雨里等了一个小时，",
+      "right": "车还没有来。"
+     },
+     {
+      "left": "听到有人叫“救命”，",
+      "right": "他马上往河边跑。"
+     },
+     {
+      "left": "门和窗都关着，猫却不见了，",
+      "right": "真怪！"
+     },
+     {
+      "left": "这是她第一次给全班说故事，",
+      "right": "所以不敢大声说。"
+     },
+     {
+      "left": "新郎太高兴了，",
+      "right": "把要说的话都忘了。"
+     }
+    ],
+    "answer": "as listed",
+    "answer_note": {
+     "zh": "每句前半和后半的意思要接得上：手巧，所以很快织好；在雨里等，等的是车；听到“救命”，所以往河边跑；第一次说故事，所以不敢大声说。最后说的事各人不一样，说得通就可以。",
+     "en": "The two halves must follow on in meaning: clever hands, so the jumper is soon finished; waiting in the rain, so it is a bus that has not come; a cry of 救命, so he runs towards the river; a first time telling a story, so she does not dare speak up. What happened before is open: accept anything that makes sense."
+    },
+    "stream": "core",
+    "purpose": "RM",
+    "skill": "读写",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC6C03",
+     "VC2LC8U02"
+    ],
+    "builds_on": "the unit's word list and the story words heard in items 1 and 2; words are now read inside whole sentences"
+   }
+  },
+  {
+   "after": 6,
+   "id": "b",
+   "item": {
+    "kind": "read_answer",
+    "prompt_zh": "图书馆来了五本新的故事书。读一读每本书的介绍，再看看四个同学喜欢什么，给每个人选一本。最后回答第5小题。",
+    "prompt_en": "The library has five new story books. Read what each one is about, see what the four students like, and choose a book for each of them. Then answer question 5.",
+    "passages": [
+     {
+      "label_zh": "新书介绍",
+      "zh": [
+       "《猴王来了》：山上有一只小猴子，个子最小，可是什么都敢做。别的猴子终于都听他的了。",
+       "《奶奶的毛线》：奶奶的手很巧，她织的每一件毛衣上都有一个故事。最后一件，她要孩子们自己织完。",
+       "《往北走一百天》：一个女孩子想去北方找爸爸。她一个人往北走，走了一百天，路上有风雪，也有好心的人。",
+       "《新郎不见了》：客人都到了，新郎却不见了！大家往东找，往西找，终于在一个谁也想不到的地方找到了他。看完你一定会笑。",
+       "《几百年前的信》：哥哥和妹妹在老房子里找到一封信，是几百年前的人写的。真怪，信里写的事，后来一件一件都变成了真的。"
+      ]
+     }
+    ],
+    "questions_zh": [
+     "小东：“我最爱看动物的故事，还要很勇敢的那种。”",
+     "安娜：“这个星期太累了，我想看一本好笑的。”",
+     "大卫：“我喜欢看一个人走很远的路，什么都不怕。”",
+     "文文：“我正在跟外婆学织东西，有没有这样的故事？”",
+     "哪一本没有人选？这本书里说的是真的事，还是想出来的？你是怎么知道的？"
+    ],
+    "answer": [
+     "《猴王来了》",
+     "《新郎不见了》",
+     "《往北走一百天》",
+     "《奶奶的毛线》",
+     "《几百年前的信》。是想出来的，因为信里写的事不会一件一件都变成真的。"
+    ],
+    "answer_note": {
+     "zh": "前四小题要说出是介绍里的哪几个字帮了你，比如“什么都敢做”说的就是勇敢。第5小题先看哪一本没有人选，再从介绍里找一句真的生活里不会有的事。",
+     "en": "For Q1–4 ask which words in the blurb helped: 什么都敢做, for example, is another way to say brave. For Q5 find the book nobody was given, then the line that could not happen in real life."
+    },
+    "stream": "core",
+    "purpose": "UR",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC8C03",
+     "VC2LC6C03"
+    ],
+    "builds_on": "item 5 (story words) and the myth-or-fact distinction in the 课文; now used to choose a book for a reader"
+   }
+  },
+  {
+   "after": 7,
+   "id": "a",
+   "item": {
+    "kind": "listen_answer",
+    "prompt_zh": "猴王是怎么来的？老师读《西游记》里的一个小故事，读两遍。先自己读下面六句话，再听。跟故事一样的画“✓”，不一样的画“✗”，再改对。",
+    "prompt_en": "How did the Monkey King become king? Your teacher reads a short story from Journey to the West, twice. Read the six sentences below first, then listen. Tick the ones that match the story; cross the ones that do not, and correct them.",
+    "script_zh": [
+     "很久很久以前，东海边有一座山，山上住着几百只猴子。",
+     "有一天，猴子们看见很多水从高高的山上往下流，像一块很大的白布。水的后面有什么呢？没有一只猴子知道。",
+     "一只老猴子说：“谁敢跳进去，再从里面出来，谁就做我们的王！”大家你看我，我看你，都不敢动。",
+     "这时候，一只小猴子大声说：“我敢！”他往水里一跳，就不见了。",
+     "他进去一看，真怪！里面一点儿水也没有，有桌子，有椅子，还有碗，能住下几百只猴子。",
+     "小猴子出来以后，大家都跟着他往里跳。猴子们终于有了自己的家。从那以后，大家都叫他“猴王”。"
+    ],
+    "questions_zh": [
+     "山上只住着十只猴子。",
+     "猴子们早就知道水的后面有什么。",
+     "老猴子说：“谁敢跳进去，再从里面出来，谁就做王。”",
+     "第一个往水里跳的，是一只小猴子。",
+     "水的后面还是水，没有地方坐。",
+     "猴子们终于有了自己的家。"
+    ],
+    "answer": [
+     "✗　山上住着几百只猴子。",
+     "✗　没有一只猴子知道水的后面有什么。",
+     "✓",
+     "✓",
+     "✗　里面没有水，有桌子、椅子和碗。",
+     "✓"
+    ],
+    "answer_note": {
+     "zh": "改的时候，把不对的地方改过来就可以，不用写全句。第3小题要听清楚：跳进去，还要能出来。这个故事是照《西游记》第一回改写的。",
+     "en": "For the corrections it is enough to fix the wrong part. In Q3 listen for both halves: jump in and come out again. The story is retold from chapter 1 of Journey to the West; in the book the place behind the water is the Water Curtain Cave (水帘洞)."
+    },
+    "stream": "core",
+    "purpose": "UL",
+    "skill": "听说",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC6C03",
+     "VC2LC8U01"
+    ],
+    "builds_on": "the 课文, where Grandma mentions the Monkey King; the student now hears how he became king and checks printed sentences against it"
+   }
+  },
+  {
+   "after": 10,
+   "id": "d",
+   "item": {
+    "kind": "ask_answer",
+    "prompt_zh": "帮故事里的人想办法。两个人一组，选一张卡。A 读卡上的话，演这个人；B 说两个办法。A 要说喜欢哪一个、敢不敢试、为什么。再换一张卡，换着演。",
+    "prompt_en": "Help the people in the stories. In pairs, choose a card. A reads the card and plays that character; B suggests two ideas. A says which one is better, whether they dare try it, and why. Then take another card and swap.",
+    "questions_zh": [
+     "牛郎：“一年才见一次面，太久了！我怎么能多见织女几次？”",
+     "真龙：“我想跟叶公做朋友，可是他一看见我就大叫‘救命’，往外跑。我要怎么做？”",
+     "猴王：“我变成了一只小鸟，回家的时候，朋友都不知道是我。我怎么说，他们才会听？”"
+    ],
+    "answer": [
+     "B：你可以天天给她写信，让小鸟带到天上去。你也可以学织云彩，上天去帮她。A：我喜欢第二个。我不怕高，我敢上去！",
+     "B：你可以先变小一点儿，再去他家。你也可以先给他写一封信，让他心里不怕。A：写信好，因为他看了信，就不会往外跑了。",
+     "B：你可以说一件只有你们知道的事。你也可以先变回来，再跟他们说话。A：第一个更好，他们一听就知道是我。"
+    ],
+    "answer_note": {
+     "zh": "参考答案，各人不一样。看：B 说了两个不一样的办法；A 说出喜欢哪一个，还有理由；两个人都演过、都帮过。",
+     "en": "Sample answers; ideas will vary. Check that B gives two different ideas, that A chooses one with a reason, and that both partners have played a character and given advice."
+    },
+    "stream": "core",
+    "purpose": "SI",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC8C01",
+     "VC2LC6C02"
+    ],
+    "builds_on": "the three stories met so far (课文, item 10 and the Monkey King story); students now talk their way through a character's problem"
+   }
+  }
+ ],
+ "approve_support": [],
+ "notes": [
+  "课文: same story, speakers and questions. Grandma now knits while she tells it (setting, line 1, line 6), so 织 and 线 have an everyday sense beside the Weaver Maid; 牛郎当了新郎 teaches 郎 (牛郎 is a name and does not count); 终于, 几百年前 and 命运 come in where the story already needed them.",
+  "叶公好龙: he now shouts 救命啊 and runs out of the back door (往外跑). Before, he ran out of the door the dragon's head was blocking. Item 10 answer and take-home follow it.",
+  "Culture: 穿针引线、祈求心灵手巧 became 用红线穿针，希望自己的手也像织女那样巧; English changed with it.",
+  "4 new items (18 to 22), 2 of them 听说, 1 open: half sentences joined; a story book chosen for each reader; how the Monkey King became king (listen, check and correct); help a story character out of trouble (open). No pictures needed.",
+  "The Monkey King story is a simplified retelling of Journey to the West chapter 1.",
+  "终于 is kept out of the answers, options, pairs and stems of written items: there it would make 终 (taught in B4U8) a theme word of Book 3 and raise P2. It is in the 课文, in item b's reading and in item a.",
+  "命 is carried by 命运 (both characters taught). 救命 is read in 叶公好龙 and in several items, printed with a reading for 救; no word row, because 救 is taught nowhere in the series.",
+  "Word row 43 is now 手巧, so that the card for 巧 shows a word whose characters are all taught; 乞巧 stays as an L row at the end.",
+  "第N题 changed to 第N小题 in items 1, 9 and 10 where a question inside the item was meant."
+ ]
+}

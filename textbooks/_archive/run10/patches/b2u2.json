@@ -1,0 +1,340 @@
+{
+ "unit": "B2U2",
+ "set": [
+  {
+   "path": "text.paragraphs_zh",
+   "old": [
+    "我叫明明。星期六早上，我去中文学校上课。我的学校不大，也不小，学校里有八个班。",
+    "我在三班。我们班有二十个同学，一个老师。",
+    "我们的老师是王老师。王老师教我们中文。",
+    "我们的教室在大门的左边。教室里有书，有纸，也有笔。",
+    "上课的时候，王老师说，我们就听；王老师问，我们就答。",
+    "王老师说：“读一遍。”我们就一起读一遍。",
+    "我不会写的字，就请老师教我。老师写一遍，我跟着写一遍。老师说：“这个字，你写对了！”",
+    "下课了，我和同学在门外说话、走一走。",
+    "放学以前，我们在教室里吃午饭。吃了饭，老师带我们出去走走。",
+    "学校的大门，早上八点半开，中午十二点半关。",
+    "中午十二点放学，我从学校走回家。",
+    "我很喜欢我的学校，也很喜欢老师和同学们。"
+   ],
+   "new": [
+    "我叫明明。星期六早上，我去中文学校上课。我的学校不大，也不小，学校里有八个班。",
+    "我在三班。我们班有二十个同学，一个老师。",
+    "我们的老师是王老师。王老师教我们中文。",
+    "我们的教室在大门的左边。教室里有书架，有纸，也有笔。",
+    "上课的时候，王老师说，我们就听；王老师问，我们就答。",
+    "王老师说：“读一遍。”我们就一起读一遍。",
+    "有时候，老师的话我没听懂，就说：“老师，请您再说一遍。”老师又说一遍，我就懂了。",
+    "我不会写的字，就请老师教我。老师写一遍，我跟着写一遍。老师说：“这个字，你写对了！”",
+    "下课了，老师带我们出去走一走。我和同学在门外说话。",
+    "学校的大门，早上八点半开，中午十二点半关。",
+    "中午十二点放学，我从学校走回家。",
+    "我很喜欢我的学校，也很喜欢老师和同学们。"
+   ]
+  },
+  {
+   "path": "text.paragraphs_pinyin",
+   "old": [
+    "Wǒ jiào Míngming. Xīngqīliù zǎoshang, wǒ qù Zhōngwén xuéxiào shàngkè. Wǒ de xuéxiào bú dà, yě bù xiǎo, xuéxiào lǐ yǒu bā gè bān.",
+    "Wǒ zài sān bān. Wǒmen bān yǒu èrshí gè tóngxué, yí gè lǎoshī.",
+    "Wǒmen de lǎoshī shì Wáng lǎoshī. Wáng lǎoshī jiāo wǒmen Zhōngwén.",
+    "Wǒmen de jiàoshì zài dàmén de zuǒbian. Jiàoshì lǐ yǒu shū, yǒu zhǐ, yě yǒu bǐ.",
+    "Shàngkè de shíhou, Wáng lǎoshī shuō, wǒmen jiù tīng; Wáng lǎoshī wèn, wǒmen jiù dá.",
+    "Wáng lǎoshī shuō: “Dú yí biàn.” Wǒmen jiù yìqǐ dú yí biàn.",
+    "Wǒ bú huì xiě de zì, jiù qǐng lǎoshī jiāo wǒ. Lǎoshī xiě yí biàn, wǒ gēnzhe xiě yí biàn. Lǎoshī shuō: “Zhège zì, nǐ xiě duì le!”",
+    "Xiàkè le, wǒ hé tóngxué zài mén wài shuōhuà, zǒu yi zǒu.",
+    "Fàngxué yǐqián, wǒmen zài jiàoshì lǐ chī wǔfàn. Chī le fàn, lǎoshī dài wǒmen chūqù zǒu zou.",
+    "Xuéxiào de dàmén, zǎoshang bā diǎn bàn kāi, zhōngwǔ shí'èr diǎn bàn guān.",
+    "Zhōngwǔ shí'èr diǎn fàngxué, wǒ cóng xuéxiào zǒu huí jiā.",
+    "Wǒ hěn xǐhuan wǒ de xuéxiào, yě hěn xǐhuan lǎoshī hé tóngxuémen."
+   ],
+   "new": [
+    "Wǒ jiào Míngming. Xīngqīliù zǎoshang, wǒ qù Zhōngwén xuéxiào shàngkè. Wǒ de xuéxiào bú dà, yě bù xiǎo, xuéxiào lǐ yǒu bā gè bān.",
+    "Wǒ zài sān bān. Wǒmen bān yǒu èrshí gè tóngxué, yí gè lǎoshī.",
+    "Wǒmen de lǎoshī shì Wáng lǎoshī. Wáng lǎoshī jiāo wǒmen Zhōngwén.",
+    "Wǒmen de jiàoshì zài dàmén de zuǒbian. Jiàoshì lǐ yǒu shūjià, yǒu zhǐ, yě yǒu bǐ.",
+    "Shàngkè de shíhou, Wáng lǎoshī shuō, wǒmen jiù tīng; Wáng lǎoshī wèn, wǒmen jiù dá.",
+    "Wáng lǎoshī shuō: “Dú yí biàn.” Wǒmen jiù yìqǐ dú yí biàn.",
+    "Yǒu shíhou, lǎoshī de huà wǒ méi tīngdǒng, jiù shuō: “Lǎoshī, qǐng nín zài shuō yí biàn.” Lǎoshī yòu shuō yí biàn, wǒ jiù dǒng le.",
+    "Wǒ bú huì xiě de zì, jiù qǐng lǎoshī jiāo wǒ. Lǎoshī xiě yí biàn, wǒ gēnzhe xiě yí biàn. Lǎoshī shuō: “Zhège zì, nǐ xiě duì le!”",
+    "Xiàkè le, lǎoshī dài wǒmen chūqù zǒu yi zǒu. Wǒ hé tóngxué zài mén wài shuōhuà.",
+    "Xuéxiào de dàmén, zǎoshang bā diǎn bàn kāi, zhōngwǔ shí'èr diǎn bàn guān.",
+    "Zhōngwǔ shí'èr diǎn fàngxué, wǒ cóng xuéxiào zǒu huí jiā.",
+    "Wǒ hěn xǐhuan wǒ de xuéxiào, yě hěn xǐhuan lǎoshī hé tóngxuémen."
+   ]
+  },
+  {
+   "path": "extension.reading.paragraphs_zh",
+   "old": [
+    "中文三班 教室小通知",
+    "同学们：我们的教室不大，可是很干净，也很明亮。",
+    "门在左边，门上贴着一张纸，上面写着我们班二十个同学的名字。",
+    "教室里有二十个位子，一人一个。我的位子在前面，小红的位子在后面。",
+    "前面是老师的桌子，后面有一个大书架。中文书一本一本放好，读完放回去。",
+    "上课的时候：请安静听老师讲，不随便说话。",
+    "下课的时候：可以小声说话，也可以到书架前面读书。",
+    "我们班写得最好的字贴在门的左边，欢迎大家来看！"
+   ],
+   "new": [
+    "中文三班 教室小通知",
+    "同学们：我们的教室不大，可是很干净，也很明亮。",
+    "门在左边，门上贴着一张纸，上面写着二十个同学的名字。",
+    "教室里有二十个位子，一人一个。我的位子在前面，小红的位子在后面。",
+    "前面是老师的桌子，后面有一个大书架。中文书一本一本放好，读完放回去。",
+    "上课的时候：请安静听老师讲，不随便说话。",
+    "下课的时候：可以小声说话，也可以到书架前面读书。",
+    "我们班写得最好的字贴在门的左边，欢迎来看！",
+    "三班　明明　二月二十日"
+   ]
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin",
+   "old": [
+    "Zhōngwén Sān Bān Jiàoshì Xiǎo Tōngzhī",
+    "Tóngxuémen: Wǒmen de jiàoshì bú dà, kěshì hěn gānjìng, yě hěn míngliàng.",
+    "Mén zài zuǒbian, mén shàng tiēzhe yì zhāng zhǐ, shàngmian xiězhe wǒmen bān èrshí gè tóngxué de míngzi.",
+    "Jiàoshì lǐ yǒu èrshí gè wèizi, yì rén yí gè. Wǒ de wèizi zài qiánmian, Xiǎohóng de wèizi zài hòumian.",
+    "Qiánmian shì lǎoshī de zhuōzi, hòumian yǒu yí gè dà shūjià. Zhōngwén shū yì běn yì běn fàng hǎo, dú wán fàng huíqù.",
+    "Shàngkè de shíhou: Qǐng ānjìng tīng lǎoshī jiǎng, bù suíbiàn shuōhuà.",
+    "Xiàkè de shíhou: Kěyǐ xiǎoshēng shuōhuà, yě kěyǐ dào shūjià qiánmian dúshū.",
+    "Wǒmen bān xiě de zuì hǎo de zì tiē zài mén de zuǒbian, huānyíng dàjiā lái kàn!"
+   ],
+   "new": [
+    "Zhōngwén Sān Bān Jiàoshì Xiǎo Tōngzhī",
+    "Tóngxuémen: Wǒmen de jiàoshì bú dà, kěshì hěn gānjìng, yě hěn míngliàng.",
+    "Mén zài zuǒbian, mén shàng tiēzhe yì zhāng zhǐ, shàngmian xiězhe èrshí gè tóngxué de míngzi.",
+    "Jiàoshì lǐ yǒu èrshí gè wèizi, yì rén yí gè. Wǒ de wèizi zài qiánmian, Xiǎohóng de wèizi zài hòumian.",
+    "Qiánmian shì lǎoshī de zhuōzi, hòumian yǒu yí gè dà shūjià. Zhōngwén shū yì běn yì běn fàng hǎo, dú wán fàng huíqù.",
+    "Shàngkè de shíhou: Qǐng ānjìng tīng lǎoshī jiǎng, bù suíbiàn shuōhuà.",
+    "Xiàkè de shíhou: Kěyǐ xiǎoshēng shuōhuà, yě kěyǐ dào shūjià qiánmian dúshū.",
+    "Wǒmen bān xiě de zuì hǎo de zì tiē zài mén de zuǒbian, huānyíng lái kàn!",
+    "Sān Bān　Míngming　èr yuè èrshí rì"
+   ]
+  },
+  {
+   "path": "speaking.model.en",
+   "old": "Xiaowen, hello! Welcome to our class! We are Class 3, with twenty students. Our teacher is Ms Wang; she teaches us Chinese. Our classroom is to the left of the main gate. In class, when the teacher speaks we listen, and when she asks we answer. At break we chat outside the door. Please come to school at half past eight on Saturday morning; I will wait for you to the left of the gate. Mingming, 6 March. (Xiaowen asks: when is your break?) Our break is at half past ten.",
+   "new": "Xiaowen, hello! Welcome to our class! We are Class 3, with twenty students. Our teacher is Ms Wang; she teaches us Chinese. Our classroom is to the left of the main gate. In class, when the teacher speaks we listen, and when she asks we answer. At break we chat outside the door. Please come to school at half past eight on Saturday morning; I will wait for you to the left of the gate. Mingming, 6 March. (Xiaowen asks: what time do your lessons finish?) We have a break at half past ten, and school finishes at twelve."
+  },
+  {
+   "path": "vocabulary.rows[45].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "i_can.statements",
+   "old": [
+    {
+     "zh": "我会说“到”，还会说“上课”“起立”“请坐”。",
+     "en": "I can answer the roll and lead the start of a lesson."
+    },
+    {
+     "zh": "我会说我们班有几个同学，老师是谁，教室在哪儿。",
+     "en": "I can tell someone about our class."
+    },
+    {
+     "zh": "我会写条子：写给谁、四五句话、我的名字和日期。",
+     "en": "I can write a note with its four parts."
+    },
+    {
+     "zh": "我会说“请老师教我”“我不知道”“我懂了”。",
+     "en": "I can ask for help and say whether I understood."
+    },
+    {
+     "zh": "我会说“说”“话”“读”“请”里的“讠”是什么意思。",
+     "en": "I can say what 讠 tells me in 说, 话, 读 and 请."
+    },
+    {
+     "zh": "我会读《观书有感》。",
+     "en": "I can recite \"On Reading a Book\"."
+    }
+   ],
+   "new": [
+    {
+     "zh": "我会说“到”，还会说“上课”“起立”“请坐”。",
+     "en": "I can answer the roll and lead the start of a lesson."
+    },
+    {
+     "zh": "我会说我们班有几个同学，老师是谁，教室在哪儿。",
+     "en": "I can tell someone about our class."
+    },
+    {
+     "zh": "我会写条子：写给谁、四五句话、我的名字和日期。",
+     "en": "I can write a note with its four parts."
+    },
+    {
+     "zh": "我会说“请老师教我”“我不知道”“我懂了”。",
+     "en": "I can ask for help and say whether I understood."
+    },
+    {
+     "zh": "我认得书架上的书名：《我的生日》《请再读一遍》《走回家》《听懂了没有？》。",
+     "en": "I can read the titles on the bookshelf: My Birthday, Please Read It Again, Walking Home, and Did You Understand?"
+    },
+    {
+     "zh": "我会说“说”“话”“读”“请”里的“讠”是什么意思。",
+     "en": "I can say what 讠 tells me in 说, 话, 读 and 请."
+    },
+    {
+     "zh": "我会读《观书有感》。",
+     "en": "I can recite \"On Reading a Book\"."
+    }
+   ]
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，找一找：课文里有几个“在”？几个“有”？",
+   "new": "读课文，找一找“听”“说”“问”“答”“请”“遍”“懂”，圈出来，再读一读。课文里有几个“遍”？"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text: how many times do 在 and 有 appear?",
+   "new": "Find 听, 说, 问, 答, 请, 遍 and 懂 in the text, circle them, and read them aloud. How many times does 遍 appear?"
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "听",
+   "pinyin": "tīng",
+   "meaning_en": "to listen",
+   "tier": "core"
+  },
+  {
+   "word": "听懂",
+   "pinyin": "tīngdǒng",
+   "meaning_en": "to understand (something you hear)",
+   "tier": "core"
+  },
+  {
+   "word": "懂",
+   "pinyin": "dǒng",
+   "meaning_en": "to understand",
+   "tier": "core"
+  },
+  {
+   "word": "走",
+   "pinyin": "zǒu",
+   "meaning_en": "to walk; to leave",
+   "tier": "core"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 7,
+   "id": "shelf",
+   "item": {
+    "kind": "read_answer",
+    "label_zh": "书架上的书",
+    "prompt_zh": "王老师的书架有两排，每一排有三本书。读一读，每本书放在哪儿？写上 A 到 F。",
+    "prompt_pinyin": "Wáng lǎoshī de shūjià yǒu liǎng pái, měi yì pái yǒu sān běn shū. Dú yi dú, měi běn shū fàng zài nǎr? Xiě shàng A dào F.",
+    "prompt_en": "Ms Wang’s bookshelf has two rows with three books in each. Read the clues and write the letter of each book in its place. One book has no clue: where must it go?",
+    "passages": [
+     {
+      "label_zh": "六本书",
+      "zh": [
+       "A《走回家》　B《听懂了没有？》　C《我的生日》",
+       "D《小鸟说的话》　E《请再读一遍》　F《你问我答》"
+      ]
+     },
+     {
+      "label_zh": "放在哪儿？",
+      "zh": [
+       "《我的生日》在上面一排，它的左边没有书。",
+       "《听懂了没有？》也在上面一排，它的右边没有书。",
+       "《请再读一遍》在《我的生日》的右边。",
+       "《走回家》在《请再读一遍》的下面。",
+       "《你问我答》在《走回家》的左边。"
+      ]
+     }
+    ],
+    "questions_zh": [
+     "上面一排：左边＿＿　中间＿＿　右边＿＿",
+     "下面一排：左边＿＿　中间＿＿　右边＿＿",
+     "小文说：“我想先读小鸟的那本书。”请你告诉她：那本书在＿＿面一排的＿＿边。"
+    ],
+    "questions_pinyin": [
+     "Shàngmiàn yì pái: zuǒbian ＿＿ zhōngjiān ＿＿ yòubian ＿＿",
+     "Xiàmiàn yì pái: zuǒbian ＿＿ zhōngjiān ＿＿ yòubian ＿＿",
+     "Xiǎowén shuō: “Wǒ xiǎng xiān dú xiǎoniǎo de nà běn shū.” Qǐng nǐ gàosu tā: nà běn shū zài ＿＿miàn yì pái de ＿＿bian."
+    ],
+    "answer": [
+     "左边 C，中间 E，右边 B",
+     "左边 F，中间 A，右边 D",
+     "下，右"
+    ],
+    "answer_note": {
+     "zh": "先放上面一排左边和右边的书，再放中间的，最后放下面一排。第3小题的书没有提示，别的书都放好了，就知道它在哪儿。放好以后，请学生把六个书名读一遍。",
+     "en": "C and B take the two ends of the top row, so E goes between them; then A under E, and F to the left of A. No clue names D (小鸟说的话): it takes the last empty place. Afterwards children read the six titles aloud from top left to bottom right."
+    },
+    "stream": "core",
+    "purpose": "UR",
+    "skill": "读写",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC4C03",
+     "VC2LC4U02"
+    ],
+    "builds_on": "this unit item 6 (在 for where things are)"
+   }
+  },
+  {
+   "after": 13,
+   "id": "say",
+   "item": {
+    "kind": "ask_answer",
+    "label_zh": "这个时候说什么？",
+    "prompt_zh": "一个同学读，一个同学回答：这个时候，你说什么？一个人读三个，然后换一换。六个都做好了，你们再想一个。",
+    "prompt_pinyin": "Yí gè tóngxué dú, yí gè tóngxué huídá: zhège shíhou, nǐ shuō shénme? Yí gè rén dú sān gè, ránhòu huàn yi huàn. Liù gè dōu zuò hǎo le, nǐmen zài xiǎng yí gè.",
+    "prompt_en": "One of you reads a situation aloud; the other says what they would say, in Chinese. Swap after three. When you have done all six, make up a seventh for another pair.",
+    "questions_zh": [
+     "老师说了一句话，你没听懂。",
+     "今天是老师的生日。",
+     "老师问：“谁来读一遍？”你想读。",
+     "上课了，你的同学还在说话。",
+     "你想看一本书，书架前面坐着一个同学。",
+     "星期六不上学，你还带着书包走出门。朋友问：“你去哪儿？”"
+    ],
+    "questions_pinyin": [
+     "Lǎoshī shuō le yí jù huà, nǐ méi tīngdǒng.",
+     "Jīntiān shì lǎoshī de shēngrì.",
+     "Lǎoshī wèn: “Shéi lái dú yí biàn?” Nǐ xiǎng dú.",
+     "Shàngkè le, nǐ de tóngxué hái zài shuōhuà.",
+     "Nǐ xiǎng kàn yì běn shū, shūjià qiánmiàn zuòzhe yí gè tóngxué.",
+     "Xīngqīliù bú shàngxué, nǐ hái dàizhe shūbāo zǒu chū mén. Péngyou wèn: “Nǐ qù nǎr?”"
+    ],
+    "answer": [
+     "老师，请您再说一遍。",
+     "老师，生日快乐！",
+     "老师，我来读！",
+     "请不要说话，听老师说。",
+     "请给我那本书，谢谢！",
+     "我去中文学校上课。"
+    ],
+    "answer_note": {
+     "zh": "参考答案。意思对就可以。和老师说话用“您”，和同学说话用“你”。每一组想的第七个，可以请别的组回答。",
+     "en": "Sample answers; accept anything that fits the moment. Listen for 您 to a teacher and 你 to a classmate, and for 请 at the start of a request. Pairs try their seventh situation on another pair."
+    },
+    "stream": "core",
+    "purpose": "SI",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC4C01",
+     "VC2LC4C04"
+    ],
+    "builds_on": "this unit item 12 (requests with 请) and item 13 (请再说一遍)"
+   }
+  }
+ ],
+ "approve_support": [],
+ "notes": [
+  "课文: new paragraph 有时候，老师的话我没听懂…… (懂 听 话 遍 请); 书架 in the classroom (架); break is now one paragraph with 出去走一走. The old paragraph with lunch in class before a 12:00 finish is gone (no question used it; lunch at a three-hour Saturday morning school did not fit the times).",
+  "拓展阅读: the notice now ends with writer and date (三班 明明 二月二十日), so it has the parts a notice needs and shows 日; 我们班 taken out of one sentence to keep the length.",
+  "speaking.model.en did not match the Chinese (十二点放学 was missing); corrected.",
+  "Must-know 上学 was never read or practised in the unit (pedagogy_check M10): it is now in the new speaking item.",
+  "Shelf item: best printed with the two rows of the shelf as two lines, (1) above (2)."
+ ]
+}

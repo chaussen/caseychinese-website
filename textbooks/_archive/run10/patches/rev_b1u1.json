@@ -1,0 +1,268 @@
+{
+ "unit": "B1U1",
+ "set": [
+  {
+   "path": "characters_core.cards[1].example_sentence.en",
+   "old": "Good morning, teacher! Hello, everyone!",
+   "new": "Hello, teacher! Hello, classmates!"
+  },
+  {
+   "path": "extension.cards[1].etymology.zh",
+   "old": "左边是“亻”（人字旁），右边“也”提示读音。指代男性时，常用“他”。",
+   "new": "左边是“亻”（单人旁），右边“也”提示读音。指代男性时，常用“他”。"
+  },
+  {
+   "path": "exercises.items[5].script_zh",
+   "old": [
+    "我们",
+    "学生",
+    "谢谢",
+    "谁",
+    "你们",
+    "不是",
+    "什么",
+    "他们"
+   ],
+   "new": [
+    "我们",
+    "学生",
+    "谢谢",
+    "谁",
+    "中国",
+    "你们",
+    "不是",
+    "什么",
+    "澳大利亚",
+    "他们"
+   ]
+  },
+  {
+   "path": "exercises.items[5].answer",
+   "old": [
+    "我们",
+    "学生",
+    "谢谢",
+    "谁",
+    "你们",
+    "不是",
+    "什么",
+    "他们"
+   ],
+   "new": [
+    "我们",
+    "学生",
+    "谢谢",
+    "谁",
+    "中国",
+    "你们",
+    "不是",
+    "什么",
+    "澳大利亚",
+    "他们"
+   ]
+  },
+  {
+   "path": "exercises.items[5].options",
+   "old": [
+    "他们",
+    "谁",
+    "不是",
+    "学生",
+    "我们",
+    "什么",
+    "谢谢",
+    "你们"
+   ],
+   "new": [
+    "他们",
+    "谁",
+    "澳大利亚",
+    "不是",
+    "学生",
+    "我们",
+    "中国",
+    "什么",
+    "谢谢",
+    "你们"
+   ]
+  },
+  {
+   "path": "exercises.items[5].options_pinyin",
+   "old": [
+    "tāmen",
+    "shéi",
+    "bú shì",
+    "xuésheng",
+    "wǒmen",
+    "shénme",
+    "xièxie",
+    "nǐmen"
+   ],
+   "new": [
+    "tāmen",
+    "shéi",
+    "Àodàlìyà",
+    "bú shì",
+    "xuésheng",
+    "wǒmen",
+    "Zhōngguó",
+    "shénme",
+    "xièxie",
+    "nǐmen"
+   ]
+  },
+  {
+   "path": "exercises.items[2].prompt_zh",
+   "old": "听老师读，指一指：这句话是谁说的？",
+   "new": "不看课文，听老师读，指一指：这句话是谁说的？"
+  },
+  {
+   "path": "exercises.items[2].prompt_pinyin",
+   "old": "Tīng lǎoshī dú, zhǐ yi zhǐ: Zhè jù huà shì shéi shuō de?",
+   "new": "Bú kàn kèwén, tīng lǎoshī dú, zhǐ yi zhǐ: Zhè jù huà shì shéi shuō de?"
+  },
+  {
+   "path": "exercises.items[2].prompt_en",
+   "old": "Books closed. Your teacher reads five lines from the text. Point to the person who said each one in the picture of the text: Ms Wang, Mingming or Xiaohong.",
+   "new": "Do not look at the text. Your teacher reads five lines from it. Point to the name of the person who said each one: Ms Wang, Mingming or Xiaohong."
+  },
+  {
+   "path": "exercises.items[2].answer_note",
+   "old": {
+    "zh": "学生合上书听。老师读一句，停一停，学生在课文的图上指出说话的人，再说出名字。",
+    "en": "Books closed. Read one line at a time and pause; children point to the speaker in the picture of the text, then say the name. Lines 2 and 3 are the pair to listen for: 不是中国人 is Mingming, 是中国人 is Xiaohong."
+   },
+   "new": {
+    "zh": "先一起读一读这三个名字。学生不看课文。老师读一句，停一停，学生指出说话的人的名字，再说出来。",
+    "en": "Read the three names together first. Children do not look back at the text. Read one line at a time and pause; children point to the name of the speaker, then say it. Lines 2 and 3 are the pair to listen for: 不是中国人 is Mingming, 是中国人 is Xiaohong."
+   }
+  },
+  {
+   "path": "exercises.items[9].prompt_zh",
+   "old": "读句子，把“人、叫、是、再”填进句子里，再完整抄写一遍。",
+   "new": "读句子，把“人、叫、是、再”填进句子里，每个字用一次，再完整抄写一遍。"
+  },
+  {
+   "path": "exercises.items[9].prompt_pinyin",
+   "old": "Dú jùzi, bǎ “rén, jiào, shì, zài” tián jìn jùzi lǐ, zài wánzhěng chāoxiě yí biàn.",
+   "new": "Dú jùzi, bǎ “rén, jiào, shì, zài” tián jìn jùzi lǐ, měi gè zì yòng yí cì, zài wánzhěng chāoxiě yí biàn."
+  },
+  {
+   "path": "exercises.items[9].prompt_en",
+   "old": "Read each sentence, fill in 人, 叫, 是 or 再, then copy the whole sentence.",
+   "new": "Read each sentence and fill in 人, 叫, 是 or 再. Use each one once. Then copy the whole sentence."
+  },
+  {
+   "path": "exercises.items[10].prompt_en",
+   "old": "Put the word cards in order to make a sentence, then read it aloud. Where does 不 go?",
+   "new": "Put the word cards in order to make a sentence, then read it aloud. Where do 不 and 也 go?"
+  },
+  {
+   "path": "exercises.items[10].stem_zh[2]",
+   "old": [
+    "明明",
+    "叫",
+    "他"
+   ],
+   "new": [
+    "学",
+    "也",
+    "我",
+    "中文"
+   ]
+  },
+  {
+   "path": "exercises.items[10].answer[2]",
+   "old": "他叫明明。",
+   "new": "我也学中文。"
+  },
+  {
+   "path": "exercises.items[10].answer_note",
+   "old": {
+    "zh": "“不”在“是”的前面：我不是中国人。",
+    "en": "不 goes straight before 是: 我不是中国人. The order is the same as in English (I am a student), but Chinese has no word for \"a\"."
+   },
+   "new": {
+    "zh": "“不”在“是”的前面：我不是中国人。“也”在“学”的前面：我也学中文。",
+    "en": "不 goes straight before 是: 我不是中国人. 也 (also) goes before 学: 我也学中文. The first sentence has the same order as in English (I am a student), but Chinese has no word for \"a\"."
+   }
+  },
+  {
+   "path": "exercises.items[11].stem_zh[3]",
+   "old": "文文：“你姓什么？”——“＿＿”",
+   "new": "文文：“老师，您姓什么？”——“＿＿”"
+  },
+  {
+   "path": "exercises.items[11].stem_pinyin[3]",
+   "old": "Wénwen: “Nǐ xìng shénme?” —— “＿＿”",
+   "new": "Wénwen: “Lǎoshī, nín xìng shénme?” —— “＿＿”"
+  },
+  {
+   "path": "exercises.items[19].prompt_zh",
+   "old": "用第19题问到的名字，给老师介绍一个同学。",
+   "new": "用第十九题问到的名字，给老师介绍一个同学。"
+  },
+  {
+   "path": "exercises.items[19].prompt_pinyin",
+   "old": "Yòng dì 19 tí wèn dào de míngzi, gěi lǎoshī jièshào yí gè tóngxué.",
+   "new": "Yòng dì-shíjiǔ tí wèndào de míngzi, gěi lǎoshī jièshào yí gè tóngxué."
+  },
+  {
+   "path": "exercises.items[19].prompt_en",
+   "old": "Use a name you have just found out. Take that classmate to the teacher and introduce them, the way Mingming introduces Xiaohong in the text. The teacher asks the questions.",
+   "new": "Use a name you found out in item 19. Take that classmate to the teacher and introduce them, the way Mingming introduces Xiaohong in the text. The teacher asks the questions."
+  },
+  {
+   "path": "culture.body_en",
+   "old": "In China people greet each other with 你好; to a teacher or any adult you use the polite 您好, and in the morning 早上好. In a Chinese name the family name comes first and the given name second, so a teacher surnamed Wang is 王老师 — surname plus title, never her given name. Here in Australia, in English you call a teacher Mr Smith or Ms Wang — title first, surname last. In Chinese the surname comes first and the title after it, so the same teacher is 王老师. And the small courtesies — 谢谢, 请, 对不起, 没关系 — are used just as much in Chinese as in English. In Australia, the families of our classmates speak many different languages.",
+   "new": "In China people greet each other with 你好; to a teacher or any adult you use the polite 您好, and in the morning 早上好. In a Chinese name the family name comes first and the given name second, so a teacher surnamed Wang is 王老师 — surname plus title, never her given name. Here in Australia, in English you call a teacher Mr Smith or Ms Wang — title first, surname last. In Chinese the surname comes first and the title after it, so the same teacher is 王老师. And we use the small courtesies — 谢谢, 请, 对不起, 没关系 — every day when we speak Chinese. In Australia, the families of our classmates speak many different languages."
+  },
+  {
+   "path": "speaking.model",
+   "old": {
+    "zh": "老师好！你好，我叫明明。你叫什么名字？他叫什么？她叫什么？小红，你好！再见！",
+    "pinyin": "Lǎoshī hǎo! Nǐ hǎo, wǒ jiào Míngming. Nǐ jiào shénme míngzi? Tā jiào shénme? Tā jiào shénme? Xiǎohóng, nǐ hǎo! Zàijiàn!",
+    "en": "Hello, teacher! Hello, I'm Mingming. What's your name? What's his name? What's her name? Hello, Xiaohong! Goodbye!"
+   },
+   "new": {
+    "zh": "老师好！我叫明明。这是我同学，她叫小红。你好！你叫什么名字？他叫什么名字？同学们再见！老师再见！",
+    "pinyin": "Lǎoshī hǎo! Wǒ jiào Míngming. Zhè shì wǒ tóngxué, tā jiào Xiǎohóng. Nǐ hǎo! Nǐ jiào shénme míngzi? Tā jiào shénme míngzi? Tóngxuémen zàijiàn! Lǎoshī zàijiàn!",
+    "en": "Hello, teacher! I'm Mingming. This is my classmate; her name is Xiaohong. Hello! What's your name? What's his name? Goodbye, everyone! Goodbye, teacher!"
+   }
+  },
+  {
+   "path": "take_home.tracks[0].days[4].task_pinyin",
+   "old": "Kànzhe míngzikǎ, shuō wènhǎo quān de huà: “Lǎoshī hǎo!” “Nǐ hǎo! Wǒ jiào …….” “Zàijiàn!” Lù xiàlai, zìjǐ tīng yi tīng.",
+   "new": "Kànzhe míngzi kǎ, shuō wènhǎo quān de huà: “Lǎoshī hǎo!” “Nǐ hǎo! Wǒ jiào …….” “Zàijiàn!” Lù xiàlai, zìjǐ tīng yi tīng."
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_pinyin",
+   "old": "Zài kèwén lǐ zhǎo “xuésheng” “shénme” “shéi” “wǒmen”, quān chūlai, dú gěi jiālirén tīng.",
+   "new": "Zài kèwén lǐ zhǎo “xuésheng” “shénme” “shéi” “wǒmen”, quān chūlai, dú gěi jiālǐ rén tīng."
+  },
+  {
+   "path": "take_home.tracks[1].days[4].task_zh",
+   "old": "给家里人写一张问好卡：写“你好！”，写“我叫……”，再写“再见！”。",
+   "new": "给一个同学写一张问好卡：写“你好！”，写“我叫……”，再写“再见！”。"
+  },
+  {
+   "path": "take_home.tracks[1].days[4].task_pinyin",
+   "old": "Gěi jiā lǐ rén xiě yì zhāng wènhǎo kǎ: xiě “Nǐ hǎo!”, xiě “wǒ jiào ……”, zài xiě “Zàijiàn!”.",
+   "new": "Gěi yí gè tóngxué xiě yì zhāng wènhǎo kǎ: xiě “Nǐ hǎo!”, xiě “Wǒ jiào ……”, zài xiě “Zàijiàn!”."
+  },
+  {
+   "path": "take_home.tracks[1].days[4].task_en",
+   "old": "Make a greeting card for someone at home: write 你好！, then 我叫……, then 再见！",
+   "new": "Make a greeting card for a classmate: write 你好！, then 我叫……, then 再见！"
+  }
+ ],
+ "remove_rows": [
+  "回来",
+  "认识",
+  "请问",
+  "高兴"
+ ],
+ "notes": [
+  "Removed the L rows 回来, 认识, 请问 (used nowhere in the unit) and moved 高兴 to Unit 2, where the 拓展阅读 uses it: apply rev_b1u1 and rev_b1u2 together."
+ ]
+}

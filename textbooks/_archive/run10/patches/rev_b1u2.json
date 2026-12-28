@@ -1,0 +1,267 @@
+{
+ "unit": "B1U2",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[0]",
+   "old": "你好！我叫明明。这是我的家。",
+   "new": "大家好！我叫明明。这是我的家。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[0]",
+   "old": "Nǐ hǎo! Wǒ jiào Míngming. Zhè shì wǒ de jiā.",
+   "new": "Dàjiā hǎo! Wǒ jiào Míngming. Zhè shì wǒ de jiā."
+  },
+  {
+   "path": "speaking.model.zh",
+   "old": "你好！我叫明明。这是我的家。我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。这是我爸爸，这是我妈妈。我有哥哥、弟弟，没有姐姐。我的弟弟叫小明，他还小。",
+   "new": "大家好！我叫明明。这是我的家。我家有五口人：爸爸、妈妈、哥哥、弟弟，还有我。这是我爸爸，这是我妈妈。我有哥哥、弟弟，没有姐姐。我的弟弟叫小明，他还小。"
+  },
+  {
+   "path": "speaking.model.pinyin",
+   "old": "Nǐ hǎo! Wǒ jiào Míngming. Zhè shì wǒ de jiā. Wǒ jiā yǒu wǔ kǒu rén: Bàba, māma, gēge, dìdi, hái yǒu wǒ. Zhè shì wǒ bàba, zhè shì wǒ māma. Wǒ yǒu gēge, dìdi, méiyǒu jiějie. Wǒ de dìdi jiào Xiǎomíng, tā hái xiǎo.",
+   "new": "Dàjiā hǎo! Wǒ jiào Míngming. Zhè shì wǒ de jiā. Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi, hái yǒu wǒ. Zhè shì wǒ bàba, zhè shì wǒ māma. Wǒ yǒu gēge, dìdi, méiyǒu jiějie. Wǒ de dìdi jiào Xiǎomíng, tā hái xiǎo."
+  },
+  {
+   "path": "speaking.model.en",
+   "old": "Hello! I'm Mingming. This is my family. There are five of us: Dad, Mum, my older brother, my younger brother and me. This is my dad, and this is my mum. I have an older brother and a younger brother, but no older sister. My little brother is called Xiaoming; he is still small.",
+   "new": "Hello, everyone! I'm Mingming. This is my family. There are five of us: Dad, Mum, my older brother, my younger brother and me. This is my dad, and this is my mum. I have an older brother and a younger brother, but no older sister. My little brother is called Xiaoming; he is still small."
+  },
+  {
+   "path": "exercises.items[22].stem_zh[0]",
+   "old": "你好！我叫＿＿。这是我的家。",
+   "new": "大家好！我叫＿＿。这是我的家。我家有＿口人。"
+  },
+  {
+   "path": "exercises.items[22].stem_pinyin[0]",
+   "old": "Nǐ hǎo! Wǒ jiào ＿＿. Zhè shì wǒ de jiā.",
+   "new": "Dàjiā hǎo! Wǒ jiào ＿＿. Zhè shì wǒ de jiā. Wǒ jiā yǒu ＿ kǒu rén."
+  },
+  {
+   "path": "exercises.items[22].answer[0]",
+   "old": "你好！我叫……。这是我的家。我家有……口人。",
+   "new": "大家好！我叫……。这是我的家。我家有……口人。"
+  },
+  {
+   "path": "characters_core.cards[0].example_sentence.zh",
+   "old": "这是我的家。他的家有几口人？",
+   "new": "这是谁的家？这是我的家。"
+  },
+  {
+   "path": "characters_core.cards[0].example_sentence.pinyin",
+   "old": "Zhè shì wǒ de jiā. Tā de jiā yǒu jǐ kǒu rén?",
+   "new": "Zhè shì shéi de jiā? Zhè shì wǒ de jiā."
+  },
+  {
+   "path": "characters_core.cards[0].example_sentence.en",
+   "old": "This is my home. How many people are in his family?",
+   "new": "Whose home is this? This is my home."
+  },
+  {
+   "path": "extension.cards[1].example_sentence.zh",
+   "old": "我姐姐叫小红。",
+   "new": "我姐姐叫小文。"
+  },
+  {
+   "path": "extension.cards[1].example_sentence.pinyin",
+   "old": "Wǒ jiějie jiào Xiǎohóng.",
+   "new": "Wǒ jiějie jiào Xiǎowén."
+  },
+  {
+   "path": "extension.cards[1].example_sentence.en",
+   "old": "My older sister is called Xiaohong.",
+   "new": "My older sister is called Xiaowen."
+  },
+  {
+   "path": "culture.body_zh",
+   "old": "在中国，爸爸的爸爸是“爷爷”，爸爸的妈妈是“奶奶”；妈妈的爸爸是“外公”，妈妈的妈妈是“外婆”。哥哥、弟弟都是男的，姐姐、妹妹都是女的。哥哥、姐姐大，弟弟、妹妹小。英语里只用一个词 brother，不分哥哥和弟弟。在中国，小孩子不叫大人的名字。爸爸妈妈这一辈的朋友或大人，男的叫“叔叔”，女的叫“阿姨”。",
+   "new": "在中国，爸爸的爸爸是“爷爷”，爸爸的妈妈是“奶奶”；妈妈的爸爸是“外公”，妈妈的妈妈是“外婆”。哥哥、弟弟都是男的，姐姐、妹妹都是女的。哥哥、姐姐大，弟弟、妹妹小。英语里只用一个词 brother，不分哥哥和弟弟。在中国，小孩子不叫大人的名字。爸爸妈妈的朋友，男的叫“叔叔”，女的叫“阿姨”。"
+  },
+  {
+   "path": "culture.body_pinyin",
+   "old": "Zài Zhōngguó, bàba de bàba shì “yéye”, bàba de māma shì “nǎinai”; māma de bàba shì “wàigōng”, māma de māma shì “wàipó”. Gēge, dìdi dōu shì nán de, jiějie, mèimei dōu shì nǚ de. Gēge, jiějie dà, dìdi, mèimei xiǎo. Yīngyǔ lǐ zhǐ yòng yí gè cí brother, bù fēn gēge hé dìdi. Zài Zhōngguó, xiǎohái zi bú jiào dàrén de míngzi. Bàba māma zhè yíbèi de péngyou huò dàrén, nán de jiào “shūshu”, nǚ de jiào “āyí”.",
+   "new": "Zài Zhōngguó, bàba de bàba shì “yéye”, bàba de māma shì “nǎinai”; māma de bàba shì “wàigōng”, māma de māma shì “wàipó”. Gēge, dìdi dōu shì nán de, jiějie, mèimei dōu shì nǚ de. Gēge, jiějie dà, dìdi, mèimei xiǎo. Yīngyǔ lǐ zhǐ yòng yí gè cí brother, bù fēn gēge hé dìdi. Zài Zhōngguó, xiǎoháizi bú jiào dàrén de míngzi. Bàba māma de péngyou, nán de jiào “shūshu”, nǚ de jiào “āyí”."
+  },
+  {
+   "path": "culture.body_en",
+   "old": "In English, \"brother\" covers both older and younger brothers, and \"sister\" covers both older and younger sisters. Chinese names them separately: 哥哥 (older brother), 弟弟 (younger brother), 姐姐 (older sister), and 妹妹 (younger sister). Children never use an adult's given name. Any adult man of your parents' age is 叔叔, any adult woman 阿姨 — even a stranger in a shop.",
+   "new": "Chinese has different words for Dad's parents and Mum's parents: Dad's father is 爷爷 and his mother is 奶奶; Mum's father is 外公 and her mother is 外婆. 哥哥 and 弟弟 are both boys, 姐姐 and 妹妹 are both girls; 哥哥 and 姐姐 are older than you, 弟弟 and 妹妹 are younger. English has just one word, “brother”, for both 哥哥 and 弟弟. In China, children do not call adults by their names. A friend of your mum or dad is 叔叔 if he is a man and 阿姨 if she is a woman."
+  },
+  {
+   "path": "culture.terms[2].en",
+   "old": "uncle — and how you address any adult man",
+   "new": "uncle — for a man about your parents' age"
+  },
+  {
+   "path": "culture.terms[3].en",
+   "old": "aunty — and how you address any adult woman",
+   "new": "aunty — for a woman about your parents' age"
+  },
+  {
+   "path": "culture.glossed",
+   "old": [
+    {
+     "zh": "可以",
+     "pinyin": "kěyǐ",
+     "en": "can; may"
+    }
+   ],
+   "new": []
+  },
+  {
+   "path": "exercises.items[4].answer_note",
+   "old": {
+    "zh": "说一说：英文说 grandpa，中文要说是爷爷还是外公。课文里的“阿姨”是谁？（妈妈的朋友。）",
+    "en": "Talk about it: English says grandpa for both, Chinese tells you whose dad he is; English says brother, Chinese tells you older or younger. Ask who 阿姨 is in the text (Mum's friend) and why Mingming does not use her name. Then ask how the class addresses Aboriginal Elders (Uncle, Aunty) and compare with 阿姨: both show respect without using the person's name."
+   },
+   "new": {
+    "zh": "说一说：英文说 grandpa，中文要说是爷爷还是外公。课文里的“阿姨”是谁？（妈妈的朋友。）",
+    "en": "Talk about it: English says grandpa for both, Chinese tells you whose dad he is; English says brother, Chinese tells you older or younger. Some families, especially from northern China, say lǎoye and lǎolao for 外公 and 外婆: that is right too. Ask who 阿姨 is in the text (Mum's friend) and why Mingming does not just use her name. Then ask how the class addresses Aboriginal Elders (Uncle or Aunty, usually with the Elder's name) and compare with 阿姨: both show respect."
+   }
+  },
+  {
+   "path": "exercises.items[7].answer",
+   "old": [
+    "爷爷好！",
+    "阿姨好！",
+    "叔叔再见！"
+   ],
+   "new": [
+    "爷爷好！",
+    "阿姨好！／叔叔好！",
+    "叔叔再见！／阿姨再见！"
+   ]
+  },
+  {
+   "path": "exercises.items[7].answer_note",
+   "old": {
+    "zh": "小孩子不叫大人的名字：爸爸的朋友叫“叔叔”，妈妈的朋友叫“阿姨”。见到大人，点点头。",
+    "en": "Children do not call adults by their first names: Dad's friend is 叔叔, Mum's friend is 阿姨 (see the culture box). Nod a little when greeting an elder; say 再见 when they leave."
+   },
+   "new": {
+    "zh": "小孩子不叫大人的名字：爸爸妈妈的朋友，男的叫“叔叔”，女的叫“阿姨”。见到大人，点点头。",
+    "en": "Children do not call adults by their first names: a friend of Mum's or Dad's is 叔叔 if he is a man and 阿姨 if she is a woman (see the culture box). Nod a little when greeting an elder; say 再见 when they leave."
+   }
+  },
+  {
+   "path": "exercises.items[9].stem_zh[4]",
+   "old": "我＿＿弟弟叫小明。",
+   "new": "小明是我＿＿弟弟。"
+  },
+  {
+   "path": "exercises.items[9].stem_pinyin[4]",
+   "old": "Wǒ ＿＿ dìdi jiào Xiǎomíng.",
+   "new": "Xiǎomíng shì wǒ ＿＿ dìdi."
+  },
+  {
+   "path": "exercises.items[11].prompt_zh",
+   "old": "照第十一题的样子，先补全句子，再完整抄写一遍，说一说你自己的家。",
+   "new": "照第十一题的样子，写一写你自己的家：先补全句子，再完整抄写一遍。"
+  },
+  {
+   "path": "exercises.items[11].prompt_pinyin",
+   "old": "Zhào dì-shíyī tí de yàngzi, xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn, shuō yi shuō nǐ zìjǐ de jiā.",
+   "new": "Zhào dì-shíyī tí de yàngzi, xiě yi xiě nǐ zìjǐ de jiā: Xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn."
+  },
+  {
+   "path": "exercises.items[11].prompt_en",
+   "old": "Follow item 11: complete each sentence, then copy the whole sentence.",
+   "new": "Follow item 11, but write about your own family: complete each sentence, then copy it out in full."
+  },
+  {
+   "path": "exercises.items[15].questions_zh",
+   "old": [
+    "明明家有五口人。小红家有几口人？",
+    "谁家有爷爷、奶奶？",
+    "小红的姐姐叫什么名字？",
+    "两家都有弟弟。明明的弟弟和小红的弟弟，年纪大还是小？"
+   ],
+   "new": [
+    "明明家有五口人。小红家有几口人？",
+    "小红有没有爷爷、奶奶？他们住在谁家？",
+    "小红的姐姐叫什么名字？",
+    "两家都有弟弟。两个弟弟大不大？"
+   ]
+  },
+  {
+   "path": "exercises.items[15].questions_pinyin",
+   "old": [
+    "Míngming jiā yǒu wǔ kǒu rén. Xiǎohóng jiā yǒu jǐ kǒu rén?",
+    "Shéi jiā yǒu yéye, nǎinai?",
+    "Xiǎohóng de jiějie jiào shénme míngzi?",
+    "Liǎng jiā dōu yǒu dìdi. Míngming de dìdi hé Xiǎohóng de dìdi, niánjì dà háishì xiǎo?"
+   ],
+   "new": [
+    "Míngming jiā yǒu wǔ kǒu rén. Xiǎohóng jiā yǒu jǐ kǒu rén?",
+    "Xiǎohóng yǒu méiyǒu yéye, nǎinai? Tāmen zhù zài shéi jiā?",
+    "Xiǎohóng de jiějie jiào shénme míngzi?",
+    "Liǎng jiā dōu yǒu dìdi. Liǎng gè dìdi dà bu dà?"
+   ]
+  },
+  {
+   "path": "exercises.items[15].answer",
+   "old": [
+    "小红家有七口人。",
+    "两家都有爷爷、奶奶。",
+    "她叫小文。",
+    "两个弟弟都很小。"
+   ],
+   "new": [
+    "小红家有七口人。",
+    "有，他们住在小红家。",
+    "她叫小文。",
+    "不大，两个弟弟都很小。"
+   ]
+  },
+  {
+   "path": "activity.steps[0]",
+   "old": {
+    "zh": "每人拿四张家人卡片。",
+    "en": "Each person takes four family cards."
+   },
+   "new": {
+    "zh": "每人拿四张家人卡片。先说好找哪四个人，比如：爷爷、奶奶、外公、外婆。",
+    "en": "Each person takes four family cards. First agree which four people everyone is looking for, such as 爷爷, 奶奶, 外公 and 外婆."
+   }
+  },
+  {
+   "path": "activity.steps[3]",
+   "old": {
+    "zh": "谁集齐了一家人的四张卡片，谁就说：“这是我的家！”",
+    "en": "When you hold a whole family of four, say 这是我的家！"
+   },
+   "new": {
+    "zh": "谁先找到这四个人，谁就说：“这是我的家！”",
+    "en": "The first to hold all four says 这是我的家！"
+   }
+  },
+  {
+   "path": "activity.say_model.en",
+   "old": "Do you have a younger sister? — Yes, this is my younger sister.",
+   "new": "Do you have Younger Sister? — Yes, here she is."
+  },
+  {
+   "path": "take_home.tracks[0].days[0].task_en",
+   "old": "Say the poem \"Quiet Night Thoughts\" twice; the second time, without looking.",
+   "new": "Say the poem \"Thoughts on a Quiet Night\" twice; the second time, without looking."
+  },
+  {
+   "path": "take_home.tracks[0].days[2].task_pinyin",
+   "old": "Yòng Zhōngwén jiào jiā lǐ rén: “Bàba!” “Māma!” Kàn yi kàn shéi dāying nǐ.",
+   "new": "Yòng Zhōngwén jiào jiālǐ rén: “Bàba!” “Māma!” Kàn yi kàn shéi dāying nǐ."
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_pinyin",
+   "old": "Zài kèwén lǐ zhǎo “yéye” “nǎinai” “āyí” “mèimei”, quān chūlai, dú gěi jiālirén tīng.",
+   "new": "Zài kèwén lǐ zhǎo “yéye” “nǎinai” “āyí” “mèimei”, quān chūlai, dú gěi jiālǐ rén tīng."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "高兴",
+   "pinyin": "gāoxìng",
+   "meaning_en": "glad, pleased",
+   "tier": "L"
+  }
+ ],
+ "notes": []
+}

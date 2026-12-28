@@ -1,0 +1,406 @@
+{
+ "unit": "B3U1",
+ "set": [
+  {
+   "path": "text.turns[4].line_zh",
+   "old": "有很多！你看，前边是图书馆，图书馆左边是邮局，右边是超市。",
+   "new": "有很多！你看，前边是图书馆，里面很安静，我常常去借书。图书馆左边是邮局，右边是超市。"
+  },
+  {
+   "path": "text.turns[5].line_zh",
+   "old": "超市大不大？里面有中国菜吗？",
+   "new": "太好了，我可以去邮局给爷爷寄东西！超市大不大？里面有中国菜吗？"
+  },
+  {
+   "path": "text.turns[12].line_zh",
+   "old": "是大家一起唱歌、一起运动的地方。星期六早上，很多老人在那儿做运动。",
+   "new": "是大家一起唱歌、运动的地方，谁都可以参加。星期六早上，很多老人在那儿做运动。"
+  },
+  {
+   "path": "text.turns[18].line_zh",
+   "old": "前边那个商场里有一家餐厅，我们和邻居常常去，附近警察局的警察也常去。",
+   "new": "前边那个商场里有一家餐厅，我们和邻居常常去，附近警察局的警察也常去。那儿不能用卡，去以前要先取钱。"
+  },
+  {
+   "path": "text.turns[4].line_pinyin",
+   "old": "Yǒu hěn duō! Nǐ kàn, qiánbian shì túshūguǎn, túshūguǎn zuǒbian shì yóujú, yòubian shì chāoshì.",
+   "new": "Yǒu hěn duō! Nǐ kàn, qiánbian shì túshūguǎn, lǐmiàn hěn ānjìng, wǒ chángcháng qù jiè shū. Túshūguǎn zuǒbian shì yóujú, yòubian shì chāoshì."
+  },
+  {
+   "path": "text.turns[5].line_pinyin",
+   "old": "Chāoshì dà bu dà? Lǐmiàn yǒu Zhōngguó cài ma?",
+   "new": "Tài hǎo le, wǒ kěyǐ qù yóujú gěi yéye jì dōngxi! Chāoshì dà bu dà? Lǐmiàn yǒu Zhōngguó cài ma?"
+  },
+  {
+   "path": "text.turns[12].line_pinyin",
+   "old": "Shì dàjiā yìqǐ chànggē, yìqǐ yùndòng de dìfang. Xīngqīliù zǎoshang, hěn duō lǎorén zài nàr zuò yùndòng.",
+   "new": "Shì dàjiā yìqǐ chànggē, yùndòng de dìfang, shéi dōu kěyǐ cānjiā. Xīngqīliù zǎoshang, hěn duō lǎorén zài nàr zuò yùndòng."
+  },
+  {
+   "path": "text.turns[18].line_pinyin",
+   "old": "Qiánbian nàge shāngchǎng lǐ yǒu yì jiā cāntīng, wǒmen hé línjū chángcháng qù, fùjìn jǐngchájú de jǐngchá yě cháng qù.",
+   "new": "Qiánbian nàge shāngchǎng lǐ yǒu yì jiā cāntīng, wǒmen hé línjū chángcháng qù, fùjìn jǐngchájú de jǐngchá yě cháng qù. Nàr bù néng yòng kǎ, qù yǐqián yào xiān qǔ qián."
+  },
+  {
+   "path": "culture.body_zh",
+   "old": "在中国的城市里，很多人住在“小区”里。小区有门，有院子，也常常有自己的小超市和小公园。早上和晚上，很多人在小区里走路、做运动。邻居的家很近，天天见面，见了面会说“你好”。有的小区外面有警察局，走几步路就到。在澳大利亚，我们说“社区”。社区里常常有图书馆、社区中心和公园，大家在那儿唱歌、运动、学习。图书馆里有中文书，也有英文书，小朋友可以看书，也可以借书带回家。图书馆旁边是公园。早上，老人在公园里走路、做运动；下午，小朋友在公园里踢球。星期天，很多家庭都去公园玩。社区中心有中文班：星期六，小朋友在那儿学中文，老人一起唱歌、做运动。澳大利亚的社区没有大门，中国的“小区”有门，可是两个国家的人都喜欢和邻居做朋友，也都喜欢住在自己的社区里。",
+   "new": "在中国的城市里，很多人住在“小区”里。小区有门，有院子，也常常有自己的小超市和小公园。早上和晚上，很多人在小区里走路、做运动。邻居的家很近，天天见面，见了面会说“你好”。有的小区外面有警察局，走几步路就到。在澳大利亚，我们说“社区”。社区里常常有图书馆、社区中心和公园，大家在那儿唱歌、运动、学习。图书馆里有中文书，也有英文书，小朋友可以看书，也可以借书带回家。图书馆旁边是公园。早上，老人在公园里走路、做运动；下午，小朋友在公园里踢球。星期天，很多家庭都去公园玩。社区中心有中文班，谁都可以参加：星期六，小朋友在那儿学中文，老人一起唱歌、做运动。澳大利亚的社区没有大门，中国的“小区”有门，可是两个国家的人都喜欢和邻居做朋友，也都喜欢住在自己的社区里。"
+  },
+  {
+   "path": "culture.body_en",
+   "old": "In Chinese cities many people live in a xiaoqu, a housing estate with its own gate, courtyard and often a small supermarket and a little park. In the morning and evening people walk and exercise there. Neighbours live close by, see each other every day and greet each other with 你好. Some estates have a police station just a short walk away. In Australia we talk about the 'community': it usually has a library, a community centre and a park where people sing, exercise and learn together. The library has Chinese and English books; children can read there or borrow books to take home. Next to the library is the park. In the morning older people walk or exercise there; in the afternoon children play ball. On Sundays whole families go to the park. The community centre runs a Chinese class: on Saturday children learn Chinese there while older people sing and exercise together. An Australian community has no gate, while a Chinese xiaoqu does — but people in both countries like making friends with their neighbours and like living in their own community.",
+   "new": "In Chinese cities many people live in a xiaoqu, a housing estate with its own gate, courtyard and often a small supermarket and a little park. In the morning and evening people walk and exercise there. Neighbours live close by, see each other every day and greet each other with 你好. Some estates have a police station just a short walk away. In Australia we talk about the 'community': it usually has a library, a community centre and a park where people sing, exercise and learn together. The library has Chinese and English books; children can read there or borrow books to take home. Next to the library is the park. In the morning older people walk or exercise there; in the afternoon children play ball. On Sundays whole families go to the park. The community centre runs a Chinese class that anyone can join: on Saturday children learn Chinese there while older people sing and exercise together. An Australian community has no gate, while a Chinese xiaoqu does — but people in both countries like making friends with their neighbours and like living in their own community."
+  },
+  {
+   "path": "vocabulary.rows[38]",
+   "old": {
+    "word": "参与",
+    "pinyin": "cānyù",
+    "meaning_en": "to participate in",
+    "tier": "core"
+   },
+   "new": {
+    "word": "参加",
+    "pinyin": "cānjiā",
+    "meaning_en": "to take part in; to join",
+    "tier": "core"
+   }
+  },
+  {
+   "path": "exercises.items[0].answer_note.zh",
+   "old": "第一题是猜，不打分，听完以后对一对，看谁猜对了几个。第二题看四样：图书馆在前边，邮局在它左边，超市在它右边，医院在北边。银行放在哪儿都可以，小红家要画在银行后边。",
+   "new": "第1小题是猜，不打分，听完以后对一对，看谁猜对了几个。第2小题看四样：图书馆在前边，邮局在它左边，超市在它右边，医院在北边。银行放在哪儿都可以，小红家要画在银行后边。"
+  },
+  {
+   "path": "exercises.items[3].script_zh",
+   "old": [
+    "我家离学校很近。",
+    "我们是新邻居。",
+    "我在学校学英文。",
+    "图书馆里很安静。",
+    "晚上，天上有很多星星。",
+    "他的声音很好听。"
+   ],
+   "new": [
+    "我家离学校很近。",
+    "我们是新邻居。",
+    "她的眼睛很大。",
+    "图书馆里很安静。",
+    "晚上，天上有很多星星。",
+    "今天天气很好。"
+   ]
+  },
+  {
+   "path": "exercises.items[3].questions_zh",
+   "old": [
+    "近　静",
+    "星　新",
+    "英　音",
+    "静　近",
+    "新　星",
+    "音　英"
+   ],
+   "new": [
+    "近　静",
+    "星　新",
+    "今　睛",
+    "静　近",
+    "新　星",
+    "睛　今"
+   ]
+  },
+  {
+   "path": "exercises.items[3].answer",
+   "old": [
+    "近",
+    "新",
+    "英",
+    "静",
+    "星",
+    "音"
+   ],
+   "new": [
+    "近",
+    "新",
+    "睛",
+    "静",
+    "星",
+    "今"
+   ]
+  },
+  {
+   "path": "exercises.items[3].answer_note.zh",
+   "old": "老师每句读两遍，那个字不要读得特别重。做完以后，大家一起读三对字：jìn—jìng，xīn—xīng，yīn—yīng，说 -ing 的时候嘴巴后面打开。",
+   "new": "老师每句读两遍，那个字不要读得特别重。做完以后，大家一起读三对字：jìn—jìng，xīn—xīng，jīn—jīng，说 -ing 的时候嘴巴后面打开。"
+  },
+  {
+   "path": "exercises.items[3].answer_note.en",
+   "old": "Read each sentence twice without stressing the target word. Afterwards the class reads the three pairs aloud: jìn—jìng, xīn—xīng, yīn—yīng, opening the back of the mouth for -ing.",
+   "new": "Read each sentence twice without stressing the target word. Afterwards the class reads the three pairs aloud: jìn—jìng, xīn—xīng, jīn—jīng, opening the back of the mouth for -ing."
+  },
+  {
+   "path": "exercises.items[8].answer_note.zh",
+   "old": "第5题四个部分都标出来就对。可以问学生：通知和课文里的对话有什么不一样？（通知没有人说话，句子短，一看就知道什么时候、在哪儿。）",
+   "new": "第5小题四个部分都标出来就对。可以问学生：通知和课文里的对话有什么不一样？（通知没有人说话，句子短，一看就知道什么时候、在哪儿。）"
+  },
+  {
+   "path": "exercises.items[9].answer_note.zh",
+   "old": "第3题要用上第9题通知里的时间。第4题看第7题的地图。",
+   "new": "第3小题要用上第9题通知里的时间。第4小题看第7题的地图。"
+  },
+  {
+   "path": "exercises.items[9].script_zh[1]",
+   "old": "我想去社区中心学太极，星期六早上去。可是我刚来，不知道怎么走。",
+   "new": "我想去社区中心学太极，星期六早上去。可是我才来几天，不知道怎么走。"
+  },
+  {
+   "path": "i_can.statements[2]",
+   "old": {
+    "zh": "我会看通知，找到时间、地方和要找的人。",
+    "en": "I can read a notice and find the times, the place and who to contact."
+   },
+   "new": {
+    "zh": "我看得懂通知和门口的牌子，能找到时间、地方和要找的人，也认得“参加”“安静”“取钱”“寄书”“借书”。",
+    "en": "I can read a notice or a sign at a door, find the times, the place and who to contact, and I know 参加, 安静, 取钱, 寄书 and 借书."
+   }
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "读课文，把说路和说地方在哪儿的句子画出来，数一数一共有几句。",
+   "new": "读课文，把说路和说地方在哪儿的句子画出来，数一数一共有几句。再圈出“安静”“借书”“寄东西”“参加”“取钱”，每个词读一读，说说在哪儿做这件事。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Read the text and underline every sentence that gives a route or says where a place is. How many are there?",
+   "new": "Read the text and underline every sentence that gives a route or says where a place is. How many are there? Then circle 安静, 借书, 寄东西, 参加 and 取钱, read each one aloud and say which place it goes with."
+  }
+ ],
+ "add_rows": [],
+ "add_items": [
+  {
+   "after": 3,
+   "id": "b",
+   "item": {
+    "kind": "listen_answer",
+    "prompt_zh": "他们在哪儿？老师读六段话，读两遍，不说地方的名字。听一听，从框里选出他们在哪儿，再写下一个帮你听出来的词。有两个地方用不上。小心：有一段话里说到了别的地方。",
+    "prompt_en": "Where are they? Your teacher reads six short exchanges, twice, without naming the place. Choose the place from the box and write one word that gave it away. Two places are not used. Be careful: one exchange mentions other places.",
+    "script_zh": [
+     "第一段：“这三本我都想借。”“可以，请三个星期以后还。”",
+     "第二段：“请问，我可以在这儿寄东西吗？”“对不起，我们这儿只能取钱。寄东西的地方在图书馆旁边。”",
+     "第三段：“您好，请问几位？”“四位。我们想要一张安静一点儿的桌子。”",
+     "第四段：“我想给北京的爷爷寄一本书。”“好，请先写上他的名字，再写他住在哪儿。”",
+     "第五段：“小朋友，你怎么了？”“我跟妈妈出来买东西，现在找不到她了。”“你家住在哪条街？我们送你回去。”",
+     "第六段：“我奶奶想参加太极班，可以吗？”“可以，每星期二早上七点，在一楼大房间。”"
+    ],
+    "options": [
+     "商场",
+     "图书馆",
+     "餐厅",
+     "银行",
+     "医院",
+     "社区中心",
+     "邮局",
+     "警察局"
+    ],
+    "questions_zh": [
+     "第一段话：＿＿，听到的词：＿＿",
+     "第二段话：＿＿，听到的词：＿＿",
+     "第三段话：＿＿，听到的词：＿＿",
+     "第四段话：＿＿，听到的词：＿＿",
+     "第五段话：＿＿，听到的词：＿＿",
+     "第六段话：＿＿，听到的词：＿＿"
+    ],
+    "answer": [
+     "图书馆（借、还）",
+     "银行（取钱）",
+     "餐厅（几位、桌子）",
+     "邮局（寄）",
+     "警察局（找不到妈妈、送你回去）",
+     "社区中心（参加、太极班）"
+    ],
+    "answer_note": {
+     "zh": "写下的词意思对就可以，不会写的字可以写拼音。第2小题最容易错：说话的人想寄东西，也听到了“图书馆”，可是“我们这儿只能取钱”，所以他们在银行。第3小题也说到“安静”，可是“几位”和“桌子”说的是餐厅。用不上的是商场和医院。",
+     "en": "Accept any clue word that fits; Pinyin is fine for characters not yet learnt. Q2 is the trap: the speaker wants to post something and 图书馆 is mentioned, but 我们这儿只能取钱 shows they are in the bank. Q3 mentions 安静, but 几位 and 桌子 point to a restaurant. The shopping centre and the hospital are not used."
+    },
+    "stream": "core",
+    "purpose": "UL",
+    "skill": "听说",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC6C03",
+     "VC2LC8C03"
+    ],
+    "builds_on": "this unit item 3 (what you do at each place); now the place is worked out by ear from what people say there"
+   }
+  },
+  {
+   "after": 5,
+   "id": "d",
+   "item": {
+    "kind": "choose",
+    "prompt_zh": "明明给爷爷发短信，用拼音打字。每打一个音，手机就给他两个字。帮他选对的字，写在括号里。选完以后，从用不上的字里选三个，每个字说一个词，例如“进——进门”。",
+    "prompt_en": "Mingming is texting his grandfather and types in Pinyin. For each sound the phone offers two characters. Choose the right one and write it in the brackets. Then pick three of the characters you did not use and say a word with each, for example 进——进门.",
+    "options": [
+     "进",
+     "近",
+     "居",
+     "局",
+     "参",
+     "餐",
+     "季",
+     "寄",
+     "园",
+     "圆",
+     "厅",
+     "听"
+    ],
+    "stem_zh": [
+     "爷爷，您好！我们的新家离公园很（＿＿）。（进／近）",
+     "小红一家也住在这儿，我们是邻（＿＿）。（居／局）",
+     "昨天，我们两家人一起在商场的（＿＿）厅吃饭。（参／餐）",
+     "星期六，我和哥哥去社区中心（＿＿）加活动。（餐／参）",
+     "今天，爸爸在邮局给您（＿＿）了两本书。（季／寄）",
+     "您来澳洲的时候，我们一起去公（＿＿）做运动吧！（园／圆）",
+     "晚上您在家吗？我想唱中文歌给您（＿＿）。（厅／听）"
+    ],
+    "answer": [
+     "近",
+     "居",
+     "餐",
+     "参",
+     "寄",
+     "园",
+     "听"
+    ],
+    "answer_note": {
+     "zh": "打字的时候不用打声调，所以“居 jū”和“局 jú”会一起出来。用不上的字可以说：进门、邮局、餐厅、四季、圆桌、客厅。“餐”和“厅”在别的句子里用得上，也可以说。",
+     "en": "Typing leaves out tones, so 居 jū and 局 jú appear together. Words for the unused characters: 进门, 邮局, 餐厅, 四季, 圆桌, 客厅. 餐 and 厅 are right in one sentence and wrong in another, so they may be used here too."
+    },
+    "stream": "core",
+    "purpose": "FC",
+    "skill": "读写",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC6U02",
+     "VC2LC8U02"
+    ],
+    "builds_on": "this unit item 2 (what a part of a character tells you); now meaning, not sound, decides between characters"
+   }
+  },
+  {
+   "after": 6,
+   "id": "a",
+   "item": {
+    "kind": "read_answer",
+    "prompt_zh": "星期六的四件事。读一读妈妈写的条子和四个门口的牌子，帮明明和爸爸想一想：先去哪儿，再去哪儿？",
+    "prompt_en": "Four things to do on Saturday. Read the note from Mum and the signs on four doors, and help Mingming and his dad decide where to go first and where to go next.",
+    "passages": [
+     {
+      "label_zh": "妈妈的条子",
+      "zh": [
+       "明明：今天妈妈要工作，请你和爸爸做四件事：",
+       "还书，再借两本新的；",
+       "给爷爷寄书；",
+       "取钱；",
+       "一点跟小红一家吃午饭，在商场里的餐厅。那儿不能用卡。"
+      ]
+     },
+     {
+      "label_zh": "门口的牌子（星期六）",
+      "zh": [
+       "银行　上午九点半到十二点",
+       "邮局　上午九点到十二点半",
+       "图书馆　上午十点到下午四点　请安静",
+       "餐厅　上午十一点半到晚上九点"
+      ]
+     }
+    ],
+    "questions_zh": [
+     "这四件事，要去哪几个地方做？",
+     "明明和爸爸十一点半出门。他们先去哪儿，再去哪儿？为什么？",
+     "哪一件事可以吃完午饭再做？为什么？",
+     "为什么吃饭以前一定要取钱？",
+     "如果他们十二点一刻才出门，哪一件事做不了了？"
+    ],
+    "answer": [
+     "还书、借书在图书馆，寄书在邮局，取钱在银行，吃午饭在商场里的餐厅。",
+     "先去银行，再去邮局，因为银行十二点关门，邮局十二点半关门。",
+     "还书和借书，因为图书馆下午四点才关门。",
+     "因为那家餐厅不能用卡。",
+     "取钱，因为银行已经关门了。"
+    ],
+    "answer_note": {
+     "zh": "第2小题要看关门的时间：银行十二点关门，邮局十二点半关门，所以先去银行，再去邮局。第3小题说得出图书馆下午四点才关门就可以。第5小题也可以请学生想一个办法，例如“请小红的爸爸先给钱”。",
+     "en": "Q2 depends on closing times: the bank shuts at 12.00 and the post office at 12.30, so the bank comes first. Q3: the library stays open until 4 pm. For Q5 students may also suggest a way out, for example asking Xiaohong's dad to pay first."
+    },
+    "stream": "core",
+    "purpose": "UR",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC6C03",
+     "VC2LC8C03"
+    ],
+    "builds_on": "this unit item 3 and item {b} (places and what people do there); two short real-life texts are now read together to make a plan"
+   }
+  },
+  {
+   "after": 13,
+   "id": "c",
+   "item": {
+    "kind": "ask_answer",
+    "prompt_zh": "怎么说才客气？两个人一组，下面每件事演一次：一个人先开口，另一个人演对方，回答一两句。说的时候要让对方听了不生气。然后换过来。",
+    "prompt_en": "How do you put it politely? In pairs, act out each situation: one of you speaks first, and the other plays the person spoken to and answers in a line or two. Say it so that nobody is offended. Then swap.",
+    "questions_zh": [
+     "图书馆里很安静，可是一位阿姨在大声打电话。你怎么跟她说？",
+     "你踢球的时候，球进了邻居家的院子。你怎么跟邻居说？",
+     "外面下大雨，你家的伞找不到了。你想跟邻居借伞，怎么说？",
+     "新同学还没有朋友。你想请他星期六一起去社区中心参加活动，怎么说？",
+     "在商场门口，一个小妹妹找不到妈妈了。前边有一位警察，你怎么跟警察说？"
+    ],
+    "answer": [
+     "阿姨，对不起，这儿要安静。您可以到外面打电话吗？——对不起，我现在就出去。",
+     "阿姨，您好！我的球进了您家的院子，我可以进去找一找吗？——可以，进来吧。",
+     "王爷爷，外面下大雨，我们家的伞找不到了。能跟您借伞吗？明天就还。——能，给你！",
+     "星期六社区中心有活动，你想参加吗？我们可以一起去。——好啊，几点去？",
+     "您好！这个小妹妹找不到妈妈了，您能帮帮她吗？——谢谢你！小妹妹，你叫什么名字？"
+    ],
+    "answer_note": {
+     "zh": "参考答案，说法不一样也可以。看三点：先用“对不起”“请问”或者叫法（叔叔、阿姨）开口；对大人用“您”；用“好吗？”“可以吗？”问，不说“你不要……”。",
+     "en": "Sample answers; other wording is fine. Check three things: the speaker opens with 对不起, 请问 or a form of address (叔叔, 阿姨); uses 您 to adults; and asks with 好吗？ or 可以吗？ rather than ordering with 你不要……."
+    },
+    "stream": "core",
+    "purpose": "SI",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC6C01",
+     "VC2LC8C01"
+    ],
+    "builds_on": "this unit item 13 (what a sign says); now the same rule, and other everyday requests, have to be put politely to a person"
+   }
+  }
+ ],
+ "approve_support": [
+  {
+   "character": "机",
+   "reason": "手机 is the setting of the Pinyin-typing item in Unit 1; 机 is taught in Unit 3 (飞机)"
+  }
+ ],
+ "notes": [
+  "课文: four turns rewritten so that 安静, 借书, 寄, 参加 and 取钱 are read in the dialogue; places, directions and every question that depends on them are unchanged.",
+  "Word row 参与 becomes 参加: the unit's texts say 参加 (参与 was in the list only, and a student would not say it).",
+  "Item 4 (-in / -ing) used 英 and 音, which are not taught and print with Pinyin; it now uses 今 and 睛.",
+  "Item 10 (voicemail): 我刚来 now 我才来几天, because 刚 is untaught and reaches the P2 rule in Book 3 once other units use it.",
+  "4 new items (18 to 22), one open, 2 of them 听说: where are they (by ear), Pinyin typing picks the wrong character, a note and opening hours, asking politely. No pictures needed.",
+  "D14-C (review find_task points at Book 2, not 上一课) is from before round 10: Unit 1 has no earlier unit in this book."
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "unit": "B3U4",
+ "set": [
+  {
+   "path": "text.turns[7].line_zh",
+   "old": "很不一样。北方的冬天很冷，常常下雪；南方的冬天不太冷。吃的东西也不同：北方人爱吃面，南方人爱吃米饭。",
+   "new": "很不一样。北方的冬天常常下雪，有的地方零下二十度，河上都是冰；南方不太冷。吃的也不同：北方人爱吃面，南方人爱吃米饭。"
+  },
+  {
+   "path": "text.turns[7].line_pinyin",
+   "old": "Hěn bù yíyàng. Běifāng de dōngtiān hěn lěng, chángcháng xià xuě; nánfāng de dōngtiān bú tài lěng. Chī de dōngxi yě bùtóng: běifāng rén ài chī miàn, nánfāng rén ài chī mǐfàn.",
+   "new": "Hěn bù yíyàng. Běifāng de dōngtiān chángcháng xià xuě, yǒude dìfang língxià èrshí dù, hé shàng dōu shì bīng; nánfāng bú tài lěng. Chī de yě bùtóng: běifāngrén ài chī miàn, nánfāngrén ài chī mǐfàn."
+  },
+  {
+   "path": "text.turns[11].line_zh",
+   "old": "有。中国的同学天天在学校说汉语；我们在学校说英语，星期六才学中文。",
+   "new": "有。中国的同学在学校说汉语；我们说英语，星期六才学中文。我说起澳式橄榄球，他们都没听说过！"
+  },
+  {
+   "path": "text.turns[11].line_pinyin",
+   "old": "Yǒu. Zhōngguó de tóngxué tiāntiān zài xuéxiào shuō Hànyǔ; wǒmen zài xuéxiào shuō Yīngyǔ, xīngqīliù cái xué Zhōngwén.",
+   "new": "Yǒu. Zhōngguó de tóngxué zài xuéxiào shuō Hànyǔ; wǒmen shuō Yīngyǔ, xīngqīliù cái xué Zhōngwén. Wǒ shuōqǐ Àoshì gǎnlǎnqiú, tāmen dōu méi tīngshuō guo!"
+  },
+  {
+   "path": "text.turns[13].line_zh",
+   "old": "有，而且不少。两个国家的文化不一样，可是两个国家的人都很爱自己的家人，也都喜欢跟朋友一起吃饭。",
+   "new": "有，而且不少。文化不一样，可是两个国家的人都很爱家人，也都喜欢跟朋友一起吃饭。"
+  },
+  {
+   "path": "text.turns[13].line_pinyin",
+   "old": "Yǒu, érqiě bù shǎo. Liǎng gè guójiā de wénhuà bù yíyàng, kěshì liǎng gè guójiā de rén dōu hěn ài zìjǐ de jiārén, yě dōu xǐhuan gēn péngyou yìqǐ chīfàn.",
+   "new": "Yǒu, érqiě bù shǎo. Wénhuà bù yíyàng, kěshì liǎng gè guójiā de rén dōu hěn ài jiārén, yě dōu xǐhuan gēn péngyou yìqǐ chī fàn."
+  },
+  {
+   "path": "text.turns[14].line_zh",
+   "old": "我妈妈说，人在哪儿都差不多，就是天气不一样。",
+   "new": "我妈妈说，世界很大，可是人在哪儿都差不多，就是天气不一样。"
+  },
+  {
+   "path": "text.turns[14].line_pinyin",
+   "old": "Wǒ māma shuō, rén zài nǎr dōu chàbuduō, jiùshì tiānqì bù yíyàng.",
+   "new": "Wǒ māma shuō, shìjiè hěn dà, kěshì rén zài nǎr dōu chàbuduō, jiùshì tiānqì bù yíyàng."
+  },
+  {
+   "path": "text.turns[15].line_zh",
+   "old": "我妈妈也这么说！我的家在中国，也在澳洲：爷爷奶奶在中国，我们在澳洲。我很喜欢这样。",
+   "new": "我妈妈也这么说！我的家在中国，也在澳洲：爷爷奶奶在中国，我们在澳洲。"
+  },
+  {
+   "path": "text.turns[15].line_pinyin",
+   "old": "Wǒ māma yě zhème shuō! Wǒ de jiā zài Zhōngguó, yě zài Àozhōu: yéye nǎinai zài Zhōngguó, wǒmen zài Àozhōu. Wǒ hěn xǐhuan zhèyàng.",
+   "new": "Wǒ māma yě zhème shuō! Wǒ de jiā zài Zhōngguó, yě zài Àozhōu: yéye nǎinai zài Zhōngguó, wǒmen zài Àozhōu."
+  },
+  {
+   "path": "culture.body_en",
+   "old": "A capital is the city where a country's government sits. China's capital is Beijing: it has the Great Wall and many universities, and a population of over twenty million. Beijing is in the north, Nanjing in the south — both names contain a direction. Can you think of other place names like that? Beijing is in the north and Shanghai in the south. Shanghai is China's biggest city, with Nanjing beside it. North and south China differ in weather and in food. Australia's capital is not its biggest city: Sydney is the biggest, but the capital is Canberra. More than a century ago Sydney and Melbourne both wanted to be the capital and neither would give way, so a new city was built between them — Canberra. Many people think Sydney is the capital because it is the biggest. But a capital is simply the city where a country's government sits; it need not be the largest.",
+   "new": "A capital is the city where a country's government sits. China's capital is Beijing: it has the Great Wall and many universities, and a population of over twenty million. Beijing is in the north, Nanjing in the south — both names contain a direction. Can you think of other place names like that? Beijing is in the north, and Shanghai is in the east (people usually count it as part of the south too). Shanghai is China's biggest city, and Nanjing is not far from it: a little over an hour by high-speed train. North and south China differ in weather and in food. Australia's capital is not its biggest city: Sydney is the biggest, but the capital is Canberra. More than a century ago Sydney and Melbourne both wanted to be the capital and neither would give way, so a new city was built between them — Canberra. Many people think Sydney is the capital because it is the biggest. But a capital is simply the city where a country's government sits; it need not be the largest."
+  },
+  {
+   "path": "exercises.items[8].answer_note.zh",
+   "old": "第3题要用上第8题表上墨尔本冬天的气温：白天十四度左右。",
+   "new": "第3小题要用上第8题表上墨尔本冬天的气温：白天十四度左右。"
+  },
+  {
+   "path": "exercises.items[13].prompt_en",
+   "old": "Squares and punctuation. Following the second paragraph of Li Wen's email, write about where you live: the season, the weather, what kind of place your home is, and when you go to and come back from school. Write in squares, one punctuation mark per square.",
+   "new": "Squares and punctuation. Following the second paragraph of Li Wen's letter, write about where you live: the season, the weather, what kind of place your home is, and when you go to and come back from school. Write in squares, one punctuation mark per square."
+  },
+  {
+   "path": "exercises.items[17].prompt_en",
+   "old": "Read the email you wrote in item 16 aloud to your partner. Do not pause after every word: pause at commas and full stops. When you finish, your partner asks one question about something in it.",
+   "new": "Read the letter you wrote in item 16 aloud to your partner. Do not pause after every word: pause at commas and full stops. When you finish, your partner asks one question about something in it."
+  },
+  {
+   "path": "vocabulary.rows[21].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "vocabulary.rows[41].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "i_can.statements",
+   "old": [
+    {
+     "zh": "我会听懂“万”和“亿”这样的大数字。",
+     "en": "I can understand big numbers with 万 and 亿."
+    },
+    {
+     "zh": "我会说“中文、汉语、普通话、国语、华语”有什么不一样。",
+     "en": "I can explain the difference between 中文, 汉语, 普通话, 国语 and 华语."
+    },
+    {
+     "zh": "我会看一张表，用“比”“没有……那么……”“跟……一样”比一比两个城市。",
+     "en": "I can compare two cities from a table with 比, 没有……那么…… and 跟……一样."
+    },
+    {
+     "zh": "我会用中文说清楚一样澳大利亚的东西，让中国朋友明白。",
+     "en": "I can explain an Australian thing in Chinese so that a Chinese friend understands."
+    },
+    {
+     "zh": "我会给笔友回信，有称呼、问好、正文、祝愿、名字和日期。",
+     "en": "I can reply to a penfriend with a greeting line, hello, body, closing wish, name and date."
+    },
+    {
+     "zh": "我会背《回乡偶书》。",
+     "en": "I can recite 回乡偶书."
+    }
+   ],
+   "new": [
+    {
+     "zh": "我会听懂“万”和“亿”这样的大数字。",
+     "en": "I can understand big numbers with 万 and 亿."
+    },
+    {
+     "zh": "我会说“中文、汉语、普通话、国语、华语”有什么不一样。",
+     "en": "I can explain the difference between 中文, 汉语, 普通话, 国语 and 华语."
+    },
+    {
+     "zh": "我读得懂学校“世界文化日”的通知，也认得“零下”“冰”“英语”“橄榄球”这些词。",
+     "en": "I can read a school notice about World Culture Day, and I know words such as 零下, 冰, 英语 and 橄榄球."
+    },
+    {
+     "zh": "我会看一张表，用“比”“没有……那么……”“跟……一样”比一比两个城市。",
+     "en": "I can compare two cities from a table with 比, 没有……那么…… and 跟……一样."
+    },
+    {
+     "zh": "我会用中文说清楚一样澳大利亚的东西，让中国朋友明白。",
+     "en": "I can explain an Australian thing in Chinese so that a Chinese friend understands."
+    },
+    {
+     "zh": "我会给笔友回信，有称呼、问好、正文、祝愿、名字和日期。",
+     "en": "I can reply to a penfriend with a greeting line, hello, body, closing wish, name and date."
+    },
+    {
+     "zh": "我会背《回乡偶书》。",
+     "en": "I can recite 回乡偶书."
+    }
+   ]
+  },
+  {
+   "path": "take_home.tracks[0].days[1].task_en",
+   "old": "Read the text aloud twice, then read Li Wen's email in item 10 aloud once, pausing at commas and full stops.",
+   "new": "Read the text aloud twice, then read Li Wen's letter in item 10 aloud once, pausing at commas and full stops."
+  },
+  {
+   "path": "take_home.tracks[1].days[1]",
+   "old": {
+    "day": 2,
+    "task_zh": "读课文，把用“比”“最”“跟……一样”“越……越……”的句子画出来，一共有几句？",
+    "task_en": "Read the text and underline every sentence with 比, 最, 跟……一样 or 越……越……. How many are there?",
+    "purpose": "HF"
+   },
+   "new": {
+    "day": 2,
+    "task_zh": "读课文，把用“比”“最”“跟……一样”“越……越……”的句子画出来，一共有几句？再圈出“世界”“英语”“冰”“橄榄球”“差不多”，每个词读一读。",
+    "task_en": "Read the text and underline every sentence with 比, 最, 跟……一样 or 越……越……. How many are there? Then circle 世界, 英语, 冰, 橄榄球 and 差不多, and read each word aloud.",
+    "purpose": "HF"
+   }
+  },
+  {
+   "path": "take_home.tracks[1].days[4].task_en",
+   "old": "On a computer or phone, type Li Wen a short message (four or five sentences) with a pinyin keyboard: say you got her email, tell her one thing you did this week and ask her a new question. Before sending, fix any wrong characters, then write two of them and the right ones in your notebook.",
+   "new": "On a computer or phone, type Li Wen a short message (four or five sentences) with a pinyin keyboard: say you got her letter, tell her one thing you did this week and ask her a new question. Before sending, fix any wrong characters, then write two of them and the right ones in your notebook."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "一千",
+   "pinyin": "yìqiān",
+   "meaning_en": "one thousand",
+   "tier": "core"
+  },
+  {
+   "word": "十度",
+   "pinyin": "shí dù",
+   "meaning_en": "ten degrees (度 counts temperature)",
+   "tier": "core"
+  },
+  {
+   "word": "冰",
+   "pinyin": "bīng",
+   "meaning_en": "ice",
+   "tier": "core"
+  },
+  {
+   "word": "冰水",
+   "pinyin": "bīngshuǐ",
+   "meaning_en": "iced water",
+   "tier": "core"
+  },
+  {
+   "word": "中式",
+   "pinyin": "zhōngshì",
+   "meaning_en": "Chinese-style",
+   "tier": "core"
+  },
+  {
+   "word": "西式",
+   "pinyin": "xīshì",
+   "meaning_en": "Western-style",
+   "tier": "core"
+  },
+  {
+   "word": "橄榄油",
+   "pinyin": "gǎnlǎnyóu",
+   "meaning_en": "olive oil",
+   "tier": "core"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 4,
+   "id": "a",
+   "item": {
+    "kind": "listen_answer",
+    "prompt_zh": "听一听，猜城市。老师说六个城市，每个说三句话，一句一句慢慢读。猜出来了就写下城市的名字，再写是听到第几句猜出来的。从框里选，有一个城市用不上。",
+    "prompt_en": "Listen and guess the city. Your teacher describes six cities in three sentences each, one sentence at a time. As soon as you know, write the name and which sentence gave it away. Choose from the box; one city is not used.",
+    "script_zh": [
+     "第一个：它是一个国家的首都。它不是那个国家最大的城市。那儿的人说英语，人口只有五十万左右。",
+     "第二个：它的冬天很长。那儿常常零下二十度，河上都是冰。晚上，大家穿上厚厚的衣服出来看冰灯。",
+     "第三个：它也是首都。它在北方，人口两千多万。很多人住在那儿，坐车去看长城。",
+     "第四个：它在海边，很大很热闹。海边有一个白色的歌剧院，全世界都知道。很多人以为它是首都，其实不是。",
+     "第五个：那儿的人说英语。城里有很多电车。那儿的人最爱看澳式橄榄球。",
+     "第六个：它也在海边。它的人口有两千多万，跟整个澳洲差不多。它是中国最大的城市。"
+    ],
+    "options": [
+     "上海",
+     "北京",
+     "广州",
+     "哈尔滨",
+     "堪培拉",
+     "悉尼",
+     "墨尔本"
+    ],
+    "questions_zh": [
+     "第一个城市：＿＿，第＿＿句",
+     "第二个城市：＿＿，第＿＿句",
+     "第三个城市：＿＿，第＿＿句",
+     "第四个城市：＿＿，第＿＿句",
+     "第五个城市：＿＿，第＿＿句",
+     "第六个城市：＿＿，第＿＿句"
+    ],
+    "answer": [
+     "堪培拉",
+     "哈尔滨",
+     "北京",
+     "悉尼",
+     "墨尔本",
+     "上海"
+    ],
+    "answer_note": {
+     "zh": "每人第几句猜出来不一样，猜对城市就可以。没用上的是广州。最后请一两个同学说一说，是哪个词帮他猜出来的，例如“冰灯”“歌剧院”“橄榄球”。",
+     "en": "Which sentence gives it away will differ from student to student; the city is what counts. The spare city is Guangzhou. Finish by asking one or two students which word told them, for example 冰灯, 歌剧院 or 橄榄球."
+    },
+    "stream": "core",
+    "purpose": "UL",
+    "skill": "听说",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC8C03",
+     "VC2LC6C03"
+    ],
+    "builds_on": "this unit item 4 (capitals and biggest cities), now recognised by ear from facts"
+   }
+  },
+  {
+   "after": 6,
+   "id": "b",
+   "item": {
+    "kind": "read_answer",
+    "prompt_zh": "世界文化日。读学校的通知，帮下面的同学想一想，回答问题。",
+    "prompt_en": "World Culture Day. Read the school notice, help the students below and answer the questions.",
+    "passages": [
+     {
+      "label_zh": "通知：世界文化日",
+      "zh": [
+       "星期五下午一点到三点，欢迎全校同学参加！",
+       "一号教室：学写汉字。王老师用汉语教，不说英语。",
+       "二号教室：学写汉字。李老师用英语教。",
+       "三号教室：中式点心，有包子和茶。",
+       "四号教室：西式点心，有面包和橄榄油。",
+       "运动场：一点半开始学打澳式橄榄球。如果外面到了三十度，就改到星期一早上。",
+       "图书馆门口有冰水，请带自己的水瓶。"
+      ]
+     }
+    ],
+    "questions_zh": [
+     "有一位新同学只会说英语。她想学写汉字，要去几号教室？",
+     "小东一点到学校。他想吃包子，也想学打橄榄球。他先去哪儿，再去哪儿？",
+     "大卫很渴，想喝冰水。他去哪儿喝？要带什么？",
+     "星期五下午三十四度。哪些同学这一天学不了？为什么？",
+     "从通知里找出三个带“式”的词。它们说的是什么？"
+    ],
+    "answer": [
+     "二号教室，因为李老师用英语教。",
+     "先去三号教室吃包子，一点半去运动场学打橄榄球。",
+     "去图书馆门口喝，要带自己的水瓶。",
+     "想学打橄榄球的同学，因为到了三十度，就改到星期一早上。",
+     "中式点心、西式点心、澳式橄榄球。“中式”是中国的样子，“西式”是西方的样子，“澳式”是澳大利亚的样子。"
+    ],
+    "answer_note": {
+     "zh": "第1小题要看出两个教室都学汉字，可是老师用的语言不一样。第4小题要把“三十四度”和通知里的“三十度”比一比。",
+     "en": "Q1: both rooms teach characters, but in different languages. Q4: compare 34 degrees with the 30 degrees in the notice."
+    },
+    "stream": "core",
+    "purpose": "UR",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC6C03",
+     "VC2LC8C03"
+    ],
+    "builds_on": "the 课文 (汉语 and 英语, 澳式橄榄球, 度); a school notice to act on"
+   }
+  },
+  {
+   "after": 9,
+   "id": "c",
+   "item": {
+    "kind": "read_answer",
+    "prompt_zh": "一个词不对。下面六句话，每句都有一个词写错了，意思就不对了。找出这个词，把整句话改对，写下来。",
+    "prompt_en": "One word is wrong. In each of these six sentences one word is wrong, so the sentence is not true or makes no sense. Find it and write the whole sentence correctly.",
+    "questions_zh": [
+     "中国有十四亿人，澳洲只有两千多人。",
+     "哈尔滨的冬天很热，河上都是冰。",
+     "在悉尼，一月是夏天，外面常常零下二十六度。",
+     "外婆不会说英语，所以我跟她说英语。",
+     "澳式橄榄球是长的，足球是圆的，两种球的样子一样。",
+     "从北京到上海有一千三百公里，坐高铁比开车慢得多。"
+    ],
+    "answer": [
+     "中国有十四亿人，澳洲只有两千多万人。",
+     "哈尔滨的冬天很冷，河上都是冰。",
+     "在悉尼，一月是夏天，外面常常二十六度。",
+     "外婆不会说英语，所以我跟她说汉语。",
+     "澳式橄榄球是长的，足球是圆的，两种球的样子不一样。",
+     "从北京到上海有一千三百公里，坐高铁比开车快得多。"
+    ],
+    "answer_note": {
+     "zh": "第1小题错在“千”和“万”：两千多人只是一所大学校的人数。第3小题去掉“零下”就对了。第4小题说“中文”也对。",
+     "en": "Q1 turns on 千 and 万: two thousand or so is only a big school. Q3: take out 零下. Q4: 中文 is also right."
+    },
+    "stream": "core",
+    "purpose": "FW",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC8U02",
+     "VC2LC6U02"
+    ],
+    "builds_on": "this unit item 1 (big numbers), item 8 and item 9 (temperatures); reading for sense, word by word"
+   }
+  },
+  {
+   "after": 13,
+   "id": "d",
+   "item": {
+    "kind": "ask_answer",
+    "prompt_zh": "两个家，两种习惯？两个人一组，互相问下面的问题，记下对方的回答。然后告诉全班两句话：一句说两家什么差不多，一句说什么不一样。",
+    "prompt_en": "Two homes, two sets of habits? In pairs, ask each other the questions below and note the answers. Then tell the class two things: one that is much the same in your two homes and one that is different.",
+    "questions_zh": [
+     "你家的早饭是中式的还是西式的？常常吃什么？",
+     "你家做菜用橄榄油吗？还用什么油？",
+     "天气很热的时候，你喝冰水还是热水？家里的大人呢？",
+     "外面多少度的时候，你会觉得冷？"
+    ],
+    "answer": [
+     "星期一到星期五吃西式的，面包和牛奶。星期天奶奶做中式的，有包子和鸡蛋。",
+     "用，做西式的菜用橄榄油，做中式的用别的油。",
+     "我喝冰水。爷爷不喝，他说喝热水对身体好。",
+     "十度左右我就觉得冷了。",
+     "告诉全班：我们两家的早饭差不多，都常常吃面包。可是我爱喝冰水，他爱喝热水，跟我不一样。"
+    ],
+    "answer_note": {
+     "zh": "参考答案，答案各人不一样，每家的习惯都好。听两点：说一样的时候用“差不多”或者“跟……一样”；说不一样的时候两家都说到了。",
+     "en": "Sample answers; answers vary, and no home's habits are better than another's. Listen for 差不多 or 跟……一样 for what is the same, and for both homes being mentioned when something differs."
+    },
+    "stream": "core",
+    "purpose": "SI",
+    "skill": "听说",
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC6C01",
+     "VC2LC8C01"
+    ],
+    "builds_on": "the notice about World Culture Day (中式, 西式, 冰水) and the comparison patterns of the unit"
+   }
+  }
+ ],
+ "approve_support": [],
+ "notes": [
+  "课文: northern winter now has 零下二十度 and 河上都是冰; the Chinese classmates have never heard of 澳式橄榄球; Xiaohong's mother says 世界很大，可是人在哪儿都差不多. To stay inside the length window two lines were tightened and the closing 我很喜欢这样 was dropped. All facts the exercises use are unchanged.",
+  "4 new items (18 to 22), two 听说 and two 读写, one open (two homes). No picture needed.",
+  "百 is not on this unit's frozen list; it stays supported here. 千 has the row 一千.",
+  "度 has the row 十度 because it does not stand alone; 冰 does.",
+  "English now matches the Chinese: 信 is a letter, not an email (three exercise and take-home lines); culture box: Shanghai is in the east.",
+  "The listening item's note said 第3题 for its own question 3; now 第3小题."
+ ]
+}

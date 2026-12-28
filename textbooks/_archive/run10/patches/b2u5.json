@@ -1,0 +1,259 @@
+{
+ "unit": "B2U5",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[2]",
+   "old": "我家在墨尔本。墨尔本是一个大城市，在澳大利亚的东南边。",
+   "new": "我家在墨尔本。墨尔本是一个大城市，在澳大利亚的东南边。悉尼在墨尔本的东北边，也是一个大城市。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[2]",
+   "old": "Wǒ jiā zài Mò'ěrběn. Mò'ěrběn shì yí gè dà chéngshì, zài Àodàlìyà de dōngnánbian.",
+   "new": "Wǒ jiā zài Mò'ěrběn. Mò'ěrběn shì yí gè dà chéngshì, zài Àodàlìyà de dōngnánbian. Xīní zài Mò'ěrběn de dōngběibian, yě shì yí gè dà chéngshì."
+  },
+  {
+   "path": "extension.reading.paragraphs_zh[5]",
+   "old": "东边是一条大街，大街上人很多，车也很多。",
+   "new": "东边是一条大街，街上有很多大楼，车也很多。"
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[5]",
+   "old": "Dōngbian shì yì tiáo dàjiē, dàjiē shang rén hěn duō, chē yě hěn duō.",
+   "new": "Dōngbian shì yì tiáo dàjiē, jiē shang yǒu hěn duō dàlóu, chē yě hěn duō."
+  },
+  {
+   "path": "exercises.items[5].prompt_en",
+   "old": "Write the measure word for each place in the picture. Why does English need no word here?",
+   "new": "Write the measure word for each thing. Why does English need no word here?"
+  },
+  {
+   "path": "exercises.items[5].prompt_zh",
+   "old": "看图，填一填：一＿＿街。",
+   "new": "填一填：一＿＿街。"
+  },
+  {
+   "path": "exercises.items[5].stem_zh[4]",
+   "old": "一＿＿山",
+   "new": "一＿＿花"
+  },
+  {
+   "path": "exercises.items[5].answer[4]",
+   "old": "座",
+   "new": "朵"
+  },
+  {
+   "path": "exercises.items[5].answer_note",
+   "old": {
+    "zh": "长的东西，比如街、河，用“条”；山用“座”。",
+    "en": "Long things such as streets and rivers take 条; a mountain takes 座. English says \"a street\" with no measure word."
+   },
+   "new": {
+    "zh": "长的东西，比如街、河，用“条”；花用“朵”。",
+    "en": "Long things such as streets and rivers take 条; a flower takes 朵. English says \"a street\" with no measure word."
+   }
+  },
+  {
+   "path": "i_can.statements",
+   "old": [
+    {
+     "zh": "我会说“学校在我家的北边”“大海离我家不远”。",
+     "en": "I can say where places are and how far."
+    },
+    {
+     "zh": "我会看地图说怎么走：往前走、往左走、往右走，也会跟着同学说的走。",
+     "en": "I can give directions on a map and follow someone else's."
+    },
+    {
+     "zh": "我会说去一个地方要多长时间：走路要十分钟。",
+     "en": "I can say how long it takes to get somewhere."
+    },
+    {
+     "zh": "我会说我们的学校在布努隆（Bunurong）人的土地上。",
+     "en": "I can name the Country our school is on."
+    },
+    {
+     "zh": "我会用英文说：中文先说地方，再说哪一边。",
+     "en": "I can explain the Chinese order of place and direction."
+    },
+    {
+     "zh": "我会读《望天门山》。",
+     "en": "I can recite \"Gazing at Tianmen Mountain\"."
+    }
+   ],
+   "new": [
+    {
+     "zh": "我会说“学校在我家的北边”“大海离我家不远”。",
+     "en": "I can say where places are and how far."
+    },
+    {
+     "zh": "我会看地图说怎么走：往前走、往左走、往右走，也会跟着同学说的走。",
+     "en": "I can give directions on a map and follow someone else's."
+    },
+    {
+     "zh": "我会说去一个地方要多长时间：走路要十分钟。",
+     "en": "I can say how long it takes to get somewhere."
+    },
+    {
+     "zh": "我看得懂“澳大利亚　悉尼　北街八号　三楼”，知道那是哪儿。",
+     "en": "I can read an address such as 澳大利亚　悉尼　北街八号　三楼 and say where it is."
+    },
+    {
+     "zh": "我会说我们的学校在布努隆（Bunurong）人的土地上。",
+     "en": "I can name the Country our school is on."
+    },
+    {
+     "zh": "我会用英文说：中文先说地方，再说哪一边。",
+     "en": "I can explain the Chinese order of place and direction."
+    },
+    {
+     "zh": "我会读《望天门山》。",
+     "en": "I can recite \"Gazing at Tianmen Mountain\"."
+    }
+   ]
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "用“离”写三句：家里的人每天去的地方，离家远不远？“爸爸上班的地方离家很远。”",
+   "new": "读课文，圈出“澳大利亚”“悉尼”“房子”“大楼”“分钟”，再读一遍。然后用“离”写一句：家里的人每天去的地方，离家远不远？"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Write three sentences with 离 about the places people at home go each day: 爸爸上班的地方离家很远。",
+   "new": "Read the text, circle 澳大利亚, 悉尼, 房子, 大楼 and 分钟, and read them again. Then write one sentence with 离: is the place someone at home goes to each day far from home?"
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "东南边",
+   "pinyin": "dōngnánbian",
+   "meaning_en": "the south-east",
+   "tier": "core"
+  },
+  {
+   "word": "东北边",
+   "pinyin": "dōngběibian",
+   "meaning_en": "the north-east",
+   "tier": "core"
+  },
+  {
+   "word": "几楼",
+   "pinyin": "jǐ lóu",
+   "meaning_en": "which floor",
+   "tier": "core"
+  },
+  {
+   "word": "号",
+   "pinyin": "hào",
+   "meaning_en": "number (in an address)",
+   "tier": "L"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 7,
+   "id": "post",
+   "item": {
+    "kind": "read_answer",
+    "label_zh": "五张画送给谁？",
+    "prompt_zh": "新年到了，我画了五张画，要送给五个人。画的后面写着他们住的地方。读一读：每张画送给谁？",
+    "prompt_pinyin": "Xīnnián dào le, wǒ huà le wǔ zhāng huà, yào sòng gěi wǔ gè rén. Huà de hòumiàn xiě zhe tāmen zhù de dìfang. Dú yi dú: měi zhāng huà sòng gěi shéi?",
+    "prompt_en": "I have made five New Year pictures to post, with an address on the back of each. Read about the five people, then the addresses. Who gets each picture? Then look at the addresses again: which comes first in Chinese, the big place or the small one?",
+    "passages": [
+     {
+      "label_zh": "五个人住在哪儿？",
+      "zh": [
+       "外婆住在悉尼的大楼里，家在三楼。",
+       "阿姨也住在那个大楼里，她家在外婆家的楼上。",
+       "方方住在墨尔本的一个小房子里。",
+       "中文老师也住在墨尔本，家在大楼的一楼。",
+       "爷爷的朋友住在中国的首都，离我们很远。"
+      ]
+     },
+     {
+      "label_zh": "画的后面写着什么？",
+      "zh": [
+       "画一：澳大利亚　墨尔本　公园街十二号　一楼",
+       "画二：澳大利亚　悉尼　北街八号　六楼",
+       "画三：中国　北京　东大街十号　二楼",
+       "画四：澳大利亚　墨尔本　公园街二号",
+       "画五：澳大利亚　悉尼　北街八号　三楼"
+      ]
+     }
+    ],
+    "questions_zh": [
+     "画一送给谁？",
+     "画二送给谁？",
+     "画三送给谁？",
+     "画四送给谁？",
+     "画五送给谁？",
+     "先写大的地方，还是先写小的地方？"
+    ],
+    "answer": [
+     "中文老师",
+     "阿姨",
+     "爷爷的朋友",
+     "方方",
+     "外婆",
+     "先写大的地方。"
+    ],
+    "answer_note": {
+     "zh": "画二和画五只有“几楼”不一样：阿姨家在外婆家的楼上，所以是六楼。画四没有写几楼，因为方方住的是小房子。中文先写国家，再写城市、街、几号、几楼。",
+     "en": "Pictures 2 and 5 differ only in the floor: the aunt lives upstairs from Grandma, so hers is the sixth floor. Picture 4 has no floor because Fangfang lives in a house. Chinese addresses run from big to small (country, city, street, number, floor), the opposite of English: the same order as 澳大利亚的墨尔本 in item 7."
+    },
+    "purpose": "UR",
+    "skill": "读写",
+    "response_ui": "blank",
+    "stream": "core"
+   },
+   "map": {
+    "codes": [
+     "VC2LC4C03",
+     "VC2LC4U03"
+    ],
+    "builds_on": "this unit item 7 (the big place comes before the small one)"
+   }
+  },
+  {
+   "after": 8,
+   "id": "home",
+   "item": {
+    "kind": "speak",
+    "label_zh": "大楼还是房子？",
+    "prompt_zh": "你们家要换新家了。一个人读新家一，一个人读新家二，再说一说：你想住哪一个？",
+    "prompt_pinyin": "Nǐmen jiā yào huàn xīn jiā le. Yí gè rén dú xīn jiā yī, yí gè rén dú xīn jiā èr, zài shuō yi shuō: nǐ xiǎng zhù nǎ yí gè?",
+    "prompt_en": "Your family is moving, and there are two homes to choose from. Partner A reads out home 1, partner B reads out home 2. Then each say which one you would choose, one good thing about it and one thing that is not so good. You may disagree.",
+    "stem_zh": [
+     "新家一：在悉尼的大楼里，是八楼。离学校很近，走路五分钟就到。离公园很远，开车要半个小时。",
+     "新家二：在墨尔本，是一个小房子，房子外面有花。离海边很近，走路十分钟就到。离学校很远，坐车要四十分钟。",
+     "我想住新家＿＿，因为那里离＿＿很近。",
+     "可是离＿＿很远，＿＿要＿＿。"
+    ],
+    "answer": [
+     "我想住新家一，因为那里离学校很近。可是离公园很远，开车要半个小时。",
+     "我想住新家二，因为那里离海边很近。可是离学校很远，坐车要四十分钟。"
+    ],
+    "answer_note": {
+     "zh": "参考答案。选哪一个都可以，说得出“近”和“远”就好。说得快的同学可以再说一句：喜欢住楼上，还是喜欢有花的房子？",
+     "en": "Sample answers. Either choice is right as long as the reasons come from the two descriptions. Quicker pairs add whether they like living upstairs or in a house with flowers."
+    },
+    "purpose": "SP",
+    "skill": "听说",
+    "response_ui": "none",
+    "stream": "core"
+   },
+   "map": {
+    "codes": [
+     "VC2LC4C02",
+     "VC2LC6C02"
+    ],
+    "builds_on": "this unit item 8 (how far and how long)"
+   }
+  }
+ ],
+ "notes": [
+  "Item 6: 一座山 replaced by 一朵花, because 座 is taught only in B2U6 and the item asks the child to write it; 朵 is a Book 1 character. \"看图\" taken out of the prompt: the unit has no picture there.",
+  "New items carry pinyin on the prompt only, like their neighbours in Book 2: an authored pinyin line would print over the taught characters too and give the reading practice away. Untaught characters still get their own reading.",
+  "take_home read_write day 2 was marked HF (find in the text) but asked for three written sentences; it now finds and reads recognise words and writes one 离 sentence.",
+  "First Nations names (Gadigal, Whadjuk Noongar, Larrakia, Bunurong, Wurundjeri Woi-wurrung, Boon Wurrung, Kulin) and their Chinese forms not touched."
+ ]
+}

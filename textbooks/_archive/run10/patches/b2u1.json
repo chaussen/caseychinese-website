@@ -1,0 +1,284 @@
+{
+ "unit": "B2U1",
+ "set": [
+  {
+   "path": "text.paragraphs_zh[7]",
+   "old": "回到家里，我先写老师布置的汉字作业，然后看一本新书。",
+   "new": "回到家里，桌子上有水果，是妈妈给我留的。我先写老师布置的汉字作业，然后看一本新书。新书是爸爸昨天给我的。"
+  },
+  {
+   "path": "text.paragraphs_pinyin[7]",
+   "old": "Huídào jiā lǐ, wǒ xiān xiě lǎoshī bùzhì de Hànzì zuòyè, ránhòu kàn yì běn xīn shū.",
+   "new": "Huídào jiā lǐ, zhuōzi shàng yǒu shuǐguǒ, shì māma gěi wǒ liú de. Wǒ xiān xiě lǎoshī bùzhì de Hànzì zuòyè, ránhòu kàn yì běn xīn shū. Xīn shū shì bàba zuótiān gěi wǒ de."
+  },
+  {
+   "path": "exercises.items[1].script_zh[5]",
+   "old": "回到家里，我先写老师布置的汉字作业，然后看一本新书。",
+   "new": "回到家里，桌子上有水果，是妈妈给我留的。我先写老师布置的汉字作业，然后看一本新书。新书是爸爸昨天给我的。"
+  },
+  {
+   "path": "exercises.items[2].pairs[5]",
+   "old": {
+    "left": "现在",
+    "right": "xiànzài · now"
+   },
+   "new": {
+    "left": "昨天",
+    "right": "zuótiān · yesterday"
+   }
+  },
+  {
+   "path": "exercises.items[8].questions_zh",
+   "old": [
+    "明明几点上课？上课的时候，老师说什么？",
+    "午饭以后，明明做什么？",
+    "回到家里，明明先做什么，然后做什么？",
+    "吃晚饭的时候，爸爸问明明什么？",
+    "明天是星期几？明明早上去哪儿？"
+   ],
+   "new": [
+    "明明几点上课？上课的时候，老师说什么？",
+    "午饭以后，明明做什么？",
+    "明明回到家里，桌子上有什么？是谁给他留的？",
+    "明明先写什么，然后看什么？",
+    "吃晚饭的时候，爸爸问明明什么？",
+    "明天是星期几？明明早上去哪儿？"
+   ]
+  },
+  {
+   "path": "exercises.items[8].answer",
+   "old": [
+    "八点四十五分上课。老师说：“同学们，早上好！”",
+    "他和同学在外面走一走。",
+    "先写老师布置的汉字作业，然后看一本新书。",
+    "今天在学校做什么了？",
+    "星期六。他去中文学校。"
+   ],
+   "new": [
+    "八点四十五分上课。老师说：“同学们，早上好！”",
+    "他和同学在外面走一走。",
+    "有水果，是妈妈给他留的。",
+    "他先写汉字作业，然后看爸爸昨天给他的新书。",
+    "今天在学校做什么了？",
+    "星期六。他去中文学校。"
+   ]
+  },
+  {
+   "path": "extension.reading.paragraphs_pinyin[4]",
+   "old": "Xiàwǔ, wǒ zài shìpín lǐ gěi nǎinai kàn wǒ de Zhōngwén shū. Tā shuō: “Míngmíng de zì, yì tiān bǐ yì tiān hǎo!”",
+   "new": "Xiàwǔ, wǒ zài shìpín lǐ gěi nǎinai kàn wǒ de Zhōngwén shū. Tā shuō: “Míngming de zì, yì tiān bǐ yì tiān hǎo!”"
+  },
+  {
+   "path": "vocabulary.rows[44].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "vocabulary.rows[49].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "vocabulary.rows[58].tier",
+   "old": "L",
+   "new": "core"
+  },
+  {
+   "path": "vocabulary.rows[58].meaning_en",
+   "old": "to set (homework)",
+   "new": "to leave (something for someone); to stay behind"
+  },
+  {
+   "path": "i_can.statements",
+   "old": [
+    {
+     "zh": "我会说几点几分：六点半、八点四十五分、两点。",
+     "en": "I can say a time to the minute."
+    },
+    {
+     "zh": "我会说时间在前面、事情在后面：我七点半吃早饭。",
+     "en": "I can put the time before the action."
+    },
+    {
+     "zh": "我会用“先……然后……”说我的一天，说六件事。",
+     "en": "I can tell my day in six events, in order."
+    },
+    {
+     "zh": "我会回答同学问我的“几点”。",
+     "en": "I can answer a classmate's 几点 question about my day."
+    },
+    {
+     "zh": "我会说“早”“晚”“时”里为什么都有“日”。",
+     "en": "I can say why 早, 晚 and 时 all have 日 in them."
+    },
+    {
+     "zh": "我会读《长歌行》。",
+     "en": "I can recite \"A Long Song\"."
+    }
+   ],
+   "new": [
+    {
+     "zh": "我会说几点几分：六点半、八点四十五分、两点。",
+     "en": "I can say a time to the minute."
+    },
+    {
+     "zh": "我会说时间在前面、事情在后面：我七点半吃早饭。",
+     "en": "I can put the time before the action."
+    },
+    {
+     "zh": "我会用“先……然后……”说我的一天，说六件事。",
+     "en": "I can tell my day in six events, in order."
+    },
+    {
+     "zh": "我会回答同学问我的“几点”。",
+     "en": "I can answer a classmate's 几点 question about my day."
+    },
+    {
+     "zh": "我认得说时间的词：昨天、现在、已经、先、然后、从。",
+     "en": "I can read these time words: 昨天 (yesterday), 现在 (now), 已经 (already), 先 (first), 然后 (then) and 从 (from)."
+    },
+    {
+     "zh": "我会说“早”“晚”“时”里为什么都有“日”。",
+     "en": "I can say why 早, 晚 and 时 all have 日 in them."
+    },
+    {
+     "zh": "我会读《长歌行》。",
+     "en": "I can recite \"A Long Song\"."
+    }
+   ]
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_zh",
+   "old": "写三张卡：刷牙、吃早饭、上学。请家里的一个人把卡打乱，你排一排，再用“先……然后……”说一说。",
+   "new": "读课文，圈出“洗脸”“放学”“从”“留”“布置”“已经”，读给家里的一个人听。再选两个词，用它们说一说你自己的一天。"
+  },
+  {
+   "path": "take_home.tracks[1].days[1].task_en",
+   "old": "Write three cards: 刷牙, 吃早饭 and 上学. Someone at home mixes them up; you put them in order and say the sequence with 先……然后…….",
+   "new": "Read the text and circle 洗脸, 放学, 从, 留, 布置 and 已经. Read them aloud to someone at home. Then choose two of the words and use them to tell something about your own day."
+  }
+ ],
+ "add_rows": [
+  {
+   "word": "布置",
+   "pinyin": "bùzhì",
+   "meaning_en": "to set (homework); to arrange (a room)",
+   "tier": "core"
+  }
+ ],
+ "add_items": [
+  {
+   "after": 11,
+   "id": "reply",
+   "item": {
+    "kind": "speak",
+    "label_zh": "回答奶奶",
+    "prompt_zh": "第11题里，奶奶问了两个问题。现在你来回答奶奶，也说一说你的昨天和今天。",
+    "prompt_pinyin": "Dì-11 tí lǐ, nǎinai wèn le liǎng gè wèntí. Xiànzài nǐ lái huídá nǎinai, yě shuō yi shuō nǐ de zuótiān hé jīntiān.",
+    "prompt_en": "In item 11 Grandma ended her message with two questions. Now answer her: tell her what time it is here, what you have already done today and what you did yesterday. Your partner plays Grandma, listens, and tells you one thing they heard. Then swap.",
+    "stem_zh": [
+     "奶奶，您好！我是＿＿。",
+     "我们这里现在是＿＿点。",
+     "我已经＿＿了，还没＿＿。",
+     "昨天我＿＿。今天我先＿＿，然后＿＿。",
+     "奶奶，您今天＿＿点睡觉？"
+    ],
+    "stem_pinyin": [
+     "Nǎinai, nín hǎo! Wǒ shì ＿＿.",
+     "Wǒmen zhèlǐ xiànzài shì ＿＿ diǎn.",
+     "Wǒ yǐjīng ＿＿ le, hái méi ＿＿.",
+     "Zuótiān wǒ ＿＿. Jīntiān wǒ xiān ＿＿, ránhòu ＿＿.",
+     "Nǎinai, nín jīntiān ＿＿ diǎn shuìjiào?"
+    ],
+    "answer": [
+     "奶奶，您好！我是小红。",
+     "我们这里现在是上午十点。",
+     "我已经吃早饭了，还没吃午饭。",
+     "昨天我看了一本新书。今天我先去中文学校，然后和妈妈一起做晚饭。",
+     "奶奶，您今天几点睡觉？"
+    ],
+    "answer_note": {
+     "zh": "参考答案。奶奶那里是早上七点，我们这里是九点或者十点。听的同学说一件听到的事，比如：“你昨天看了一本新书。”",
+     "en": "Sample answers. It is 7:00 at Grandma’s, so it is 9:00 or 10:00 here (see item 11). The listener reports one thing in Chinese, e.g. 你昨天看了一本新书。 已经……了 is for things that are done, 还没…… for things still to do."
+    },
+    "stream": "core",
+    "purpose": "SP",
+    "skill": "听说",
+    "follows": 11,
+    "response_ui": "none"
+   },
+   "map": {
+    "codes": [
+     "VC2LC4C02",
+     "VC2LC4C05"
+    ],
+    "builds_on": "this unit item 11 (Grandma’s message and the time difference) and item 8 (先……然后……)"
+   }
+  },
+  {
+   "after": 12,
+   "id": "late",
+   "item": {
+    "kind": "read_answer",
+    "label_zh": "小红的作业在哪儿？",
+    "prompt_zh": "读一读，算一算：小红几点到学校？",
+    "prompt_pinyin": "Dú yi dú, suàn yi suàn: Xiǎohóng jǐ diǎn dào xuéxiào?",
+    "prompt_en": "Xiaohong is having a bad morning. Read the story and work out the time at each step.",
+    "passages": [
+     {
+      "label_zh": "小红的早上",
+      "zh": [
+       "昨天晚上，小红十点才睡觉。今天早上她起床的时候，已经七点半了！",
+       "她先刷牙、洗脸，用了十分钟。然后她吃早饭，用了二十分钟。从家走到学校，要半个小时。",
+       "到了学校门口，小红打开书包看一看。老师昨天布置的作业没放在书包里，还留在家里的桌子上！",
+       "学校八点四十五分上课。"
+      ]
+     }
+    ],
+    "questions_zh": [
+     "小红洗了脸，是几点？",
+     "她吃了早饭，是几点？",
+     "她走到学校门口，是几点？上课了没有？",
+     "她的作业现在在哪儿？",
+     "小红走回家，再走到学校，是几点？上课了没有？"
+    ],
+    "questions_pinyin": [
+     "Xiǎohóng xǐ le liǎn, shì jǐ diǎn?",
+     "Tā chī le zǎofàn, shì jǐ diǎn?",
+     "Tā zǒu dào xuéxiào ménkǒu, shì jǐ diǎn? Shàngkè le méiyǒu?",
+     "Tā de zuòyè xiànzài zài nǎr?",
+     "Xiǎohóng zǒu huí jiā, zài zǒu dào xuéxiào, shì jǐ diǎn? Shàngkè le méiyǒu?"
+    ],
+    "answer": [
+     "七点四十分。",
+     "八点。",
+     "八点半。还没上课。",
+     "留在家里的桌子上。",
+     "九点半。已经上课了。"
+    ],
+    "answer_note": {
+     "zh": "七点半，加十分钟，加二十分钟，加半个小时，是八点半。走回家要半个小时，再走到学校又要半个小时，所以是九点半。读完以后，可以问一问：今天晚上睡觉以前，小红可以先做什么？",
+     "en": "7:30 + 10 minutes + 20 minutes + half an hour = 8:30. Home again takes half an hour and back to school another half, so 9:30. 留在家里 means left behind at home. If there is time, ask what Xiaohong could do tonight before bed so that it does not happen again."
+    },
+    "stream": "core",
+    "purpose": "UR",
+    "skill": "读写",
+    "response_ui": "blank"
+   },
+   "map": {
+    "codes": [
+     "VC2LC4C03",
+     "VC2LC4U02"
+    ],
+    "builds_on": "this unit item 6 (writing clock times) and item 10 (reading about another person’s day)"
+   }
+  }
+ ],
+ "approve_support": [],
+ "notes": [
+  "课文 paragraph 8: 桌子上有水果，是妈妈给我留的 (留) and 新书是爸爸昨天给我的 (昨) are new; item 2 script and item 9 follow. Item 9 has one more question (what Mum left on the table), 6 in all.",
+  "Item 3: the pair 现在 gave its own answer away (在 prints with pinyin); it is now 昨天, zuótiān, yesterday, still the pair without a picture.",
+  "布 hangs on 布置 (布置作业), the word the text already used; 置 stays supported.",
+  "pedagogy_check D14-C on review.find_task is old and right as it is: this is the first unit of Book 2, so the task looks back at Book 1."
+ ]
+}

@@ -82,16 +82,19 @@ def main():
     row('B4 at least 3 authentic text types (declared text_type)', na>=3, f"{na}: "+', '.join(sorted({x['ttype'] for x in m[4] if x['ttype'] in AUTH})))
     ob=[sum(x['open'] for x in m[b])/sum(x['n'] for x in m[b]) for b in (1,2,3,4)]
     row("open share non-decreasing B1→B4", all(ob[i]<=ob[i+1]+1e-9 for i in range(3)), ' → '.join(f"{x:.0%}" for x in ob))
+    # 把 after a number, 这, 那, 几 or 哪 is a measure word (一把伞), not the 把 sentence
+    MW=re.compile(r'(?<=[一二两三四五六七八九十几这那哪])把')
     # grammar: exercise relies on a registry pattern that no 课文 at or before this unit contains
     gl=[]
     if REG:
         seq=[(b,i+1) for b in (1,2,3,4) for i in range(8)]
         seen={p['pattern']:None for p in REG['patterns']}
         for (b,un) in seq:
-            u=data[b][un-1]; ts=text_str(text_of(u))
+            u=data[b][un-1]; ts=MW.sub('',text_str(text_of(u)))
             for p in REG['patterns']:
                 if seen[p['pattern']] is None and all(k in ts for k in p['match']): seen[p['pattern']]=(b,un)
             for n,s in ex_strs(u):
+                s=MW.sub('',s)
                 for p in REG['patterns']:
                     if all(s.count(k)>=p.get('min_count',1) for k in p['match']):
                         f=seen[p['pattern']]
