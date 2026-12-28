@@ -23,7 +23,8 @@ Needs pypinyin (candidate readings per character, nothing else).
 import re
 from pypinyin import pinyin as _pinyin, Style
 
-HANRE = re.compile(r'[一-鿿]')
+# a glyph that is only a character part (亻 犭 艹 ...) is named in the text, it has no reading of its own (round 10)
+HANRE = re.compile(r'(?![亻氵扌艹讠饣钅纟忄礻衤犭辶阝刂冫丷灬罒宀冖匚冂凵勹彳夂廾彐癶疒虍豸隹聿殳旡舛匕亠丨丿乛乚亅丶㐅囗爫厶朩])[一-鿿]')
 _TONE = {}
 for _b, _m in {'a': 'āáǎà', 'e': 'ēéěè', 'i': 'īíǐì', 'o': 'ōóǒò',
                'u': 'ūúǔù', 'ü': 'ǖǘǚǜ'}.items():
@@ -113,7 +114,7 @@ def align(zh, py):
 # Verbs that take the V一V (try-it) reduplication. 一X一X with a measure word
 # (一步一步, 一本一本) is NOT this pattern and takes ordinary sandhi.
 REDUP_VERBS = set('说找选写答问听填想读连画看数排指走动比圈跑跳打聊搜拜唱换尝试查记刷游踢笑改聚歇念认背练猜讲演'
-                  '描算放涂摸拍闻摆拼洗剪贴量抄擦搭摇等')  # run 5: 描一描, 算一算, 放一放, 涂一涂 …
+                  '描算放涂摸拍闻摆拼洗剪贴量抄擦搭摇等叫玩学演送接谈议评核改整理帮戴穿')  # run 5: 描一描, 算一算, 放一放, 涂一涂 …
 
 
 def _with_tone(base, tone, cap):
