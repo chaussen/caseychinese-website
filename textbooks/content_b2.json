@@ -573,13 +573,13 @@
          "en": "Say it: what does your family eat at New Year?"
         },
         {
-         "zh": "问一问同学：你爱吃米，还是爱吃面？",
+         "zh": "问一问同学：你爱吃米饭，还是爱吃面？",
          "en": "Ask a classmate: do you like rice or noodles better?"
         }
        ],
        "find_task": {
-        "zh": "在第一本书学过的字里找一找：哪个字里有“日”？（提示：想想“明明”的“明”！）圈出来，读一遍。",
-        "en": "Look back at the characters you learned in Book 1: which one has 日 in it? (Hint: think of 明 in 明明!) Circle it and read it out."
+        "zh": "在第一本书学过的字里找一找：哪些字里有“日”？（提示：想想“明明”的“明”！）圈出来，读一遍。",
+        "en": "Look back at the characters you learned in Book 1: which ones have 日 in them? (Hint: think of 明 in 明明!) Circle them and read them out."
        },
        "recycle_words": [],
        "recycle_pinyin": [],
@@ -754,7 +754,7 @@
          "example_sentence": {
           "zh": "王老师每天都很早到学校。",
           "pinyin": "Wáng lǎoshī měi tiān dōu hěn zǎo dào xuéxiào.",
-          "en": "Ms Wang gets here very early every day."
+          "en": "Ms Wang gets to school very early every day."
          },
          "status": "W"
         },
@@ -913,7 +913,7 @@
           {
            "word": "十分",
            "pinyin": "shí fēn",
-           "meaning_en": "quite; very (formal)"
+           "meaning_en": "ten minutes, as in 九点十分; also: very"
           },
           {
            "word": "分开",
@@ -1255,7 +1255,7 @@
         {
          "word": "十分",
          "pinyin": "shí fēn",
-         "meaning_en": "quite; very (formal)",
+         "meaning_en": "ten minutes (九点十分, ten past nine); also: very",
          "tier": "core"
         },
         {
@@ -1532,7 +1532,7 @@
         },
         {
          "zh": "说一说：明明的一天和你的，有什么不一样的地方？",
-         "en": "Say it out loud: is your day like Mingming's or not?"
+         "en": "Say it out loud: what is different between Mingming's day and yours?"
         }
        ]
       },
@@ -1616,7 +1616,7 @@
          "n": 1,
          "kind": "listen_point",
          "label_zh": "听一听，指一指",
-         "prompt_zh": "听一听，指一指：老师说的是哪个钟？",
+         "prompt_zh": "听一听，指一指：老师说的是哪个钟？再用你的纸钟做一做。",
          "prompt_en": "Your teacher calls out a time. Point to the clock that shows it. Then set your paper clock to the time.",
          "script_zh": [
           "六点半",
@@ -1643,7 +1643,7 @@
           "E 2:00"
          ],
          "answer_note": {
-          "zh": "老师说一个时间，学生指钟，再在自己的纸钟上拨出这个时间。7:30、9:15、4:45 是干扰项，录音里没有读到。",
+          "zh": "老师说一个时间，学生指钟，再在自己的纸钟上拨出这个时间。7:30、9:15、4:45 是干扰项，老师不读。",
           "en": "Call each time twice. Children point, then set their paper clocks. 7:30, 9:15 and 4:45 are not called. Listen for 两点, not 二点."
          },
          "stream": "core",
@@ -1699,7 +1699,7 @@
          "n": 3,
          "kind": "match",
          "label_zh": "太阳在哪儿？",
-         "prompt_zh": "连一连：太阳在哪儿？是什么时候？",
+         "prompt_zh": "连一连：这个词怎么读？这个时候，太阳在哪儿？",
          "prompt_en": "Match each word to its Pinyin and to the sun picture (1 sun just up, 2 sun climbing, 3 sun overhead, 4 sun going down, 5 moon and stars). The last pair has no picture.",
          "pairs": [
           {
@@ -1917,8 +1917,8 @@
           "我们放学回家，先写汉字，然后看书。"
          ],
          "answer_note": {
-          "zh": "“先”说第一件事，“然后”“再”说下一件事。",
-          "en": "先 marks the first action, 然后 or 再 the next. The first sentence could also be 我先洗脸，然后刷牙: accept either order if the child can say why."
+          "zh": "“先”说第一件事，“然后”“再”说下一件事。先洗脸、先看书也可以，意思通就对。“她起床以后，先吃早饭，再去学校”也对。",
+          "en": "先 marks the first action, 然后 or 再 the next. Accept the other order where it makes sense (先洗脸，然后刷牙; 先看书，然后写汉字), and the subject before or after 起床以后 or 放学回家."
          },
          "stream": "core",
          "purpose": "FG",
@@ -2109,18 +2109,18 @@
           }
          ],
          "questions_zh": [
-          "小红洗了脸，是几点？",
-          "她吃了早饭，是几点？",
-          "她走到学校门口，是几点？上课了没有？",
+          "刷牙、洗脸以后，是几点了？",
+          "吃早饭以后，是几点了？",
+          "她走到学校门口的时候，是几点？上课了没有？",
           "她的作业现在在哪儿？",
-          "小红走回家，再走到学校，是几点？上课了没有？"
+          "小红走回家拿作业，再走到学校，是几点了？上课了没有？"
          ],
          "questions_pinyin": [
-          "Xiǎohóng xǐ le liǎn, shì jǐ diǎn?",
-          "Tā chī le zǎofàn, shì jǐ diǎn?",
-          "Tā zǒu dào xuéxiào ménkǒu, shì jǐ diǎn? Shàngkè le méiyǒu?",
+          "Shuāyá, xǐliǎn yǐhòu, shì jǐ diǎn le?",
+          "Chī zǎofàn yǐhòu, shì jǐ diǎn le?",
+          "Tā zǒu dào xuéxiào ménkǒu de shíhou, shì jǐ diǎn? Shàngkè le méiyǒu?",
           "Tā de zuòyè xiànzài zài nǎr?",
-          "Xiǎohóng zǒu huí jiā, zài zǒu dào xuéxiào, shì jǐ diǎn? Shàngkè le méiyǒu?"
+          "Xiǎohóng zǒu huí jiā ná zuòyè, zài zǒu dào xuéxiào, shì jǐ diǎn le? Shàngkè le méiyǒu?"
          ],
          "answer": [
           "七点四十分。",
@@ -2335,9 +2335,9 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "大家好！我叫小红。我来说一说我的一天。我每天早上七点起床。起床以后，我先刷牙洗脸，然后吃早饭。八点，我和明明一起去学校。上午我们上课。中午十二点半，我们吃午饭。下午三点半放学。回家以后，我先写汉字，再看书。晚上七点，我们一家人一起吃晚饭。九点，我上床睡觉。你呢？你几点睡觉？（同学问：你几点吃早饭？）我七点半吃早饭。",
-        "pinyin": "Dàjiā hǎo! Wǒ jiào Xiǎohóng. Wǒ lái shuō yi shuō wǒ de yì tiān. Wǒ měi tiān zǎoshang qī diǎn qǐchuáng. Qǐchuáng yǐhòu, wǒ xiān shuāyá xǐliǎn, ránhòu chī zǎofàn. Bā diǎn, wǒ hé Míngming yìqǐ qù xuéxiào. Shàngwǔ wǒmen shàngkè. Zhōngwǔ shí'èr diǎn bàn, wǒmen chī wǔfàn. Xiàwǔ sān diǎn bàn fàngxué. Huí jiā yǐhòu, wǒ xiān xiě Hànzì, zài kàn shū. Wǎnshang qī diǎn, wǒmen yì jiā rén yìqǐ chī wǎnfàn. Jiǔ diǎn, wǒ shàng chuáng shuìjiào. Nǐ ne? Nǐ jǐ diǎn shuìjiào? (Tóngxué wèn: nǐ jǐ diǎn chī zǎofàn?) Wǒ qī diǎn bàn chī zǎofàn.",
-        "en": "Hello, everyone! I'm Xiaohong. Let me tell you about my day. Every day I get up at seven. After I get up I brush my teeth and wash my face, then have breakfast. At eight Mingming and I go to school together. In the morning we have lessons. At half past twelve we have lunch. School ends at half past three. When I get home I write my characters first, then read. At seven in the evening my family has dinner together. At nine I go to bed. What about you? What time do you go to sleep? (A classmate asks: what time do you have breakfast?) I have breakfast at half past seven."
+        "zh": "大家好！我叫小红。我来说一说我的一天。我每天早上七点起床。起床以后，我先刷牙洗脸，然后吃早饭。八点，我去学校。上午我们上课。中午十二点半，我们吃午饭。下午三点半放学。回家以后，我先写汉字，再看书。晚上七点，我们一家人一起吃晚饭。九点，我上床睡觉。你呢？你几点睡觉？（同学问：你几点吃早饭？）我七点半吃早饭。",
+        "pinyin": "Dàjiā hǎo! Wǒ jiào Xiǎohóng. Wǒ lái shuō yi shuō wǒ de yì tiān. Wǒ měi tiān zǎoshang qī diǎn qǐchuáng. Qǐchuáng yǐhòu, wǒ xiān shuāyá xǐliǎn, ránhòu chī zǎofàn. Bā diǎn, wǒ qù xuéxiào. Shàngwǔ wǒmen shàngkè. Zhōngwǔ shí'èr diǎn bàn, wǒmen chī wǔfàn. Xiàwǔ sān diǎn bàn fàngxué. Huí jiā yǐhòu, wǒ xiān xiě Hànzì, zài kàn shū. Wǎnshang qī diǎn, wǒmen yìjiārén yìqǐ chī wǎnfàn. Jiǔ diǎn, wǒ shàng chuáng shuìjiào. Nǐ ne? Nǐ jǐ diǎn shuìjiào? (Tóngxué wèn: nǐ jǐ diǎn chī zǎofàn?) Wǒ qī diǎn bàn chī zǎofàn.",
+        "en": "Hello, everyone! I'm Xiaohong. Let me tell you about my day. Every day I get up at seven. After I get up I brush my teeth and wash my face, then have breakfast. At eight I go to school. In the morning we have lessons. At half past twelve we have lunch. School ends at half past three. When I get home I write my characters first, then read. At seven in the evening my family has dinner together. At nine I go to bed. What about you? What time do you go to sleep? (A classmate asks: what time do you have breakfast?) I have breakfast at half past seven."
        }
       },
       {
@@ -2410,7 +2410,7 @@
            "task_zh": "把这课写的《我的一天》说给家里人听。说完了，请他们问你两个“几点”的问题。",
            "task_en": "Tell your family the “My Day” piece you wrote in this unit. Then ask them to ask you two 几点 questions.",
            "purpose": "HP",
-           "task_pinyin": "Bǎ zhè kè xiě de 《Wǒ de Yì Tiān》 shuō gěi jiā lǐ rén tīng. Shuō wán le, qǐng tāmen wèn nǐ liǎng ge “jǐ diǎn” de wèntí."
+           "task_pinyin": "Bǎ zhè kè xiě de 《Wǒ de Yì Tiān》 shuō gěi jiā lǐ rén tīng. Shuō wán le, qǐng tāmen wèn nǐ liǎng gè “jǐ diǎn” de wèntí."
           }
          ]
         },
@@ -2584,9 +2584,9 @@
            "meaning_en": "to brush your teeth"
           },
           {
-           "word": "刷刷",
-           "pinyin": "shuāshuā",
-           "meaning_en": "brush-brush (the sound)"
+           "word": "牙刷",
+           "pinyin": "yáshuā",
+           "meaning_en": "a toothbrush"
           },
           {
            "word": "刷一刷",
@@ -2638,18 +2638,18 @@
          "今天我和中国的奶奶打视频电话了。她给我讲了她的一天。",
          "奶奶每天早上五点半起床。她先刷牙，再和爷爷到外面走一走，然后回家吃早饭。",
          "上午，奶奶看书、写中文字。中午十二点，她和爷爷吃午饭，吃完午饭在床上睡一个小时。",
-         "下午，我在视频里给奶奶看我的中文书。她说：“明明的字，一天比一天好！”",
-         "晚上六点，奶奶和我说话的时候，我们墨尔本这里已经八点了。我要刷牙、上床睡觉了。",
-         "奶奶说：“睡觉要早，起床也要早！”我也要早一点睡。"
+         "下午，奶奶和爷爷一起做晚饭。",
+         "晚上六点，奶奶和我说话的时候，我们墨尔本这里已经八点了。我给奶奶看我写的字。她说：“明明的字，一天比一天好！”",
+         "奶奶说：“睡觉要早，起床也要早！”我就去刷牙，上床睡觉了。"
         ],
         "paragraphs_pinyin": [
-         "Xīngqītiān Qíng",
+         "Xīngqītiān qíng",
          "Jīntiān wǒ hé Zhōngguó de nǎinai dǎ shìpín diànhuà le. Tā gěi wǒ jiǎng le tā de yì tiān.",
-         "Nǎinai měi tiān zǎoshang wǔ diǎn bàn qǐchuáng. Tā xiān shuāyá, zài hé yéye dào wàimian zǒu yi zǒu, ránhòu huíjiā chī zǎofàn.",
-         "Shàngwǔ, nǎinai kàn shū, xiě Zhōngwén zì. Zhōngwǔ shí’èr diǎn, tā hé yéye chī wǔfàn, chī wán wǔfàn zài chuángshang shuì yí gè xiǎoshí.",
-         "Xiàwǔ, wǒ zài shìpín lǐ gěi nǎinai kàn wǒ de Zhōngwén shū. Tā shuō: “Míngming de zì, yì tiān bǐ yì tiān hǎo!”",
-         "Wǎnshang liù diǎn, nǎinai hé wǒ shuōhuà de shíhou, wǒmen Mò’ěrběn zhèlǐ yǐjīng bā diǎn le. Wǒ yào shuāyá, shàngchuáng shuìjiào le.",
-         "Nǎinai shuō: “Shuìjiào yào zǎo, qǐchuáng yě yào zǎo!” Wǒ yě yào zǎo yìdiǎn shuì."
+         "Nǎinai měi tiān zǎoshang wǔ diǎn bàn qǐchuáng. Tā xiān shuāyá, zài hé yéye dào wàimiàn zǒu yi zǒu, ránhòu huí jiā chī zǎofàn.",
+         "Shàngwǔ, nǎinai kàn shū, xiě Zhōngwén zì. Zhōngwǔ shí'èr diǎn, tā hé yéye chī wǔfàn, chī wán wǔfàn zài chuáng shàng shuì yí gè xiǎoshí.",
+         "Xiàwǔ, nǎinai hé yéye yìqǐ zuò wǎnfàn.",
+         "Wǎnshang liù diǎn, nǎinai hé wǒ shuōhuà de shíhou, wǒmen Mò'ěrběn zhèlǐ yǐjīng bā diǎn le. Wǒ gěi nǎinai kàn wǒ xiě de zì. Tā shuō: “Míngming de zì, yì tiān bǐ yì tiān hǎo!”",
+         "Nǎinai shuō: “Shuìjiào yào zǎo, qǐchuáng yě yào zǎo!” Wǒ jiù qù shuāyá, shàng chuáng shuìjiào le."
         ],
         "after_tasks": [
          {
@@ -2683,8 +2683,8 @@
      "core_sentences": [
       {
        "zh": "我每天早上＿＿点起床，晚上＿＿点睡觉。",
-       "pinyin": "Wǒ měitiān zǎoshang __ diǎn qǐchuáng, wǎnshang __ diǎn shuìjiào.",
-       "en": "I wake up at __ in the morning and go to bed at __ in the evening every day.",
+       "pinyin": "Wǒ měi tiān zǎoshang __ diǎn qǐchuáng, wǎnshang __ diǎn shuìjiào.",
+       "en": "Every day I get up at __ in the morning and go to bed at __ in the evening.",
        "pattern_note_en": "Time-of-day (big-to-small order) precedes verb."
       },
       {
@@ -2767,7 +2767,9 @@
       "得",
       "忙",
       "怎",
+      "思",
       "情",
+      "意",
       "成",
       "或",
       "所",
@@ -2830,6 +2832,7 @@
       "边",
       "连",
       "选",
+      "通",
       "钟",
       "间",
       "队",
@@ -3185,9 +3188,9 @@
           }
          ],
          "example_sentence": {
-          "zh": "王老师虽然年轻，可是我们都很尊敬她，都叫她“老师”。",
-          "pinyin": "Wáng lǎoshī suīrán niánqīng, kěshì wǒmen dōu hěn zūnjìng tā, dōu jiào tā “lǎoshī”.",
-          "en": "Although Ms Wang is young, we all respect her and call her 老师."
+          "zh": "王老师不老，可是我们都叫她“老师”。",
+          "pinyin": "Wáng lǎoshī bù lǎo, kěshì wǒmen dōu jiào tā “lǎoshī”.",
+          "en": "Ms Wang is not old, but we all call her 老师."
          },
          "status": "W"
         },
@@ -3361,7 +3364,7 @@
          ],
          "example_sentence": {
           "zh": "这个字我不会写，请老师教我。",
-          "pinyin": "Zhè gè zì wǒ bú huì xiě, qǐng lǎoshī jiāo wǒ.",
+          "pinyin": "Zhège zì wǒ bú huì xiě, qǐng lǎoshī jiāo wǒ.",
           "en": "I cannot write this character — please teach me, teacher."
          },
          "status": "W"
@@ -3491,7 +3494,7 @@
         },
         {
          "word": "上学",
-         "pinyin": "shàng xué",
+         "pinyin": "shàngxué",
          "meaning_en": "to go to school",
          "tier": "core"
         },
@@ -3843,8 +3846,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "中国人很早就有学校。三千年以前，就有学生去学校读书了，一起学写字、学读书、学做人。从前的私塾不大，一个先生，几个学生，读的是古书。老师读一行，学生就跟着读一行，一遍一遍，读到会为止。从前，中国人说的“读书”，不是只用眼看，是要说出声的。中国人也很看重老师。学生见了老师，要先问好；老师说的话，学生要记住。有一句老话：“一日为师，终身为父。”说的是：教你一天的人，你要记住他一生。现在的中文学校，一个星期上一次课，可是这份心意是一样的：来了，就要用心学。第一本书里我们说过，中国学生上课要站起来向老师问好；回答问题时，也常常站起来。在澳大利亚，学生常常坐着回答。",
-       "body_en": "Chinese schools go back a very long way — three thousand years ago children were already gathering in one place to learn writing, speech and how to conduct themselves. The old private schools (私塾) were small: one master (先生), a handful of students, and a set of old books. The teacher read a line and the students read it back, over and over, until they had it. In the past, Chinese called this 读书 — reading out loud, not reading silently with your eyes. Teachers are treated with real respect: a student greets the teacher first, and what the teacher says is meant to be remembered. There is an old saying, 一日为师，终身为父 — a teacher for a day is like a father for life. A community Chinese school today meets once a week, but the idea has not changed: if you have come, come to learn. In Book 1 we saw that in China students stand to greet the teacher at the start of class; they often stand to answer a question too. In Australian schools students usually answer sitting down.",
+       "body_zh": "中国人很早就有学校。三千年以前，就有学生去学校读书了，一起学写字、学读书、学做人。从前的私塾不大，一个先生，几个学生，读的是古书。老师读一行，学生就跟着读一行，一遍一遍，读到会为止。从前，中国人说的“读书”，不是只用眼看，是要说出声的。中国人也很看重老师。学生见了老师，要先问好；老师说的话，学生要记住。有一句老话：“一日为师，终身为父。”说的是：老师就算只教你一天，你也要一生尊敬他，像尊敬爸爸一样。现在的中文学校，一个星期上一次课，可是这份心意是一样的：来了，就要用心学。第一本书里我们说过，中国学生上课要站起来向老师问好；回答问题时，也常常站起来。在澳大利亚，学生常常坐着回答。",
+       "body_en": "Chinese schools go back a very long way — three thousand years ago children were already gathering in one place to learn writing, reading and how to conduct themselves. The old private schools (私塾) were small: one master (先生), a handful of students, and a set of old books. The teacher read a line and the students read it back, over and over, until they had it. In the past, Chinese called this 读书 — reading out loud, not reading silently with your eyes. Teachers are treated with real respect: a student greets the teacher first, and what the teacher says is meant to be remembered. There is an old saying, 一日为师，终身为父 — a teacher for a day is a father for life: even someone who teaches you for a single day should be respected all your life, as you would respect your father. A community Chinese school today meets once a week, but the idea has not changed: if you have come, come to learn. In Book 1 we saw that in China students stand to greet the teacher at the start of class; they often stand to answer a question too. In Australian schools students usually answer sitting down.",
        "terms": [
         {
          "zh": "读书",
@@ -3942,7 +3945,7 @@
          "kind": "listen_point",
          "label_zh": "上课了",
          "prompt_zh": "听一听，做一做：老师说什么，你就做什么。",
-         "prompt_en": "Your teacher starts the lesson and calls the roll. Do what you hear: stand, bow, sit, answer 到 to your name, and say 不在 for an empty chair.",
+         "prompt_en": "Your teacher starts the lesson and calls the roll. Do what you hear: stand, sit, answer 到 to your name, and say 不在 for an empty chair.",
          "script_zh": [
           "上课！",
           "起立！",
@@ -4147,8 +4150,8 @@
           "同学们回答老师的问题。"
          ],
          "answer_note": {
-          "zh": "谁、在哪儿、做什么：中文的次序是“谁＋在哪儿＋做什么”。",
-          "en": "Who + where + does what: 明明在教室里写汉字 (Mingming in the classroom writes characters)."
+          "zh": "谁、在哪儿、做什么：中文的次序是“谁＋在哪儿＋做什么”。第4小题说“老师上课的时候问问题”也对。",
+          "en": "Who + where + does what: 明明在教室里写汉字 (Mingming in the classroom writes characters). In question 4, 老师上课的时候问问题 is also right."
          },
          "stream": "core",
          "purpose": "FG",
@@ -4160,7 +4163,7 @@
          "n": 6,
          "kind": "write_sentence",
          "label_zh": "“在”还是“有”？",
-         "prompt_zh": "填一填：选“在”或“有”。最后一句，填完写你的教室。",
+         "prompt_zh": "填一填：选“在”或“有”。最后一句，写你自己的教室。",
          "prompt_en": "Fill in 在 or 有. In the last sentence, complete it about your own classroom.",
          "stem_zh": [
           "我们的教室＿＿大门的左边。",
@@ -4183,7 +4186,7 @@
          "stream": "core",
          "purpose": "FG",
          "skill": "读写",
-         "prompt_pinyin": "Tián yi tián: xuǎn “zài” huò “yǒu”. Zuìhòu yí jù, tián wán xiě nǐ de jiàoshì.",
+         "prompt_pinyin": "Tián yi tián: xuǎn “zài” huò “yǒu”. Zuìhòu yí jù, xiě nǐ zìjǐ de jiàoshì.",
          "response_ui": "grid"
         },
         {
@@ -4238,12 +4241,12 @@
          "questions_zh": [
           "上面一排：左边＿＿　中间＿＿　右边＿＿",
           "下面一排：左边＿＿　中间＿＿　右边＿＿",
-          "小文说：“我想先读小鸟的那本书。”请你告诉她：那本书在＿＿面一排的＿＿边。"
+          "小红说：“我想先读小鸟的那本书。”请你告诉她：那本书在＿＿面一排的＿＿边。"
          ],
          "questions_pinyin": [
           "Shàngmiàn yì pái: zuǒbian ＿＿ zhōngjiān ＿＿ yòubian ＿＿",
           "Xiàmiàn yì pái: zuǒbian ＿＿ zhōngjiān ＿＿ yòubian ＿＿",
-          "Xiǎowén shuō: “Wǒ xiǎng xiān dú xiǎoniǎo de nà běn shū.” Qǐng nǐ gàosu tā: nà běn shū zài ＿＿miàn yì pái de ＿＿bian."
+          "Xiǎohóng shuō: “Wǒ xiǎng xiān dú xiǎoniǎo de nà běn shū.” Qǐng nǐ gàosu tā: nà běn shū zài ＿＿miàn yì pái de ＿＿bian."
          ],
          "answer": [
           "左边 C，中间 E，右边 B",
@@ -4308,19 +4311,19 @@
           "现在：一个老师，二十个学生，在教室里上课。"
          ],
          "answer": [
-          "从前，一个先生，几个学生。现在，一个老师，二十个学生。",
+          "没有，从前一个先生只有几个学生。现在，教室里有二十个学生。",
           "大家一起大声读书。",
           "现在叫“老师”。"
          ],
          "answer_note": {
-          "zh": "看文化园地。从前的学生跟着先生大声读书，一句一句读，读到会了为止。",
+          "zh": "看文化园地。从前的学生跟着先生大声读书，一句一句读，读到会为止。",
           "en": "See the culture box. In the old school, students read each line aloud after the teacher until they knew it; let pairs act this. 一日为师，终身为父 can be talked about in English as teacher talk, not as an exercise."
          },
          "stream": "core",
          "purpose": "UR",
          "skill": "读写",
          "questions_zh": [
-          "从前，一个先生有几个学生？现在呢？",
+          "从前的学校有没有二十个学生？现在呢？",
           "从前的学生怎么读书？",
           "从前叫“先生”，现在叫什么？"
          ],
@@ -4415,7 +4418,7 @@
          "n": 14,
          "kind": "ask_answer",
          "label_zh": "听懂了没有？",
-         "prompt_zh": "同学很快地读一读，你没听懂，就说“请再说一遍”。",
+         "prompt_zh": "同学很快地读卡上的时间和事情。没听懂，就说“请再说一遍”；听懂了，就写下来。",
          "prompt_en": "Your partner reads a class timetable from a card, quickly. Answer 请再说一遍, 我不知道 or 我懂了 as you need to, and write down what you heard. Check together, then swap cards.",
          "stem_zh": [
           "＿＿点　＿＿",
@@ -4454,7 +4457,7 @@
           "老师问：“谁来读一遍？”你想读。",
           "上课了，你的同学还在说话。",
           "你想看一本书，书架前面坐着一个同学。",
-          "星期六不上学，你还带着书包走出门。朋友问：“你去哪儿？”"
+          "星期六不上学，你带着书包走出门。朋友问：“你去哪儿？”"
          ],
          "questions_pinyin": [
           "Lǎoshī shuō le yí jù huà, nǐ méi tīngdǒng.",
@@ -4462,7 +4465,7 @@
           "Lǎoshī wèn: “Shéi lái dú yí biàn?” Nǐ xiǎng dú.",
           "Shàngkè le, nǐ de tóngxué hái zài shuōhuà.",
           "Nǐ xiǎng kàn yì běn shū, shūjià qiánmiàn zuòzhe yí gè tóngxué.",
-          "Xīngqīliù bú shàngxué, nǐ hái dàizhe shūbāo zǒu chū mén. Péngyou wèn: “Nǐ qù nǎr?”"
+          "Xīngqīliù bú shàngxué, nǐ dàizhe shūbāo zǒu chū mén. Péngyou wèn: “Nǐ qù nǎr?”"
          ],
          "answer": [
           "老师，请您再说一遍。",
@@ -4538,7 +4541,7 @@
          "n": 18,
          "kind": "write_paragraph",
          "label_zh": "给新同学的条子",
-         "prompt_zh": "用第十七题的句子，按“称呼—正文—署名—日期”四个部分，给新同学写一张条子。",
+         "prompt_zh": "用第十七题的句子，给新同学写一张条子。四个部分都要有：写给谁、要说的话、你的名字、日期。",
          "prompt_en": "Using your sentences from item 17, write a welcome note to a new classmate in four parts: who it is to, the message, your name, and the date.",
          "stem_zh": [
           "＿＿：",
@@ -4548,7 +4551,7 @@
           "＿＿年＿＿月＿＿日"
          ],
          "answer": [
-          "小文：\n欢迎你来我们班！我们班有十八个同学。我们的老师是李老师，李老师教我们中文。我们的教室在大门的右边。上课的时候，我们一起读课文。请你星期六早上八点半来学校，我在大门等你。\n明明\n二〇二七年三月十三日"
+          "Mia：\n欢迎你来我们班！我们班有十八个同学。我们的老师是李老师，李老师教我们中文。我们的教室在大门的右边。上课的时候，我们一起读课文。请你星期六早上八点半来学校，我在大门口等你。\n小龙\n二〇二七年三月十三日"
          ],
          "answer_note": {
           "zh": "参考答案。看一看：四个部分都有吗？一个标点一个格子吗？日期是年、月、日吗？",
@@ -4558,7 +4561,7 @@
          "purpose": "WT",
          "skill": "读写",
          "follows": 17,
-         "prompt_pinyin": "Yòng dì-shíqī tí de jùzi, àn “chēnghu—zhèngwén—shǔmíng—rìqī” sì ge bùfen, gěi xīn tóngxué xiě yì zhāng tiáozi.",
+         "prompt_pinyin": "Yòng dì-shíqī tí de jùzi, gěi xīn tóngxué xiě yì zhāng tiáozi. Sì gè bùfen dōu yào yǒu: xiě gěi shéi, yào shuō de huà, nǐ de míngzi, rìqī.",
          "response_ui": "grid"
         },
         {
@@ -4655,9 +4658,9 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "小文：你好！欢迎你来我们班！我们班是三班，有二十个同学。我们的老师是王老师，她教我们中文。我们的教室在大门的左边。上课的时候，老师说，我们就听；老师问，我们就答。下课了，我们在门外说话。请你星期六早上八点半来学校，我在大门的左边等你。明明，三月六日。（小文问：你们几点下课？）我们十点半课间休息，十二点放学。",
-        "pinyin": "Xiǎowén: nǐ hǎo! Huānyíng nǐ lái wǒmen bān! Wǒmen bān shì sān bān, yǒu èrshí gè tóngxué. Wǒmen de lǎoshī shì Wáng lǎoshī, tā jiāo wǒmen Zhōngwén. Wǒmen de jiàoshì zài dàmén de zuǒbian. Shàngkè de shíhou, lǎoshī shuō, wǒmen jiù tīng; lǎoshī wèn, wǒmen jiù dá. Xiàkè le, wǒmen zài mén wài shuōhuà. Qǐng nǐ xīngqīliù zǎoshang bā diǎn bàn lái xuéxiào, wǒ zài dàmén de zuǒbian děng nǐ. Míngming, sān yuè liù rì. (Xiǎowén wèn: nǐmen jǐ diǎn xiàkè?) Wǒmen shí diǎn bàn kèjiān xiūxi, shí'èr diǎn fàngxué.",
-        "en": "Xiaowen, hello! Welcome to our class! We are Class 3, with twenty students. Our teacher is Ms Wang; she teaches us Chinese. Our classroom is to the left of the main gate. In class, when the teacher speaks we listen, and when she asks we answer. At break we chat outside the door. Please come to school at half past eight on Saturday morning; I will wait for you to the left of the gate. Mingming, 6 March. (Xiaowen asks: what time do your lessons finish?) We have a break at half past ten, and school finishes at twelve."
+        "zh": "小文：你好！欢迎你来我们班！我们班是三班，有二十个同学。我们的老师是王老师，她教我们中文。我们的教室在大门的左边。上课的时候，老师说，我们就听；老师问，我们就答。下课了，我们在门外说话。请你星期六早上八点半来学校，我在大门的左边等你。明明，三月六日。（小文问：你们几点下课？）我们十点半下课，十二点放学。",
+        "pinyin": "Xiǎowén: Nǐ hǎo! Huānyíng nǐ lái wǒmen bān! Wǒmen bān shì sān bān, yǒu èrshí gè tóngxué. Wǒmen de lǎoshī shì Wáng lǎoshī, tā jiāo wǒmen Zhōngwén. Wǒmen de jiàoshì zài dàmén de zuǒbian. Shàngkè de shíhou, lǎoshī shuō, wǒmen jiù tīng; lǎoshī wèn, wǒmen jiù dá. Xiàkè le, wǒmen zài mén wài shuōhuà. Qǐng nǐ xīngqīliù zǎoshang bā diǎn bàn lái xuéxiào, wǒ zài dàmén de zuǒbian děng nǐ. Míngming, sān yuè liù rì. (Xiǎowén wèn: nǐmen jǐ diǎn xiàkè?) Wǒmen shí diǎn bàn xiàkè, shí'èr diǎn fàngxué.",
+        "en": "Xiaowen, hello! Welcome to our class! We are Class 3, with twenty students. Our teacher is Ms Wang; she teaches us Chinese. Our classroom is to the left of the main gate. In class, when the teacher speaks we listen, and when she asks we answer. At break we chat outside the door. Please come to school at half past eight on Saturday morning; I will wait for you to the left of the gate. Mingming, 6 March. (Xiaowen asks: what time does your lesson finish?) Our lesson finishes at half past ten, and school finishes at twelve."
        }
       },
       {
@@ -4728,7 +4731,7 @@
           {
            "day": 5,
            "task_zh": "告诉家里的一个人：星期六你们几点上课，几点下课，下课的时候做什么，几点放学。",
-           "task_en": "Tell someone at home: on Saturday, when do you start class, when do you finish, what do you do after class, and when do you go home?",
+           "task_en": "Tell someone at home: on Saturday, what time does your lesson start, what time is break, what do you do at break, and what time does school finish?",
            "purpose": "HP",
            "task_pinyin": "Gàosu jiā lǐ de yí gè rén: xīngqīliù nǐmen jǐ diǎn shàngkè, jǐ diǎn xiàkè, xiàkè de shíhou zuò shénme, jǐ diǎn fàngxué."
           }
@@ -4879,8 +4882,8 @@
           }
          ],
          "example_sentence": {
-          "zh": "我们的教室在门的左边，不大，可是很好。",
-          "pinyin": "Wǒmen de jiàoshì zài mén de zuǒbian, bú dà, kěshì hěn hǎo.",
+          "zh": "我们的教室在大门的左边，不大，可是很好。",
+          "pinyin": "Wǒmen de jiàoshì zài dàmén de zuǒbian, bú dà, kěshì hěn hǎo.",
           "en": "Our classroom is on the left of the gate; it is not big, but it is a good one."
          },
          "status": "W"
@@ -4923,8 +4926,8 @@
        ],
        "radical_corner": {
         "radical": "讠",
-        "explain_zh": "“讠”是“言”写在字里的样子。“言”本来画的是一个嘴，上面有一点一点的，是说出来的话。带“讠”的字都和嘴、说话有关：说、话、请、读、课，还有“谁”。看到“讠”，你可以先想一想：这个字，是不是要用嘴？写“讠”的时候，两笔：上面一点，下面一个弯。它总是在字的左边。",
-        "explain_en": "讠 is what 言, speech, looks like when it goes inside another character. 言 first drew a mouth with marks rising out of it — words on their way out. Characters carrying it are all to do with the mouth and with talking: 说, 话, 请, 读, 课, and 谁 as well. When you meet a 讠, ask yourself whether the character needs a mouth. It is two strokes, a dot above a curve, and it always sits on the left.",
+        "explain_zh": "“讠”是“言”写在字里的样子。“言”本来画的是一张嘴，上面一点一点的，是说出来的话。带“讠”的字大多和嘴、说话有关：说、话、请、读、课，还有“谁”。看到“讠”，你可以先想一想：这个字，是不是要用嘴？写“讠”的时候，两笔：上面一点，下面一个弯。它常常在字的左边。",
+        "explain_en": "讠 is what 言, speech, looks like when it goes inside another character. 言 first drew a mouth with marks rising out of it — words on their way out. Characters carrying it are mostly to do with the mouth and with talking: 说, 话, 请, 读, 课, and 谁 as well. When you meet a 讠, ask yourself whether the character needs a mouth. It is two strokes, a dot above a curve, and it usually sits on the left.",
         "family": [
          {
           "character": "说",
@@ -4958,7 +4961,7 @@
          "门在左边，门上贴着一张纸，上面写着二十个同学的名字。",
          "教室里有二十个位子，一人一个。我的位子在前面，小红的位子在后面。",
          "前面是老师的桌子，后面有一个大书架。中文书一本一本放好，读完放回去。",
-         "上课的时候：请安静听老师讲，不随便说话。",
+         "上课的时候：请安静听老师讲，不要随便说话。",
          "下课的时候：可以小声说话，也可以到书架前面读书。",
          "我们班写得最好的字贴在门的左边，欢迎来看！",
          "三班　明明　二月二十日"
@@ -4967,10 +4970,10 @@
          "Zhōngwén Sān Bān Jiàoshì Xiǎo Tōngzhī",
          "Tóngxuémen: Wǒmen de jiàoshì bú dà, kěshì hěn gānjìng, yě hěn míngliàng.",
          "Mén zài zuǒbian, mén shàng tiēzhe yì zhāng zhǐ, shàngmiàn xiězhe èrshí gè tóngxué de míngzi.",
-         "Jiàoshì lǐ yǒu èrshí gè wèizi, yì rén yí gè. Wǒ de wèizi zài qiánmian, Xiǎohóng de wèizi zài hòumian.",
-         "Qiánmian shì lǎoshī de zhuōzi, hòumian yǒu yí gè dà shūjià. Zhōngwén shū yì běn yì běn fàng hǎo, dú wán fàng huíqù.",
-         "Shàngkè de shíhou: Qǐng ānjìng tīng lǎoshī jiǎng, bù suíbiàn shuōhuà.",
-         "Xiàkè de shíhou: Kěyǐ xiǎoshēng shuōhuà, yě kěyǐ dào shūjià qiánmian dúshū.",
+         "Jiàoshì lǐ yǒu èrshí gè wèizi, yì rén yí gè. Wǒ de wèizi zài qiánmiàn, Xiǎohóng de wèizi zài hòumiàn.",
+         "Qiánmiàn shì lǎoshī de zhuōzi, hòumiàn yǒu yí gè dà shūjià. Zhōngwén shū yì běn yì běn fàng hǎo, dú wán fàng huíqù.",
+         "Shàngkè de shíhou: Qǐng ānjìng tīng lǎoshī jiǎng, bú yào suíbiàn shuōhuà.",
+         "Xiàkè de shíhou: Kěyǐ xiǎoshēng shuōhuà, yě kěyǐ dào shūjià qiánmiàn dúshū.",
          "Wǒmen bān xiě de zuì hǎo de zì tiē zài mén de zuǒbian, huānyíng lái kàn!",
          "Sān Bān　Míngming　èr yuè èrshí rì"
         ],
@@ -5059,7 +5062,6 @@
       "亮",
       "介",
       "份",
-      "休",
       "传",
       "便",
       "保",
@@ -5075,7 +5077,6 @@
       "向",
       "告",
       "周",
-      "呼",
       "园",
       "图",
       "塾",
@@ -5086,9 +5087,6 @@
       "尊",
       "巾",
       "念",
-      "思",
-      "息",
-      "意",
       "感",
       "拍",
       "拼",
@@ -5105,7 +5103,6 @@
       "标",
       "格",
       "止",
-      "正",
       "母",
       "浩",
       "海",
@@ -5115,15 +5112,12 @@
       "玩",
       "疑",
       "私",
-      "称",
       "立",
       "站",
       "等",
       "组",
       "终",
       "绍",
-      "署",
-      "虽",
       "观",
       "言",
       "识",
@@ -5131,7 +5125,6 @@
       "语",
       "贴",
       "迎",
-      "通",
       "部",
       "重",
       "闭",
@@ -5198,7 +5191,6 @@
         "点",
         "分",
         "半",
-        "一半",
         "起",
         "午",
         "下午",
@@ -5261,7 +5253,6 @@
         "diǎn",
         "fēn",
         "bàn",
-        "yíbàn",
         "qǐ",
         "wǔ",
         "xiàwǔ",
@@ -5276,7 +5267,7 @@
         "liú",
         "xué",
         "xuéxiào",
-        "shàng xué",
+        "shàngxué",
         "tóngxué",
         "xué Zhōngwén",
         "xiào",
@@ -5457,7 +5448,7 @@
           },
           {
            "word": "冷天",
-           "pinyin": "lěng tiān",
+           "pinyin": "lěngtiān",
            "meaning_en": "a cold day"
           },
           {
@@ -5468,7 +5459,7 @@
          ],
          "example_sentence": {
           "zh": "冬天很冷，出去的时候要多穿一点。",
-          "pinyin": "Dōngtiān hěn lěng, chūqù de shíhou yào duō chuān yì diǎn.",
+          "pinyin": "Dōngtiān hěn lěng, chūqù de shíhou yào duō chuān yìdiǎn.",
           "en": "Winter is very cold; put a bit more on before you go out."
          },
          "status": "W"
@@ -5492,7 +5483,7 @@
           },
           {
            "word": "热天",
-           "pinyin": "rè tiān",
+           "pinyin": "rètiān",
            "meaning_en": "a hot day"
           },
           {
@@ -5608,7 +5599,7 @@
          ],
          "example_sentence": {
           "zh": "北京的冬天常常下大雪，墨尔本不下雪。",
-          "pinyin": "Běijīng de dōngtiān chángcháng xià dàxuě, Mò'ěrběn bú xià xuě.",
+          "pinyin": "Běijīng de dōngtiān chángcháng xià dà xuě, Mò'ěrběn bú xià xuě.",
           "en": "Beijing often has heavy snow in winter; Melbourne does not snow."
          },
          "status": "W"
@@ -6095,7 +6086,7 @@
         },
         {
          "word": "多穿一点",
-         "pinyin": "duō chuān yì diǎn",
+         "pinyin": "duō chuān yìdiǎn",
          "meaning_en": "put a bit more on",
          "tier": "core"
         },
@@ -6172,12 +6163,6 @@
          "tier": "L"
         },
         {
-         "word": "月球",
-         "pinyin": "yuèqiú",
-         "meaning_en": "the moon (as a body)",
-         "tier": "L"
-        },
-        {
          "word": "说不准",
          "pinyin": "shuō bu zhǔn",
          "meaning_en": "hard to say",
@@ -6226,7 +6211,7 @@
         "我叫明明。今天我来说一说这里的天气。",
         "一年有四个季节：春天、夏天、秋天、冬天。",
         "春天不冷也不热。春天风很大，天气一天一个样：今天出太阳，明天又下雨。不下雨的时候，我们常常在外面走一走。",
-        "夏天最热，所以热的时候，我们不出去，就在家里看书。妈妈说：“太热了，要多喝水。”",
+        "夏天最热，所以我们常常不出去，就在家里看书。妈妈说：“太热了，要多喝水。”",
         "秋天风不大，天很蓝。秋天的云更白，也很好看。这个时候不冷不热，非常好。",
         "冬天最冷。这里不下雪，但是常常下雨。下雨的时候，我带雨伞去学校。",
         "今天是晴天。王老师说：“今天天气很好，我们出去上课。”",
@@ -6237,7 +6222,7 @@
         "Wǒ jiào Míngming. Jīntiān wǒ lái shuō yi shuō zhèlǐ de tiānqì.",
         "Yì nián yǒu sì gè jìjié: chūntiān, xiàtiān, qiūtiān, dōngtiān.",
         "Chūntiān bù lěng yě bú rè. Chūntiān fēng hěn dà, tiānqì yì tiān yí gè yàng: jīntiān chū tàiyáng, míngtiān yòu xià yǔ. Bú xià yǔ de shíhou, wǒmen chángcháng zài wàimiàn zǒu yi zǒu.",
-        "Xiàtiān zuì rè, suǒyǐ rè de shíhou, wǒmen bù chūqù, jiù zài jiā lǐ kàn shū. Māma shuō: “Tài rè le, yào duō hē shuǐ.”",
+        "Xiàtiān zuì rè, suǒyǐ wǒmen chángcháng bù chūqù, jiù zài jiā lǐ kàn shū. Māma shuō: “Tài rè le, yào duō hē shuǐ.”",
         "Qiūtiān fēng bú dà, tiān hěn lán. Qiūtiān de yún gèng bái, yě hěn hǎokàn. Zhège shíhou bù lěng bú rè, fēicháng hǎo.",
         "Dōngtiān zuì lěng. Zhèlǐ bú xià xuě, dànshì chángcháng xià yǔ. Xià yǔ de shíhou, wǒ dài yǔsǎn qù xuéxiào.",
         "Jīntiān shì qíngtiān. Wáng lǎoshī shuō: “Jīntiān tiānqì hěn hǎo, wǒmen chūqù shàngkè.”",
@@ -6261,7 +6246,7 @@
       },
       {
        "type": "culture",
-       "body_zh": "中国人说一年有四个季节：春、夏、秋、冬。可是中国人也分二十四节气——一年里二十四个小小的季节，每一个都叫“节气”。“立春”是春天来的那一天，“大雪”的时候，雪开始下得多了，“立冬”是冬天来了。农人看节气下种，也看节气收庄稼。二十四节气是根据太阳的位置定出来的，所以年年都在差不多的日子。中国人到今天还用二十四节气。不过中国很大，不是每个地方都一样：北方冷，南方暖，节气说的天气，各地不完全相同。中国在北半球，我们在南半球，所以中国的夏天，是这里的冬天。这里的春天是九月、十月、十一月，夏天是十二月、一月、二月。中国人的新年在冬天，这里新年的时候，天正热——同一个节日，两种天气。",
+       "body_zh": "中国人说一年有四个季节：春、夏、秋、冬。可是中国人也分二十四节气——一年里二十四个小小的季节，每一个都叫“节气”。“立春”是春天来的那一天，“大雪”的时候，雪开始下得多了，“立冬”是冬天来了。农民看节气下种，也看节气收庄稼。二十四节气是根据太阳的位置定出来的，所以年年都在差不多的日子。中国人到今天还用二十四节气。不过中国很大，不是每个地方都一样：北方冷，南方暖，节气说的天气，各地不完全相同。中国在北半球，我们在南半球，所以中国的夏天，是这里的冬天。这里的春天是九月、十月、十一月，夏天是十二月、一月、二月。中国人的新年在冬天，这里新年的时候，天正热——同一个节日，两种天气。",
        "body_en": "When Chinese people talk about the year, they talk about four seasons: spring, summer, autumn and winter. But they also divide it into twenty-four 节气 — twenty-four small seasons, each one called a 节气. 立春 is the day spring arrives; at 大雪 the snow begins to fall more heavily; 立冬 is the start of winter. Farmers sow and harvest by the solar terms. The twenty-four terms follow the sun, so they fall on much the same dates every year, and Chinese people still use them today. But China is a big country and not every place is the same: the north is cold, the south is warm, so the weather each term describes differs from place to place. China is in the top half of the globe and we are in the bottom half, so China’s summer is our winter. Our spring is September, October and November; summer is December, January and February. Chinese New Year falls in winter, and here at New Year it is hot — one festival, two kinds of weather.",
        "terms": [
         {
@@ -6290,8 +6275,8 @@
          "en": "“Major Snow” — the time when snow starts to fall more heavily"
         },
         {
-         "zh": "农人",
-         "pinyin": "nóngrén",
+         "zh": "农民",
+         "pinyin": "nóngmín",
          "en": "a farmer"
         },
         {
@@ -6320,21 +6305,21 @@
          "en": "right at that moment"
         },
         {
-         "zh": "一半",
-         "pinyin": "yíbàn",
-         "en": "one half"
+         "zh": "半球",
+         "pinyin": "bànqiú",
+         "en": "half of the globe, a hemisphere"
         }
        ],
        "glossed": [
         {
-         "zh": "地球",
-         "pinyin": "dìqiú",
-         "en": "the Earth"
+         "zh": "庄稼",
+         "pinyin": "zhuāngjia",
+         "en": "crops"
         },
         {
          "zh": "月",
          "pinyin": "yuè",
-         "en": "the moon; month"
+         "en": "month"
         },
         {
          "zh": "根据",
@@ -6353,12 +6338,12 @@
         }
        ],
        "register_contrast": {
-        "title_zh": "小贴士：南北半球的季节",
+        "title_zh": "小贴士：说说冷和热",
         "casual_zh": "今天好冷啊！",
         "casual_en": "It's so cold today! (everyday exclamation)",
         "polite_zh": "今天天气比较冷，请多穿一点衣服。",
-        "polite_en": "The weather is quite cool today — please wear an extra layer. (gentle reminder)",
-        "intercultural_note_zh": "墨尔本在南半球，十二月是夏天，常常很热；中国在北半球，十二月是冬天，北方还会下雪。跟朋友聊天气时，别忘了说你在哪边！",
+        "polite_en": "It is rather cold today. Please put on some more clothes. (gentle reminder)",
+        "intercultural_note_zh": "墨尔本在南半球，十二月是夏天，常常很热；中国在北半球，十二月是冬天，北方还会下雪。跟朋友聊天气时，别忘了说你在哪个城市！",
         "intercultural_note_en": "Melbourne is in the southern hemisphere, so December is summer; in China, December is winter and northern cities get snow. Mention which city you mean when chatting about weather!"
        }
       },
@@ -6369,7 +6354,7 @@
          "n": 1,
          "kind": "match",
          "label_zh": "从前的字",
-         "prompt_zh": "连一连：从前的字是画出来的。",
+         "prompt_zh": "连一连：从前的字是画出来的。再给“雨”画上四个雨点。",
          "prompt_en": "Long ago these characters were pictures. Match each old form to today's character. Then draw the raindrops inside 雨.",
          "pairs": [
           {
@@ -6445,8 +6430,8 @@
          "n": 3,
          "kind": "find_radical",
          "label_zh": "“雨”和“冫”",
-         "prompt_zh": "找一找：哪些字有“雨”（雨字头）？哪些字有“冫”（两点水）？",
-         "prompt_en": "Which characters have 雨 (rain) on top? Guess what each means from 雨 and its picture. Which have 冫 (ice) on the left? What links them?",
+         "prompt_zh": "找一找：哪些字有“雨”（雨字头）？哪些字有“冫”（两点水）？猜一猜，这些字说的是什么？",
+         "prompt_en": "Which characters have 雨 (rain) on top? Guess what each means from 雨. Which have 冫 (ice) on the left? What links them?",
          "options": [
           "雪",
           "冷",
@@ -6462,8 +6447,8 @@
           "有“冫”：冷、冰"
          ],
          "answer_note": {
-          "zh": "雪、雷、雾、霜都从天上来，所以有“雨”。“冫”是冰，“冷”“冰”都和冷有关。从前的“云”写成“雲”，上面也有“雨”。",
-          "en": "Snow, thunder, fog and frost all come from the sky, so they carry 雨. 冫 is ice: 冷 (cold), 冰 (ice). The old form of 云 was 雲, with 雨 on top; 热 has 灬 (fire) at the bottom, the opposite of 冫."
+          "zh": "雪、雷、雾、霜说的都是天气，所以有“雨”。“冫”是冰，“冷”“冰”都和冷有关。从前的“云”写成“雲”，上面也有“雨”。",
+          "en": "Snow, thunder, fog and frost are all kinds of weather, so they carry 雨. 冫 is ice: 冷 (cold), 冰 (ice). The old form of 云 was 雲, with 雨 on top; 热 has 灬 (fire) at the bottom, the opposite of 冫."
          },
          "stream": "core",
          "purpose": "RC",
@@ -6478,7 +6463,7 @@
          "prompt_en": "Listen to the text with your book closed. Colour a strip of four seasons (red for hot, blue for cold) and answer the questions.",
          "script_zh": [
           "春天不冷也不热。春天风很大，天气一天一个样。",
-          "夏天最热，所以热的时候，我们不出去，就在家里看书。",
+          "夏天最热，所以我们常常不出去，就在家里看书。",
           "秋天风不大，天很蓝。",
           "冬天最冷。这里不下雪，但是常常下雨。下雨的时候，我带雨伞去学校。"
          ],
@@ -6614,8 +6599,8 @@
          "n": 8,
          "kind": "write_sentence",
          "label_zh": "不用“是”",
-         "prompt_zh": "改一改：去掉多余的“是”，把正确的句子写下来。",
-         "prompt_en": "Correct each sentence: remove the extra 是, then write the correct sentence.",
+         "prompt_zh": "改一改：去掉多余的“是”；没有“很”的句子，加上“很”。把正确的句子写下来。",
+         "prompt_en": "Correct each sentence: take out the extra 是, and add 很 if the sentence has none. Then write the correct sentence.",
          "stem_zh": [
           "今天是冷。",
           "夏天是很热。",
@@ -6635,7 +6620,7 @@
          "stream": "core",
          "purpose": "FG",
          "skill": "读写",
-         "prompt_pinyin": "Gǎi yi gǎi: qùdiào duōyú de “shì”, bǎ zhèngquè de jùzi xiě xiàlai.",
+         "prompt_pinyin": "Gǎi yi gǎi: qùdiào duōyú de “shì”; méiyǒu “hěn” de jùzi, jiāshàng “hěn”. Bǎ zhèngquè de jùzi xiě xiàlai.",
          "response_ui": "grid"
         },
         {
@@ -6791,22 +6776,22 @@
          "stem_zh": [
           "明明的天气日记",
           "三月二日　星期二　晴天",
-          "今天很热，有三十度。放学以后，我们在家里看书。",
+          "今天很热，有三十度。放学以后，我在家里看书。",
           "三月三日　星期三　刮风",
           "今天风很大，下午还下雨了。因为下雨，所以我带了雨伞。",
           "三月四日　星期四　多云",
-          "今天不冷不热。我和小红在外面走一走。"
+          "今天不冷不热。放学以后，我和小红在外面看云。"
          ],
          "questions_zh": [
           "明明的日记写了哪三天？",
           "三月三日天气怎么样？明明带了什么？",
-          "哪一天不冷不热？那天明明做什么？",
+          "哪一天不冷不热？那天明明做了什么？",
           "每一篇日记，先写什么？"
          ],
          "answer": [
           "三月二日、三月三日、三月四日。",
           "刮风，下午还下雨了。他带了雨伞。",
-          "三月四日。他和小红在外面走一走。",
+          "三月四日。他和小红在外面看云。",
           "先写日期、星期和天气。"
          ],
          "answer_note": {
@@ -6888,8 +6873,8 @@
          "n": 16,
          "kind": "write_sentence",
          "label_zh": "怎么回答？",
-         "prompt_zh": "三个同学在问你。读一读他们的话，每个人回答一句，说一说为什么。",
-         "prompt_pinyin": "Sān gè tóngxué zài wèn nǐ. Dú yi dú tāmen de huà, měi gè rén huídá yí jù, shuō yi shuō wèishénme.",
+         "prompt_zh": "三个同学在问你。读一读他们的话，给每个人写一句回答：做什么？为什么？",
+         "prompt_pinyin": "Sān gè tóngxué zài wèn nǐ. Dú yi dú tāmen de huà, gěi měi gè rén xiě yí jù huídá: zuò shénme? Wèishénme?",
          "prompt_en": "Three classmates have sent you a question about the weather. Read each one and write one line back: say what to do and why.",
          "stem_zh": [
           "小红：“外面打雷了，还下大雨。我们出去走一走，好不好？”",
@@ -6914,7 +6899,7 @@
          "n": 17,
          "kind": "ask_answer",
          "label_zh": "问一问天气",
-         "prompt_zh": "两个人：A 有北京和悉尼的卡，B 有上海和墨尔本的卡。不看同学的卡，问一问，写一写。",
+         "prompt_zh": "两个人：A 有北京和悉尼的卡，B 有上海和墨尔本的卡，卡上写的是后天的天气。不看同学的卡，问一问，写一写。",
          "prompt_en": "Information gap. A has a card for Beijing and Sydney the day after tomorrow, B has Shanghai and Melbourne. Ask and answer without looking, and complete your chart.",
          "questions_zh": [
           "你的卡上，北京后天怎么样？",
@@ -6927,8 +6912,8 @@
           "不下雨，刮大风。"
          ],
          "answer_note": {
-          "zh": "A 卡：北京，晴天，零下五度；悉尼，晴天，三十度。B 卡：上海，下雨，八度；墨尔本，刮风，二十四度。",
-          "en": "Card A: Beijing sunny, minus 5; Sydney sunny, 30. Card B: Shanghai rain, 8; Melbourne windy, 24. Partners compare charts at the end."
+          "zh": "老师先写好两张卡。A 卡：北京，晴天，零下五度；悉尼，晴天，三十度。B 卡：上海，下雨，八度；墨尔本，刮风，二十四度。",
+          "en": "Write the two cards before the lesson. Card A: Beijing sunny, minus 5; Sydney sunny, 30. Card B: Shanghai rain, 8; Melbourne windy, 24. Partners compare charts at the end."
          },
          "stream": "core",
          "purpose": "SI",
@@ -6990,26 +6975,26 @@
          "n": 20,
          "kind": "write_paragraph",
          "label_zh": "天气预报",
-         "prompt_zh": "选三个地方，写你的天气预报。",
-         "prompt_en": "Choose three places and write your weather forecast.",
+         "prompt_zh": "从第12题的天气表里选三个地方，写你的天气预报。表上写的是明天的天气，那么今天是几月几日？",
+         "prompt_en": "Choose three places from the chart in item 12 and write your weather forecast. The chart shows tomorrow's weather, so what is today's date?",
          "stem_zh": [
           "大家好！今天是＿＿月＿＿日。下面说一说明天的天气。",
           "明天＿＿是＿＿，＿＿度。",
-          "＿＿最热。／＿＿更冷。",
+          "＿＿很冷，＿＿更冷。／＿＿最热。",
           "因为＿＿，所以＿＿。",
           "明天见！"
          ],
          "answer": [
-          "大家好！今天是一月十四日。下面说一说明天的天气。明天悉尼下雨，二十五度。北京下雪，零下三度。哈尔滨也下雪，零下二十度。哈尔滨最冷。因为北京和哈尔滨非常冷，所以出去要多穿一点。悉尼下雨，要带雨伞。明天见！"
+          "大家好！今天是一月十四日。下面说一说明天的天气。明天悉尼下雨，二十五度。北京下雪，零下三度，很冷。哈尔滨也下雪，零下二十度，更冷。因为北京和哈尔滨非常冷，所以出去要多穿一点。悉尼下雨，要带雨伞。明天见！"
          ],
          "answer_note": {
-          "zh": "参考答案。说天气的时候不用“是”加“冷”“热”。",
-          "en": "Sample answer. Check: no 是 before a describing word; the numbers match the chart."
+          "zh": "参考答案。表上是一月十五日，所以今天是一月十四日。说天气的时候不用“是”加“冷”“热”。",
+          "en": "Sample answer. The chart is for 15 January, so today is 14 January. Check: no 是 before a describing word; the numbers match the chart."
          },
          "stream": "core",
          "purpose": "WT",
          "skill": "读写",
-         "prompt_pinyin": "Xuǎn sān ge dìfang, xiě nǐ de tiānqì yùbào.",
+         "prompt_pinyin": "Cóng dì 12 tí de tiānqì biǎo lǐ xuǎn sān gè dìfang, xiě nǐ de tiānqì yùbào. Biǎo shàng xiě de shì míngtiān de tiānqì, nàme jīntiān shì jǐ yuè jǐ rì?",
          "response_ui": "grid"
         },
         {
@@ -7174,8 +7159,8 @@
           },
           {
            "day": 3,
-           "task_zh": "用五张纸做一个天气小本子，每张写上日期，画上今天的天气。",
-           "task_en": "Make a weather booklet of five pages; on each page write the date and draw the day's weather.",
+           "task_zh": "用五张纸做一个天气小本子，每天一张，写上日期，画上天气。先画这三天的（看一看第一天那张纸上的“√”），后面两天，每天再画一张。",
+           "task_en": "Make a weather booklet of five pages, one page a day, with the date and a drawing of the weather. Do the first three days now (the ticks on your day 1 sheet will help you), then one page a day for the next two days.",
            "purpose": "HM"
           },
           {
@@ -7348,8 +7333,8 @@
        ],
        "radical_corner": {
         "radical": "雨",
-        "explain_zh": "“雨”写在一个字的上面，就成了“雨字头”：天和云写小一点，四点还在。带雨字头的字，说的都是从天上下来的东西——“雪”是下来的白的，“雷”是下来的声音，“雾”是下来了又不下来、在半路上的水，“霜”是夜里下来、早上还在草上的白东西。看到雨字头，你可以先想一想：这个字，是不是天上下来的？",
-        "explain_en": "When 雨 sits on top of another character it becomes the rain-top: the sky and cloud are written smaller and the four drops stay. Characters built with it are all things that come down out of the sky — 雪 is the white that comes down, 雷 is the sound that comes down, 雾 is water that came halfway down and stopped, and 霜 is what comes down at night and is still on the grass in the morning. When you meet a rain-top, ask yourself first: does this come down out of the sky?",
+        "explain_zh": "“雨”写在一个字的上面，就成了“雨字头”：天和云写小一点，四点还在。带雨字头的字，说的大多是天气：“雪”白白的，从天上下来；“雷”是天上的声音；“雾”是很小很小的水点，停在半路上，不下来；“霜”是夜里来的，早上还在草上，也是白白的。看到雨字头，你可以先想一想：这个字，是不是说天气的？",
+        "explain_en": "When 雨 sits on top of another character it becomes the rain-top: the sky and cloud are written smaller and the four drops stay. Most characters built with it are about the weather: 雪 is white and comes down out of the sky, 雷 is a sound in the sky, 雾 is tiny drops of water that hang in the air and do not fall, and 霜 comes in the night and is still lying white on the grass in the morning. When you meet a rain-top, ask yourself first: is this about the weather?",
         "family": [
          {
           "character": "雪",
@@ -7381,19 +7366,19 @@
          "冬天天气小卡片（中国北方 / 墨尔本）",
          "地点：中国北方（王老师小的时候）",
          "天气：冬天常常下大雪，天很冷，常常是阴天。",
-         "活动：出去多穿衣服，在外面堆雪人，雪球当身子和头，树枝当手臂。",
+         "活动：出去要多穿衣服，在外面堆雪人，雪球当身子和头，树枝当手臂。",
          "地点：澳大利亚墨尔本",
-         "天气：冬天不下雪，常是阴天或下雨天，有时晴天，有时下大雨。",
+         "天气：冬天不下雪，常常是阴天或者雨天，有时候晴天，有时候下大雨。",
          "季节小知识：在地球仪上，中国在北半球，澳大利亚在南半球。",
          "我们最热的时候，中国最冷；我们过冬天的时候，中国是夏天。"
         ],
         "paragraphs_pinyin": [
          "Dōngtiān Tiānqì Xiǎo Kǎpiàn (Zhōngguó Běifāng / Mò’ěrběn)",
          "Dìdiǎn: Zhōngguó běifāng (Wáng lǎoshī xiǎo de shíhou)",
-         "Tiānqì: dōngtiān chángcháng xià dàxuě, tiān hěn lěng, chángcháng shì yīntiān.",
-         "Huódòng: Chūqù duō chuān yīfu, zài wàimian duī xuěrén, xuěqiú dāng shēnzi hé tóu, shùzhī dāng shǒubì.",
+         "Tiānqì: dōngtiān chángcháng xià dà xuě, tiān hěn lěng, chángcháng shì yīntiān.",
+         "Huódòng: chūqù yào duō chuān yīfu, zài wàimiàn duī xuěrén, xuěqiú dāng shēnzi hé tóu, shùzhī dāng shǒubì.",
          "Dìdiǎn: Àodàlìyà Mò’ěrběn",
-         "Tiānqì: Dōngtiān bú xiàxuě, cháng shì yīntiān huò xiàyǔtiān, yǒushí qíngtiān, yǒushí xià dàyǔ.",
+         "Tiānqì: dōngtiān bú xià xuě, chángcháng shì yīntiān huòzhě yǔtiān, yǒu shíhou qíngtiān, yǒu shíhou xià dà yǔ.",
          "Jìjié xiǎo zhīshi: zài dìqiúyí shàng, Zhōngguó zài běibànqiú, Àodàlìyà zài nánbànqiú.",
          "Wǒmen zuì rè de shíhou, Zhōngguó zuì lěng; wǒmen guò dōngtiān de shíhou, Zhōngguó shì xiàtiān."
         ],
@@ -7512,12 +7497,15 @@
       "树",
       "核",
       "根",
+      "正",
+      "民",
       "江",
       "沉",
       "活",
       "涂",
       "滨",
       "激",
+      "猜",
       "球",
       "瓶",
       "由",
@@ -7600,6 +7588,7 @@
         "下午",
         "饭",
         "先",
+        "从",
         "才",
         "和",
         "字",
@@ -7627,6 +7616,7 @@
         "室",
         "读",
         "读一遍",
+        "说话",
         "回答",
         "问题",
         "请",
@@ -7686,6 +7676,7 @@
         "xiàwǔ",
         "fàn",
         "xiān",
+        "cóng",
         "cái",
         "hé",
         "zì",
@@ -7713,6 +7704,7 @@
         "shì",
         "dú",
         "dú yí biàn",
+        "shuōhuà",
         "huídá",
         "wèntí",
         "qǐng",
@@ -7815,7 +7807,7 @@
         },
         {
          "zh": "黄河入海流。",
-         "pinyin": "huáng hé rù hǎi liú."
+         "pinyin": "Huáng Hé rù hǎi liú."
         },
         {
          "zh": "欲穷千里目，",
@@ -7966,7 +7958,7 @@
          "compounds": [
           {
            "word": "跳高",
-           "pinyin": "tiào gāo",
+           "pinyin": "tiàogāo",
            "meaning_en": "the high jump"
           },
           {
@@ -8219,7 +8211,7 @@
          "character": "绳",
          "pinyin": "shéng",
          "word": "跳绳",
-         "word_pinyin": "tiào shéng",
+         "word_pinyin": "tiàoshéng",
          "word_en": "skipping"
         },
         {
@@ -8384,13 +8376,13 @@
         },
         {
          "word": "跳高",
-         "pinyin": "tiào gāo",
+         "pinyin": "tiàogāo",
          "meaning_en": "the high jump",
          "tier": "core"
         },
         {
          "word": "跳绳",
-         "pinyin": "tiào shéng",
+         "pinyin": "tiàoshéng",
          "meaning_en": "skipping",
          "tier": "core"
         },
@@ -8683,7 +8675,7 @@
         "我叫明明。我很喜欢运动。",
         "在学校，下课的时候我们都出去玩。有人打球，有人跑步，有人跳绳。",
         "我最爱打球。我跟同学一起打篮球、踢足球。",
-        "我跑得不快，可是我跳得很高。我们班有一个同学跑得最快，一次也没有输。",
+        "我跑得不快，可是我跳得很高。我们班有一个同学跑得最快，一次也没有输过。",
         "小红不喜欢打球。她喜欢唱歌，也喜欢画画。她画得很好，画完了给我们看。",
         "她告诉我：“唱歌也是一种运动，因为唱歌要用气，也要用力。”",
         "星期六下午，爸爸带我去跑步。我们跑了很远才回家，两个人都很累。",
@@ -8693,9 +8685,9 @@
        ],
        "paragraphs_pinyin": [
         "Wǒ jiào Míngming. Wǒ hěn xǐhuan yùndòng.",
-        "Zài xuéxiào, xiàkè de shíhou wǒmen dōu chūqù wán. Yǒu rén dǎ qiú, yǒu rén pǎobù, yǒu rén tiào shéng.",
+        "Zài xuéxiào, xiàkè de shíhou wǒmen dōu chūqù wán. Yǒu rén dǎ qiú, yǒu rén pǎobù, yǒu rén tiàoshéng.",
         "Wǒ zuì ài dǎ qiú. Wǒ gēn tóngxué yìqǐ dǎ lánqiú, tī zúqiú.",
-        "Wǒ pǎo de bú kuài, kěshì wǒ tiào de hěn gāo. Wǒmen bān yǒu yí gè tóngxué pǎo de zuì kuài, yí cì yě méiyǒu shū.",
+        "Wǒ pǎo de bú kuài, kěshì wǒ tiào de hěn gāo. Wǒmen bān yǒu yí gè tóngxué pǎo de zuì kuài, yí cì yě méiyǒu shūguo.",
         "Xiǎohóng bù xǐhuan dǎ qiú. Tā xǐhuan chànggē, yě xǐhuan huà huà. Tā huà de hěn hǎo, huàwán le gěi wǒmen kàn.",
         "Tā gàosu wǒ: “Chànggē yě shì yì zhǒng yùndòng, yīnwèi chànggē yào yòng qì, yě yào yòng lì.”",
         "Xīngqīliù xiàwǔ, bàba dài wǒ qù pǎobù. Wǒmen pǎo le hěn yuǎn cái huí jiā, liǎng gè rén dōu hěn lèi.",
@@ -8720,8 +8712,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "在中国，早上的公园里有很多人在活动。老人打太极拳：手很慢，脚也很慢，一下一下，像水在流。也有人跳广场舞，几十个人一起跳，跟着一个人动。学校里，同学们每天做广播体操：听着广播，喊着一二三四，全班一起伸胳膊踢腿。中国人最爱的球，是乒乓球。乒乓球很小，两个人一人站一头，你打一下，我打一下。中国的乒乓球队，是世界上最好的球队之一。“乒”和“乓”这两个字很有意思：它们像是把“兵”字拆开，少写一笔，读出来就是球打在台上的声音。在澳洲，早上的公园里跑步的人多。学校里最多人玩的是澳式足球和板球。澳式足球是澳大利亚的一种球类运动，可以用手，也可以用脚，和足球不一样。",
-       "body_en": "In China the parks fill up early with people getting moving. Older people practise 太极拳: the hands move slowly, the feet move slowly, one position after another, like water finding its way. Others do 广场舞, dozens of people dancing together and following one leader at the front. In schools, students do 广播体操 every day — arms and legs together to a count of one-two-three-four over the loudspeaker. The ball game Chinese people love most is table tennis. The ball is tiny, the two players take one end each, and it goes back and forth across the net. China's table tennis team is one of the strongest in the world. The two characters 乒 and 乓 are worth a look: written down, each looks like 兵 with one leg lifted, and said aloud they mimic the sound of the ball hitting the table. In Australia the parks in the morning are full of runners. At school, the games most people play are Australian Rules football and cricket. Australian Rules football is a ball game played in Australia. You can use your hands as well as your feet; it is different from soccer.",
+       "body_zh": "在中国，早上的公园里有很多人在活动。老人打太极拳：手很慢，脚也很慢，一下一下，像水在流。也有人跳广场舞，几十个人一起跳，跟着一个人动。学校里，同学们每天做广播体操：听着广播，喊着一二三四，全班一起伸胳膊踢腿。很多中国人爱打乒乓球。乒乓球很小，两个人一人站一头，你打一下，我打一下。中国的乒乓球队，是世界上最好的球队之一。“乒”和“乓”这两个字很有意思：它们都像“兵”字，只是少写了一笔，读出来就是球打在台上的声音。在澳洲，早上的公园里跑步的人多。学校里，很多同学玩澳式足球和板球。澳式足球是澳大利亚的一种球类运动，可以用手，也可以用脚，和足球不一样。",
+       "body_en": "In China the parks fill up early with people getting moving. Older people practise 太极拳: the hands move slowly, the feet move slowly, one position after another, like water finding its way. Others do 广场舞, dozens of people dancing together and following one leader at the front. In schools, students do 广播体操 every day — arms and legs together to a count of one-two-three-four over the loudspeaker. Lots of Chinese people love playing table tennis. The ball is tiny, the two players take one end each, and it goes back and forth across the net. China's table tennis team is one of the strongest in the world. The two characters 乒 and 乓 are worth a look: written down, each looks like 兵 with one leg lifted, and said aloud they mimic the sound of the ball hitting the table. In Australia the parks in the morning are full of runners. At school, many children play Australian Rules football and cricket. Australian Rules football is a ball game played in Australia. You can use your hands as well as your feet; it is different from soccer.",
        "terms": [
         {
          "zh": "公园",
@@ -8824,19 +8816,14 @@
          "zh": "兵",
          "pinyin": "bīng",
          "en": "soldier"
-        },
-        {
-         "zh": "拆",
-         "pinyin": "chāi",
-         "en": "to split apart; to take apart"
         }
        ],
        "register_contrast": {
         "title_zh": "小贴士：怎么给同学加油",
         "casual_zh": "快跑！别停！",
         "casual_en": "Run fast! Don't stop! (cheering casually)",
-        "polite_zh": "加油！你跑得真棒，没关系！",
-        "polite_en": "Go for it! You're doing great — no worries! (encouraging and friendly)",
+        "polite_zh": "加油！你跑得真棒！慢一点也没关系。",
+        "polite_en": "Go for it! You're doing great! It's fine to go a bit slower. (encouraging and friendly)",
         "intercultural_note_zh": "在澳洲操场上，大家常喊“Good job!”或“Go!”；在中文里，一句简单的“加油！”就能给同学很多鼓励。",
         "intercultural_note_en": "On Australian sports fields kids shout \"Good job!\" or \"Go!\". In Chinese, one simple shout of 加油 (jiāyóu — literally \"add oil\") cheers everyone on."
        }
@@ -8878,7 +8865,7 @@
          "n": 2,
          "kind": "match",
          "label_zh": "“打”还是“踢”？",
-         "prompt_zh": "连一连：用“打”还是“踢”？",
+         "prompt_zh": "连一连。哪些球用“打”？哪些球用“踢”？再看一看“乒”和“乓”：像不像两个人？",
          "prompt_en": "Match each ball game to its picture. Which games take 打 and which take 踢? Then look at 乒 and 乓: why do they look like two players and sound like the ball?",
          "pairs": [
           {
@@ -8916,8 +8903,8 @@
          "n": 3,
          "kind": "draw_label",
          "label_zh": "手、脚和水",
-         "prompt_zh": "画一个在水里的小人，写上：手、脚、水。再写上有“扌”（提手旁）、“𧾷”（足字旁）、“氵”（三点水）的字。",
-         "prompt_en": "Draw a stick figure in water. Label the hand, the foot and the water. Next to each one, write the characters in this unit that carry its side form: 扌, 𧾷 or 氵. Which Book 1 characters do 扌 and 𧾷 come from?",
+         "prompt_zh": "画一个在水里的小人，写上：手、脚、水。再写上有“扌”（提手旁）、“𧾷”（足字旁）、“氵”（三点水）的字。想一想：“扌”和“𧾷”是从哪两个字来的？",
+         "prompt_en": "Draw a stick figure in water. Label the hand, the foot and the water. Next to each one, write the characters in this unit that carry its side form: 扌, 𧾷 or 氵. Think: which two characters do 扌 and 𧾷 come from?",
          "stem_zh": [
           "手——扌：＿＿",
           "脚——𧾷：＿＿",
@@ -8979,9 +8966,9 @@
          "prompt_zh": "听老师读，写下电话号码。再很快地说一个你自己的电话号码（可以不是真的）。",
          "prompt_en": "Write down each phone number you hear. Listen for yāo. Then make up a phone number and say it fast, the Chinese way, to a partner.",
          "script_zh": [
-          "零四一三，二一一，七六一",
-          "九八七一，二三一四",
-          "零四五一，一九八，三一二"
+          "零四九一，五七一，二六六",
+          "五五五零，二三一四",
+          "零四九一，五七四，一一八"
          ],
          "stem_zh": [
           "电话（一）：＿＿",
@@ -8989,13 +8976,13 @@
           "电话（三）：＿＿"
          ],
          "answer": [
-          "电话（一）：0413 211 761",
-          "电话（二）：9871 2314",
-          "电话（三）：0451 198 312"
+          "电话（一）：0491 571 266",
+          "电话（二）：5550 2314",
+          "电话（三）：0491 574 118"
          ],
          "answer_note": {
           "zh": "说电话号码，“一”读 yāo，这样不会和“七”听错。",
-          "en": "In phone numbers 一 is said yāo so that it is not confused with 七 qī. Numbers are read in groups."
+          "en": "In phone numbers 一 is said yāo so that it is not confused with 七 qī. Numbers are read in groups. These numbers are set aside for made-up stories, so they belong to nobody."
          },
          "stream": "core",
          "purpose": "RL",
@@ -9010,9 +8997,9 @@
          "prompt_en": "Listen to your teacher read Xiaohong’s voicemail and write down her name, her phone number, the day, the time and the sport.",
          "script_zh": [
           "明明，你好！我是小红。",
-          "我的电话是零四一二，三七五，六八一。",
+          "我的电话是零四九一，五七一，四九一。",
           "星期六下午三点，我们一起去打乒乓球，好不好？",
-          "听到了，给我打电话。"
+          "听到留言，请给我打电话。"
          ],
          "questions_zh": [
           "谁留的言？",
@@ -9022,13 +9009,13 @@
          ],
          "answer": [
           "小红。",
-          "电话：0412 375 681",
+          "电话：0491 571 491",
           "星期六下午三点。",
           "打乒乓球。"
          ],
          "answer_note": {
           "zh": "电话号码里的“一”，读 yāo。老师读两遍。",
-          "en": "Read twice. In phone numbers 一 is said yāo, so listen for yāo. The number is made up."
+          "en": "Read twice. In phone numbers 一 is said yāo, so listen for yāo. The number is set aside for made-up stories."
          },
          "stream": "core",
          "purpose": "UL",
@@ -9040,15 +9027,15 @@
          "n": 7,
          "kind": "choose",
          "label_zh": "跑得怎么样？",
-         "prompt_zh": "选一选：前三句选 A 或者 B；后三句看图选一个词。",
-         "prompt_en": "Lines 1–3: choose the sentence that is right in Chinese (A or B). Lines 4–6: look at the picture and choose the word that completes it.",
+         "prompt_zh": "选一选：前三句选 A 或者 B；后三句选一个词填一填。",
+         "prompt_en": "Lines 1–3: choose the sentence that is right in Chinese (A or B). Lines 4–6: read what happened and choose the words that finish the sentence.",
          "stem_zh": [
           "A 他跑得很快。　B 他跑很快。",
           "A 她画很好。　B 她画得很好。",
           "A 我跳得不高。　B 我不跳得高。",
-          "（图：方方跳得很高）方方跳得＿＿。",
-          "（图：小狗跑得很慢）小狗跑得＿＿。",
-          "（图：小红唱歌）小红唱得＿＿。"
+          "方方一跳，手就打到了门的上面。他跳得＿＿。",
+          "我们都到家了，小狗还在后面走一走、看一看。小狗跑得＿＿。",
+          "小红一唱歌，我们就都不说话了，都想听。小红唱得＿＿。"
          ],
          "options": [
           "A",
@@ -9124,7 +9111,7 @@
          "n": 9,
          "kind": "reorder",
          "label_zh": "谁、什么时候、跟谁、做什么",
-         "prompt_zh": "排一排，排成句子。再写英文，看一看两种话的次序一样不一样。",
+         "prompt_zh": "排一排，排成句子。再写上英文，看一看：中文和英文的次序一样不一样？",
          "prompt_en": "Build each sentence from the word cards. Write the English under it and draw arrows: where do \"with Dad\" and \"on Saturday afternoon\" go in each language?",
          "stem_zh": [
           [
@@ -9299,23 +9286,23 @@
          "n": 14,
          "kind": "speak",
          "label_zh": "传一传",
-         "prompt_zh": "三个人一组。第一个人说一种自己会的活动，第二个人告诉第三个人，第三个人再说回来。说对了没有？",
-         "prompt_pinyin": "Sān gè rén yì zǔ. Dì-yī gè rén shuō yì zhǒng zìjǐ huì de huódòng, dì-èr gè rén gàosu dì-sān gè rén, dì-sān gè rén zài shuō huílai. Shuōduì le méiyǒu?",
-         "prompt_en": "In threes, pass a message on. Tell B quietly about something you can do and how many tries it took you. B tells C. C says it back to you. Has anything changed? Then swap.",
+         "prompt_zh": "三个人一组。第一个人说一种自己喜欢的活动，第二个人告诉第三个人，第三个人再说回来。说对了没有？",
+         "prompt_pinyin": "Sān gè rén yì zǔ. Dì-yī gè rén shuō yì zhǒng zìjǐ xǐhuan de huódòng, dì-èr gè rén gàosu dì-sān gè rén, dì-sān gè rén zài shuō huílai. Shuōduì le méiyǒu?",
+         "prompt_en": "In threes, pass a message on. Tell B quietly about an activity you like and how many tries it took you. B tells C. C says it back to you. Has anything changed? Then swap.",
          "stem_zh": [
-          "我会一种活动：＿＿。我学了＿＿次才学会。",
-          "＿＿告诉我，他／她会＿＿，学了＿＿次才学会。",
-          "＿＿，你会＿＿，学了＿＿次才学会，对不对？"
+          "我最喜欢的活动是＿＿。我学了＿＿次才学会。",
+          "＿＿告诉我，他／她最喜欢的活动是＿＿，学了＿＿次才学会。",
+          "＿＿，你最喜欢的活动是＿＿，学了＿＿次才学会，对不对？"
          ],
          "answer": [
-          "明明：我会一种活动：游泳。我学了十次才学会。",
-          "小红：明明告诉我，他会游泳，学了十次才学会。",
-          "方方：明明，你会游泳，学了十次才学会，对不对？",
+          "明明：我最喜欢的活动是游泳。我学了十次才学会。",
+          "小红：明明告诉我，他最喜欢的活动是游泳，学了十次才学会。",
+          "方方：明明，你最喜欢的活动是游泳，学了十次才学会，对不对？",
           "明明：对了！"
          ],
          "answer_note": {
           "zh": "参考答案。小声说，别的人不能听到。每个人都当一次第一个人。",
-          "en": "Sample exchange. Keep voices low so that C hears it only from B. Everyone starts once. Listen for 告诉我, 一种 and 次才学会."
+          "en": "Sample exchange. Keep voices low so that C hears it only from B. Everyone starts once. Listen for 告诉我, 活动 and 次才学会."
          },
          "stream": "core",
          "purpose": "SP",
@@ -9326,8 +9313,8 @@
          "n": 15,
          "kind": "write_sentence",
          "label_zh": "谁跑得快？",
-         "prompt_zh": "看五十米跑的成绩，用“比”和“得”写三句。前两句填一填，第三句自己写。",
-         "prompt_en": "Look at the 50-metre results and write three sentences with 比 and 得. Complete the first two; write the third yourself.",
+         "prompt_zh": "看五十米跑的成绩，用“得”写三句。前两句填一填；第三句自己写，要用“比”。",
+         "prompt_en": "Look at the 50-metre results and write three sentences with 得. Complete the first two; write the third yourself, using 比.",
          "stem_zh": [
           "五十米跑：方方八秒，小红九秒，明明十秒，文文十一秒",
           "＿＿跑得比＿＿快。",
@@ -9337,7 +9324,7 @@
          "answer": [
           "小红跑得比明明快。",
           "方方跑得最快。",
-          "文文跑得最慢。"
+          "文文跑得比明明慢。"
          ],
          "answer_note": {
           "zh": "参考答案。用的秒少，就跑得快。",
@@ -9346,7 +9333,7 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "prompt_pinyin": "Kàn wǔshí mǐ pǎo de chéngjì, yòng “bǐ” hé “de” xiě sān jù. Qián liǎng jù tián yi tián, dì-sān jù zìjǐ xiě.",
+         "prompt_pinyin": "Kàn wǔshí mǐ pǎo de chéngjì, yòng “de” xiě sān jù. Qián liǎng jù tián yi tián; dì-sān jù zìjǐ xiě, yào yòng “bǐ”.",
          "response_ui": "grid"
         },
         {
@@ -9361,7 +9348,7 @@
           "星期＿＿　＿＿点，我们一起去＿＿，好不好？"
          ],
          "answer": [
-          "方方，你好！我是明明。我的电话是零四五八，一二三，九一七。星期天下午两点，我们一起去打篮球，好不好？"
+          "方方，你好！我是明明。我的电话是 0491 578 148。星期天下午两点，我们一起去打篮球，好不好？"
          ],
          "answer_note": {
           "zh": "参考答案。听的同学读回来，说对了才换。",
@@ -9370,15 +9357,15 @@
          "stream": "core",
          "purpose": "SI",
          "skill": "听说",
-         "prompt_pinyin": "Liǎng ge rén bèi duì bèi dǎ “diànhuà”: liú ge yán (shuō qīngchu: shéi, diànhuà, xīngqī jǐ, jǐ diǎn, zuò shénme). Tóngxué xiě xiàlai, zài dú gěi nǐ tīng.",
+         "prompt_pinyin": "Liǎng gè rén bèi duì bèi dǎ “diànhuà”: liú ge yán (shuō qīngchu: shéi, diànhuà, xīngqī jǐ, jǐ diǎn, zuò shénme). Tóngxué xiě xiàlai, zài dú gěi nǐ tīng.",
          "response_ui": "none"
         },
         {
          "n": 17,
          "kind": "ask_answer",
          "label_zh": "早上的公园",
-         "prompt_zh": "看两张图，说一说：公园里的人在做什么？你想去哪个公园？",
-         "prompt_en": "Look at two photos taken at seven in the morning: a park in China and a park in Melbourne. Tell your partner what people are doing (有人……，有人……) and which park you would join, and why.",
+         "prompt_zh": "看文化园地，说一说：早上，公园里的人在做什么？你想去哪个公园？",
+         "prompt_en": "Use the culture box. Tell your partner what people do in the park early in the morning in China and in Melbourne (有人……，有人……), which park you would join, and why.",
          "questions_zh": [
           "中国的公园里，早上有人做什么？",
           "墨尔本的公园里，早上有人做什么？",
@@ -9386,12 +9373,12 @@
          ],
          "answer": [
           "有人打太极拳，有人跳广场舞。",
-          "有人跑步，有人走一走。",
+          "有人跑步，有人带小狗走一走。",
           "我想去中国的公园，因为我想学太极拳。"
          ],
          "answer_note": {
-          "zh": "参考答案。用“有人……，有人……”。",
-          "en": "Sample answers with 有人……，有人…… (some people … others …), as in the text. See the culture box for 太极拳 and 广场舞."
+          "zh": "参考答案。墨尔本的公园，也可以说自己看到的。用“有人……，有人……”。",
+          "en": "Sample answers with 有人……，有人…… (some people … others …), as in the text. For Melbourne, children may add what they have seen themselves."
          },
          "stream": "core",
          "purpose": "SI",
@@ -9420,7 +9407,7 @@
           "星期四：我在家里画画。",
           "星期五：没事。",
           "星期六：上午我去中文学校。",
-          "星期天：下午我跟爸爸跑步。"
+          "星期天：下午我跟爸爸去跑步。"
          ],
          "answer_note": {
           "zh": "参考答案。第19题要用这张星期表，不给同学看。",
@@ -9514,7 +9501,7 @@
       {
        "type": "activity",
        "title_zh": "我们的运动会",
-       "title_en": "Relay Race",
+       "title_en": "Our Sports Day: A Relay Race",
        "steps": [
         {
          "zh": "分四个队，每个队五个人。",
@@ -9550,8 +9537,8 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "明明：小红，星期天上午你做什么？小红：我九点去游泳。你呢？明明：我上午要去奶奶家。星期天下午你有没有时间？小红：有，我星期天下午没事。明明：我们一起去打乒乓球吧！小红：好的！几点？明明：两点，在学校的大门。请带你的球。小红：好，星期天见！",
-        "pinyin": "Míngming: Xiǎohóng, xīngqītiān shàngwǔ nǐ zuò shénme? Xiǎohóng: wǒ jiǔ diǎn qù yóuyǒng. Nǐ ne? Míngming: wǒ shàngwǔ yào qù nǎinai jiā. Xīngqītiān xiàwǔ nǐ yǒu méiyǒu shíjiān? Xiǎohóng: yǒu, wǒ xīngqītiān xiàwǔ méi shì. Míngming: wǒmen yìqǐ qù dǎ pīngpāngqiú ba! Xiǎohóng: hǎo de! Jǐ diǎn? Míngming: liǎng diǎn, zài xuéxiào de dàmén. Qǐng dài nǐ de qiú. Xiǎohóng: hǎo, xīngqītiān jiàn!",
+        "zh": "明明：小红，星期天上午你做什么？小红：我九点去游泳。你呢？明明：我上午要去奶奶家。星期天下午你有没有时间？小红：有，我星期天下午没事。明明：我们一起去打乒乓球吧！小红：好的！几点？明明：两点，在学校门口。请带你的球。小红：好，星期天见！",
+        "pinyin": "Míngming: Xiǎohóng, xīngqītiān shàngwǔ nǐ zuò shénme? Xiǎohóng: wǒ jiǔ diǎn qù yóuyǒng. Nǐ ne? Míngming: wǒ shàngwǔ yào qù nǎinai jiā. Xīngqītiān xiàwǔ nǐ yǒu méiyǒu shíjiān? Xiǎohóng: yǒu, wǒ xīngqītiān xiàwǔ méi shì. Míngming: wǒmen yìqǐ qù dǎ pīngpāngqiú ba! Xiǎohóng: hǎo de! Jǐ diǎn? Míngming: liǎng diǎn, zài xuéxiào ménkǒu. Qǐng dài nǐ de qiú. Xiǎohóng: hǎo, xīngqītiān jiàn!",
         "en": "Mingming: Xiaohong, what are you doing on Sunday morning? Xiaohong: I go swimming at nine. And you? Mingming: I'm going to Grandma's in the morning. Are you free on Sunday afternoon? Xiaohong: Yes, I'm free on Sunday afternoon. Mingming: Let's play table tennis together! Xiaohong: OK! What time? Mingming: Two o'clock, at the school gate. Please bring your ball. Xiaohong: Great, see you on Sunday!"
        }
       },
@@ -9819,7 +9806,7 @@
        ],
        "radical_corner": {
         "radical": "𧾷",
-        "explain_zh": "“足”是脚。写在字的左边的时候，下面的一半要写小一点，就成了“足字旁”。带足字旁的字，说的都是脚做的事：“跑”是脚走得很快，“跳”是两只脚一起用力，“踢”是脚出去打东西，“跟”本来说的是脚后面的那一块，人走在你后面，也叫“跟”。看到足字旁，你可以先想一想：这个字，是不是要用脚？",
+        "explain_zh": "“足”是脚。写在字的左边的时候，下面的一半要写小一点，就成了“足字旁”。带足字旁的字，说的都是脚做的事：“跑”是脚走得很快，“跳”是两只脚一起用力，“踢”是用脚打东西，“跟”本来说的是脚后面的那一块，人走在你后面，也叫“跟”。看到足字旁，你可以先想一想：这个字，是不是要用脚？",
         "explain_en": "足 is a foot. When it goes on the left of a character the lower half is written smaller and it becomes the foot radical. Characters built with it are all things feet do: 跑 is feet going fast, 跳 is both feet pushing off at once, 踢 is a foot striking out at something, and 跟 first named the back part of the foot — the heel — which is why someone walking behind you is also 跟. When you meet a foot radical, ask yourself: does this one need feet?",
         "family": [
          {
@@ -9854,9 +9841,9 @@
          "地点：学校大操场",
          "天气：晴天，不冷也不热",
          "项目一：跑步比赛——跑得不快也没关系，慢慢跑，坚持到终点就好！",
-         "项目二：跳高、跳远——小红不跑也不跳，她来给我们加油！",
+         "项目二：跳高、跳远——比一比，谁跳得最高，谁跳得最远！",
          "项目三：唱歌助威——会唱歌也是一种本事，欢迎大家一起为班级加油！",
-         "小提示：不会跑步的同学，也可以画一张大画，为我们队加油！"
+         "小提示：不跑步的同学，也可以画一张大画，为我们队加油！"
         ],
         "paragraphs_pinyin": [
          "Qiūjì Xuéxiào Yùndònghuì —— huānyíng lái cānjiā!",
@@ -9864,9 +9851,9 @@
          "Dìdiǎn: Xuéxiào dà cāochǎng",
          "Tiānqì: Qíngtiān, bù lěng yě bú rè",
          "Xiàngmù yī: Pǎobù bǐsài — pǎo de bú kuài yě méi guānxi, mànmàn pǎo, jiānchí dào zhōngdiǎn jiù hǎo!",
-         "Xiàngmù èr: Tiàogāo, tiàoyuǎn — Xiǎohóng bù pǎo yě bú tiào, tā lái gěi wǒmen jiāyóu!",
+         "Xiàngmù èr: Tiàogāo, tiàoyuǎn — bǐ yi bǐ, shéi tiào de zuì gāo, shéi tiào de zuì yuǎn!",
          "Xiàngmù sān: Chànggē zhùwēi — huì chànggē yě shì yì zhǒng běnshi, huānyíng dàjiā yìqǐ wèi bānjí jiāyóu!",
-         "Xiǎo tíshì: Bú huì pǎobù de tóngxué, yě kěyǐ huà yì zhāng dà huà, wèi wǒmen duì jiāyóu!"
+         "Xiǎo tíshì: Bù pǎobù de tóngxué, yě kěyǐ huà yì zhāng dà huà, wèi wǒmen duì jiāyóu!"
         ],
         "after_tasks": [
          {
@@ -9874,7 +9861,7 @@
           "en": "When and where is the sports day held?"
          },
          {
-          "zh": "不会跑步的同学，可以做什么？",
+          "zh": "不跑步的同学，可以做什么？",
           "en": "What can students who do not run do at sports day?"
          },
          {
@@ -9901,7 +9888,7 @@
      "core_sentences": [
       {
        "zh": "我喜欢打球，也喜欢游泳。",
-       "pinyin": "Wǒ xǐhuan dǎqiú, yě xǐhuan yóuyǒng.",
+       "pinyin": "Wǒ xǐhuan dǎ qiú, yě xǐhuan yóuyǒng.",
        "en": "I like playing ball games and swimming.",
        "pattern_note_en": "Parallel 喜欢……，也喜欢…… pattern."
       },
@@ -9972,7 +9959,6 @@
       "威",
       "少",
       "慢",
-      "拆",
       "拳",
       "持",
       "掌",
@@ -9986,7 +9972,6 @@
       "油",
       "洲",
       "流",
-      "猜",
       "田",
       "界",
       "登",
@@ -10091,6 +10076,7 @@
         "学",
         "学生",
         "学校",
+        "上学",
         "同学",
         "校",
         "同",
@@ -10114,7 +10100,6 @@
         "问题",
         "请",
         "很",
-        "出去",
         "对了",
         "左边",
         "右边",
@@ -10196,6 +10181,7 @@
         "xué",
         "xuésheng",
         "xuéxiào",
+        "shàngxué",
         "tóngxué",
         "xiào",
         "tóng",
@@ -10219,7 +10205,6 @@
         "wèntí",
         "qǐng",
         "hěn",
-        "chūqù",
         "duì le",
         "zuǒbian",
         "yòubian",
@@ -10362,7 +10347,7 @@
          "en": "The poem has 山, 水 and 东 in it. Find them, circle them and read them out."
         },
         {
-         "zh": "李白看到的是高山和大河。说一说：你家的外面，看得到什么？",
+         "zh": "李白看到的是高山和大河。说一说：从你家往外看，看得到什么？",
          "en": "Li Bai saw mountains and a great river. Say it: what can you see outside your home?"
         }
        ]
@@ -10499,9 +10484,9 @@
            "meaning_en": "the five continents"
           },
           {
-           "word": "洲上",
-           "pinyin": "zhōu shàng",
-           "meaning_en": "on the continent"
+           "word": "亚洲",
+           "pinyin": "Yàzhōu",
+           "meaning_en": "Asia"
           }
          ],
          "example_sentence": {
@@ -11230,8 +11215,8 @@
         "从我家到学校，走路要十分钟。爸爸开车上班，二十分钟才到。",
         "学校在我家的北边，公园在南边。大海离我家不远，开车半个小时就到。",
         "星期六，我们去海边。我在海边跑，弟弟在水里玩。",
-        "澳大利亚有很多山。山不高，山上长满树，还能见到袋鼠。",
-        "王老师说，中国同样有大城市和大山大河。",
+        "澳大利亚有很多山。山不高，山上长满了树，还能见到袋鼠。",
+        "王老师说，中国也有大城市，也有大山大河。",
         "我很喜欢我住的地方。"
        ],
        "paragraphs_pinyin": [
@@ -11244,8 +11229,8 @@
         "Cóng wǒ jiā dào xuéxiào, zǒulù yào shí fēnzhōng. Bàba kāi chē shàngbān, èrshí fēnzhōng cái dào.",
         "Xuéxiào zài wǒ jiā de běibian, gōngyuán zài nánbian. Dàhǎi lí wǒ jiā bù yuǎn, kāi chē bàn gè xiǎoshí jiù dào.",
         "Xīngqīliù, wǒmen qù hǎibiān. Wǒ zài hǎibiān pǎo, dìdi zài shuǐ lǐ wán.",
-        "Àodàlìyà yǒu hěn duō shān. Shān bù gāo, shān shàng zhǎngmǎn shù, hái néng jiàndào dàishǔ.",
-        "Wáng lǎoshī shuō, Zhōngguó tóngyàng yǒu dà chéngshì hé dà shān dà hé.",
+        "Àodàlìyà yǒu hěn duō shān. Shān bù gāo, shān shàng zhǎngmǎn le shù, hái néng jiàndào dàishǔ.",
+        "Wáng lǎoshī shuō, Zhōngguó yě yǒu dà chéngshì, yě yǒu dà shān dà hé.",
         "Wǒ hěn xǐhuan wǒ zhù de dìfang."
        ],
        "after_tasks": [
@@ -11265,8 +11250,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "很多中国地名一看就知道这个地方在哪儿。北京在北边，是中国的首都；南京在南边，名字里也有一个“京”字，意思是这里从前也是首都。上海在中国的东边，靠着大海。黄河从西边流到东边，河的南边叫河南，北边叫河北；山也是一样：太行山的东边叫山东，西边叫山西。中国还有一个大地方叫东北，就在中国的东北边，冬天很冷，雪很大。看中国的地图，上面是北，下面是南，左面是西，右面是东。记住这一点，很多地名你自己就会读了。澳大利亚的首都不是悉尼，也不是墨尔本，是堪培拉。它位于澳大利亚首都领地，离悉尼较近（约280公里），离墨尔本较远（约660公里）。",
-       "body_en": "A great many Chinese place names simply say where the place is. Beijing sits in the north and is the capital; Nanjing sits in the south, and the 京 at the end of its name records that it was once a capital too. Shanghai sits on the east, close to the sea. The Yellow River runs west to east, and the land south of it is Henan while the land north of it is Hebei. Mountains work the same way: east of the Taihang range is Shandong, west of it is Shanxi. There is also a large region called Dongbei, the north-east, where the winters are cold and the snow is deep. On a Chinese map, north is at the top, south at the bottom, west on the left and east on the right. Hold on to that and you will be able to read a surprising number of place names for yourself. Australia's capital is not Sydney or Melbourne — it is Canberra, in the Australian Capital Territory (closer to Sydney, about 280 km away, than to Melbourne, about 660 km away).",
+       "body_zh": "很多中国地名一看就知道这个地方在哪儿。北京在北边，是中国的首都；南京在南边，名字里也有一个“京”字，意思是这里从前也是首都。上海在中国的东边，靠着大海。黄河从西边流到东边，河的南边叫河南，北边叫河北；山也是一样：太行山的东边叫山东，西边叫山西。中国还有一个大地方叫东北，就在中国的东北边，冬天很冷，雪很大。看中国的地图，上面是北，下面是南，左面是西，右面是东。记住这一点，很多地名你自己就会读了。澳大利亚的首都不是悉尼，也不是墨尔本，是堪培拉。堪培拉在悉尼和墨尔本的中间：离悉尼近一点，开车大约三个小时；离墨尔本远一点，开车要七个多小时。",
+       "body_en": "A great many Chinese place names simply say where the place is. Beijing sits in the north and is the capital; Nanjing sits in the south, and the 京 at the end of its name records that it was once a capital too. Shanghai sits on the east, close to the sea. The Yellow River runs west to east, and the land south of it is Henan while the land north of it is Hebei. Mountains work the same way: east of the Taihang range is Shandong, west of it is Shanxi. There is also a large region called Dongbei, the north-east, where the winters are cold and the snow is deep. On a Chinese map, north is at the top, south at the bottom, west on the left and east on the right. Hold on to that and you will be able to read a surprising number of place names for yourself. Australia's capital is not Sydney or Melbourne — it is Canberra, which lies between the two: closer to Sydney, about three hours by car, and further from Melbourne, more than seven hours.",
        "terms": [
         {
          "zh": "北京",
@@ -11356,13 +11341,8 @@
          "en": "Canberra"
         },
         {
-         "zh": "思",
-         "pinyin": "sī",
-         "en": "to think"
-        },
-        {
-         "zh": "意",
-         "pinyin": "yì",
+         "zh": "意思",
+         "pinyin": "yìsi",
          "en": "meaning"
         }
        ],
@@ -11431,7 +11411,7 @@
           },
           {
            "left": "南京",
-           "right": "in the south-east; once a capital"
+           "right": "further south than Beijing; once a capital"
           },
           {
            "left": "河北",
@@ -11505,8 +11485,8 @@
          "n": 4,
          "kind": "listen_answer",
          "label_zh": "明明家的地图",
-         "prompt_zh": "听老师读课文，在明明家的地图上画一画，再回答问题。",
-         "prompt_en": "Listen to the text with your book closed. On a map of Mingming's area, mark the school, the park and the beach, and draw what is in the park.",
+         "prompt_zh": "先在纸的中间画上明明的家，上面是北。听老师读课文，画上学校和公园，再回答问题。",
+         "prompt_en": "Draw Mingming's home in the middle of a page, with north at the top. Then close your book and listen to the text: mark the school and the park, and draw what is in the park. Answer the questions.",
          "script_zh": [
           "出门走五分钟，就到了公园。公园里有草，有花，还有不少树。",
           "公园里有一条小河，河里有鱼，还能看到水鸟。",
@@ -11522,7 +11502,7 @@
          "answer": [
           "北边。",
           "南边。不远，走五分钟就到了。",
-          "有草，有花，还有不少树，还有一条小河。",
+          "有草，有花，还有不少树，还有一条小河，河里有鱼。",
           "去海边。"
          ],
          "answer_note": {
@@ -11556,7 +11536,7 @@
           "墨尔本：三个音，像 Melbourne",
           "悉尼：两个音，像 Sydney",
           "澳大利亚：四个音，像 Australia",
-          "北京：北边的京城"
+          "北京：北边的首都"
          ],
          "answer_note": {
           "zh": "外国的地名，常常是照音写的；中国的地名，常常有意思。",
@@ -11588,8 +11568,8 @@
           "朵"
          ],
          "answer_note": {
-          "zh": "长的东西，比如街、河，用“条”；花用“朵”。",
-          "en": "Long things such as streets and rivers take 条; a flower takes 朵. English says \"a street\" with no measure word."
+          "zh": "长的东西，比如街、河，用“条”；花用“朵”。说“一座城市”“一座公园”也对。",
+          "en": "Long things such as streets and rivers take 条; a flower takes 朵. 一座城市 and 一座公园 are right too. English says \"a street\" with no measure word."
          },
          "stream": "core",
          "purpose": "FW",
@@ -11607,7 +11587,7 @@
           "公园在南边我家的。",
           "我住在墨尔本在澳大利亚。",
           "大海是不远从我家。",
-          "走路十分钟我去学校。",
+          "我要十分钟走路去学校。",
           "一个公园有在我家的南边。"
          ],
          "answer": [
@@ -11685,8 +11665,8 @@
          "n": 9,
          "kind": "listen_answer",
          "label_zh": "远不远？",
-         "prompt_zh": "听老师读三个人说的话，回答问题，再在地图上写上几分钟。",
-         "prompt_en": "Listen to your teacher read what three people say. Answer the questions, then write the minutes on the map.",
+         "prompt_zh": "听老师读三个人说的话，回答问题。",
+         "prompt_en": "Listen to your teacher read what three people say. Answer the questions.",
          "script_zh": [
           "小红：从我家到学校，走路要十分钟。",
           "方方：我家离海边很远，开车要一个小时。",
@@ -11709,7 +11689,7 @@
          "stream": "core",
          "purpose": "UL",
          "skill": "听说",
-         "prompt_pinyin": "Tīng lǎoshī dú sān ge rén shuō de huà, huídá wèntí, zài zài dìtú shàng xiě shàng jǐ fēnzhōng.",
+         "prompt_pinyin": "Tīng lǎoshī dú sān gè rén shuō de huà, huídá wèntí.",
          "response_ui": "blank"
         },
         {
@@ -11742,21 +11722,21 @@
          "n": 11,
          "kind": "read_answer",
          "label_zh": "小红的条子",
-         "prompt_zh": "读小红的条子，在街道图上画出去她家的路。",
-         "prompt_en": "Read Xiaohong's note telling Mingming the way to her house. Trace the route on the street map, mark her house and answer the questions.",
+         "prompt_zh": "读小红的条子，画一画去她家的路，再回答问题。",
+         "prompt_en": "Read Xiaohong's note telling Mingming the way to her house. Draw the route as a simple street map, mark her house and answer the questions.",
          "passages": [
           {
            "label_zh": "小红的条子",
            "zh": [
             "明明：",
-            "星期六下午，请你来我家玩。从学校出来，先往前走，到了公园，往右走。走五分钟，你就会看到一条大街。过了大街，往左走。我家就在街的右边，门是红色的。我在家里等你！",
+            "星期六下午，请你来我家玩。从学校出来，先往前走，到了一个小商店，往右走。走五分钟，你就会看到一条大街。过了大街，往左走。我家就在街的右边，门是红色的。我在家里等你！",
             "小红"
            ]
           }
          ],
          "questions_zh": [
           "从学校出来，先往哪儿走？",
-          "到了公园，往哪边走？",
+          "到了小商店，往哪边走？",
           "过了大街，往哪边走？",
           "小红家在街的哪一边？门是什么颜色的？"
          ],
@@ -11767,14 +11747,14 @@
           "在街的右边。门是红色的。"
          ],
          "answer_note": {
-          "zh": "学生用手指在图上走一走。",
-          "en": "Children trace the route with a finger first, then draw it."
+          "zh": "学生先用手指在纸上走一走，再画。小红家的东边是大街，学校在北边，和《小红的地图》一样。",
+          "en": "Children trace the route with a finger first, then draw it. The big street comes out east of Xiaohong's house and the school to the north, the same as in the reading 小红的地图."
          },
          "stream": "core",
          "purpose": "UR",
          "skill": "读写",
          "response_ui": "blank",
-         "response_ui_note": "Trace route on the printed street map; write answers on blank lines."
+         "response_ui_note": "Leave a blank box for the route map; write answers on blank lines."
         },
         {
          "n": 12,
@@ -11785,7 +11765,7 @@
          "passages": [
           {
            "label_zh": "悉尼",
-           "zh": "我叫天天，我住在悉尼。这里是 Gadigal 人的土地。我家离海很近，走路五分钟就到海边。我坐车去学校，要二十分钟。"
+           "zh": "我叫小天，我住在悉尼。这里是 Gadigal 人的土地。我家离海很近，走路五分钟就到海边。我坐车去学校，要二十分钟。"
           },
           {
            "label_zh": "珀斯",
@@ -11793,11 +11773,11 @@
           },
           {
            "label_zh": "达尔文",
-           "zh": "我叫小海，我住在达尔文，在澳洲的北边，非常热。这里是 Larrakia 人的土地。我家离学校很近，走路五分钟。"
+           "zh": "我叫小海，我住在达尔文。达尔文在澳洲的北边，非常热。这里是 Larrakia 人的土地。我家离学校很近，走路五分钟。"
           }
          ],
          "questions_zh": [
-          "天天：城市＿＿，土地＿＿，近的地方＿＿，去学校＿＿",
+          "小天：城市＿＿，土地＿＿，近的地方＿＿，去学校＿＿",
           "文文：城市＿＿，土地＿＿，近的地方＿＿，去学校＿＿",
           "小海：城市＿＿，土地＿＿，近的地方＿＿，去学校＿＿"
          ],
@@ -11819,8 +11799,8 @@
          "n": 13,
          "kind": "read_answer",
          "label_zh": "这是谁的土地？",
-         "prompt_zh": "看维多利亚原住民语言的地图，用英文回答，再读一读下面的话。",
-         "prompt_en": "Look at the map of the Aboriginal languages of Victoria. Answer in English. Then practise the line about our school for your own introduction.",
+         "prompt_zh": "看老师给的维多利亚原住民语言地图，用英文回答，再读一读下面的话。",
+         "prompt_en": "Look at the map of the Aboriginal languages of Victoria that your teacher shows you. Answer in English. Then practise the line about our school for your own introduction.",
          "stem_zh": [
           "我们的学校在布努隆（Bunurong）人的土地上。"
          ],
@@ -11836,7 +11816,7 @@
          ],
          "answer_note": {
           "zh": "墨尔本的土地是库林国（Kulin Nation）的沃伦哲利乌依沃伦（Wurundjeri Woi-wurrung）人和布努隆／布恩沃伦（Bunurong／Boon Wurrung）人的。我们向过去和现在的长老表示敬意。",
-          "en": "Melbourne is on the lands of the Wurundjeri Woi-wurrung and Bunurong / Boon Wurrung peoples of the Kulin Nation; our school in Casey is on Bunurong Country. Pay respect to Elders past and present. Use the map's own credit line; do not invent Chinese names beyond those given here."
+          "en": "Melbourne is on the lands of the Wurundjeri Woi-wurrung and Bunurong / Boon Wurrung peoples of the Kulin Nation; our school in Casey is on Bunurong Country. Pay respect to Elders past and present. Bring a published map of the Aboriginal languages of Victoria (it is not printed here) and keep its credit line; do not invent Chinese names beyond those given here."
          },
          "stream": "core",
          "purpose": "MZ",
@@ -11847,8 +11827,8 @@
          "n": 14,
          "kind": "ask_answer",
          "label_zh": "红包在哪儿？",
-         "prompt_zh": "两个人看一张街道图。A 在图上选一个地方放红包，B 问：“红包在哪儿？”A 说怎么走，B 找。",
-         "prompt_en": "Treasure hunt on a shared street map. A secretly chooses where a red packet is hidden. B asks 红包在哪儿？ and A gives directions until B finds it. Then swap.",
+         "prompt_zh": "两个人先画一张街道图，画上学校、公园和商店。A 在图上选一个地方放红包，B 问：“红包在哪儿？”A 说怎么走，B 找。",
+         "prompt_en": "Treasure hunt. Draw one street map together, with a school, a park and a shop. A secretly chooses where a red packet is hidden. B asks 红包在哪儿？ and A gives directions until B finds it. Then swap.",
          "questions_zh": [
           "红包在哪儿？",
           "先往前走，到了公园，往右走……"
@@ -11976,7 +11956,7 @@
          "n": 19,
          "kind": "speak",
          "label_zh": "说一说我住的地方",
-         "prompt_zh": "拿着第17题的地图，说第18题的话。再告诉一个同学从学校到你家怎么走，同学用手指在地图上走。",
+         "prompt_zh": "拿着第17题的地图，说第18题的话。再告诉一个同学从学校到你家怎么走，要说四步，同学用手指在地图上走。最后用英文说一说：中文为什么说“学校在我家的北边”？",
          "prompt_en": "Present your map from item 17 with your text from item 18. Then guide a partner from school to your home with at least four directions while they trace the route. Finally answer your teacher's question in English: why does Chinese say 学校在我家的北边?",
          "stem_zh": [
           "先往前走，＿＿",
@@ -11984,7 +11964,7 @@
           "再走＿＿分钟，我家就在＿＿。"
          ],
          "answer": [
-          "先往前走，到了公园，往右走。再走五分钟，到了大街，往左走。我家就在街的右边。"
+          "先往前走，到了大街，往右走。再走五分钟，到了一个商店，往右走。我家就在小街的左边。"
          ],
          "answer_note": {
           "zh": "老师看：地方和方向说对了；用“离”或者“要”说了远近；同学找到了对的地方；说了是谁的土地；能用英文说中文的次序。",
@@ -12067,7 +12047,7 @@
        "type": "speaking",
        "model": {
         "zh": "大家好！我叫明明。我住在墨尔本，这里是布努隆（Bunurong）人的土地。我家在一条不长的街上。学校在我家的北边，走路要十分钟。公园在我家的南边，离我家很近，走五分钟就到了。大海离我家不远，开车半个小时。现在我说一说从学校到我家怎么走：先往前走，到了大街往右走，再走五分钟，我家就在街的左边。谢谢大家！",
-        "pinyin": "Dàjiā hǎo! Wǒ jiào Míngming. Wǒ zhù zài Mò'ěrběn, zhèlǐ shì Bùnǔlóng (Bunurong) rén de tǔdì. Wǒ jiā zài yì tiáo bù cháng de jiē shàng. Xuéxiào zài wǒ jiā de běibian, zǒulù yào shí fēnzhōng. Gōngyuán zài wǒ jiā de nánbian, lí wǒ jiā hěn jìn, zǒu wǔ fēnzhōng jiù dào le. Dàhǎi lí wǒ jiā bù yuǎn, kāi chē bàn gè xiǎoshí. Xiànzài wǒ shuō yi shuō cóng xuéxiào dào wǒ jiā zěnme zǒu: xiān wǎng qián zǒu, dào le dàjiē wǎng yòu zǒu, zài zǒu wǔ fēnzhōng, wǒ jiā jiù zài jiē de zuǒbian. Xièxie dàjiā!",
+        "pinyin": "Dàjiā hǎo! Wǒ jiào Míngming. Wǒ zhù zài Mò'ěrběn, zhèlǐ shì Bùnǔlóng (Bunurong) rén de tǔdì. Wǒ jiā zài yì tiáo bù cháng de jiē shang. Xuéxiào zài wǒ jiā de běibian, zǒulù yào shí fēnzhōng. Gōngyuán zài wǒ jiā de nánbian, lí wǒ jiā hěn jìn, zǒu wǔ fēnzhōng jiù dào le. Dàhǎi lí wǒ jiā bù yuǎn, kāi chē bàn gè xiǎoshí. Xiànzài wǒ shuō yi shuō cóng xuéxiào dào wǒ jiā zěnme zǒu: xiān wǎng qián zǒu, dào le dàjiē wǎng yòu zǒu, zài zǒu wǔ fēnzhōng, wǒ jiā jiù zài jiē de zuǒbian. Xièxie dàjiā!",
         "en": "Hello, everyone! I'm Mingming. I live in Melbourne, on Bunurong Country. My home is on a short street. The school is north of my house, ten minutes on foot. The park is south of my house, very close: five minutes' walk. The beach is not far from my home, half an hour by car. Now here is the way from school to my house: go straight ahead, turn right at the main road, walk five more minutes, and my house is on the left of the street. Thank you!"
        }
       },
@@ -12100,7 +12080,7 @@
         },
         {
          "zh": "我会读《望天门山》。",
-         "en": "I can recite \"Gazing at Tianmen Mountain\"."
+         "en": "I can recite \"Looking at Heaven's Gate Mountain\"."
         }
        ],
        "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
@@ -12121,7 +12101,7 @@
           {
            "day": 2,
            "task_zh": "读《望天门山》三遍，第三遍不看书。",
-           "task_en": "Read \"Gazing at Tianmen Mountain\" three times; the third time, without the book.",
+           "task_en": "Read \"Looking at Heaven's Gate Mountain\" three times; the third time, without the book.",
            "purpose": "HR"
           },
           {
@@ -12149,7 +12129,7 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "写在、住、澳、洲、海、山、城、市、地，每个字写一行。再写四张小卡片：东、南、西、北，贴在家里的四面墙上。",
+           "task_zh": "写“在、住、澳、洲、海、山、城、市、地”，每个字写一行。再写四张小卡片：东、南、西、北，贴在家里的四面墙上。",
            "task_en": "Write one line each of 在, 住, 澳, 洲, 海, 山, 城, 市 and 地. Then write four small cards, 东, 南, 西 and 北, and stick each on the wall of your home that faces that way.",
            "purpose": "HC"
           },
@@ -12234,7 +12214,7 @@
          "radical": "八",
          "etymology": {
           "kind": "documented",
-          "zh": "“公”上面是“八”，是分开的意思：两画一左一右，分向两边；下面的“厶”，说的是自己的东西。把自己的东西分给大家，那就不是一个人的了——那是“公”的。",
+          "zh": "“公”上面是“八”，是分开的意思：两画一左一右，分向两边；下面的“厶”，说的是自己的东西。自己的东西分给大家，那就不是一个人的了——那是“公”的。",
           "en": "公 has 八 on top, which means dividing: two strokes turning away from each other, left and right. Underneath is 厶, what belongs to oneself. Divide what is yours among everybody and it stops being one person's: it becomes 公, held in common."
          },
          "compounds": [
@@ -12467,7 +12447,6 @@
      ],
      "s_support": [
       "乌",
-      "于",
       "交",
       "伦",
       "例",
@@ -12483,12 +12462,12 @@
       "帮",
       "库",
       "店",
+      "座",
       "往",
       "恩",
       "拉",
       "斯",
       "望",
-      "民",
       "沃",
       "沙",
       "满",
@@ -12499,13 +12478,11 @@
       "草",
       "路",
       "转",
-      "较",
       "达",
       "近",
       "送",
       "附",
-      "隆",
-      "领"
+      "隆"
      ]
     },
     {
@@ -12628,6 +12605,7 @@
         "很多",
         "完",
         "告诉",
+        "澳洲",
         "中国",
         "城市",
         "住",
@@ -12737,6 +12715,7 @@
         "hěn duō",
         "wán",
         "gàosu",
+        "Àozhōu",
         "Zhōngguó",
         "chéngshì",
         "zhù",
@@ -12924,7 +12903,7 @@
           },
           {
            "word": "买卖人",
-           "pinyin": "mǎimai rén",
+           "pinyin": "mǎimairén",
            "meaning_en": "a trader"
           }
          ],
@@ -13007,8 +12986,8 @@
         },
         {
          "character": "少",
-         "pinyin": "shǎo",
-         "meaning_en": "few, little",
+         "pinyin": "shǎo / shào",
+         "meaning_en": "few, little; (in 少年) young",
          "stroke_count": 4,
          "radical": "小",
          "etymology": {
@@ -13174,9 +13153,9 @@
           }
          ],
          "example_sentence": {
-          "zh": "我要买一本新书，你要什么？",
-          "pinyin": "Wǒ yào mǎi yì běn xīn shū, nǐ yào shénme?",
-          "en": "I want to buy a new book — what do you want?"
+          "zh": "外面下雨了，我要买一把伞。",
+          "pinyin": "Wàimiàn xià yǔ le, wǒ yào mǎi yì bǎ sǎn.",
+          "en": "It is raining outside; I want to buy an umbrella."
          },
          "status": "W"
         }
@@ -13490,12 +13469,6 @@
          "tier": "L"
         },
         {
-         "word": "把",
-         "pinyin": "bǎ",
-         "meaning_en": "(brings the object in front of the verb)",
-         "tier": "L"
-        },
-        {
          "word": "如果",
          "pinyin": "rúguǒ",
          "meaning_en": "if",
@@ -13693,8 +13666,8 @@
        "title_zh": "去买东西",
        "text_type": "dialogue",
        "setting": {
-        "zh": "星期天早上，明明和小红跟妈妈一起去市场买东西。",
-        "en": "Sunday morning: Mingming and Xiaohong go shopping at the market with Mum."
+        "zh": "星期天早上，明明和同学小红跟明明的妈妈一起去市场买东西。",
+        "en": "Sunday morning: Mingming and his classmate Xiaohong go shopping at the market with Mingming's mum."
        },
        "turns": [
         {
@@ -13706,14 +13679,14 @@
         {
          "speaker_zh": "妈妈",
          "speaker_pinyin": "Māma",
-         "line_zh": "那是购物中心。今天我们不去那里，在市场买东西。你们看，这个市场不大，可是东西很多，卖菜的、卖肉的、卖衣服的都有。我买了米、菜和肉，一共三十五块五。",
-         "line_pinyin": "Nà shì gòuwù zhōngxīn. Jīntiān wǒmen bú qù nàlǐ, zài shìchǎng mǎi dōngxi. Nǐmen kàn, zhège shìchǎng bú dà, kěshì dōngxi hěn duō, mài cài de, mài ròu de, mài yīfu de dōu yǒu. Wǒ mǎi le mǐ, cài hé ròu, yígòng sānshíwǔ kuài wǔ."
+         "line_zh": "那是购物中心。今天我们不去那里，在市场买东西。你们看，这个市场不大，可是东西很多，卖菜的、卖肉的、卖衣服的都有。米、菜和肉，我都买好了，一共三十五块五。",
+         "line_pinyin": "Nà shì gòuwù zhōngxīn. Jīntiān wǒmen bú qù nàlǐ, zài shìchǎng mǎi dōngxi. Nǐmen kàn, zhège shìchǎng bú dà, kěshì dōngxi hěn duō, mài cài de, mài ròu de, mài yīfu de dōu yǒu. Mǐ, cài hé ròu, wǒ dōu mǎi hǎo le, yígòng sānshíwǔ kuài wǔ."
         },
         {
          "speaker_zh": "明明",
          "speaker_pinyin": "Míngming",
-         "line_zh": "妈妈，你看，那一件红色的衣服很好看。这一件多少钱？",
-         "line_pinyin": "Māma, nǐ kàn, nà yí jiàn hóngsè de yīfu hěn hǎo kàn. Zhè yí jiàn duōshao qián?"
+         "line_zh": "妈妈，你看，那一件红色的衣服很好看。请问，这一件多少钱？",
+         "line_pinyin": "Māma, nǐ kàn, nà yí jiàn hóngsè de yīfu hěn hǎokàn. Qǐngwèn, zhè yí jiàn duōshao qián?"
         },
         {
          "speaker_zh": "摊主",
@@ -13731,7 +13704,7 @@
          "speaker_zh": "摊主",
          "speaker_pinyin": "Tānzhǔ",
          "line_zh": "好，二十五块，不能再少了。",
-         "line_pinyin": "Hǎo, èrshí wǔ kuài, bù néng zài shǎo le."
+         "line_pinyin": "Hǎo, èrshíwǔ kuài, bù néng zài shǎo le."
         },
         {
          "speaker_zh": "妈妈",
@@ -13743,7 +13716,7 @@
          "speaker_zh": "摊主",
          "speaker_pinyin": "Tānzhǔ",
          "line_zh": "找你们二十五块。",
-         "line_pinyin": "Zhǎo nǐmen èrshí wǔ kuài."
+         "line_pinyin": "Zhǎo nǐmen èrshíwǔ kuài."
         },
         {
          "speaker_zh": "小红",
@@ -13766,8 +13739,8 @@
         {
          "speaker_zh": "妈妈",
          "speaker_pinyin": "Māma",
-         "line_zh": "我们一共买了四样东西，用了六十块五，小票上写着六十元五角。买东西要看两样：一样是钱，一样是东西好不好。便宜的东西不一定好，贵的也不一定好。",
-         "line_pinyin": "Wǒmen yígòng mǎi le sì yàng dōngxi, yòng le liùshí kuài wǔ, xiǎopiào shàng xiě zhe liùshí yuán wǔ jiǎo. Mǎi dōngxi yào kàn liǎng yàng: yíyàng shì qián, yíyàng shì dōngxi hǎo bu hǎo. Piányi de dōngxi bù yídìng hǎo, guì de yě bù yídìng hǎo."
+         "line_zh": "我一共买了四样东西，用了六十块五，小票上写着六十元五角。买东西要看两样：一样是钱，一样是东西好不好。便宜的东西不一定好，贵的也不一定好。",
+         "line_pinyin": "Wǒ yígòng mǎi le sì yàng dōngxi, yòng le liùshí kuài wǔ, xiǎopiào shàng xiě zhe liùshí yuán wǔ jiǎo. Mǎi dōngxi yào kàn liǎng yàng: yí yàng shì qián, yí yàng shì dōngxi hǎo bu hǎo. Piányi de dōngxi bù yídìng hǎo, guì de yě bù yídìng hǎo."
         },
         {
          "speaker_zh": "明明",
@@ -13793,8 +13766,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "中国的钱叫人民币。写出来是“元”“角”“分”，说话的时候是“块”“毛”“分”：一块是一元，一毛是一角，十毛就是一块。你在店里问“多少钱”，对方会说“三块五”，那就是三元五角。还记得春节的红包吗？过年的时候，中国人不买东西也要用钱——大人把钱放在代表吉利的红包里给孩子。从前在市场上买东西，价钱不是一说就定的：你说太贵了，他说便宜一点，一来一去，最后两个人都说“好”，这个叫“讨价还价”，很有意思。今天的中国，很多人不带钱包了，买东西时，用手机扫一扫就能付款。在澳洲，我们也说“块”，说的是澳元；澳元下面是“分”，一百分是一块。中国的“毛”，澳洲没有。一块澳元，不是一块人民币。",
-       "body_en": "Chinese money is called 人民币, renminbi. In writing the units are 元, 角 and 分; in speech they are 块, 毛 and 分. One 块 is one 元, one 毛 is one 角, and ten 毛 make one 块. Ask 多少钱 in a shop and if the answer is 三块五, that is three yuan fifty. Remember the red packets at Spring Festival? Even when nothing is being bought, adults put money inside a red envelope — red stands for good fortune — and give it to the children. In a market the price was never simply announced and accepted: you say it is too dear, the seller offers a little off, back and forth until both sides say 好. That exchange is called 讨价还价, haggling, and it is half the fun. In China today a great many people no longer carry a wallet at all — they take out a small phone at the counter and it is done. In Australia we say 块 too, but we mean Australian dollars; under the dollar come cents, and one hundred cents make a dollar. Australia has nothing that matches China's 毛. And one Australian dollar is not one Chinese yuan — they are different money.",
+       "body_zh": "中国的钱叫人民币。写出来是“元”“角”“分”，说话的时候是“块”“毛”“分”：一块是一元，一毛是一角，十毛就是一块。你在店里问“多少钱”，对方会说“三块五”，那就是三元五角。还记得春节的红包吗？过年的时候，大人在红包里放上钱，送给孩子。红色代表吉利。从前在市场上买东西，价钱不是一说就定的：你说太贵了，他说便宜一点，一来一去，最后两个人都说“好”，这叫“讨价还价”，很有意思。今天的中国，很多人不带钱包了，买东西时，用手机扫一扫就能付款。在澳洲，我们也说“块”，说的是澳元；澳元下面是“分”，一百分是一块，中间没有“角”。一块澳元，不是一块人民币。",
+       "body_en": "Chinese money is called 人民币, renminbi. In writing the units are 元, 角 and 分; in speech they are 块, 毛 and 分. One 块 is one 元, one 毛 is one 角, and ten 毛 make one 块. Ask 多少钱 in a shop and if the answer is 三块五, that is three yuan fifty. Remember the red packets at Spring Festival? At New Year adults put money inside a red envelope and give it to the children; red stands for good fortune. In a market the price was never simply announced and accepted: you say it is too dear, the seller offers a little off, back and forth until both sides say 好. That exchange is called 讨价还价, haggling, and it is half the fun. In China today a great many people no longer carry a wallet at all — they scan a code with their phone and the bill is paid. In Australia we say 块 too, but we mean Australian dollars; under the dollar come cents, and one hundred cents make a dollar, with no 角 in between. And one Australian dollar is not one Chinese yuan — they are different money.",
        "terms": [
         {
          "zh": "人民币",
@@ -13838,7 +13811,7 @@
         },
         {
          "zh": "讨价还价",
-         "pinyin": "tǎo jià huán jià",
+         "pinyin": "tǎojià huánjià",
          "en": "to haggle over a price"
         },
         {
@@ -13880,8 +13853,8 @@
         "casual_en": "How much? (very short)",
         "polite_zh": "请问，这个多少钱？谢谢！",
         "polite_en": "Excuse me, how much is this? Thank you! (polite shopping)",
-        "intercultural_note_zh": "在澳洲商店买东西，付完钱常说“Thank you, have a nice day!”；用中文买东西时，加上“请问”和“谢谢”，大家都会笑。",
-        "intercultural_note_en": "In Australia we often finish paying with \"Thank you, have a nice day!\" In Chinese, adding 请问 before asking and 谢谢 after paying makes every shop visit friendly."
+        "intercultural_note_zh": "在澳洲商店买东西，付完钱常说“Thank you, have a nice day!”；用中文买东西时，加上“请问”和“谢谢”，听的人会觉得你很有礼貌。",
+        "intercultural_note_en": "In Australia we often finish paying with \"Thank you, have a nice day!\" In Chinese, say 请问 before you ask and 谢谢 after you pay, and people will find you very polite."
        }
       },
       {
@@ -13891,8 +13864,8 @@
          "n": 1,
          "kind": "find_radical",
          "label_zh": "从前，贝是钱",
-         "prompt_zh": "看一看“贝”从前的样子。哪些字里有“贝”？圈出来。",
-         "prompt_en": "Long ago, cowrie shells were money. Look at the old picture of 贝 (a shell). Circle the characters that carry it, including the traditional forms 買 (buy) and 賣 (sell). What does 賣 add on top of 買? How do mǎi and mài differ?",
+         "prompt_zh": "从前的人用“贝”做钱。哪些字里有“贝”？圈出来。“買”和“賣”是“买”和“卖”从前的写法：“賣”比“買”多了什么？",
+         "prompt_en": "Long ago, cowrie shells (贝) were used as money. Circle the characters that carry 贝; in traditional characters it is written 貝. 買 is the traditional form of 买 (buy) and 賣 of 卖 (sell): what does 賣 have on top that 買 does not? How do mǎi and mài differ?",
          "options": [
           "贵",
           "買",
@@ -13908,8 +13881,8 @@
           "货"
          ],
          "answer_note": {
-          "zh": "从前人用贝做钱，所以和钱有关的字常常有“贝”。“賣”是“出”加“買”：把东西拿出去换钱。“买”第三声，“卖”第四声。",
-          "en": "Shells were once money, so characters about money often carry 贝 (贵 expensive, 货 goods). 賣 adds 出 (out) on top of 買: you put goods out to be bought. Today 卖 keeps a 十 on top of 买. mǎi is third tone, mài fourth: say both."
+          "zh": "从前人用贝做钱，所以和钱有关的字常常有“贝”。“賣”是“出”加“買”：买来的东西再拿出去，就是卖。“买”第三声，“卖”第四声。",
+          "en": "Shells were once money, so characters about money often carry 贝 (贵 expensive, 货 goods); in 買 and 賣 it has its traditional shape 貝. The extra part on top of 賣 looks like 士 today but was once 出 (out): you put goods out to be bought. Today 卖 keeps a 十 on top of 买. mǎi is third tone, mài fourth: say both."
          },
          "stream": "core",
          "purpose": "RC",
@@ -13961,8 +13934,8 @@
          "n": 3,
          "kind": "match",
          "label_zh": "说的和写的",
-         "prompt_zh": "连一连：说的钱和写的钱。再连一连两张钱。",
-         "prompt_en": "Match how Chinese money is said (块, 毛) to how it is written (元, 角), using pictures of notes and coins. Then match a Chinese note and an Australian note to their names.",
+         "prompt_zh": "连一连：说的钱和写的钱。再连一连：哪个是中国的钱，哪个是澳洲的钱？",
+         "prompt_en": "Match how Chinese money is said (块, 毛) to how it is written (元, 角). Then match the names for Chinese money and Australian money.",
          "pairs": [
           {
            "left": "五块",
@@ -13987,8 +13960,8 @@
          ],
          "answer": "as listed",
          "answer_note": {
-          "zh": "说话用“块”“毛”，写的时候用“元”“角”。澳元没有“毛”，一块澳元是一百分。",
-          "en": "Spoken 块 and 毛 are written 元 and 角. Australian dollars have no 毛: one dollar is a hundred cents (分). A yuan is not worth a dollar."
+          "zh": "说话用“块”“毛”，写的时候用“元”“角”。澳元只有“元”和“分”，没有“角”：一块澳元是一百分。",
+          "en": "Spoken 块 and 毛 are written 元 and 角. Australian money has only dollars and cents, no 角: one dollar is a hundred cents (分). Many Chinese speakers here still say 五毛 for fifty cents. A yuan is not worth a dollar."
          },
          "stream": "core",
          "purpose": "RM",
@@ -14023,7 +13996,7 @@
          "stream": "core",
          "purpose": "UL",
          "skill": "听说",
-         "prompt_pinyin": "Tīng lǎoshī dú sān ge mài dōngxi de rén zài shìchǎng shàng jiàomài, xiě xiàlai: mài shénme? Duōshao qián?",
+         "prompt_pinyin": "Tīng lǎoshī dú sān gè mài dōngxi de rén zài shìchǎng shàng jiàomài, xiě xiàlai: mài shénme? Duōshao qián?",
          "response_ui": "blank"
         },
         {
@@ -14071,7 +14044,7 @@
          "n": 6,
          "kind": "reorder",
          "label_zh": "如果……就……",
-         "prompt_zh": "排一排，排成“如果……就……”的句子。",
+         "prompt_zh": "排一排，排成“如果……就……”的句子，再说一句你自己的。",
          "prompt_en": "Build three sentences with 如果……就…… from the word cards. Then say one of your own about the market.",
          "stem_zh": [
           [
@@ -14152,8 +14125,8 @@
          "n": 8,
          "kind": "write_sentence",
          "label_zh": "找钱",
-         "prompt_zh": "看图，填一填：一共多少钱？给了多少？找多少？",
-         "prompt_en": "Look at the pictures and fill in: how much in total? How much was paid? How much change?",
+         "prompt_zh": "读一读，填一填：一共多少钱？给了多少？找多少？",
+         "prompt_en": "Read what was bought and fill in: how much in total? How much was paid? How much change?",
          "stem_zh": [
           "（书：十二块；给二十块）一共＿＿块，我给你＿＿块，找你＿＿块。",
           "（面包四块、牛奶三块五；给十块）一共＿＿，我给你＿＿块，找你＿＿。",
@@ -14175,7 +14148,7 @@
          "stream": "core",
          "purpose": "FG",
          "skill": "读写",
-         "prompt_pinyin": "Kàn tú, tián yi tián: yígòng duōshao qián? Gěi le duōshao? Zhǎo duōshao?",
+         "prompt_pinyin": "Dú yi dú, tián yi tián: yígòng duōshao qián? Gěi le duōshao? Zhǎo duōshao?",
          "response_ui": "grid"
         },
         {
@@ -14211,7 +14184,7 @@
          "kind": "read_answer",
          "label_zh": "三十块可以买什么？",
          "prompt_zh": "看小店的价钱和两包饺子，回答问题。",
-         "prompt_en": "Read a small shop's price board and two packets of dumplings (name, weight, price). Answer the questions, then tick what you could buy from a shopping list.",
+         "prompt_en": "Read a small shop's price board and two packets of dumplings (name, weight, price). Answer the questions.",
          "stem_zh": [
           "小店的价钱",
           "面包　四块",
@@ -14331,7 +14304,7 @@
          "n": 14,
          "kind": "ask_answer",
          "label_zh": "便宜一点好不好？",
-         "prompt_zh": "两个人：卖的人有一张卡，上面写着最低的价钱。买的人说“太贵了”，看能不能便宜一点。",
+         "prompt_zh": "两个人：卖的人有一张卡，上面写着最低的价钱。买的人说“太贵了”，看能不能便宜一点。玩三次，再换。",
          "prompt_en": "Haggle. The seller has a hidden card with the lowest price they will take. The buyer haggles with 太贵了，便宜一点好不好？ until the seller says 好 or 不能再少了. Three rounds, then swap.",
          "questions_zh": [
           "这个多少钱？",
@@ -14444,7 +14417,7 @@
           "找你＿＿块。"
          ],
          "answer": [
-          "你好！这本书多少钱？——十块。——太贵了，八块好不好？——好，八块。——如果八块，我就买两本。给你二十块。——找你四块。"
+          "你好！我想买书。这本多少钱？——十块。——十块，太贵了！八块好不好？——不能再少了。——如果八块，我就买两本。——好！一共十六块。——给你二十块。——找你四块。"
          ],
          "answer_note": {
           "zh": "老师看：价钱和一共多少说对了；看了找的钱；讨价还价一次，说好了价钱；“我要”“请”说得自然；两只手给钱、拿钱；小票和说的一样。",
@@ -14581,7 +14554,7 @@
         },
         {
          "zh": "我会读《金缕衣》。",
-         "en": "I can recite \"The Gold-Threaded Robe\"."
+         "en": "I can recite \"The Robe Sewn with Gold Thread\"."
         }
        ],
        "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
@@ -14602,7 +14575,7 @@
           {
            "day": 2,
            "task_zh": "读《金缕衣》三遍，再说给家里人听。",
-           "task_en": "Read \"The Gold-Threaded Robe\" three times, then say it to someone at home.",
+           "task_en": "Read \"The Robe Sewn with Gold Thread\" three times, then say it to someone at home.",
            "purpose": "HR"
           },
           {
@@ -14716,7 +14689,7 @@
          "radical": "亻",
          "etymology": {
           "kind": "documented",
-          "zh": "“便”左边是“亻”，是一个人；右边是“更”，是“改一改”的意思，也提示读音。人把不好用的地方改一改，用起来就顺手了——那就是“便”。这个字有两个音：说“方便”读 biàn，说“便宜”读 pián。",
+          "zh": "“便”左边是“亻”，是一个人；右边是“更”，是“改一改”的意思，也提示读音。不好用的地方，人改一改，用起来就顺手了——那就是“便”。这个字有两个音：说“方便”读 biàn，说“便宜”读 pián。",
           "en": "便 has 亻 on the left, a person, and 更 on the right, which means to change something, and also gives the sound. A person alters what is awkward until it works smoothly, and that is 便. It has two readings: biàn in 方便, convenient, and pián in 便宜, cheap."
          },
          "compounds": [
@@ -14807,9 +14780,9 @@
           }
          ],
          "example_sentence": {
-          "zh": "六十元五角，一共这么多。",
-          "pinyin": "Liùshí yuán wǔ jiǎo, yígòng zhème duō.",
-          "en": "Sixty yuan fifty in total."
+          "zh": "小票上写着：一共六十元五角。",
+          "pinyin": "Xiǎopiào shàng xiě zhe: yígòng liùshí yuán wǔ jiǎo.",
+          "en": "The receipt says: sixty yuan fifty in total."
          },
          "status": "W"
         }
@@ -14847,25 +14820,25 @@
         "title_zh": "小红的小红包",
         "paragraphs_zh": [
          "小红有一个红色的小包，里面是她的钱。",
-         "春节的时候，爷爷奶奶给她红包，她把钱都放在小包里。",
+         "春节的时候，爷爷奶奶给她红包，红包里的钱也在这个小包里。",
          "她要买一本新书，书要二十块，她只有十八块五。",
          "小红没有买。她说：“再过一个星期，我就有了。”",
          "这个星期，妈妈给她的钱，她都放在小包里，不买吃的，也不买玩的。",
-         "一个星期以后，她的钱有二十二块了。",
+         "一个星期以后，她有二十二块了。",
          "她去书店买了那本书，还剩两块钱。",
          "小红说：“我的钱少，可是我买到了我最想要的东西。”",
          "王老师说：“想要的东西多，钱又少，就要想一想：什么是我最想要的？”"
         ],
         "paragraphs_pinyin": [
          "Xiǎohóng yǒu yí gè hóngsè de xiǎo bāo, lǐmiàn shì tā de qián.",
-         "Chūnjié de shíhou, yéye nǎinai gěi tā hóngbāo, tā bǎ qián dōu fàng zài xiǎo bāo lǐ.",
+         "Chūnjié de shíhou, yéye nǎinai gěi tā hóngbāo, hóngbāo lǐ de qián yě zài zhège xiǎo bāo lǐ.",
          "Tā yào mǎi yì běn xīn shū, shū yào èrshí kuài, tā zhǐ yǒu shíbā kuài wǔ.",
          "Xiǎohóng méiyǒu mǎi. Tā shuō: “Zài guò yí gè xīngqī, wǒ jiù yǒu le.”",
          "Zhège xīngqī, māma gěi tā de qián, tā dōu fàng zài xiǎo bāo lǐ, bù mǎi chī de, yě bù mǎi wán de.",
-         "Yí gè xīngqī yǐhòu, tā de qián yǒu èrshí'èr kuài le.",
+         "Yí gè xīngqī yǐhòu, tā yǒu èrshí'èr kuài le.",
          "Tā qù shūdiàn mǎi le nà běn shū, hái shèng liǎng kuài qián.",
-         "Xiǎohóng shuō: “Wǒ de qián shǎo, kěshì wǒ mǎi dào le wǒ zuì xiǎng yào de dōngxi.”",
-         "Wáng lǎoshī shuō: “Xiǎng yào de dōngxi duō, qián yòu shǎo, jiù yào xiǎng yi xiǎng: Shénme shì wǒ zuì xiǎng yào de?”"
+         "Xiǎohóng shuō: “Wǒ de qián shǎo, kěshì wǒ mǎidào le wǒ zuì xiǎng yào de dōngxi.”",
+         "Wáng lǎoshī shuō: “Xiǎng yào de dōngxi duō, qián yòu shǎo, jiù yào xiǎng yi xiǎng: shénme shì wǒ zuì xiǎng yào de?”"
         ],
         "after_tasks": [
          {
@@ -14892,7 +14865,7 @@
          "这个要＿＿块。",
          "我有＿＿块，还要＿＿块。",
          "我不买＿＿了，因为我最想要的是＿＿。",
-         "买东西的时候，我记住＿＿。"
+         "买东西的时候，我要记住：＿＿。"
         ]
        }
       }
@@ -14906,7 +14879,7 @@
       },
       {
        "zh": "太贵了，便宜一点好不好？",
-       "pinyin": "Tài guì le, piányi yìdiǎn hǎo bù hǎo?",
+       "pinyin": "Tài guì le, piányi yìdiǎn hǎo bu hǎo?",
        "en": "It's too expensive; could it be a little cheaper?",
        "pattern_note_en": "Polite bargaining with 太……了 and 一点."
       },
@@ -14972,6 +14945,7 @@
       "盖",
       "礼",
       "票",
+      "称",
       "笑",
       "缕",
       "袜",
@@ -15107,7 +15081,6 @@
         "怎么样",
         "更",
         "可是",
-        "好看",
         "地",
         "当",
         "动",
@@ -15138,7 +15111,6 @@
         "很多",
         "完",
         "活动",
-        "一种",
         "停",
         "告诉",
         "澳洲",
@@ -15185,7 +15157,6 @@
         "样",
         "不一样",
         "这样",
-        "把",
         "意思",
         "有意思",
         "一点",
@@ -15268,7 +15239,7 @@
         "jì",
         "jìjié",
         "chuān",
-        "duō chuān yì diǎn",
+        "duō chuān yìdiǎn",
         "chū",
         "chūlai",
         "yīnwèi",
@@ -15277,7 +15248,6 @@
         "zěnmeyàng",
         "gèng",
         "kěshì",
-        "hǎokàn",
         "dì",
         "dāng",
         "dòng",
@@ -15308,7 +15278,6 @@
         "hěn duō",
         "wán",
         "huódòng",
-        "yì zhǒng",
         "tíng",
         "gàosu",
         "Àozhōu",
@@ -15355,7 +15324,6 @@
         "yàng",
         "bù yíyàng",
         "zhèyàng",
-        "bǎ",
         "yìsi",
         "yǒu yìsi",
         "yìdiǎn",
@@ -15457,7 +15425,7 @@
          "en": "The poem has 月 in it, and 思, and 秋. Find them, circle them and read them out."
         },
         {
-         "zh": "这一首说：一样的月亮，很多人在看。说一说：中秋节的晚上，你在哪里看月亮？",
+         "zh": "这一首说：同一个月亮，很多人在看。说一说：中秋节的晚上，你在哪里看月亮？",
          "en": "The poem says one moon is being looked at by a great many people. Say it: where are you when you look at the moon at Mid-Autumn?"
         }
        ]
@@ -16305,6 +16273,12 @@
          "pinyin": "háizi",
          "meaning_en": "a child; a son or daughter",
          "tier": "core"
+        },
+        {
+         "word": "划龙舟",
+         "pinyin": "huá lóngzhōu",
+         "meaning_en": "to paddle a dragon boat",
+         "tier": "L"
         }
        ],
        "must_know": [
@@ -16341,7 +16315,7 @@
         "妈妈说：“月饼是圆的，月亮也是圆的。一家人在一起，就叫团圆。”",
         "月饼有甜的，也有咸的，我喜欢甜的，爸爸喜欢咸的。",
         "妈妈问：“你吃过咸的月饼吗？”我说：“没有，咸的好吃吗？”",
-        "五月五日是端午节，小红家带我一起过节，早上八点就出发去河边。",
+        "五月五日是端午节，小红一家带我过节，早上八点就出发去河边。",
         "大人小孩吃着粽子，看赛龙舟。",
         "粽子不是圆的，是用米和肉做的，一个一个包起来。",
         "龙舟很长，上面坐着十几个人，大家一起划，船走得很快。",
@@ -16356,7 +16330,7 @@
         "Māma shuō: “Yuèbǐng shì yuán de, yuèliang yě shì yuán de. Yìjiārén zài yìqǐ, jiù jiào tuányuán.”",
         "Yuèbǐng yǒu tián de, yě yǒu xián de, wǒ xǐhuan tián de, bàba xǐhuan xián de.",
         "Māma wèn: “Nǐ chī guo xián de yuèbǐng ma?” Wǒ shuō: “Méiyǒu, xián de hǎochī ma?”",
-        "Wǔyuè wǔ rì shì Duānwǔjié, Xiǎohóng jiā dài wǒ yìqǐ guò jié, zǎoshang bā diǎn jiù chūfā qù hébiān.",
+        "Wǔyuè wǔ rì shì Duānwǔjié, Xiǎohóng yì jiā dài wǒ guò jié, zǎoshang bā diǎn jiù chūfā qù hébiān.",
         "Dàren xiǎohái chīzhe zòngzi, kàn sài lóngzhōu.",
         "Zòngzi bú shì yuán de, shì yòng mǐ hé ròu zuò de, yí gè yí gè bāo qǐlai.",
         "Lóngzhōu hěn cháng, shàngmiàn zuòzhe shí jǐ gè rén, dàjiā yìqǐ huá, chuán zǒu de hěn kuài.",
@@ -16369,8 +16343,8 @@
          "en": "Which day is Mid-Autumn, and what is the moon like on that day?"
         },
         {
-         "zh": "月饼和粽子，哪一样是圆的？哪一样有甜的也有咸的？",
-         "en": "Which of the two is round — the mooncake or the rice dumpling? And which comes both sweet and savoury?"
+         "zh": "月饼和粽子，哪一样是圆的？粽子是用什么做的？",
+         "en": "Which of the two is round, the mooncake or the rice dumpling? And what is the rice dumpling made of?"
         },
         {
          "zh": "说一说：中秋节的时候，你会给谁打电话？说什么？",
@@ -16380,7 +16354,7 @@
       },
       {
        "type": "culture",
-       "body_zh": "中国有两个大节日在夏天和秋天：端午节和中秋节。端午节在五月五日，中秋节在八月十五。这两个日子用的是农历，不是我们平时用的阳历。阳历看太阳，农历看月亮：月亮圆一次，就是一个月。八月十五在中间，所以那一天的月亮差不多都是最圆的。中秋节吃月饼，一家人在一起，这个叫团圆；不能回家的人就看月亮，因为大家看到的是一样的月亮。老人还说：月亮上住着一个人，她叫嫦娥。有的地方，中秋节的晚上，孩子们拿着红色的灯笼出去玩；灯笼上写着灯谜，大家一起猜。端午节吃粽子，看赛龙舟。粽子是用米做的，有咸的（里面包肉），也有甜的。还记得第三课说过的南北半球季节相反吗？春节在澳洲是夏天；中秋节中国是秋天、我们是春天；端午节中国是夏天、我们是冬天。",
+       "body_zh": "端午节和中秋节是中国的两个大节日，一个在夏天，一个在秋天。端午节在五月五日，中秋节在八月十五。这两个日子用的是农历，不是我们平时用的阳历。阳历看太阳，农历看月亮：月亮圆一次，就是一个月。八月十五在中间，所以那一天的月亮差不多都是最圆的。中秋节吃月饼，一家人在一起，这就叫团圆；不能回家的人就看月亮，因为大家看到的是同一个月亮。老人还说：月亮上住着一个人，她叫嫦娥。有的地方，中秋节的晚上，孩子们拿着红色的灯笼出去玩；灯笼上写着灯谜，大家一起猜。端午节吃粽子，看赛龙舟。粽子是用米做的，有咸的（里面包肉），也有甜的。还记得第三课说过的南北半球季节相反吗？春节在澳洲是夏天；中秋节中国是秋天、我们是春天；端午节中国是夏天、我们是冬天。",
        "body_en": "Two of China's big festivals fall in summer and autumn: 端午节, the Dragon Boat Festival, on the fifth day of the fifth month, and 中秋节, Mid-Autumn, on the fifteenth of the eighth. Both dates are counted on the 农历, the lunar calendar, not the 阳历, the solar calendar we use every day. The solar calendar follows the sun; the lunar calendar follows the moon: one full cycle is one month, and the fifteenth sits in the middle of that cycle, which is why the moon on that night is at its roundest nearly always. At Mid-Autumn people eat mooncakes and gather as a family, which is 团圆; anyone who cannot get home looks at the moon instead, because it is the same moon everyone else is looking at. Older people will tell you there is someone living up there — 嫦娥, Chang'e — and in some places children go out with red lanterns, 灯笼, on Mid-Autumn night. Riddles, 灯谜, are written on the lanterns, and everyone guesses together. At the Dragon Boat Festival people eat 粽子 and watch the dragon boats race; the dumplings are made of rice, some with meat inside and some sweet. Remember from Unit 3 that the seasons are the other way round here? Spring Festival falls in summer in Australia; Mid-Autumn is autumn in China and spring here; the Dragon Boat Festival is summer in China and winter here.",
        "terms": [
         {
@@ -16446,24 +16420,9 @@
          "en": "very nearly; more or less"
         },
         {
-         "zh": "友",
-         "pinyin": "yǒu",
-         "en": "friend"
-        },
-        {
-         "zh": "朋",
-         "pinyin": "péng",
-         "en": "friend, companion"
-        },
-        {
          "zh": "平时",
          "pinyin": "píngshí",
          "en": "usually, ordinarily"
-        },
-        {
-         "zh": "一种",
-         "pinyin": "yì zhǒng",
-         "en": "a kind of"
         },
         {
          "zh": "相反",
@@ -16536,7 +16495,7 @@
           "一家人一起吃月饼。",
           "这一天是五月五日。",
           "小朋友拿着灯笼。",
-          "我们记住屈原。",
+          "我们要记住屈原。",
           "这一天是八月十五。"
          ],
          "options": [
@@ -16566,15 +16525,15 @@
          "n": 3,
          "kind": "draw_label",
          "label_zh": "“吗”是怎么来的？",
-         "prompt_zh": "在“吗”的“口”外面画一张嘴，在“马”外面画一匹马，写上它们说的是什么。再找一找“圆”“团”外面的“囗”。",
-         "prompt_en": "Draw a mouth around the 口 of 吗 and a horse around its 马, and write what each part tells you. Then find 囗 around 圆 and 团: why are \"round\" and \"together\" closed in?",
+         "prompt_zh": "在“吗”的“口”外面画一张嘴，在“马”外面画一匹马，写上它们说的是什么。再想一想：“圆”“团”外面为什么都有“囗”？",
+         "prompt_en": "Draw a mouth around the 口 of 吗 and a horse around its 马, and write what each part tells you. Then look at the 囗 around 圆 and 团: why are \"round\" and \"together\" both closed in?",
          "stem_zh": [
           "吗＝口＋马：口说的是＿＿，马说的是＿＿",
-          "圆、团：外面都有＿＿"
+          "圆、团：外面的“囗”说的是＿＿"
          ],
          "answer": [
           "吗＝口＋马：口说的是“问”，马说的是“音”（mǎ）",
-          "圆、团：外面都有“囗”"
+          "圆、团：外面的“囗”说的是一个圈，圆圆的"
          ],
          "answer_note": {
           "zh": "“吗”用“口”，因为是说话、问问题；用“马”，因为音和“马”差不多。“囗”是一个圈，圆圆的，大家在里面，就是团圆。",
@@ -16624,8 +16583,8 @@
          "n": 5,
          "kind": "match",
          "label_zh": "是哪一天？",
-         "prompt_zh": "连一连：哪一天是什么节？今年在我们的日历上是几月几日？这里是什么季节？",
-         "prompt_en": "Match each lunar date to its festival and to this year's date on our calendar. Which season is it here?",
+         "prompt_zh": "连一连：哪一天是什么节？再看一看：2027年，这个节在我们的日历上是几月几日？这里是什么季节？",
+         "prompt_en": "Match each lunar date to its festival. Then read off its date on our calendar in 2027. Which season is it here?",
          "pairs": [
           {
            "left": "八月十五",
@@ -16727,21 +16686,21 @@
          "n": 8,
          "kind": "choose",
          "label_zh": "什么样的？",
-         "prompt_zh": "看图，选一选：圆圆的、甜的、长长的、红色的、咸的。",
+         "prompt_zh": "看图，选一选：长长的、咸的、圆圆的、红色的、甜的。",
          "prompt_en": "Look at each picture and choose the describing phrase. Then say the whole phrase.",
          "stem_zh": [
           "（图：天上的月亮）＿＿月亮",
-          "（图：一块甜月饼）＿＿月饼",
+          "（图：一块水果月饼）＿＿月饼",
           "（图：河上的龙舟）＿＿龙舟",
           "（图：一个灯笼）＿＿灯笼",
           "（图：一个肉粽子）＿＿粽子"
          ],
          "options": [
-          "圆圆的",
-          "甜的",
           "长长的",
+          "咸的",
+          "圆圆的",
           "红色的",
-          "咸的"
+          "甜的"
          ],
          "answer": [
           "圆圆的",
@@ -16797,7 +16756,15 @@
          "stream": "core",
          "purpose": "FW",
          "skill": "读写",
-         "response_ui": "none"
+         "response_ui": "none",
+         "options_pinyin": [
+          "míng",
+          "dēnglong",
+          "yuèbǐng",
+          "lóngzhōu",
+          "yuèliang",
+          "zòngzi"
+         ]
         },
         {
          "n": 10,
@@ -16834,7 +16801,7 @@
          "stream": "core",
          "purpose": "UL",
          "skill": "听说",
-         "prompt_pinyin": "Tīng lǎoshī wèn liù ge “ma” de wèntí, xuǎn yí gè duì de huídá.",
+         "prompt_pinyin": "Tīng lǎoshī wèn liù gè “ma” de wèntí, xuǎn yí gè duì de huídá.",
          "response_ui": "blank"
         },
         {
@@ -16876,11 +16843,11 @@
          "n": 12,
          "kind": "listen_answer",
          "label_zh": "方方的留言",
-         "prompt_zh": "听老师读：方方打电话给天天，天天不在家，方方留了言。听两遍，回答问题。",
-         "prompt_pinyin": "Tīng lǎoshī dú: Fāngfāng dǎ diànhuà gěi Tiāntiān, Tiāntiān bú zài jiā, Fāngfāng liú le yán. Tīng liǎng biàn, huídá wèntí.",
-         "prompt_en": "Fangfang phones Tiantian, but he is out, so she leaves a message. Listen twice and note what he needs to know.",
+         "prompt_zh": "听老师读：方方给东东打电话，东东不在家，方方留了言。听两遍，回答问题。",
+         "prompt_pinyin": "Tīng lǎoshī dú: Fāngfāng gěi Dōngdōng dǎ diànhuà, Dōngdōng bú zài jiā, Fāngfāng liú le yán. Tīng liǎng biàn, huídá wèntí.",
+         "prompt_en": "Fangfang phones Dongdong, but he is out, so she leaves a message. Listen twice and note what he needs to know.",
          "script_zh": [
-          "天天，你好！我是方方。",
+          "东东，你好！我是方方。",
           "星期天河上有赛龙舟，你想去看吗？",
           "我们早上九点从我家出发。你可以坐火车来，或者请爸爸开车带你来。",
           "那天有太阳，可是风很大，你多穿一点。",
@@ -16890,17 +16857,17 @@
          ],
          "questions_zh": [
           "他们星期几去看赛龙舟？几点出发？",
-          "天天可以怎么去方方家？说两样。",
+          "东东可以怎么去方方家？说两样。",
           "那天天气怎么样？",
-          "天天要给多少钱？",
-          "天天要告诉方方什么事情？"
+          "东东要给多少钱？",
+          "东东要告诉方方什么事情？"
          ],
          "questions_pinyin": [
           "Tāmen xīngqī jǐ qù kàn sài lóngzhōu? Jǐ diǎn chūfā?",
-          "Tiāntiān kěyǐ zěnme qù Fāngfāng jiā? Shuō liǎng yàng.",
+          "Dōngdōng kěyǐ zěnme qù Fāngfāng jiā? Shuō liǎng yàng.",
           "Nà tiān tiānqì zěnmeyàng?",
-          "Tiāntiān yào gěi duōshao qián?",
-          "Tiāntiān yào gàosu Fāngfāng shénme shìqing?"
+          "Dōngdōng yào gěi duōshao qián?",
+          "Dōngdōng yào gàosu Fāngfāng shénme shìqing?"
          ],
          "answer": [
           "星期天，早上九点。",
@@ -16910,8 +16877,8 @@
           "他喜欢甜的粽子，还是喜欢咸的。"
          ],
          "answer_note": {
-          "zh": "读两遍，读得慢一点。第一遍听大意，第二遍写下来。最后请一个学生当天天，给方方回电话。问问题用“还是”，不问问题用“或者”。",
-          "en": "Read it twice, not too fast: the first time for the gist, the second to write notes. Then ask a child to be Tiantian and phone back. Point out the two words for 'or': 还是 in a question, 或者 in a statement."
+          "zh": "读两遍，读得慢一点。第一遍听大意，第二遍写下来。最后请一个学生当东东，给方方回电话。问问题用“还是”，不问问题用“或者”。",
+          "en": "Read it twice, not too fast: the first time for the gist, the second to write notes. Then ask a child to be Dongdong and phone back. Point out the two words for 'or': 还是 in a question, 或者 in a statement."
          },
          "stream": "core",
          "purpose": "UL",
@@ -17012,7 +16979,7 @@
          "purpose": "SI",
          "skill": "听说",
          "response_ui": "none",
-         "prompt_pinyin": "Liǎng gè rén: yí gè rén hé shàng shū, wèn wǔ gè yǒu “ma” de wèntí; yí gè rén kànzhe dì 13 tí de hǎibào huídá. Zài huàn: wèn tóngxué jiā de jiérì."
+         "prompt_pinyin": "Liǎng gè rén: yí gè rén hé shàng shū, wèn wǔ gè yǒu “ma” de wèntí; yí gè rén kànzhe dì-13 tí de hǎibào huídá. Zài huàn: wèn tóngxué jiā de jiérì."
         },
         {
          "n": 16,
@@ -17079,7 +17046,7 @@
          "answer": [
           "中秋节吃月饼，圣诞节吃圣诞大餐。",
           "两个节日都是一家人在一起。",
-          "中秋节晚上很好看，圣诞节晚上也很好看。",
+          "中秋节有好吃的，圣诞节也有好吃的。",
           "中秋节在这里是春天，可是圣诞节在这里是夏天。"
          ],
          "answer_note": {
@@ -17096,7 +17063,7 @@
          "n": 19,
          "kind": "draw_label",
          "label_zh": "我的节日海报",
-         "prompt_zh": "用第十八题的句子，做一张海报（写明名字、日期、吃的东西、活动和意思）：一边是中国的节日，一边是你家的节日。",
+         "prompt_zh": "用第18题的句子，做一张海报（写明名字、日期、吃的东西、活动和意思）：一边是中国的节日，一边是你家的节日。",
          "prompt_en": "Using your sentences from item 18, make a poster (name, date, food, activities and meaning): one side a Chinese festival, the other side a festival in your home.",
          "stem_zh": [
           "（名字）＿＿节和＿＿节",
@@ -17116,7 +17083,7 @@
          "purpose": "DL",
          "skill": "读写",
          "follows": 18,
-         "prompt_pinyin": "Yòng dì-shíbā tí de jùzi, zuò yì zhāng hǎibào (xiě míng míngzi, rìqī, chī de dōngxi, huódòng hé yìsi): yìbiān shì Zhōngguó de jiérì, yìbiān shì nǐ jiā de jiérì.",
+         "prompt_pinyin": "Yòng dì-18 tí de jùzi, zuò yì zhāng hǎibào (xiě míng míngzi, rìqī, chī de dōngxi, huódòng hé yìsi): yìbiān shì Zhōngguó de jiérì, yìbiān shì nǐ jiā de jiérì.",
          "response_ui": "blank"
         },
         {
@@ -17158,11 +17125,12 @@
           "这个节和中秋节都＿＿，可是＿＿。"
          ],
          "answer": [
-          "方方家过排灯节。这个节在十月或十一月。他们点很多灯，吃甜的东西，一家人在一起。这个节和中秋节都有灯，可是排灯节不吃月饼。"
+          "Priya 家过排灯节。这个节在十月或十一月。他们点很多灯，吃甜的东西，一家人在一起。这个节和中秋节都有灯，可是排灯节不吃月饼。",
+          "Ella 家过圣诞节。这个节在十二月。他们吃圣诞大餐，还一起唱歌。这个节和中秋节都是一家人在一起，可是圣诞节不看月亮。"
          ],
          "answer_note": {
           "zh": "参考答案。写的是同学说的，用“他”“她”“他们”。",
-          "en": "Sample paragraph about one classmate. Children report what they heard, with 他, 她 or 他们."
+          "en": "Sample paragraphs about two classmates. Children report what they heard, with 他, 她 or 他们."
          },
          "stream": "core",
          "purpose": "WT",
@@ -17200,7 +17168,7 @@
        ],
        "say_model": {
         "zh": "你喜欢吃月饼吗？喜欢！你家过中秋节吗？过，我们一家人看月亮。",
-        "pinyin": "Nǐ xǐhuan chī yuèbǐng ma? Xǐhuan! Nǐ jiā guò Zhōngqiūjié ma? Guò, wǒmen yì jiā rén kàn yuèliang.",
+        "pinyin": "Nǐ xǐhuan chī yuèbǐng ma? Xǐhuan! Nǐ jiā guò Zhōngqiūjié ma? Guò, wǒmen yìjiārén kàn yuèliang.",
         "en": "Do you like mooncakes? Yes! Does your family keep Mid-Autumn? Yes, we look at the moon together."
        },
        "minimum": {
@@ -17211,8 +17179,8 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "你们好！这是我的海报。左边是中秋节，右边是圣诞节。中秋节是农历八月十五，在中国是秋天，这里是春天。中秋节我们吃月饼，看月亮。一家人在一起，这个叫团圆。圣诞节是十二月二十五日，这里是夏天。我们一家人一起吃圣诞大餐，还给朋友礼物。两个节日都是一家人在一起，可是中秋节看月亮，圣诞节看圣诞树。中秋快乐！圣诞快乐！（同学问：你吃过咸的月饼吗？）没有，我没吃过。我喜欢甜的。",
-        "pinyin": "Nǐmen hǎo! Zhè shì wǒ de hǎibào. Zuǒbian shì Zhōngqiūjié, yòubian shì Shèngdànjié. Zhōngqiūjié shì nónglì bā yuè shíwǔ, zài Zhōngguó shì qiūtiān, zhèlǐ shì chūntiān. Zhōngqiūjié wǒmen chī yuèbǐng, kàn yuèliang. Yì jiā rén zài yìqǐ, zhège jiào tuányuán. Shèngdànjié shì shí'èr yuè èrshíwǔ rì, zhèlǐ shì xiàtiān. Wǒmen yì jiā rén yìqǐ chī Shèngdàn dàcān, hái gěi péngyou lǐwù. Liǎng gè jiérì dōu shì yì jiā rén zài yìqǐ, kěshì Zhōngqiūjié kàn yuèliang, Shèngdànjié kàn shèngdànshù. Zhōngqiū kuàilè! Shèngdàn kuàilè! (Tóngxué wèn: nǐ chīguo xián de yuèbǐng ma?) Méiyǒu, wǒ méi chīguo. Wǒ xǐhuan tián de.",
+        "zh": "你们好！这是我的海报。左边是中秋节，右边是圣诞节。中秋节是农历八月十五，在中国是秋天，这里是春天。中秋节我们吃月饼，看月亮。一家人在一起，这就叫团圆。圣诞节是十二月二十五日，这里是夏天。我们一家人一起吃圣诞大餐，也给朋友礼物。两个节日都是一家人在一起，可是中秋节看月亮，圣诞节看圣诞树。中秋快乐！圣诞快乐！（同学问：你吃过咸的月饼吗？）没有，我没吃过。我喜欢甜的。",
+        "pinyin": "Nǐmen hǎo! Zhè shì wǒ de hǎibào. Zuǒbian shì Zhōngqiūjié, yòubian shì Shèngdànjié. Zhōngqiūjié shì nónglì bāyuè shíwǔ, zài Zhōngguó shì qiūtiān, zhèlǐ shì chūntiān. Zhōngqiūjié wǒmen chī yuèbǐng, kàn yuèliang. Yìjiārén zài yìqǐ, zhè jiù jiào tuányuán. Shèngdànjié shì shí'èr yuè èrshíwǔ rì, zhèlǐ shì xiàtiān. Wǒmen yìjiārén yìqǐ chī Shèngdàn dàcān, yě gěi péngyou lǐwù. Liǎng gè jiérì dōu shì yìjiārén zài yìqǐ, kěshì Zhōngqiūjié kàn yuèliang, Shèngdànjié kàn Shèngdànshù. Zhōngqiū kuàilè! Shèngdàn kuàilè! (Tóngxué wèn: nǐ chī guo xián de yuèbǐng ma?) Méiyǒu, wǒ méi chī guo. Wǒ xǐhuan tián de.",
         "en": "Hello! This is my poster. On the left is Mid-Autumn and on the right is Christmas. Mid-Autumn is the fifteenth of the eighth lunar month: autumn in China, spring here. At Mid-Autumn we eat mooncakes and look at the moon. The family being together is called 团圆. Christmas is on the 25th of December, summer here. My family has a big meal together, and we give friends presents. Both festivals bring families together, but at Mid-Autumn we look at the moon and at Christmas at the Christmas tree. Happy Mid-Autumn! Merry Christmas! (A classmate asks: have you eaten a savoury mooncake?) No, I haven't. I like sweet ones."
        }
       },
@@ -17287,7 +17255,7 @@
            "task_zh": "用这课做的节日海报，给家里人说一说两个节日，再请他们问你一个有“吗”的问题。",
            "task_en": "Use the festival poster you made in this unit to tell your family about the two festivals, then ask them to ask you one 吗 question.",
            "purpose": "HP",
-           "task_pinyin": "Yòng zhè kè zuò de jiérì hǎibào, gěi jiā lǐ rén shuō yi shuō liǎng ge jiérì, zài qǐng tāmen wèn nǐ yí gè yǒu “ma” de wèntí."
+           "task_pinyin": "Yòng zhè kè zuò de jiérì hǎibào, gěi jiā lǐ rén shuō yi shuō liǎng gè jiérì, zài qǐng tāmen wèn nǐ yí gè yǒu “ma” de wèntí."
           }
          ]
         },
@@ -17481,7 +17449,7 @@
        ],
        "radical_corner": {
         "radical": "囗",
-        "explain_zh": "“囗”像一个四面合拢的大框，字书里叫“围字框”，跟说话用的“口”不一样：“口”小，在字的一边或下面；“囗”大，把字整个围在里面。带“囗”的字大多表示“围起来的地方”或“围成一圈”：“国”是围起来的大片土地，“园”是围起来种花草的地方，“圆”是围成的一圈，“团”是大家聚在一起。看到“囗”，可以先想想：这个字是不是把什么围在里面了？",
+        "explain_zh": "“囗”像一个四面合拢的大框，字书里叫“国字框”，跟说话用的“口”不一样：“口”小，在字的一边或下面；“囗”大，把字整个围在里面。带“囗”的字大多表示“围起来的地方”或“围成一圈”：“国”是围起来的大片土地，“园”是围起来种花草的地方，“圆”是围成的一圈，“团”是大家聚在一起。看到“囗”，可以先想想：这个字是不是把什么围在里面了？",
         "explain_en": "囗 is a big mouth shut on all four sides: nothing inside gets out and nothing outside gets in. This frame is called the enclosure, and it is not the speaking 口 — 口 is small and sits at the left or the bottom of a character, while 囗 is large and wraps the whole character inside it. Characters built with it are nearly always about an enclosed space or a closed ring: 国 is a great tract of land with a boundary drawn round it, 园 is ground fenced for growing things, 圆 is a ring closed on itself, and 团 is everyone walking in from all sides until the ring closes. When you meet this frame, ask yourself: what has this character shut inside?",
         "family": [
          {
@@ -17516,7 +17484,7 @@
          "可是国王不听他的话，还要他走。",
          "后来，他的国家没有了。屈原想了很久，走到一条大河边，跳到水里了。那一天是五月五日。",
          "那里的人坐船去找他，找了半天，没有找到。",
-         "大家想：水里的鱼要吃他。他们就把米放在水里，给鱼吃。",
+         "大家想：水里的鱼会吃他。他们就把米放在水里，给鱼吃。",
          "鱼吃了米，就不吃屈原了。",
          "后来，人们用米做粽子，一个一个包好，放到河里去。年年都做。",
          "今天过端午节，大家吃粽子，或者看赛龙舟，都是为了记住这个人。"
@@ -17525,9 +17493,9 @@
          "Cóngqián yǒu yí gè rén, tā jiào Qū Yuán.",
          "Qū Yuán hěn ài tā de guójiā, yě hěn yǒu cáihuá, xiě guo hěn duō hǎo shī.",
          "Kěshì guówáng bù tīng tā de huà, hái yào tā zǒu.",
-         "Hòulái, tā de guójiā méiyǒu le. Qū Yuán xiǎng le hěn jiǔ, zǒu dào yì tiáo dà hébiān, tiào dào shuǐ lǐ le. Nà yì tiān shì wǔyuè wǔ rì.",
+         "Hòulái, tā de guójiā méiyǒu le. Qū Yuán xiǎng le hěn jiǔ, zǒu dào yì tiáo dà hé biān, tiào dào shuǐ lǐ le. Nà yì tiān shì wǔyuè wǔ rì.",
          "Nàlǐ de rén zuò chuán qù zhǎo tā, zhǎo le bàntiān, méiyǒu zhǎodào.",
-         "Dàjiā xiǎng: shuǐ lǐ de yú yào chī tā. Tāmen jiù bǎ mǐ fàng zài shuǐ lǐ, gěi yú chī.",
+         "Dàjiā xiǎng: shuǐ lǐ de yú huì chī tā. Tāmen jiù bǎ mǐ fàng zài shuǐ lǐ, gěi yú chī.",
          "Yú chī le mǐ, jiù bù chī Qū Yuán le.",
          "Hòulái, rénmen yòng mǐ zuò zòngzi, yí gè yí gè bāo hǎo, fàng dào hé lǐ qù. Nián nián dōu zuò.",
          "Jīntiān guò Duānwǔjié, dàjiā chī zòngzi, huòzhě kàn sài lóngzhōu, dōu shì wèile jìzhù zhège rén."
@@ -17778,6 +17746,7 @@
         "画画",
         "玩",
         "得",
+        "跑得快",
         "快",
         "慢",
         "高",
@@ -17811,16 +17780,15 @@
         "买",
         "钱",
         "多",
+        "少",
         "块",
         "元",
         "要",
-        "不要",
         "一件",
         "衣服",
         "样",
         "不一样",
         "这样",
-        "把",
         "意思",
         "一点",
         "不能",
@@ -17954,6 +17922,7 @@
         "huà huà",
         "wán",
         "de",
+        "pǎo de kuài",
         "kuài",
         "màn",
         "gāo",
@@ -17987,16 +17956,15 @@
         "mǎi",
         "qián",
         "duō",
+        "shǎo",
         "kuài",
         "yuán",
         "yào",
-        "bú yào",
         "yí jiàn",
         "yīfu",
         "yàng",
         "bù yíyàng",
         "zhèyàng",
-        "bǎ",
         "yìsi",
         "yìdiǎn",
         "bù néng",
@@ -18412,7 +18380,7 @@
          ],
          "example_sentence": {
           "zh": "她喜欢画画，我喜欢打球。",
-          "pinyin": "Tā xǐhuan huà huà, wǒ xǐhuan dǎqiú.",
+          "pinyin": "Tā xǐhuan huà huà, wǒ xǐhuan dǎ qiú.",
           "en": "She likes drawing and I like playing ball."
          },
          "status": "W"
@@ -18835,12 +18803,6 @@
          "tier": "L"
         },
         {
-         "word": "墙",
-         "pinyin": "qiáng",
-         "meaning_en": "a wall",
-         "tier": "core"
-        },
-        {
          "word": "一步",
          "pinyin": "yí bù",
          "meaning_en": "one step",
@@ -18979,8 +18941,8 @@
         {
          "speaker_zh": "小红",
          "speaker_pinyin": "Xiǎohóng",
-         "line_zh": "你中文还在慢慢学，我可以帮你读课文，也可以陪你一起练写字！我打篮球打得不好，接不到球，你就教我。",
-         "line_pinyin": "Nǐ Zhōngwén hái zài mànmàn xué, wǒ kěyǐ bāng nǐ dú kèwén, yě kěyǐ péi nǐ yìqǐ liàn xiě zì! Wǒ dǎ lánqiú dǎ de bù hǎo, jiē bu dào qiú, nǐ jiù jiāo wǒ."
+         "line_zh": "中文要慢慢学，我可以帮你读课文，也可以陪你一起练写字！我打篮球打得不好，接不到球，你就教我。",
+         "line_pinyin": "Zhōngwén yào mànmàn xué, wǒ kěyǐ bāng nǐ dú kèwén, yě kěyǐ péi nǐ yìqǐ liàn xiě zì! Wǒ dǎ lánqiú dǎ de bù hǎo, jiē bu dào qiú, nǐ jiù jiāo wǒ."
         },
         {
          "speaker_zh": "明明",
@@ -19024,8 +18986,8 @@
       },
       {
        "type": "culture",
-       "body_zh": "中国人说朋友的说法很多。一起上学的，叫同学；一起工作的，叫同事；小的时候就在一起玩的，北京人叫“发小”。老朋友见了面还是老样子，中国人说“还是老朋友好”。还有一个说法：“朋友多了，路就好走。”意思是：一个人做不了的事，很多人一起就做得了。中国人也说，朋友之间要“有来有往”：你给我一样东西，我记着；下一次，我也给你一样。过节的时候，朋友之间会问一问好，写一张卡，送一点小东西。李白写《赠汪伦》，说水很深，可是朋友的情比水还深——一千多年了，中国的小朋友还在读这两行。在英文里，一个词“friend”就能泛指各种朋友；在中文里，同学、同事、发小、老朋友，说的是不同的朋友。",
-       "body_en": "Chinese has a great many words for the people around you. Those you go to school with are 同学; those you work with are 同事; in Beijing, someone you have played with since you were small is called a 发小. Old friends, the saying goes, are the best — you meet again after years and they are exactly as they were. Another saying runs 朋友多了，路就好走: with plenty of friends the road is easy walking, meaning that what one person cannot manage alone, a group can. There is also a rule of 有来有往, give and return: you give me something and I remember it, and next time I give you something back. At festival time friends ask after each other, write a card and give a small present. Li Bai wrote 赠汪伦 to say that the water was deep but his friend's feeling for him was deeper — and Chinese schoolchildren are still reading those two lines more than a thousand years later. In English one word, friend, covers many people; Chinese has separate words — 同学, 同事, 发小, 老朋友 — for different kinds of friend.",
+       "body_zh": "中文里说朋友的词很多。一起上学的，叫同学；一起工作的，叫同事；小的时候就在一起玩的，北京人叫“发小”。老朋友见了面还是老样子，中国人说“还是老朋友好”。还有一个说法：“朋友多了路好走。”意思是：一个人做不了的事，很多人一起就做得了。中国人也说，朋友之间要“有来有往”：你给我一样东西，我记着；下一次，我也给你一样。过节的时候，朋友之间会问个好，写一张卡，送一点小东西。李白写《赠汪伦》，说水很深，可是朋友的情比水还深——一千多年了，中国的小朋友还在读这两行。在英文里，一个词“friend”就可以说很多种朋友；在中文里，同学、同事、发小、老朋友，说的是不同的朋友。",
+       "body_en": "Chinese has a great many words for the people around you. Those you go to school with are 同学; those you work with are 同事; in Beijing, someone you have played with since you were small is called a 发小. Old friends, the saying goes, are the best — you meet again after years and they are exactly as they were. Another saying runs 朋友多了路好走: with plenty of friends the road is easy walking, meaning that what one person cannot manage alone, a group can. There is also a rule of 有来有往, give and return: you give me something and I remember it, and next time I give you something back. At festival time friends ask after each other, write a card and give a small present. Li Bai wrote 赠汪伦 to say that the water was deep but his friend's feeling for him was deeper — and Chinese schoolchildren are still reading those two lines more than a thousand years later. In English one word, friend, covers many people; Chinese has separate words — 同学, 同事, 发小, 老朋友 — for different kinds of friend.",
        "terms": [
         {
          "zh": "朋友",
@@ -19058,8 +19020,8 @@
          "en": "give and take, returning a kindness"
         },
         {
-         "zh": "朋友多了，路就好走",
-         "pinyin": "péngyou duō le, lù jiù hǎo zǒu",
+         "zh": "朋友多了路好走",
+         "pinyin": "péngyou duō le lù hǎo zǒu",
          "en": "with plenty of friends the road is easy walking"
         },
         {
@@ -19081,8 +19043,8 @@
         "casual_en": "Thanks! No worries! (casual, between friends)",
         "polite_zh": "谢谢你帮我！——不客气！",
         "polite_en": "Thank you for helping me! — You're welcome! (warm and polite)",
-        "intercultural_note_zh": "澳洲朋友常说 “No worries!”；中文里回应“谢谢”可以说“不客气”或“没关系”。",
-        "intercultural_note_en": "Australians often reply to \"Thanks\" with \"No worries!\" In Chinese, 不客气 (you're welcome) or 没关系 (it's fine) are warm everyday equivalents."
+        "intercultural_note_zh": "澳洲朋友常说 “No worries!”；中文里回应“谢谢”可以说“不客气”或“不用谢”。",
+        "intercultural_note_en": "Australians often reply to \"Thanks\" with \"No worries!\" In Chinese, 不客气 (you're welcome) or 不用谢 (no need to thank me) are warm everyday equivalents."
        }
       },
       {
@@ -19188,13 +19150,13 @@
           },
           {
            "left": "双",
-           "right": "two hands (又 + 又)"
+           "right": "today's form: 又 written twice"
           }
          ],
          "answer": "as listed",
          "answer_note": {
           "zh": "“友”是两只手在一起，朋友会帮你。“朋”是两串贝，从前的贝是钱，两串放在一起。",
-          "en": "友 is two hands together: friends help each other. 朋 shows two strings of cowrie shells hung side by side, a unit of shell money: things that go in pairs. Both accounts rest on the oldest script forms."
+          "en": "友 is two hands together: friends help each other. 朋 shows two strings of cowrie shells hung side by side, a unit of shell money: things that go in pairs. Both accounts rest on the oldest script forms. 双 is a modern short form that happens to be written 又 + 又."
          },
          "stream": "core",
          "purpose": "RC",
@@ -19205,7 +19167,7 @@
          "n": 4,
          "kind": "choose",
          "label_zh": "哪一种朋友？",
-         "prompt_zh": "选一选：同学、同事、发小、老朋友、好朋友。",
+         "prompt_zh": "选一选：老朋友、同学、好朋友、发小、同事。",
          "prompt_en": "Choose the word for each kind of friend. English says \"friend\" for all of them.",
          "stem_zh": [
           "我们在一个班上课。",
@@ -19216,11 +19178,11 @@
           "我们在一个学校，她比我大两岁。"
          ],
          "options": [
-          "同学",
-          "同事",
-          "发小",
           "老朋友",
-          "好朋友"
+          "同学",
+          "好朋友",
+          "发小",
+          "同事"
          ],
          "answer": [
           "同学",
@@ -19273,8 +19235,8 @@
           "方方跑得比我快。"
          ],
          "answer_note": {
-          "zh": "中文：A 比 B ＋ 高。第二、第三行，两种次序都对。英文：A is taller than B。",
-          "en": "Chinese puts the describing word at the end, after 比 + B: 小红比明明高 (Xiaohong than Mingming tall). English puts it before \"than\". In rows 2 and 3 either order of the two people or days is correct."
+          "zh": "中文：A 比 B ＋ 高。第二、第三行，两种次序都对（“昨天比今天冷”“我跑得比方方快”）。第三行也可以说“方方比我跑得快”。英文：A is taller than B。",
+          "en": "Chinese puts the describing word at the end, after 比 + B: 小红比明明高 (Xiaohong than Mingming tall). English puts it before \"than\". In rows 2 and 3 either order of the two people or days is correct, and in row 3 方方比我跑得快 is right as well."
          },
          "stream": "core",
          "purpose": "FG",
@@ -19327,7 +19289,7 @@
          "prompt_zh": "看表，用“很会……，可是不会……”写三句，再写一句你自己的。",
          "prompt_en": "Read the skills chart and write three sentences with 很会……，可是不会……, then one about yourself.",
          "stem_zh": [
-          "方方：会游泳，不会唱歌。天天：会画画，不会打球。文文：会唱歌，不会游泳。",
+          "方方：会游泳，不会唱歌。天天：会打球，不会画画。文文：会唱歌，不会游泳。",
           "方方很会＿＿，可是不会＿＿。",
           "天天＿＿。",
           "文文＿＿。",
@@ -19335,7 +19297,7 @@
          ],
          "answer": [
           "方方很会游泳，可是不会唱歌。",
-          "天天很会画画，可是不会打球。",
+          "天天很会打球，可是不会画画。",
           "文文很会唱歌，可是不会游泳。",
           "我很会跑步，可是不会画画。"
          ],
@@ -19617,8 +19579,8 @@
          "n": 16,
          "kind": "speak",
          "label_zh": "请他接电话",
-         "prompt_zh": "三个人演一演。小红打电话请 Leo 去看篮球赛，Leo 的哥哥接电话。哥哥选一张卡，看着卡回答。Leo 不能来接电话，哥哥就告诉他小红说了什么。",
-         "prompt_pinyin": "Sān gè rén yǎn yi yǎn. Xiǎohóng dǎ diànhuà qǐng Leo qù kàn lánqiú sài, Leo de gēge jiē diànhuà. Gēge xuǎn yì zhāng kǎ, kànzhe kǎ huídá. Leo bù néng lái jiē diànhuà, gēge jiù gàosu tā Xiǎohóng shuō le shénme.",
+         "prompt_zh": "三个人演一演。小红打电话请 Leo 去看篮球赛，要说哪一天、几点。Leo 的哥哥接电话。哥哥选一张卡，看着卡回答。Leo 不能来接电话，哥哥就告诉他小红说了什么，Leo 再给小红回话。",
+         "prompt_pinyin": "Sān gè rén yǎn yi yǎn. Xiǎohóng dǎ diànhuà qǐng Leo qù kàn lánqiú sài, yào shuō nǎ yì tiān, jǐ diǎn. Leo de gēge jiē diànhuà. Gēge xuǎn yì zhāng kǎ, kànzhe kǎ huídá. Leo bù néng lái jiē diànhuà, gēge jiù gàosu tā Xiǎohóng shuō le shénme, Leo zài gěi Xiǎohóng huíhuà.",
          "prompt_en": "Work in threes: Xiaohong, Leo and Leo's big brother. Xiaohong phones to invite Leo to a basketball match and says the day and the time. The brother answers; he picks one card in secret and replies to fit it. If Leo cannot come to the phone, the brother passes the message on, and Leo phones back. Swap parts and pick another card.",
          "stem_zh": [
           "卡一：Leo 在家，他自己来接。",
@@ -19731,7 +19693,7 @@
          "n": 20,
          "kind": "speak",
          "label_zh": "介绍我的同学",
-         "prompt_zh": "给全班介绍第19题你写的同学，不要都看着读。同学可以说“对”或者“不对，我……”。最后，一个同学问他一个问题。再回答老师的问题：你的一句“比”的话，中文和英文，说的次序哪里不一样？",
+         "prompt_zh": "给全班介绍第19题你写的同学，少看纸，多看大家。同学可以说“对”或者“不对，我……”。最后，一个同学问他一个问题。再回答老师的问题：你用“比”说的那一句，中文和英文的次序哪里不一样？",
          "prompt_en": "Introduce your partner to the class from item 19 without reading every word. After each sentence your partner may say 对 or 不对，我…… . Then one classmate asks your partner a follow-up question, and your partner answers. Then answer your teacher's question in English: where does the describing word go in one of your 比 sentences, in Chinese and in English?",
          "stem_zh": [
           "大家好！这是我的同学＿＿。",
@@ -19763,7 +19725,7 @@
           "＿＿（你的名字）"
          ],
          "answer": [
-          "明明：谢谢你！你说得对。你不知道：我和你一样，也很会画画！Leo"
+          "小红：谢谢你！你说得对。你不知道：我和你一样，也不会打篮球！Leo"
          ],
          "answer_note": {
           "zh": "参考答案。",
@@ -19877,7 +19839,7 @@
           },
           {
            "day": 3,
-           "task_zh": "说三句你自己：“我很会＿＿，可是不会＿＿。我比＿＿高一点。我和＿＿都喜欢＿＿。”录下来。",
+           "task_zh": "说三句话介绍你自己：“我很会＿＿，可是不会＿＿。我比＿＿高一点。我和＿＿都喜欢＿＿。”录下来。",
            "task_en": "Say and record three sentences about yourself with 很会, 比 and 都.",
            "purpose": "HS"
           },
@@ -20002,7 +19964,7 @@
           },
           {
            "word": "自助",
-           "pinyin": "zì zhù",
+           "pinyin": "zìzhù",
            "meaning_en": "to help oneself"
           }
          ],
@@ -20037,7 +19999,7 @@
           },
           {
            "word": "聪明人",
-           "pinyin": "cōngmíng rén",
+           "pinyin": "cōngming rén",
            "meaning_en": "a clever person"
           }
          ],
@@ -20087,7 +20049,7 @@
        "radical_corner": {
         "radical": "又",
         "explain_zh": "“又”本来画的是一只右手，上面像手指，下面像手臂。汉字里看到“又”，往往藏着手在做事的意思：“友”是两只手一起帮忙，“对”从前是一只手拿着东西应答，“发”下面的“又”也是手，“欢”左边的“又”则是后来简化后形成的写法。",
-        "explain_en": "又 draws a right hand: three strokes for the fingers and one for the arm. Whenever 又 turns up inside a character it is worth asking whether there is a hand at work in it. 友 is two hands, one above the other, on the same job; 对 was once a hand holding something out in reply; the 又 at the foot of 发 is a hand as well; and the 又 on the left of 欢 arrived when the character was cut down to fewer strokes. The hand does a different job in each of them, but it is always a hand.",
+        "explain_en": "又 began as a drawing of a right hand, with the fingers at the top and the arm below. Whenever 又 turns up inside a character it is worth asking whether there is a hand at work in it. 友 is two hands, one above the other, on the same job; 对 was once a hand holding something out in reply; the 又 at the foot of 发 is a hand as well; and the 又 on the left of 欢 arrived when the character was cut down to fewer strokes. So in the first three it is a real hand, each doing a different job; in 欢 it is only a quicker way of writing the old left side.",
         "family": [
          {
           "character": "友",
@@ -20118,7 +20080,7 @@
         "paragraphs_zh": [
          "小红：明明，我们班的新同学真不错！",
          "明明：你说的是前两个星期刚从中国来的那个同学吗？",
-         "小红：对！他不会说英文。以前上课，他自己一个人坐着，不说话也不笑。",
+         "小红：对！他不会说英文。第一天下课，他自己一个人坐着，不说话也不笑。",
          "明明：后来你去跟他说话了吗？",
          "小红：第二天我给他一张卡，上面写着：“你叫什么名字？一起玩，好吗？”他笑了！",
          "明明：太好了！现在下课他跟我们一起打球，很开心。",
@@ -20127,26 +20089,26 @@
         ],
         "paragraphs_pinyin": [
          "Xiǎohóng: Míngming, wǒmen bān de xīn tóngxué zhēn búcuò!",
-         "Míngming: Nǐ shuō de shì qián liǎng gè xīngqī gāng cóng Zhōngguó lái de nàgè tóngxué ma?",
-         "Xiǎohóng: Duì! Tā bú huì shuō Yīngwén. Yǐqián shàngkè, tā zìjǐ yí gè rén zuòzhe, bù shuōhuà yě bú xiào.",
+         "Míngming: Nǐ shuō de shì qián liǎng gè xīngqī gāng cóng Zhōngguó lái de nàge tóngxué ma?",
+         "Xiǎohóng: Duì! Tā bú huì shuō Yīngwén. Dì-yī tiān xiàkè, tā zìjǐ yí gè rén zuòzhe, bù shuōhuà yě bú xiào.",
          "Míngming: Hòulái nǐ qù gēn tā shuōhuà le ma?",
          "Xiǎohóng: Dì-èr tiān wǒ gěi tā yì zhāng kǎ, shàngmiàn xiězhe: “Nǐ jiào shénme míngzi? Yìqǐ wán, hǎo ma?” Tā xiào le!",
-         "Míngming: Tài hǎo le! Xiànzài xiàkè tā gēn wǒmen yìqǐ dǎqiú, hěn kāixīn.",
-         "Xiǎohóng: Érqiě tā hěn cōngmíng, Zhōngwén tèbié hǎo, chángcháng bāngzhù wǒmen dú kèwén.",
+         "Míngming: Tài hǎo le! Xiànzài xiàkè tā gēn wǒmen yìqǐ dǎ qiú, hěn kāixīn.",
+         "Xiǎohóng: Érqiě tā hěn cōngming, Zhōngwén tèbié hǎo, chángcháng bāngzhù wǒmen dú kèwén.",
          "Míngming: Wáng lǎoshī shuō de zhēn duì: “Nǐ zǒu yí bù, tā yě zǒu yí bù, péngyou jiù shì zhèyàng jiāo dào de.”"
         ],
         "after_tasks": [
          {
-          "zh": "新同学以前上课怎样？现在下课做什么？",
-          "en": "How was the new classmate during class before, and what does he do at recess now?"
+          "zh": "第一天下课，新同学在做什么？现在下课，他做什么？",
+          "en": "What was the new classmate doing at recess on his first day? What does he do at recess now?"
          },
          {
           "zh": "新同学怎么帮助小红和明明？",
           "en": "How does the new classmate help Xiaohong and Mingming?"
          },
          {
-          "zh": "看一看：这段对话像平时发什么消息？你是怎么看出来的？",
-          "en": "Notice the genre: what kind of everyday message does this look like? How can you tell?"
+          "zh": "看一看：这些话是他们说出来的，还是写出来的？你是怎么看出来的？",
+          "en": "Look closely: did they say these words out loud, or type them to each other? How can you tell?"
          }
         ],
         "text_type": "message_chat",
@@ -20222,10 +20184,9 @@
       "另",
       "围",
       "属",
+      "息",
       "握",
-      "段",
       "汪",
-      "泛",
       "消",
       "深",
       "特",
@@ -20687,8 +20648,8 @@
       {
        "n": 50,
        "character": "少",
-       "pinyin": "shǎo",
-       "meaning_en": "few, little",
+       "pinyin": "shǎo / shào",
+       "meaning_en": "few, little; (in 少年) young",
        "strokes": 4,
        "radical": "小",
        "unit": 6
@@ -21524,7 +21485,7 @@
        "character": "绳",
        "pinyin": "shéng",
        "word": "跳绳",
-       "word_pinyin": "tiào shéng",
+       "word_pinyin": "tiàoshéng",
        "unit": 4
       },
       {
@@ -22002,16 +21963,6 @@
         5
        ],
        "unit": 5
-      },
-      {
-       "word": "把",
-       "pinyin": "bǎ",
-       "meaning_en": "(brings the object in front of the verb)",
-       "tier": "L",
-       "units": [
-        6
-       ],
-       "unit": 6
       },
       {
        "word": "八点",
@@ -22975,7 +22926,7 @@
       },
       {
        "word": "多穿一点",
-       "pinyin": "duō chuān yì diǎn",
+       "pinyin": "duō chuān yìdiǎn",
        "meaning_en": "put a bit more on",
        "tier": "core",
        "units": [
@@ -23682,6 +23633,16 @@
         4
        ],
        "unit": 4
+      },
+      {
+       "word": "划龙舟",
+       "pinyin": "huá lóngzhōu",
+       "meaning_en": "to paddle a dragon boat",
+       "tier": "L",
+       "units": [
+        7
+       ],
+       "unit": 7
       },
       {
        "word": "欢喜",
@@ -24554,16 +24515,6 @@
        "unit": 6
       },
       {
-       "word": "墙",
-       "pinyin": "qiáng",
-       "meaning_en": "a wall",
-       "tier": "core",
-       "units": [
-        8
-       ],
-       "unit": 8
-      },
-      {
        "word": "起床",
        "pinyin": "qǐchuáng",
        "meaning_en": "to get out of bed",
@@ -24805,7 +24756,7 @@
       },
       {
        "word": "上学",
-       "pinyin": "shàng xué",
+       "pinyin": "shàngxué",
        "meaning_en": "to go to school",
        "tier": "core",
        "units": [
@@ -24946,7 +24897,7 @@
       {
        "word": "十分",
        "pinyin": "shí fēn",
-       "meaning_en": "quite; very (formal)",
+       "meaning_en": "ten minutes (九点十分, ten past nine); also: very",
        "tier": "core",
        "units": [
         1
@@ -25295,7 +25246,7 @@
       },
       {
        "word": "跳高",
-       "pinyin": "tiào gāo",
+       "pinyin": "tiàogāo",
        "meaning_en": "the high jump",
        "tier": "core",
        "units": [
@@ -25305,7 +25256,7 @@
       },
       {
        "word": "跳绳",
-       "pinyin": "tiào shéng",
+       "pinyin": "tiàoshéng",
        "meaning_en": "skipping",
        "tier": "core",
        "units": [
@@ -26484,16 +26435,6 @@
        "unit": 7
       },
       {
-       "word": "月球",
-       "pinyin": "yuèqiú",
-       "meaning_en": "the moon (as a body)",
-       "tier": "L",
-       "units": [
-        3
-       ],
-       "unit": 3
-      },
-      {
        "word": "云",
        "pinyin": "yún",
        "meaning_en": "cloud",
@@ -27107,7 +27048,9 @@
         "得",
         "忙",
         "怎",
+        "思",
         "情",
+        "意",
         "成",
         "或",
         "所",
@@ -27170,6 +27113,7 @@
         "边",
         "连",
         "选",
+        "通",
         "钟",
         "间",
         "队",
@@ -27215,7 +27159,9 @@
         "de",
         "máng",
         "zěn",
+        "sī",
         "qíng",
+        "yì",
         "chéng",
         "huò",
         "suǒ",
@@ -27278,6 +27224,7 @@
         "biān",
         "lián",
         "xuǎn",
+        "tōng",
         "zhōng",
         "jiān",
         "duì",
@@ -27294,7 +27241,6 @@
         "亮",
         "介",
         "份",
-        "休",
         "传",
         "便",
         "保",
@@ -27310,7 +27256,6 @@
         "向",
         "告",
         "周",
-        "呼",
         "园",
         "图",
         "塾",
@@ -27321,9 +27266,6 @@
         "尊",
         "巾",
         "念",
-        "思",
-        "息",
-        "意",
         "感",
         "拍",
         "拼",
@@ -27340,7 +27282,6 @@
         "标",
         "格",
         "止",
-        "正",
         "母",
         "浩",
         "海",
@@ -27350,15 +27291,12 @@
         "玩",
         "疑",
         "私",
-        "称",
         "立",
         "站",
         "等",
         "组",
         "终",
         "绍",
-        "署",
-        "虽",
         "观",
         "言",
         "识",
@@ -27366,7 +27304,6 @@
         "语",
         "贴",
         "迎",
-        "通",
         "部",
         "重",
         "闭",
@@ -27378,7 +27315,6 @@
         "liàng",
         "jiè",
         "fèn",
-        "xiū",
         "chuán",
         "biàn / pián",
         "bǎo",
@@ -27394,7 +27330,6 @@
         "xiàng",
         "gào",
         "zhōu",
-        "hū",
         "yuán",
         "tú",
         "shú",
@@ -27405,9 +27340,6 @@
         "zūn",
         "jīn",
         "niàn",
-        "sī",
-        "xī",
-        "yì",
         "gǎn",
         "pāi",
         "pīn",
@@ -27424,7 +27356,6 @@
         "biāo",
         "gé",
         "zhǐ",
-        "zhèng",
         "mǔ",
         "hào",
         "hǎi",
@@ -27434,15 +27365,12 @@
         "wán",
         "yí",
         "sī",
-        "chēng",
         "lì",
         "zhàn",
         "děng",
         "zǔ",
         "zhōng",
         "shào",
-        "shǔ",
-        "suī",
         "guān",
         "yán",
         "shí",
@@ -27450,7 +27378,6 @@
         "yǔ",
         "tiē",
         "yíng",
-        "tōng",
         "bù",
         "zhòng",
         "bì",
@@ -27495,12 +27422,15 @@
         "树",
         "核",
         "根",
+        "正",
+        "民",
         "江",
         "沉",
         "活",
         "涂",
         "滨",
         "激",
+        "猜",
         "球",
         "瓶",
         "由",
@@ -27552,12 +27482,15 @@
         "shù",
         "hé",
         "gēn",
+        "zhèng",
+        "mín",
         "jiāng",
         "chén",
         "huó",
         "tú",
         "bīn",
         "jī",
+        "cāi",
         "qiú",
         "píng",
         "yóu",
@@ -27602,7 +27535,6 @@
         "威",
         "少",
         "慢",
-        "拆",
         "拳",
         "持",
         "掌",
@@ -27616,7 +27548,6 @@
         "油",
         "洲",
         "流",
-        "猜",
         "田",
         "界",
         "登",
@@ -27673,9 +27604,8 @@
         "chǎng",
         "jiān",
         "wēi",
-        "shǎo",
+        "shǎo / shào",
         "màn",
-        "chāi",
         "quán",
         "chí",
         "zhǎng",
@@ -27689,7 +27619,6 @@
         "yóu",
         "zhōu",
         "liú",
-        "cāi",
         "tián",
         "jiè",
         "dēng",
@@ -27729,7 +27658,6 @@
        "unit": 5,
        "characters": [
         "乌",
-        "于",
         "交",
         "伦",
         "例",
@@ -27745,12 +27673,12 @@
         "帮",
         "库",
         "店",
+        "座",
         "往",
         "恩",
         "拉",
         "斯",
         "望",
-        "民",
         "沃",
         "沙",
         "满",
@@ -27761,17 +27689,14 @@
         "草",
         "路",
         "转",
-        "较",
         "达",
         "近",
         "送",
         "附",
-        "隆",
-        "领"
+        "隆"
        ],
        "pinyin": [
         "wū",
-        "yú",
         "jiāo",
         "lún",
         "lì",
@@ -27787,12 +27712,12 @@
         "bāng",
         "kù",
         "diàn",
+        "zuò",
         "wǎng",
         "ēn",
         "lā",
         "sī",
         "wàng",
-        "mín",
         "wò",
         "shā",
         "mǎn",
@@ -27803,13 +27728,11 @@
         "cǎo",
         "lù",
         "zhuǎn",
-        "jiào",
         "dá",
         "jìn",
         "sòng",
         "fù",
-        "lóng",
-        "lǐng"
+        "lóng"
        ]
       },
       {
@@ -27838,6 +27761,7 @@
         "盖",
         "礼",
         "票",
+        "称",
         "笑",
         "缕",
         "袜",
@@ -27876,6 +27800,7 @@
         "gài",
         "lǐ",
         "piào",
+        "chēng",
         "xiào",
         "lǚ",
         "wà",
@@ -27967,10 +27892,9 @@
         "另",
         "围",
         "属",
+        "息",
         "握",
-        "段",
         "汪",
-        "泛",
         "消",
         "深",
         "特",
@@ -27988,10 +27912,9 @@
         "lìng",
         "wéi",
         "shǔ",
+        "xī",
         "wò",
-        "duàn",
         "wāng",
-        "fàn",
         "xiāo",
         "shēn",
         "tè",
@@ -28009,9 +27932,9 @@
       "extension_W": 32,
       "band_W_total": 104,
       "recognise_R": 96,
-      "vocabulary_rows": 495,
+      "vocabulary_rows": 493,
       "distinct_W_cumulative_end_of_band": 187,
-      "s_support_declared": 439
+      "s_support_declared": 430
      }
     },
     "review": {
@@ -28664,7 +28587,7 @@
           },
           {
            "word": "上学",
-           "pinyin": "shàng xué"
+           "pinyin": "shàngxué"
           },
           {
            "word": "学中文",

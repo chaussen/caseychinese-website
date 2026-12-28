@@ -57,6 +57,9 @@ class Taught:
         return [c for c in HAN.findall(text or '') if c not in COMPONENTS and not self.is_taught(c, book, unit)]
 
 
+FULL = {'明': 'míng', '服': 'fú', '思': 'sī', '戚': 'qī', '识': 'shí', '呼': 'hū'}
+
+
 class Reader:
     def __init__(self):
         from pinyin_sync import Harvest, _readings
@@ -77,6 +80,11 @@ class Reader:
     def _run(self, run, after):
         n = len(run)
         out = self._read(run, self.H, after)
+        for i, c in enumerate(run):                     # light only inside a word the books print (明明, 衣服)
+            if c in FULL and not _tone(out[i]):
+                out[i] = FULL[c]
+        if run == '子':
+            out[0] = 'zǐ'
         i = 0
         while i < n:                                    # words the books print with pinyin
             for ln in range(min(self.maxlen, n - i), 1, -1):
