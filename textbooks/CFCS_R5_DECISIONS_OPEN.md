@@ -27,6 +27,23 @@ John's own rulings of that day are in `CFCS_John_Observations.md`, O33–O36: ch
 | 15 | B1U8 exercise 12 keeps 爷爷 giving the red packet. Its fourth picture seems to show 奶奶 and needs a redraw when page work starts again | The text says 爷爷 |
 | 16 | The generated lists of Books 2 and 3 (earlier characters, reviews, support lists) still show the places before decision 12. `build_backmatter.py` renews them when wave 2 starts; run on a copy, all four books pass | John stopped wave 2, so the two files stay as they were |
 
+### After the second and third layers of the audit (29 Dec 2026)
+
+Every finding on Books 1 and 4 was read against the files before anything changed.
+
+| Finding | Verdict | What was done |
+|---|---|---|
+| B4U1 exercise 8: the message names two changes and gives one | real | the message now says why and when the activity ends; the answer comes from comparing it with the notice |
+| B1U5 exercise 11: a snake with no feet told to 走一走 | real | 爬一爬, with pinyin |
+| B1U1 speaking: 他叫什么名字 after 她叫小红 | real | 你是不是学生？ |
+| B1U3 九 card: 弯钩; B1U7 exercise 15: 上面／下面 for 前面／后面 | real | 横折弯钩; 前面／后面 |
+| B4U7 诗 and B4U8 辩 cards: the full form printed with 讠 | real, also on the 议 and 讲 cards | 言 (言字旁) on all four |
+| B4U4 take-home day 4: one sentence for two questions | real | two sentences |
+| B4U5 exercise 8; B4U6 exercise 20; B4U8 exercise 13 | wording unclear, answers right | question 1 points to the hours and the three conditions, the overtime clash stays in question 3; the model names the unit text; the note names the contest topic |
+| B1U1 exercises 8 and 16; B1U2 exercises 14 and 16; B1U8 exercises 8 and 22; B4U1 exercise 16; B4U2 exercise 12; B4U4 exercise 3; B4U7 exercise 11; Book 4 glossaries; 叶 in B4U7; extension words in B1U2 | false alarm | left as they are |
+
+The raw list also gave seven small wording fixes: three glossary notes in Book 4 (耐放, 热气腾腾, 封存), the diary frame in B4U4, one line each in B4U5 exercise 13 and the B4U7 extension reading, and one line in the Book 1 review.
+
 ## Ready to paste
 
 Draft wording to replace the P7 part of LEDGER-0323. **Only John writes the ledger.** The other parts of that entry (P11, P14) stay.

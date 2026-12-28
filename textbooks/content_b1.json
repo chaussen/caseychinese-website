@@ -2369,9 +2369,9 @@
       {
        "type": "speaking",
        "model": {
-        "zh": "老师好！我叫明明。这是我同学，她叫小红。你好！你叫什么名字？他叫什么名字？同学们再见！老师再见！",
-        "pinyin": "Lǎoshī hǎo! Wǒ jiào Míngming. Zhè shì wǒ tóngxué, tā jiào Xiǎohóng. Nǐ hǎo! Nǐ jiào shénme míngzi? Tā jiào shénme míngzi? Tóngxuémen zàijiàn! Lǎoshī zàijiàn!",
-        "en": "Hello, teacher! I'm Mingming. This is my classmate; her name is Xiaohong. Hello! What's your name? What's his name? Goodbye, everyone! Goodbye, teacher!"
+        "zh": "老师好！我叫明明。这是我同学，她叫小红。你好！你叫什么名字？你是不是学生？同学们再见！老师再见！",
+        "pinyin": "Lǎoshī hǎo! Wǒ jiào Míngming. Zhè shì wǒ tóngxué, tā jiào Xiǎohóng. Nǐ hǎo! Nǐ jiào shénme míngzi? Nǐ shì bu shì xuésheng? Tóngxuémen zàijiàn! Lǎoshī zàijiàn!",
+        "en": "Hello, teacher! I'm Mingming. This is my classmate; her name is Xiaohong. Hello! What's your name? Are you a student? Goodbye, everyone! Goodbye, teacher!"
        }
       },
       {
@@ -5501,7 +5501,7 @@
          "radical": "丿",
          "etymology": {
           "kind": "mnemonic",
-          "zh": "“九”是一位数里最大的一个。写的时候，先写一撇，再写一个弯钩，像手一样。",
+          "zh": "“九”是一位数里最大的一个。写的时候，先写一撇，再写横折弯钩，像手一样。",
           "en": "九 is the biggest of the single numbers. Write the falling stroke first, then the hook that curls back — like a hand reaching round."
          },
          "compounds": [
@@ -11178,7 +11178,7 @@
          "prompt_en": "Animal charades. Read the cards. Choose one in secret and act it without a word. Your partner says 我知道！你是＿＿！ or 我不知道。 Swap after each card.",
          "stem_zh": [
           "你是老虎。你的牙很大，你走一走！",
-          "你是一条蛇。你没有脚，走一走！",
+          "你是一条蛇。你没有脚，爬一爬！",
           "你是小猪。你的鼻子很大，你很爱吃！",
           "你是袋鼠。你的口袋里有一只小袋鼠。",
           "你是小老鼠。你看见了一只大猫！",
@@ -11186,7 +11186,7 @@
          ],
          "stem_pinyin": [
           "Nǐ shì lǎohǔ. Nǐ de yá hěn dà, nǐ zǒu yi zǒu!",
-          "Nǐ shì yì tiáo shé. Nǐ méiyǒu jiǎo, zǒu yi zǒu!",
+          "Nǐ shì yì tiáo shé. Nǐ méiyǒu jiǎo, pá yi pá!",
           "Nǐ shì xiǎozhū. Nǐ de bízi hěn dà, nǐ hěn ài chī!",
           "Nǐ shì dàishǔ. Nǐ de kǒudai lǐ yǒu yì zhī xiǎo dàishǔ.",
           "Nǐ shì xiǎo lǎoshǔ. Nǐ kànjiàn le yì zhī dà māo!",
@@ -11993,6 +11993,7 @@
       "河",
       "熊",
       "爪",
+      "爬",
       "牌",
       "犬",
       "猴",
@@ -16092,7 +16093,7 @@
           "Ménkǒu yǒu yì zhī xiǎogǒu, tā xiǎng jìn jiàoshì."
          ],
          "answer": [
-          "上面画黑板，下面画门。",
+          "前面画黑板，后面画门。",
           "黑板前面画桌子和椅子。",
           "桌子上画三本书。",
           "椅子下面画一个大书包。",
@@ -24937,6 +24938,7 @@
         "河",
         "熊",
         "爪",
+        "爬",
         "牌",
         "犬",
         "猴",
@@ -24979,6 +24981,7 @@
         "hé",
         "xióng",
         "zhǎo",
+        "pá",
         "pái",
         "quǎn",
         "hóu",
@@ -25204,7 +25207,7 @@
       "recognise_R": 122,
       "vocabulary_rows": 319,
       "distinct_W_cumulative_end_of_band": 83,
-      "s_support_declared": 446
+      "s_support_declared": 447
      }
     },
     "review": {
