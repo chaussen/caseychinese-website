@@ -2277,7 +2277,8 @@ def ex_body(i, n, width):
     sub-items that reach about the picture's height stand beside it; the rest follow at the full width."""
     side = ([p for p in ex_pics(i, n) if G['IMAGES'][p]['placement'] in ('scene', 'inset')]
             if width > 100 and plan(f'noside-x{n}-{i["n"]}') != 1 else [])
-    size = {p: tuple(G['IMAGES'][p]['print_size_mm']) for p in side}
+    spw = plan(f'spw-x{n}-{i["n"]}') or 1          # by eye (plan_seeds.json): the scale of the picture beside the questions
+    size = {p: tuple(round(x * spw, 1) if spw != 1 else x for x in G['IMAGES'][p]['print_size_mm']) for p in side}
     # run 6 (B1 p80): the fill planner may set an item's one wide picture at two-thirds of the measure
     # beside its short sub-items (wside), same aspect, when that brings the item up onto a short page
     wpics = [p for p in ex_pics(i, n) if G['IMAGES'][p]['placement'] == 'wide']
@@ -3063,7 +3064,9 @@ def b_activity(b, u):
     sm = b.get('say_model')
     say = ('<div class="bubble say-model">' + icon('speech', 'ic-s') + zh(sm.get('zh'), P(sm.get('pinyin')), S('body'))
            + en(sm.get('en'), 'en-s') + '</div>') if sm else ''
-    pics = ''.join(fig(p, 'fr', size=big_size(p)) for p in imgs(n, 'activity'))
+    apw = plan(f'apw-{n}') or 0          # by eye (plan_seeds.json): the picture's scale, so that the steps beside it wrap less
+    size_ = lambda p: ([round(x * apw, 1) for x in G['IMAGES'][p]['print_size_mm']] if apw else big_size(p))
+    pics = ''.join(fig(p, 'fr', size=size_(p)) for p in imgs(n, 'activity'))
     mn = b.get('minimum') or {}
     minimum = (f'<div class="minimum">{icon("check", "ic-h")}<div class="min-t">' + zh(mn.get('zh'), P(mn.get('pinyin')), S('body'))
                + en(mn.get('en'), 'en-s') + '</div></div>') if mn else ''
@@ -3072,13 +3075,13 @@ def b_activity(b, u):
     # (at least 60 mm in Book 1, 45 in Book 4: the band and two steps, so a box that breaks never shows its band
     # with one step and a stretch of empty tint)
     low = 60 if S('ruby') else 45
-    ph = max([(big_size(p) or G['IMAGES'][p]['print_size_mm'])[1] + 24 for p in imgs(n, 'activity')] + [low])
+    ph = max([(size_(p) or G['IMAGES'][p]['print_size_mm'])[1] + 24 for p in imgs(n, 'activity')] + [low])
     key = f'act{n}'
     late = plan(f'apic-{n}') and bxc(key) == 'bx-break'     # the fill planner: picture beside the model, not the first step
     body = f'{pics}<ol class="{ol_cls}">{"".join(steps)}</ol>{say}'
     if late:
         ph = low
-        w_ = max([(big_size(p) or G['IMAGES'][p]['print_size_mm'])[0] for p in imgs(n, 'activity')] + [0])
+        w_ = max([(size_(p) or G['IMAGES'][p]['print_size_mm'])[0] for p in imgs(n, 'activity')] + [0])
         body = (f'<ol class="{ol_cls}">{"".join(steps[:-2])}</ol>{pics}<ol class="{ol_cls}">{"".join(steps[-2:])}</ol>'
                 + (say.replace('say-model"', f'say-model" style="margin-right:{w_ + 4}mm"') if w_ else say))
     box = (f'<div class="activity box-tint {bxc(key)}" id="m-{key}">'
@@ -3738,7 +3741,7 @@ def page_css(spare=0):
             i = css_id(k[5:])
             out.append(f'#{i} ol.stems > li, #{i} .bubble {{ margin-bottom: {1.5 + v}mm !important; }}')
         elif k.startswith('tight-'):          # by eye (plan_seeds.json): an item set a little closer to the next one
-            out.append(f'#{css_id(k[6:])} {{ margin-bottom: -{v}mm !important; }}')
+            out.append(f'#{css_id(k[6:])} {{ margin-bottom: {-v}mm !important; }}')
         elif k.startswith('vj-'):
             i = k[3:]
             if i.startswith('h'):          # a take-home day row: more space inside its cells
@@ -5585,14 +5588,12 @@ def plan_unit(n, pages, plan, notes):
 
 
 def _turns(n, pages):
-    """[(item, page of the unit)] for each item whose text or picture ends one page and whose questions run over to the
-    next: harmless on facing pages, a turn of the leaf when the page is a right-hand one (fill_plan)."""
+    """[(item, page of the unit)] for each item that runs over to the next page: harmless on facing pages, a turn of
+    the leaf when the page is a right-hand one (fill_plan). Round 11: every item, not only one with a text or picture."""
     items, out = _items(n), []
     for k in range(len(pages) - 1):
         for x in set(pages[k]['ids']) & set(pages[k + 1]['ids']) & set(items):
-            i = items[x]
-            if i.get('passages') or (i.get('kind') == 'read_answer' and i.get('stem_zh')) or ex_pics(i, n):
-                out.append((x, k))
+            out.append((x, k))
     return out
 
 
@@ -5849,6 +5850,20 @@ def layout_report(doc):
                 blanks=blanks[0], blanks_bad=blanks_bad, clash=clash)
 
 
+def leaf_turns(facts):
+    """Round 11: what runs from the front of a leaf (an odd page) to its back (the even page behind it): exercises,
+    拓展阅读 and 拓展写作, which must not, and the running blocks (text, culture, lists), which may.
+    An even page and the odd one after it are an open spread, so nothing is lost there."""
+    bad, runs = [], []
+    for q in range(1, len(facts), 2):
+        for i in sorted(facts[q - 1]['ids'] & facts[q]['ids'], key=_nat):
+            if re.match(r'^(x|er|w)\d', i):
+                bad.append((q, i))
+            elif re.match(r'^b\d+-(?!exercises|extension|characters_core)', i):
+                runs.append((q, i))
+    return bad, runs
+
+
 def fill_report(doc, r):
     """Page fill (L1), measured on every page: the blank depth at the foot of each page, and for every
     body page that ends more than 30 mm short, what the next page starts with."""
@@ -5987,6 +6002,7 @@ def main(argv):
         doc = HTML(string=html, base_url=G['DIR'] + os.sep).render()
     doc.write_pdf(G['OUT_PDF'])
     print(f'wrote {os.path.relpath(G["OUT_PDF"], TB)}  ({len(doc.pages)} pages)')
+    turned = []
     try:
         r = layout_report(doc)
         print(f'front matter: {(r["u1"] or 1) - 1} pages; pages per unit: ' + ', '.join(f'U{k} {v}' for k, v in r['counts'].items()))
@@ -6002,9 +6018,13 @@ def main(argv):
         print(f'character cards: tallest {r["card_max"]} mm (limit {r["limit"]} mm); over the limit: '
               + (', '.join(f'p{p} {t} {h} mm' for p, h, t in r['tall']) or 'none'))
         fill_report(doc, r)
+        turned, runs = leaf_turns(page_facts(doc))
+        print(f'exercises, readings and writing tasks over a page turn (odd page to even page): {len(turned)}'
+              + ('' if not turned else ' (CHECK FAILS): ' + ', '.join(f'p{q}-{q + 1} {i}' for q, i in turned)))
+        print('running blocks over a page turn (allowed): ' + (', '.join(f'p{q}-{q + 1} {i}' for q, i in runs) or 'none'))
     except Exception as ex:          # the report is a check, never a reason to fail the render
         print('layout report skipped:', repr(ex))
-    return 0 if not sc.bad and not dbl else 1
+    return 0 if not sc.bad and not dbl and not turned else 1
 
 
 if __name__ == '__main__':

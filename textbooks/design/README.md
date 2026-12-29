@@ -11,6 +11,7 @@ The designed student editions of the 中文课本 series, built from `textbooks/
 | `item_fields_check.py` | Reads the finished HTML back (print design of Book 1, reading edition of all four books) and fails when a student-facing field of the content is not on the page, or a listening script is. Must be 0. |
 | `trim_a4.py` | `trim_a4.py IN.pdf OUT.pdf`: an A4 copy of a design PDF without its bleed (every page box set to the TrimBox). |
 | `review_copy.py` | `review_copy.py IN.pdf OUT.pdf [scale] [quality]`: a light copy for upload or mail. Every picture is stored smaller; the text and the layout are untouched. |
+| `page_turn_check.py` | `page_turn_check.py --book N`: fails when an exercise, a 拓展阅读 or a 拓展写作 runs from an odd page to the even page behind it. A full render makes the same check. |
 | `strokes/stroke-data.json` | Stroke outlines and medians for every card character in the four books (Make Me a Hanzi via hanzi-writer-data, Arphic Public License, `strokes/ARPHICPL.TXT`). |
 | `reference_original/` | The original design (covers, `assets/stroke-cell.js`, `assets/textbook.css`): reference only. |
 | `bookN/CHARACTERS.md` | Cast sheet for the illustrators of Book N. |
