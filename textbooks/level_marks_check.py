@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Level marks of the exercises (hand-off 28, §3): 必学, 选做 (stream "L") and the pencil 自己做 (solo).
+
+    python3 level_marks_check.py            # the units already rebuilt to writing table V3
+    python3 level_marks_check.py --selftest
+
+  M1  at least four listening exercises, and every one of them is 必学
+  M2  every 基础写 character is written, and every core sentence pattern used, in a 必学 exercise
+      (the patterns: vcaa/units/bNuNN.json, level_marks.core_sentence_frames)
+  M3  Books 1-2: at least six pencil exercises; a pencil only on kinds a child can do without the teacher or a partner
+  M4  five to seven 选做 exercises; no 必学 exercise is built on a 选做 one (follows)
+  M5  Books 1-2: the first two exercises need no earlier characters: one heard and done, one matched to pictures
+  M6  every character the class reads in this unit stands in the text or in a 必学 exercise, and every must-know
+      word in a 必学 exercise
+  M7  no week, term or year level in the student text of the unit
+"""
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+LISTEN = ('listen_point', 'listen_answer')
+SOLO_KINDS = {'match', 'fill_blank', 'choose', 'true_false', 'draw_label'}
+SEEN = ('prompt_zh', 'stem_zh', 'questions_zh', 'options', 'pairs', 'script_zh', 'passages')
+TIME = re.compile(r'年级|学期|第.{1,2}周|\b(?:Year|Term|Week)s? \d')
+
+
+def flat(x):
+    if isinstance(x, str):
+        return x
+    if isinstance(x, dict):
+        x = list(x.values())
+    return '\n'.join(flat(y) for y in x or []) if isinstance(x, (list, tuple)) else ''
+
+
+def check(name, u, frames):
+    B = {b['type']: b for b in u['blocks']}
+    its = B['exercises']['items']
+    must = [i for i in its if i.get('stream') != 'L']
+    opt = {i['n'] for i in its if i.get('stream') == 'L'}
+    out = []
+
+    def bad(c, m):
+        out.append((c, name, m))
+    ls = [i for i in its if i['kind'] in LISTEN]
+    if len(ls) < 4:
+        bad('M1', f'{len(ls)} listening exercises')
+    for i in ls:
+        if i['n'] in opt:
+            bad('M1', f'listening exercise {i["n"]} is 选做')
+    written = set(flat([i.get('must_write') for i in must]))
+    for c in B['characters_core']['cards']:
+        if c['character'] not in written:
+            bad('M2', f'{c["character"]} is not written in a 必学 exercise')
+    said = [flat([i.get(k) for k in SEEN + ('answer',)]) for i in must]
+    for f in frames or ['(?!)']:
+        if not any(re.search(f, s) for s in said):
+            bad('M2', f'no 必学 exercise uses the pattern {f}')
+    solo = [i for i in its if i.get('solo')]
+    if name[1] in '12' and len(solo) < 6:
+        bad('M3', f'{len(solo)} pencil exercises')
+    for i in solo:
+        # a writing item only as a 选做 one with its example printed (what a quick child does alone)
+        kind = i['kind'] in SOLO_KINDS or i['kind'] == 'write_sentence' and i['n'] in opt and i.get('model_first')
+        if not kind or re.search('老师|同学|问一问|说一说', flat(i.get('prompt_zh'))) and '别给同学看' not in i['prompt_zh']:
+            bad('M3', f'exercise {i["n"]} ({i["kind"]}) has a pencil')
+    if not 5 <= len(opt) <= 7:
+        bad('M4', f'{len(opt)} 选做 exercises')
+    for i in must:
+        if i.get('follows') in opt:
+            bad('M4', f'exercise {i["n"]} is built on {i["follows"]}, which is 选做')
+    if name[1] in '12':
+        a, b = its[0], its[1]
+        if not (a['kind'] == 'listen_point' and b['kind'] == 'match' and all(p.get('icon') for p in b['pairs'])
+                and not {a['n'], b['n']} & opt):
+            bad('M5', 'the first two exercises are not one heard and done and one matched to pictures')
+    met = '\n'.join(said) + flat(B['text'].get('paragraphs_zh'))
+    read = [c['character'] for t in ('characters_core', 'extension') for c in B[t].get('cards') or []]
+    read += [c if isinstance(c, str) else c['character'] for c in B['characters_core'].get('recognise_row') or []]
+    for c in read:
+        if c not in met:
+            bad('M6', f'{c} is read in no 必学 exercise and not in the text')
+    for w in B['vocabulary']['must_know']:
+        if not any(w in s for s in said):
+            bad('M6', f'must-know word {w} stands in no 必学 exercise')
+    for b in u['blocks']:
+        for k, v in _student(b):
+            if TIME.search(v):
+                bad('M7', f'{b["type"]}.{k}: {v[:40]}')
+    return out
+
+
+def _student(x, key=''):
+    """Every text a student book prints (teacher notes and answers left out)."""
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k not in ('answer_note', 'answer', 'teacher_note', 'script_zh'):
+                yield from _student(v, k)
+    elif isinstance(x, list):
+        for v in x:
+            yield from _student(v, key)
+    elif isinstance(x, str):
+        yield key, x
+
+
+def load(p):
+    with open(os.path.join(HERE, p), encoding='utf-8') as f:
+        return json.load(f)
+
+
+def selftest():
+    import copy
+    u = load('content_b1.json')['bands'][0]['units'][3]
+    fr = load('vcaa/units/b1u04.json')['level_marks']['core_sentence_frames']
+    ex = lambda x: {i['n']: i for b in x['blocks'] if b['type'] == 'exercises' for i in b['items']}
+    assert check('B1U4', u, fr) == []
+    def codes(change):
+        x = copy.deepcopy(u)
+        change(ex(x), x)
+        return {c for c, _, _ in check('B1U4', x, fr)}
+    assert 'M1' in codes(lambda e, x: e[13].update(stream='L'))
+    assert 'M2' in codes(lambda e, x: [i.update(must_write=[c for c in i.get('must_write') or [] if '么' not in c]) for i in e.values()])
+    assert 'M3' in codes(lambda e, x: e[18].update(solo=True))
+    assert 'M4' in codes(lambda e, x: e[18].update(stream='L'))
+    assert 'M5' in codes(lambda e, x: [p.pop('icon') for p in e[2]['pairs']])
+    assert 'M6' in codes(lambda e, x: e[21].update(stem_zh='他的头很大。'))
+    assert 'M7' in codes(lambda e, x: e[3].update(prompt_en='Week 2: match.'))
+    print('selftest ok')
+
+
+def main(argv):
+    if '--selftest' in argv:
+        selftest()
+        return 0
+    names = sorted(load('character_progression_v2.json').get('writing_table_v3', {}).get('units', {}))
+    fails = []
+    for name in names:
+        b, n = int(name[1]), int(name[3])
+        u = load(f'content_b{b}.json')['bands'][0]['units'][n - 1]
+        fails += check(name, u, (load(f'vcaa/units/b{b}u{n:02d}.json').get('level_marks') or {}).get('core_sentence_frames'))
+    for c, w, m in fails:
+        print(f'FAIL {c} {w}: {m}')
+    print(f'level_marks_check: units {", ".join(names) or "none"}: {len(fails)} failure(s)')
+    return 1 if fails else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

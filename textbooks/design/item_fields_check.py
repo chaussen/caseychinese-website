@@ -25,7 +25,7 @@ sys.path.insert(0, TB)
 from page_readings import COMPONENTS          # noqa: E402
 PY_CLS = {'rt', 'py', 'cpy', 'pyl', 'pinyin'}
 ITEM = ('prompt_zh', 'prompt_pinyin', 'prompt_en', 'stem_zh', 'stem_pinyin', 'stem_en', 'questions_zh', 'questions_pinyin',
-        'questions_en', 'options', 'options_pinyin', 'passages', 'pairs')
+        'questions_en', 'options', 'options_pinyin', 'options_en', 'passages', 'pairs')
 # fields of the other blocks that are data or for the teacher, never printed in a student book
 NOT_PRINTED = {'type', 'form', 'text_type', 'kind', 'status', 'tier', 'stream', 'anchor', 'recognise_row', 'gloss_signed_off',
                'teacher_claims', 'teacher_note', 'purpose', 'must_know', 'mode', 'ref_id', 'focus', 'response_ui', 'dynasty', 'day', 'n',
@@ -38,8 +38,9 @@ TONED = re.compile(r"[A-Za-zÀ-ɏ'’]*[āáǎàēéěèīíǐìōóǒòūúǔù
 
 def strings(x):
     if isinstance(x, dict):
-        for v in x.values():
-            yield from strings(v)
+        for k, v in x.items():
+            if k != 'icon':            # pairs[].icon names a drawing, not a word
+                yield from strings(v)
     elif isinstance(x, list):
         for v in x:
             yield from strings(v)

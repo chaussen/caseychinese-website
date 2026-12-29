@@ -53,6 +53,7 @@ for n in 1 2 3 4; do python3 validate_governance.py content_b$n.json; done   # 0
 python3 promotion_check.py                      # 0: every recognise character is really taught; none that meets the rule is left in support
 python3 r5_check.py                             # 0: Round 5 decisions + D14
 python3 writing_plan_check.py                   # 0: units rebuilt to writing table V3 (B1U4 first) ask only for characters taught to write
+python3 level_marks_check.py                    # 0: the 必学 / 选做 / pencil marks of the same units
 python3 exercise_check.py                       # 0 fails: repeats, strand balance, no template (ED13); advisories need a reader's verdict
 python3 vcaa_check.py 1 2 3 4                   # 0: codes verbatim, coverage, no curriculum wording on student pages
 python3 r6_structure_check.py                   # 0: cross-book lists, pinyin in step with the Chinese

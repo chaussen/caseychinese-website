@@ -212,7 +212,7 @@ FURN_PY = {'听说': 'tīngshuō', '读写': 'dúxiě', '拓展': 'tuòzhǎn', '
            '目录': 'mùlù', '附录': 'fùlù', '词语索引': 'cíyǔ suǒyǐn', '同族字': 'tóngzú zì', '篇名': 'piānmíng',
            '会写的字（核心）': 'huì xiě de zì (héxīn)', '会写的字（拓展）': 'huì xiě de zì (tuòzhǎn)', '会认的字': 'huì rèn de zì',
            '怎么用这本书': 'zěnme yòng zhè běn shū', '亲爱的同学': "qīn'ài de tóngxué", '认识一下': 'rènshi yíxià',
-           '基础写': 'jīchǔ xiě', '选做': 'xuǎnzuò', '只认，不用写': 'zhǐ rèn, búyòng xiě', '自己写': 'zìjǐ xiě',
+           '基础写': 'jīchǔ xiě', '大家都做': 'dàjiā dōu zuò', '想做就做': 'xiǎng zuò jiù zuò', '可以自己做': 'kěyǐ zìjǐ zuò', '选做': 'xuǎnzuò', '只认，不用写': 'zhǐ rèn, búyòng xiě', '不看书写': 'bú kàn shū xiě', '自己写': 'zìjǐ xiě',
            '小测': 'xiǎocè', '例子': 'lìzi', '名字': 'míngzi', '中文课本': 'Zhōngwén kèběn', '第一册': 'dì-yī cè', '第二册': 'dì-èr cè', '启蒙': 'qǐméng', '初级': 'chūjí'}
 
 
@@ -252,6 +252,12 @@ _IC = {
     'ear': '<path d="M7 9.5a5 5 0 0 1 10 0c0 3.2-3.2 4.2-3.2 7.2a2.6 2.6 0 0 1-5.2.2"/><path d="M10 10a2 2 0 0 1 4 0c0 1.4-1.4 1.8-1.4 3"/>',
     'book': '<path d="M2.5 5.5h7a2.5 2.5 0 0 1 2.5 2.5v11a2 2 0 0 0-2-2h-7.5z"/><path d="M21.5 5.5h-7A2.5 2.5 0 0 0 12 8v11a2 2 0 0 1 2-2h7.5z"/>',
     'pencil': '<path d="M4 20l1-4.5L16 4.5l3.5 3.5L8.5 19z"/><path d="M14 7l3.5 3.5"/>',
+    # version 2 of the B1U4 trial: parts of the body for the picture match, and the tab icon of 练习 and 小测
+    # where the pencil is kept for one meaning only (自己做)
+    'mouth': '<path d="M2.5 11.5c3-3.6 6-4.6 7.6-3.9L12 8.4l1.9-.8c1.6-.7 4.6.3 7.6 3.9-2.6 4.6-6 6.6-9.5 6.6s-6.9-2-9.5-6.6z"/><path d="M2.5 11.5c5 1.5 14 1.5 19 0"/>',
+    'hand': '<path d="M7.2 13.5V6.2a1.3 1.3 0 0 1 2.6 0V11M9.8 11V4a1.3 1.3 0 0 1 2.6 0v7M12.4 11V4.8a1.3 1.3 0 0 1 2.6 0V11.5M15 11.5V7.2a1.3 1.3 0 0 1 2.6 0V15c0 3.9-2.4 6.5-5.8 6.5-2.7 0-4.3-1.2-5.6-3.5l-2.7-4.7c-.9-1.7 1.2-2.7 2.2-1.4z"/>',
+    'foot': '<path d="M8.3 2.5v9.3c0 1.7-2.6 3.4-2.6 5.9 0 2 1.3 3.3 3.3 3.3h9.6c1.8 0 2.9-1.1 2.9-2.4 0-1.5-1.2-2.1-2.7-2.4-2.9-.7-4.3-2.2-4.3-4.7v-9z"/><path d="M18.9 16.4v1.7M16.5 15.4v1.7"/>',
+    'list': '<path d="M9.5 6h11M9.5 12h11M9.5 18h11"/><path d="M4.5 6h.1M4.5 12h.1M4.5 18h.1" stroke-width="3"/>',
     'tian': '<rect x="3.5" y="3.5" width="17" height="17" rx="1.5"/><path d="M12 3.5v17M3.5 12h17" stroke-dasharray="2 1.6"/>',
     'eye': '<path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
     'stair': '<path d="M3.5 20h5v-5h5v-5h5V5h2"/>',
@@ -1216,10 +1222,16 @@ def radical_name_html(glyph, character=None, en_too=True):
             + (f' <span class="rn-en" lang="en-AU">{esc(nm["en"])}</span>' if en_too else '') + '</span>')
 
 
+def v3_now():
+    """Is the unit now being set one of the units rebuilt to writing table V3?"""
+    return any(b.get('type') == 'unit_test' for b in CUR.get('blocks') or [])
+
+
 def pill(skill):
-    """Skill tag (L9): 听说 and 读写 share one outlined shape; the icon (ear, pencil) tells them apart."""
+    """Skill tag (L9): 听说 and 读写 share one outlined shape; the icon (ear, pencil) tells them apart. In a V3 unit
+    the pencil means one thing only (自己做, beside the number), so 读写 takes the book there."""
     k = 'listen' if skill == '听说' else 'write'
-    ic = 'ear' if k == 'listen' else 'pencil'
+    ic = 'ear' if k == 'listen' else 'book' if v3_now() else 'pencil'
     return f'<span class="pill pill-{k}">{icon(ic, "ic-s")}{tag2(skill)}</span>'
 
 
@@ -1233,6 +1245,26 @@ def choice_badge():
     """The 选做 mark (writing table V3): writing that any student may take up in any unit. Its own colour, never the
     look of a harder grade."""
     return f'<span class="badge-ch">{tag2("选做")}</span>'
+
+
+def ex_number(i):
+    """The number of an exercise with its two level marks (hand-off 28, §3): 必学 a filled red circle; 选做 an open
+    blue-green ring and the 选做 label, so the two also differ in a black and white print; a pencil under the number
+    when a child can do the item quietly without the teacher."""
+    ch = v3_now() and i.get('stream') == 'L'
+    return ((f'<span class="solo">{icon("pencil", "ic-solo")}</span>' if i.get('solo') else '')
+            + ncircle(i.get('n'), 'ncirc ncirc-ch' if ch else 'ncirc'))
+
+
+def marks_line():
+    """What the marks mean, once, at the head of the exercises of a V3 unit."""
+    def cell(mark, z, e):
+        return f'<td><span class="mk-m">{mark}</span><span class="mk-t">{zh(z, P(FURN_PY[z]), 12, tag="span")}<span class="mk-en" lang="en-AU">{e}</span></span></td>'
+    return ('<table class="marks"><tr>'
+            + cell(f'<span class="ncirc">{NBSP}</span>', '大家都做', 'Everyone does it.')
+            + cell(f'<span class="ncirc ncirc-ch">{NBSP}</span>' + choice_badge(), '想做就做', 'Your choice.')
+            + cell(icon('pencil', 'ic-solo'), '可以自己做', 'You can do it quietly by yourself.')
+            + '</tr></table>')
 
 
 def is_v3(u):
@@ -1321,6 +1353,8 @@ def cmark(btype):
 
 def header(btype, extra='', kept=True):
     z, e, ic = HEAD[btype]
+    if ic == 'pencil' and v3_now():
+        ic = 'list'
     # white on the tab: the PDF renderer does not carry the text colour into the drawing (it printed black)
     i = icon(ic, 'ic-h').replace('"currentColor"', '"#fff"') if ic else ''
     tp = furn_py(z, 'tab-py')
@@ -2173,7 +2207,9 @@ def join_rows(parts, ch):
     return '<br>'.join(''.join(parts[j] for j in c) for c in ch)
 
 
-def opt_tiles(opts, pys, swatch=False, cls='', avail=None):
+def opt_tiles(opts, pys, swatch=False, cls='', avail=None, ens=None):
+    """ens: the English under each tile (options_en), for the item a first-visit child does (hand-off 28, §4)."""
+    ens = ens or []
     tiles, ws = [], []
     st = S('stem')
     if any(any(need(o)) for k, o in enumerate(opts) if not (k < len(pys) and pys[k])):
@@ -2183,10 +2219,11 @@ def opt_tiles(opts, pys, swatch=False, cls='', avail=None):
         sw = f'<span class="sw" style="background:{SWATCH[o]}"></span>' if swatch and o in SWATCH else ''
         p = pys[k] if k < len(pys) else ''
         tiles.append(f'<span class="tile {cls}">{sw}{hz(o, "tile-zh", st, beside=p)}'
-                     + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p) if p.strip() else NBSP}</span>' if p else '') + '</span>')
+                     + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p) if p.strip() else NBSP}</span>' if p else '')
+                     + (f'<span class="tile-en" lang="en-AU">{esc(ens[k])}</span>' if k < len(ens) else '') + '</span>')
         # a tile: its content (at least 14 mm, WeasyPrint sets min-width on the content), padding 3 mm,
         # border .42 mm, margin 1.5 mm
-        cw = max(label_mm(o, st) + (4.5 if sw else 0), py_mm(p, 8.5) if p else 0)
+        cw = max(label_mm(o, st) + (4.5 if sw else 0), py_mm(p, 8.5) if p else 0, py_mm(ens[k], 8.5) if k < len(ens) else 0)
         ws.append(max(14 if 'ctile' not in cls else 11, cw + .5) + 3.42 + 1.5)
     if avail is None:
         avail = W('full') - hang() - 1
@@ -2405,6 +2442,16 @@ def ex_body(i, n, width):
             f'<td class="exs-p" style="width:{pw}mm">{pics}</td></tr></table>' + below)
 
 
+def pic_cell(p):
+    """The small drawing before the word of a picture match (pairs[].icon)."""
+    return f'<td class="mpic">{icon(p["icon"], "ic-pic")}</td>' if p.get('icon') else ''
+
+
+def left_py(p):
+    """The reading beside the word of a picture match: a child on a first visit has met none of the characters."""
+    return (f' <span class="mpy" lang="zh-Latn-pinyin">{esc(p["left_pinyin"])}</span>') if p.get('left_pinyin') and S('ruby') else ''
+
+
 def ex_body_core(i, n, width, skip=False):
     kind = i.get('kind')
     opts = i.get('options') or []
@@ -2475,7 +2522,7 @@ def ex_body_core(i, n, width, skip=False):
             pw = (W('full') - hang()) * sc if isinstance(sc, float) and sc > 0 else min(G['IMAGES'][iid]['print_size_mm'][0], width)
             out.append(f'<table class="letters" style="width:{pw:.1f}mm"><tr>' + ''.join(f'<td><span class="tile">{hz(o, "tile-zh", st)}</span></td>' for o in opts) + '</tr></table>')
         elif opts:
-            out.append(opt_tiles(opts, opy, swatch=(G['BOOK'] == 1 and n == 3), avail=width - hang() - 1))
+            out.append(opt_tiles(opts, opy, swatch=(G['BOOK'] == 1 and n == 3), avail=width - hang() - 1, ens=i.get('options_en')))
         if stems:      # run 4: rows the child circles in (tone rows, picture-word rows)
             rr = []
             for k, x in enumerate(stems):
@@ -2584,7 +2631,7 @@ def ex_body_core(i, n, width, skip=False):
             gap = f' style="width:{geom[1]}mm"'
         fl = any(any(need(p['left'])) for p in pairs)
         out.append(f'<table class="match{" match-w" if solo else ""}">' + ''.join(
-            f'<tr><td class="ml"{ml}>{hz(p["left"], "", st, force=fl)}</td><td class="md"><span class="dot"></span></td>'
+            f'<tr>{pic_cell(p)}<td class="ml"{ml}>{hz(p["left"], "", st, force=fl)}{left_py(p)}</td><td class="md"><span class="dot"></span></td>'
             f'<td class="mgap"{gap}></td><td class="md"><span class="dot"></span></td><td class="mr" lang="en-AU">{esc(p["right"])}</td></tr>'
             for p in pairs) + '</table>')
     elif kind == 'fill_blank':
@@ -2770,6 +2817,7 @@ def ex_body_core(i, n, width, skip=False):
     elif kind == 'true_false':
         # answer boxes at a fixed tab: the column's right edge, reached by a dotted leader (L13)
         labels = opts if len(opts) == 2 else None
+        gapc = 'tf-gap' if v3_now() else 'tf-lead'
         rows = []
         for k, s in enumerate(stems):
             if labels:
@@ -2778,7 +2826,8 @@ def ex_body_core(i, n, width, skip=False):
             else:
                 box = '<span class="ansbox"></span>'
             rows.append(f'<tr class="tf"><td class="tf-s">' + zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1))
-                        + f'</td><td class="tf-lead"></td><td class="tfbox">{box}</td></tr>')
+                        # V3 units: no leader; two fresh readers took it for a line to write on
+                        + f'</td><td class="{gapc}"></td><td class="tfbox">{box}</td></tr>')
         # round 10: where every statement fits one line its cell is only as wide as the text, so the leader runs from it
         fit = labels and max((label_mm(x, st) for x in stems), default=0) + SUBIND + 48 < width
         out.append(f'<table class="tft{" tft1" if fit else ""}">' + ''.join(rows) + '</table>')
@@ -3055,15 +3104,15 @@ SPLIT_KINDS = ('write_paragraph', 'write_sentence', 'reorder', 'read_answer', 'f
 
 
 def must_line(i):
-    """自己写: the characters a writing task asks for from memory (its must_write). Anything else may be copied or
+    """不看书写: the characters a writing task asks for from memory (its must_write). Anything else may be copied or
     written in Pinyin; the child reads that on the task itself."""
     # not in the 小测, whose answers it would give away
     mw = i.get('must_write') or []
     if not mw or i.get('choice') is True or all(c in (i.get('prompt_zh') or '') for w in mw for c in w):
         return ''            # the prompt itself names them all
-    return (f'<div class="mustl">{icon("pencil", "ic-s")}<span class="must-t">{furn("自己写")}</span> '
+    return (f'<div class="mustl"><span class="must-t">{furn("不看书写")}</span> '
             + ' '.join(f'<span class="must-w">{hz(w, "", S("home"))}</span>' for w in mw)
-            + '<span class="must-en" lang="en-AU">Write these yourself. Copy the others from the page, or use Pinyin.</span></div>')
+            + '<span class="must-en" lang="en-AU">Write these from memory. Copy the others from the page, or use Pinyin.</span></div>')
 
 
 def ex_item(i, n, width, wide=False, top=''):
@@ -3073,7 +3122,7 @@ def ex_item(i, n, width, wide=False, top=''):
     No item titles: content gives label_zh for only a third of the items and every one of them is
     repeated by the instruction (听一听，选一选 / 造句 / 抄写), so a unit carries no title lines at all
     (L7: all or none). No cross-reference chips: the instruction names the item it builds on (L8)."""
-    lead = ncircle(i.get('n')) + pill(r5.skill_of(i)) + (ext_badge() if i.get('stream') == 'L' else '')
+    lead = ex_number(i) + pill(r5.skill_of(i)) + ((choice_badge() if v3_now() else ext_badge()) if i.get('stream') == 'L' else '')
     kind = i.get('kind')
     nsub = n_parts(i)
     split = wide and ((kind in SPLIT_KINDS and nsub >= 3) or kind == 'write_paragraph' or plan(f'split-x{n}-{i.get("n")}'))
@@ -3147,9 +3196,9 @@ def b_exercises(b, u):
                 RUBY_GAP.update(snap[0])
                 RUBY_STATS.clear()
                 RUBY_STATS.update(snap[1])
-                out.append(ex_item(its[0], n, W('full'), wide=True, top=header('exercises', kept=False)))
+                out.append(ex_item(its[0], n, W('full'), wide=True, top=header('exercises', kept=False) + (marks_line() if is_v3(u) else '')))
             else:
-                out.append('<div class="keepgrp">' + header('exercises', kept=False) + html + '</div>')
+                out.append('<div class="keepgrp">' + header('exercises', kept=False) + (marks_line() if is_v3(u) else '') + html + '</div>')
         else:
             out.append(html)
     return ''.join(out)
@@ -3331,7 +3380,7 @@ def b_extension(b, u):
     if wt and wt.get('choice'):
         # V3: 选做 writing has no boxes on the page; it is written in the exercise book
         sc = wt.get('scaffold_zh') or []
-        out.append(f'<div class="wtask chbox" id="w{n}"><div class="sub-h">{icon("pencil", "ic-h")}{furn("拓展写作")}'
+        out.append(f'<div class="wtask chbox" id="w{n}"><div class="sub-h">{furn("拓展写作")}'
                    f'<span class="sub-en" lang="en-AU">Writing</span>{pill("读写")}{choice_badge()}</div>'
                    + zh(wt.get('zh'), P(wt.get('pinyin')), S('body')) + en(wt.get('en'), 'en-s')
                    + ('<div class="scaffold">' + ''.join(zh(s, None, S('home'), tag='span', cls='scf') for s in sc) + '</div>' if sc else '')
@@ -3394,7 +3443,7 @@ def b_test(b, u):
         ch = p.get('choice') is True
         out.append(f'<div class="ex tst{" chbox" if ch else ""}{" tst-next" if p.get("new_page") else ""}" id="ut{n}-{p["n"]}"><div class="ex-top">'
                    + zh(p['prompt_zh'], P(p.get('prompt_pinyin')), S('prompt'), cls='prompt hang',
-                        lead=ncircle(p['n']) + pill(p['skill']) + (choice_badge() if ch else ''))
+                        lead=ncircle(p['n'], 'ncirc ncirc-ch' if ch else 'ncirc') + pill(p['skill']) + (choice_badge() if ch else ''))
                    + f'<p class="prompt-en" lang="en-AU">{esc(p["prompt_en"])}</p></div><div class="ex-b">{body}</div></div>')
     return ''.join(out)
 
@@ -3946,6 +3995,7 @@ def css():
     d['hang'] = hang()
     # the circle's centre on the centre of the first line's characters (its numeral's baseline sits
     # about .35 em of the numeral below the circle's centre)
+    d['ncirc_in'] = round(s['ncirc'] - 1.4, 2)
     d['ncirc_va'] = f'{round(0.38 * s["prompt"] * 0.3528 - 0.35 * s["ncirc_pt"] * 0.3528, 2)}mm'
     d['imp_top'] = 168
     d['sg_w'] = round(180 - 2 * s['pad'] - .7 + 2.4, 1)      # the panel's inner width and the outer spacing it takes back
@@ -4304,6 +4354,20 @@ table.sgrid6 td.sg { padding: .5mm .4mm .6mm; }
 .scell.sc-ro { width: 19.5mm; height: 19.5mm; margin: .5mm auto .3mm; border: .5pt solid %(ar)s; border-radius: 1mm; }
 .badge-ch, .mdl { display: inline-block; border-radius: 1.5mm; padding: 0 1.8mm; font: bold %(label)spt/1.5 %(HEI)s; text-indent: 0; margin-right: 1.5mm; vertical-align: 1mm; white-space: nowrap; }
 .badge-ch { color: #fff; background: #1F6B63; }
+.ncirc-ch { background: #fff; color: #1F6B63; box-shadow: none; border: .7mm solid #1F6B63; box-sizing: border-box; line-height: %(ncirc_in)smm; }
+.ex-top { position: relative; }
+.solo { position: absolute; left: .4mm; margin-top: 13.2mm; text-indent: 0; line-height: 0; }
+.ic-solo { width: 6.4mm; height: 6.4mm; color: %(ink)s; stroke-width: 2.1; }
+table.marks { width: 100%%; border-collapse: collapse; margin: .5mm 0 2.5mm; }
+table.marks td { width: 33%%; vertical-align: middle; padding: 0; white-space: nowrap; }
+.mk-m, .mk-t { display: inline-block; vertical-align: middle; }
+.mk-m .ncirc { margin-right: 1.5mm; }
+.mk-m .badge-ch { vertical-align: middle; }
+.mk-t { margin-left: 1mm; }
+.mk-en { display: block; font: %(prompt_en)spt %(ENB)s; color: %(soft)s; }
+td.mpic { width: 13mm; padding: .6mm 0; vertical-align: middle; }
+.ic-pic { width: 9.5mm; height: 9.5mm; color: %(ink)s; stroke-width: 1.3; }
+.mpy { font: %(prompt_en)spt %(ENB)s; color: %(ad)s; }
 .badge-ch .rt { color: #fff; }
 .mdl { color: %(ink)s; background: %(paper3)s; }
 .chpanel { margin-top: 5mm; }
@@ -4331,6 +4395,7 @@ td.ty-t { text-align: center; }
 .tst-l { display: inline-block; width: 45mm; border-bottom: .75pt solid %(soft)s; }
 .tst-note { margin: 0 0 3mm; }
 .ex.tst { margin-bottom: 4mm; }
+.ex.tst.chbox { padding: 1.6mm 2.5mm 2mm; }
 .b-unit_test { break-before: page; page-break-before: always; }
 .tst-next { break-before: page; page-break-before: always; }
 table.tst-c, table.tst-p { width: 100%%; table-layout: fixed; }
@@ -4429,6 +4494,7 @@ td.exc + td.exc { padding-right: 0; padding-left: 3mm; }
 .tiles { margin: .5mm 0 1mm; }
 .tile { display: inline-block; min-width: 14mm; text-align: center; border: .6pt solid %(ar)s; border-radius: 2mm; padding: .6mm 1.5mm;
         margin: 0 1.5mm 1.5mm 0; background: #fff; vertical-align: top; }
+.tile-en { display: block; font: 8.5pt/1.25 %(ENB)s; color: %(soft)s; }
 .tile-py { display: block; font: 8.5pt %(PY)s; color: %(soft)s; }
 .ctile { min-width: 11mm; padding: .3mm 1.5mm; }
 .cardstrip { margin: 1mm 0; orphans: 1; widows: 1; }
@@ -4772,7 +4838,7 @@ KAI_CLASSES = {'zh', 'hz', 'kai'}
 FURNITURE_CLASSES = {
     'tab-zh': 'block-header tab (Song)', 'op-num': 'unit number 第N课 (Song)', 'op-zh': 'unit title on opener (Song)',
     'fm-zh': 'section title (Song)', 'apx-h': 'appendix heading (Song)', 'ct-tz': 'unit title in contents (Song)',
-    'pill': 'skill pill (Hei)', 'badge-ch': '选做 badge (Hei)', 'mdl': '例子 tag (Hei)', 'must-t': '自己写 label (Hei)', 'base-t': '基础写 label (Hei)',
+    'pill': 'skill pill (Hei)', 'badge-ch': '选做 badge (Hei)', 'mdl': '例子 tag (Hei)', 'must-t': '不看书写 label (Hei)', 'base-t': '基础写 label (Hei)',
     'ro-tag': '只认，不用写 (Hei)', 'tst-name': 'name line of the test (Hei)', 'badge-ext': '拓展 badge (Hei)', 'tpill': 'stroke-count / radical chip (Hei)',
     'imp-title': 'imprint title (Song)', 'on-z': 'unit number 第N课 (Song)', 'cs-hz': '核心句型 label (Hei)',
     'cs-ext': '（拓展） (Hei)', 'ex-lab': '组词 / 例句 label (Hei)', 'ety-lab': '字源 / 记一记 label (Hei)', 'ex-lab': '组词 / 例句 label (Hei)', 'follows': 'follow chip 第N题 (Hei)',

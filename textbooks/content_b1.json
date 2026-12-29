@@ -8521,7 +8521,7 @@
          "kind": "listen_point",
          "label_zh": "老师说",
          "prompt_zh": "听一听，跟着做：听到“老师说”才做。",
-         "prompt_pinyin": "Tīng yi tīng, gēnzhe zuò: tīng dào “lǎoshī shuō” cái zuò.",
+         "prompt_pinyin": "Tīng yi tīng, gēnzhe zuò: tīngdào “lǎoshī shuō” cái zuò.",
          "prompt_en": "Simon says. Do the action only when your teacher starts with 老师说. Then a child leads.",
          "script_zh": [
           "老师说：摸摸头！",
@@ -8560,10 +8560,75 @@
          "stream": "core",
          "purpose": "RL",
          "skill": "听说",
-         "response_ui": "none"
+         "response_ui": "none",
+         "options_en": [
+          "clap your hands",
+          "touch your nose",
+          "hand up",
+          "wiggle your feet",
+          "touch your head",
+          "point to your ears"
+         ]
         },
         {
          "n": 2,
+         "kind": "match",
+         "label_zh": "用什么做",
+         "prompt_zh": "我们的身体能做什么？看图，连一连。",
+         "prompt_pinyin": "Wǒmen de shēntǐ néng zuò shénme? Kàn tú, lián yi lián.",
+         "prompt_en": "What can our body do? Look at the pictures and match each part to what it does.",
+         "pairs": [
+          {
+           "left": "眼睛",
+           "left_pinyin": "yǎnjing",
+           "icon": "eye",
+           "right": "看 kàn · look"
+          },
+          {
+           "left": "耳朵",
+           "left_pinyin": "ěrduo",
+           "icon": "ear",
+           "right": "听 tīng · listen"
+          },
+          {
+           "left": "嘴",
+           "left_pinyin": "zuǐ",
+           "icon": "mouth",
+           "right": "说 shuō · speak"
+          },
+          {
+           "left": "手",
+           "left_pinyin": "shǒu",
+           "icon": "hand",
+           "right": "写 xiě · write"
+          },
+          {
+           "left": "脚",
+           "left_pinyin": "jiǎo",
+           "icon": "foot",
+           "right": "走 zǒu · walk"
+          }
+         ],
+         "answer": "as listed",
+         "answer_note": {
+          "zh": "第一次来的同学也能做第一题和第二题。连好，老师说“眼睛”，大家说“看！”，指一指眼睛。“看”的上面是“手”，下面是“目”。",
+          "en": "A child on a first visit can do items 1 and 2 with no earlier characters: the pictures, the Pinyin and the English carry them. Once matched, play call and response: the teacher says 眼睛 and the class says 看！ and points to their eyes. Point out that 看 is a hand (手) above an eye (目): shading your eyes to look."
+         },
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写",
+         "response_ui": "none",
+         "solo": true,
+         "order": [
+          1,
+          3,
+          0,
+          4,
+          2
+         ]
+        },
+        {
+         "n": 3,
          "kind": "match",
          "label_zh": "连一连",
          "prompt_zh": "这些字以前是图画。看一看图片，再把字和意思连起来。",
@@ -8603,15 +8668,24 @@
          "stream": "core",
          "purpose": "RC",
          "skill": "读写",
-         "response_ui": "none"
+         "response_ui": "none",
+         "solo": true,
+         "order": [
+          4,
+          5,
+          0,
+          1,
+          2,
+          3
+         ]
         },
         {
-         "n": 3,
+         "n": 4,
          "kind": "fill_blank",
          "label_zh": "数笔画，写一写",
          "prompt_zh": "看字卡上的笔顺，数一数：“头、手、大、小、长、很、什、么、们”，每个字有几画？在田字格里写一写，每个字写一次。",
          "prompt_pinyin": "Kàn zìkǎ shàng de bǐshùn, shǔ yi shǔ: “tóu, shǒu, dà, xiǎo, cháng, hěn, shén, me, men”, měi gè zì yǒu jǐ huà? Zài tiánzìgé lǐ xiě yi xiě, měi gè zì xiě yí cì.",
-         "prompt_en": "Look at the stroke numbers on the character cards. How many strokes does each of the nine characters have? Write each one once, in the right row.",
+         "prompt_en": "Look at the stroke numbers on the character cards at the start of this unit. How many strokes does each of the nine characters have? Write each one once, in the right row.",
          "stem_zh": [
           "三画：＿＿ ＿＿ ＿＿",
           "四画：＿＿ ＿＿ ＿＿",
@@ -8652,15 +8726,16 @@
           "很",
           "什么",
           "们"
-         ]
+         ],
+         "solo": true
         },
         {
-         "n": 4,
+         "n": 5,
          "kind": "fill_blank",
          "label_zh": "填一个字",
-         "prompt_zh": "填一填：头、手、大、小、长、很（每个用一次）",
-         "prompt_pinyin": "Tián yi tián: tóu, shǒu, dà, xiǎo, cháng, hěn (měi gè yòng yí cì)",
-         "prompt_en": "Fill each blank with 头, 手, 大, 小, 长 or 很. Use each one once. Then read the sentences aloud.",
+         "prompt_zh": "填一填：头、手、大、小、长、很（每个字用一次）",
+         "prompt_pinyin": "Tián yi tián: tóu, shǒu, dà, xiǎo, cháng, hěn (měi gè zì yòng yí cì)",
+         "prompt_en": "Fill each blank with 头, 手, 大, 小, 长 or 很. Use each one once. Then read the sentences to yourself.",
          "stem_zh": [
           "我天天洗＿＿。",
           "小红的＿＿发又长又黑。",
@@ -8700,10 +8775,11 @@
           "小",
           "长",
           "很"
-         ]
+         ],
+         "solo": true
         },
         {
-         "n": 5,
+         "n": 6,
          "kind": "choose",
          "label_zh": "选一选",
          "prompt_zh": "选一选，写字母：“目”就是什么？",
@@ -8743,56 +8819,18 @@
           "zh": "“目、足、耳、口”都是一个字；平时说话常说“眼睛、脚、耳朵、嘴”。“眼睛”“耳朵”是两个字（双音节词）。",
           "en": "目, 足, 耳 and 口 are the old single characters; in everyday speech we say 眼睛, 脚, 耳朵 and 嘴. 眼睛 and 耳朵 have two syllables. Ask: which everyday words have two syllables?"
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "RM",
          "skill": "读写",
-         "response_ui": "none"
-        },
-        {
-         "n": 6,
-         "kind": "match",
-         "label_zh": "用什么做",
-         "prompt_zh": "连一连：用什么，做什么？",
-         "prompt_pinyin": "Lián yi lián: yòng shénme, zuò shénme?",
-         "prompt_en": "What do we use to do it? Match each body part to an action. Act it out as you say it: 眼睛，看！",
-         "pairs": [
-          {
-           "left": "眼睛",
-           "right": "看 kàn"
-          },
-          {
-           "left": "耳朵",
-           "right": "听 tīng"
-          },
-          {
-           "left": "嘴",
-           "right": "说 shuō"
-          },
-          {
-           "left": "手",
-           "right": "写 xiě"
-          },
-          {
-           "left": "脚",
-           "right": "走 zǒu"
-          }
-         ],
-         "answer": "as listed",
-         "answer_note": {
-          "zh": "连好，老师说“眼睛”，大家说“看！”，指一指眼睛。“看”的上面是“手”，下面是“目”。",
-          "en": "Once matched, play call and response: the teacher says 眼睛 and the class says 看！ and points to their eyes. Point out that 看 is a hand (手) above an eye (目): shading your eyes to look."
-         },
-         "stream": "core",
-         "purpose": "RM",
-         "skill": "读写",
-         "response_ui": "none"
+         "response_ui": "none",
+         "solo": true
         },
         {
          "n": 7,
          "kind": "choose",
          "label_zh": "猜一猜",
-         "prompt_zh": "读一读，猜一猜：是什么？写字母。",
-         "prompt_pinyin": "Dú yi dú, cāi yi cāi: shì shénme? Xiě zìmǔ.",
+         "prompt_zh": "读一读，猜一猜：是身体的哪一部分？写字母。",
+         "prompt_pinyin": "Dú yi dú, cāi yi cāi: shì shēntǐ de nǎ yí bùfen? Xiě zìmǔ.",
          "prompt_en": "Read each riddle, choose the body word that solves it and write its letter. Then point to it on yourself.",
          "stem_zh": [
           "左一只，右一只，能听不能看：＿＿。",
@@ -8842,8 +8880,8 @@
          "n": 8,
          "kind": "write_sentence",
          "label_zh": "写谜语",
-         "prompt_zh": "自己写两个谜语，答案是身体上的。把整句写在格子里，再请同学猜一猜。第一个是例子（答案是牙），不用抄。",
-         "prompt_pinyin": "Zìjǐ xiě liǎng gè míyǔ, dá'àn shì shēntǐ shàng de. Bǎ zhěng jù xiě zài gézi lǐ, zài qǐng tóngxué cāi yi cāi. Dì-yī gè shì lìzi (dá'àn shì yá), búyòng chāo.",
+         "prompt_zh": "自己写两个谜语，答案是身体的一部分。把整句写在格子里，再请同学猜一猜。第一个是例子（答案是牙），不用抄。",
+         "prompt_pinyin": "Zìjǐ xiě liǎng gè míyǔ, dá'àn shì shēntǐ de yí bùfen. Bǎ zhěng jù xiě zài gézi lǐ, zài qǐng tóngxué cāi yi cāi. Dì-yī gè shì lìzi (dá'àn shì yá), búyòng chāo.",
          "prompt_en": "Write two riddles of your own. The answer must be a part of the body. Write the whole riddle in the boxes, then ask a classmate to guess. Number 1 is the example (the answer is teeth); do not copy it.",
          "stem_zh": [
           "我很小，也很白。我是什么？",
@@ -8865,7 +8903,7 @@
           "zh": "答案可以不一样。第二个说的可以是头发，第三个可以是脚。“也”看着抄。想写颜色的同学，可以写拼音。",
           "en": "Sample answers: riddle 2 could be hair, riddle 3 feet. Children write the whole riddle, then read it to a partner, who guesses. More than one guess can be right: ask the writer. 也 is copied from the line; a colour may be written in Pinyin."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "WS",
          "skill": "读写",
          "response_ui": "grid",
@@ -8883,9 +8921,9 @@
          "n": 9,
          "kind": "fill_blank",
          "label_zh": "填一填",
-         "prompt_zh": "数一数，从这三个字里选一个抄一抄：张、只、个。",
-         "prompt_pinyin": "Shǔ yi shǔ, cóng zhè sān gè zì lǐ xuǎn yí gè chāo yi chāo: zhāng, zhī, gè.",
-         "prompt_en": "Count the body parts in the picture. Choose 张, 只 or 个 for each one and copy it into the box.",
+         "prompt_zh": "看图，想一想课文里怎么说，选一个字抄一抄：只（用两次）、个（用两次）、张（用一次）。",
+         "prompt_pinyin": "Kàn tú, xiǎng yi xiǎng kèwén lǐ zěnme shuō, xuǎn yí gè zì chāo yi chāo: zhī (yòng liǎng cì), gè (yòng liǎng cì), zhāng (yòng yí cì).",
+         "prompt_en": "Look at the picture and remember how the text says it. Copy one character into each box: 只 twice, 个 twice and 张 once.",
          "stem_zh": [
           "我有两＿＿手。",
           "我有一＿＿头。",
@@ -8908,14 +8946,15 @@
           "个"
          ],
          "answer_note": {
-          "zh": "手、脚、眼睛、耳朵都是成对的，用“只”；嘴用“张”；头、鼻子用“个”。拼音里的“一”写成 yī，不提示答案；填好以后读 yí gè、yì zhāng。",
-          "en": "Paired body parts (hands, feet, eyes, ears) take 只; a mouth takes 张; a head and a nose take 个. The Pinyin under the blanks prints 一 as yī so that its tone does not give the measure word away; once the word is in, read it yí gè, yì zhāng."
+          "zh": "手、脚、眼睛、耳朵都是成对的，用“只”；嘴用“张”；头、鼻子用“个”。拼音里的“一”写成 yī，不提示答案；填好以后读 yí gè、yì zhāng。有人也说“一只鼻子”；这一课用课文里的“一个鼻子”。",
+          "en": "Paired body parts (hands, feet, eyes, ears) take 只; a mouth takes 张; a head and a nose take 个. The Pinyin under the blanks prints 一 as yī so that its tone does not give the measure word away; once the word is in, read it yí gè, yì zhāng. Some speakers say 一只鼻子; here it is 一个鼻子, as in the text."
          },
          "stream": "core",
          "purpose": "FG",
          "skill": "读写",
          "response_ui": "blank",
-         "must_write": []
+         "must_write": [],
+         "solo": true
         },
         {
          "n": 10,
@@ -8964,7 +9003,8 @@
           "大",
           "小",
           "长"
-         ]
+         ],
+         "solo": true
         },
         {
          "n": 11,
@@ -8976,12 +9016,14 @@
          "questions_zh": [
           "你用左手写字，还是用右手写字？",
           "我用右手。你呢？",
-          "我用左手，我们不一样！"
+          "我用左手，我们不一样！",
+          "我也用右手，我们一样！"
          ],
          "questions_pinyin": [
           "Nǐ yòng zuǒshǒu xiě zì, háishi yòng yòushǒu xiě zì?",
           "Wǒ yòng yòushǒu. Nǐ ne?",
-          "Wǒ yòng zuǒshǒu, wǒmen bù yíyàng!"
+          "Wǒ yòng zuǒshǒu, wǒmen bù yíyàng!",
+          "Wǒ yě yòng yòushǒu, wǒmen yíyàng!"
          ],
          "answer": [
           "我用右手写字。你呢？",
@@ -9019,13 +9061,14 @@
           "zh": "看着自己的一只手画，画得小一点。画好了，跟同学比一比，说一说：“我的手大，你的手小。”",
           "en": "Children look at the hand they do not write with and draw it a little smaller than life. Right-handers draw and write 左手, left-handers 右手. 心 is the heart, 手心 the palm: the heart of the hand."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "DL",
          "skill": "读写",
          "response_ui": "none",
          "must_write": [
           "手"
-         ]
+         ],
+         "solo": true
         },
         {
          "n": 13,
@@ -9033,7 +9076,7 @@
          "label_zh": "说的是谁",
          "prompt_zh": "听一听，选一选：老师说的是谁？一共三个人。（小明是明明的弟弟。）",
          "prompt_pinyin": "Tīng yi tīng, xuǎn yi xuǎn: lǎoshī shuō de shì shéi? Yígòng sān gè rén. (Xiǎomíng shì Míngming de dìdi.)",
-         "prompt_en": "Your teacher describes three people, one after another. Listen and tick who it is each time. Xiaoming is Mingming's little brother.",
+         "prompt_en": "Your teacher describes three people, one after another. Listen and tick who it is each time. Xiaoming is Mingming's little brother. You can see Mingming and Xiaohong in the picture beside the text.",
          "script_zh": [
           "她的头发又长又黑。她对明明说：“你的手真大！”",
           "他的头发不长。他能用左手画画。",
@@ -9104,7 +9147,7 @@
           "你家有几口人？"
          ],
          "answer_note": {
-          "zh": "“这”和“只眼睛”看着答案抄。中文的问题里，“什么”“几”就站在答案的地方。",
+          "zh": "“这”和“只眼睛”看着答案抄。中文的问题里，“什么”“几”就站在答案的地方。第二个也可以写“你叫什么名字？”，第三个也可以写“这是谁的手？”",
           "en": "这 and 只眼睛 are copied from the answers. Point out that the word order does not change: 什么 and 几 stand exactly where the answer stands (我叫明明 / 你叫什么). In English 'what' jumps to the front. For number 3, 这是谁的手？ is right too."
          },
          "stream": "core",
@@ -9206,9 +9249,9 @@
          "n": 17,
          "kind": "true_false",
          "label_zh": "对不对",
-         "prompt_zh": "读一读，选一选：对 / 不对。不对的，说一说怎么改。",
-         "prompt_pinyin": "Dú yi dú, xuǎn yi xuǎn: duì / bú duì. Bú duì de, shuō yi shuō zěnme gǎi.",
-         "prompt_en": "Some of these sentences are silly! Choose 对 (true) or 不对 (false). Then say each silly one the right way.",
+         "prompt_zh": "读一读，选一选：对 / 不对。不对的，想一想怎么改。",
+         "prompt_pinyin": "Dú yi dú, xuǎn yi xuǎn: duì / bú duì. Bú duì de, xiǎng yi xiǎng zěnme gǎi.",
+         "prompt_en": "Some of these sentences are silly! Choose 对 (true) or 不对 (false). Then think how to put each silly one right.",
          "stem_zh": [
           "我们用耳朵看，用眼睛听。",
           "心在身体里面，我们看不见。",
@@ -9245,10 +9288,11 @@
           "zh": "第一句：用眼睛看，用耳朵听。第三句：用手刷牙。第五句：大人的脚大，我们的脚小。第六句：小狗的身上有毛。",
           "en": "Sentence 1: 用眼睛看，用耳朵听. Sentence 3: we brush with a hand (用右手 or 用左手). Sentence 5: 大人的脚大，我们的脚小. Sentence 6: 小狗的身上有毛. Children enjoy acting out the silly version before they put it right."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "UR",
          "skill": "读写",
-         "response_ui": "none"
+         "response_ui": "none",
+         "solo": true
         },
         {
          "n": 18,
@@ -9285,8 +9329,8 @@
          "n": 19,
          "kind": "write_sentence",
          "label_zh": "比一比，写一写",
-         "prompt_zh": "第一句是例子，不用抄。想一想第十八题，写第二、第三句；再想一想家里人，写第四句。把整句写在格子里。第三句可以用“一样大”“一样长”。“头发、脚”可以看着抄。",
-         "prompt_pinyin": "Dì-yī jù shì lìzi, búyòng chāo. Xiǎng yi xiǎng dì-shíbā tí, xiě dì-èr, dì-sān jù; zài xiǎng yi xiǎng jiā lǐ rén, xiě dì-sì jù. Bǎ zhěng jù xiě zài gézi lǐ. Dì-sān jù kěyǐ yòng “yíyàng dà” “yíyàng cháng”. “Tóufa, jiǎo” kěyǐ kànzhe chāo.",
+         "prompt_zh": "第一句是例子，不用抄。想一想第十八题，写第二、第三句；再想一想家里人，写第四句。把整句写在格子里。第三句可以用“一样大”或“一样长”。“头发、脚”可以看着抄。",
+         "prompt_pinyin": "Dì-yī jù shì lìzi, búyòng chāo. Xiǎng yi xiǎng dì-shíbā tí, xiě dì-èr, dì-sān jù; zài xiǎng yi xiǎng jiā lǐ rén, xiě dì-sì jù. Bǎ zhěng jù xiě zài gézi lǐ. Dì-sān jù kěyǐ yòng “yíyàng dà” huò “yíyàng cháng”. “Tóufa, jiǎo” kěyǐ kànzhe chāo.",
          "prompt_en": "Sentence 1 is the example; do not copy it. Write sentences 2 and 3 about you and your partner from item 18, and sentence 4 about you and someone at home. Write each whole sentence in the boxes. For sentence 3 you can use 一样大 (the same size) or 一样长 (the same length). You may copy 头发 (hair) and 脚 (feet).",
          "stem_zh": [
           "我的手大，你的手小。",
@@ -9355,7 +9399,7 @@
           "zh": "答案可以不一样。几个同学排好队，医生说“请下一位！”，下一个人再过来。医生也可以说“天天洗手”“小心一点”。",
           "en": "Sample answers. A few children queue; the doctor calls 请下一位！ for each one (位 is the polite way to count people). Other advice children can give: 天天洗手, 小心一点."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "SI",
          "skill": "听说",
          "response_ui": "none"
@@ -9366,9 +9410,9 @@
          "label_zh": "读一读，画一画",
          "prompt_zh": "读一读，把大头画出来，再回答问题。",
          "prompt_pinyin": "Dú yi dú, bǎ Dàtóu huà chūlai, zài huídá wèntí.",
-         "prompt_en": "Read about Datou (Big Head), the class puppet. Draw him, then answer the questions.",
-         "stem_zh": "这是大头。他的头很大，头发不长。他有三只眼睛，还有两只大耳朵。他的鼻子很长，嘴很小。他有四只手，可是只有一只脚。",
-         "stem_pinyin": "Zhè shì Dàtóu. Tā de tóu hěn dà, tóufa bù cháng. Tā yǒu sān zhī yǎnjing, hái yǒu liǎng zhī dà ěrduo. Tā de bízi hěn cháng, zuǐ hěn xiǎo. Tā yǒu sì zhī shǒu, kěshì zhǐyǒu yì zhī jiǎo.",
+         "prompt_en": "Read about Datou (Big Head), the class puppet. Draw him in colour, then answer the questions.",
+         "stem_zh": "这是大头。他的头很大，头发不长。他有三只眼睛，还有两只大耳朵。他的鼻子很长，嘴很小。他身上的毛是红色的。他有四只手，可是只有一只脚。",
+         "stem_pinyin": "Zhè shì Dàtóu. Tā de tóu hěn dà, tóufa bù cháng. Tā yǒu sān zhī yǎnjing, hái yǒu liǎng zhī dà ěrduo. Tā de bízi hěn cháng, zuǐ hěn xiǎo. Tā shēnshang de máo shì hóngsè de. Tā yǒu sì zhī shǒu, kěshì zhǐyǒu yì zhī jiǎo.",
          "questions_zh": [
           "他叫什么？",
           "大头有几只眼睛？",
@@ -9439,8 +9483,8 @@
          "n": 23,
          "kind": "draw_label",
          "label_zh": "画一画",
-         "prompt_zh": "画一个有颜色的小怪物，先别给同学看。自己写上“头”和“手”，别的看着抄。",
-         "prompt_pinyin": "Huà yí gè yǒu yánsè de xiǎo guàiwu, xiān bié gěi tóngxué kàn. Zìjǐ xiě shàng “tóu” hé “shǒu”, biéde kànzhe chāo.",
+         "prompt_zh": "画一个小怪物，画上颜色，先别给同学看。自己写上“头”和“手”，别的看着抄。",
+         "prompt_pinyin": "Huà yí gè xiǎo guàiwu, huà shàng yánsè, xiān bié gěi tóngxué kàn. Zìjǐ xiě shàng “tóu” hé “shǒu”, biéde kànzhe chāo.",
          "prompt_en": "Draw a secret creature: any number of heads, eyes, ears and hands. Colour it in, and do not show your partner yet! Label its parts. Write 头 and 手 on your own; copy the others from the box.",
          "stem_zh": [
           "眼睛　耳朵　嘴　头发"
@@ -9462,7 +9506,8 @@
          ],
          "stem_pinyin": [
           "yǎnjing　ěrduo　zuǐ　tóufa"
-         ]
+         ],
+         "solo": true
         },
         {
          "n": 24,
@@ -9487,7 +9532,7 @@
           "zh": "答案可以不一样，要和第二十三题的画一样。“个、只、不、两”看着抄。名字可以用“大、小、长、头、手”自己起。",
           "en": "Sample answers; what is written must match the drawing in item 23. 个, 只, 不 and 两 are copied from the lines. Children can make a name from the unit's characters: 大手, 小头, 长手."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "WS",
          "skill": "读写",
          "follows": 23,
@@ -9512,7 +9557,8 @@
           "大",
           "小",
           "长"
-         ]
+         ],
+         "solo": true
         },
         {
          "n": 25,
@@ -9520,7 +9566,7 @@
          "label_zh": "我说你画",
          "prompt_zh": "背对背：看着第二十三题的画，说一说你的小怪物。同学听了，画在本子上。",
          "prompt_pinyin": "Bèi duì bèi: kànzhe dì-èrshísān tí de huà, shuō yi shuō nǐ de xiǎo guàiwu. Tóngxué tīng le, huà zài běnzi shàng.",
-         "prompt_en": "Describe and draw. Sit back to back. Look at your drawing in item 23 (your sentences in item 24 can help) and describe your creature in four or five sentences. Your partner draws it in an exercise book and may ask 几只？ or 什么颜色？ once. Compare the two drawings, then swap.",
+         "prompt_en": "Describe and draw. Sit back to back. Look at your drawing in item 23 (if you did item 24, your sentences can help) and describe your creature in four or five sentences. Your partner draws it in an exercise book and may ask 几只？ or 什么颜色？ once. Compare the two drawings, then swap.",
          "stem_zh": [
           "他有＿只眼睛。",
           "他的耳朵很＿＿。",
@@ -10198,7 +10244,7 @@
          "choice": true,
          "prompt_zh": "用“颜、毛、位、只、耳”里的一个字写一句话，写在下面。",
          "prompt_pinyin": "Yòng “yán, máo, wèi, zhī, ěr” lǐ de yí gè zì xiě yí jù huà, xiě zài xiàmiàn.",
-         "prompt_en": "Choose one of 颜, 毛, 位, 只 and 耳 and write a sentence with it, in the space below. Use Pinyin for any other character you need.",
+         "prompt_en": "Choose one of 颜, 毛, 位, 只 and 耳 and write a sentence with it, in the white space under this box. Use Pinyin for any other character you need.",
          "answer": [
           "我有两只手。",
           "你的头发是什么颜色的？"

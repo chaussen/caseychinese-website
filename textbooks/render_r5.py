@@ -44,10 +44,13 @@ def student_pairs(item):
     if len(pairs) < 2:
         return pairs
     rights = [x.get('right', '') for x in pairs]
+    more = [{k: x[k] for k in ('icon', 'left_pinyin') if k in x} for x in pairs]
+    if item.get('order'):          # set by hand (the meanings of a picture match follow its pictures)
+        return [{'left': x.get('left', ''), 'right': rights[o], **m} for x, o, m in zip(pairs, item['order'], more)]
     rng = random.Random(f'cfcs-r6-{CURRENT_BAND[0]}-{CURRENT_UNIT[0]}-{item.get("n")}')
     offset = rng.randrange(1, len(rights))
     rotated = rights[offset:] + rights[:offset]
-    return [{'left': x.get('left', ''), 'right': r} for x, r in zip(pairs, rotated)]
+    return [{'left': x.get('left', ''), 'right': r, **m} for x, r, m in zip(pairs, rotated, more)]
 
 def esc(s):
     return html.escape(str(s if s is not None else ''))
@@ -468,6 +471,13 @@ PURPOSE_EN = {
 }
 
 
+def level_zh(i, items):
+    """核心 / 拓展; in a unit with the level marks of hand-off 28 (some item has solo): 必学 / 选做."""
+    if any(x.get('solo') for x in items):
+        return '选做' if i.get('stream') == 'L' else '必学'
+    return STREAM_ZH.get(i.get('stream', ''), i.get('stream', ''))
+
+
 def purpose_line(item):
     code = item.get('purpose')
     if not code:
@@ -487,14 +497,15 @@ def line_with_py(mark, zh, py):
 
 def render_exercises(b):
     out = [h('h2', '练习 / Exercises')]
-    for i in b.get('items', []):
+    items = b.get('items', [])
+    for i in items:
         out.append(f'<div class="ex" data-ex="{esc(i.get("n",""))}">')
         label = i.get('label_zh') or KIND_ZH.get(i.get('kind', ''), i.get('kind', ''))
-        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)} · {esc(STREAM_ZH.get(i.get("stream",""), i.get("stream","")))} · <span class="skill">{esc(skill_of(i))}</span></div>')
+        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)} · {esc(level_zh(i, items))} · <span class="skill">{esc(skill_of(i))}</span>{" · 可以自己做" if i.get("solo") else ""}</div>')
         out.append(zh_block(i.get('prompt_zh',''), i.get('prompt_pinyin')) + p(i.get('prompt_en',''), 'en'))
         if i.get('must_write'):
             # writing table V3: what the child writes from memory; the rest may be copied or written in Pinyin
-            out.append(zh_block('自己写：' + ' '.join(i['must_write'])) + p('Write these yourself. Copy the others from the page, or use Pinyin.', 'en'))
+            out.append(zh_block('不看书写：' + ' '.join(i['must_write'])) + p('Write these from memory. Copy the others from the page, or use Pinyin.', 'en'))
         if i.get('stem_zh'):
             stems = i['stem_zh'] if isinstance(i['stem_zh'], list) else [i['stem_zh']]
             spy = i.get('stem_pinyin') or []
@@ -537,13 +548,15 @@ def render_exercises(b):
             tiles = []
             for k, x in enumerate(i['options']):
                 sub = f'<span class="cpy">{esc(opy[k])}</span>' if k < len(opy) and opy[k] else ''
+                if k < len(i.get('options_en') or []):
+                    sub += f' <span class="en">{esc(i["options_en"][k])}</span>'
                 tiles.append(f'<span class="opt">{han(x, opy[k] if k < len(opy) else None)}{sub}</span>')
             out.append('<div class="opts">' + ''.join(tiles) + '</div>')
         if i.get('kind') == 'draw_label':
             out.append('<div class="drawbox"></div><div class="wline"></div>')
         if i.get('pairs'):
             rows = i['pairs'] if TEACHER[0] else student_pairs(i)
-            out.append(table(['', ''], [[esc(x.get('left','')), esc(x.get('right',''))] for x in rows]))
+            out.append(table(['', ''], [[esc(' '.join(y for y in (x.get('left', ''), x.get('left_pinyin')) if y)), esc(x.get('right',''))] for x in rows]))
         # The listening script and every marking field live only in the teacher
         # edition's answer key. Printing them under an item leaks the item.
         out.append('</div>')

@@ -357,3 +357,13 @@ Only B1U4 follows the new table. Working file: `_archive/run13_b1u4_trial/patch_
 - A printed 自己写 line names what a writing task asks for from memory. The 小测 does not print it, because it would give the answers away.
 
 Checks that fail only because the other 31 units still follow the old table: `validate_governance.py` Book 2 (很 still has a card in B2U8), `promotion_check.py` P11 twice (the Book 1 front matter still says 122 recognise characters; it is 124 now). Characters V3 teaches to write earlier than the book does today, printed to copy in B1U4: 不 也 个.
+
+### Version 2, the same evening: level marks and three Saturdays (sample for hand-off 28, UNSIGNED)
+
+Working file: `_archive/run13_b1u4_trial/patch_b1u4_v2.py` (run once on `ee607ae`). For John to confirm or change:
+
+- 必学 19, 选做 6 (items 6, 8, 12, 17, 20, 24), pencil 11 (2, 3, 4, 5, 6, 9, 10, 12, 17, 23, 24). The picture match of body parts is now item 2; items 7 to 25 keep their numbers.
+- Changed from the plan's split: 25 (describe and draw) is 必学, because it is the only longer speaking task and the self-check asks for it; 24 (open writing) is 选做 instead. 17 and 24 also carry the pencil.
+- 身体 stood only in two exercises that are 选做 now, 毛 only in one: 身体 is in the instructions of items 2 and 7, 毛 in the reading of item 21.
+- The pencil means one thing in such a unit, so 读写 has the book icon there and the 自己写 line reads 不看书写.
+- Open: the picture of item 16 (手足) shows a grown brother with a toddler, and a fresh reader took them for father and child; a redraw with two boys nearer in age would help.

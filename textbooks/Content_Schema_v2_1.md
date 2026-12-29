@@ -225,3 +225,15 @@ A unit follows this section once it is listed in `writing_table_v3.units` of `ch
 | `pinyin_ok` | writing tasks | Pinyin is accepted for characters outside `must_write` |
 
 `unit_test` (小测) is the thirteenth and last block of such a unit: `title_zh`, `title_en`, `note`, `parts[]` with `n`, `kind`, `skill`, the prompt fields and, by kind, `words` (`pinyin_write`), `cues` (`write_sentences`, printed in Pinyin and English only), `rows` and `script_zh` (`listen_circle`), `pairs` and `order` (`read_match`), nothing (`choice_write`, last). `new_page: true` opens the second page, so that the characters printed there do not give the first page's answers away. `script_zh` and `answer` print only in the teacher's key.
+
+**Level marks (hand-off 28, §3; version 2 of the B1U4 trial, not signed yet).** Exercises of such a unit also carry:
+
+| Field | Purpose |
+|---|---|
+| `stream: "L"` | 选做: an open blue-green number and the 选做 label. Every other exercise is 必学: a filled red number |
+| `solo: true` | a pencil under the number: a child can do it quietly, without the teacher or a partner |
+| `pairs[].icon`, `pairs[].left_pinyin` | the small drawing and the reading beside a word, for the picture match that a child on a first visit can do |
+| `options_en` | the English under each option tile, for the same child |
+| `order` | the right-hand column of a match in a fixed order (indexes into `pairs`), where it must follow a picture |
+
+`level_marks_check.py` holds the rules; the split and its reasons stand in `vcaa/units/bNuNN.json`, `level_marks`.
