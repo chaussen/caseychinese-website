@@ -76,7 +76,7 @@ def join(syllables):
     s = syllables[0]
     for x in syllables[1:]:
         s += ("'" if x[:1].lower() in 'aāáǎàoōóǒòeēéěè' else '') + x
-    return s
+    return s.replace('ánglǎoshī', 'áng lǎoshī')          # 王老师: a surname and a title, two words, as the books write it
 
 
 @functools.lru_cache(maxsize=None)

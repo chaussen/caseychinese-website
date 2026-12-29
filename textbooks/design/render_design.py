@@ -40,7 +40,10 @@ sys.path.insert(0, TB)
 import render_r5 as r5                      # noqa: E402  (helpers only; never modified)
 from pinyin_align import align              # noqa: E402
 from page_readings import COMPONENTS        # noqa: E402
+import page_ruby                            # noqa: E402
 from page_ruby import PageRuby, covered, join, pinyin_line, radical_name, words      # noqa: E402
+
+page_ruby.NAMES.add('中文')          # Zhōngwén, as the books' own lines write it
 
 NBSP = '\u00a0'
 
@@ -961,7 +964,9 @@ def some_pinyin(text):
         for i in range(a, b):
             if not nd[i]:
                 continue
-            if prev == i - 1 and nd[i][:1].lower() in 'aāáǎàoōóǒòeēéěè':
+            if prev == i - 1 and text[a:b] == '王老师' and i == a + 1:
+                py += ' '                          # a surname and a title: two pinyin words, as the books write them
+            elif prev == i - 1 and nd[i][:1].lower() in 'aāáǎàoōóǒòeēéěè':
                 py += "'"
             al.append((i, len(py), len(py) + len(nd[i])))
             py += nd[i]
@@ -1658,8 +1663,11 @@ def say_table(sp):
                        for i in range(0, len(cs), 2))
     if three:
         # three prompts in one row, so the review and its 读写 task stay on the unit's opening page
+        # each column as wide as its prompt needs, so no prompt runs to a line more than its neighbours and the row is low
+        ln = [hanlen(s.get('zh')) + (5 if not k else 0) for k, s in enumerate(sp)]
+        ws = [max(26.0, min(44.0, 100 * x / sum(ln))) for x in ln]
         return ('<div class="keepgrp"><table class="say-t say-3"><tr>'
-                + ''.join(f'<td>{c}</td>' for c in cells) + '</tr></table></div>')
+                + ''.join(f'<td style="width:{100 * w / sum(ws):.1f}%">{c}</td>' for c, w in zip(cells, ws)) + '</tr></table></div>')
     first = f'<div class="keepgrp">{pill("听说")}<table class="say-t">{rows(cells[:2])}</table></div>'
     return first + (f'<table class="say-t">{rows(cells[2:])}</table>' if len(cells) > 2 else '')
 
@@ -1852,7 +1860,7 @@ def b_vocab(b, u):
         out.append(keep(head, 36 if S('ruby') else 30))      # at least three grid rows under the header (L3)
     # L3 (layout review 2): the words sit in grid rows (a page breaks only between rows, and the last row
     # never stands alone at a page head), not in CSS columns, which left one row alone overleaf
-    grid = ''.join('<tr>' + ''.join(f'<td>{x}</td>' for x in rows[i:i + cols]) + '<td></td>' * (cols - len(rows[i:i + cols])) + '</tr>'
+    grid = ''.join(f'<tr{" class=vz" if (i // cols) % 2 == 0 else ""}>' + ''.join(f'<td>{x}</td>' for x in rows[i:i + cols]) + '<td></td>' * (cols - len(rows[i:i + cols])) + '</tr>'
                    for i in range(0, len(rows), cols))
     out.append(f'<table class="vocab vc{cols}">{grid}</table>')
     return ''.join(out)
@@ -1932,6 +1940,11 @@ def b_text(b, u):
         out.append(zh(st['zh'], P(st.get('pinyin')), S('body') - 1, cls='setting-zh'))
     if st.get('en'):
         out.append(en(st['en'], 'setting-en'))
+    # by eye (plan_seeds.json): the title and setting stand beside the scene, and the first turn starts below it,
+    # at full width (on the next page if need be)
+    below = b.get('form') == 'dialogue' and scene and not k_pic and plan(f'tclear-{n}')
+    if below:
+        out.append('<div class="clear brk-ok"></div>')
     if b.get('form') == 'dialogue':
         turns = b.get('turns') or []
         gr = speaker_grounds(turns)
@@ -1942,13 +1955,18 @@ def b_text(b, u):
             sp = t.get('speaker_zh', '')
             line = zh(t.get('line_zh'), t.get('line_pinyin') if show_py else None, S('text'), cls='tline')
             if S('ruby'):
+                # the turn beside the scene is set to the width left of it (its tint never runs under the picture),
+                # and the next one starts below the picture
+                beside = scene and not below and (k_pic or 1)
+                mr = f';margin-right:{sum(G["IMAGES"][p]["print_size_mm"][0] for p in scene) + 5}mm' if beside == tk else ''
+                clr = ' style="clear:both"' if beside and beside == tk - 1 else ''
                 av = G['SPEAKER_IMG'].get(sp)
                 chip = fig(av) if av else ''
                 bg, ring = gr.get(sp, (NEUTRAL['paper2'], NEUTRAL['rule']))
                 bord = f';border:.75pt solid {ring}' if ring != 'none' else ''
                 name = zh(sp, t.get('speaker_pinyin'), S('speaker'), cls='spk-zh', tag='div')
-                rows.append(f'<div class="turn" id="t{n}-{tk}"><div class="spk">{chip}{name}</div>'
-                            f'<div class="tb" style="background:{bg}{bord}">{line}</div></div>')
+                rows.append(f'<div class="turn" id="t{n}-{tk}"{clr}><div class="spk">{chip}{name}</div>'
+                            f'<div class="tb" style="background:{bg}{bord}{mr}">{line}</div></div>')
             else:
                 rows.append(f'<div class="turn turn-s" id="t{n}-{tk}"><div class="spk"><div class="spk-zh hz {kcls(S("speaker"))}" lang="zh-Hans">{esc(sp)}</div></div>'
                             f'<div class="tb-s">{line}</div></div>')
@@ -1988,6 +2006,8 @@ def bxc(key):
     reopened at the head with its own top edge (box-decoration-break: clone), and the running head
     of the next page says 续 (L4, L15)."""
     h = mh(key)
+    if plan('brk-' + key) == 1:          # by eye (plan_seeds.json)
+        return 'bx-break'
     return 'bx-keep' if h is not None and h < HALF_PAGE else 'bx-break'
 
 
@@ -2799,10 +2819,8 @@ SPACES = {1: [
     (3, 'ask_answer', '画一张颜色表', 'tally', (6, 1)),
     (4, 'ask_answer', '画一张表：左手、右手', 'tally', (2, 1)),
     (4, 'read_answer', '把大头画出来', 'box', 62),
-    (5, 'write_paragraph', '把动物画在下面', 'box', 50),
-    (6, 'listen_answer', '早饭、午饭、晚饭', 'nbox', None),
+    (6, 'listen_answer', '早饭的写 1', 'nbox', None),
     (7, 'listen_answer', '大家在哪里找课本', 'nbox', None),
-    (7, 'ask_answer', '画在书包里', 'bag', None),
 ]}
 BAG = ('<svg class="bag" viewBox="0 0 170 130" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" '
        'stroke-linejoin="round" aria-hidden="true"><path d="M66 14c0-15 38-15 38 0"/><path d="M71 14c0-8 28-8 28 0"/>'
@@ -3040,8 +3058,8 @@ def b_exercises(b, u):
 
 def b_activity(b, u):
     n = u['unit_number']
-    steps = ''.join('<li>' + zh(s.get('zh'), P(s.get('pinyin')), S('body'), cls='sub', lead=stepn(k)) + en(s.get('en'), 'en-s') + '</li>'
-                    for k, s in enumerate(b.get('steps') or [], 1))
+    steps = ['<li>' + zh(s.get('zh'), P(s.get('pinyin')), S('body'), cls='sub', lead=stepn(k)) + en(s.get('en'), 'en-s') + '</li>'
+             for k, s in enumerate(b.get('steps') or [], 1)]
     sm = b.get('say_model')
     say = ('<div class="bubble say-model">' + icon('speech', 'ic-s') + zh(sm.get('zh'), P(sm.get('pinyin')), S('body'))
            + en(sm.get('en'), 'en-s') + '</div>') if sm else ''
@@ -3057,12 +3075,16 @@ def b_activity(b, u):
     ph = max([(big_size(p) or G['IMAGES'][p]['print_size_mm'])[1] + 24 for p in imgs(n, 'activity')] + [low])
     key = f'act{n}'
     late = plan(f'apic-{n}') and bxc(key) == 'bx-break'     # the fill planner: picture beside the model, not the first step
+    body = f'{pics}<ol class="{ol_cls}">{"".join(steps)}</ol>{say}'
     if late:
         ph = low
+        w_ = max([(big_size(p) or G['IMAGES'][p]['print_size_mm'])[0] for p in imgs(n, 'activity')] + [0])
+        body = (f'<ol class="{ol_cls}">{"".join(steps[:-2])}</ol>{pics}<ol class="{ol_cls}">{"".join(steps[-2:])}</ol>'
+                + (say.replace('say-model"', f'say-model" style="margin-right:{w_ + 4}mm"') if w_ else say))
     box = (f'<div class="activity box-tint {bxc(key)}" id="m-{key}">'
            + f'<div class="act-band">{hz(b.get("title_zh"), "act-zh", S("body") + 1)}'
            f'<span class="act-en" lang="en-AU">{esc(b.get("title_en"))}</span></div>'
-           + f'{"" if late else pics}<ol class="{ol_cls}">{steps}</ol>{pics if late else ""}{say}<div class="clear"></div>'
+           + body + '<div class="clear"></div>'
            + minimum + '</div>')
     return boxed(key, header('activity', kept=False), box, ph)
 
@@ -3510,7 +3532,7 @@ def front_matter():
     rows = []
     for r in ct:
         n = r.get('unit_number')
-        chips = ''.join(f'<span class="ct-chip"><span class="op-chip sm">{hz(c, beside=G["CARD_PY"].get(c))}</span>'
+        chips = ''.join(f'<span class="ct-chip"><span class="op-chip sm"{PYDONE if S("ruby") else ""}><span class="hz" lang="zh-Hans">{esc(c)}</span></span>'
                         + (f'<span class="ct-cp" lang="zh-Latn-pinyin">{esc(G["CARD_PY"].get(c))}</span>' if any(need(c)) else '') + '</span>'
                         for c in r.get('core_characters') or [])
         rows.append(f'<tr><td class="ct-n"><span class="ucirc">{n}</span></td>'
@@ -3712,6 +3734,11 @@ def page_css(spare=0):
     for k, v in sorted(G.get('PLAN', {}).items()):
         if k.startswith('pb-') and v == 1:
             out.append(f'#{css_id(k[3:])} {{ break-before: page; page-break-before: always; }}')
+        elif k.startswith('lead-'):           # by eye: more space between an item's sentences or bubbles
+            i = css_id(k[5:])
+            out.append(f'#{i} ol.stems > li, #{i} .bubble {{ margin-bottom: {1.5 + v}mm !important; }}')
+        elif k.startswith('tight-'):          # by eye (plan_seeds.json): an item set a little closer to the next one
+            out.append(f'#{css_id(k[6:])} {{ margin-bottom: -{v}mm !important; }}')
         elif k.startswith('vj-'):
             i = k[3:]
             if i.startswith('h'):          # a take-home day row: more space inside its cells
@@ -4103,7 +4130,8 @@ table.sgrid td.sg { background: #fff; border: .5pt solid %(ar)s; border-radius: 
 
 /* vocabulary */
 table.vocab { width: 100%%; table-layout: fixed; border-collapse: separate; border-spacing: 0; }
-table.vocab > tr > td, table.vocab > tbody > tr > td { padding: 0; vertical-align: top; }
+table.vocab > tr > td, table.vocab > tbody > tr > td { padding: 0; vertical-align: middle; }
+table.vocab > tr.vz > td, table.vocab > tbody > tr.vz > td { background: %(at)s; background-clip: content-box; }
 table.vocab > tbody > tr > td + td, table.vocab > tr > td + td { padding-left: 4mm; }
 table.vocab > tbody > tr { break-inside: avoid; page-break-inside: avoid; }
 table.vocab > tbody > tr:last-child { break-before: avoid; page-break-before: avoid; }
@@ -4417,8 +4445,8 @@ td.rc-spot { width: 34mm; } td.rc-rad { width: 24mm; text-align: center; padding
 .cv-series { font: 500 10.5pt %(HEI)s; letter-spacing: .42em; opacity: .85; margin-bottom: 4mm; white-space: nowrap; }
 table.cv-title { border-collapse: collapse; margin-left: -1.5mm; }
 td.cv-tzh { font: 900 88pt/1.0 %(SONG)s; padding: 0 1.5mm; text-align: center; }
-td.cv-tpy { font: 600 15pt/1.2 %(ENH)s; letter-spacing: .1em; text-align: center; color: rgba(255,255,255,.82); }
-.cv-sub { font: 800 22pt/1.1 %(ENH)s; margin-top: 0; }
+td.cv-tpy { padding: 0 0 1mm; font: 600 15pt/1.2 %(ENH)s; letter-spacing: .1em; text-align: center; color: rgba(255,255,255,.82); }
+.cv-sub { font: 800 22pt/1.1 %(ENH)s; margin-top: 4mm; }
 .cv-en { font: italic 11.5pt %(ENB)s; opacity: .86; margin-top: 1mm; }
 .cv-bottom { position: absolute; left: 20mm; right: 20mm; top: 258mm; border-top: .75pt solid rgba(255,255,255,.32); padding-top: 4mm; }
 .cv-years { float: left; font: 700 12.5pt %(ENH)s; }
@@ -5047,6 +5075,10 @@ def plan_unit(n, pages, plan, notes):
                 plan[f'opart-{n}'] = 49
                 tries[n] = (blk, whole)
                 return _structural(plan, here, [i for f in pages for i in f['ids']], n)
+            if whole and S('ruby') and plan.get(f'opart-{n}') == 49 and blk in here and blk in there:
+                plan[f'opart-{n}'] = 56
+                tries[n] = (blk, whole)
+                return _structural(plan, here, [i for f in pages for i in f['ids']], n)
             # run 6 (B1 U5): a review that still runs over keeps the cut when the opener page now ends within
             # the 30 mm rule (more of the review's prompt rows came up)
             if not (blk in here and (blk not in there or not whole or pages[0]['gap'] <= FILL_MM - 4)):
@@ -5098,6 +5130,13 @@ def plan_unit(n, pages, plan, notes):
         if (k is None or not all(y in pages[k]['ids'] and (k + 1 == len(pages) or y not in pages[k + 1]['ids']) for y in before)
                 or (k + 1 < len(pages) and pages[k]['gap'] > 60)):
             plan['noside-' + x] = -1
+            return _structural(plan, [i for f in pages for i in f['ids']], (), n)
+    so = G.setdefault('SOTRY', {})
+    if n in so:
+        x, before = so.pop(n)
+        k = max((k for k, f in enumerate(pages) if x in f['ids']), default=None)
+        if k is None or not all(y in pages[k]['ids'] and (k + 1 == len(pages) or y not in pages[k + 1]['ids']) for y in before):
+            plan['solo-' + x] = 0
             return _structural(plan, [i for f in pages for i in f['ids']], (), n)
     ws = G.setdefault('WSTRY', {})
     if n in ws:
@@ -5386,12 +5425,23 @@ def plan_unit(n, pages, plan, notes):
                     plan[f'move-{n}-{bt}'] = ch
                     return _structural(plan, here, later, n)
         gap = f['gap']
+        # a page that would end more than 40 mm short with a two-item row on it: the two items go one under the other,
+        # full width; kept only if everything that ended on the page still does
+        if gap > 40:
+            for a in [x for x in sorted(paired_items(n, items, here), key=_nat) if f'r{n}-' + x.split('-')[1] in here]:
+                b2 = list(items)[list(items).index(a) + 1]
+                if a not in there and b2 not in there and plan.get('solo-' + a) is None and min(mh(a) or 99, mh(b2) or 99) <= gap + 10:
+                    plan['solo-' + a] = 1
+                    G.setdefault('SOTRY', {})[n] = (a, sorted(y for y in here if y not in there and not y.startswith('r')))
+                    return _structural(plan, here, later, n)
         # 5. levers before any justification (layout review 3, B2): planned matter grows into the space, on
         #    this page only, from the last item up: writing grids by whole rows (a paragraph grid up to 4 rows
         #    more; an answer grid one row more for every sentence), drawing boxes up to 60 mm more
         for x in [x for x in sorted(here, key=_nat, reverse=True) if x in items and x not in there]:
             if gap - 8 < row_mm:
                 break
+            if plan.get('nogrow-' + x):          # by eye (plan_seeds.json)
+                continue
             if gap >= 46 and items[x].get('kind') == 'listen_point' and plan.get('pc2-' + x) is None and 7 <= len(card_strip_ids(n, items[x]) or []) <= 8:
                 plan['pc2-' + x] = 1          # round 10: its picture cards in two rows at full size
                 gap -= 43
@@ -5417,11 +5467,11 @@ def plan_unit(n, pages, plan, notes):
                     plan['grow-' + x] = have + add
                     gap -= add * row_mm
                     changed = True
-            elif kind in GRID_KINDS and have < 1 and full_width(x, items, plan) and (
+            elif kind in GRID_KINDS and have < (2 if gap >= 45 else 1) and full_width(x, items, plan) and (
                     len(as_list(items[x].get('questions_zh') if kind == 'read_answer' else items[x].get('stem_zh')))
                     * row_mm <= gap - 8) and len(as_list(items[x].get('questions_zh') if kind == 'read_answer' else items[x].get('stem_zh'))):
                 nsub = len(as_list(items[x].get('questions_zh') if kind == 'read_answer' else items[x].get('stem_zh')))
-                plan['grow-' + x] = 1
+                plan['grow-' + x] = have + 1
                 gap -= nsub * row_mm
                 changed = True
             elif plan.get('growl-' + x) is None and full_width(x, items, plan) and not (kind in GRID_KINDS and have >= 1):
@@ -5583,6 +5633,15 @@ def _front_pages():
                     base_url=G['DIR'] + os.sep).render().pages)
 
 
+def plan_seeds():
+    """bookN/plan_seeds.json: choices made by eye for a unit ({"2": {"wsc-x2-14": 0.7}}), which the planner starts from."""
+    p = os.path.join(G['DIR'], 'plan_seeds.json')
+    if not os.path.exists(p):
+        return {}
+    with open(p, encoding='utf-8') as f:
+        return {k: v for k, v in json.load(f).items() if k.isdigit()}
+
+
 def fill_plan(max_rounds=60, only=None):
     """Run the planner for every unit, each to its end in its own process (four at a time), and save the plan.
     only (--units with --plan): just those units, nothing saved."""
@@ -5592,7 +5651,9 @@ def fill_plan(max_rounds=60, only=None):
     G['NOPLAN'] = True
     build_html({})                      # measure once in this process; the workers inherit it
     ctx = mp.get_context('fork')
-    front, done, todo, given = _front_pages(), {}, {n: {} for n in units}, set()
+    front, done, given = _front_pages(), {}, set()
+    seeds = plan_seeds()
+    todo = {n: dict(seeds.get(str(n), {})) for n in units}
     for turn in range(7):
         with ctx.Pool(min(4, len(todo), os.cpu_count() or 4)) as pool:
             jobs = [pool.apply_async(_plan_one, (n, max_rounds, sd)) for n, sd in sorted(todo.items(), reverse=True)]
@@ -5612,7 +5673,7 @@ def fill_plan(max_rounds=60, only=None):
             if keep_ and not only and turn < 6:
                 given.update(keep_)
                 pins = {k: 1 for k in p if k.startswith('pin-')} | {'pin-' + x: 1 for x in keep_}
-                todo[n] = pins | {'nosplit-' + k[4:]: 1 for k in pins}
+                todo[n] = dict(seeds.get(str(n), {})) | pins | {'nosplit-' + k[4:]: 1 for k in pins}
                 print(f'fill planner: unit {n} again: ' + ', '.join(keep_) + ' kept whole (its questions would be overleaf)', flush=True)
                 break
             pg += p[f'np-{n}']

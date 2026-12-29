@@ -10,6 +10,7 @@ The designed student editions of the 中文课本 series, built from `textbooks/
 | `render_design.py` | The layout script. Reads the content, the book's manifest and the stroke data; writes the book's HTML and PDF. Imports helpers from `../render_r5.py` and `../pinyin_align.py` (never changes them). |
 | `item_fields_check.py` | Reads the finished HTML back (print design of Book 1, reading edition of all four books) and fails when a student-facing field of the content is not on the page, or a listening script is. Must be 0. |
 | `trim_a4.py` | `trim_a4.py IN.pdf OUT.pdf`: an A4 copy of a design PDF without its bleed (every page box set to the TrimBox). |
+| `review_copy.py` | `review_copy.py IN.pdf OUT.pdf [scale] [quality]`: a light copy for upload or mail. Every picture is stored smaller; the text and the layout are untouched. |
 | `strokes/stroke-data.json` | Stroke outlines and medians for every card character in the four books (Make Me a Hanzi via hanzi-writer-data, Arphic Public License, `strokes/ARPHICPL.TXT`). |
 | `reference_original/` | The original design (covers, `assets/stroke-cell.js`, `assets/textbook.css`): reference only. |
 | `bookN/CHARACTERS.md` | Cast sheet for the illustrators of Book N. |
@@ -17,6 +18,7 @@ The designed student editions of the 中文课本 series, built from `textbooks/
 | `bookN/illustrations/manifest.json` | Every picture of Book N: id, anchor, size class, prompt; `slot_mm` / `slot_px` / `slot_note` where the fill planner changed a printed slot (a cut opener, an inset one size up). Source of truth for ids. `prompts.csv` holds the same prompts for batch tools. |
 | `bookN/images/` | Finished pictures go here as `<id>.png` (reference sheets in `images/reference/`, not printed). |
 | `bookN/layout_plan.json` | The fill planner's decisions for Book N (which items go full width or may break, where a picture moves, an opener picture's cut, grown cards, grids and drawing boxes, vertical justification). Written by a full render, read by `--html-only`. |
+| `bookN/plan_seeds.json` | Layout choices made by eye for a unit (an item kept whole, more or less space after an item, a smaller picture). The fill planner starts from them; what each key does is in the file's `_about`. Optional. |
 | `LAYOUT_REVIEWER.md` | The publication-layout reviewer's contract; `review_shots_o16/` holds John's round-2 screenshots. |
 | `bookN/bookN_design.html` | One self-contained HTML file (CSS inline, stroke cells inline SVG; pictures referenced as `images/<id>.png`). |
 | `bookN/bookN_design.pdf` | A4 print PDF, 3 mm bleed (page box 216 × 303 mm with an A4 TrimBox). Built locally, not committed. |

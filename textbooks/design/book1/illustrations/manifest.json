@@ -1937,7 +1937,16 @@
    "order": 41,
    "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
    "anchor_before_run4": "activity 我的头，我的手",
-   "changed_run4": true
+   "changed_run4": true,
+   "slot_mm": [
+    88,
+    66
+   ],
+   "slot_px": [
+    1039,
+    780
+   ],
+   "slot_note": "Printed one size up by the layout: 88 x 66 mm, same 4:3. Generate at least 1039 x 780 px."
   },
   {
    "id": "b1_u04_radical",
@@ -2844,13 +2853,13 @@
    "position": "Top of the unit opener page, bleeding top, left and right; at most 120 mm of the 297 mm page.",
    "slot_mm": [
     216,
-    82
+    71
    ],
    "slot_px": [
     2551,
-    968
+    839
    ],
-   "slot_note": "Printed slot cut by the layout: 216 x 82 mm, 2551 x 968 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
+   "slot_note": "Printed slot cut by the layout: 216 x 71 mm, 2551 x 839 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
   },
   {
    "id": "b1_u06_recite",
@@ -3533,13 +3542,13 @@
    "position": "Top of the unit opener page, bleeding top, left and right; at most 120 mm of the 297 mm page.",
    "slot_mm": [
     216,
-    71
+    64
    ],
    "slot_px": [
     2551,
-    839
+    756
    ],
-   "slot_note": "Printed slot cut by the layout: 216 x 71 mm, 2551 x 839 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
+   "slot_note": "Printed slot cut by the layout: 216 x 64 mm, 2551 x 756 px, cropped top and bottom from the picture. Compose for the full size; keep every figure inside the central band."
   },
   {
    "id": "b1_u07_recite",
@@ -4056,16 +4065,7 @@
    "order": 94,
    "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
    "anchor_before_run4": "activity 我们坐在哪里",
-   "changed_run4": true,
-   "slot_mm": [
-    88,
-    66
-   ],
-   "slot_px": [
-    1039,
-    780
-   ],
-   "slot_note": "Printed one size up by the layout (layout review 3; as rendered in run 4, 21 Dec 2026): 88 x 66 mm, same 4:3. Generate at least 1039 x 780 px."
+   "changed_run4": true
   },
   {
    "id": "b1_u07_radical",
@@ -4713,16 +4713,7 @@
    "order": 110,
    "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
    "anchor_before_run4": "activity 我们的春联",
-   "changed_run4": true,
-   "slot_mm": [
-    88,
-    66
-   ],
-   "slot_px": [
-    1039,
-    780
-   ],
-   "slot_note": "Printed one size up by the layout (layout review 3; as rendered in run 6, 22 Dec 2026): 88 x 66 mm, same aspect. Generate at least 1039 x 780 px."
+   "changed_run4": true
   },
   {
    "id": "b1_u08_radical",
@@ -5448,14 +5439,14 @@
    "position": "Full text width (both columns), at most 80 mm high: exercise pictures to point at, big group scenes, the front-matter line-up.",
    "added_run5_fix": true,
    "slot_mm": [
-    171.0,
-    76.0
+    119.7,
+    53.2
    ],
    "slot_px": [
-    2020,
-    898
+    1414,
+    628
    ],
-   "slot_note": "Printed inside the exercise item, at the body width (run 4 layout review, 21 Dec 2026): 171 x 76 mm, same 9:4. Generate at least 2020 x 898 px."
+   "slot_note": "Printed inside the exercise item or panel at 119.7 x 53.2 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u03_ex07_bar_chart",
@@ -5911,14 +5902,14 @@
     "item 4: the pictures are the stimulus (by design)."
    ],
    "slot_mm": [
-    123.1,
-    40.1
+    112.9,
+    36.8
    ],
    "slot_px": [
-    1454,
-    474
+    1333,
+    435
    ],
-   "slot_note": "Printed inside the exercise item or panel at 123.1 x 40.1 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
+   "slot_note": "Printed inside the exercise item or panel at 112.9 x 36.8 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u07_ex05_desks",
