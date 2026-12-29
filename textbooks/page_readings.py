@@ -5,7 +5,9 @@ One module for every renderer and for the page check (round 10, 28 Dec 2026), so
 check cannot disagree about what "taught" means.
 
   taught      a character is taught at (book, unit) when its write card (character_progression_v2.json)
-              or its recognise place (recognise_schedule.json) is at or before that unit
+              or its recognise place (recognise_schedule.json) is at or before that unit. In a unit rebuilt to writing
+              table V3 the extension cards (拓展字) stand at the end, in 拓展, after 这一课我会: such a character still
+              needs its reading everywhere in that unit and is taught from the next one (30 Dec 2026)
   the ruling  John, 28 Dec 2026: Books 1-2 print a reading on EVERY occurrence of an untaught character;
               Books 3-4 at the first occurrence in each unit and wherever one appears in an exercise answer
   components  a glyph that is only a character part (亻 氵 宀 ...) is named (radical_names.json), never
@@ -37,7 +39,11 @@ def _load(name):
 
 class Taught:
     def __init__(self):
-        self.W = {c['character']: (c['band'], c['unit']) for c in _load('character_progression_v2.json')['characters']}
+        prog = _load('character_progression_v2.json')
+        late = prog.get('writing_table_v3', {}).get('units', {})
+        # half a unit later: after everything in the unit, before the next one
+        self.W = {c['character']: (c['band'], c['unit'] + (.5 if c['tier'] == 'ext' and f"B{c['band']}U{c['unit']}" in late else 0))
+                  for c in prog['characters']}
         self.R = {}
         for k, v in _load('recognise_schedule.json')['units'].items():
             b, u = int(k[1]), int(k[3])

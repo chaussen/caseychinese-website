@@ -146,7 +146,7 @@ def check(book, path):
                 if py and book >= 3 and not re.search(r'cards|rows|terms|glossed|glossary|family|compounds', p):
                     continue
                 # writing table V3 (Content_Schema_v2_1.md §9): the answers, the script and the must_write list of a home task or
-                # of the 小测 are for the teacher; a write_sentences cue prints in Pinyin and English only, so its Chinese on the
+                # of the unit test are for the teacher; a write_sentences cue prints in Pinyin and English only, so its Chinese on the
                 # page is the failure (it would give the answer away)
                 if b['type'] in ('take_home', 'unit_test') and re.search(r'\b(answer|script_zh|must_write)\b(?!_pinyin)', p):
                     continue
@@ -155,7 +155,7 @@ def check(book, path):
                     if T.has(s):
                         fails.append((un, b['type'], f'{p} is printed', s))
                     continue
-                # a V3 unit: the 选做 strip prints a character, its (first) reading and one word; the rest of the card stays
+                # a V3 unit: the 拓展字 strip prints a character, its (first) reading and one word; the rest of the card stays
                 # in the data. A recognise card with words of its own prints those, not the generated one.
                 if any(x['type'] == 'unit_test' for x in u['blocks']) and 'design' in os.path.basename(path):
                     m = re.fullmatch(r'cards\[(\d+)\]\.(.+)', p) if b['type'] == 'extension' else None

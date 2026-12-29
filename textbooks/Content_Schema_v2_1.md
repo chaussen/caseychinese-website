@@ -214,7 +214,7 @@ The renderer prints the skill tag on every item and ruled writing lines under `w
 
 ## 9. Writing table V3 (signed by John, 29 December 2026; B1U4 is the trial unit)
 
-A unit follows this section once it is listed in `writing_table_v3.units` of `character_progression_v2.json`. Its write cards then come from `writing_plan_v3.json`: 基础写 (everyone writes them) in `characters_core.cards`, 选做写 (any student may, in any unit) in `extension.cards`; every other character is one everyone reads (会认). Student pages say what a child can do (会认, 可以学着写), never what she need not do; that tests ask only for reading these, and that the 选做 writing is voluntary, stands in the teacher notes (John, 29 Dec 2026).
+A unit follows this section once it is listed in `writing_table_v3.units` of `character_progression_v2.json`. Its write cards then come from `writing_plan_v3.json`: 基础写 (everyone writes them) in `characters_core.cards`, 选做写 (any student may, in any unit) in `extension.cards`; every other character is one everyone reads (会认). **Names on the pages (John, 30 Dec 2026):** 必写字 (table: 基础写), 会认字, 拓展字 (table: 选做写); 选做 is printed on exercises only. The 拓展字 print in 拓展, between the radical corner and the reading, after 这一课我会; until the next unit they count as not yet taught (`page_readings.Taught`), so each carries its reading wherever it stands in the unit. Student pages say what a child can do (会认, 可以学着写), never what she need not do; that tests ask only for reading these, and that the 选做 writing is voluntary, stands in the teacher notes (John, 29 Dec 2026).
 
 | Field | Where | Purpose |
 |---|---|---|
@@ -224,14 +224,14 @@ A unit follows this section once it is listed in `writing_table_v3.units` of `ch
 | `choice: true` | `extension.writing_task`, the last `unit_test` part | the whole task is 选做; it prints without boxes |
 | `pinyin_ok` | writing tasks | Pinyin is accepted for characters outside `must_write` |
 
-`unit_test` (小测) is the thirteenth and last block of such a unit: `title_zh`, `title_en`, `note`, `parts[]` with `n`, `kind`, `skill`, the prompt fields and, by kind, `words` (`pinyin_write`), `cues` (`write_sentences`, printed in Pinyin and English only), `rows` and `script_zh` (`listen_circle`), `pairs` and `order` (`read_match`), nothing (`choice_write`, last). `new_page: true` opens the second page, so that the characters printed there do not give the first page's answers away. `script_zh` and `answer` print only in the teacher's key.
+`unit_test` (闯关小挑战, Mini Challenge) is the thirteenth and last block of such a unit: `title_zh`, `title_en`, `note`, `parts[]` with `n`, `kind`, `skill`, the prompt fields and, by kind, `words` (`pinyin_write`), `cues` (`write_sentences`, printed in Pinyin and English only), `rows` and `script_zh` (`listen_circle`), `pairs` and `order` (`read_match`), nothing (`choice_write`, last). `new_page: true` opens the second page, so that the characters printed there do not give the first page's answers away. `script_zh` and `answer` print only in the teacher's key.
 
-The weight on the page follows the weight in class: 基础写 characters have full cards, the 会认 characters cards three to a row (`recognise_notes`), the 选做 characters one strip of small cells (strokes, reading, one word, English). The rest of a 选做 card stays in the data and is not printed.
+The weight on the page follows the weight in class: 基础写 characters have full cards, the 会认 characters cards three to a row (`recognise_notes`), the 拓展字 one strip of small cells in 拓展 (strokes, reading, one word, English). The rest of such a card stays in the data and is not printed.
 
 | Field | Where | Purpose |
 |---|---|---|
 | `recognise_notes` | `characters_core` | written by hand, one entry a recognise character: `meaning_en`, `words[]` (two: `word`, `pinyin`, `meaning_en`; a word of the unit first), `hint_en` where a short memory hint truly helps. `build_backmatter.py` copies it into the generated `recognise_cards` |
-| `sections` | `exercises` | the headings among the exercises: `before` (the number of the first exercise under it), `zh`, `pinyin`, `en`. The heading carries the skill (听, 说, 读, 写); single exercises print no skill tag |
+| `sections` | `exercises` | the headings among the exercises: `before` (the number of the first exercise under it), `zh`, `pinyin`, `en`. A heading stands over two exercises or more, no two in a unit are alike, and it names the action; no skill tag is printed anywhere in such a unit (John, 30 Dec 2026) |
 
 **Levels (John, 29 Dec 2026, on version 2; this replaces the marks of hand-off 28, §3).** Must-do is the default and carries no mark: a plain number. Exercises of such a unit also carry:
 

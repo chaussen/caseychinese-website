@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Levels and sections of the exercises: 必学, 选做 (stream "L"), what a child can do alone (solo, teacher page only)
-and the section headings (John, 29 Dec 2026, on version 2 of the B1U4 trial).
+and the section headings (John, 29 and 30 Dec 2026, on versions 2 and 3 of the B1U4 trial).
 
     python3 level_marks_check.py            # the units already rebuilt to writing table V3
     python3 level_marks_check.py --selftest
@@ -14,8 +14,9 @@ and the section headings (John, 29 Dec 2026, on version 2 of the B1U4 trial).
   M6  every character the class reads in this unit stands in the text or in a 必学 exercise, and every must-know
       word in a 必学 exercise
   M7  no week, term or year level in the student text of the unit
-  M8  the exercises stand in sections (exercises.sections): the first starts at exercise 1 with 听, every heading that
-      says 听 has a listening exercise and every heading that says 写 a writing one, and none starts with a 选做 exercise
+  M8  the headings among the exercises (exercises.sections): each stands over two exercises or more, no two are alike,
+      at most one exercise stands before the first; a heading that says 听 has a listening exercise and one that says 写
+      a writing one, and none starts with a 选做 exercise
   M9  no "you need not / it is fine not to" on the student pages of the unit: they say what a child can do
 """
 import json
@@ -98,12 +99,16 @@ def check(name, u, frames):
                 bad('M9', f'{b["type"]}.{k}: {v[:60]}')
     sec = B['exercises'].get('sections') or []
     at = [x['before'] for x in sec]
-    if not sec or at[0] != 1 or '听' not in sec[0]['zh'] or at != sorted(set(at)) or not set(at) <= {i['n'] for i in its}:
+    if not sec or at[0] > 2 or at != sorted(set(at)) or not set(at) <= {i['n'] for i in its}:
         bad('M8', f'the section headings stand before exercises {at}')
+    if len({x['zh'] for x in sec}) < len(sec):
+        bad('M8', 'two headings are alike')
     for x, end in zip(sec, at[1:] + [10 ** 6]):
         part = [i for i in its if x['before'] <= i['n'] < end]
         if not all(x.get(k) for k in ('zh', 'pinyin', 'en')):
             bad('M8', f'the heading {x.get("zh")} lacks its pinyin or English')
+        if len(part) < 2:
+            bad('M8', f'{x["zh"]} stands over a single exercise ({x["before"]})')
         if '听' in x['zh'] and not any(i['kind'] in LISTEN for i in part):
             bad('M8', f'{x["zh"]} (exercise {x["before"]}) has no listening exercise')
         if '写' in x['zh'] and not any(i['kind'] in WRITES for i in part):
@@ -147,7 +152,10 @@ def selftest():
     assert 'M4' in codes(lambda e, x: e[18].update(stream='L'))
     assert 'M5' in codes(lambda e, x: [p.pop('icon') for p in e[2]['pairs']])
     assert 'M6' in codes(lambda e, x: e[21].update(stem_zh='他的头很大。'))
-    assert 'M8' in codes(lambda e, x: next(b for b in x['blocks'] if b['type'] == 'exercises')['sections'][0].update(before=2))
+    sec = lambda x: next(b for b in x['blocks'] if b['type'] == 'exercises')['sections']
+    assert 'M8' in codes(lambda e, x: sec(x)[0].update(before=3))
+    assert 'M8' in codes(lambda e, x: sec(x)[1].update(before=9))
+    assert 'M8' in codes(lambda e, x: sec(x)[3].update(zh=sec(x)[0]['zh']))
     assert 'M9' in codes(lambda e, x: e[14].update(prompt_zh='第一个是例子，不用抄。'))
     assert 'M7' in codes(lambda e, x: e[3].update(prompt_en='Week 2: match.'))
     print('selftest ok')

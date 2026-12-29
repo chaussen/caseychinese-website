@@ -9,7 +9,7 @@ Read `../AGENTS.md` first. It holds the working rules for this folder.
 | **The four books** (the only authority for what is printed) | `content_b1.json` … `content_b4.json` |
 | **Write characters by unit** (byte-exact; never hand-edit) | `character_progression_v2.json` |
 | **Recognise characters by unit** (frozen; signed changes only) | `recognise_schedule.json` |
-| **Writing table V3** (signed 29 Dec 2026: 基础写 and 选做写 of all 32 units; a unit follows it once it is listed in `writing_table_v3.units` of the progression, B1U4 first) | `writing_plan_v3.json` |
+| **Writing table V3** (signed 29 Dec 2026: 基础写 and 选做写 of all 32 units, printed as 必写字 and 拓展字; a unit follows it once it is listed in `writing_table_v3.units` of the progression, B1U4 first) | `writing_plan_v3.json` |
 | **John's rulings** (only John writes it) | `CFCS_QA_Decisions_Ledger.json` |
 | **John's observations** (logged the same day) | `CFCS_John_Observations.md` |
 | **Data kept by hand** | `support_approved.json` (characters a book may use without teaching them, each with a reason), `reading_overrides.json` (readings the tools get wrong), `radical_names.json` (what each radical is called), `grammar_sequence.json`, `instruction_pinyin.json`, `exercise_design_waivers.json`, `pedagogy_waivers.json` |

@@ -378,3 +378,14 @@ Working file: `_archive/run13_b1u4_trial/patch_b1u4_v3.py` (run once on `466c9a0
 - 手足 (exercise 6): a stand-in cut from the culture picture, which shows two brothers clearly. The redraw request is the new `prompt` of `b1_u04_card_shouzu` in the manifest. The culture picture itself needs no redraw.
 - Third Saturday about 105 minutes: 21 and 23 in outline (a dot of colour in each part, so that 25 can ask for colours); the answers of 21 are said in class and written at home, as are the colouring and sentence 4 of 19.
 - After a fresh reader: the third line of exercise 6 now says 心里想 itself, because the exercise comes before the culture page; the cards of the 18 stand in a solid frame, so that a dashed frame means 选做 only.
+
+### Version 4, 30 Dec 2026, morning: John's eight closing points (UNSIGNED)
+
+Working file: `_archive/run13_b1u4_trial/patch_b1u4_v4.py` (run once on `369b774`). John pasted eight points from Gemini's report 32. Decided while building, for John to confirm or change:
+
+- **Look-back task:** last unit's characters are printed right above it, so "想不起来再翻回去看看" has nothing to turn back to. B1U4 now says 先盖住上面的字，想一想：……？再看一看，圈出来，读一遍。 The other units keep their text until John answers (28 rewrites are drafted outside the repository).
+- **Headings:** six groups, exercise 1 alone has none, exercise 9 joins the group before it; 读一读 twice is 读一读：字和词 and 读一读：短文和句子. Order and numbers of the exercises are those of version 3. Gemini's patch proposed two big groups (听说, 读写); not taken, because it breaks the lesson order and the links between exercises.
+- **No skill tags** anywhere in the unit; 听说 and 读写 stay as the names of the two homework columns.
+- **拓展字** (颜 毛 位 只 耳) stand in 拓展 between the radical corner and the reading. All five are needed earlier (课文, words, exercises), so until the next unit they count as not yet taught and carry pinyin everywhere (`page_readings.Taught`). In the unit test the listening answer 耳朵 became 眼睛, because the reading over 耳 would have given it away. Homework that offers them says where their strokes are.
+- **闯关小挑战** is "Mini Challenge" in English.
+- **Title band of every unit** (template, all books): number and titles only. The contents page and the appendix take their lists from the data, not from the strip.

@@ -17,6 +17,7 @@ HAN = re.compile(r'[\u4e00-\u9fff]')
 # vocabulary rows carry the authoritative reading for every taught word, so
 # this table only covers function words and characters used outside a row.
 OVERRIDE = {
+    '挑': 'tiǎo',          # the support character stands in 挑战
     '的': 'de', '了': 'le', '得': 'de', '地': 'de', '着': 'zhe', '们': 'men',
     '么': 'me', '子': 'zi', '头': 'tou', '巴': 'ba', '吗': 'ma', '呢': 'ne',
     '吧': 'ba', '啊': 'a', '个': 'gè', '还': 'hái', '只': 'zhǐ', '都': 'dōu',

@@ -726,7 +726,7 @@ def render_extension(b):
     return '\n'.join(out)
 
 def render_test(b):
-    """小测 (writing table V3). The script and the answers print only in the teacher key."""
+    """闯关小挑战 (writing table V3). The script and the answers print only in the teacher key."""
     out = [h('h2', esc(b.get('title_zh', '')) + ' / ' + esc(b.get('title_en', '')))]
     nt = b.get('note') or {}
     out.append(zh_block(nt.get('zh', ''), P(nt.get('pinyin'))) + p(nt.get('en', ''), 'en'))
