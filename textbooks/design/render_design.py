@@ -117,6 +117,7 @@ HEAD = {
     'i_can': ('这一课我会', 'What I Can Do Now', 'tickbox'),     # tick box, not the star (layout review 3, L9)
     'take_home': ('带回家', 'Take Home', 'house'),
     'extension': ('拓展', 'Going Further', 'stair'),
+    'unit_test': ('小测', 'Unit Test', 'pencil'),
 }
 CN_NUM = '零一二三四五六七八九十'
 SWATCH = {'红色': '#D62828', '黄色': '#F2C300', '蓝色': '#1F5FBF', '绿色': '#2E9B47', '白色': '#FFFFFF', '黑色': '#1A1A1A',
@@ -211,7 +212,8 @@ FURN_PY = {'听说': 'tīngshuō', '读写': 'dúxiě', '拓展': 'tuòzhǎn', '
            '目录': 'mùlù', '附录': 'fùlù', '词语索引': 'cíyǔ suǒyǐn', '同族字': 'tóngzú zì', '篇名': 'piānmíng',
            '会写的字（核心）': 'huì xiě de zì (héxīn)', '会写的字（拓展）': 'huì xiě de zì (tuòzhǎn)', '会认的字': 'huì rèn de zì',
            '怎么用这本书': 'zěnme yòng zhè běn shū', '亲爱的同学': "qīn'ài de tóngxué", '认识一下': 'rènshi yíxià',
-           '中文课本': 'Zhōngwén kèběn', '第一册': 'dì-yī cè', '第二册': 'dì-èr cè', '启蒙': 'qǐméng', '初级': 'chūjí'}
+           '基础写': 'jīchǔ xiě', '选做': 'xuǎnzuò', '只认，不用写': 'zhǐ rèn, búyòng xiě', '自己写': 'zìjǐ xiě',
+           '小测': 'xiǎocè', '例子': 'lìzi', '名字': 'míngzi', '中文课本': 'Zhōngwén kèběn', '第一册': 'dì-yī cè', '第二册': 'dì-èr cè', '启蒙': 'qǐméng', '初级': 'chūjí'}
 
 
 PYDONE = ' data-py="1"'      # Chinese whose own pinyin is printed with it (page_ruby.annotate takes the mark off)
@@ -332,12 +334,12 @@ def stroke_cell_svg(ch, data, cell_mm, min_pt):
             f'{paths}</g><g class="nums">{nums}</g></svg>')
 
 
-def stroke_cell(ch):
+def stroke_cell(ch, mm=None, pt=None, cls=''):
     data = G['STROKES'].get(ch)
     if not data:
         G['MISSING_STROKES'].add(ch)
-        return f'<div class="scell"><span class="hz scell-g" lang="zh-Hans">{esc(ch)}</span></div>'
-    return f'<div class="scell">{stroke_cell_svg(ch, data, S("cell"), S("num_pt"))}</div>'
+        return f'<div class="scell{cls}"><span class="hz scell-g" lang="zh-Hans">{esc(ch)}</span></div>'
+    return f'<div class="scell{cls}">{stroke_cell_svg(ch, data, mm or S("cell"), pt or S("num_pt"))}</div>'
 
 
 # --------------------------------------------------------------------------
@@ -1227,6 +1229,17 @@ def ext_badge():
     return f'<span class="badge-ext">{icon("stair", "ic-s")}{tag2("拓展")}</span>'
 
 
+def choice_badge():
+    """The 选做 mark (writing table V3): writing that any student may take up in any unit. Its own colour, never the
+    look of a harder grade."""
+    return f'<span class="badge-ch">{tag2("选做")}</span>'
+
+
+def is_v3(u):
+    """A unit rebuilt to writing table V3 (writing_plan_v3.json): it ends with its 小测 block."""
+    return any(b.get('type') == 'unit_test' for b in u['blocks'])
+
+
 def ext_mark():
     """The 拓展 mark in a word list: in Books 1-2 the dashed stair alone, named once in the list's head, since the
     mark with its pinyin does not fit beside a meaning (round 10)."""
@@ -1386,14 +1399,14 @@ def trace_boxes(text, width_mm, pad_empty=True):
     return '<div class="tzrows trace-ex tz-out">' + ''.join(rows) + '</div>'
 
 
-def char_card(c, anchor=False, height=None):
+def char_card(c, anchor=False, height=None, trace=True):
     ch = c['character']
     et = c.get('etymology') or {}
     hs = f' style="height:{height}mm"' if height else ''
     # run 6: a card whose content is taller than the book's card limit lets its 字源 text and English note
     # run on from one text column into the next (cc-flow), so it keeps the block's height (L12)
     flow = ' cc-flow' if (r5.CURRENT_UNIT[0], ch) in G.get('CARD_FLOW', ()) else ''
-    out = [f'<div class="ccard{" cc-tb" if G["BOOK"] <= 2 else ""}{flow}" data-card="{esc(ch)}"{hs}>']
+    out = [f'<div class="ccard{" cc-tb" if G["BOOK"] <= 2 and trace else ""}{flow}" data-card="{esc(ch)}"{hs}>']
     if anchor:
         # the unit's key character (L9, layout review 2): its own mark, keyed in the front matter; the star
         # means 'must know' only, and 这一课我会 has a tick box (layout review 3)
@@ -1436,10 +1449,11 @@ def char_card(c, anchor=False, height=None):
     # L12 (layout review 2): the trace boxes sit at the card's foot (Books 1–2 a full row, Books 3–4 under the
     # stroke-cell column), so a card taller than its content keeps its slack between the text and the
     # trace row, never below the trace row
-    under = '' if G['BOOK'] <= 2 else '<div class="trace-sp"></div>'
-    out.append(f'<table class="cc-top"><tr><td class="cc-cellw">{stroke_cell(ch)}{under}</td>'
+    under = '' if G['BOOK'] <= 2 or not trace else '<div class="trace-sp"></div>'
+    out.append(f'<table class="cc-top"><tr><td class="cc-cellw">{stroke_cell(ch, pt=None if trace or c["stroke_count"] < 11 else 6)}{under}</td>'
                f'<td class="cc-side"><div class="cc-cols">{"".join(parts)}</div></td></tr></table>')
-    out.append(trace_strip(ch))
+    if trace:
+        out.append(trace_strip(ch))
     out.append('</div>')
     return ''.join(out)
 
@@ -1473,12 +1487,14 @@ def measure():
     k = 0
     for u in G['BD']['units']:
         n = u['unit_number']
+        if G.get('ONLY') and n not in G['ONLY']:          # --units: only the boxes of the units being proofed
+            continue
         r5.CURRENT_UNIT[0] = n
         B = {b['type']: b for b in u['blocks']}
         for b in u['blocks']:
             t = b['type']
             if t in ('characters_core', 'extension'):
-                for c in b.get('cards') or []:
+                for c in [] if t == 'extension' and is_v3(u) else b.get('cards') or []:
                     CARD_OF[f'card{k}'] = c
                     add(f'card{k}', W('full'), char_card(c))
                     G['CARD_KEYS'].setdefault((n, t), []).append(f'card{k}')
@@ -1493,7 +1509,7 @@ def measure():
                 add(f'{t}{n}', W('full'), BLOCKS[t](b, u))
         cc = B.get('characters_core') or {}
         if sight_cards(cc):
-            add(f'panel-rg{n}', W('full'), recog_panel(sight_cards(cc), n))
+            add(f'panel-rg{n}', W('full'), (read_only_panel if is_v3(u) else recog_panel)(sight_cards(cc), n))
         ext = B.get('extension') or {}
         if ext.get('radical_corner'):
             add(f'panel-rc{n}', W('full'), radical_corner(ext['radical_corner'], n))
@@ -1778,6 +1794,47 @@ def recog_panel(rec, n=0):
             f'<span class="recog-en" lang="en-AU">Know it by sight</span></div><table class="sgrid">{grid}</table></div>')
 
 
+RO_CELL = 19.5        # mm: the stroke cell of a read-only character
+
+
+def read_only_panel(rec, n=0):
+    """认一认 in a V3 unit: every read-only character with its strokes in rainbow order, its reading and a word.
+    Marked 只认，不用写, so nobody takes the strokes for homework."""
+    if not rec:
+        return ''
+    per = 6
+
+    def card(c):
+        w = ''
+        if c.get('word'):
+            w = (f'<div class="sg-w"><span class="sg-wp" lang="zh-Latn-pinyin">{esc(c.get("word_pinyin"))}</span>'
+                 f'{hz(c["word"], "sg-wz", S("cmp"), beside=c.get("word_pinyin"))}'
+                 f'<span class="sg-we" lang="en-AU">{esc(c.get("word_en"))}</span></div>')
+        return (f'<td class="sg"><span class="sg-p" lang="zh-Latn-pinyin">{esc(c.get("pinyin"))}</span>'
+                f'{stroke_cell(c["character"], RO_CELL, 6.5 if len((G["STROKES"].get(c["character"]) or {}).get("s", [])) < 10 else 5, " sc-ro")}{w}</td>')
+    rows = [rec[k:k + per] for k in range(0, len(rec), per)]
+    grid = ''.join('<tr>' + ''.join(card(c) for c in r) + '<td class="sg0"></td>' * (per - len(r)) + '</tr>' for r in rows)
+    return (f'<div class="recog recog3" id="rg{n}"><div class="recog-h">{icon("eye", "ic-h")}{furn("认一认")}'
+            f'<span class="ro-tag">{furn("只认，不用写")}</span>'
+            f'<span class="recog-en" lang="en-AU">Learn to read these. You do not need to write them.</span></div>'
+            f'<table class="sgrid sgrid6">{grid}</table></div>')
+
+
+def choice_panel(cards, n):
+    """The 选做写 characters: everyone reads them, whoever wants to writes them. Cards in their own colour, with
+    strokes but no trace boxes, so nothing on the page is left unfilled by those who do not write them."""
+    head = (f'<div class="ch-h">{choice_badge()}<span class="ch-en" lang="en-AU">Everyone reads these. Writing them is your choice.</span></div>'
+            + zh('这几个字，大家都要会读。想写的同学也学着写，不写也没关系。', None, S('body') - 1, cls='ch-l')
+            + en('Learn to write them too if you would like to; it is fine not to. The Take Home page shows how. '
+                 'You can choose again in every unit.', 'en-s'))
+    rows = [f'<div class="cgrow choice" id="ch{n}-{esc(c["character"])}">{char_card(c, trace=False)}</div>' for c in cards]
+    if not rows:
+        return ''
+    rows[0] = f'<div class="keepgrp">{head}{rows[0]}</div>'
+    # nothing in the core cards' red: the panel has its own colour throughout (the stroke colours are written in lower case)
+    return f'<div class="chpanel" id="cp{n}">{"".join(rows)}</div>'.replace(f'"{G["CFG"]["ac"]}"', '"#2A7F78"')
+
+
 SIGHT_LINE = 'Read each one. Not sure? Look it up at the back.'
 
 
@@ -1791,8 +1848,19 @@ def sight_row(chars):
             '<div class="sight-r">' + ''.join(f'<span class="sgt">{hz(c)}</span>' for c in chars) + '</div></div>')
 
 
+NUM_EN = {5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten', 11: 'eleven', 12: 'twelve'}
+
+
 def b_chars(b, u):
     cards = b.get('cards') or []
+    if is_v3(u):
+        n = u['unit_number']
+        ex = next((x for x in u['blocks'] if x['type'] == 'extension'), {})
+        sub = (f'<div class="base-h"><span class="base-t">{furn("基础写")}</span>'
+               f'<span class="base-en" lang="en-AU">Everyone learns to write these {NUM_EN.get(len(cards), len(cards))}. '
+               'Follow the numbers, trace, then write.</span></div>')
+        return (card_grid(cards, b.get('anchor'), head=header('characters_core', kept=False) + sub, bkey=(n, 'characters_core'))
+                + read_only_panel(sight_cards(b), n) + choice_panel(ex.get('cards') or [], n))
     return card_grid(cards, b.get('anchor'), head=header('characters_core', kept=False), bkey=(u['unit_number'], 'characters_core'),
                      extra=recog_panel(sight_cards(b), u['unit_number']))
 
@@ -2400,6 +2468,12 @@ def ex_body_core(i, n, width, skip=False):
             if not fit1:
                 out.append('<div class="cardstrip">' + join_rows([f'<span class="pcard">{fig(c)}{labs[k]}</span>' for k, c in enumerate(card_ids)],
                                                                  balanced_rows(ws, width - hang() - 1)) + '</div>')
+        elif opts and all(re.fullmatch('[A-F]', o) for o in opts) and len(ex_pics(i, n)) == 1:
+            # the letters stand under the parts of the item's one wide picture, in its width
+            iid = ex_pics(i, n)[0]
+            sc = plan(f'wsc-x{n}-{i["n"]}')
+            pw = (W('full') - hang()) * sc if isinstance(sc, float) and sc > 0 else min(G['IMAGES'][iid]['print_size_mm'][0], width)
+            out.append(f'<table class="letters" style="width:{pw:.1f}mm"><tr>' + ''.join(f'<td><span class="tile">{hz(o, "tile-zh", st)}</span></td>' for o in opts) + '</tr></table>')
         elif opts:
             out.append(opt_tiles(opts, opy, swatch=(G['BOOK'] == 1 and n == 3), avail=width - hang() - 1))
         if stems:      # run 4: rows the child circles in (tone rows, picture-word rows)
@@ -2417,6 +2491,12 @@ def ex_body_core(i, n, width, skip=False):
             out.append(f'<ol class="stems{" two" if tones else ""}">' + ''.join(rr) + '</ol>')
     elif kind == 'listen_answer' and is_pairing(i):
         out.append(pairing_table(i, n, width))
+    elif kind == 'listen_answer' and i.get('tick_each'):
+        # one choice a question: every question has its own row of names to tick
+        out.append('<table class="tft tick3">' + ''.join(
+            f'<tr class="tf"><td class="tf-s">{zh(q, qpy_, st, cls="sub", lead=subn(k + 1))}</td><td class="tfbox">'
+            + ''.join(tick() + zh(o, opy[j] if j < len(opy) else None, st, cls='hz', tag='span') + ' ' for j, o in enumerate(opts)) + '</td></tr>'
+            for k, (q, qpy_) in enumerate(zip(i['questions_zh'], i.get('questions_pinyin') or [None] * 9))) + '</table>')
     elif kind == 'listen_answer':
         nbox = item_space(i, n)[0] == 'nbox'
         qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
@@ -2578,6 +2658,10 @@ def ex_body_core(i, n, width, skip=False):
         for k, s in enumerate(stems):
             a = ans[k] if k < len(ans) and isinstance(ans[k], str) else s
             nbox = hanlen(a) + 1      # answer read for length only
+            if k == 0 and i.get('model_first'):          # the model is read, never copied: no grid under it
+                rows.append('<li class="si si-model">' + zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1)
+                                                            + f'<span class="mdl">{tag2("例子")}</span>') + '</li>')
+                continue
             if re.search(r'[\u4e00-\u9fff]', s or ''):
                 line = zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1))
             else:
@@ -2818,7 +2902,7 @@ SPACES = {1: [
     (2, 'ask_answer', '把同学的家人画出来', 'box', 52),
     (3, 'listen_answer', '听老师读（或听录音），写一写', 'lines', 1),
     (3, 'ask_answer', '画一张颜色表', 'tally', (6, 1)),
-    (4, 'ask_answer', '画一张表：左手、右手', 'tally', (2, 1)),
+    (4, 'ask_answer', '左手还是右手', 'tally', (2, 1, ('左手', '右手'))),
     (4, 'read_answer', '把大头画出来', 'box', 62),
     (6, 'listen_answer', '早饭的写 1', 'nbox', None),
     (7, 'listen_answer', '大家在哪里找课本', 'nbox', None),
@@ -2850,9 +2934,10 @@ def space_html(i, n):
     if what == 'faces':
         return '<table class="faces"><tr>' + '<td><span class="face"></span><span class="face-l"></span></td>' * arg + '</tr></table>'
     if what == 'tally':
-        c, r = arg
+        c, r, heads = (tuple(arg) + (None,))[:3]          # heads: the column heads, where the page gives them
         row = lambda k: f'<tr class="{k}">' + '<td></td>' * c + '</tr>'
-        return '<table class="tally">' + row('ty-h') + row('ty-b') * r + row('ty-h') + '</table>'
+        top = ('<tr class="ty-h">' + ''.join(f'<td class="ty-t">{hz(x, "", S("stem"))}</td>' for x in heads) + '</tr>') if heads else row('ty-h')
+        return '<table class="tally">' + top + row('ty-b') * r + row('ty-h') + '</table>'
     if what == 'bag':
         return f'<div class="bagbox">{BAG}</div>'
     return ''
@@ -2969,6 +3054,18 @@ SPLIT_KINDS = ('write_paragraph', 'write_sentence', 'reorder', 'read_answer', 'f
                'translate', 'true_false', 'listen_answer', 'listen_point')
 
 
+def must_line(i):
+    """自己写: the characters a writing task asks for from memory (its must_write). Anything else may be copied or
+    written in Pinyin; the child reads that on the task itself."""
+    # not in the 小测, whose answers it would give away
+    mw = i.get('must_write') or []
+    if not mw or i.get('choice') is True or all(c in (i.get('prompt_zh') or '') for w in mw for c in w):
+        return ''            # the prompt itself names them all
+    return (f'<div class="mustl">{icon("pencil", "ic-s")}<span class="must-t">{furn("自己写")}</span> '
+            + ' '.join(f'<span class="must-w">{hz(w, "", S("home"))}</span>' for w in mw)
+            + '<span class="must-en" lang="en-AU">Write these yourself. Copy the others from the page, or use Pinyin.</span></div>')
+
+
 def ex_item(i, n, width, wide=False, top=''):
     """One item head for the whole series (L6/L7): the filled number circle and the instruction share
     the first line; the skill tag (and the 拓展 mark on optional items, once) follow the number; the
@@ -2983,7 +3080,8 @@ def ex_item(i, n, width, wide=False, top=''):
     split = split and plan(f'nosplit-x{n}-{i.get("n")}') != 1      # run 4: the fill planner keeps it whole
     tcls = ''
     head = (zh(i.get('prompt_zh') or '', P(i.get('prompt_pinyin')), S('prompt'), cls='prompt hang', lead=lead)
-            + (f'<p class="prompt-en" lang="en-AU">{esc(i.get("prompt_en"))}</p>' if i.get('prompt_en') else ''))
+            + (f'<p class="prompt-en" lang="en-AU">{esc(i.get("prompt_en"))}</p>' if i.get('prompt_en') else '')
+            + must_line(i))
     body = ex_body(i, n, width - hang())
     if split:
         # L3 (layout review 2): the head of an item that may break keeps its shared options and its first
@@ -3097,7 +3195,8 @@ def speak_card(b, u, key):
     av = fig(G['SPEAK_AVATAR'], 'fl av-l') if G['SPEAK_AVATAR'] else ''
     return (f'<div class="speakcard bx-keep" id="m-{key}">{av}'
             + f'<div class="sc-head">{icon("mic", "ic-h")}{pill("听说")}</div>'
-            + zh(m.get('zh'), P(m.get('pinyin')), S('body')) + en(m.get('en'), 'en-s') + '<div class="clear"></div></div>')
+            + ((zh(b['prompt']['zh'], P(b['prompt'].get('pinyin')), S('body')) + en(b['prompt'].get('en'), 'en-s')) if b.get('prompt') else '')
+            + zh(m.get('zh'), P(m.get('pinyin')), S('body'), cls='sc-m') + en(m.get('en'), 'en-s') + '<div class="clear"></div></div>')
 
 
 def b_speaking(b, u, key=None):
@@ -3134,6 +3233,15 @@ def b_ican(b, u=None, key=None):
     return keep(header('i_can', kept=False), 43 if S('ruby') else 26) + ican_box(b, key, 'ican-free')
 
 
+def choice_line(d):
+    """The 选做 swap of a take-home day: fewer times for the core characters, the 选做 ones instead."""
+    c = d.get('choice')
+    if not isinstance(c, dict):
+        return ''
+    return (f'<div class="hchoice">{zh(c.get("zh"), P(c.get("pinyin")), S("home") - 1, lead=choice_badge())}'
+            f'{en(c.get("en"), "en-xs")}</div>')
+
+
 def b_home(b, u):
     tracks = {t.get('stream'): t for t in b.get('tracks') or []}
     ls, rw = tracks.get('listen_speak', {}), tracks.get('read_write', {})
@@ -3145,13 +3253,13 @@ def b_home(b, u):
             return '<td class="hc"></td>'
         # no cross-reference chip (L8): the task text says what it builds on
         return (f'<td class="hc"><span class="h-tick">{tick()}</span>'
-                + zh(d.get('task_zh'), P(d.get('task_pinyin')), S('home')) + en(d.get('task_en'), 'en-xs') + '</td>')
+                + zh(d.get('task_zh'), P(d.get('task_pinyin')), S('home')) + en(d.get('task_en'), 'en-xs') + choice_line(d) + '</td>')
     rows = ''.join(f'<tr id="h{u["unit_number"]}-{d}"><td class="hday"><span class="dayc">{icon("sun", "ic-sun")}<span class="day-n">{d}</span></span></td>'
                    f'{cell(ls, d)}{cell(rw, d)}</tr>' for d in days)
     # the header keeps the table head and the first day row (about 30 mm in Book 1, 22 mm in Book 4)
     return (keep(header('take_home', kept=False), 34 if S('ruby') else 24) + '<table class="home"><thead><tr><th class="th-d"></th>'
             f'<th class="th-l">{pill("听说")}<span class="th-en" lang="en-AU">Listen &amp; Speak · for everyone</span></th>'
-            f'<th class="th-w">{pill("读写")}<span class="th-en" lang="en-AU">Read &amp; Write · if asked, or for more</span></th>'
+            f'<th class="th-w">{pill("读写")}<span class="th-en" lang="en-AU">Read &amp; Write · {"for everyone" if is_v3(u) else "if asked, or for more"}</span></th>'
             f'</tr></thead><tbody>{rows}</tbody></table>')
 
 
@@ -3177,7 +3285,7 @@ def b_extension(b, u):
     n = u['unit_number']
     inner = W('full')
     out = []
-    cards = b.get('cards') or []
+    cards = [] if is_v3(u) else b.get('cards') or []        # V3: the 选做 cards stand with the other characters
     rc = b.get('radical_corner')
     head = header('extension', kept=False)
     if cards:
@@ -3193,7 +3301,7 @@ def b_extension(b, u):
         wide = [p for p in pics if G['IMAGES'][p]['placement'] == 'wide']
         out.append(f'<div class="ext-reading" id="er{n}">')
         sub = (f'<div class="sub-h">{icon("book", "ic-h")}{furn("拓展阅读")}'
-               f'<span class="sub-en" lang="en-AU">Reading</span></div>')
+               f'<span class="sub-en" lang="en-AU">Reading{" · for everyone, if there is time" if is_v3(u) else ""}</span></div>')
         fr = [p for p in pics if p not in wide]
         late = plan(f'rpic-{n}') and fr and not wide
         # run 6 (B1 p140): a wide 拓展阅读 picture that holds the reading back goes after the reading and its
@@ -3220,7 +3328,16 @@ def b_extension(b, u):
         out.append('<div class="clear"></div>' + after_tasks(rd.get('after_tasks'))
                    + (''.join(fig(p, 'wide-pic wide-late') for p in wide) if wlate else '') + '</div>')
     wt = b.get('writing_task')
-    if wt:
+    if wt and wt.get('choice'):
+        # V3: 选做 writing has no boxes on the page; it is written in the exercise book
+        sc = wt.get('scaffold_zh') or []
+        out.append(f'<div class="wtask chbox" id="w{n}"><div class="sub-h">{icon("pencil", "ic-h")}{furn("拓展写作")}'
+                   f'<span class="sub-en" lang="en-AU">Writing</span>{pill("读写")}{choice_badge()}</div>'
+                   + zh(wt.get('zh'), P(wt.get('pinyin')), S('body')) + en(wt.get('en'), 'en-s')
+                   + ('<div class="scaffold">' + ''.join(zh(s, None, S('home'), tag='span', cls='scf') for s in sc) + '</div>' if sc else '')
+                   + zh('写在本子上。不会写的字，可以写拼音。', None, S('body') - 2, cls='wclose')
+                   + en('Write it in your exercise book. Copy a character you do not know, or use Pinyin.', 'en-s wclose') + '</div>')
+    elif wt:
         sc = wt.get('scaffold_zh') or []
         per = per_row(inner)
         # layout review 3 (A1): the grid's total rows are the fill planner's u{n}-wrows, at least WGRID_MIN
@@ -3242,6 +3359,46 @@ def b_extension(b, u):
     return ''.join(out)
 
 
+def b_test(b, u):
+    """小测 (writing table V3): one page, the whole class sits the same test, the last question is 选做 and has no
+    boxes. The listening script and the answers are never printed here."""
+    n = u['unit_number']
+    out = [header('unit_test', extra=f'<span class="tst-name">{furn("名字")} <span class="tst-l"></span></span>'),
+           '<div class="tst-note">' + zh(b['note'].get('zh'), P(b['note'].get('pinyin')), S('body') - 1) + en(b['note'].get('en'), 'en-s') + '</div>']
+    W_ = W('full') - hang()
+    for p in b.get('parts') or []:
+        k = p['kind']
+        if k == 'read_match':
+            pairs = [dict(left=x['left'], right=p['pairs'][j]['right']) for x, j in zip(p['pairs'], p['order'])]
+            body = '<table class="match match-w tst-m">' + ''.join(
+                f'<tr><td class="ml">{hz(x["left"], "", S("stem"), force=True)}</td><td class="md"><span class="dot"></span></td>'
+                f'<td class="mgap"></td><td class="md"><span class="dot"></span></td><td class="mr" lang="en-AU">{esc(x["right"])}</td></tr>'
+                for x in pairs) + '</table>'
+        elif k == 'listen_circle':
+            body = '<table class="tst-c"><tr>' + ''.join(
+                f'<td>{subn(j + 1)}' + ''.join(f'<div class="tst-o">{hz(o, "", S("stem"), force=True)}</div>' for o in r) + '</td>'
+                for j, r in enumerate(p['rows'])) + '</tr></table>'
+        elif k == 'pinyin_write':
+            body = '<table class="tst-p"><tr>' + ''.join(
+                f'<td>{subn(j + 1)}<div class="tst-py" lang="zh-Latn-pinyin">{esc(w["answer_pinyin"])}</div>'
+                f'<div class="tst-en" lang="en-AU">{esc(w["en"])}</div>{boxes(len(w["answer"]), 40)}</td>'
+                for j, w in enumerate(p['words'])) + '</tr></table>'
+        elif k == 'write_sentences':
+            body = '<ol class="stems">' + ''.join(
+                # the cue in Pinyin and English only: its characters would give the answer away
+                f'<li class="si"><p class="pyl stem-py sub" lang="zh-Latn-pinyin">{subn(j + 1)}{esc(c["pinyin"])}</p>'
+                f'<p class="enq enq-u" lang="en-AU">{esc(c["en"])}</p>{boxes(per_row(W_), W_, wrap="tz-out")}</li>'
+                for j, c in enumerate(p['cues'])) + '</ol>'
+        else:
+            body = ''
+        ch = p.get('choice') is True
+        out.append(f'<div class="ex tst{" chbox" if ch else ""}{" tst-next" if p.get("new_page") else ""}" id="ut{n}-{p["n"]}"><div class="ex-top">'
+                   + zh(p['prompt_zh'], P(p.get('prompt_pinyin')), S('prompt'), cls='prompt hang',
+                        lead=ncircle(p['n']) + pill(p['skill']) + (choice_badge() if ch else ''))
+                   + f'<p class="prompt-en" lang="en-AU">{esc(p["prompt_en"])}</p></div><div class="ex-b">{body}</div></div>')
+    return ''.join(out)
+
+
 def wgrid():
     """The unit-end 拓展写作 grid (layout review 3): (rows kept with the task, most rows in all)."""
     return (2, 10) if S('ruby') else (3, 14)
@@ -3251,6 +3408,7 @@ BLOCKS = {
     'review': b_review, 'recite': b_recite, 'characters_core': b_chars, 'vocabulary': b_vocab,
     'text': b_text, 'culture': b_culture, 'exercises': b_exercises, 'activity': b_activity,
     'speaking': b_speaking, 'i_can': b_ican, 'take_home': b_home, 'extension': b_extension,
+    'unit_test': b_test,
 }
 
 
@@ -3325,7 +3483,8 @@ def opener(u):
     cc = (B.get('characters_core') or {}).get('cards') or []
     rec = B.get('recite') or {}
     tx = B.get('text') or {}
-    chips = ''.join(f'<span class="op-chip">{hz(c["character"])}</span>' for c in cc)
+    half = math.ceil(len(cc) / 2) if is_v3(u) and len(cc) > 7 else 0          # two even rows; a word (什么) stays together
+    chips = ''.join(('<br>' if half and k == half else '') + f'<span class="op-chip">{hz(c["character"])}</span>' for k, c in enumerate(cc))
     # DB-08: the title never wraps. The band is a fixed table (number · title · strip); the title steps
     # down from unit_zh only if its characters (1 em each) would not fit its cell.
     title_w = 180 - (S('op_circ') + 4) - OP_STRIP - 3
@@ -4131,6 +4290,56 @@ table.sgrid td.sg { background: #fff; border: .5pt solid %(ar)s; border-radius: 
 .recog .rcirc { margin: 0 1.5mm 1.5mm 0; width: %(rec_cell)smm; }
 .ext-cards .ccard { background: #fff; }
 
+/* writing table V3: 基础写 / 只认 / 选做 */
+.base-h { margin: 0 0 2mm; }
+.base-t { font: bold 11pt %(HEI)s; color: #fff; background: %(ac)s; border-radius: 1.5mm; padding: .6mm 2.4mm; }
+.base-t .fpy { color: #fff; font-weight: normal; }
+.base-en { font: 9.5pt %(ENB)s; color: %(ink)s; margin-left: 2.5mm; }
+.recog3 { margin-top: 2mm; padding: 2mm %(pad)smm; }
+.recog3 .recog-h { break-after: avoid; }
+.ro-tag { display: inline-block; font: bold 10pt %(HEI)s; color: %(ink)s; background: #fff; border: .75pt solid %(soft)s; border-radius: 1.5mm; padding: .2mm 2mm; margin-left: 3mm; }
+.ro-tag .fpy { font-weight: normal; }
+.sgrid6 .sg-w { margin-top: .5mm; padding-top: .4mm; }
+table.sgrid6 td.sg { padding: .5mm .4mm .6mm; }
+.scell.sc-ro { width: 19.5mm; height: 19.5mm; margin: .5mm auto .3mm; border: .5pt solid %(ar)s; border-radius: 1mm; }
+.badge-ch, .mdl { display: inline-block; border-radius: 1.5mm; padding: 0 1.8mm; font: bold %(label)spt/1.5 %(HEI)s; text-indent: 0; margin-right: 1.5mm; vertical-align: 1mm; white-space: nowrap; }
+.badge-ch { color: #fff; background: #1F6B63; }
+.badge-ch .rt { color: #fff; }
+.mdl { color: %(ink)s; background: %(paper3)s; }
+.chpanel { margin-top: 5mm; }
+.ch-h { margin-bottom: .5mm; }
+.ch-h .badge-ch { font-size: 11pt; padding: .4mm 2.4mm; vertical-align: 0; }
+.ch-en { font: bold 9.5pt %(ENH)s; color: #1F6B63; }
+.chpanel .en-s { margin-bottom: 2mm; }
+.choice .ccard { background: #E4F3F1; border-color: #6FB3AB; border-left-width: 1.6mm; }
+.sc-m { margin-top: 1.5mm; }
+.tick3 td.tfbox { white-space: nowrap; }
+td.ty-t { text-align: center; }
+.choice .scell { border-color: #2A7F78; }
+.choice .cc-py, .choice .cmp-py, .choice .rn-py, .choice .epy, .hchoice .epy { color: #1F6B63; }
+.wtask .badge-ch { margin-left: 2.5mm; }
+.choice .ety-lab, .choice .ex-lab, .choice .tpill { color: #1F6B63; background: #C9E6E2; }
+.chbox { background: #E4F3F1; border: .75pt solid #6FB3AB; border-radius: 2.5mm; padding: 2.5mm %(pad)smm; }
+.hchoice { background: #E4F3F1; border-left: 1.2mm solid #6FB3AB; border-radius: 1mm; padding: 1mm 1.5mm; margin-top: 1.2mm; }
+.mustl { margin: .6mm 0 .8mm %(hang)smm; line-height: 1.3; }
+.mustl .ic-s { width: 3.2mm; height: 3.2mm; color: %(ac)s; vertical-align: -.4mm; margin-right: .8mm; }
+.must-t { font: bold %(label)spt %(HEI)s; color: %(ad)s; }
+.must-w { margin: 0 .8mm; }
+.must-en { font: %(ety_en)spt %(ENB)s; color: %(soft)s; margin-left: 1.5mm; }
+/* 小测 */
+.tst-name { float: right; font: 9.5pt %(HEI)s; color: %(ink)s; }
+.tst-l { display: inline-block; width: 45mm; border-bottom: .75pt solid %(soft)s; }
+.tst-note { margin: 0 0 3mm; }
+.ex.tst { margin-bottom: 4mm; }
+.b-unit_test { break-before: page; page-break-before: always; }
+.tst-next { break-before: page; page-break-before: always; }
+table.tst-c, table.tst-p { width: 100%%; table-layout: fixed; }
+table.tst-c td, table.tst-p td { vertical-align: top; }
+.tst-o { text-align: center; line-height: 1.25; margin: 0 2mm 1mm 5mm; border: .5pt solid %(ar)s; border-radius: 2mm; }
+.tst-py { display: inline-block; font: bold 12pt %(PY)s; color: %(ad)s; }
+.tst-en { font: 8.5pt %(ENB)s; color: %(soft)s; margin: .3mm 0 1mm; }
+.tst-m td.ml { width: 60mm; }
+
 /* vocabulary */
 table.vocab { width: 100%%; table-layout: fixed; border-collapse: separate; border-spacing: 0; }
 table.vocab > tr > td, table.vocab > tbody > tr > td { padding: 0; vertical-align: middle; }
@@ -4231,6 +4440,7 @@ td.exc + td.exc { padding-right: 0; padding-left: 3mm; }
 .ex-split ol.stems > li:last-child:nth-child(n+3) { break-before: avoid; page-break-before: avoid; }
 .pcard { display: inline-block; margin: 0 2.4mm 2.4mm 0; vertical-align: top; }
 .wsc .fig { margin: 0 auto 1mm; }
+table.letters { table-layout: fixed; margin: 0 auto 1mm; } table.letters td { text-align: center; }
 .nowr { white-space: nowrap; }
 .pcrow { line-height: 0; white-space: nowrap; break-inside: avoid; page-break-inside: avoid; }
 .pcrow .ph { line-height: 1.15; white-space: normal; }
@@ -4562,7 +4772,8 @@ KAI_CLASSES = {'zh', 'hz', 'kai'}
 FURNITURE_CLASSES = {
     'tab-zh': 'block-header tab (Song)', 'op-num': 'unit number 第N课 (Song)', 'op-zh': 'unit title on opener (Song)',
     'fm-zh': 'section title (Song)', 'apx-h': 'appendix heading (Song)', 'ct-tz': 'unit title in contents (Song)',
-    'pill': 'skill pill (Hei)', 'badge-ext': '拓展 badge (Hei)', 'tpill': 'stroke-count / radical chip (Hei)',
+    'pill': 'skill pill (Hei)', 'badge-ch': '选做 badge (Hei)', 'mdl': '例子 tag (Hei)', 'must-t': '自己写 label (Hei)', 'base-t': '基础写 label (Hei)',
+    'ro-tag': '只认，不用写 (Hei)', 'tst-name': 'name line of the test (Hei)', 'badge-ext': '拓展 badge (Hei)', 'tpill': 'stroke-count / radical chip (Hei)',
     'imp-title': 'imprint title (Song)', 'on-z': 'unit number 第N课 (Song)', 'cs-hz': '核心句型 label (Hei)',
     'cs-ext': '（拓展） (Hei)', 'ex-lab': '组词 / 例句 label (Hei)', 'ety-lab': '字源 / 记一记 label (Hei)', 'ex-lab': '组词 / 例句 label (Hei)', 'follows': 'follow chip 第N题 (Hei)',
     'recog-h': '认一认 label (Hei)', 'sub-h': '拓展阅读 / 写一写 label (Hei)', 'lbl': '读后 label (Hei)',

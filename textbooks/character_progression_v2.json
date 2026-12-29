@@ -309,20 +309,6 @@
       "tier": "core"
     },
     {
-      "character": "目",
-      "pinyin": "mù",
-      "band": 1,
-      "unit": 4,
-      "tier": "core"
-    },
-    {
-      "character": "耳",
-      "pinyin": "ěr",
-      "band": 1,
-      "unit": 4,
-      "tier": "core"
-    },
-    {
       "character": "大",
       "pinyin": "dà",
       "band": 1,
@@ -337,15 +323,43 @@
       "tier": "core"
     },
     {
-      "character": "足",
-      "pinyin": "zú",
+      "character": "长",
+      "pinyin": "cháng / zhǎng",
       "band": 1,
       "unit": 4,
       "tier": "core"
     },
     {
-      "character": "长",
-      "pinyin": "cháng / zhǎng",
+      "character": "很",
+      "pinyin": "hěn",
+      "band": 1,
+      "unit": 4,
+      "tier": "core"
+    },
+    {
+      "character": "什",
+      "pinyin": "shén",
+      "band": 1,
+      "unit": 4,
+      "tier": "core"
+    },
+    {
+      "character": "么",
+      "pinyin": "me",
+      "band": 1,
+      "unit": 4,
+      "tier": "core"
+    },
+    {
+      "character": "们",
+      "pinyin": "men",
+      "band": 1,
+      "unit": 4,
+      "tier": "core"
+    },
+    {
+      "character": "颜",
+      "pinyin": "yán",
       "band": 1,
       "unit": 4,
       "tier": "ext"
@@ -358,8 +372,22 @@
       "tier": "ext"
     },
     {
-      "character": "牙",
-      "pinyin": "yá",
+      "character": "位",
+      "pinyin": "wèi",
+      "band": 1,
+      "unit": 4,
+      "tier": "ext"
+    },
+    {
+      "character": "只",
+      "pinyin": "zhī / zhǐ",
+      "band": 1,
+      "unit": 4,
+      "tier": "ext"
+    },
+    {
+      "character": "耳",
+      "pinyin": "ěr",
       "band": 1,
       "unit": 4,
       "tier": "ext"
@@ -1312,13 +1340,6 @@
     {
       "character": "和",
       "pinyin": "hé",
-      "band": 2,
-      "unit": 8,
-      "tier": "core"
-    },
-    {
-      "character": "很",
-      "pinyin": "hěn",
       "band": 2,
       "unit": 8,
       "tier": "core"
@@ -3332,5 +3353,16 @@
       "unit": 8,
       "tier": "ext"
     }
-  ]
+  ],
+  "writing_table_v3": {
+    "signed": "John, 29 Dec 2026: 签字，先做 B1U4",
+    "table": "writing_plan_v3.json",
+    "units": {
+      "B1U4": {
+        "core": 9,
+        "ext": 5
+      }
+    },
+    "note": "Units listed here follow the signed writing table V3; every other unit still follows the table of December 13. A unit is added when it is rebuilt."
+  }
 }

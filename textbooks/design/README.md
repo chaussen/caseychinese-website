@@ -211,3 +211,5 @@ John's layout notes and the publication-layout review (`LAYOUT_REVIEWER.md`; rev
 **Cast ages** across the series: DESIGN_SYSTEM §13 and both CHARACTERS.md files (two content questions for John: 小红 13 or 15 in Book 4 Unit 5; 小红 10 in a Book 1 Unit 8 example sentence).
 
 Books 2 and 3: add `book2/` and `book3/` with a manifest, then `--book 2` / `--book 3` render with the band colours and cover already in the script (their sizes are provisional, §3.3).
+
+**Writing table V3 (29 Dec 2026, B1U4 first).** A unit with a `unit_test` block is laid out for the new table (`is_v3`): the write cards under 基础写; the read-only characters in one grid, each with its rainbow strokes, marked 只认，不用写 (`read_only_panel`); the 选做 cards after it in teal, without trace boxes (`choice_panel`); a 自己写 line on writing tasks (`must_line`); the 选做 swap inside the take-home table (`choice_line`); and the 小测 on two pages of its own (`b_test`), the first on a right-hand page. Unit 4's pages were set by hand: its whole plan is in `book1/plan_seeds.json`, so check where the 小测 starts when the plan or the content changes. `--units N` now measures only the units it proofs.

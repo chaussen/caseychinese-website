@@ -344,3 +344,16 @@ Q9: `pedagogy_check.py` gains M10 (must-know words read or practised in their un
 ## 28 Dec 2026: folder consolidation (asked by John in chat, UNSIGNED)
 
 Path references in the reviewer briefs and this file were updated to match; no rule text changed except AGENTS.md rule 6 (PDFs are not committed). The list of moves is in `README.md`, "Where things moved". Retired files were moved out of the repository, not deleted.
+
+## 29 Dec 2026: B1U4 rebuilt as the classroom trial of writing table V3 (table and design signed by John; the unit itself UNSIGNED)
+
+Only B1U4 follows the new table. Working file: `_archive/run13_b1u4_trial/patch_b1u4.py` (run once on the content of `bcd0b64`). Decided while building, for John to confirm or change when he sees the unit:
+
+- The five 选做 characters stand right after the read-only ones, not at the end of the unit, in a colour of their own (teal), with strokes but no trace boxes. Book 2 needs another colour, because teal is its band colour.
+- 选做 homework is a swap: fewer copies of the core characters, then the 选做 ones. The number of strokes stays about the same (day 1: 114 or 108; day 2: 126 or 123).
+- 小测 is a new last block, two pages. Its first page (writing from Pinyin, four sentences) shows none of the characters it asks for.
+- 25 exercises (23 before): 写谜语 and 写问题 are new, item 3 now sorts the nine core characters by strokes.
+- 长 has 长 as its radical (GF 0011-2009), not 丿. 朵, 心, 足 and 牙 in the read-only grid show their own meaning where the unit lists the character as a word.
+- A printed 自己写 line names what a writing task asks for from memory. The 小测 does not print it, because it would give the answers away.
+
+Checks that fail only because the other 31 units still follow the old table: `validate_governance.py` Book 2 (很 still has a card in B2U8), `promotion_check.py` P11 twice (the Book 1 front matter still says 122 recognise characters; it is 124 now). Characters V3 teaches to write earlier than the book does today, printed to copy in B1U4: 不 也 个.

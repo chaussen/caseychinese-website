@@ -211,3 +211,17 @@ Speaking-track items must be answerable from pinyin, not from characters alone. 
 | `skill` | any exercise | optional override of the printed 听说 / 读写 tag; otherwise derived from `kind` (`listen_point`, `listen_answer`, `ask_answer`, `translate` → 听说; everything else → 读写) |
 
 The renderer prints the skill tag on every item and ruled writing lines under `write_sentence`, `write_paragraph` and `draw_label`. `take_home` Day 1 must not depend on a recording (no audio is published).
+
+## 9. Writing table V3 (signed by John, 29 December 2026; B1U4 is the trial unit)
+
+A unit follows this section once it is listed in `writing_table_v3.units` of `character_progression_v2.json`. Its write cards then come from `writing_plan_v3.json`: 基础写 (everyone writes them) in `characters_core.cards`, 选做写 (any student may, in any unit) in `extension.cards`; every other character is read only (只认，不用写).
+
+| Field | Where | Purpose |
+|---|---|---|
+| `must_write` | writing exercises, `take_home` days, `unit_test` parts | the words the student writes from memory (必考关键词). Every character of them is 基础写 in this unit or an earlier one; anything else may be copied or written in Pinyin. `writing_plan_check.py` checks it |
+| `model_first` | `write_sentence` | the first stem is a model: printed without boxes, not copied, not counted |
+| `choice` | a `take_home` day (object `zh`, `pinyin`, `en`) | the 选做 swap: fewer times for the core characters, the 选做 characters instead |
+| `choice: true` | `extension.writing_task`, the last `unit_test` part | the whole task is 选做; it prints without boxes |
+| `pinyin_ok` | writing tasks | Pinyin is accepted for characters outside `must_write` |
+
+`unit_test` (小测) is the thirteenth and last block of such a unit: `title_zh`, `title_en`, `note`, `parts[]` with `n`, `kind`, `skill`, the prompt fields and, by kind, `words` (`pinyin_write`), `cues` (`write_sentences`, printed in Pinyin and English only), `rows` and `script_zh` (`listen_circle`), `pairs` and `order` (`read_match`), nothing (`choice_write`, last). `new_page: true` opens the second page, so that the characters printed there do not give the first page's answers away. `script_zh` and `answer` print only in the teacher's key.

@@ -9,13 +9,14 @@ Read `../AGENTS.md` first. It holds the working rules for this folder.
 | **The four books** (the only authority for what is printed) | `content_b1.json` … `content_b4.json` |
 | **Write characters by unit** (byte-exact; never hand-edit) | `character_progression_v2.json` |
 | **Recognise characters by unit** (frozen; signed changes only) | `recognise_schedule.json` |
+| **Writing table V3** (signed 29 Dec 2026: 基础写 and 选做写 of all 32 units; a unit follows it once it is listed in `writing_table_v3.units` of the progression, B1U4 first) | `writing_plan_v3.json` |
 | **John's rulings** (only John writes it) | `CFCS_QA_Decisions_Ledger.json` |
 | **John's observations** (logged the same day) | `CFCS_John_Observations.md` |
 | **Data kept by hand** | `support_approved.json` (characters a book may use without teaching them, each with a reason), `reading_overrides.json` (readings the tools get wrong), `radical_names.json` (what each radical is called), `grammar_sequence.json`, `instruction_pinyin.json`, `exercise_design_waivers.json`, `pedagogy_waivers.json` |
 | **Data that is generated** | `support_pinyin.json` (`pinyin_gen.py --support`), the generated fields inside `content_bN.json` (`../AGENTS.md` rule 4), `_r5_reader/*.html` |
 | **Governing documents** | `Content_Schema_v2_1.md`, `S_Tier_Policy.md`, `Rebuild_Workflow_v4.md`, `CFCS_QA_Oracle_v1_3.md`, `CFCS_Can_Do_Ladder_v1.md`, `CFCS_R5_DECISIONS_OPEN.md`, `CFCS_R5_Rule_Library_Consolidation.md`, `CFCS_Upgrade_Plan_VCAA.md` |
 | **Reviewer briefs** | `CFCS_Pedagogy_Reviewer.md`, `CFCS_Exercise_Design_Reviewer.md`, `CFCS_Curriculum_Reviewer.md`, `_archive/run2/CFCS_Language_Agent_Brief_Run2.md`, `design/LAYOUT_REVIEWER.md` |
-| **Checks** | `validate_governance.py`, `promotion_check.py` (is every scheduled character taught, does every much-used one have a place), `page_reading_check.py` (reads the rendered HTML: is every reading there), `r5_check.py`, `pedagogy_check.py`, `exercise_check.py`, `vcaa_check.py`, `cfcs_ladder_check.py` (with `cfcs_band_profile.py`), `r6_structure_check.py`, `pinyin_sync.py` (with `pinyin_align.py`) |
+| **Checks** | `validate_governance.py`, `promotion_check.py` (is every scheduled character taught, does every much-used one have a place), `page_reading_check.py` (reads the rendered HTML: is every reading there), `r5_check.py`, `pedagogy_check.py`, `exercise_check.py`, `vcaa_check.py`, `writing_plan_check.py` (V3 units: does every writing task ask only for characters taught to write by then), `cfcs_ladder_check.py` (with `cfcs_band_profile.py`), `r6_structure_check.py`, `pinyin_sync.py` (with `pinyin_align.py`) |
 | **Generators** | `build_backmatter.py` (run twice; idempotent), `pinyin_gen.py --support …` (regenerates `support_pinyin.json`), `render_r5.py` (reader HTML), `reader_pdf.py` (reader PDFs), `build_ledger.py` |
 | **Readings on the page** (shared by both renderers and the page check) | `page_readings.py` (what is taught when; the reading of any string), `page_ruby.py` (where a reading prints) |
 | **Language lookup kit** (for the language reviewer) | `d10_lookup_kit.py`, `idiom_gate.py`, `colloc.py`, `fixture_score.py`, `cfcs_vocab.json`, `cfcs_idiom_model.json`, `cfcs_r1_fixture.json`; see `D10_README.md` |
@@ -54,6 +55,7 @@ for n in 1 2 3 4; do python3 exercise_check.py --book $n; done   # 0 fails
 python3 vcaa_check.py 1 2 3 4                    # 0
 <venv>/python r6_structure_check.py              # 0
 python3 cfcs_ladder_check.py                     # 0 FAIL
+python3 writing_plan_check.py                    # 0 (units rebuilt to writing table V3)
 python3 pedagogy_check.py                        # places for a reader to look at
 <venv>/python render_r5.py --teacher             # reader HTML
 <venv>/python page_reading_check.py              # 0: reads the rendered HTML

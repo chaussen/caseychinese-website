@@ -307,7 +307,9 @@ for _u in units:
     for x in SCHED[f"B{bn}U{_u['unit_number']}"]:
         c = x['character']
         cand = [r for r in _rows if c in r['word']]
-        cand.sort(key=lambda r: (len(r['word']) == 1, len(r['word'])))
+        # a unit rebuilt to writing table V3 shows the character's own meaning when the unit lists it as a word (心, not 小心)
+        v3 = any(b['type'] == 'unit_test' for b in _u['blocks'])
+        cand.sort(key=lambda r: ((len(r['word']) == 1) != v3, len(r['word'])))
         if cand:
             w, py, en = cand[0]['word'], cand[0]['pinyin'], cand[0]['meaning_en']
         else:
@@ -471,7 +473,7 @@ REVIEW = {
     {"zh": "我会说“你好”，也会说我叫什么。", "en": "I can say hello and give my name."},
     {"zh": "我会说我家有几口人，都有谁。", "en": "I can say how many people are in my family and who they are."},
     {"zh": "我会从一数到十。", "en": "I can count from one to ten."},
-    {"zh": "我会说头、手、脚、眼睛、耳朵，也会写头、手、目、耳、足。", "en": "I can say 头, 手, 脚, 眼睛 and 耳朵, and write 头, 手, 目, 耳 and 足."},
+    {"zh": "我会说头、手、脚、眼睛、耳朵，也会写“我的手很小”。", "en": "I can say 头, 手, 脚, 眼睛 and 耳朵, and write 我的手很小."},
     {"zh": "我会说九个动物。", "en": "I can name nine animals."},
     {"zh": "我会说我最爱吃什么，最爱喝什么。", "en": "I can say what I most like to eat and drink."},
     {"zh": "我会说教室里有什么，也会说东西在哪里。",

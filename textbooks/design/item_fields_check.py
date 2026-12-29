@@ -144,6 +144,16 @@ def check(book, path):
                 py = k.endswith('pinyin')
                 if py and book >= 3 and not re.search(r'cards|rows|terms|glossed|glossary|family|compounds', p):
                     continue
+                # writing table V3 (Content_Schema_v2_1.md §9): the answers, the script and the must_write list of a home task or
+                # of the 小测 are for the teacher; a write_sentences cue prints in Pinyin and English only, so its Chinese on the
+                # page is the failure (it would give the answer away)
+                if b['type'] in ('take_home', 'unit_test') and re.search(r'\b(answer|script_zh|must_write)\b(?!_pinyin)', p):
+                    continue
+                if b['type'] == 'unit_test' and re.search(r'cues\[\d+\]\.zh$', p):
+                    n += 1
+                    if T.has(s):
+                        fails.append((un, b['type'], f'{p} is printed', s))
+                    continue
                 if k.startswith('recycle_') and book <= 2 and 'design' in os.path.basename(path):
                     continue                       # Books 1-2 in print: the carried-over words are not listed (round 9)
                 n += 1

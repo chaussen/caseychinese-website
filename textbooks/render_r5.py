@@ -492,6 +492,9 @@ def render_exercises(b):
         label = i.get('label_zh') or KIND_ZH.get(i.get('kind', ''), i.get('kind', ''))
         out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)} · {esc(STREAM_ZH.get(i.get("stream",""), i.get("stream","")))} · <span class="skill">{esc(skill_of(i))}</span></div>')
         out.append(zh_block(i.get('prompt_zh',''), i.get('prompt_pinyin')) + p(i.get('prompt_en',''), 'en'))
+        if i.get('must_write'):
+            # writing table V3: what the child writes from memory; the rest may be copied or written in Pinyin
+            out.append(zh_block('自己写：' + ' '.join(i['must_write'])) + p('Write these yourself. Copy the others from the page, or use Pinyin.', 'en'))
         if i.get('stem_zh'):
             stems = i['stem_zh'] if isinstance(i['stem_zh'], list) else [i['stem_zh']]
             spy = i.get('stem_pinyin') or []
@@ -504,6 +507,9 @@ def render_exercises(b):
                         out.append(f'<p class="py stem">{esc(spy[k] if isinstance(spy[k], str) else " / ".join(spy[k]))}</p>')
                 else:
                     out.append(line_with_py('· ', s, spy[k] if k < len(spy) else None))
+                if k == 0 and i.get('model_first'):          # the model is read, not copied: no line under it
+                    out.append(p('Example', 'en'))
+                    continue
                 if i.get('kind') in ('write_sentence', 'write_paragraph'):
                     out.append('<div class="wline"></div>')
         if i.get('stem_en'):
@@ -557,6 +563,20 @@ def render_answer_key(band_no, units):
                 out.append(table(['老师读', '谁说的', '答案'], [[esc(c['claim_zh']), esc(c['source_zh']), esc(c['answer_zh'])]
                                                         for c in blk['teacher_claims']]))
                 out.append('</div>')
+            if blk.get('type') == 'unit_test':
+                out.append(f'<div class="ex"><div class="exhead">{esc(blk["title_zh"])}</div>')
+                for q in blk['parts']:
+                    if q.get('script_zh'):
+                        out.append(h('p', f'{q["n"]}. 老师读：' + ' / '.join(q['script_zh']), 'ans'))
+                    elif q['kind'] == 'read_match':
+                        out.append(h('p', f'{q["n"]}. ', 'ans') + table(['', ''], [[esc(x['left']), esc(x['right'])] for x in q['pairs']]))
+                    else:
+                        a = [w['answer'] for w in q['words']] if q.get('words') else q.get('answer')
+                        out.append(h('p', f'{q["n"]}. 答案：' + fmt_answer(a), 'ans'))
+                out.append('</div>')
+            if blk.get('type') == 'take_home':
+                for d in [d for t in blk.get('tracks', []) for d in t.get('days', []) if d.get('answer')]:
+                    out.append(h('p', f'带回家 第 {d["day"]} 天：' + fmt_answer(d['answer']), 'small'))
             if blk.get('type') != 'exercises':
                 continue
             for i in blk.get('items', []):
@@ -603,6 +623,8 @@ def render_activity(b):
 def render_speaking(b):
     m = b.get('model', {})
     out = [h('h2', '口语 / Speaking')]
+    if b.get('prompt'):
+        out.append(zh_block(b['prompt']['zh'], b['prompt'].get('pinyin')) + p(b['prompt'].get('en', ''), 'en'))
     out.append(zh_block(m.get('zh',''), m.get('pinyin')) + p(m.get('en',''), 'en'))
     return '\n'.join(out)
 
@@ -627,7 +649,11 @@ def render_home(b):
             zh = han(d.get('task_zh',''), d.get('task_pinyin'))
             if d.get('task_pinyin'):
                 zh += f'<div class="py">{esc(d["task_pinyin"])}</div>'
-            rows.append([esc(d.get('day','')), zh, esc(d.get('task_en',''))])
+            en_ = esc(d.get('task_en',''))
+            if isinstance(d.get('choice'), dict):
+                zh += zh_block('【选做】' + d['choice']['zh'], P(d['choice'].get('pinyin')))
+                en_ += '<br>' + esc(d['choice'].get('en', ''))
+            rows.append([esc(d.get('day','')), zh, en_])
         out.append(table(['Day', '任务', 'English'], rows))
     pc = b.get('parent_card_convention') or {}
     if pc.get('note_zh'):
@@ -671,18 +697,41 @@ def render_extension(b):
             out.extend(zh_en_list(nt if isinstance(nt, list) else [nt]))
     wt = b.get('writing_task')
     if wt:
-        out.append(h('h3', '写一写 / Writing'))
+        out.append(h('h3', '写一写 / Writing' + (' · 选做' if wt.get('choice') else '')))
         out.append(zh_block(wt.get('zh',''), P(wt.get('pinyin'))) + p(wt.get('en',''), 'en'))
         if wt.get('scaffold_zh'):
             out.append('<ul class="scaffold">' + ''.join(f'<li>{esc(x)}</li>' for x in ([y for y in wt['scaffold_zh'].split('\n') if y.strip()] if isinstance(wt['scaffold_zh'], str) else wt['scaffold_zh'])) + '</ul>')
     out.append(stretch_reading(b.get('stretch_reading')))
     return '\n'.join(out)
 
+def render_test(b):
+    """小测 (writing table V3). The script and the answers print only in the teacher key."""
+    out = [h('h2', esc(b.get('title_zh', '')) + ' / ' + esc(b.get('title_en', '')))]
+    nt = b.get('note') or {}
+    out.append(zh_block(nt.get('zh', ''), P(nt.get('pinyin'))) + p(nt.get('en', ''), 'en'))
+    for q in b.get('parts', []):
+        out.append(f'<div class="ex" data-ex="t{esc(q["n"])}"><div class="exhead">{esc(q["n"])}. {esc(q.get("skill", ""))}{" · 选做" if q.get("choice") else ""}</div>')
+        out.append(zh_block(q['prompt_zh'], P(q.get('prompt_pinyin'))) + p(q.get('prompt_en', ''), 'en'))
+        k = q['kind']
+        if k == 'listen_circle':
+            out.append('<ol>' + ''.join('<li><div class="opts">' + ''.join(f'<span class="opt">{han(o)}</span>' for o in r) + '</div></li>' for r in q['rows']) + '</ol>')
+        elif k == 'read_match':
+            out.append(table(['', ''], [[han(x['left']), esc(q['pairs'][j]['right'])] for x, j in zip(q['pairs'], q['order'])]))
+        elif k == 'pinyin_write':
+            out.append(table(['拼音', 'English', '汉字'], [[esc(w['answer_pinyin']), esc(w['en']), '＿' * 2 * len(w['answer'])] for w in q['words']]))
+        elif k == 'write_sentences':
+            for j, c in enumerate(q['cues'], 1):
+                out.append(h('p', f'({j}) ' + esc(c['pinyin']), 'py') + p(c['en'], 'en') + '<div class="wline"></div>')
+        out.append('</div>')
+    return '\n'.join(out)
+
+
 RENDERERS = {
     'review': render_review, 'recite': render_recite, 'characters_core': render_chars,
     'vocabulary': render_vocab, 'text': render_text, 'culture': render_culture,
     'exercises': render_exercises, 'activity': render_activity, 'speaking': render_speaking,
     'i_can': render_ican, 'take_home': render_home, 'extension': render_extension,
+    'unit_test': render_test,
 }
 
 def render_unit(u, band_no):

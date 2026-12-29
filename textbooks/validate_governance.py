@@ -73,6 +73,13 @@ CANON = ['review', 'recite', 'characters_core', 'vocabulary', 'text', 'culture',
          'exercises', 'activity', 'speaking', 'i_can', 'take_home', 'extension']
 
 
+def v3_units(prog):
+    """Units rebuilt to the signed writing table V3 (29 Dec 2026): {'B1U4': {'core': 9, 'ext': 5}}. Their card
+    counts come from the table, and they end with a unit test; the cards themselves are checked against the
+    table by writing_plan_check.py. Every other unit keeps the budgets below."""
+    return (prog.get('writing_table_v3') or {}).get('units') or {}
+
+
 def blk(u, t):
     return next(b for b in u['blocks'] if b['type'] == t)
 
@@ -146,6 +153,11 @@ def strict_strings(u):
     out += [s['zh'] for s in b['i_can']['statements']] + [b['i_can']['closing_line_zh']]
     for tr in b['take_home']['tracks']:
         out += [d['task_zh'] for d in tr['days']]
+
+    for p in (b.get('unit_test') or {}).get('parts', []):
+        out += [x for r in p.get('rows', []) for x in r] + [x['left'] for x in p.get('pairs', [])]
+        out += [x['answer'] for x in p.get('words', [])] + [x['zh'] for x in p.get('cues', [])]
+        out += [x for x in p.get('answer', []) if isinstance(p.get('answer'), list)]
 
     e = b['extension']
     out += cards(e['cards'])
@@ -250,6 +262,7 @@ def main():
     prior = list(d.get('assumed_prior_recognise', {}).get('characters', []))
     instr = list(d['s_tier_policy']['instruction_lexicon'])
     rsrc = d.get('recognise_source')
+    V3 = v3_units(prog)
     sched = json.load(open(os.path.join(os.path.dirname(os.path.abspath(path)) or '.', 'recognise_schedule.json')))['units']
     ALLW = {c['character'] for c in prog['characters']}
     if len(set(instr)) != len(instr):
@@ -282,6 +295,8 @@ def main():
             # 1 block order. Oracle D14: the first unit of the series (B1U1) has
             # nothing before it, so it carries no review block; every other unit must.
             want = CANON[1:] if (bn == 1 and n == 1) else CANON
+            if tag in V3:
+                want = want + ['unit_test']
             if [x['type'] for x in u['blocks']] != want:
                 errs.append(f"{tag}: block order/presence != canonical"
                             + (" (B1U1 must have no review block, D14)" if bn == 1 and n == 1 else ""))
@@ -296,10 +311,13 @@ def main():
             if b['characters_core']['anchor'] not in core:
                 errs.append(f"{tag}: anchor not in core cards")
             want_core = 10 if (bn == 1 and n == 3) else E['core']
+            want_ext = E['ext']
+            if tag in V3:
+                want_core, want_ext = V3[tag]['core'], V3[tag]['ext']
             if len(core) != want_core:
                 errs.append(f"{tag}: core count {len(core)} != {want_core}")
-            if len(ext) != E['ext']:
-                errs.append(f"{tag}: ext count {len(ext)} != {E['ext']}")
+            if len(ext) != want_ext:
+                errs.append(f"{tag}: ext count {len(ext)} != {want_ext}")
 
             # 3 recognise
             rr = b['characters_core']['recognise_row']
@@ -465,6 +483,9 @@ def main():
         if len(set(allW)) != len(allW):
             errs.append(f"B{bn}: W character taught twice in band")
         expect = (E['core'] + E['ext']) * len(units) + (3 if bn == 1 else 0)
+        for t_, x in V3.items():
+            if t_.startswith(f'B{bn}U'):
+                expect += x['core'] + x['ext'] - E['core'] - E['ext']
         if len(allW) != expect:
             errs.append(f"B{bn}: band W total {len(allW)} != Standard §2 {expect}")
 

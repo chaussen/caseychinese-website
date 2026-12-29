@@ -48,6 +48,16 @@
     "B3U7": "敬",
     "B3U8": "旧"
    }
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Writing table V3, signed by John (签字，先做 B1U4). In B1U4 目, 足 and 牙 have no writing card any more and are read only; 位 has a 选做 card in the same unit, so it leaves the row. 很 is written in B1U4 instead of B2U8, so it needs no late outcome.",
+   "added": {
+    "B1U4": "目足牙"
+   },
+   "removed": {
+    "B1U4": "位"
+   }
   }
  ],
  "units": {
@@ -359,8 +369,18 @@
     "place": "kept"
    },
    {
-    "character": "位",
-    "pinyin": "wèi",
+    "character": "目",
+    "pinyin": "mù",
+    "place": "kept"
+   },
+   {
+    "character": "足",
+    "pinyin": "zú",
+    "place": "kept"
+   },
+   {
+    "character": "牙",
+    "pinyin": "yá",
     "place": "kept"
    }
   ],
@@ -2622,12 +2642,6 @@
    "as": "write"
   },
   {
-   "character": "很",
-   "needed_from_book": 1,
-   "taught": "B2U8",
-   "as": "write"
-  },
-  {
    "character": "欢",
    "needed_from_book": 1,
    "taught": "B2U8",
@@ -3126,12 +3140,6 @@
    "book": 2,
    "used_from_unit": 3,
    "written_in_unit": 7
-  },
-  {
-   "character": "很",
-   "book": 2,
-   "used_from_unit": 3,
-   "written_in_unit": 8
   },
   {
    "character": "高",
