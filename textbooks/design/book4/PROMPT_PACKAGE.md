@@ -14,6 +14,8 @@ For John. Everything needed to make the pictures for Book 4 (中文课本 第四
 
 Counts: **34 book images** (1 cover child, 8 unit openers, 10 scenes, 15 insets) plus **5 reference sheets**. Two were added in layout review 4 (20 Dec 2026): `b4_u06_ext_reading` and `b4_u08_ext_reading`, so every 拓展阅读 now has a picture; both print at the scene size, 88 × 66 mm. Book 1 has 113: Book 4 has no picture cards, no avatars, no icons, no spots and no front-matter pictures.
 
+**Changed 29 Dec 2026, after the round 10 rewrite.** Five 拓展阅读 readings have new titles (Units 2, 3, 5, 6 and 8); the list below gives the new title and the old one. Of the three exercise pictures in Phase 3B, one stays under a new name, `b4_u07_ex09_liubai` (before: `b4_u07_ex06_liubai`), and two are cancelled, `b4_u04_ex12_draw_label` and `b4_u08_ex12_draw_label`, because the student draws those. They are recorded under `exercise_pictures` in the manifest. For Phase 3, use the scene descriptions in the 27-scene command pack of 29 Dec 2026, not the older prompts here.
+
 What gets a picture, unit by unit:
 
 | Unit | Opener | 课文 | Culture | Recite | 拓展阅读 |
@@ -198,11 +200,11 @@ Reading order. Size is the minimum pixels; placement is the size class in §5. B
 | 7 | `b4_u02_recite` | 673x508 | inset | U2 · recite 题西林壁 | Mount Lu: seen side-on it is a long ridge, seen end-on a high peak. The poet walks inside the mountain. |
 | 8 | `b4_u02_text_scene` | 1039x780 | scene | U2 · 课文 真的还是假的 | Monday morning: Mingming shows Xiaohong the news on his phone. She asks who wrote it. |
 | 9 | `b4_u02_culture` | 1039x780 (inset printed one size up) | inset | U2 · culture: 春晚 the Spring Festival Gala | New Year's Eve: a family folds dumplings while the Spring Festival Gala plays on the television. |
-| 10 | `b4_u02_ext_reading` | 1039x780 (inset printed one size up) | inset | U2 · 拓展阅读 我家的三个人 | Three people in one family, three different screens: grandpa watches the TV news, mum a drama on her phone, the narrator short videos. |
+| 10 | `b4_u02_ext_reading` | 1039x780 (inset printed one size up) | inset | U2 · 拓展阅读 校园论坛：短视频越看越多，我们还记得什么？ (old title: 我家的三个人) | Three people in one family, three different screens: grandpa watches the TV news, mum a drama on her phone, the narrator short videos. |
 | 11 | `b4_u03_opener` | 2551x1276 | opener | U3 · unit 3 opener | Saturday morning: people from the neighbourhood plant trees along a creek together; Mingming and Xiaohong are there too. |
 | 12 | `b4_u03_text_scene` | 1039x780 | scene | U3 · 课文 这是谁的责任 | During the discussion Mingming and Xiaohong disagree. Ms Wang raises a hand: 'Wait a moment, please.' |
 | 13 | `b4_u03_culture` | 1039x780 (inset printed one size up) | inset | U3 · culture: 垃圾分类 rubbish sorting in Shanghai | In a Shanghai housing estate four bins stand together, and a volunteer shows an older resident how to sort. |
-| 14 | `b4_u03_ext_reading` | 673x508 | inset | U3 · 拓展阅读 星期六的食物银行 | A winter Saturday at the food bank: the narrator packs rice and flour bag by bag; an older man says thank you. |
+| 14 | `b4_u03_ext_reading` | 673x508 | inset | U3 · 拓展阅读 墨尔本社区食物银行：周日志愿者招募通知 (old title: 星期六的食物银行) | A winter Saturday at the food bank: the narrator packs rice and flour bag by bag; an older man says thank you. |
 | 15 | `b4_u04_opener` | 2551x1276 | opener (photo) | U4 · unit 4 opener | The Great Wall in autumn, running along the mountain ridges into the distance. |
 | 16 | `b4_u04_text_scene` | 1039x780 | scene | U4 · 课文 我们为什么要学历史 | Tang-dynasty Chang'an: merchants from the west lead camels laden with silk along the street. |
 | 17 | `b4_u04_culture` | 1039x780 | scene (photo) | U4 · culture: 兵马俑 the Terracotta Army | The Terracotta Army: rank upon rank of soldiers, and no two faces alike. |
@@ -210,19 +212,19 @@ Reading order. Size is the minimum pixels; placement is the size class in §5. B
 | 19 | `b4_u05_opener` | 2551x1276 | opener | U5 · unit 5 opener | Careers day at school: students question people from many jobs; Mingming looks at animation, Xiaohong talks to a teacher. |
 | 20 | `b4_u05_text_scene` | 1039x780 | scene | U5 · 课文 这份工作适合谁 | Mingming stands at the bookshop door with his application letter, reading the notice in the window. |
 | 21 | `b4_u05_culture` | 673x508 | inset | U5 · culture: 科举 the imperial examinations | An imperial examination hall: in row upon row of tiny cells, candidates write their essays. |
-| 22 | `b4_u05_ext_reading` | 673x508 | inset | U5 · 拓展阅读 第一天上班 | Saturday morning in the bakery: the new shop assistant hands a customer her bread while Xiaohong's mum looks on. |
+| 22 | `b4_u05_ext_reading` | 673x508 | inset | U5 · 拓展阅读 邮件：我的第一份兼职感想 (old title: 第一天上班) | Saturday morning in the bakery: the new shop assistant hands a customer her bread while Xiaohong's mum looks on. |
 | 23 | `b4_u06_opener` | 2551x1276 | opener | U6 · unit 6 opener | Summer: Mingming's family picnics under a great old tree in the park, with dumplings, sandwiches and watermelon on the rug. |
 | 24 | `b4_u06_recite` | 673x508 | inset | U6 · recite 九月九日忆山东兄弟 | Double Ninth: the brothers climb the heights, each wearing a sprig of zhuyu, but one is missing. |
 | 25 | `b4_u06_text_scene` | 1039x780 | scene | U6 · 课文 你是哪里人 | At the school sports carnival a schoolmate asks Mingming, 'Where are you from?' and Mingming cannot find the words. |
 | 26 | `b4_u06_culture` | 673x508 | inset | U6 · culture: 新金山 the walk from Robe to the goldfields | In the 1850s Chinese gold-seekers landed at Robe and walked more than four hundred kilometres to the goldfields. |
-| 27 | `b4_u06_ext_reading` | 1039x780 | scene | U6 · 拓展阅读 我有两个名字 | One evening the grandfather says the writer's Chinese name to them slowly, one character at a time. |
+| 27 | `b4_u06_ext_reading` | 1039x780 | scene | U6 · 拓展阅读 校刊专访：一个名字，两条根 (old title: 我有两个名字) | One evening the grandfather says the writer's Chinese name to them slowly, one character at a time. |
 | 28 | `b4_u07_opener` | 2551x1276 | opener | U7 · unit 7 opener | A quiet afternoon: the students each do their own thing: reading poems, sketching, playing guitar, lifting a brush. |
 | 29 | `b4_u07_culture` | 1039x780 (inset printed one size up) | inset | U7 · culture: 山水画, 留白 and 书法 | A landscape painting: mountain on one side, water on the other, a wide empty space between. A brush and inkstone lie in front. |
 | 30 | `b4_u07_ext_reading` | 673x508 | inset | U7 · 拓展阅读 我写的第一首诗 | Grandma's hands in the cold water, redder than the water; a long white line across the back of one hand. |
 | 31 | `b4_u08_opener` | 2551x1276 | opener | U8 · unit 8 opener | Before the speech competition the students wait in the wings; Ms Wang encourages them quietly. |
 | 32 | `b4_u08_text_scene` | 1039x780 | scene | U8 · 课文 三分钟 | Mingming on stage with a single page in front of him. He pauses and looks out at the audience. |
 | 33 | `b4_u08_culture` | 673x508 | inset | U8 · culture: 说书 storytelling in the teahouse | In a teahouse a storyteller sits behind a little table telling a story while the audience drinks tea and listens. |
-| 34 | `b4_u08_ext_reading` | 1039x780 | scene | U8 · 拓展阅读 我不敢的那一年 | The writer stands at the front of the class with one page in hand; the classmates listen, and some of them smile. |
+| 34 | `b4_u08_ext_reading` | 1039x780 | scene | U8 · 拓展阅读 校刊专栏：上台之前，我学会了数三下 (old title: 我不敢的那一年) | The writer stands at the front of the class with one page in hand; the classmates listen, and some of them smile. |
 
 Reference sheets (batch A, not printed):
 

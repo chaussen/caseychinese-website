@@ -562,7 +562,8 @@
    "file": "images/b4_u02_ext_reading.png",
    "unit": 2,
    "block": "extension",
-   "anchor": "拓展阅读 我家的三个人",
+   "anchor": "拓展阅读 校园论坛：短视频越看越多，我们还记得什么？",
+   "old_title": "我家的三个人",
    "placement": "inset",
    "aspect": "4:3",
    "print_size_mm": [
@@ -743,7 +744,8 @@
    "file": "images/b4_u03_ext_reading.png",
    "unit": 3,
    "block": "extension",
-   "anchor": "拓展阅读 星期六的食物银行",
+   "anchor": "拓展阅读 墨尔本社区食物银行：周日志愿者招募通知",
+   "old_title": "星期六的食物银行",
    "placement": "inset",
    "aspect": "4:3",
    "print_size_mm": [
@@ -1074,7 +1076,8 @@
    "file": "images/b4_u05_ext_reading.png",
    "unit": 5,
    "block": "extension",
-   "anchor": "拓展阅读 第一天上班",
+   "anchor": "拓展阅读 邮件：我的第一份兼职感想",
+   "old_title": "第一天上班",
    "placement": "inset",
    "aspect": "4:3",
    "print_size_mm": [
@@ -1289,7 +1292,8 @@
    "file": "images/b4_u06_ext_reading.png",
    "unit": 6,
    "block": "extension",
-   "anchor": "拓展阅读 我有两个名字",
+   "anchor": "拓展阅读 校刊专访：一个名字，两条根",
+   "old_title": "我有两个名字",
    "placement": "scene",
    "aspect": "4:3",
    "print_size_mm": [
@@ -1591,7 +1595,8 @@
    "file": "images/b4_u08_ext_reading.png",
    "unit": 8,
    "block": "extension",
-   "anchor": "拓展阅读 我不敢的那一年",
+   "anchor": "拓展阅读 校刊专栏：上台之前，我学会了数三下",
+   "old_title": "我不敢的那一年",
    "placement": "scene",
    "aspect": "4:3",
    "print_size_mm": [
@@ -1633,6 +1638,33 @@
    "added": "Layout review 4 (20 Dec 2026): every 拓展阅读 now has a picture; printed at the scene size, 88 × 66 mm."
   }
  ],
+ "exercise_pictures": {
+  "note": "Three Phase 3B exercise pictures from the Book 4 image pack, checked against the round 10 exercises on 29 Dec 2026. They were never in the images list, and count does not include them.",
+  "items": [
+   {
+    "id": "b4_u07_ex09_liubai",
+    "renamed_from": "b4_u07_ex06_liubai",
+    "unit": 7,
+    "anchor": "exercises item 9",
+    "status": "keep",
+    "reason": "Item 9 asks the student to look at a landscape painting with blank space (留白). It was item 6 before the round 10 rewrite; item 6 is now a listening task."
+   },
+   {
+    "id": "b4_u04_ex12_draw_label",
+    "unit": 4,
+    "anchor": "exercises item 15",
+    "status": "cancelled",
+    "reason": "The task is now item 15, and the student draws the map. The page leaves an empty box."
+   },
+   {
+    "id": "b4_u08_ex12_draw_label",
+    "unit": 8,
+    "anchor": "exercises item 14",
+    "status": "cancelled",
+    "reason": "The task is now item 14, and the student makes the slide or picture card. The page leaves an empty box."
+   }
+  ]
+ },
  "design_system": "textbooks/design/DESIGN_SYSTEM.md (series design system, round 2; §9 size classes, §12 style rules)",
  "characters_file": "textbooks/design/book4/CHARACTERS.md",
  "not_illustrated": [
@@ -1646,7 +1678,7 @@
   },
   {
    "where": "exercises, activity, speaking, I can, take home (all units)",
-   "reason": "No exercise or activity in Book 4 refers to a printed picture (checked: 看图, 图, 照片, 画面 and English picture/photo/image). The U4 item 12 line 'Is this an old photo of Chinatown?' is a sentence to translate, not a picture. Activity boxes have no picture in Book 4 (DESIGN_SYSTEM §8)."
+   "reason": "No exercise or activity in Book 4 refers to a printed picture (checked: 看图, 图, 照片, 画面 and English picture/photo/image). The U4 item 12 line 'Is this an old photo of Chinatown?' is a sentence to translate, not a picture. Activity boxes have no picture in Book 4 (DESIGN_SYSTEM §8). Changed 29 Dec 2026: Unit 7 item 9 now has one picture, b4_u07_ex09_liubai; see exercise_pictures."
   },
   {
    "where": "front and back matter",
@@ -1659,6 +1691,7 @@
   "Historical pictures are reconstructions in the period's own dress: Tang (U4 课文, U6 recite), Song (U2 recite), Ming (U5 culture). The 1850s goldfields walk (U6 culture) shows the Qing-era queue and broad woven hats because the men wore them then (period sketches show both); they are drawn plainly and with dignity, so 'queue hairstyle' and 'conical straw hat' are removed from that one negative prompt.",
   "Unnamed first-person narrators of the extension readings (U2, U3, U5, U6, U8) are not drawn as Mingming or Xiaohong: they are seen from behind or three-quarters from behind; U4 and U7 show only a grandmother's hands. U6 and U8 were added in layout review 4 (20 Dec 2026), so every 拓展阅读 has a picture; both print at the scene size.",
   "Mingming's grandparents live in China in Book 4 (U8 课文), following the series canon (Book 1 in Australia, moved back in Book 3 Unit 3), which awaits John's sign-off (D8). No Book 4 picture shows them, so nothing has to change if D8 changes.",
-  "Exercise answers: listening scripts are never pictured (U1 brother's doctor dream, U2 Xiaohong as news anchor, U3 notes on bins, U4 child and father at the museum, U5 three-candidate interview, U7 the rainy station, U8 practising a speech to Xiaohong). 课文 scenes show only what the 课文 states; each text-stated answer a picture makes visible is listed under answer_exposure."
+  "Exercise answers: listening scripts are never pictured (U1 brother's doctor dream, U2 Xiaohong as news anchor, U3 notes on bins, U4 child and father at the museum, U5 three-candidate interview, U7 the rainy station, U8 practising a speech to Xiaohong). 课文 scenes show only what the 课文 states; each text-stated answer a picture makes visible is listed under answer_exposure.",
+  "29 Dec 2026: the 拓展阅读 readings of Units 2, 3, 5, 6 and 8 have new titles since the round 10 rewrite. anchor holds the current title and old_title the one before. For the Phase 3 pictures, draw from the scene descriptions in the 27-scene command pack of 29 Dec 2026 (B4_P3A_27_SCENES_COMMANDS_2026-12-29_FINAL_REPLACES_26.md), because the prompts in this file and in prompts.csv were written before the rewrite."
  ]
 }
