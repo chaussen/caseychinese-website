@@ -72,6 +72,11 @@
       "en": "Book 3 prints no pinyin lines under the 课文 or the 拓展阅读: you read those from the characters. A character you have not learned carries its pinyin the first time it appears in a unit, and again where an exercise needs it in an answer. Pinyin is still printed above every line of the poem."
      },
      {
+      "zh": "不会写的字，可以写拼音。",
+      "pinyin": "Bú huì xiě de zì, kěyǐ xiě pīnyīn.",
+      "en": "If you cannot write a character yet, write its Pinyin."
+     },
+     {
       "zh": "部首",
       "pinyin": "bùshǒu",
       "en": "The radical corner, inside 拓展. One component that turns up in character after character, and what it tells you about the meaning. Every unit has one."
@@ -2220,13 +2225,13 @@
           "王阿姨住在哪儿？",
           "她想去哪儿？做什么？",
           "她星期六早上去，能学太极吗？为什么？",
-          "王阿姨从车站走到社区中心，路上会经过哪些地方？"
+          "王阿姨从车站怎么走到社区中心？路上会经过哪些地方？"
          ],
          "answer": [
           "她住在小文家右边。",
           "她想去社区中心学太极。",
           "不能，太极是星期二和星期四早上七点到八点。",
-          "经过超市和银行；到了银行往左走，再走两分钟就到了。"
+          "先往前走，到了银行往左走，再走两分钟就到了。路上会经过超市和银行。"
          ],
          "answer_note": {
           "zh": "第3小题要用上第12题通知里的时间。第4小题看第10题的地图。",
@@ -2240,8 +2245,8 @@
         {
          "n": 14,
          "kind": "ask_answer",
-         "prompt_zh": "两个人一组，各画一张地图，不给对方看。两个人都先画上大路、公园路、路口和车站，跟第10题一样。然后 A 把超市、银行、社区中心和医院画在路边，B 把图书馆、公园和邮局画在路边；画在哪儿自己想，不要跟第10题一样。A 问 A 的三个问题，B 问 B 的三个问题，把对方说的地方画在自己的图上。最后把两张图放在一起，看一看画得对不对。",
-         "prompt_en": "In pairs, each draw a map and do not show it to your partner. Both start with the main road, Park Road, the corner and the station, as in item 10. Then A puts the supermarket, bank, community centre and hospital beside the roads, and B the library, park and post office; you decide where, but not where they were in item 10. A asks the three A questions and B the three B questions; draw the places your partner describes on your own map. Then put the two maps together and check.",
+         "prompt_zh": "两个人一组，各画一张地图，不给对方看。两个人都先画上大路、公园路、车站和路口的银行，跟第10题一样。然后 A 把超市、社区中心和医院画在路边，B 把图书馆、公园和邮局画在路边；画在哪儿自己想，不要跟第10题一样。A 问 A 的三个问题，B 问 B 的三个问题，把对方说的地方画在自己的图上。最后把两张图放在一起，看一看画得对不对。",
+         "prompt_en": "In pairs, each draw a map and do not show it to your partner. Both start with the main road, Park Road, the station and the bank at the corner, as in item 10. Then A puts the supermarket, community centre and hospital beside the roads, and B the library, park and post office; you decide where, but not where they were in item 10. A asks the three A questions and B the three B questions; draw the places your partner describes on your own map. Then put the two maps together and check.",
          "questions_zh": [
           "A 问：请问，从路口去邮局怎么走？",
           "A 问：图书馆在哪儿？离车站远不远？",
@@ -2356,20 +2361,20 @@
         {
          "n": 18,
          "kind": "write_sentence",
-         "prompt_zh": "给客人推荐地方。写三句话，推荐社区里三个地方，每句都说为什么，再说可以在那儿做什么。",
-         "prompt_en": "Recommend places to the visitor. Write three sentences, each recommending a place in the community, giving a reason and saying what you can do there.",
+         "prompt_zh": "给客人推荐社区里的三个地方。每个地方都说为什么，再说可以在那儿做什么。",
+         "prompt_en": "Recommend three places in the community to the visitor. For each place, give a reason and say what you can do there.",
          "stem_zh": [
           "我觉得＿＿最好，因为＿＿。你可以在那儿＿＿。",
           "我觉得＿＿也很好，因为＿＿。你可以在那儿＿＿。",
-          "如果你喜欢＿＿，就去＿＿吧，那儿＿＿。"
+          "如果你喜欢＿＿，就去＿＿吧，因为那儿＿＿。你可以在那儿＿＿。"
          ],
          "answer": [
           "我觉得图书馆最好，因为那儿很安静，中文书也很多。你可以在那儿借书。",
           "我觉得公园也很好，因为那儿有很多大树。你可以在那儿走路、踢球。",
-          "如果你喜欢吃中国菜，就去商场里的餐厅吧，那儿的菜不贵。"
+          "如果你喜欢吃中国菜，就去商场里的餐厅吧，因为那儿的菜不贵。你可以在那儿跟家人一起吃晚饭。"
          ],
          "answer_note": {
-          "zh": "答案可以不一样。写自己社区真的地方，三句的地方不一样，每句都有原因。",
+          "zh": "答案可以不一样。写自己社区真的地方，三个地方不一样，每个都有原因。",
           "en": "Sample answers. Use real places in the student's own community: three different places, each with a reason."
          },
          "stream": "core",
@@ -2450,7 +2455,7 @@
         {
          "n": 22,
          "kind": "speak",
-         "prompt_zh": "带客人走一走（两分钟左右）。拿着第21题的提示卡，不要看着读。同桌演从中国来的客人，客人手里有三个问题卡，你没有看过。客人什么时候问都可以。",
+         "prompt_zh": "带客人走一走（两分钟左右）。拿着第21题的提示卡，不要看着读。同桌演从中国来的客人，客人手里有三张问题卡，你没有看过。客人什么时候问都可以。",
          "prompt_en": "Show a visitor around (about two minutes). Hold your cue card from item 21 but do not read from it. Your partner plays a visitor from China holding three question cards you have not seen, and may ask at any time.",
          "follows": 21,
          "stem_zh": [
@@ -2465,7 +2470,7 @@
           "导游：李叔叔，您好！今天我带您去四个地方。我们先往前走，到了银行往右走，就是图书馆。您可以在那儿借中文书。客人：这里有没有学中文的地方？导游：您是说中文班吗？有，在社区中心，每星期六下午。……导游：您看这个牌子，上面写着“请安静”。……今天就到这儿，明天见！"
          ],
          "answer_note": {
-          "zh": "客人的三个问题卡：这里有没有学中文的地方？晚上安全吗？公园里能踢球吗？老师听的时候看：路说得清楚，听的人能跟着走；四个地方都说了能做什么；有一个推荐和“因为”；说了一个牌子；客人的问题都回答了，或者客气地说了不知道；中间没有停很久；声调和停顿清楚。",
+          "zh": "客人的三张问题卡：这里有没有学中文的地方？晚上安全吗？公园里能踢球吗？老师听的时候看：路说得清楚，听的人能跟着走；四个地方都说了能做什么；有一个推荐和“因为”；说了一个牌子；客人的问题都回答了，或者客气地说了不知道；中间没有停很久；声调和停顿清楚。",
           "en": "The visitor's three cards: 这里有没有学中文的地方？ 晚上安全吗？ 公园里能踢球吗？ Teacher checklist: routes a listener could follow; four stops with what to do there; a recommendation with 因为; one sign explained; every question answered or politely handled; no long silences; clear tones and phrasing."
          },
          "stream": "core",
@@ -4400,8 +4405,8 @@
           "北京、新加坡和台北的早饭有热的，墨尔本的早饭常常是冷的。"
          ],
          "answer_note": {
-          "zh": "“美禄”是一种热饮，英文是 Milo；“饭团”是用米饭做的。最后一句例如：“一般来说，北京的小朋友早上喝热的。”",
-          "en": "美禄 is Milo; a 饭团 is a rice ball. The closing sentence, for example: 一般来说，北京的小朋友早上喝热的。"
+          "zh": "听以前，老师把“北京、墨尔本、新加坡、台北”和“豆浆、饭团、美禄”写在黑板上，读一读，说说意思。“美禄”是一种热饮，英文是 Milo；“饭团”是用米饭做的。最后一句例如：“一般来说，北京的小朋友早上喝热的。”",
+          "en": "Before listening, write 北京, 墨尔本, 新加坡, 台北 and 豆浆, 饭团, 美禄 on the board, read them aloud and explain them. 美禄 is Milo; a 饭团 is a rice ball. The closing sentence, for example: 一般来说，北京的小朋友早上喝热的。"
          },
          "stream": "core",
          "purpose": "UL",
@@ -4986,7 +4991,7 @@
           "回答一个问题。"
          ],
          "answer": [
-          "大家好！今天我们做水果沙拉。材料是一个苹果、一根香蕉、十颗草莓和一杯酸奶。（甲）先洗水果，再切苹果。（乙）然后切香蕉，放在大碗里。（丙）倒上酸奶，拌一拌，最后放一颗草莓在上面。健康小提示：吃水果很好，因为水果有很多营养。同学：要放多少酸奶？——一杯就够了。"
+          "大家好！今天我们做水果沙拉。材料是一个苹果、一根香蕉、十颗草莓和一杯酸奶。（甲）先洗水果，再切苹果。（乙）然后切香蕉，放在大碗里。（丙）倒上酸奶，拌一拌，最后放上十颗草莓。健康小提示：吃水果很好，因为水果有很多营养。同学：要放多少酸奶？——一杯就够了。"
          ],
          "answer_note": {
           "zh": "老师看：菜谱的部分都有，次序对；“先、再、然后、最后”说得对；说的数量和步骤跟写的菜谱一样；每个人都说了；看节目的同学能写全菜谱卡；问题回答了。",
@@ -6870,8 +6875,8 @@
          ],
          "answer": "as listed",
          "answer_note": {
-          "zh": "两个动词都可以：坐地铁、乘地铁；坐火车、乘火车；坐车、开车（开车的人是司机）。“骑”是两条腿在两边：骑自行车、骑马。“乘”多在牌子和广播里用。",
-          "en": "Two verbs possible: 坐 or 乘 for the metro and trains; 坐车 (passenger) and 开车 (driver). 骑 is astride: bicycles and horses. 乘 appears mostly on signs and in announcements."
+          "zh": "两个动词都可以：坐地铁、乘地铁；坐火车、乘火车；坐飞机、乘飞机；坐公交车、乘公交车；坐车、开车（开车的人是司机）。“骑”是两条腿在两边：骑自行车、骑马。“乘”多在牌子和广播里用。",
+          "en": "Two verbs possible: 坐 or 乘 for the metro, trains, planes and buses; 坐车 (passenger) and 开车 (driver). 骑 is astride: bicycles and horses. 乘 appears mostly on signs and in announcements."
          },
          "stream": "core",
          "purpose": "RM",
@@ -7222,8 +7227,8 @@
         {
          "n": 15,
          "kind": "ask_answer",
-         "prompt_zh": "在售票窗口买票。两个人一组，看第13题的时刻表：一个人买两张去北京的票，一个人卖票。买票的人用“有没有……？”问一次，用“……吗？”问一次。说完想一想：哪一种问法在这儿听起来更自然？",
-         "prompt_en": "At the ticket window. In pairs, using the timetable in item 13: one buys two tickets to Beijing, the other sells. The buyer asks once with 有没有……？ and once with ……吗？. Afterwards decide which question form sounds more natural here.",
+         "prompt_zh": "在售票窗口买票。两个人一组，看第13题的时刻表：一个人买两张去北京的票，一个人卖票。买票的人用“有没有……？”问一次，用“……吗？”问一次。说完想一想：这两种问法有什么不一样？",
+         "prompt_en": "At the ticket window. In pairs, using the timetable in item 13: one buys two tickets to Beijing, the other sells. The buyer asks once with 有没有……？ and once with ……吗？. Afterwards say how the two question forms differ.",
          "follows": 13,
          "questions_zh": [
           "去北京的票多少钱一张？",
@@ -7355,8 +7360,8 @@
         {
          "n": 20,
          "kind": "ask_answer",
-         "prompt_zh": "一起计划三天的旅行。两个人一组，从上海出发，去杭州和苏州玩三天。读下面的小册子和时刻表，每人再拿一张角色卡，上面写着你最想做的事。两个人想的不一样，要商量：至少客客气气地不同意一次，最后说好一个两个人都同意的计划，每个人花的钱不能超过六百块。用上第19题客客气气说“不”的说法。",
-         "prompt_en": "Plan a three-day trip together. In pairs, starting from Shanghai, plan three days in Hangzhou and Suzhou. Read the brochure and timetable below; each of you also takes a role card saying what you most want to do. You want different things, so negotiate: disagree politely at least once and agree on a plan you both accept, for no more than 600 yuan each. Use the polite ways of saying no from item 19.",
+         "prompt_zh": "一起计划三天的旅行。两个人一组，从上海出发，去杭州和苏州玩三天，第一天是星期天。读下面的小册子和时刻表，每人再拿一张角色卡，上面写着你最想做的事。两个人想的不一样，要商量：至少客客气气地不同意一次，最后说好一个两个人都同意的计划，每个人花的钱不能超过六百块。用上第19题客客气气说“不”的说法。",
+         "prompt_en": "Plan a three-day trip together. In pairs, starting from Shanghai, plan three days in Hangzhou and Suzhou. Day 1 is a Sunday. Read the brochure and timetable below; each of you also takes a role card saying what you most want to do. You want different things, so negotiate: disagree politely at least once and agree on a plan you both accept, for no more than 600 yuan each. Use the polite ways of saying no from item 19.",
          "follows": 19,
          "stem_zh": [
           "小册子·杭州：西湖每天开门，不要门票，可以走路、骑自行车，也可以坐船（船票五十五块左右）。中国茶叶博物馆星期一不开门，不要门票。",
@@ -9316,8 +9321,8 @@
         {
          "n": 2,
          "kind": "listen_answer",
-         "prompt_zh": "中文有好几个名字。老师读五个人说的话。听一听，每个人用的是哪个名字？在哪儿常常听到？从框里选。",
-         "prompt_en": "Chinese has several names. Your teacher reads what five people say. Which name does each one use, and where is it usually heard? Choose from the box.",
+         "prompt_zh": "中文有好几个名字。老师读五个人说的话。听一听，每个人用的是哪个名字？在哪儿常常听到？从框里选一个名字和一个地方。",
+         "prompt_en": "Chinese has several names. Your teacher reads what five people say. Which name does each one use, and where is it usually heard? Choose one name and one place from the box.",
          "script_zh": [
           "我是北京人，我说普通话。",
           "我住在台北，我会说国语。",
@@ -9326,6 +9331,11 @@
           "我在墨尔本上中文学校，星期六学中文。"
          ],
          "options": [
+          "普通话",
+          "国语",
+          "华语",
+          "汉语",
+          "中文",
           "中国大陆",
           "台湾",
           "新加坡、马来西亚",
@@ -9333,11 +9343,11 @@
           "在哪儿都可以说"
          ],
          "questions_zh": [
-          "第一个人说：＿＿",
-          "第二个人说：＿＿",
-          "第三个人说：＿＿",
-          "第四个人说：＿＿",
-          "第五个人说：＿＿"
+          "第一个人：名字＿＿，地方＿＿",
+          "第二个人：名字＿＿，地方＿＿",
+          "第三个人：名字＿＿，地方＿＿",
+          "第四个人：名字＿＿，地方＿＿",
+          "第五个人：名字＿＿，地方＿＿"
          ],
          "answer": [
           "普通话——中国大陆",
@@ -9589,8 +9599,8 @@
         {
          "n": 9,
          "kind": "write_sentence",
-         "prompt_zh": "越……越……。把句子写完整。再用英文说一说第四句：英文重复的是哪几个词（the more … the more …）？两种语言把它们放在哪儿？最后说一说：为什么第一句和第二句正好相反？",
-         "prompt_en": "Complete the sentences with 越……越……. Then say sentence 4 in English: which words does English repeat (the more … the more …), and where does each language put them? Finally, say why sentences 1 and 2 are exact opposites.",
+         "prompt_zh": "越……越……。把句子写完整。再用英文说一说第五句：英文重复的是哪几个词（the more … the more …）？两种语言把它们放在哪儿？最后说一说：为什么第一句和第二句正好相反？",
+         "prompt_en": "Complete the sentences with 越……越……. Then say sentence 5 in English: which words does English repeat (the more … the more …), and where does each language put them? Finally, say why sentences 1 and 2 are exact opposites.",
          "stem_zh": [
           "在中国，越往北，＿＿。",
           "在澳大利亚，越往北，＿＿。",
@@ -9606,8 +9616,8 @@
           "人越多，越热闹。"
          ],
          "answer_note": {
-          "zh": "第三到第五句可以有别的说法。相反的原因：中国在地球的北边，澳大利亚在南边，两个国家都是越靠近赤道越热。英文：the more it rains, the heavier it gets。中文把“越”放在每一半的动词或者说怎么样的词前面；英文把 the more（或者 -er）放在每一半的最前面。",
-          "en": "Sample answers; sentences 3–5 may vary. The reason for the opposites: China is in the northern hemisphere and Australia in the southern, and both are hotter the nearer they are to the equator. English: the more it rains, the heavier it gets. Chinese repeats 越 before each verb or describing word; English repeats 'the more' (or '-er') at the front of each half."
+          "zh": "第三到第五句可以有别的说法。相反的原因：中国在地球的北边，澳大利亚在南边，两个国家都是越靠近赤道越热。英文：the more people there are, the livelier it gets。中文把“越”放在每一半的动词或者说怎么样的词前面；英文把 the more（或者 -er）放在每一半的最前面。",
+          "en": "Sample answers; sentences 3–5 may vary. The reason for the opposites: China is in the northern hemisphere and Australia in the southern, and both are hotter the nearer they are to the equator. English: the more people there are, the livelier it gets. Chinese repeats 越 before each verb or describing word; English repeats 'the more' (or '-er') at the front of each half."
          },
          "stream": "core",
          "purpose": "FG",
@@ -9617,8 +9627,8 @@
         {
          "n": 10,
          "kind": "read_answer",
-         "prompt_zh": "读一读这张表，用表上的内容写五句比较的话，每一行写一句。",
-         "prompt_en": "Read the table and write five comparison sentences from it, one for each row.",
+         "prompt_zh": "读一读这张表，用表上的内容写五句比较的话，每一行写一句。用上“比”“没有……那么……”和“跟……一样／不一样”。",
+         "prompt_en": "Read the table and write five comparison sentences from it, one for each row. Use 比, 没有……那么…… and 跟……一样／不一样.",
          "passages": [
           {
            "label_zh": "墨尔本和北京",
@@ -9657,8 +9667,8 @@
         {
          "n": 11,
          "kind": "listen_answer",
-         "prompt_zh": "两个冬天。老师读哈尔滨的小冰和广州的小阳说的话，读两遍。在下面写下他们那儿的气温、穿什么、吃什么、放学以后做什么。最后看第10题的表说一说：谁的冬天跟墨尔本的冬天差不多？",
-         "prompt_en": "Two winters. Your teacher reads what Xiaobing in Harbin and Xiaoyang in Guangzhou say, twice. Write down the temperature, clothes, food, and what they do after school. Finally: whose winter is most like Melbourne's?",
+         "prompt_zh": "两个冬天。老师读哈尔滨的小冰和广州的小阳说的话，读两遍。在下面写下他们那儿的气温、穿什么、吃什么或者喝什么、放学以后做什么。可以用这些词：滑冰、冰灯、外套、热汤。最后看第10题的表说一说：谁的冬天跟墨尔本的冬天差不多？",
+         "prompt_en": "Two winters. Your teacher reads what Xiaobing in Harbin and Xiaoyang in Guangzhou say, twice. Write down the temperature, clothes, what they eat or drink, and what they do after school. These words will help: 滑冰 (ice skating), 冰灯 (ice lanterns), 外套 (jacket), 热汤 (hot soup). Finally, look at the table in item 10 and say whose winter is most like Melbourne's.",
          "follows": 10,
          "script_zh": [
           "小冰：我住在哈尔滨，在中国的东北。冬天外面常常零下二十度，我要穿很厚的衣服。我们爱吃饺子，吃完身上就热了。放学以后，我和同学去滑冰，晚上去看冰灯。",
@@ -9666,7 +9676,7 @@
          ],
          "questions_zh": [
           "小冰：气温＿＿，穿＿＿，吃＿＿，放学以后＿＿",
-          "小阳：气温＿＿，穿＿＿，吃＿＿，放学以后＿＿",
+          "小阳：气温＿＿，穿＿＿，喝＿＿，放学以后＿＿",
           "谁的冬天跟墨尔本的冬天差不多？为什么？"
          ],
          "answer": [
@@ -9705,8 +9715,8 @@
           "从北京到上海有一千三百公里，坐高铁比开车快得多。"
          ],
          "answer_note": {
-          "zh": "第1小题少了“万”：两千多人只是一所大学校的人数。第3小题去掉“零下”就对了。第4小题说“中文”也对。",
-          "en": "Q1: 万 is missing; two thousand or so is only a big school. Q3: take out 零下. Q4: 中文 is also right."
+          "zh": "第1小题少了“万”：两千多人只是一所大学校的人数。第3小题去掉“零下”就对了。第4小题说“中文”也对；改成“外婆不会说汉语，所以我跟她说英语”“外婆会说英语，所以我跟她说英语”或者“外婆不会说英语，所以我不跟她说英语”也对。",
+          "en": "Q1: 万 is missing; two thousand or so is only a big school. Q3: take out 零下. Q4: 中文 is also right; so are 外婆不会说汉语，所以我跟她说英语; 外婆会说英语，所以我跟她说英语; and 外婆不会说英语，所以我不跟她说英语."
          },
          "stream": "core",
          "purpose": "FW",
@@ -9941,6 +9951,7 @@
          "follows": 20,
          "stem_zh": [
           "你问我＿＿。",
+          "＿＿。",
           "＿＿。"
          ],
          "answer": [
@@ -11812,8 +11823,8 @@
           "朋友（友）"
          ],
          "answer_note": {
-          "zh": "这五个词的第二个字读轻声：gùshi，shíhou，yìsi，dōngxi，péngyou。“东西”说的是 things；如果说“东边和西边”，“西”就不读轻声。",
-          "en": "The second syllable of each word is light: gùshi, shíhou, yìsi, dōngxi, péngyou. 东西 meaning \"things\" has a light 西; meaning \"east and west\" it does not."
+          "zh": "这五个词的第二个字读轻声：gùshi，shíhou，yìsi，dōngxi，péngyou。第一句和第五句里的“一个”，“个”说话时也常读得轻，写“一个”不算错，请学生再找一个。“东西”说的是 things；如果说“东边和西边”，“西”就不读轻声。",
+          "en": "The second syllable of each word is light: gùshi, shíhou, yìsi, dōngxi, péngyou. The 个 of 一个 in lines 1 and 5 is often light in speech too: do not mark 一个 wrong, but ask for another word. 东西 meaning \"things\" has a light 西; meaning \"east and west\" it does not."
          },
          "stream": "core",
          "purpose": "RL",
@@ -11961,8 +11972,8 @@
           "最后"
          ],
          "answer_note": {
-          "zh": "第4句和第5句，“结果”和“最后”换过来也可以。“结果”说的是一件事最后怎么样了，常常不是好的。读的时候，讲故事的词后面停一停。",
-          "en": "结果 and 最后 may be swapped in sentences 4 and 5. 结果 introduces how things turned out, often badly. When reading aloud, pause briefly after each story word."
+          "zh": "第4句和第5句，“结果”和“最后”换过来也可以。第3句填“结果”、第4句填“后来”、第5句填“最后”，意思也通，也算对。“结果”说的是一件事最后怎么样了，常常不是好的。读的时候，讲故事的词后面停一停。",
+          "en": "结果 and 最后 may be swapped in sentences 4 and 5. 结果 in 3, 后来 in 4 and 最后 in 5 also makes sense and is right. 结果 introduces how things turned out, often badly. When reading aloud, pause briefly after each story word."
          },
          "stream": "core",
          "purpose": "FW",
@@ -12014,8 +12025,8 @@
         {
          "n": 8,
          "kind": "read_answer",
-         "prompt_zh": "图书馆来了五本新的故事书。读一读每本书的介绍，再看看四个同学喜欢什么，给每个人选一本。最后回答第5小题。",
-         "prompt_en": "The library has five new story books. Read what each one is about, see what the four students like, and choose a book for each of them. Then answer question 5.",
+         "prompt_zh": "图书馆来了五本新的故事书。读一读每本书的介绍，再看看四个同学喜欢什么，给每个人选一本，说一说介绍里哪几个字帮了你。最后回答第5小题。",
+         "prompt_en": "The library has five new story books. Read what each one is about, see what the four students like, choose a book for each of them and say which words in the description helped you. Then answer question 5.",
          "passages": [
           {
            "label_zh": "新书介绍",
@@ -12226,7 +12237,7 @@
          "answer": [
           "B：你可以天天给她写信，让小鸟带到天上去。你也可以学织云彩，上天去帮她。A：我喜欢第二个。我不怕高，我敢上去！",
           "B：你可以先变小一点儿，再去他家。你也可以先给他写一封信，让他心里不怕。A：写信好，我敢试！因为他看了信，就不会往外跑了。",
-          "B：你可以说一件只有你们知道的事。你也可以先变回来，再跟他们说话。A：第一个更好，他们一听就知道是我。"
+          "B：你可以说一件只有你们知道的事。你也可以先变回来，再跟他们说话。A：第一个更好，我敢试，因为他们一听就知道是我。"
          ],
          "answer_note": {
           "zh": "各人不一样。看：B 说了两个不一样的办法；A 说出喜欢哪一个，还有理由；两个人都演过、都帮过。",
@@ -12411,14 +12422,14 @@
         {
          "n": 21,
          "kind": "ask_answer",
-         "prompt_zh": "排练。小组里一个人当导演。导演请每个演员把第20题剧本里的一句台词用三种语气说：生气地、害怕地、高兴地。导演选最好的一种，说“再说一遍，……一点儿！”",
-         "prompt_en": "Rehearse with feeling. One member of the group is the director. The director asks each actor to say one line from the item 20 script three ways: angrily, fearfully, happily, then chooses one and says 再说一遍，……一点儿！",
+         "prompt_zh": "排练。小组里一个人当导演。导演请每个演员把第20题剧本里的一句台词用三种语气说：生气地、害怕地、高兴地。导演选最好的一种，说一说为什么，再说“再说一遍，……一点儿！”",
+         "prompt_en": "Rehearse with feeling. One member of the group is the director. The director asks each actor to say one line from the item 20 script three ways: angrily, fearfully, happily, then chooses the best one, says why, and adds 再说一遍，……一点儿！",
          "follows": 20,
          "questions_zh": [
           "请你生气地说这一句。",
           "现在害怕地说一遍。",
           "再高兴地说一遍。",
-          "我觉得害怕的最好。再说一遍，大声一点儿！"
+          "我觉得害怕的最好，因为……。再说一遍，大声一点儿！"
          ],
          "answer": [
           "（生气地）你别走！我还想跟你做朋友呢！",
@@ -14651,8 +14662,8 @@
         {
          "n": 14,
          "kind": "ask_answer",
-         "prompt_zh": "屏幕时间调查。问五个同学下面的问题，把回答记在表里，画一张柱状图，最后用一句话说说你发现了什么。",
-         "prompt_en": "Screen-time survey. Ask five classmates the questions below, record the answers in a table, draw a bar chart and say one thing you found.",
+         "prompt_zh": "屏幕时间调查。问五个同学下面的问题，把回答记在表里。再用第1小题的回答画一张柱状图：一个同学一根柱子，时间越长，柱子越高。最后用一句话说说你发现了什么。",
+         "prompt_en": "Screen-time survey. Ask five classmates the questions below and record the answers in a table. Then draw a bar chart of the answers to question 1: one bar for each classmate, and the longer the time, the taller the bar. Finally say one thing you found.",
          "questions_zh": [
           "你每天用手机或者电脑用多长时间？",
           "你用来做什么？",
@@ -14714,8 +14725,8 @@
         {
          "n": 16,
          "kind": "ask_answer",
-         "prompt_zh": "小辩论：“小学生能不能带手机上学？”两个人一组，一个人说能，一个人说不能。每个人说三次，每次用“我同意……”或者“我不同意……，因为……”，再说一个例子（比如……）。",
-         "prompt_en": "Mini-debate: should primary students be allowed to bring phones to school? In pairs, one argues yes, the other no. Each speaks three times, each time with 我同意…… or 我不同意……，因为…… and an example (比如……).",
+         "prompt_zh": "小辩论：“小学生能不能带手机上学？”两个人一组，一个人说能，一个人说不能。每个人说三次。第一个人先说自己的看法和理由；从第二个人开始，每次先用“我同意……”或者“我不同意……，因为……”回答对方。每次都说一个例子（比如……）。",
+         "prompt_en": "Mini-debate: should primary students be allowed to bring phones to school? In pairs, one argues yes, the other no. Each speaks three times. The first speaker opens with a view and a reason; after that, each turn first answers the other person with 我同意…… or 我不同意……，因为……. Give an example every time (比如……).",
          "questions_zh": [
           "小学生能带手机上学，因为……",
           "我不同意，因为……",
@@ -14724,7 +14735,7 @@
          "answer": [
           "小学生能带手机上学，因为放学的时候要给家里打电话，比如下雨了要叫妈妈来接。",
           "我不同意，因为带了手机，上课的时候会想玩，比如我哥哥上课就常常看手机。",
-          "你说的打电话很重要，我同意，不过学校的办公室也有电话。"
+          "你说的上课会想玩，我同意，不过手机可以放在书包里，比如我们班的同学，放学以后才拿出来用。"
          ],
          "answer_note": {
           "zh": "答案可以不一样。每次说话都回应对方刚说的话，不只说自己的；每个理由有一个例子。",
@@ -14764,8 +14775,8 @@
         {
          "n": 18,
          "kind": "write_sentence",
-         "prompt_zh": "计划你的博客。先选一个题目：“小学生能不能带手机上学？”或者“每天上网多长时间最好？”。用几个词写下：标题、你的看法、两个理由（每个都有“比如”，有一个用上“……对……不好”）、一个“可是”、一个问读者的问题。",
-         "prompt_en": "Plan your blog post. Choose a topic: 小学生能不能带手机上学？ or 每天上网多长时间最好？ Write notes: a title, your view, two reasons each with 比如 (one of them using ……对……不好), one 可是, and a question to readers.",
+         "prompt_zh": "计划你的博客。先选一个题目：“小学生能不能带手机上学？”或者“每天上网多长时间最好？”。用几个词写下：标题、你的看法、两个理由（每个都有“比如”）、一个“可是”、一个问读者的问题。在一个理由里或者在“可是”后面，用上一次“……对……不好”。",
+         "prompt_en": "Plan your blog post. Choose a topic: 小学生能不能带手机上学？ or 每天上网多长时间最好？ Write notes: a title, your view, two reasons each with 比如, one 可是, and a question to readers. Use ……对……不好 once, in one of the reasons or after 可是.",
          "stem_zh": [
           "标题：＿＿",
           "我的看法：＿＿",
@@ -14783,8 +14794,8 @@
           "问读者：你们每天上网多长时间？"
          ],
          "answer_note": {
-          "zh": "答案可以不一样。只写关键词，不写整段。看法要放在最前面，两个理由都要帮着说明看法，有一个用“……对……不好”。",
-          "en": "Sample answer. Notes only, not full sentences. The view comes first and both reasons support it, one of them with ……对……不好."
+          "zh": "答案可以不一样。只写关键词，不写整段。看法要放在最前面，两个理由都要帮着说明看法；“……对……不好”用在一个理由里或者“可是”后面都可以。",
+          "en": "Sample answer. Notes only, not full sentences. The view comes first and both reasons support it; ……对……不好 may go in a reason or after 可是."
          },
          "stream": "core",
          "purpose": "WS",
@@ -15455,7 +15466,6 @@
         "油",
         "觉得",
         "生病",
-        "重要",
         "像",
         "饮料",
         "机场",
@@ -15518,7 +15528,6 @@
         "",
         "",
         "",
-        "zhòngyào",
         "",
         "",
         "",
@@ -16634,8 +16643,8 @@
         {
          "n": 2,
          "kind": "listen_answer",
-         "prompt_zh": "听一段采访。记者采访动物园的大熊猫饲养员，老师读两遍。一边听一边记：大熊猫吃什么？一天吃多长时间？它们最怕什么？",
-         "prompt_en": "Listen to an interview. A reporter talks to a panda keeper at a zoo; your teacher reads it twice. Take notes: what do pandas eat, how long do they eat each day, and what threatens them most?",
+         "prompt_zh": "听一段采访。记者采访动物园的大熊猫饲养员，老师读两遍。先读一读：竹子、竹林。一边听一边记：大熊猫吃什么？一天吃多长时间？它们最怕什么？",
+         "prompt_en": "Listen to an interview. A reporter talks to a panda keeper at a zoo; your teacher reads it twice. Two words to know first: 竹子 (bamboo) and 竹林 (bamboo forest). Take notes: what do pandas eat, how long do they eat each day, and what threatens them most?",
          "script_zh": [
           "记者：您好！大熊猫每天吃什么？",
           "饲养员：主要吃竹子。它们一天要吃十几个小时，差不多一醒来就吃。",
@@ -16668,8 +16677,8 @@
         {
          "n": 3,
          "kind": "match",
-         "prompt_zh": "这些东西扔到哪儿？先连一连英文。再在每个词旁边写：在上海放进哪个桶（A 厨余　B 可回收　C 有害　D 其他），在墨尔本放进哪个桶。最后说一说：哪几样在两个城市放得不一样？",
-         "prompt_en": "Where does it go? First match each item to its English. Then beside each word write which bin it goes in in Shanghai (A food waste, B recyclable, C hazardous, D other) and which in Melbourne. Which items are sorted differently in the two cities?",
+         "prompt_zh": "这些东西扔到哪儿？先连一连英文。再在每个词旁边写：在上海放进哪个桶（A 厨余　B 可回收　C 有害　D 其他），在墨尔本放到哪儿（1 回收桶　2 厨余和花园垃圾桶　3 一般垃圾桶　4 不能放进门口的桶，要送到回收点或者药店）。最后说一说：哪几样在两个城市放得不一样？",
+         "prompt_en": "Where does it go? First match each item to its English. Then beside each word write which bin it goes in in Shanghai (A food waste, B recyclable, C hazardous, D other) and where it goes in Melbourne (1 recycling bin, 2 food and garden bin, 3 general rubbish bin, 4 no bin at home: take it to a drop-off point or a pharmacy). Which items are sorted differently in the two cities?",
          "pairs": [
           {
            "left": "废纸",
@@ -16706,8 +16715,8 @@
          ],
          "answer": "as listed",
          "answer_note": {
-          "zh": "上海（当地人把厨余叫“湿垃圾”，把其他叫“干垃圾”）：废纸、玻璃瓶、塑料瓶放 B；剩饭、果皮放 A；旧充电电池、过期的药放 C；碎了的碗放 D。墨尔本：废纸、玻璃瓶、塑料瓶放回收桶（有的地方玻璃另放一个桶）；剩饭、果皮放食物和花园垃圾桶；碎了的碗放一般垃圾桶；旧充电电池和过期的药不能放进门口的任何一个桶，要送到回收点或者药店。两个城市不一样的就是电池和药。有学生问到塑料袋，就说：在很多地方，塑料袋不能放进回收桶。各地的规定可能不一样，看你家那个区的说明。",
-          "en": "Shanghai (where food waste is called 湿垃圾 \"wet\" and other rubbish 干垃圾 \"dry\"): paper, glass and plastic bottles B; leftover rice and peel A; battery and medicine C; broken bowl D. Melbourne: paper, glass and plastic bottles in recycling (glass has its own bin in some areas); rice and peel in the food and garden bin; the bowl in general rubbish; batteries and medicine in no kerbside bin at all: they go to a drop-off point or a pharmacy. Batteries and medicine are the difference. If a student asks about plastic bags: in many council areas they do not go in the recycling bin. Rules vary by council; check the local guide."
+          "zh": "上海（当地人把厨余叫“湿垃圾”，把其他叫“干垃圾”）：废纸、玻璃瓶、塑料瓶放 B；剩饭、果皮放 A；旧充电电池、过期的药放 C；碎了的碗放 D。墨尔本：废纸、玻璃瓶、塑料瓶写 1（有的地方玻璃另放一个桶）；剩饭、果皮写 2；碎了的碗写 3；旧充电电池和过期的药写 4：电池送到回收点，药送到药店。两个城市不一样的就是电池和药。有学生问到塑料袋，就说：在很多地方，塑料袋不能放进回收桶。各地的规定可能不一样，看你家那个区的说明。",
+          "en": "Shanghai (where food waste is called 湿垃圾 \"wet\" and other rubbish 干垃圾 \"dry\"): paper, glass and plastic bottles B; leftover rice and peel A; battery and medicine C; broken bowl D. Melbourne: paper, glass and plastic bottles 1 (glass has its own bin in some areas); rice and peel 2; the bowl 3; battery and medicine 4: no kerbside bin at all, the battery goes to a drop-off point and the medicine to a pharmacy. Batteries and medicine are the difference. If a student asks about plastic bags: in many council areas they do not go in the recycling bin. Rules vary by council; check the local guide."
          },
          "stream": "core",
          "purpose": "RM",
@@ -16756,8 +16765,8 @@
         {
          "n": 5,
          "kind": "listen_answer",
-         "prompt_zh": "一种语言，几个地方。老师读六句话，次序是乱的，每句读两遍。听一听，哪两句说的是一样的事？写下句子的号码和不一样的那个词。最后从框里选：每个词常在哪儿说？",
-         "prompt_en": "One language, several places. Your teacher reads six sentences in mixed order, each twice. Which two sentences say the same thing? Write their numbers and the word that differs. Finally choose from the box where each word is usually said.",
+         "prompt_zh": "一种语言，几个地方。老师读六句话，次序是乱的，每句读两遍。听一听，哪两句说的是一样的事？写下句子的号码，再从这些词里找出不一样的那个词写下来：脚踏车、出租车、垃圾（lājī）、的士（dīshì）、自行车、垃圾（lèsè）。最后从框里选：每个词常在哪儿说？",
+         "prompt_en": "One language, several places. Your teacher reads six sentences in mixed order, each twice. Which two sentences say the same thing? Write their numbers, then find the words that differ in this list and write them down: 脚踏车, 出租车, 垃圾 (lājī), 的士 (dīshì), 自行车, 垃圾 (lèsè). Finally choose from the box where each word is usually said.",
          "script_zh": [
           "我们坐出租车去机场吧。",
           "请把垃圾（lèsè）丢进垃圾桶。",
@@ -16772,14 +16781,14 @@
           "香港、广东"
          ],
          "questions_zh": [
-          "第＿句和第＿句：＿＿＝＿＿",
-          "第＿句和第＿句：＿＿＝＿＿",
-          "第＿句和第＿句：＿＿＝＿＿"
+          "第＿句和第＿句：＿＿（在＿＿说）＝＿＿（在＿＿说）",
+          "第＿句和第＿句：＿＿（在＿＿说）＝＿＿（在＿＿说）",
+          "第＿句和第＿句：＿＿（在＿＿说）＝＿＿（在＿＿说）"
          ],
          "answer": [
-          "第1句和第5句：出租车＝的士（的士：香港、广东）",
-          "第2句和第6句：垃圾 lèsè＝垃圾 lājī（lèsè：台湾）；写“丢＝扔”（丢：台湾常说）也对。",
-          "第3句和第4句：自行车＝脚踏车（脚踏车：台湾）"
+          "第1句和第5句：出租车（中国大陆）＝的士（香港、广东）",
+          "第2句和第6句：垃圾 lèsè（台湾）＝垃圾 lājī（中国大陆）；写“丢＝扔”（丢：台湾常说）也对。",
+          "第3句和第4句：自行车（中国大陆）＝脚踏车（台湾）"
          ],
          "answer_note": {
           "zh": "都是中文，不同的地方有不同的说法：出租车、垃圾（lājī）、自行车常在中国大陆说。“的士”是从英文 taxi 来的，在香港和广东常说。英文也一样：澳大利亚说 rubbish，美国说 trash。第2句和第6句有两个地方不一样（垃圾的读音，丢和扔），写哪一个都算对。",
@@ -16813,7 +16822,7 @@
           "大熊猫的家越来越小，没有竹林就没有吃的。",
           "人们在山里砍树、修路，山里的树少了，竹子也少了。",
           "建自然保护区，不让人砍树，保护大自然。",
-          "大熊猫一天要吃十几个小时的竹子，所以保护它们住的山和树林最重要。"
+          "大熊猫一天要吃十几个小时，竹子少了就没有吃的，所以中国在山里建了很多自然保护区，不让人砍树。"
          ],
          "answer_note": {
           "zh": "第4小题要有采访里的一样东西（例如吃十几个小时）和文章里的一样东西（例如保护区）。",
@@ -17138,8 +17147,8 @@
         {
          "n": 16,
          "kind": "listen_answer",
-         "prompt_zh": "写会议记录。老师读一个小组开的会，有四个人说话，读两遍。听完像第15题主席最后说的那样，把大家的决定写成四行。",
-         "prompt_en": "Take the minutes. Your teacher reads a group meeting with four speakers, twice. Write the decisions in four lines, as the chair summed up in item 15.",
+         "prompt_zh": "写会议记录。老师读一个小组开的会，有四个人说话，读两遍。先读一读这几个词：海报、早会、彩笔。听完像第15题主席最后说的那样，把大家的决定写成四行。",
+         "prompt_en": "Take the minutes. Your teacher reads a group meeting with four speakers, twice. First read these words: 海报 (poster), 早会 (morning assembly), 彩笔 (coloured pens). Write the decisions in four lines, as the chair summed up in item 15.",
          "follows": 15,
          "script_zh": [
           "主席：今天我们讨论学校的“不要塑料袋周”。大家有什么建议？",
@@ -17250,7 +17259,7 @@
         {
          "n": 20,
          "kind": "write_paragraph",
-         "prompt_zh": "给校长写一封建议信（180到220个字）。用第19题开会的决定，第6题、第17题的证据，第18题对校长的说法。要有：称呼，问好，问题和一个证据，你们的计划（先……再……），希望学校做什么，谢谢，“此致　敬礼！”，名字和日期。",
+         "prompt_zh": "给校长写一封建议信（180到220个字）。用第19题开会的决定，第6题或者第17题的证据，第18题对校长的说法。要有：称呼，问好，问题和一个证据，你们的计划（先……再……），希望学校做什么，谢谢，“此致　敬礼！”，名字和日期。",
          "prompt_en": "Write a proposal letter to the principal (180 to 220 characters), using the decision from the meeting in item 19, evidence from item 6 or item 17, and the respectful language from item 18. Include: greeting line, hello, the problem with one piece of evidence, your plan (先……再……), what you hope the school will do, thanks, 此致 敬礼！, name and date.",
          "follows": 19,
          "stem_zh": [
@@ -19223,8 +19232,8 @@
         {
          "n": 7,
          "kind": "read_answer",
-         "prompt_zh": "这里和那里。读课文，填一张两栏的表：在墨尔本，明明家怎么过春节？在中国，春节是什么样子？",
-         "prompt_en": "Here and there. Read the text and fill in a two-column table: how does Mingming's family keep Spring Festival in Melbourne, and what is it like in China?",
+         "prompt_zh": "这里和那里。读课文和文化角，填一张两栏的表：在墨尔本，明明家怎么过春节？在中国，春节是什么样子？",
+         "prompt_en": "Here and there. Read the text and the culture box and fill in a two-column table: how does Mingming's family keep Spring Festival in Melbourne, and what is it like in China?",
          "questions_zh": [
           "季节：墨尔本＿＿；中国＿＿",
           "晚上听到、看到什么：墨尔本＿＿；中国＿＿",
@@ -19318,19 +19327,19 @@
          "prompt_en": "Read the extension text “年”是什么 and answer the questions.",
          "questions_zh": [
           "为什么过年的时候，要用红的、亮的和很响的东西？",
-          "课文里明明家做的事，哪几样可以用这个传说来说明？",
-          "课文里明明家做的事，哪几样跟这个传说没有关系？",
+          "课文里说到的过年的事，哪几样可以用这个传说来说明？",
+          "课文里说到的过年的事，哪几样跟这个传说没有关系？",
           "想一想第五课奶奶说的话：这个故事里，哪些可能是后来大家添上去的？"
          ],
          "answer": [
           "因为传说里“年”怕红的、亮的和很响的东西。",
-          "贴红的春联和“福”字、街上的舞狮和大鼓。",
+          "贴红的春联和“福”字、放鞭炮、街上的舞狮和大鼓。",
           "大扫除、包饺子、给红包，这些跟“年”怕的东西没有关系。",
           "例如：一个叫“年”的怪兽、它一年只出来一次，都可能是后来大家添上去的；过年贴红纸、放鞭炮是真的风俗。"
          ],
          "answer_note": {
-          "zh": "第2、第3小题要分清：哪些风俗能用这个传说说明，哪些不能。",
-          "en": "Q2 and Q3 sort the customs the legend explains from those it does not."
+          "zh": "第2、第3小题要分清：哪些风俗能用这个传说说明，哪些不能。红包放在哪一边都可以：说红包是红的，“年”怕红的，写进第2小题也对；说红包是大人给孩子的祝福，写进第3小题也对。第3小题写拜年、穿新衣服、吃团圆饭也对。",
+          "en": "Q2 and Q3 sort the customs the legend explains from those it does not. Red packets may go in either: in Q2 because they are red and Nian fears red, or in Q3 as a good wish from adults to children. New Year visits, new clothes and the reunion dinner are also right in Q3."
          },
          "stream": "core",
          "purpose": "UR",
@@ -19433,7 +19442,7 @@
           "妈妈要的四样，菜单上叫什么名字？",
           "这四样一共多少钱？还能再点年糕吗？为什么？",
           "年糕为什么叫“步步高”？饺子为什么叫“有钱有福”？",
-          "给菜单加一样新的：叫什么名字，里面有什么，多少钱？为什么叫这个名字？"
+          "给菜单加一样新的，加上妈妈要的四样，一共还是不要超过一百块：叫什么名字，里面有什么，多少钱？为什么叫这个名字？"
          ],
          "answer": [
           "“年年有余”“有钱有福”“团团圆圆”和“健健康康”。",
@@ -19453,8 +19462,8 @@
         {
          "n": 14,
          "kind": "ask_answer",
-         "prompt_zh": "节日小展览。带来（或者画出来）一样你家过节用的东西：红包、圣诞节的小装饰、灯笼……说一说：这是什么，什么时候用，为什么用（用“……是因为……”）。同学问你两个问题；你回答以后，再问同学：你家有没有差不多的东西？",
-         "prompt_en": "Festival show and tell. Bring (or draw) one object your family uses at a festival: a red packet, a Christmas decoration, a lantern … Say what it is, when it is used and why (with ……是因为……). Your classmates ask you two questions; then ask them back: does your family have something like it?",
+         "prompt_zh": "节日小展览。带来（或者画出来）一样你家过节用的东西：红包、圣诞节的小装饰、灯笼……说一说：这是什么，什么时候用（用“每年……都……”），为什么用（用“……是因为……”）。同学问你两个问题；你回答以后，再问同学：你家有没有差不多的东西？",
+         "prompt_en": "Festival show and tell. Bring (or draw) one object your family uses at a festival: a red packet, a Christmas decoration, a lantern … Say what it is, when it is used (with 每年……都……) and why (with ……是因为……). Your classmates ask you two questions; then ask them back: does your family have something like it?",
          "questions_zh": [
           "这是什么？",
           "你家什么时候用它？",
