@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Level marks of the exercises (hand-off 28, §3): 必学, 选做 (stream "L") and the pencil 自己做 (solo).
+"""Levels and sections of the exercises: 必学, 选做 (stream "L"), what a child can do alone (solo, teacher page only)
+and the section headings (John, 29 Dec 2026, on version 2 of the B1U4 trial).
 
     python3 level_marks_check.py            # the units already rebuilt to writing table V3
     python3 level_marks_check.py --selftest
@@ -7,12 +8,15 @@
   M1  at least four listening exercises, and every one of them is 必学
   M2  every 基础写 character is written, and every core sentence pattern used, in a 必学 exercise
       (the patterns: vcaa/units/bNuNN.json, level_marks.core_sentence_frames)
-  M3  Books 1-2: at least six pencil exercises; a pencil only on kinds a child can do without the teacher or a partner
+  M3  Books 1-2: at least six exercises marked solo, and only kinds a child can do without the teacher or a partner
   M4  five to seven 选做 exercises; no 必学 exercise is built on a 选做 one (follows)
   M5  Books 1-2: the first two exercises need no earlier characters: one heard and done, one matched to pictures
   M6  every character the class reads in this unit stands in the text or in a 必学 exercise, and every must-know
       word in a 必学 exercise
   M7  no week, term or year level in the student text of the unit
+  M8  the exercises stand in sections (exercises.sections): the first starts at exercise 1 with 听, every heading that
+      says 听 has a listening exercise and every heading that says 写 a writing one, and none starts with a 选做 exercise
+  M9  no "you need not / it is fine not to" on the student pages of the unit: they say what a child can do
 """
 import json
 import os
@@ -23,6 +27,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LISTEN = ('listen_point', 'listen_answer')
 SOLO_KINDS = {'match', 'fill_blank', 'choose', 'true_false', 'draw_label'}
 SEEN = ('prompt_zh', 'stem_zh', 'questions_zh', 'options', 'pairs', 'script_zh', 'passages')
+WRITES = ('write_sentence', 'write_paragraph', 'fill_blank', 'reorder', 'copy')
+NOT_TO = re.compile(r'不用写|不用抄|不写也|不做也|没关系|不必|(?:need not|not need to|fine not to|fine to leave)')
 TIME = re.compile(r'年级|学期|第.{1,2}周|\b(?:Year|Term|Week)s? \d')
 
 
@@ -59,12 +65,12 @@ def check(name, u, frames):
             bad('M2', f'no 必学 exercise uses the pattern {f}')
     solo = [i for i in its if i.get('solo')]
     if name[1] in '12' and len(solo) < 6:
-        bad('M3', f'{len(solo)} pencil exercises')
+        bad('M3', f'{len(solo)} exercises to do alone')
     for i in solo:
         # a writing item only as a 选做 one with its example printed (what a quick child does alone)
         kind = i['kind'] in SOLO_KINDS or i['kind'] == 'write_sentence' and i['n'] in opt and i.get('model_first')
         if not kind or re.search('老师|同学|问一问|说一说', flat(i.get('prompt_zh'))) and '别给同学看' not in i['prompt_zh']:
-            bad('M3', f'exercise {i["n"]} ({i["kind"]}) has a pencil')
+            bad('M3', f'exercise {i["n"]} ({i["kind"]}) is marked solo')
     if not 5 <= len(opt) <= 7:
         bad('M4', f'{len(opt)} 选做 exercises')
     for i in must:
@@ -88,6 +94,22 @@ def check(name, u, frames):
         for k, v in _student(b):
             if TIME.search(v):
                 bad('M7', f'{b["type"]}.{k}: {v[:40]}')
+            if b['type'] != 'review' and k != 'zh_quote' and NOT_TO.search(v):
+                bad('M9', f'{b["type"]}.{k}: {v[:60]}')
+    sec = B['exercises'].get('sections') or []
+    at = [x['before'] for x in sec]
+    if not sec or at[0] != 1 or '听' not in sec[0]['zh'] or at != sorted(set(at)) or not set(at) <= {i['n'] for i in its}:
+        bad('M8', f'the section headings stand before exercises {at}')
+    for x, end in zip(sec, at[1:] + [10 ** 6]):
+        part = [i for i in its if x['before'] <= i['n'] < end]
+        if not all(x.get(k) for k in ('zh', 'pinyin', 'en')):
+            bad('M8', f'the heading {x.get("zh")} lacks its pinyin or English')
+        if '听' in x['zh'] and not any(i['kind'] in LISTEN for i in part):
+            bad('M8', f'{x["zh"]} (exercise {x["before"]}) has no listening exercise')
+        if '写' in x['zh'] and not any(i['kind'] in WRITES for i in part):
+            bad('M8', f'{x["zh"]} (exercise {x["before"]}) has no writing exercise')
+        if part and part[0]['n'] in opt:
+            bad('M8', f'{x["zh"]} starts with a 选做 exercise')
     return out
 
 
@@ -119,12 +141,14 @@ def selftest():
         x = copy.deepcopy(u)
         change(ex(x), x)
         return {c for c, _, _ in check('B1U4', x, fr)}
-    assert 'M1' in codes(lambda e, x: e[13].update(stream='L'))
+    assert 'M1' in codes(lambda e, x: e[9].update(stream='L'))
     assert 'M2' in codes(lambda e, x: [i.update(must_write=[c for c in i.get('must_write') or [] if '么' not in c]) for i in e.values()])
     assert 'M3' in codes(lambda e, x: e[18].update(solo=True))
     assert 'M4' in codes(lambda e, x: e[18].update(stream='L'))
     assert 'M5' in codes(lambda e, x: [p.pop('icon') for p in e[2]['pairs']])
     assert 'M6' in codes(lambda e, x: e[21].update(stem_zh='他的头很大。'))
+    assert 'M8' in codes(lambda e, x: next(b for b in x['blocks'] if b['type'] == 'exercises')['sections'][0].update(before=2))
+    assert 'M9' in codes(lambda e, x: e[14].update(prompt_zh='第一个是例子，不用抄。'))
     assert 'M7' in codes(lambda e, x: e[3].update(prompt_en='Week 2: match.'))
     print('selftest ok')
 

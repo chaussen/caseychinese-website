@@ -2025,7 +2025,16 @@
    "order": 43,
    "position": "One third of the text width (57 mm), at the right of its block (recite, culture, activity, 拓展阅读, front/back matter); text runs in the other two thirds.",
    "anchor_before_run4": "拓展阅读 我们不一样",
-   "changed_run4": true
+   "changed_run4": true,
+   "slot_mm": [
+    88,
+    66
+   ],
+   "slot_px": [
+    1039,
+    780
+   ],
+   "slot_note": "Printed one size up by the layout: 88 x 66 mm, same 4:3. Generate at least 1039 x 780 px."
   },
   {
    "id": "b1_u05_opener",
@@ -5533,7 +5542,7 @@
    "file": "images/b1_u04_ex04_body.png",
    "unit": 4,
    "block": "exercises",
-   "anchor": "exercises item 9 (a child's body to count the parts)",
+   "anchor": "exercises item 12 (a child's body to count the parts)",
    "placement": "inset",
    "aspect": "4:3",
    "print_size_mm": [
@@ -5570,7 +5579,7 @@
    "file": "images/b1_u04_ex05_compare.png",
    "unit": 4,
    "block": "exercises",
-   "anchor": "exercises item 10 (three pictures: long hair, two hands, two feet)",
+   "anchor": "exercises item 13 (three pictures: long hair, two hands, two feet)",
    "placement": "wide",
    "aspect": "9:4",
    "print_size_mm": [
@@ -5606,21 +5615,21 @@
     "item 5: the pictures are the stimulus (by design)."
    ],
    "slot_mm": [
-    99.3,
-    44.1
+    153.9,
+    68.4
    ],
    "slot_px": [
-    1173,
-    521
+    1818,
+    808
    ],
-   "slot_note": "Printed inside the exercise item or panel at 99.3 x 44.1 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
+   "slot_note": "Printed inside the exercise item or panel at 153.9 x 68.4 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u04_card_xiaoxin",
    "file": "images/b1_u04_card_xiaoxin.png",
    "unit": 4,
    "block": "exercises",
-   "anchor": "exercises item 16 option 小心",
+   "anchor": "exercises item 6 option 小心",
    "placement": "card",
    "aspect": "1:1",
    "print_size_mm": [
@@ -5657,7 +5666,7 @@
    "file": "images/b1_u04_card_shouzu.png",
    "unit": 4,
    "block": "exercises",
-   "anchor": "exercises item 16 option 手足",
+   "anchor": "exercises item 6 option 手足",
    "placement": "card",
    "aspect": "1:1",
    "print_size_mm": [
@@ -5670,31 +5679,35 @@
    ],
    "size": "307x307",
    "gen_batch": "E",
-   "alt_zh": "哥哥和弟弟手拉手。",
-   "alt_en": "An older and a younger brother hold hands.",
-   "purpose": "Unlabelled picture card for 手足 in item 14: the teacher acts the scene, the child points to its picture.",
+   "alt_zh": "明明和哥哥手拉手。",
+   "alt_en": "Mingming and his older brother hold hands.",
+   "purpose": "Unlabelled picture card for 手足 (exercise 6): the teacher acts the scene, the child points to its picture.",
    "must_show": [
-    "An older brother and a much smaller younger brother walk hand in hand, smiling"
+    "Two brothers close in age (8 and 11) walking side by side, holding hands, smiling at each other; the older one taller by half a head at most; both plainly children"
    ],
    "must_not_show": [
-    "any label, text or speech bubble"
+    "any label, text or speech bubble",
+    "an adult, or anyone who could be taken for a father",
+    "a toddler",
+    "a height difference of a head or more"
    ],
    "characters": [
-    "mm_gege",
-    "mm_didi"
+    "mingming",
+    "mm_gege"
    ],
-   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Square picture card: one clearly recognisable subject centred on a plain warm off-white background, no scene, generous margin, the subject filling about two thirds of the square. It is also printed as an 11 mm thumbnail, so the subject must read at that size. Characters (draw exactly as described): Mingming's older brother, a 12-year-old boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, slightly wavy dark-brown hair, a head taller than Mingming, wearing a grey hoodie and black track pants; Xiaoming, Mingming's little brother, a 3-year-old boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, chubby cheeks, soft straight dark-brown hair with a fringe, wearing a plain orange T-shirt and green shorts. Scene: An older brother and a much smaller younger brother walk hand in hand, smiling. Plain soft background. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
-   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow, multiple unrelated objects, busy background, hands holding it",
+   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Square picture card: one clearly recognisable subject centred on a plain warm off-white background, no scene, generous margin, the subject filling about two thirds of the square. It is also printed as an 11 mm thumbnail, so the subject must read at that size. Characters (draw exactly as described): Mingming, an 8-year-old Australian boy of mixed Chinese and Anglo-Australian heritage, light warm-tan skin, short straight dark-brown hair with a small tuft at the crown, wearing a sunny-yellow crew-neck T-shirt, an open navy zip hoodie, navy shorts and white sneakers; Mingming's older brother, an 11-year-old boy with the same light warm-tan skin, slightly wavy dark-brown hair, a round childlike face, narrow shoulders, wearing a grey hoodie, dark shorts and sneakers. The brother is taller by half a head at most: the top of Mingming's head reaches his brother's eyes. Both are plainly primary-school children. Scene: the two brothers walk side by side, holding hands, and smile at each other, full figures, seen from the front. Plain soft background. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
+   "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow, multiple unrelated objects, busy background, hands holding it, adult, father, parent, teenager with adult build, toddler, large height difference, broad shoulders, long trousers on a tall figure",
    "order": 134,
    "position": "Picture cards in rows of six (listen-and-point), tone cards on the pinyin page; reused as 11 mm thumbnails at the start of vocabulary rows.",
-   "added_run4": true
+   "added_run4": true,
+   "stand_in": "29 Dec 2026: images/b1_u04_card_shouzu.png is cut from b1_u04_culture (Mingming and his brother). The first picture read as father and child (Gemini, report 25); it is kept in images_before_retouch. Redraw wanted."
   },
   {
    "id": "b1_u04_card_xinlixiang",
    "file": "images/b1_u04_card_xinlixiang.png",
    "unit": 4,
    "block": "exercises",
-   "anchor": "exercises item 16 option 心里想",
+   "anchor": "exercises item 6 option 心里想",
    "placement": "card",
    "aspect": "1:1",
    "print_size_mm": [
@@ -5764,14 +5777,14 @@
    "position": "Full text width (both columns), at most 80 mm high: exercise pictures to point at, big group scenes, the front-matter line-up.",
    "added_run4": true,
    "slot_mm": [
-    171.0,
-    59.6
+    94.1,
+    32.8
    ],
    "slot_px": [
-    2020,
-    704
+    1111,
+    387
    ],
-   "slot_note": "Printed inside the exercise item or panel at 171.0 x 59.6 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
+   "slot_note": "Printed inside the exercise item or panel at 94.1 x 32.8 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
   },
   {
    "id": "b1_u05_ex03_old_drawings",

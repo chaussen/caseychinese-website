@@ -212,7 +212,7 @@ FURN_PY = {'听说': 'tīngshuō', '读写': 'dúxiě', '拓展': 'tuòzhǎn', '
            '目录': 'mùlù', '附录': 'fùlù', '词语索引': 'cíyǔ suǒyǐn', '同族字': 'tóngzú zì', '篇名': 'piānmíng',
            '会写的字（核心）': 'huì xiě de zì (héxīn)', '会写的字（拓展）': 'huì xiě de zì (tuòzhǎn)', '会认的字': 'huì rèn de zì',
            '怎么用这本书': 'zěnme yòng zhè běn shū', '亲爱的同学': "qīn'ài de tóngxué", '认识一下': 'rènshi yíxià',
-           '基础写': 'jīchǔ xiě', '大家都做': 'dàjiā dōu zuò', '想做就做': 'xiǎng zuò jiù zuò', '可以自己做': 'kěyǐ zìjǐ zuò', '选做': 'xuǎnzuò', '只认，不用写': 'zhǐ rèn, búyòng xiě', '不看书写': 'bú kàn shū xiě', '自己写': 'zìjǐ xiě',
+           '基础写': 'jīchǔ xiě', '选做': 'xuǎnzuò', '会认': 'huì rèn', '不看书写': 'bú kàn shū xiě', '自己写': 'zìjǐ xiě',
            '小测': 'xiǎocè', '例子': 'lìzi', '名字': 'míngzi', '中文课本': 'Zhōngwén kèběn', '第一册': 'dì-yī cè', '第二册': 'dì-èr cè', '启蒙': 'qǐméng', '初级': 'chūjí'}
 
 
@@ -253,7 +253,7 @@ _IC = {
     'book': '<path d="M2.5 5.5h7a2.5 2.5 0 0 1 2.5 2.5v11a2 2 0 0 0-2-2h-7.5z"/><path d="M21.5 5.5h-7A2.5 2.5 0 0 0 12 8v11a2 2 0 0 1 2-2h7.5z"/>',
     'pencil': '<path d="M4 20l1-4.5L16 4.5l3.5 3.5L8.5 19z"/><path d="M14 7l3.5 3.5"/>',
     # version 2 of the B1U4 trial: parts of the body for the picture match, and the tab icon of 练习 and 小测
-    # where the pencil is kept for one meaning only (自己做)
+    # which prints no pencil
     'mouth': '<path d="M2.5 11.5c3-3.6 6-4.6 7.6-3.9L12 8.4l1.9-.8c1.6-.7 4.6.3 7.6 3.9-2.6 4.6-6 6.6-9.5 6.6s-6.9-2-9.5-6.6z"/><path d="M2.5 11.5c5 1.5 14 1.5 19 0"/>',
     'hand': '<path d="M7.2 13.5V6.2a1.3 1.3 0 0 1 2.6 0V11M9.8 11V4a1.3 1.3 0 0 1 2.6 0v7M12.4 11V4.8a1.3 1.3 0 0 1 2.6 0V11.5M15 11.5V7.2a1.3 1.3 0 0 1 2.6 0V15c0 3.9-2.4 6.5-5.8 6.5-2.7 0-4.3-1.2-5.6-3.5l-2.7-4.7c-.9-1.7 1.2-2.7 2.2-1.4z"/>',
     'foot': '<path d="M8.3 2.5v9.3c0 1.7-2.6 3.4-2.6 5.9 0 2 1.3 3.3 3.3 3.3h9.6c1.8 0 2.9-1.1 2.9-2.4 0-1.5-1.2-2.1-2.7-2.4-2.9-.7-4.3-2.2-4.3-4.7v-9z"/><path d="M18.9 16.4v1.7M16.5 15.4v1.7"/>',
@@ -1228,8 +1228,8 @@ def v3_now():
 
 
 def pill(skill):
-    """Skill tag (L9): 听说 and 读写 share one outlined shape; the icon (ear, pencil) tells them apart. In a V3 unit
-    the pencil means one thing only (自己做, beside the number), so 读写 takes the book there."""
+    """Skill tag (L9): 听说 and 读写 share one outlined shape; the icon (ear, pencil) tells them apart. A V3 unit
+    prints no pencil at all (it once marked the exercises to do alone), so 读写 takes the book there."""
     k = 'listen' if skill == '听说' else 'write'
     ic = 'ear' if k == 'listen' else 'book' if v3_now() else 'pencil'
     return f'<span class="pill pill-{k}">{icon(ic, "ic-s")}{tag2(skill)}</span>'
@@ -1247,24 +1247,21 @@ def choice_badge():
     return f'<span class="badge-ch">{tag2("选做")}</span>'
 
 
-def ex_number(i):
-    """The number of an exercise with its two level marks (hand-off 28, §3): 必学 a filled red circle; 选做 an open
-    blue-green ring and the 选做 label, so the two also differ in a black and white print; a pencil under the number
-    when a child can do the item quietly without the teacher."""
-    ch = v3_now() and i.get('stream') == 'L'
-    return ((f'<span class="solo">{icon("pencil", "ic-solo")}</span>' if i.get('solo') else '')
-            + ncircle(i.get('n'), 'ncirc ncirc-ch' if ch else 'ncirc'))
+def ex_number(n):
+    """The number of an exercise. In a V3 unit it is a plain numeral (John, 29 Dec 2026): what everyone does carries no
+    mark, 选做 has its one label and a light frame round the exercise, the skill stands in the section heading, and the
+    exercises a child can do alone are listed on the teacher page only."""
+    return ncircle(n, 'ncirc nplain' if v3_now() else 'ncirc')
 
 
-def marks_line():
-    """What the marks mean, once, at the head of the exercises of a V3 unit."""
-    def cell(mark, z, e):
-        return f'<td><span class="mk-m">{mark}</span><span class="mk-t">{zh(z, P(FURN_PY[z]), 12, tag="span")}<span class="mk-en" lang="en-AU">{e}</span></span></td>'
-    return ('<table class="marks"><tr>'
-            + cell(f'<span class="ncirc">{NBSP}</span>', '大家都做', 'Everyone does it.')
-            + cell(f'<span class="ncirc ncirc-ch">{NBSP}</span>' + choice_badge(), '想做就做', 'Your choice.')
-            + cell(icon('pencil', 'ic-solo'), '可以自己做', 'You can do it quietly by yourself.')
-            + '</tr></table>')
+def section_head(b, k, n):
+    """The heading of the section that begins with exercise k (exercises.sections, V3 units)."""
+    x = next((x for x in b.get('sections') or [] if x['before'] == k), None)
+    if not x:
+        return ''
+    return (f'<div class="exsec" id="es{n}-{k}">{hz(x["zh"], "exsec-z", 14, beside=x.get("pinyin") if S("ruby") else None)}'
+            + (f'<span class="exsec-p" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span>' if S("ruby") else '')
+            + f'<span class="exsec-en" lang="en-AU">{esc(x["en"])}</span></div>')
 
 
 def is_v3(u):
@@ -1828,45 +1825,52 @@ def recog_panel(rec, n=0):
             f'<span class="recog-en" lang="en-AU">Know it by sight</span></div><table class="sgrid">{grid}</table></div>')
 
 
-RO_CELL = 19.5        # mm: the stroke cell of a read-only character
+RO_CELL = 25.0        # mm: the stroke cell of a character everyone reads (three cards a row)
+CH_CELL = 18.0        # mm: the stroke cell in the 选做 strip
 
 
 def read_only_panel(rec, n=0):
-    """认一认 in a V3 unit: every read-only character with its strokes in rainbow order, its reading and a word.
-    Marked 只认，不用写, so nobody takes the strokes for homework."""
+    """认一认 in a V3 unit: the characters everyone reads, three cards a row: the strokes in rainbow order, the reading,
+    the meaning, the word of the unit and one more, and a memory hint where one helps (recognise_notes)."""
     if not rec:
         return ''
-    per = 6
+    per = 3
 
     def card(c):
-        w = ''
-        if c.get('word'):
-            w = (f'<div class="sg-w"><span class="sg-wp" lang="zh-Latn-pinyin">{esc(c.get("word_pinyin"))}</span>'
-                 f'{hz(c["word"], "sg-wz", S("cmp"), beside=c.get("word_pinyin"))}'
-                 f'<span class="sg-we" lang="en-AU">{esc(c.get("word_en"))}</span></div>')
-        return (f'<td class="sg"><span class="sg-p" lang="zh-Latn-pinyin">{esc(c.get("pinyin"))}</span>'
-                f'{stroke_cell(c["character"], RO_CELL, 6.5 if len((G["STROKES"].get(c["character"]) or {}).get("s", [])) < 10 else 5, " sc-ro")}{w}</td>')
-    rows = [rec[k:k + per] for k in range(0, len(rec), per)]
-    grid = ''.join('<tr>' + ''.join(card(c) for c in r) + '<td class="sg0"></td>' * (per - len(r)) + '</tr>' for r in rows)
-    return (f'<div class="recog recog3" id="rg{n}"><div class="recog-h">{icon("eye", "ic-h")}{furn("认一认")}'
-            f'<span class="ro-tag">{furn("只认，不用写")}</span>'
-            f'<span class="recog-en" lang="en-AU">Learn to read these. You do not need to write them.</span></div>'
-            f'<table class="sgrid sgrid6">{grid}</table></div>')
+        ws = c.get('words') or ([dict(word=c['word'], pinyin=c.get('word_pinyin'), meaning_en=c.get('word_en'))] if c.get('word') else [])
+        few = len((G['STROKES'].get(c['character']) or {}).get('s', [])) < 12
+        return (f'<td class="rk"><table class="rk-t"><tr><td class="rk-g">{stroke_cell(c["character"], RO_CELL, 6.5 if few else 5.5, " sc-ro")}</td>'
+                f'<td class="rk-b"><div class="rk-h"><span class="rk-p" lang="zh-Latn-pinyin">{esc(c.get("pinyin"))}</span> '
+                f'<span class="rk-m" lang="en-AU">{esc(c.get("meaning_en"))}</span></div>'
+                + ''.join(f'<div class="rk-w"><span class="rk-wp" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</span>'
+                          f'{hz(w["word"], "rk-wz", S("cmp"), beside=w.get("pinyin"))} <span class="rk-we" lang="en-AU">{esc(w.get("meaning_en"))}</span></div>' for w in ws)
+                + '</td></tr></table>' + (f'<div class="rk-hint" lang="en-AU">{icon("bulb", "ic-s")}{esc(c["hint_en"])}</div>' if c.get('hint_en') else '') + '</td>')
+    rows = ['<tr class="rkr">' + ''.join(card(c) for c in rec[k:k + per]) + '<td class="rk0"></td>' * (per - len(rec[k:k + per])) + '</tr>'
+            for k in range(0, len(rec), per)]
+    tag = f'<div class="recog-h">{icon("eye", "ic-h")}{furn("认一认")}<span class="ro-tag">{furn("会认")}</span>'
+    head = (tag + f'<span class="recog-en" lang="en-AU">Everyone learns to read these {len(rec)}. Find them in the text and the exercises.</span></div>')
+    cut = plan(f'rk-{n}') or len(rows)           # by eye: the rows that stand on the page of the last writing cards
+    return ''.join(f'<div class="recog recog3" id="rg{n}{"b" if k else ""}">{tag + "</div>" if k else head}<table class="rkgrid">{"".join(r)}</table></div>'
+                   for k, r in enumerate((rows[:cut], rows[cut:])) if r)
 
 
 def choice_panel(cards, n):
-    """The 选做写 characters: everyone reads them, whoever wants to writes them. Cards in their own colour, with
-    strokes but no trace boxes, so nothing on the page is left unfilled by those who do not write them."""
-    head = (f'<div class="ch-h">{choice_badge()}<span class="ch-en" lang="en-AU">Everyone reads these. Writing them is your choice.</span></div>'
-            + zh('这几个字，大家都要会读。想写的同学也学着写，不写也没关系。', None, S('body') - 1, cls='ch-l')
-            + en('Learn to write them too if you would like to; it is fine not to. The Take Home page shows how. '
-                 'You can choose again in every unit.', 'en-s'))
-    rows = [f'<div class="cgrow choice" id="ch{n}-{esc(c["character"])}">{char_card(c, trace=False)}</div>' for c in cards]
-    if not rows:
+    """The 选做写 characters: one light strip of small cells after the characters everyone works on. The strokes stay (and
+    everyone reads them); the origin note, the second word and the sentence stay in the data."""
+    if not cards:
         return ''
-    rows[0] = f'<div class="keepgrp">{head}{rows[0]}</div>'
-    # nothing in the core cards' red: the panel has its own colour throughout (the stroke colours are written in lower case)
-    return f'<div class="chpanel" id="cp{n}">{"".join(rows)}</div>'.replace(f'"{G["CFG"]["ac"]}"', '"#2A7F78"')
+
+    def cell(c):
+        w = (c.get('compounds') or [{}])[0]
+        few = len((G['STROKES'].get(c['character']) or {}).get('s', [])) < 10
+        return (f'<td class="cs"><table class="cs-t"><tr><td>{stroke_cell(c["character"], CH_CELL, 6 if few else 5, " sc-ch")}</td>'
+                f'<td class="cs-b"><div class="cs-p" lang="zh-Latn-pinyin">{esc(c.get("pinyin").split(" / ")[0])}</div>'
+                f'<div class="cs-wp" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</div>{hz(w["word"], "cs-w", 11, beside=w.get("pinyin"))}'
+                f'<div class="cs-e" lang="en-AU">{esc(w.get("meaning_en"))}</div></td></tr></table></td>')
+    return (f'<div class="chpanel" id="cp{n}"><div class="ch-h">{choice_badge()}'
+            + zh('这几个字，大家都会认，也可以学着写。', 'Zhè jǐ gè zì, dàjiā dōu huì rèn, yě kěyǐ xuézhe xiě.', S('body') - 2, tag='span', cls='ch-l')
+            + f'<span class="ch-en" lang="en-AU">Everyone can read these. You can learn to write them too.</span></div>'
+            f'<table class="chgrid"><tr>{"".join(cell(c) for c in cards)}</tr></table></div>')
 
 
 SIGHT_LINE = 'Read each one. Not sure? Look it up at the back.'
@@ -2469,7 +2473,8 @@ def ex_body_core(i, n, width, skip=False):
         return more + (1 if tot - k <= gl else 0)
 
     def enl(k, tot, base):
-        return '<div class="enlines">' + '<span></span>' * (base + (1 if tot - k <= gl else 0)) + '</div>'
+        last = plan(f'enlast-x{n}-{i["n"]}') if k == tot - 1 else 0        # by eye: fewer lines under the last, shortest answer
+        return '<div class="enlines">' + '<span></span>' * (base - last + (1 if tot - k <= gl else 0)) + '</div>'
 
     pre_x, post_x = other_fields(i, n, width, spy)
 
@@ -3112,7 +3117,7 @@ def must_line(i):
         return ''            # the prompt itself names them all
     return (f'<div class="mustl"><span class="must-t">{furn("不看书写")}</span> '
             + ' '.join(f'<span class="must-w">{hz(w, "", S("home"))}</span>' for w in mw)
-            + '<span class="must-en" lang="en-AU">Write these from memory. Copy the others from the page, or use Pinyin.</span></div>')
+            + '<span class="must-en" lang="en-AU">Try these without looking. Copy the rest, or use Pinyin.</span></div>')
 
 
 def ex_item(i, n, width, wide=False, top=''):
@@ -3122,7 +3127,11 @@ def ex_item(i, n, width, wide=False, top=''):
     No item titles: content gives label_zh for only a third of the items and every one of them is
     repeated by the instruction (听一听，选一选 / 造句 / 抄写), so a unit carries no title lines at all
     (L7: all or none). No cross-reference chips: the instruction names the item it builds on (L8)."""
-    lead = ex_number(i) + pill(r5.skill_of(i)) + ((choice_badge() if v3_now() else ext_badge()) if i.get('stream') == 'L' else '')
+    opt = i.get('stream') == 'L'
+    if v3_now():
+        lead = ex_number(i.get('n')) + (choice_badge() if opt else '')
+    else:
+        lead = ex_number(i.get('n')) + pill(r5.skill_of(i)) + (ext_badge() if opt else '')
     kind = i.get('kind')
     nsub = n_parts(i)
     split = wide and ((kind in SPLIT_KINDS and nsub >= 3) or kind == 'write_paragraph' or plan(f'split-x{n}-{i.get("n")}'))
@@ -3146,7 +3155,7 @@ def ex_item(i, n, width, wide=False, top=''):
             sp = 14 if S('ruby') else 10
             head += f'<div class="kwn" style="height:{sp}mm;margin-bottom:-{sp}mm"></div>'
     body = body.replace(PRE, '')
-    return (f'<div class="ex kind-{esc(kind)}{" ex-split" if split else ""}" data-ex="{esc(i.get("n"))}" id="x{n}-{esc(i.get("n"))}">'
+    return (f'<div class="ex kind-{esc(kind)}{" ex-split" if split else ""}{" chbox" if opt and v3_now() else ""}{" ex-sec" if "exsec" in top else ""}" data-ex="{esc(i.get("n"))}" id="x{n}-{esc(i.get("n"))}">'
             f'<div class="ex-top{tcls}">{top}{head}</div><div class="ex-b">' + body + '</div></div>')
 
 
@@ -3158,6 +3167,10 @@ def b_exercises(b, u):
     between sub-items."""
     n = u['unit_number']
     items = b.get('items') or []
+    heads = {x['before'] for x in b.get('sections') or []}
+
+    def head_at(j):            # a section starts on a row of its own
+        return j['n'] in heads
     rows, k = [], 0
     while k < len(items):
         i = items[k]
@@ -3169,11 +3182,11 @@ def b_exercises(b, u):
         # the fill planner (layout review 3, B4 p77): a 连一连 that does not fit across the full width sits at
         # half width beside the item before it (taken back by solo- if the row does not fit either)
         if (j is not None and plan(f'pair-x{n}-{i["n"]}') == 1 and not plan(f'solo-x{n}-{i["n"]}')
-                and j.get('kind') == 'match' and match_geom(j)):
+                and j.get('kind') == 'match' and match_geom(j)) and not head_at(j):
             rows.append([i, j])
             k += 2
             continue
-        if j is not None and not item_is_wide(j, n):
+        if j is not None and not item_is_wide(j, n) and not head_at(j):
             hi, hj = mh(f'x{n}-{i["n"]}'), mh(f'x{n}-{j["n"]}')
             if hi and hj and abs(hi - hj) <= 30 and (not plan(f'solo-x{n}-{i["n"]}') or plan(f'repair-x{n}-{i["n"]}') == 1):
                 rows.append([i, j])
@@ -3184,21 +3197,22 @@ def b_exercises(b, u):
     out = []
     for r, its in enumerate(rows):
         snap = (dict(RUBY_GAP), collections.Counter(RUBY_STATS))      # a first item rendered twice counts once
+        top = (header('exercises', kept=False) if r == 0 else '') + section_head(b, its[0]['n'], n)
         if len(its) == 2:
             html = (f'<table class="exrow" id="r{n}-{its[0]["n"]}"><tr>' + ''.join(f'<td class="exc">{ex_item(x, n, W("col"))}</td>' for x in its)
                     + '</tr></table>')
         else:
             html = ex_item(its[0], n, W('full'), wide=True)
-        if r == 0:
-            if 'ex-split' in html[:200]:
+        if top:
+            if len(its) == 1 and (r or 'ex-split' in html[:200]):
                 # a first item that may break: the block header sits in the item's own head, which never
-                # breaks and never ends a page (L3)
+                # breaks and never ends a page (L3); a section heading sits there too, so it moves with its item
                 RUBY_GAP.update(snap[0])
                 RUBY_STATS.clear()
                 RUBY_STATS.update(snap[1])
-                out.append(ex_item(its[0], n, W('full'), wide=True, top=header('exercises', kept=False) + (marks_line() if is_v3(u) else '')))
+                out.append(ex_item(its[0], n, W('full'), wide=True, top=top))
             else:
-                out.append('<div class="keepgrp">' + header('exercises', kept=False) + (marks_line() if is_v3(u) else '') + html + '</div>')
+                out.append('<div class="keepgrp">' + top + html + '</div>')
         else:
             out.append(html)
     return ''.join(out)
@@ -3443,7 +3457,7 @@ def b_test(b, u):
         ch = p.get('choice') is True
         out.append(f'<div class="ex tst{" chbox" if ch else ""}{" tst-next" if p.get("new_page") else ""}" id="ut{n}-{p["n"]}"><div class="ex-top">'
                    + zh(p['prompt_zh'], P(p.get('prompt_pinyin')), S('prompt'), cls='prompt hang',
-                        lead=ncircle(p['n'], 'ncirc ncirc-ch' if ch else 'ncirc') + pill(p['skill']) + (choice_badge() if ch else ''))
+                        lead=ex_number(p['n']) + (choice_badge() if ch else ''))
                    + f'<p class="prompt-en" lang="en-AU">{esc(p["prompt_en"])}</p></div><div class="ex-b">{body}</div></div>')
     return ''.join(out)
 
@@ -4345,45 +4359,60 @@ table.sgrid td.sg { background: #fff; border: .5pt solid %(ar)s; border-radius: 
 .base-t { font: bold 11pt %(HEI)s; color: #fff; background: %(ac)s; border-radius: 1.5mm; padding: .6mm 2.4mm; }
 .base-t .fpy { color: #fff; font-weight: normal; }
 .base-en { font: 9.5pt %(ENB)s; color: %(ink)s; margin-left: 2.5mm; }
-.recog3 { margin-top: 2mm; padding: 2mm %(pad)smm; }
+.recog3 { margin-top: 2mm; padding: 2mm 2mm 1mm; border-style: solid; }
 .recog3 .recog-h { break-after: avoid; }
 .ro-tag { display: inline-block; font: bold 10pt %(HEI)s; color: %(ink)s; background: #fff; border: .75pt solid %(soft)s; border-radius: 1.5mm; padding: .2mm 2mm; margin-left: 3mm; }
 .ro-tag .fpy { font-weight: normal; }
-.sgrid6 .sg-w { margin-top: .5mm; padding-top: .4mm; }
-table.sgrid6 td.sg { padding: .5mm .4mm .6mm; }
-.scell.sc-ro { width: 19.5mm; height: 19.5mm; margin: .5mm auto .3mm; border: .5pt solid %(ar)s; border-radius: 1mm; }
+table.rkgrid { width: 100%%; border-collapse: separate; border-spacing: 1.6mm; table-layout: fixed; }
+tr.rkr { break-inside: avoid; page-break-inside: avoid; }
+td.rk { background: #fff; border: .75pt solid %(ar)s; border-radius: 2mm; padding: 1.4mm 1.2mm 1mm; vertical-align: top; }
+td.rk0 { background: none; border: none; }
+table.rk-t { border-collapse: collapse; width: 100%%; }
+.rk-t td { padding: 0; vertical-align: top; }
+td.rk-g { width: 26mm; }
+.scell.sc-ro { width: 25mm; height: 25mm; margin: 0; border: .5pt solid %(ar)s; border-radius: 1mm; }
+.rk-h { line-height: 1.15; margin-bottom: .6mm; }
+.rk-p { font: bold 14pt %(PY)s; color: %(ad)s; }
+.rk-m { font: 10pt %(ENB)s; color: %(ink)s; }
+.rk-w { line-height: 1.12; margin-bottom: 1.1mm; }
+.rk-wp { display: block; font: 9pt/1.1 %(PY)s; color: %(ad)s; }
+.rk-wz { line-height: 1.1; }
+.rk-we { font: 8.5pt %(ENB)s; color: %(soft)s; }
+.rk-hint { font: 9pt/1.3 %(ENB)s; color: %(ink)s; border-top: .5pt solid %(rule)s; margin-top: 1.2mm; padding-top: 1mm; }
+.rk-hint .ic-s { width: 3mm; height: 3mm; color: %(ac)s; vertical-align: -.4mm; margin-right: .8mm; }
 .badge-ch, .mdl { display: inline-block; border-radius: 1.5mm; padding: 0 1.8mm; font: bold %(label)spt/1.5 %(HEI)s; text-indent: 0; margin-right: 1.5mm; vertical-align: 1mm; white-space: nowrap; }
 .badge-ch { color: #fff; background: #1F6B63; }
-.ncirc-ch { background: #fff; color: #1F6B63; box-shadow: none; border: .7mm solid #1F6B63; box-sizing: border-box; line-height: %(ncirc_in)smm; }
-.ex-top { position: relative; }
-.solo { position: absolute; left: .4mm; margin-top: 13.2mm; text-indent: 0; line-height: 0; }
-.ic-solo { width: 6.4mm; height: 6.4mm; color: %(ink)s; stroke-width: 2.1; }
-table.marks { width: 100%%; border-collapse: collapse; margin: .5mm 0 2.5mm; }
-table.marks td { width: 33%%; vertical-align: middle; padding: 0; white-space: nowrap; }
-.mk-m, .mk-t { display: inline-block; vertical-align: middle; }
-.mk-m .ncirc { margin-right: 1.5mm; }
-.mk-m .badge-ch { vertical-align: middle; }
-.mk-t { margin-left: 1mm; }
-.mk-en { display: block; font: %(prompt_en)spt %(ENB)s; color: %(soft)s; }
+.ncirc.nplain { white-space: nowrap; background: none; color: %(ad)s; border-radius: 0; box-shadow: none; font-size: 15pt; text-align: left; }
+.exsec { margin: 0 0 1.2mm; padding: .7mm 2.5mm; background: %(paper3)s; border-left: 1.2mm solid %(ac)s; border-radius: 1mm; break-after: avoid; page-break-after: avoid; }
+.exsec-z { line-height: 1.25; }
+.exsec-p { font: 10pt %(PY)s; color: %(ad)s; margin-left: 2.5mm; }
+.exsec-en { font: bold 10pt %(ENH)s; color: %(soft)s; margin-left: 3mm; }
+.ex.ex-sec { border-top: none; }
 td.mpic { width: 13mm; padding: .6mm 0; vertical-align: middle; }
 .ic-pic { width: 9.5mm; height: 9.5mm; color: %(ink)s; stroke-width: 1.3; }
 .mpy { font: %(prompt_en)spt %(ENB)s; color: %(ad)s; }
 .badge-ch .rt { color: #fff; }
 .mdl { color: %(ink)s; background: %(paper3)s; }
-.chpanel { margin-top: 5mm; }
-.ch-h { margin-bottom: .5mm; }
-.ch-h .badge-ch { font-size: 11pt; padding: .4mm 2.4mm; vertical-align: 0; }
-.ch-en { font: bold 9.5pt %(ENH)s; color: #1F6B63; }
-.chpanel .en-s { margin-bottom: 2mm; }
-.choice .ccard { background: #E4F3F1; border-color: #6FB3AB; border-left-width: 1.6mm; }
+.chpanel { margin-top: 3.5mm; border: .75pt dashed #6FB3AB; border-radius: 2mm; padding: 1.4mm 2mm 1.6mm; break-inside: avoid; page-break-inside: avoid; }
+.ch-h { margin-bottom: 1mm; }
+.ch-l { margin-right: 2mm; }
+.ch-en { font: 8.5pt %(ENB)s; color: %(soft)s; }
+table.chgrid { width: 100%%; border-collapse: collapse; table-layout: fixed; }
+td.cs { padding: 0; vertical-align: top; }
+table.cs-t { border-collapse: collapse; }
+.cs-t td { padding: 0; vertical-align: middle; }
+.scell.sc-ch { width: 18mm; height: 18mm; margin: 0 1.2mm 0 0; border: .5pt solid #A9CFCA; border-radius: 1mm; }
+.cs-p { font: bold 10pt/1.1 %(PY)s; color: %(ink)s; }
+.cs-wp { font: 7.5pt/1.1 %(PY)s; color: %(soft)s; margin-top: .4mm; }
+.cs-w { line-height: 1.1; }
+.cs-e { font: 7.5pt/1.1 %(ENB)s; color: %(soft)s; }
 .sc-m { margin-top: 1.5mm; }
 .tick3 td.tfbox { white-space: nowrap; }
 td.ty-t { text-align: center; }
-.choice .scell { border-color: #2A7F78; }
-.choice .cc-py, .choice .cmp-py, .choice .rn-py, .choice .epy, .hchoice .epy { color: #1F6B63; }
+.hchoice .epy { color: #1F6B63; }
 .wtask .badge-ch { margin-left: 2.5mm; }
-.choice .ety-lab, .choice .ex-lab, .choice .tpill { color: #1F6B63; background: #C9E6E2; }
-.chbox { background: #E4F3F1; border: .75pt solid #6FB3AB; border-radius: 2.5mm; padding: 2.5mm %(pad)smm; }
+.chbox { background: #F0F8F7; border: .9pt dashed #4F9C93; border-radius: 2.5mm; padding: 2mm %(pad)smm; }
+.ex.chbox { margin: 1.5mm -%(pad)smm 2.5mm; padding: 2mm %(pad)smm; border-top: .9pt dashed #4F9C93; }
 .hchoice { background: #E4F3F1; border-left: 1.2mm solid #6FB3AB; border-radius: 1mm; padding: 1mm 1.5mm; margin-top: 1.2mm; }
 .mustl { margin: .6mm 0 .8mm %(hang)smm; line-height: 1.3; }
 .mustl .ic-s { width: 3.2mm; height: 3.2mm; color: %(ac)s; vertical-align: -.4mm; margin-right: .8mm; }

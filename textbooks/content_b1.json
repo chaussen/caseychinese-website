@@ -7450,7 +7450,6 @@
         "pinyin": "Zài shàng yí kè de zì lǐ zhǎo yi zhǎo: nǎxiē zì zhǐ yǒu liǎng bǐ? Quān chūlai, dú yí biàn."
        },
        "recycle_words": [
-        "没关系",
         "请",
         "名字",
         "老师",
@@ -7476,7 +7475,6 @@
         "是",
         "不是",
         "叫",
-        "中国人",
         "这",
         "也",
         "好了",
@@ -7530,7 +7528,6 @@
         "一只"
        ],
        "recycle_pinyin": [
-        "méi guānxi",
         "qǐng",
         "míngzi",
         "lǎoshī",
@@ -7556,7 +7553,6 @@
         "shì",
         "bú shì",
         "jiào",
-        "Zhōngguórén",
         "zhè",
         "yě",
         "hǎo le",
@@ -8053,128 +8049,662 @@
          "pinyin": "zuǒ",
          "word": "左手",
          "word_pinyin": "zuǒshǒu",
-         "word_en": "left hand"
+         "word_en": "left hand",
+         "meaning_en": "left",
+         "words": [
+          {
+           "word": "左手",
+           "pinyin": "zuǒshǒu",
+           "meaning_en": "left hand"
+          },
+          {
+           "word": "左边",
+           "pinyin": "zuǒbian",
+           "meaning_en": "the left side"
+          }
+         ],
+         "hint_en": "Look inside: 左 has 工, 右 has 口."
         },
         {
          "character": "右",
          "pinyin": "yòu",
          "word": "右手",
          "word_pinyin": "yòushǒu",
-         "word_en": "right hand"
+         "word_en": "right hand",
+         "meaning_en": "right",
+         "words": [
+          {
+           "word": "右手",
+           "pinyin": "yòushǒu",
+           "meaning_en": "right hand"
+          },
+          {
+           "word": "右边",
+           "pinyin": "yòubian",
+           "meaning_en": "the right side"
+          }
+         ]
         },
         {
          "character": "朵",
          "pinyin": "duǒ",
          "word": "耳朵",
          "word_pinyin": "ěrduo",
-         "word_en": "ears"
+         "word_en": "ears",
+         "meaning_en": "(in 耳朵) ear",
+         "words": [
+          {
+           "word": "耳朵",
+           "pinyin": "ěrduo",
+           "meaning_en": "ears"
+          },
+          {
+           "word": "一朵花",
+           "pinyin": "yì duǒ huā",
+           "meaning_en": "one flower"
+          }
+         ],
+         "hint_en": "朵 also counts flowers."
         },
         {
          "character": "眼",
          "pinyin": "yǎn",
          "word": "眼睛",
          "word_pinyin": "yǎnjing",
-         "word_en": "eyes"
+         "word_en": "eyes",
+         "meaning_en": "eye",
+         "words": [
+          {
+           "word": "眼睛",
+           "pinyin": "yǎnjing",
+           "meaning_en": "eyes"
+          },
+          {
+           "word": "左眼",
+           "pinyin": "zuǒ yǎn",
+           "meaning_en": "the left eye"
+          }
+         ],
+         "hint_en": "目, an eye, is on the left."
         },
         {
          "character": "睛",
          "pinyin": "jīng",
          "word": "眼睛",
          "word_pinyin": "yǎnjing",
-         "word_en": "eyes"
+         "word_en": "eyes",
+         "meaning_en": "(in 眼睛) eye",
+         "words": [
+          {
+           "word": "眼睛",
+           "pinyin": "yǎnjing",
+           "meaning_en": "eyes"
+          },
+          {
+           "word": "大眼睛",
+           "pinyin": "dà yǎnjing",
+           "meaning_en": "big eyes"
+          }
+         ],
+         "hint_en": "目 is an eye. 青 (qīng) helps with the sound."
         },
         {
          "character": "鼻",
          "pinyin": "bí",
          "word": "鼻子",
          "word_pinyin": "bízi",
-         "word_en": "nose"
+         "word_en": "nose",
+         "meaning_en": "nose",
+         "words": [
+          {
+           "word": "鼻子",
+           "pinyin": "bízi",
+           "meaning_en": "nose"
+          },
+          {
+           "word": "长鼻子",
+           "pinyin": "cháng bízi",
+           "meaning_en": "a long nose"
+          }
+         ],
+         "hint_en": "自 at the top was once a drawing of a nose."
         },
         {
          "character": "脚",
          "pinyin": "jiǎo",
          "word": "脚",
          "word_pinyin": "jiǎo",
-         "word_en": "foot"
+         "word_en": "foot",
+         "meaning_en": "foot",
+         "words": [
+          {
+           "word": "左脚",
+           "pinyin": "zuǒ jiǎo",
+           "meaning_en": "left foot"
+          },
+          {
+           "word": "洗脚",
+           "pinyin": "xǐ jiǎo",
+           "meaning_en": "to wash your feet"
+          }
+         ],
+         "hint_en": "月 on the left: a part of the body."
         },
         {
          "character": "又",
          "pinyin": "yòu",
          "word": "又大又长",
          "word_pinyin": "yòu dà yòu cháng",
-         "word_en": "both big and long"
+         "word_en": "both big and long",
+         "meaning_en": "both … and …",
+         "words": [
+          {
+           "word": "又大又长",
+           "pinyin": "yòu dà yòu cháng",
+           "meaning_en": "both big and long"
+          },
+          {
+           "word": "又长又黑",
+           "pinyin": "yòu cháng yòu hēi",
+           "meaning_en": "both long and black"
+          }
+         ]
         },
         {
          "character": "真",
          "pinyin": "zhēn",
          "word": "真",
          "word_pinyin": "zhēn",
-         "word_en": "really"
+         "word_en": "really",
+         "meaning_en": "really",
+         "words": [
+          {
+           "word": "真大",
+           "pinyin": "zhēn dà",
+           "meaning_en": "really big"
+          },
+          {
+           "word": "真好",
+           "pinyin": "zhēn hǎo",
+           "meaning_en": "really good"
+          }
+         ]
         },
         {
          "character": "洗",
          "pinyin": "xǐ",
          "word": "洗",
          "word_pinyin": "xǐ",
-         "word_en": "to wash"
+         "word_en": "to wash",
+         "meaning_en": "to wash",
+         "words": [
+          {
+           "word": "洗手",
+           "pinyin": "xǐ shǒu",
+           "meaning_en": "to wash your hands"
+          },
+          {
+           "word": "洗脸",
+           "pinyin": "xǐ liǎn",
+           "meaning_en": "to wash your face"
+          }
+         ],
+         "hint_en": "氵 on the left is water."
         },
         {
          "character": "嘴",
          "pinyin": "zuǐ",
          "word": "嘴",
          "word_pinyin": "zuǐ",
-         "word_en": "mouth"
+         "word_en": "mouth",
+         "meaning_en": "mouth",
+         "words": [
+          {
+           "word": "大嘴",
+           "pinyin": "dà zuǐ",
+           "meaning_en": "a big mouth"
+          },
+          {
+           "word": "张嘴",
+           "pinyin": "zhāng zuǐ",
+           "meaning_en": "to open your mouth"
+          }
+         ],
+         "hint_en": "口, a mouth, is on the left."
         },
         {
          "character": "心",
          "pinyin": "xīn",
          "word": "心",
          "word_pinyin": "xīn",
-         "word_en": "heart"
+         "word_en": "heart",
+         "meaning_en": "heart",
+         "words": [
+          {
+           "word": "小心",
+           "pinyin": "xiǎoxīn",
+           "meaning_en": "be careful"
+          },
+          {
+           "word": "手心",
+           "pinyin": "shǒuxīn",
+           "meaning_en": "the palm of the hand"
+          }
+         ],
+         "hint_en": "It began as a drawing of a heart."
         },
         {
          "character": "身",
          "pinyin": "shēn",
          "word": "身体",
          "word_pinyin": "shēntǐ",
-         "word_en": "body"
+         "word_en": "body",
+         "meaning_en": "body",
+         "words": [
+          {
+           "word": "身体",
+           "pinyin": "shēntǐ",
+           "meaning_en": "body"
+          },
+          {
+           "word": "身上",
+           "pinyin": "shēn shang",
+           "meaning_en": "on the body"
+          }
+         ],
+         "hint_en": "It began as a drawing of a person with a round belly."
         },
         {
          "character": "体",
          "pinyin": "tǐ",
          "word": "身体",
          "word_pinyin": "shēntǐ",
-         "word_en": "body"
+         "word_en": "body",
+         "meaning_en": "body",
+         "words": [
+          {
+           "word": "身体",
+           "pinyin": "shēntǐ",
+           "meaning_en": "body"
+          },
+          {
+           "word": "体育",
+           "pinyin": "tǐyù",
+           "meaning_en": "sport (PE)"
+          }
+         ],
+         "hint_en": "亻, a person, and 本 (běn), a root."
         },
         {
          "character": "能",
          "pinyin": "néng",
          "word": "能",
          "word_pinyin": "néng",
-         "word_en": "can, to be able to"
+         "word_en": "can, to be able to",
+         "meaning_en": "can",
+         "words": [
+          {
+           "word": "能看",
+           "pinyin": "néng kàn",
+           "meaning_en": "can see"
+          },
+          {
+           "word": "不能",
+           "pinyin": "bù néng",
+           "meaning_en": "cannot"
+          }
+         ]
         },
         {
          "character": "目",
          "pinyin": "mù",
          "word": "目",
          "word_pinyin": "mù",
-         "word_en": "eye (the written word)"
+         "word_en": "eye (the written word)",
+         "meaning_en": "eye (the written word)",
+         "words": [
+          {
+           "word": "目光",
+           "pinyin": "mùguāng",
+           "meaning_en": "a look, a gaze"
+          },
+          {
+           "word": "题目",
+           "pinyin": "tímù",
+           "meaning_en": "a question in an exercise"
+          }
+         ],
+         "hint_en": "An eye turned on its side."
         },
         {
          "character": "足",
          "pinyin": "zú",
          "word": "足",
          "word_pinyin": "zú",
-         "word_en": "foot (the written word)"
+         "word_en": "foot (the written word)",
+         "meaning_en": "foot (the written word)",
+         "words": [
+          {
+           "word": "手足",
+           "pinyin": "shǒuzú",
+           "meaning_en": "brothers and sisters"
+          },
+          {
+           "word": "足球",
+           "pinyin": "zúqiú",
+           "meaning_en": "soccer"
+          }
+         ],
+         "hint_en": "The leg is at the top and the foot below."
         },
         {
          "character": "牙",
          "pinyin": "yá",
          "word": "牙",
          "word_pinyin": "yá",
-         "word_en": "tooth, teeth"
+         "word_en": "tooth, teeth",
+         "meaning_en": "tooth, teeth",
+         "words": [
+          {
+           "word": "刷牙",
+           "pinyin": "shuā yá",
+           "meaning_en": "to brush your teeth"
+          },
+          {
+           "word": "牙医",
+           "pinyin": "yáyī",
+           "meaning_en": "dentist"
+          }
+         ],
+         "hint_en": "Top and bottom teeth biting together."
         }
-       ]
+       ],
+       "recognise_notes": {
+        "左": {
+         "meaning_en": "left",
+         "words": [
+          {
+           "word": "左手",
+           "pinyin": "zuǒshǒu",
+           "meaning_en": "left hand"
+          },
+          {
+           "word": "左边",
+           "pinyin": "zuǒbian",
+           "meaning_en": "the left side"
+          }
+         ],
+         "hint_en": "Look inside: 左 has 工, 右 has 口."
+        },
+        "右": {
+         "meaning_en": "right",
+         "words": [
+          {
+           "word": "右手",
+           "pinyin": "yòushǒu",
+           "meaning_en": "right hand"
+          },
+          {
+           "word": "右边",
+           "pinyin": "yòubian",
+           "meaning_en": "the right side"
+          }
+         ]
+        },
+        "朵": {
+         "meaning_en": "(in 耳朵) ear",
+         "words": [
+          {
+           "word": "耳朵",
+           "pinyin": "ěrduo",
+           "meaning_en": "ears"
+          },
+          {
+           "word": "一朵花",
+           "pinyin": "yì duǒ huā",
+           "meaning_en": "one flower"
+          }
+         ],
+         "hint_en": "朵 also counts flowers."
+        },
+        "眼": {
+         "meaning_en": "eye",
+         "words": [
+          {
+           "word": "眼睛",
+           "pinyin": "yǎnjing",
+           "meaning_en": "eyes"
+          },
+          {
+           "word": "左眼",
+           "pinyin": "zuǒ yǎn",
+           "meaning_en": "the left eye"
+          }
+         ],
+         "hint_en": "目, an eye, is on the left."
+        },
+        "睛": {
+         "meaning_en": "(in 眼睛) eye",
+         "words": [
+          {
+           "word": "眼睛",
+           "pinyin": "yǎnjing",
+           "meaning_en": "eyes"
+          },
+          {
+           "word": "大眼睛",
+           "pinyin": "dà yǎnjing",
+           "meaning_en": "big eyes"
+          }
+         ],
+         "hint_en": "目 is an eye. 青 (qīng) helps with the sound."
+        },
+        "鼻": {
+         "meaning_en": "nose",
+         "words": [
+          {
+           "word": "鼻子",
+           "pinyin": "bízi",
+           "meaning_en": "nose"
+          },
+          {
+           "word": "长鼻子",
+           "pinyin": "cháng bízi",
+           "meaning_en": "a long nose"
+          }
+         ],
+         "hint_en": "自 at the top was once a drawing of a nose."
+        },
+        "脚": {
+         "meaning_en": "foot",
+         "words": [
+          {
+           "word": "左脚",
+           "pinyin": "zuǒ jiǎo",
+           "meaning_en": "left foot"
+          },
+          {
+           "word": "洗脚",
+           "pinyin": "xǐ jiǎo",
+           "meaning_en": "to wash your feet"
+          }
+         ],
+         "hint_en": "月 on the left: a part of the body."
+        },
+        "又": {
+         "meaning_en": "both … and …",
+         "words": [
+          {
+           "word": "又大又长",
+           "pinyin": "yòu dà yòu cháng",
+           "meaning_en": "both big and long"
+          },
+          {
+           "word": "又长又黑",
+           "pinyin": "yòu cháng yòu hēi",
+           "meaning_en": "both long and black"
+          }
+         ]
+        },
+        "真": {
+         "meaning_en": "really",
+         "words": [
+          {
+           "word": "真大",
+           "pinyin": "zhēn dà",
+           "meaning_en": "really big"
+          },
+          {
+           "word": "真好",
+           "pinyin": "zhēn hǎo",
+           "meaning_en": "really good"
+          }
+         ]
+        },
+        "洗": {
+         "meaning_en": "to wash",
+         "words": [
+          {
+           "word": "洗手",
+           "pinyin": "xǐ shǒu",
+           "meaning_en": "to wash your hands"
+          },
+          {
+           "word": "洗脸",
+           "pinyin": "xǐ liǎn",
+           "meaning_en": "to wash your face"
+          }
+         ],
+         "hint_en": "氵 on the left is water."
+        },
+        "嘴": {
+         "meaning_en": "mouth",
+         "words": [
+          {
+           "word": "大嘴",
+           "pinyin": "dà zuǐ",
+           "meaning_en": "a big mouth"
+          },
+          {
+           "word": "张嘴",
+           "pinyin": "zhāng zuǐ",
+           "meaning_en": "to open your mouth"
+          }
+         ],
+         "hint_en": "口, a mouth, is on the left."
+        },
+        "心": {
+         "meaning_en": "heart",
+         "words": [
+          {
+           "word": "小心",
+           "pinyin": "xiǎoxīn",
+           "meaning_en": "be careful"
+          },
+          {
+           "word": "手心",
+           "pinyin": "shǒuxīn",
+           "meaning_en": "the palm of the hand"
+          }
+         ],
+         "hint_en": "It began as a drawing of a heart."
+        },
+        "身": {
+         "meaning_en": "body",
+         "words": [
+          {
+           "word": "身体",
+           "pinyin": "shēntǐ",
+           "meaning_en": "body"
+          },
+          {
+           "word": "身上",
+           "pinyin": "shēn shang",
+           "meaning_en": "on the body"
+          }
+         ],
+         "hint_en": "It began as a drawing of a person with a round belly."
+        },
+        "体": {
+         "meaning_en": "body",
+         "words": [
+          {
+           "word": "身体",
+           "pinyin": "shēntǐ",
+           "meaning_en": "body"
+          },
+          {
+           "word": "体育",
+           "pinyin": "tǐyù",
+           "meaning_en": "sport (PE)"
+          }
+         ],
+         "hint_en": "亻, a person, and 本 (běn), a root."
+        },
+        "能": {
+         "meaning_en": "can",
+         "words": [
+          {
+           "word": "能看",
+           "pinyin": "néng kàn",
+           "meaning_en": "can see"
+          },
+          {
+           "word": "不能",
+           "pinyin": "bù néng",
+           "meaning_en": "cannot"
+          }
+         ]
+        },
+        "目": {
+         "meaning_en": "eye (the written word)",
+         "words": [
+          {
+           "word": "目光",
+           "pinyin": "mùguāng",
+           "meaning_en": "a look, a gaze"
+          },
+          {
+           "word": "题目",
+           "pinyin": "tímù",
+           "meaning_en": "a question in an exercise"
+          }
+         ],
+         "hint_en": "An eye turned on its side."
+        },
+        "足": {
+         "meaning_en": "foot (the written word)",
+         "words": [
+          {
+           "word": "手足",
+           "pinyin": "shǒuzú",
+           "meaning_en": "brothers and sisters"
+          },
+          {
+           "word": "足球",
+           "pinyin": "zúqiú",
+           "meaning_en": "soccer"
+          }
+         ],
+         "hint_en": "The leg is at the top and the foot below."
+        },
+        "牙": {
+         "meaning_en": "tooth, teeth",
+         "words": [
+          {
+           "word": "刷牙",
+           "pinyin": "shuā yá",
+           "meaning_en": "to brush your teeth"
+          },
+          {
+           "word": "牙医",
+           "pinyin": "yáyī",
+           "meaning_en": "dentist"
+          }
+         ],
+         "hint_en": "Top and bottom teeth biting together."
+        }
+       }
       },
       {
        "type": "vocabulary",
@@ -8681,152 +9211,6 @@
         },
         {
          "n": 4,
-         "kind": "fill_blank",
-         "label_zh": "数笔画，写一写",
-         "prompt_zh": "看字卡上的笔顺，数一数：“头、手、大、小、长、很、什、么、们”，每个字有几画？在田字格里写一写，每个字写一次。",
-         "prompt_pinyin": "Kàn zìkǎ shàng de bǐshùn, shǔ yi shǔ: “tóu, shǒu, dà, xiǎo, cháng, hěn, shén, me, men”, měi gè zì yǒu jǐ huà? Zài tiánzìgé lǐ xiě yi xiě, měi gè zì xiě yí cì.",
-         "prompt_en": "Look at the stroke numbers on the character cards at the start of this unit. How many strokes does each of the nine characters have? Write each one once, in the right row.",
-         "stem_zh": [
-          "三画：＿＿ ＿＿ ＿＿",
-          "四画：＿＿ ＿＿ ＿＿",
-          "五画：＿＿ ＿＿",
-          "九画：＿＿"
-         ],
-         "stem_pinyin": [
-          "Sān huà: ＿＿ ＿＿ ＿＿",
-          "Sì huà: ＿＿ ＿＿ ＿＿",
-          "Wǔ huà: ＿＿ ＿＿",
-          "Jiǔ huà: ＿＿"
-         ],
-         "answer": [
-          "大",
-          "小",
-          "么",
-          "手",
-          "长",
-          "什",
-          "头",
-          "们",
-          "很"
-         ],
-         "answer_note": {
-          "zh": "同一行里，先写哪个字都可以。写的时候，一边写一边数：一、二、三……",
-          "en": "Any order within a row is right. Children count the strokes aloud as they write. Every core character of the unit is written once here, so this page shows at a glance which one needs more practice."
-         },
-         "stream": "core",
-         "purpose": "WC",
-         "skill": "读写",
-         "response_ui": "blank",
-         "must_write": [
-          "头",
-          "手",
-          "大",
-          "小",
-          "长",
-          "很",
-          "什么",
-          "们"
-         ],
-         "solo": true
-        },
-        {
-         "n": 5,
-         "kind": "fill_blank",
-         "label_zh": "填一个字",
-         "prompt_zh": "填一填：头、手、大、小、长、很（每个字用一次）",
-         "prompt_pinyin": "Tián yi tián: tóu, shǒu, dà, xiǎo, cháng, hěn (měi gè zì yòng yí cì)",
-         "prompt_en": "Fill each blank with 头, 手, 大, 小, 长 or 很. Use each one once. Then read the sentences to yourself.",
-         "stem_zh": [
-          "我天天洗＿＿。",
-          "小红的＿＿发又长又黑。",
-          "我的脚不＿＿也不小。",
-          "弟弟的手很＿＿，哥哥的手很大。",
-          "妈妈的头发很＿＿，是黑色的。",
-          "爸爸的脚＿＿大。"
-         ],
-         "stem_pinyin": [
-          "Wǒ tiāntiān xǐ ＿＿.",
-          "Xiǎohóng de ＿＿ fa yòu cháng yòu hēi.",
-          "Wǒ de jiǎo bù ＿＿ yě bù xiǎo.",
-          "Dìdi de shǒu hěn ＿＿, gēge de shǒu hěn dà.",
-          "Māma de tóufa hěn ＿＿, shì hēisè de.",
-          "Bàba de jiǎo ＿＿ dà."
-         ],
-         "answer": [
-          "手",
-          "头",
-          "大",
-          "小",
-          "长",
-          "很"
-         ],
-         "answer_note": {
-          "zh": "填好以后，大家读一读。",
-          "en": "Read the sentences aloud once filled. The Pinyin prints the first 不 of line 3 as bù so that its tone does not give the answer away; read it bú dà."
-         },
-         "stream": "core",
-         "purpose": "FC",
-         "skill": "读写",
-         "response_ui": "blank",
-         "must_write": [
-          "头",
-          "手",
-          "大",
-          "小",
-          "长",
-          "很"
-         ],
-         "solo": true
-        },
-        {
-         "n": 6,
-         "kind": "choose",
-         "label_zh": "选一选",
-         "prompt_zh": "选一选，写字母：“目”就是什么？",
-         "prompt_pinyin": "Xuǎn yi xuǎn, xiě zìmǔ: “Mù” jiù shì shénme?",
-         "prompt_en": "Choose the everyday word for each single character. Write its letter.",
-         "stem_zh": [
-          "“目”就是＿＿。",
-          "“足”就是＿＿。",
-          "“耳”就是＿＿。",
-          "“口”就是＿＿。"
-         ],
-         "stem_pinyin": [
-          "“Mù” jiù shì ＿＿.",
-          "“Zú” jiù shì ＿＿.",
-          "“Ěr” jiù shì ＿＿.",
-          "“Kǒu” jiù shì ＿＿."
-         ],
-         "options": [
-          "A 眼睛",
-          "B 耳朵",
-          "C 脚",
-          "D 嘴"
-         ],
-         "options_pinyin": [
-          "A yǎnjing",
-          "B ěrduo",
-          "C jiǎo",
-          "D zuǐ"
-         ],
-         "answer": [
-          "A 眼睛",
-          "C 脚",
-          "B 耳朵",
-          "D 嘴"
-         ],
-         "answer_note": {
-          "zh": "“目、足、耳、口”都是一个字；平时说话常说“眼睛、脚、耳朵、嘴”。“眼睛”“耳朵”是两个字（双音节词）。",
-          "en": "目, 足, 耳 and 口 are the old single characters; in everyday speech we say 眼睛, 脚, 耳朵 and 嘴. 眼睛 and 耳朵 have two syllables. Ask: which everyday words have two syllables?"
-         },
-         "stream": "L",
-         "purpose": "RM",
-         "skill": "读写",
-         "response_ui": "none",
-         "solo": true
-        },
-        {
-         "n": 7,
          "kind": "choose",
          "label_zh": "猜一猜",
          "prompt_zh": "读一读，猜一猜：是身体的哪一部分？写字母。",
@@ -8877,48 +9261,300 @@
          "response_ui": "none"
         },
         {
-         "n": 8,
-         "kind": "write_sentence",
-         "label_zh": "写谜语",
-         "prompt_zh": "自己写两个谜语，答案是身体的一部分。把整句写在格子里，再请同学猜一猜。第一个是例子（答案是牙），不用抄。",
-         "prompt_pinyin": "Zìjǐ xiě liǎng gè míyǔ, dá'àn shì shēntǐ de yí bùfen. Bǎ zhěng jù xiě zài gézi lǐ, zài qǐng tóngxué cāi yi cāi. Dì-yī gè shì lìzi (dá'àn shì yá), búyòng chāo.",
-         "prompt_en": "Write two riddles of your own. The answer must be a part of the body. Write the whole riddle in the boxes, then ask a classmate to guess. Number 1 is the example (the answer is teeth); do not copy it.",
+         "n": 5,
+         "kind": "choose",
+         "label_zh": "选一选",
+         "prompt_zh": "选一选，写字母：“目”就是什么？",
+         "prompt_pinyin": "Xuǎn yi xuǎn, xiě zìmǔ: “Mù” jiù shì shénme?",
+         "prompt_en": "Choose the everyday word for each single character. Write its letter.",
          "stem_zh": [
-          "我很小，也很白。我是什么？",
-          "我很＿＿。我是什么？",
-          "我很＿＿，也很＿＿。我是什么？"
+          "“目”就是＿＿。",
+          "“足”就是＿＿。",
+          "“耳”就是＿＿。",
+          "“口”就是＿＿。"
          ],
          "stem_pinyin": [
-          "Wǒ hěn xiǎo, yě hěn bái. Wǒ shì shénme?",
-          "Wǒ hěn ＿＿. Wǒ shì shénme?",
-          "Wǒ hěn ＿＿, yě hěn ＿＿. Wǒ shì shénme?"
+          "“Mù” jiù shì ＿＿.",
+          "“Zú” jiù shì ＿＿.",
+          "“Ěr” jiù shì ＿＿.",
+          "“Kǒu” jiù shì ＿＿."
          ],
-         "model_first": true,
+         "options": [
+          "A 眼睛",
+          "B 耳朵",
+          "C 脚",
+          "D 嘴"
+         ],
+         "options_pinyin": [
+          "A yǎnjing",
+          "B ěrduo",
+          "C jiǎo",
+          "D zuǐ"
+         ],
          "answer": [
-          "我很小，也很白。我是什么？",
-          "我很长。我是什么？",
-          "我很大，也很长。我是什么？"
+          "A 眼睛",
+          "C 脚",
+          "B 耳朵",
+          "D 嘴"
          ],
          "answer_note": {
-          "zh": "答案可以不一样。第二个说的可以是头发，第三个可以是脚。“也”看着抄。想写颜色的同学，可以写拼音。",
-          "en": "Sample answers: riddle 2 could be hair, riddle 3 feet. Children write the whole riddle, then read it to a partner, who guesses. More than one guess can be right: ask the writer. 也 is copied from the line; a colour may be written in Pinyin."
+          "zh": "“目、足、耳、口”都是一个字；平时说话常说“眼睛、脚、耳朵、嘴”。“眼睛”“耳朵”是两个字（双音节词）。",
+          "en": "目, 足, 耳 and 口 are the old single characters; in everyday speech we say 眼睛, 脚, 耳朵 and 嘴. 眼睛 and 耳朵 have two syllables. Ask: which everyday words have two syllables?"
          },
          "stream": "L",
-         "purpose": "WS",
+         "purpose": "RM",
          "skill": "读写",
-         "response_ui": "grid",
+         "response_ui": "none",
+         "solo": true
+        },
+        {
+         "n": 6,
+         "kind": "listen_point",
+         "label_zh": "演一演",
+         "prompt_zh": "听老师读，演一演，再用英文说一说。",
+         "prompt_pinyin": "Tīng lǎoshī dú, yǎn yi yǎn, zài yòng Yīngwén shuō yi shuō.",
+         "prompt_en": "Your teacher reads three lines. Act each one, point to its picture, then say in English what the Chinese means.",
+         "script_zh": [
+          "小心！小心！",
+          "“手足”就是兄弟姐妹。",
+          "“心里想”就是用心想一想。"
+         ],
+         "options": [
+          "心里想",
+          "小心",
+          "手足"
+         ],
+         "options_pinyin": [
+          "xīnli xiǎng",
+          "xiǎoxīn",
+          "shǒuzú"
+         ],
+         "answer": [
+          "小心: Be careful! (literally 'small heart')",
+          "手足: brothers and sisters (literally 'hands and feet')",
+          "心里想: to think (Chinese thinks with the heart)"
+         ],
+         "answer_note": {
+          "zh": "老师演：一个同学走路，前面有东西，老师说“小心！”；兄弟姐妹手拉手；老师把手放在心上想一想。英文说用 brain（大脑）想，中文常说“心里想”。其实英文也有跟 heart（心）有关的说法，比如 learn by heart（用心记住）。",
+          "en": "Act the scenes: a child walking towards something in the way (小心！); brothers and sisters holding hands (手足); the teacher with a hand on the heart, thinking (心里想). English thinks with the head or brain; Chinese says 心里想, thinking in the heart. English does have 'learn by heart'. 想 was met in Unit 3 (你想要哪一张？); children read it, they do not write it. Ask: which one shows a different idea about where we think?"
+         },
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "response_ui": "none"
+        },
+        {
+         "n": 7,
+         "kind": "ask_answer",
+         "label_zh": "左手还是右手",
+         "prompt_zh": "左手还是右手？问四个同学，把这张表填好，再数一数。",
+         "prompt_pinyin": "Zuǒshǒu háishi yòushǒu? Wèn sì gè tóngxué, bǎ zhè zhāng biǎo tián hǎo, zài shǔ yi shǔ.",
+         "prompt_en": "Which hand do you write with? Ask four classmates. Make one tally mark in the table for each of them, then count and write the number at the bottom.",
+         "questions_zh": [
+          "你用左手写字，还是用右手写字？",
+          "我用右手。你呢？",
+          "我用左手，我们不一样！",
+          "我也用右手，我们一样！"
+         ],
+         "questions_pinyin": [
+          "Nǐ yòng zuǒshǒu xiě zì, háishi yòng yòushǒu xiě zì?",
+          "Wǒ yòng yòushǒu. Nǐ ne?",
+          "Wǒ yòng zuǒshǒu, wǒmen bù yíyàng!",
+          "Wǒ yě yòng yòushǒu, wǒmen yíyàng!"
+         ],
+         "answer": [
+          "我用右手写字。你呢？",
+          "我用左手。我们不一样！",
+          "用左手的有一个，用右手的有三个。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。先请大家举左手，再举右手。问完，数一数，说一说。左手、右手都很好，不要改。",
+          "en": "Sample answers. Warm up by calling 左手 and 右手 for hands up. Children report their tally with the counting sentence from Unit 3 (……的有＿个). Neither hand is the right one: do not correct a left-hander."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none"
+        },
+        {
+         "n": 8,
+         "kind": "draw_label",
+         "label_zh": "我的手",
+         "prompt_zh": "画你不写字的那只手，在手心画一颗红色的心，再把句子补完整。“左、右”可以看着抄。",
+         "prompt_pinyin": "Huà nǐ bù xiě zì de nà zhī shǒu, zài shǒuxīn huà yì kē hóngsè de xīn, zài bǎ jùzi bǔ wánzhěng. “Zuǒ, yòu” kěyǐ kànzhe chāo.",
+         "prompt_en": "Draw the hand you do not write with. Draw a red heart in the palm. Is it your left hand or your right hand? Finish the sentence with 左手 or 右手: copy 左 or 右 from the box and write 手 yourself.",
+         "stem_zh": [
+          "左手　右手　手心",
+          "这是我的＿＿＿＿，手心里有一颗心。"
+         ],
+         "stem_pinyin": [
+          "zuǒshǒu　yòushǒu　shǒuxīn",
+          "Zhè shì wǒ de ＿＿＿＿, shǒuxīn lǐ yǒu yì kē xīn."
+         ],
+         "answer": [
+          "这是我的左手，手心里有一颗心。（用左手写字的同学画右手，写“右手”。）"
+         ],
+         "answer_note": {
+          "zh": "看着自己的一只手画，画得小一点。画好了，跟同学比一比，说一说：“我的手大，你的手小。”",
+          "en": "Children look at the hand they do not write with and draw it a little smaller than life. Right-handers draw and write 左手, left-handers 右手. 心 is the heart, 手心 the palm: the heart of the hand."
+         },
+         "stream": "L",
+         "purpose": "DL",
+         "skill": "读写",
+         "response_ui": "none",
          "must_write": [
-          "我",
-          "是",
-          "什么",
-          "很",
-          "大",
-          "小",
-          "长"
-         ]
+          "手"
+         ],
+         "solo": true
         },
         {
          "n": 9,
+         "kind": "listen_answer",
+         "label_zh": "说的是谁",
+         "prompt_zh": "听一听，选一选：老师说的是谁？一共三个人。（小明是明明的弟弟。）",
+         "prompt_pinyin": "Tīng yi tīng, xuǎn yi xuǎn: lǎoshī shuō de shì shéi? Yígòng sān gè rén. (Xiǎomíng shì Míngming de dìdi.)",
+         "prompt_en": "Your teacher describes three people, one after another. Listen and tick who it is each time. Xiaoming is Mingming's little brother. You can see Mingming and Xiaohong in the picture beside the text.",
+         "script_zh": [
+          "她的头发又长又黑。她对明明说：“你的手真大！”",
+          "他的头发不长。他能用左手画画。",
+          "他是明明的弟弟。他的手很小，脚也很小。"
+         ],
+         "questions_zh": [
+          "第一个人是谁？",
+          "第二个人是谁？",
+          "第三个人是谁？"
+         ],
+         "questions_pinyin": [
+          "Dì-yī gè rén shì shéi?",
+          "Dì-èr gè rén shì shéi?",
+          "Dì-sān gè rén shì shéi?"
+         ],
+         "options": [
+          "明明",
+          "小明",
+          "小红"
+         ],
+         "options_pinyin": [
+          "Míngming",
+          "Xiǎomíng",
+          "Xiǎohóng"
+         ],
+         "answer": [
+          "小红",
+          "明明",
+          "小明"
+         ],
+         "answer_note": {
+          "zh": "“他”和“她”听起来一样，要听后面说什么。每个人读两遍。",
+          "en": "他 and 她 sound the same (tā), so children must listen to what follows. Read each description twice."
+         },
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "response_ui": "none",
+         "tick_each": true
+        },
+        {
+         "n": 10,
+         "kind": "fill_blank",
+         "label_zh": "数笔画，写一写",
+         "prompt_zh": "看字卡上的笔顺，数一数：“头、手、大、小、长、很、什、么、们”，每个字有几画？在田字格里写一写，每个字写一次。",
+         "prompt_pinyin": "Kàn zìkǎ shàng de bǐshùn, shǔ yi shǔ: “tóu, shǒu, dà, xiǎo, cháng, hěn, shén, me, men”, měi gè zì yǒu jǐ huà? Zài tiánzìgé lǐ xiě yi xiě, měi gè zì xiě yí cì.",
+         "prompt_en": "Look at the stroke numbers on the character cards at the start of this unit. How many strokes does each of the nine characters have? Write each one once, in the right row.",
+         "stem_zh": [
+          "三画：＿＿ ＿＿ ＿＿",
+          "四画：＿＿ ＿＿ ＿＿",
+          "五画：＿＿ ＿＿",
+          "九画：＿＿"
+         ],
+         "stem_pinyin": [
+          "Sān huà: ＿＿ ＿＿ ＿＿",
+          "Sì huà: ＿＿ ＿＿ ＿＿",
+          "Wǔ huà: ＿＿ ＿＿",
+          "Jiǔ huà: ＿＿"
+         ],
+         "answer": [
+          "大",
+          "小",
+          "么",
+          "手",
+          "长",
+          "什",
+          "头",
+          "们",
+          "很"
+         ],
+         "answer_note": {
+          "zh": "同一行里，先写哪个字都可以。写的时候，一边写一边数：一、二、三……",
+          "en": "Any order within a row is right. Children count the strokes aloud as they write. Every core character of the unit is written once here, so this page shows at a glance which one needs more practice."
+         },
+         "stream": "core",
+         "purpose": "WC",
+         "skill": "读写",
+         "response_ui": "blank",
+         "must_write": [
+          "头",
+          "手",
+          "大",
+          "小",
+          "长",
+          "很",
+          "什么",
+          "们"
+         ],
+         "solo": true
+        },
+        {
+         "n": 11,
+         "kind": "fill_blank",
+         "label_zh": "填一个字",
+         "prompt_zh": "填一填：头、手、大、小、长、很（每个字用一次）",
+         "prompt_pinyin": "Tián yi tián: tóu, shǒu, dà, xiǎo, cháng, hěn (měi gè zì yòng yí cì)",
+         "prompt_en": "Fill each blank with 头, 手, 大, 小, 长 or 很. Use each one once. Then read the sentences to yourself.",
+         "stem_zh": [
+          "我天天洗＿＿。",
+          "小红的＿＿发又长又黑。",
+          "我的脚不＿＿也不小。",
+          "弟弟的手很＿＿，哥哥的手很大。",
+          "妈妈的头发很＿＿，是黑色的。",
+          "爸爸的脚＿＿大。"
+         ],
+         "stem_pinyin": [
+          "Wǒ tiāntiān xǐ ＿＿.",
+          "Xiǎohóng de ＿＿ fa yòu cháng yòu hēi.",
+          "Wǒ de jiǎo bù ＿＿ yě bù xiǎo.",
+          "Dìdi de shǒu hěn ＿＿, gēge de shǒu hěn dà.",
+          "Māma de tóufa hěn ＿＿, shì hēisè de.",
+          "Bàba de jiǎo ＿＿ dà."
+         ],
+         "answer": [
+          "手",
+          "头",
+          "大",
+          "小",
+          "长",
+          "很"
+         ],
+         "answer_note": {
+          "zh": "填好以后，大家读一读。",
+          "en": "Read the sentences aloud once filled. The Pinyin prints the first 不 of line 3 as bù so that its tone does not give the answer away; read it bú dà."
+         },
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写",
+         "response_ui": "blank",
+         "must_write": [
+          "头",
+          "手",
+          "大",
+          "小",
+          "长",
+          "很"
+         ],
+         "solo": true
+        },
+        {
+         "n": 12,
          "kind": "fill_blank",
          "label_zh": "填一填",
          "prompt_zh": "看图，想一想课文里怎么说，选一个字抄一抄：只（用两次）、个（用两次）、张（用一次）。",
@@ -8957,7 +9593,7 @@
          "solo": true
         },
         {
-         "n": 10,
+         "n": 13,
          "kind": "choose",
          "label_zh": "大、小、长",
          "prompt_zh": "看图，选一选：大、小、长。有一个字用两次。",
@@ -9007,123 +9643,12 @@
          "solo": true
         },
         {
-         "n": 11,
-         "kind": "ask_answer",
-         "label_zh": "左手还是右手",
-         "prompt_zh": "左手还是右手？问四个同学，把这张表填好，再数一数。",
-         "prompt_pinyin": "Zuǒshǒu háishi yòushǒu? Wèn sì gè tóngxué, bǎ zhè zhāng biǎo tián hǎo, zài shǔ yi shǔ.",
-         "prompt_en": "Which hand do you write with? Ask four classmates. Make one tally mark in the table for each of them, then count and write the number at the bottom.",
-         "questions_zh": [
-          "你用左手写字，还是用右手写字？",
-          "我用右手。你呢？",
-          "我用左手，我们不一样！",
-          "我也用右手，我们一样！"
-         ],
-         "questions_pinyin": [
-          "Nǐ yòng zuǒshǒu xiě zì, háishi yòng yòushǒu xiě zì?",
-          "Wǒ yòng yòushǒu. Nǐ ne?",
-          "Wǒ yòng zuǒshǒu, wǒmen bù yíyàng!",
-          "Wǒ yě yòng yòushǒu, wǒmen yíyàng!"
-         ],
-         "answer": [
-          "我用右手写字。你呢？",
-          "我用左手。我们不一样！",
-          "用左手的有一个，用右手的有三个。"
-         ],
-         "answer_note": {
-          "zh": "答案可以不一样。先请大家举左手，再举右手。问完，数一数，说一说。左手、右手都很好，不要改。",
-          "en": "Sample answers. Warm up by calling 左手 and 右手 for hands up. Children report their tally with the counting sentence from Unit 3 (……的有＿个). Neither hand is the right one: do not correct a left-hander."
-         },
-         "stream": "core",
-         "purpose": "SI",
-         "skill": "听说",
-         "response_ui": "none"
-        },
-        {
-         "n": 12,
-         "kind": "draw_label",
-         "label_zh": "我的手",
-         "prompt_zh": "画你不写字的那只手，在手心画一颗红色的心，再把句子补完整。“左、右”可以看着抄。",
-         "prompt_pinyin": "Huà nǐ bù xiě zì de nà zhī shǒu, zài shǒuxīn huà yì kē hóngsè de xīn, zài bǎ jùzi bǔ wánzhěng. “Zuǒ, yòu” kěyǐ kànzhe chāo.",
-         "prompt_en": "Draw the hand you do not write with. Draw a red heart in the palm. Is it your left hand or your right hand? Finish the sentence with 左手 or 右手: copy 左 or 右 from the box and write 手 yourself.",
-         "stem_zh": [
-          "左手　右手　手心",
-          "这是我的＿＿＿＿，手心里有一颗心。"
-         ],
-         "stem_pinyin": [
-          "zuǒshǒu　yòushǒu　shǒuxīn",
-          "Zhè shì wǒ de ＿＿＿＿, shǒuxīn lǐ yǒu yì kē xīn."
-         ],
-         "answer": [
-          "这是我的左手，手心里有一颗心。（用左手写字的同学画右手，写“右手”。）"
-         ],
-         "answer_note": {
-          "zh": "看着自己的一只手画，画得小一点。画好了，跟同学比一比，说一说：“我的手大，你的手小。”",
-          "en": "Children look at the hand they do not write with and draw it a little smaller than life. Right-handers draw and write 左手, left-handers 右手. 心 is the heart, 手心 the palm: the heart of the hand."
-         },
-         "stream": "L",
-         "purpose": "DL",
-         "skill": "读写",
-         "response_ui": "none",
-         "must_write": [
-          "手"
-         ],
-         "solo": true
-        },
-        {
-         "n": 13,
-         "kind": "listen_answer",
-         "label_zh": "说的是谁",
-         "prompt_zh": "听一听，选一选：老师说的是谁？一共三个人。（小明是明明的弟弟。）",
-         "prompt_pinyin": "Tīng yi tīng, xuǎn yi xuǎn: lǎoshī shuō de shì shéi? Yígòng sān gè rén. (Xiǎomíng shì Míngming de dìdi.)",
-         "prompt_en": "Your teacher describes three people, one after another. Listen and tick who it is each time. Xiaoming is Mingming's little brother. You can see Mingming and Xiaohong in the picture beside the text.",
-         "script_zh": [
-          "她的头发又长又黑。她对明明说：“你的手真大！”",
-          "他的头发不长。他能用左手画画。",
-          "他是明明的弟弟。他的手很小，脚也很小。"
-         ],
-         "questions_zh": [
-          "第一个人是谁？",
-          "第二个人是谁？",
-          "第三个人是谁？"
-         ],
-         "questions_pinyin": [
-          "Dì-yī gè rén shì shéi?",
-          "Dì-èr gè rén shì shéi?",
-          "Dì-sān gè rén shì shéi?"
-         ],
-         "options": [
-          "明明",
-          "小明",
-          "小红"
-         ],
-         "options_pinyin": [
-          "Míngming",
-          "Xiǎomíng",
-          "Xiǎohóng"
-         ],
-         "answer": [
-          "小红",
-          "明明",
-          "小明"
-         ],
-         "answer_note": {
-          "zh": "“他”和“她”听起来一样，要听后面说什么。每个人读两遍。",
-          "en": "他 and 她 sound the same (tā), so children must listen to what follows. Read each description twice."
-         },
-         "stream": "core",
-         "purpose": "UL",
-         "skill": "听说",
-         "response_ui": "none",
-         "tick_each": true
-        },
-        {
          "n": 14,
          "kind": "write_sentence",
          "label_zh": "写问题",
-         "prompt_zh": "看答案，写问题，把整句写在格子里。第一个是例子，不用抄。写好了，拿这些问题去问同学。",
-         "prompt_pinyin": "Kàn dá'àn, xiě wèntí, bǎ zhěng jù xiě zài gézi lǐ. Dì-yī gè shì lìzi, búyòng chāo. Xiě hǎo le, ná zhèxiē wèntí qù wèn tóngxué.",
-         "prompt_en": "Here are the answers. What were the questions? Write each whole question in the boxes. Number 1 is the example; do not copy it. Then ask a classmate your questions.",
+         "prompt_zh": "看答案，写问题，把整句写在格子里。第一个是例子。写好了，拿这些问题去问同学。",
+         "prompt_pinyin": "Kàn dá'àn, xiě wèntí, bǎ zhěng jù xiě zài gézi lǐ. Dì-yī gè shì lìzi. Xiě hǎo le, ná zhèxiē wèntí qù wèn tóngxué.",
+         "prompt_en": "Here are the answers. What were the questions? Write each whole question in the boxes. Number 1 is the example. Then ask a classmate your questions.",
          "stem_zh": [
           "问：你有几只手？ 答：我有两只手。",
           "问：＿＿＿？ 答：我叫明明。",
@@ -9169,11 +9694,52 @@
         },
         {
          "n": 15,
+         "kind": "write_sentence",
+         "label_zh": "写谜语",
+         "prompt_zh": "自己写两个谜语，答案是身体的一部分。把整句写在格子里，再请同学猜一猜。第一个是例子，答案是牙。",
+         "prompt_pinyin": "Zìjǐ xiě liǎng gè míyǔ, dá'àn shì shēntǐ de yí bùfen. Bǎ zhěng jù xiě zài gézi lǐ, zài qǐng tóngxué cāi yi cāi. Dì-yī gè shì lìzi, dá'àn shì yá.",
+         "prompt_en": "Write two riddles about parts of the body in the boxes, then ask a classmate to guess. Number 1 is the example (teeth).",
+         "stem_zh": [
+          "我很小，也很白。我是什么？",
+          "我很＿＿。我是什么？",
+          "我很＿＿，也很＿＿。我是什么？"
+         ],
+         "stem_pinyin": [
+          "Wǒ hěn xiǎo, yě hěn bái. Wǒ shì shénme?",
+          "Wǒ hěn ＿＿. Wǒ shì shénme?",
+          "Wǒ hěn ＿＿, yě hěn ＿＿. Wǒ shì shénme?"
+         ],
+         "model_first": true,
+         "answer": [
+          "我很小，也很白。我是什么？",
+          "我很长。我是什么？",
+          "我很大，也很长。我是什么？"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。第二个说的可以是头发，第三个可以是脚。“也”看着抄。想写颜色的同学，可以写拼音。",
+          "en": "Sample answers: riddle 2 could be hair, riddle 3 feet. Children write the whole riddle, then read it to a partner, who guesses. More than one guess can be right: ask the writer. 也 is copied from the line; a colour may be written in Pinyin."
+         },
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写",
+         "response_ui": "grid",
+         "must_write": [
+          "我",
+          "是",
+          "什么",
+          "很",
+          "大",
+          "小",
+          "长"
+         ]
+        },
+        {
+         "n": 16,
          "kind": "read_answer",
          "label_zh": "一样不一样",
          "prompt_zh": "读课文和《我们不一样》，回答问题。",
          "prompt_pinyin": "Dú kèwén hé 《Wǒmen bù yíyàng》, huídá wèntí.",
-         "prompt_en": "Read the text and the short passage below, \"We Are Not the Same\". Answer: what is the same about Mingming and Xiaohong, and what is different?",
+         "prompt_en": "Read the text and the passage below, \"We Are Not the Same\", then answer the questions.",
          "stem_zh": "我叫小红。我的头发很长，明明的头发不长。我的手小，明明的手大。他的脚不大不小。我们不一样。我们都有两只手、两只脚，都有一颗心。我天天刷牙，明明也天天刷牙。爸爸说：“你们都会长大。”",
          "stem_pinyin": "Wǒ jiào Xiǎohóng. Wǒ de tóufa hěn cháng, Míngming de tóufa bù cháng. Wǒ de shǒu xiǎo, Míngming de shǒu dà. Tā de jiǎo bú dà bù xiǎo. Wǒmen bù yíyàng. Wǒmen dōu yǒu liǎng zhī shǒu, liǎng zhī jiǎo, dōu yǒu yì kē xīn. Wǒ tiāntiān shuāyá, Míngming yě tiāntiān shuāyá. Bàba shuō: “Nǐmen dōu huì zhǎngdà.”",
          "questions_zh": [
@@ -9189,7 +9755,7 @@
          "answer": [
           "不一样：小红的头发很长，明明的头发不长。",
           "不一样：明明的手大，小红的手小。",
-          "他们都有两只手、两只脚，都有一颗心。他们都天天刷牙。"
+          "他们都有两只手、两只脚。"
          ],
          "answer_note": {
           "zh": "学生可以在一张“一样／不一样”的表上打勾。",
@@ -9208,42 +9774,6 @@
           "很",
           "有"
          ]
-        },
-        {
-         "n": 16,
-         "kind": "listen_point",
-         "label_zh": "演一演",
-         "prompt_zh": "听老师读，演一演，再用英文说一说。",
-         "prompt_pinyin": "Tīng lǎoshī dú, yǎn yi yǎn, zài yòng Yīngwén shuō yi shuō.",
-         "prompt_en": "Your teacher reads three lines. Act each one, point to its picture, then say in English what the Chinese means.",
-         "script_zh": [
-          "小心！小心！",
-          "“手足”就是兄弟姐妹。",
-          "古代中国人认为，人是用“心”想事情的。"
-         ],
-         "options": [
-          "心里想",
-          "小心",
-          "手足"
-         ],
-         "options_pinyin": [
-          "xīnli xiǎng",
-          "xiǎoxīn",
-          "shǒuzú"
-         ],
-         "answer": [
-          "小心: Be careful! (literally 'small heart')",
-          "手足: brothers and sisters (literally 'hands and feet')",
-          "心里想: to think (Chinese thinks with the heart)"
-         ],
-         "answer_note": {
-          "zh": "老师演：一个同学走路，前面有东西，老师说“小心！”；兄弟姐妹手拉手；老师把手放在心上想一想。英文说用 brain（大脑）想，中文常说“心里想”。其实英文也有跟 heart（心）有关的说法，比如 learn by heart（用心记住）。",
-          "en": "Act the scenes: a child walking towards something in the way (小心！); brothers and sisters holding hands (手足); the teacher with a hand on the heart, thinking (心里想). English thinks with the head or brain; Chinese says 心里想, thinking in the heart. English does have 'learn by heart'. 想 was met in Unit 3 (你想要哪一张？); children read it, they do not write it. Ask: which one shows a different idea about where we think?"
-         },
-         "stream": "core",
-         "purpose": "UL",
-         "skill": "听说",
-         "response_ui": "none"
         },
         {
          "n": 17,
@@ -9329,9 +9859,9 @@
          "n": 19,
          "kind": "write_sentence",
          "label_zh": "比一比，写一写",
-         "prompt_zh": "第一句是例子，不用抄。想一想第十八题，写第二、第三句；再想一想家里人，写第四句。把整句写在格子里。第三句可以用“一样大”或“一样长”。“头发、脚”可以看着抄。",
-         "prompt_pinyin": "Dì-yī jù shì lìzi, búyòng chāo. Xiǎng yi xiǎng dì-shíbā tí, xiě dì-èr, dì-sān jù; zài xiǎng yi xiǎng jiā lǐ rén, xiě dì-sì jù. Bǎ zhěng jù xiě zài gézi lǐ. Dì-sān jù kěyǐ yòng “yíyàng dà” huò “yíyàng cháng”. “Tóufa, jiǎo” kěyǐ kànzhe chāo.",
-         "prompt_en": "Sentence 1 is the example; do not copy it. Write sentences 2 and 3 about you and your partner from item 18, and sentence 4 about you and someone at home. Write each whole sentence in the boxes. For sentence 3 you can use 一样大 (the same size) or 一样长 (the same length). You may copy 头发 (hair) and 脚 (feet).",
+         "prompt_zh": "第一句是例子。想一想第十八题，写第二、第三句；再想一想家里人，写第四句。把整句写在格子里。第三句可以用“一样大”或“一样长”。“头发、脚”可以看着抄。",
+         "prompt_pinyin": "Dì-yī jù shì lìzi. Xiǎng yi xiǎng dì-shíbā tí, xiě dì-èr, dì-sān jù; zài xiǎng yi xiǎng jiā lǐ rén, xiě dì-sì jù. Bǎ zhěng jù xiě zài gézi lǐ. Dì-sān jù kěyǐ yòng “yíyàng dà” huò “yíyàng cháng”. “Tóufa, jiǎo” kěyǐ kànzhe chāo.",
+         "prompt_en": "Sentence 1 is the example. Write sentences 2 and 3 about you and your partner from item 18, and sentence 4 about you and someone at home. Write each whole sentence in the boxes. For sentence 3 you can use 一样大 (the same size) or 一样长 (the same length). You may copy 头发 (hair) and 脚 (feet).",
          "stem_zh": [
           "我的手大，你的手小。",
           "我的＿＿＿，你的＿＿＿。",
@@ -9513,9 +10043,9 @@
          "n": 24,
          "kind": "write_sentence",
          "label_zh": "小怪物说",
-         "prompt_zh": "第二十三题画的小怪物会说话！第一个是大头说的，是例子，不用抄。你的小怪物说什么？把整句写在格子里。",
-         "prompt_pinyin": "Dì-èrshísān tí huà de xiǎo guàiwu huì shuōhuà! Dì-yī gè shì Dàtóu shuō de, shì lìzi, búyòng chāo. Nǐ de xiǎo guàiwu shuō shénme? Bǎ zhěng jù xiě zài gézi lǐ.",
-         "prompt_en": "The creature you drew in item 23 can talk! Number 1 is what Datou says; it is the example, so do not copy it. What does your creature say? Write each whole sentence in the boxes. For 'two' use 两, as Datou does.",
+         "prompt_zh": "第二十三题画的小怪物会说话！第一个是大头说的，是例子。你的小怪物说什么？把整句写在格子里。",
+         "prompt_pinyin": "Dì-èrshísān tí huà de xiǎo guàiwu huì shuōhuà! Dì-yī gè shì Dàtóu shuō de, shì lìzi. Nǐ de xiǎo guàiwu shuō shénme? Bǎ zhěng jù xiě zài gézi lǐ.",
+         "prompt_en": "The creature you drew in item 23 can talk! Number 1 is what Datou says; it is the example. What does your creature say? Write each whole sentence in the boxes. For 'two' use 两, as Datou does.",
          "stem_zh": [
           "你们好！我叫大头。我有一个头、两只耳朵。我的头很大。",
           "你们好！我叫＿＿。",
@@ -9594,6 +10124,56 @@
          "skill": "听说",
          "follows": 23,
          "response_ui": "none"
+        }
+       ],
+       "sections": [
+        {
+         "before": 1,
+         "zh": "听一听",
+         "pinyin": "Tīng yi tīng",
+         "en": "Listen"
+        },
+        {
+         "before": 2,
+         "zh": "读一读",
+         "pinyin": "Dú yi dú",
+         "en": "Read"
+        },
+        {
+         "before": 6,
+         "zh": "听一听，说一说，画一画",
+         "pinyin": "Tīng yi tīng, shuō yi shuō, huà yi huà",
+         "en": "Listen, talk and draw"
+        },
+        {
+         "before": 9,
+         "zh": "听一听",
+         "pinyin": "Tīng yi tīng",
+         "en": "Listen"
+        },
+        {
+         "before": 10,
+         "zh": "写一写",
+         "pinyin": "Xiě yi xiě",
+         "en": "Write"
+        },
+        {
+         "before": 16,
+         "zh": "读一读",
+         "pinyin": "Dú yi dú",
+         "en": "Read"
+        },
+        {
+         "before": 18,
+         "zh": "说一说，写一写",
+         "pinyin": "Shuō yi shuō, xiě yi xiě",
+         "en": "Talk, then write"
+        },
+        {
+         "before": 21,
+         "zh": "大头和小怪物",
+         "pinyin": "Dàtóu hé xiǎo guàiwu",
+         "en": "Datou and the little monsters: read, listen, draw and talk"
         }
        ]
       },
@@ -10045,9 +10625,9 @@
        "title_zh": "小测",
        "title_en": "Unit Test",
        "note": {
-        "zh": "第一题到第四题，每个同学都做。做第一、第二题的时候，不看左边那一页；做好了，再看下一页。第五题选做：想做就做，不做也没关系。",
-        "pinyin": "Dì-yī tí dào dì-sì tí, měi gè tóngxué dōu zuò. Zuò dì-yī, dì-èr tí de shíhou, bú kàn zuǒbian nà yí yè; zuò hǎo le, zài kàn xià yí yè. Dì-wǔ tí xuǎnzuò: xiǎng zuò jiù zuò, bú zuò yě méi guānxi.",
-        "en": "Everyone does questions 1 to 4. Cover the page on the left while you do questions 1 and 2, then turn over. Question 5 is your choice (选做): do it only if you want to. It is fine to leave it out."
+        "zh": "第一题到第四题，每个同学都做。做第一、第二题的时候，不看左边那一页；做好了，再看下一页。第五题选做：想做的同学可以做。",
+        "pinyin": "Dì-yī tí dào dì-sì tí, měi gè tóngxué dōu zuò. Zuò dì-yī, dì-èr tí de shíhou, bú kàn zuǒbian nà yí yè; zuò hǎo le, zài kàn xià yí yè. Dì-wǔ tí xuǎnzuò: xiǎng zuò de tóngxué kěyǐ zuò.",
+        "en": "Everyone does questions 1 to 4. Cover the page on the left while you do questions 1 and 2, then turn over. Question 5 is your choice (选做): try it if you would like to."
        },
        "parts": [
         {

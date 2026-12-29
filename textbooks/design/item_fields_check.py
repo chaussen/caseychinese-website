@@ -155,6 +155,17 @@ def check(book, path):
                     if T.has(s):
                         fails.append((un, b['type'], f'{p} is printed', s))
                     continue
+                # a V3 unit: the 选做 strip prints a character, its (first) reading and one word; the rest of the card stays
+                # in the data. A recognise card with words of its own prints those, not the generated one.
+                if any(x['type'] == 'unit_test' for x in u['blocks']) and 'design' in os.path.basename(path):
+                    m = re.fullmatch(r'cards\[(\d+)\]\.(.+)', p) if b['type'] == 'extension' else None
+                    if m and m[2] == 'pinyin':
+                        s = s.split(' / ')[0]
+                    elif m and m[2] != 'character' and not m[2].startswith('compounds[0]'):
+                        continue
+                    m = re.fullmatch(r'recognise_cards\[(\d+)\]\.word(_pinyin|_en)?', p)
+                    if m and b['recognise_cards'][int(m[1])].get('words'):
+                        continue
                 if k.startswith('recycle_') and book <= 2 and 'design' in os.path.basename(path):
                     continue                       # Books 1-2 in print: the carried-over words are not listed (round 9)
                 n += 1

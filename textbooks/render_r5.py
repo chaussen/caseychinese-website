@@ -323,9 +323,13 @@ def render_chars(b):
         out.append(h('h3', '认一认 / Know it by sight'))
         out.append('<div class="sightcards">')
         for c in rec:
+            ws = [(w['word'], w['pinyin'], w['meaning_en']) for w in c.get('words') or []]      # recognise_notes (V3 units)
             out.append(f'<div class="sightcard"><div class="char">{han(c["character"], c.get("pinyin"))}</div>'
                        f'<div class="pinyin" lang="zh-Latn-pinyin">{esc(c.get("pinyin",""))}</div>'
-                       + (f'<div class="sw">{both(c["word"], c.get("word_pinyin"), "<br>")}<div class="en">{esc(c.get("word_en",""))}</div></div>'
+                       + (f'<div class="en">{esc(c["meaning_en"])}</div>' if c.get('meaning_en') else '')
+                       + ''.join(f'<div class="sw">{both(a, b_, "<br>")}<div class="en">{esc(e_)}</div></div>' for a, b_, e_ in ws)
+                       + (f'<div class="en">{esc(c["hint_en"])}</div>' if c.get('hint_en') else '')
+                       + ('' if ws else f'<div class="sw">{both(c["word"], c.get("word_pinyin"), "<br>")}<div class="en">{esc(c.get("word_en",""))}</div></div>'
                           if c.get('word') else '') + '</div>')
         out.append('</div>')
     return '\n'.join(out)
@@ -472,7 +476,7 @@ PURPOSE_EN = {
 
 
 def level_zh(i, items):
-    """核心 / 拓展; in a unit with the level marks of hand-off 28 (some item has solo): 必学 / 选做."""
+    """核心 / 拓展; in a unit rebuilt to writing table V3 (some item has solo): 必学 / 选做."""
     if any(x.get('solo') for x in items):
         return '选做' if i.get('stream') == 'L' else '必学'
     return STREAM_ZH.get(i.get('stream', ''), i.get('stream', ''))
@@ -498,14 +502,18 @@ def line_with_py(mark, zh, py):
 def render_exercises(b):
     out = [h('h2', '练习 / Exercises')]
     items = b.get('items', [])
+    heads = {x['before']: x for x in b.get('sections') or []}
     for i in items:
+        if i.get('n') in heads:
+            x = heads[i['n']]
+            out.append(h('h3', f'{x["zh"]} / {x["en"]}'))
         out.append(f'<div class="ex" data-ex="{esc(i.get("n",""))}">')
         label = i.get('label_zh') or KIND_ZH.get(i.get('kind', ''), i.get('kind', ''))
-        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)} · {esc(level_zh(i, items))} · <span class="skill">{esc(skill_of(i))}</span>{" · 可以自己做" if i.get("solo") else ""}</div>')
+        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)} · {esc(level_zh(i, items))} · <span class="skill">{esc(skill_of(i))}</span>{" · 可以自己做" if i.get("solo") and TEACHER[0] else ""}</div>')
         out.append(zh_block(i.get('prompt_zh',''), i.get('prompt_pinyin')) + p(i.get('prompt_en',''), 'en'))
         if i.get('must_write'):
             # writing table V3: what the child writes from memory; the rest may be copied or written in Pinyin
-            out.append(zh_block('不看书写：' + ' '.join(i['must_write'])) + p('Write these from memory. Copy the others from the page, or use Pinyin.', 'en'))
+            out.append(zh_block('不看书写：' + ' '.join(i['must_write'])) + p('Try these without looking. Copy the rest, or use Pinyin.', 'en'))
         if i.get('stem_zh'):
             stems = i['stem_zh'] if isinstance(i['stem_zh'], list) else [i['stem_zh']]
             spy = i.get('stem_pinyin') or []

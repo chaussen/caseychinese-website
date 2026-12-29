@@ -317,6 +317,8 @@ for _u in units:
             w = min(ws, key=len) if ws else ''
             py, en = _pyof.get(w, ''), _en.get(w, '')
         _cards.append({'character': c, 'pinyin': x['pinyin'], 'word': w, 'word_pinyin': py, 'word_en': en})
+        # a V3 unit writes more for each of these characters by hand (recognise_notes: meaning, two words, a memory hint)
+        _cards[-1].update((blk(_u, 'characters_core').get('recognise_notes') or {}).get(c) or {})
     blk(_u, 'characters_core')['recognise_cards'] = _cards
 
 # ---------- contents (generated) ----------

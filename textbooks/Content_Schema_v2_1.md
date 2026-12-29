@@ -214,7 +214,7 @@ The renderer prints the skill tag on every item and ruled writing lines under `w
 
 ## 9. Writing table V3 (signed by John, 29 December 2026; B1U4 is the trial unit)
 
-A unit follows this section once it is listed in `writing_table_v3.units` of `character_progression_v2.json`. Its write cards then come from `writing_plan_v3.json`: 基础写 (everyone writes them) in `characters_core.cards`, 选做写 (any student may, in any unit) in `extension.cards`; every other character is read only (只认，不用写).
+A unit follows this section once it is listed in `writing_table_v3.units` of `character_progression_v2.json`. Its write cards then come from `writing_plan_v3.json`: 基础写 (everyone writes them) in `characters_core.cards`, 选做写 (any student may, in any unit) in `extension.cards`; every other character is one everyone reads (会认). Student pages say what a child can do (会认, 可以学着写), never what she need not do; that tests ask only for reading these, and that the 选做 writing is voluntary, stands in the teacher notes (John, 29 Dec 2026).
 
 | Field | Where | Purpose |
 |---|---|---|
@@ -226,12 +226,19 @@ A unit follows this section once it is listed in `writing_table_v3.units` of `ch
 
 `unit_test` (小测) is the thirteenth and last block of such a unit: `title_zh`, `title_en`, `note`, `parts[]` with `n`, `kind`, `skill`, the prompt fields and, by kind, `words` (`pinyin_write`), `cues` (`write_sentences`, printed in Pinyin and English only), `rows` and `script_zh` (`listen_circle`), `pairs` and `order` (`read_match`), nothing (`choice_write`, last). `new_page: true` opens the second page, so that the characters printed there do not give the first page's answers away. `script_zh` and `answer` print only in the teacher's key.
 
-**Level marks (hand-off 28, §3; version 2 of the B1U4 trial, not signed yet).** Exercises of such a unit also carry:
+The weight on the page follows the weight in class: 基础写 characters have full cards, the 会认 characters cards three to a row (`recognise_notes`), the 选做 characters one strip of small cells (strokes, reading, one word, English). The rest of a 选做 card stays in the data and is not printed.
+
+| Field | Where | Purpose |
+|---|---|---|
+| `recognise_notes` | `characters_core` | written by hand, one entry a recognise character: `meaning_en`, `words[]` (two: `word`, `pinyin`, `meaning_en`; a word of the unit first), `hint_en` where a short memory hint truly helps. `build_backmatter.py` copies it into the generated `recognise_cards` |
+| `sections` | `exercises` | the headings among the exercises: `before` (the number of the first exercise under it), `zh`, `pinyin`, `en`. The heading carries the skill (听, 说, 读, 写); single exercises print no skill tag |
+
+**Levels (John, 29 Dec 2026, on version 2; this replaces the marks of hand-off 28, §3).** Must-do is the default and carries no mark: a plain number. Exercises of such a unit also carry:
 
 | Field | Purpose |
 |---|---|
-| `stream: "L"` | 选做: an open blue-green number and the 选做 label. Every other exercise is 必学: a filled red number |
-| `solo: true` | a pencil under the number: a child can do it quietly, without the teacher or a partner |
+| `stream: "L"` | 选做: the one 选做 label and a light dashed frame round the exercise |
+| `solo: true` | a child can do it quietly, without the teacher or a partner. Data for the teacher page, which lists these numbers; nothing is printed on the student pages |
 | `pairs[].icon`, `pairs[].left_pinyin` | the small drawing and the reading beside a word, for the picture match that a child on a first visit can do |
 | `options_en` | the English under each option tile, for the same child |
 | `order` | the right-hand column of a match in a fixed order (indexes into `pairs`), where it must follow a picture |

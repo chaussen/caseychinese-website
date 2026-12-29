@@ -367,3 +367,14 @@ Working file: `_archive/run13_b1u4_trial/patch_b1u4_v2.py` (run once on `ee607ae
 - 身体 stood only in two exercises that are 选做 now, 毛 only in one: 身体 is in the instructions of items 2 and 7, 毛 in the reading of item 21.
 - The pencil means one thing in such a unit, so 读写 has the book icon there and the 自己写 line reads 不看书写.
 - Open: the picture of item 16 (手足) shows a grown brother with a toddler, and a fresh reader took them for father and child; a redraw with two boys nearer in age would help.
+
+### Version 3, 29 Dec 2026, night: after John's review of version 2 (UNSIGNED)
+
+Working file: `_archive/run13_b1u4_trial/patch_b1u4_v3.py` (run once on `466c9a0`). John asked for: more room for the characters everyone reads and a light strip for the 选做 ones; 会认 instead of 只认，不用写; no circles, no pencil, one 选做 label, the skill in section headings; and Gemini's three P1 points (report 25). Decided while building, for John to confirm or change:
+
+- The exercises follow the lesson, in eight sections (听一听 · 读一读 · 听一听，说一说，画一画 · 听一听 · 写一写 · 读一读 · 说一说，写一写 · 大头和小怪物). New numbers, version 2 number in brackets: 4 (7), 5 (6), 6 (16), 7 (11), 8 (12), 9 (13), 10 (4), 11 (5), 12 (9), 13 (10), 15 (8), 16 (15); 1 to 3, 14 and 17 to 25 keep theirs. 选做: 5, 8, 15, 17, 20, 24.
+- The 18 会认 characters: a meaning, two words, and a one-line English hint for 14 of them. New words that stand nowhere else in the unit: 一朵花, 左眼, 长鼻子, 左脚, 洗脚, 真好, 牙医, 体育, 题目, 目光. All print with pinyin.
+- "不用抄" is gone from the examples: the 例子 tag and the missing boxes say it. The 小测 note says 想做的同学可以做.
+- 手足 (exercise 6): a stand-in cut from the culture picture, which shows two brothers clearly. The redraw request is the new `prompt` of `b1_u04_card_shouzu` in the manifest. The culture picture itself needs no redraw.
+- Third Saturday about 105 minutes: 21 and 23 in outline (a dot of colour in each part, so that 25 can ask for colours); the answers of 21 are said in class and written at home, as are the colouring and sentence 4 of 19.
+- After a fresh reader: the third line of exercise 6 now says 心里想 itself, because the exercise comes before the culture page; the cards of the 18 stand in a solid frame, so that a dashed frame means 选做 only.
