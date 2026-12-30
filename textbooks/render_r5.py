@@ -683,7 +683,8 @@ def render_home(b):
                 zh += f'<div class="py">{esc(d["task_pinyin"])}</div>'
             en_ = esc(d.get('task_en',''))
             if isinstance(d.get('choice'), dict):
-                zh += zh_block(d['choice']['zh'], P(d['choice'].get('pinyin'))).replace('>', '>【拓展】', 1)
+                # the label stands on its own line: inside the paragraph, the Pinyin line no longer spelt it
+                zh += p('【拓展】', 'zh') + zh_block(d['choice']['zh'], P(d['choice'].get('pinyin')))
                 en_ += '<br>' + esc(d['choice'].get('en', ''))
             rows.append([esc(d.get('day','')), zh, en_])
         out.append(table(['Day', '任务', 'English'], rows))
