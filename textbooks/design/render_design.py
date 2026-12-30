@@ -983,7 +983,21 @@ def some_pinyin(text):
     return py, al
 
 
-def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lead='', even=False, beside=None, force=False):
+def marked_pinyin(text, marks):
+    """A pinyin string and its alignment for the given words only, each at its first place in the text:
+    marks = [(word, pinyin)], the pinyin with one syllable a character."""
+    out, al = '', []
+    for w, p in sorted(marks, key=lambda x: text.index(x[0])):
+        a = align(w, p)
+        if not a:
+            raise ValueError(f'pinyin does not spell its word: {w} {p}')
+        k = text.index(w)
+        al += [(k + i, len(out) + s, len(out) + e) for i, s, e in a]
+        out += p + ' '
+    return out, al
+
+
+def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lead='', even=False, beside=None, force=False, marks=None):
     """A run of learnable Chinese in Kaiti. With pinyin that aligns: one ruby per pinyin word (L10),
     the word's characters at their natural spacing and its pinyin centred over it; punctuation stays
     with the word before it and never starts a line. Without pinyin: plain characters.
@@ -994,7 +1008,10 @@ def zh(text, py=None, size=None, blank='line', blanks=None, cls='', tag='p', lea
     column (nothing is added when it spells the text). force: the empty row even when nothing needs a reading."""
     size = size or S('body')
     text = text or ''
-    al = align(text, py) if py else None
+    if marks is not None:                 # Books 3-4: only these words carry their reading (marked_pinyin)
+        py, al = marked_pinyin(text, marks)
+    else:
+        al = align(text, py) if py else None
     mark = ' data-py="1"' if S('ruby') and beside and covered(text, beside) else ''
     part = False
     if S('ruby') and al is None and not mark:
@@ -1273,8 +1290,9 @@ def section_head(b, k, n):
 
 
 def is_v3(u):
-    """A unit rebuilt to writing table V3 (writing_plan_v3.json): it ends with its unit_test block (闯关小挑战)."""
-    return any(b.get('type') == 'unit_test' for b in u['blocks'])
+    """A unit rebuilt to writing table V3 (writing_plan_v3.json): it ends with its unit_test block (闯关小挑战).
+    A sample unit whose test is not written yet says so itself (v3_sample)."""
+    return bool(u.get('v3_sample')) or any(b.get('type') == 'unit_test' for b in u['blocks'])
 
 
 def ext_mark():
@@ -1853,12 +1871,77 @@ def read_only_panel(rec, n=0):
                 + ''.join(f'<div class="rk-w"><span class="rk-wp" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</span>'
                           f'{hz(w["word"], "rk-wz", S("cmp"), beside=w.get("pinyin"))} <span class="rk-we" lang="en-AU">{esc(w.get("meaning_en"))}</span></div>' for w in ws)
                 + '</td></tr></table>' + (f'<div class="rk-hint" lang="en-AU">{icon("bulb", "ic-s")}{esc(c["hint_en"])}</div>' if c.get('hint_en') else '') + '</td>')
+    total, more = len(rec), [c for c in rec if c.get('write_more')]
+    rec = [c for c in rec if not c.get('write_more')]
     rows = ['<tr class="rkr">' + ''.join(card(c) for c in rec[k:k + per]) + '<td class="rk0"></td>' * (per - len(rec[k:k + per])) + '</tr>'
             for k in range(0, len(rec), per)]
-    head = subhead('会认字', FURN_PY['会认字'], f'Everyone learns to read these {len(rec)}. Find them in the text and the exercises.', f'sr{n}')
+    # the last row(s): characters everyone reads that a student may also learn to write, on the ground of 选做
+    last = ''
+    if more:
+        pm = len(more) if len(more) <= 5 else math.ceil(len(more) / 2)
+        last = (f'<div class="recog recog3 chbox rk-more" id="rm{n}"><div class="rk-ml"><span class="lbl">{furn("会认字")}</span> <span class="lbl-en" lang="en-AU">Characters to read, last row</span></div>'
+                + zh(MORE_ROW['zh'], MORE_ROW['py'] if S('ruby') else None, S('body')) + en(MORE_ROW['en'], 'en-s')
+                + f'<table class="rkgrid rk-c{pm}">' + ''.join('<tr class="rkr">' + ''.join(card(c) for c in more[k:k + pm])
+                + '<td class="rk0"></td>' * (pm - len(more[k:k + pm])) + '</tr>' for k in range(0, len(more), pm)) + '</table></div>')
+    head = subhead('会认字', FURN_PY['会认字'], f'Everyone learns to read these {total}. Find them in the text and the exercises.', f'sr{n}')
     cut = plan(f'rk-{n}') or len(rows)           # by eye: the rows that stand on the page of the last writing cards
     return head + ''.join(f'<div class="recog recog3" id="rg{n}{"b" if k else ""}"><table class="rkgrid">{"".join(r)}</table></div>'
-                   for k, r in enumerate((rows[:cut], rows[cut:])) if r)
+                   for k, r in enumerate((rows[:cut], rows[cut:])) if r) + last
+
+
+MORE_ROW = dict(zh='这一排的字，大家也要会认。想多写？写在本子上。',
+                py='Zhè yì pái de zì, dàjiā yě yào huì rèn. Xiǎng duō xiě? Xiě zài běnzi shàng.',
+                en='Everyone learns to read this row too. Want to write more? Use your exercise book. It’s up to you.')
+FIRST_LINE = dict(zh='想多学？先读短文，还是先写会认字的最后一排？你来选。',
+                  py='Xiǎng duō xué? Xiān dú duǎnwén, háishi xiān xiě huì rèn zì de zuìhòu yì pái? Nǐ lái xuǎn.',
+                  en='Want to do more? Read this, or write the last row of 会认字{page}. Start with either.')
+
+
+def reading_page(b, n):
+    """拓展阅读 on one page, on the ground of 选做: the line that offers the order, the reading with its help beside it
+    (each paragraph's words stand on its own line of the page), the 拓展字 of the reading under it, then 读后. A child
+    never turns a page to read it."""
+    rd = b['reading']
+    py = lambda x: x.get('pinyin') if S('ruby') else None
+    out = [subhead('拓展阅读', FURN_PY['拓展阅读'], 'Reading, if you want to do more', f'sd{n}'),
+           f'<div class="ext-reading chbox xr" id="er{n}">',
+           '<div class="xr-first">' + zh(FIRST_LINE['zh'], FIRST_LINE['py'] if S('ruby') else None, S('body')) + en(FIRST_LINE['en'], 'en-s').replace('{page}', f' (<a class="pgref" href="#rm{n}"></a>)') + '</div>'
+           if S('ruby') else f'<div class="xr-first">{hz(FIRST_LINE["zh"], "", S("body"))} <span class="en-s" lang="en-AU">Both are optional. Start with either.</span></div>']
+    pics = [] if rd.get('no_picture') else imgs(n, 'extension', lambda e: e['anchor'].startswith('拓展阅读'))
+    out += [fig(p, 'fr', size=rd.get('pic_mm') or big_size(p)) for p in pics]
+    out.append(zh(rd.get('title_zh'), P(rd.get('title_pinyin')), S('text_title'), cls='t-title', marks=rd.get('title_marks')))
+    bf = rd.get('before')
+    if bf:
+        out.append('<div class="xr-bf">' + zh(bf['zh'], py(bf), S('body'), marks=bf.get('marks')) + en(bf['en'], 'en-s') + '</div>')
+    pys = rd.get('paragraphs_pinyin') or []
+    side = rd.get('help')                      # one list a paragraph: the words the point of the text hangs on
+    rows = []
+    for k, z in enumerate(rd['paragraphs_zh']):
+        by = (rd.get('by') or [])[k:k + 1]
+        p = (f'<div class="xr-by">{hz(by[0], "xr-byz", 12)}</div>' if by else '') + zh(
+            z, P(pys[k] if k < len(pys) else None), S('text'), cls='para', marks=(rd.get('marks') or [None] * 99)[k])
+        if side:
+            h = ''.join(f'<div class="xr-w">{hz(w["zh"], "xr-wz", 12, beside=w["pinyin"])} <span class="xr-wp" lang="zh-Latn-pinyin">{esc(w["pinyin"])}</span>'
+                        f'<div class="xr-we" lang="en-AU">{esc(w["en"])}</div></div>' for w in side[k])
+            rows.append(f'<tr class="xr-r"><td class="xr-l">{p}</td><td class="xr-s">{h}</td></tr>')
+        else:
+            rows.append(p)
+    out.append('<table class="xr-t">' + ''.join(rows) + '</table>' if side else ''.join(rows))
+    out.append('<div class="clear"></div>')
+    st = rd['strip']
+
+    def cell(c):
+        few = len((G['STROKES'].get(c['character']) or {}).get('s', [])) < 10
+        return (f'<td class="cs"><table class="cs-t"><tr><td>{stroke_cell(c["character"], CH_CELL, 6 if few else 5, " sc-ch")}</td>'
+                f'<td class="cs-b"><div class="cs-p"><span lang="zh-Latn-pinyin">{esc(c["pinyin"])}</span> <span class="cs-m" lang="en-AU">{esc(c["meaning_en"])}</span></div>'
+                f'<div class="cs-wp" lang="zh-Latn-pinyin">{esc(c["word_pinyin"])}</div>{hz(c["word"], "cs-w", 12, beside=c["word_pinyin"])}'
+                f'<div class="cs-e" lang="en-AU">{esc(c["word_en"])}</div></td></tr></table></td>')
+    out.append(f'<div class="xr-strip" id="cp{n}">' + (f'<div class="xr-sh"><span class="lbl">{furn("拓展字")}</span></div>' if S('ruby') else '')
+               + (zh(rd['strip_line']['zh'], py(rd['strip_line']), S('body')) + en(rd['strip_line']['en'], 'en-s') if S('ruby') else
+                  f'<div class="xr-first"><span class="lbl">{furn("拓展字")}</span> {hz(rd["strip_line"]["zh"], "", S("body"))} <span class="en-s" lang="en-AU">{esc(rd["strip_line"]["en"])}</span></div>')
+               + f'<table class="chgrid"><tr>{"".join(cell(c) for c in st)}</tr></table></div>')
+    out.append(after_tasks(rd.get('after_tasks')) + '</div>')
+    return ''.join(out)
 
 
 def choice_panel(cards, n):
@@ -1986,7 +2069,7 @@ def after_tasks(tasks, title_zh='读后'):
     cells = []
     for k, t in enumerate(tasks, 1):
         p = pill('听说') if (t.get('zh') or '').startswith('说一说') else ''
-        cells.append('<div class="aq">' + zh(t.get('zh'), P(t.get('pinyin')), S('body'), cls='sub', lead=stepn(k) + p)
+        cells.append('<div class="aq">' + zh(t.get('zh'), P(t.get('pinyin')), S('body'), cls='sub', lead=stepn(k) + p, marks=t.get('marks'))
                      + en(t.get('en'), 'en-s') + '</div>')
     return (f'<div class="after"><div class="keepgrp"><div class="after-h"><span class="lbl">{furn(title_zh)}</span>'
             f'<span class="lbl-en" lang="en-AU">After reading</span></div>{pair_rows(cells[:2])}'
@@ -3372,13 +3455,16 @@ def b_extension(b, u):
         out.append(card_grid(cards, None, cls='ext-cards', head=head, bkey=(n, 'extension'),
                              extra=radical_corner(rc, n) if rc else ''))
     else:
-        out.append(keep(head))
+        # a reading too long for one page with its questions opens on a left page: the questions then face it
+        out.append('<div class="xr-left">' + keep(head) + '</div>' if (b.get('reading') or {}).get('facing') else keep(head))
         if rc:
             out.append(radical_corner(rc, n))
-        if v3:                # the 拓展字 stand between the radical corner and the reading
+        if v3 and not (b.get('reading') or {}).get('strip'):                # the 拓展字 stand between the radical corner and the reading
             out.append(choice_panel(b.get('cards') or [], n))
     rd = b.get('reading')
-    if rd:
+    if rd and rd.get('strip'):
+        out.append(reading_page(b, n))
+    elif rd:
         pics = imgs(n, 'extension', lambda e: e['anchor'].startswith('拓展阅读'))
         wide = [p for p in pics if G['IMAGES'][p]['placement'] == 'wide']
         out.append(f'<div class="ext-reading" id="er{n}">')
@@ -4398,6 +4484,26 @@ table.cs-t { border-collapse: collapse; }
 .cs-w { line-height: 1.1; }
 .cs-e { font: 7.5pt/1.1 %(ENB)s; color: %(soft)s; }
 .sc-m { margin-top: 1.5mm; }
+/* 拓展阅读 on one page, and the last row of 会认字: the ground of 选做 */
+.recog3.rk-more { background: #F0F8F7; border: .9pt dashed #4F9C93; margin-top: 2.5mm; padding: 1.6mm 2mm 1mm; break-inside: avoid; page-break-inside: avoid; }
+.rk-more > p, .rk-more > div.en-s { margin-left: 1.6mm; }
+.rk-more td.rk { border-color: #A9CFCA; } .rk-more .scell.sc-ro { border-color: #A9CFCA; }
+.rk-c4 .rk-we, .rk-c5 .rk-we { display: block; }
+.xr-left { break-before: left; page-break-before: left; }
+.rk-c4 .scell.sc-ro, .rk-c5 .scell.sc-ro { width: 18mm; height: 18mm; } .rk-c4 td.rk-g, .rk-c5 td.rk-g { width: 19mm; }
+.xr { padding-bottom: 1mm; }
+.xr-first { margin-bottom: 1.4mm; }
+.rk-ml { margin: 0 0 .8mm 1.6mm; }
+a.pgref { color: inherit; text-decoration: none; } a.pgref::after { content: 'page ' target-counter(attr(href), page); }
+.xr-strip table.chgrid { margin-top: 1mm; }
+.xr-bf { margin: 1mm 0 2.5mm; }
+table.xr-t { width: 100%%; border-collapse: collapse; table-layout: fixed; }
+tr.xr-r { break-inside: avoid; page-break-inside: avoid; }
+td.xr-l { padding: 0 3mm 0 0; vertical-align: top; } td.xr-s { width: 40mm; padding: 4mm 0 0 3mm; vertical-align: top; border-left: .5pt solid #A9CFCA; }
+.xr-by { margin: .5mm 0 0; } .xr-byz { color: %(ad)s; }
+.xr-w { margin-bottom: 1.3mm; line-height: 1.15; } .xr-wp { font: 9pt %(PY)s; color: %(ad)s; } .xr-we { font: 8.5pt/1.25 %(ENB)s; color: %(ink)s; }
+.xr-strip { margin: 1.8mm 0 0; padding-top: 1.4mm; border-top: .5pt solid #A9CFCA; break-inside: avoid; page-break-inside: avoid; }
+.cs-m { font: 8.5pt %(ENB)s; }
 .tick3 td.tfbox { white-space: nowrap; }
 td.ty-t { text-align: center; }
 .hchoice .epy { color: #1F6B63; }
