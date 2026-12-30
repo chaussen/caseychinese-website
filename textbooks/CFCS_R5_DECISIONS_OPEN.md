@@ -396,7 +396,7 @@ Scripts outside the repository (`audit/v3`): cards, table rows, recognise list, 
 For John to confirm or change:
 
 - **recognise_schedule.json** has one dated `changes` entry: 162 characters added as read-only, 73 removed because they are now written. Book 4 units now list up to 23.
-- **Support characters** 24 lines of P4 wait for a person: the title 闯关小挑战, the tracing and test task words (描 顺 页, approved in Book 1), and the radicals printed on new cards (寸 户 矢 糸 耂 斤 曰 廴 欠 豕). Nothing was added to support_approved.json.
+- **Support characters** 24 lines of P4 wait for a person: the title 闯关小挑战, the tracing and test task words (描 顺 页, approved in Book 1), and the radicals printed on new cards (寸 户 矢 糸 耂 斤 曰 廴 欠 豕). John approved all 16 the same day (O78), and they are in support_approved.json.
 - **P10, 向 (B4U5):** read in Unit 5, written in Unit 8. The rule counts only review lists, and Unit 8's list leaves out what Unit 8 writes. Left failing.
 - **Changed checks:** `instruction_check.py` lets standard prompts stand without a second verb (John's ruling 1B: 看笔顺, 看拼音, 照…, 看图，…). `level_marks_check.py` reads Book 1 only: Books 2 to 4 have the table's characters but not yet Book 1's layout (sections, 必学/拓展 marks, first two exercises), which waits with their page design.
 - Radical names added for 黑 色 非 里 户 母 自 香 and ten components (radical_names.json). New support readings only added; no curated reading changed.
