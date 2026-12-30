@@ -769,6 +769,22 @@ RENDERERS = {
     'unit_test': render_test,
 }
 
+def render_grammar(g):
+    out = [h('h2', '句型 / Sentence pattern'), zh_block(g.get('pattern', '')),
+           zh_block(g.get('note_zh', ''), P(g.get('note_pinyin'))), p(g.get('note_en', ''), 'en')]
+    out.extend(zh_block(x.get('zh', ''), P(x.get('pinyin'))) for x in g.get('examples', []))
+    return '<div class="block grammar">' + '\n'.join(out) + '</div>'
+
+
+def render_grammar_index(units):
+    rows = [[esc(u['unit_number']), han(u['grammar_note']['pattern']), han(u['grammar_note']['examples'][0]['zh'])]
+            for u in units if u.get('grammar_note')]
+    if not rows:
+        return ''
+    return ('<section class="appendix" data-backmatter="1">' + h('h2', '句型索引 / Sentence patterns')
+            + table(['课', '句型', '例子'], rows) + '</section>')
+
+
 def render_unit(u, band_no):
     CURRENT_UNIT[0] = u['unit_number']
     out = [f'<section class="unit" id="u{u["unit_number"]}" data-unit="{u["unit_number"]}">']
@@ -779,6 +795,8 @@ def render_unit(u, band_no):
         fn = RENDERERS.get(b.get('type'))
         if fn:
             out.append(f'<div class="block {esc(b.get("type"))}">' + fn(b) + '</div>')
+            if b.get('type') == 'text' and u.get('grammar_note'):
+                out.append(render_grammar(u['grammar_note']))
     out.append('</section>')
     return '\n'.join(out)
 
@@ -951,6 +969,7 @@ def main():
         for u in units:
             body.append(render_unit(u, b))
         body.append(render_appendix(bd.get('back_matter', {}).get('appendix', {})))
+        body.append(render_grammar_index(units))
         body.append(render_back_review(bd.get('back_matter', {}).get('review', {})))
         fn = f'book{b}.html'
         open(os.path.join(OUT, fn), 'w').write(page(f'CFCS Book {b}', '\n'.join(body), b))

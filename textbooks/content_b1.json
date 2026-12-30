@@ -66,7 +66,7 @@
      {
       "zh": "带回家",
       "pinyin": "dài huí jiā",
-      "en": "Take home. Five days, two short tasks a day. The listen-and-speak track is for everyone. The read-and-write track is for Stream L and for anyone who wants more. Most units include the extension reading. Where a task asks you to say something to someone at home, you can record yourself instead. Stream S is the speaking and culture pathway; Stream L is the literacy pathway, which adds the extension characters and the written homework. Everyone is in the same classroom, and you can move between them."
+      "en": "Take home. Five days, two short tasks a day. Everyone does the listen-and-speak task. The read-and-write task is for anyone who wants more. Most units include the extension reading. Where a task asks you to say something to someone at home, you can record yourself instead."
      },
      {
       "zh": "这一课我会",
@@ -86,7 +86,7 @@
      {
       "zh": "拼音的写法",
       "pinyin": "pīnyīn de xiěfǎ",
-      "en": "Pinyin in this series follows the national standard (GB/T 16159): a word is written as one unit — shàngkè, chīfàn, yì jiā rén — not syllable by syllable. Proper names take a capital. 谁 is written shéi. The measure word 个 carries its full tone: yí gè. Neutral tones follow 《现代汉语词典》 (7th edition)."
+      "en": "Pinyin is written word by word (shàngkè, chīfàn, yì jiā rén), not syllable by syllable. Names take a capital letter. 谁 is written shéi, and 个 is written with its tone: yí gè."
      },
      {
       "zh": "核心与拓展",
@@ -3588,6 +3588,22 @@
       "VC2LC2U05",
       "VC2LC2U06"
      ],
+     "grammar_note": {
+      "pattern": "……吗？",
+      "note_zh": "问一问：后面说“吗”。",
+      "note_en": "Add 吗 to the end to ask a yes-or-no question.",
+      "examples": [
+       {
+        "zh": "你是学生。",
+        "pinyin": "Nǐ shì xuésheng."
+       },
+       {
+        "zh": "你是学生吗？",
+        "pinyin": "Nǐ shì xuésheng ma?"
+       }
+      ],
+      "note_pinyin": "Wèn yi wèn: Hòumiàn shuō “ma”."
+     },
      "s_support": [
       "三",
       "两",
@@ -6768,6 +6784,22 @@
       "VC2LC2U04",
       "VC2LC2U05"
      ],
+     "grammar_note": {
+      "pattern": "有 / 没有",
+      "note_zh": "“有”的前面说“没”，就是“没有”。",
+      "note_en": "有 means there is, or to have. 没有 is the opposite.",
+      "examples": [
+       {
+        "zh": "我有哥哥。",
+        "pinyin": "Wǒ yǒu gēge."
+       },
+       {
+        "zh": "我没有姐姐。",
+        "pinyin": "Wǒ méiyǒu jiějie."
+       }
+      ],
+      "note_pinyin": "“Yǒu” de qiánmiàn shuō “méi”, jiù shì “méiyǒu”."
+     },
      "s_support": [
       "七",
       "乙",
@@ -9937,6 +9969,22 @@
       "VC2LC2U02",
       "VC2LC2U05"
      ],
+     "grammar_note": {
+      "pattern": "几＋个 / 张？",
+      "note_zh": "问有多少，说“几”。",
+      "note_en": "Use 几 with a measure word to ask how many.",
+      "examples": [
+       {
+        "zh": "你有几张卡片？",
+        "pinyin": "Nǐ yǒu jǐ zhāng kǎpiàn?"
+       },
+       {
+        "zh": "我有三张卡片。",
+        "pinyin": "Wǒ yǒu sān zhāng kǎpiàn."
+       }
+      ],
+      "note_pinyin": "Wèn yǒu duōshao, shuō “jǐ”."
+     },
      "s_support": [
       "东",
       "为",
@@ -13487,6 +13535,22 @@
       "VC2LC2U03",
       "VC2LC2U04"
      ],
+     "grammar_note": {
+      "pattern": "很＋大 / 小 / 长",
+      "note_zh": "说人和东西怎么样，前面常说“很”。",
+      "note_en": "很 usually stands before a describing word. There is no 是.",
+      "examples": [
+       {
+        "zh": "我的手很小。",
+        "pinyin": "Wǒ de shǒu hěn xiǎo."
+       },
+       {
+        "zh": "爸爸的手很大。",
+        "pinyin": "Bàba de shǒu hěn dà."
+       }
+      ],
+      "note_pinyin": "Shuō rén hé dōngxi zěnmeyàng, qiánmiàn cháng shuō “hěn”."
+     },
      "s_support": [
       "代",
       "兄",
@@ -17050,6 +17114,22 @@
       "VC2LC2U03",
       "VC2LC2U05"
      ],
+     "grammar_note": {
+      "pattern": "也＋……",
+      "note_zh": "“也”说在前面：我也……。",
+      "note_en": "也 (also) goes before the verb, not at the end.",
+      "examples": [
+       {
+        "zh": "我喜欢小狗。",
+        "pinyin": "Wǒ xǐhuan xiǎogǒu."
+       },
+       {
+        "zh": "我也喜欢小狗。",
+        "pinyin": "Wǒ yě xǐhuan xiǎogǒu."
+       }
+      ],
+      "note_pinyin": "“Yě” shuō zài qiánmiàn: Wǒ yě ……."
+     },
      "s_support": [
       "久",
       "之",
@@ -20357,6 +20437,22 @@
       "VC2LC2U03",
       "VC2LC2U05"
      ],
+     "grammar_note": {
+      "pattern": "最爱＋……",
+      "note_zh": "“最”是第一。",
+      "note_en": "最 means most: 最爱 is what you love most.",
+      "examples": [
+       {
+        "zh": "我最爱吃鱼。",
+        "pinyin": "Wǒ zuì ài chī yú."
+       },
+       {
+        "zh": "你最爱吃什么？",
+        "pinyin": "Nǐ zuì ài chī shénme?"
+       }
+      ],
+      "note_pinyin": "“Zuì” shì dì yī."
+     },
      "s_support": [
       "乐",
       "习",
@@ -23653,6 +23749,22 @@
       "VC2LC2U03",
       "VC2LC2U05"
      ],
+     "grammar_note": {
+      "pattern": "在……的上面 / 下面",
+      "note_zh": "先说在哪儿的什么，再说上面、下面。",
+      "note_en": "Say the thing first, then where: 在 + place + 上面 or 下面.",
+      "examples": [
+       {
+        "zh": "书在桌子的上面。",
+        "pinyin": "Shū zài zhuōzi de shàngmiàn."
+       },
+       {
+        "zh": "书包在桌子的下面。",
+        "pinyin": "Shūbāo zài zhuōzi de xiàmiàn."
+       }
+      ],
+      "note_pinyin": "Xiān shuō zài nǎr de shénme, zài shuō shàngmiàn, xiàmiàn."
+     },
      "s_support": [
       "具",
       "华",
@@ -26989,6 +27101,22 @@
       "VC2LC2U05",
       "VC2LC2U06"
      ],
+     "grammar_note": {
+      "pattern": "我＿＿岁了",
+      "note_zh": "说几岁，后面说“岁了”。",
+      "note_en": "Age: a number, then 岁了.",
+      "examples": [
+       {
+        "zh": "我八岁了。",
+        "pinyin": "Wǒ bā suì le."
+       },
+       {
+        "zh": "今年我九岁了。",
+        "pinyin": "Jīnnián wǒ jiǔ suì le."
+       }
+      ],
+      "note_pinyin": "Shuō jǐ suì, hòumiàn shuō “suì le”."
+     },
      "s_support": [
       "京",
       "余",

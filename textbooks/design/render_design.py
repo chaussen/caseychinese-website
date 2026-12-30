@@ -3718,6 +3718,27 @@ def speak_ican(sb, ib, u):
             f'<div class="block b-i_can" id="b{n}-i_can"><div class="cstart"></div>{b_ican(ib, u)}<div class="cend"></div></div>')
 
 
+def grammar_box(u):
+    """句型 (stage 2 of the plan, 31 Dec 2026): the unit's sentence pattern with two examples, after the 课文."""
+    g = u['grammar_note']
+    rows = ''.join(zh(x.get('zh'), P(x.get('pinyin')), S('body')) for x in g.get('examples') or [])
+    return (f'<div class="block b-grammar" id="b{u["unit_number"]}-grammar"><div class="cstart"></div><div class="keepgrp cs-box">'
+            f'<div class="cs-head"><span class="cs-hz">{furn("句型")}</span><span class="cs-hd-en" lang="en-AU"> · Sentence Pattern</span></div>'
+            + zh(g.get('pattern'), None, S('body') + 2) + zh(g.get('note_zh'), P(g.get('note_pinyin')), S('body'))
+            + en(g.get('note_en'), 'en-s') + rows + '</div><div class="cend"></div></div>')
+
+
+def grammar_index(units):
+    """One index page a book: every pattern and the unit that shows it."""
+    rows = ''.join(f'<tr><td><span class="ucirc">{esc(u["unit_number"])}</span></td><td>{hz(u["grammar_note"]["pattern"])}</td>'
+                   f'<td>{hz(u["grammar_note"]["examples"][0]["zh"])}</td></tr>'
+                   for u in units if u.get('grammar_note'))
+    if not rows:
+        return ''
+    return ('<section class="back appendix">' + fm_head('句型索引', 'Sentence Patterns')
+            + f'<table class="apx">{rows}</table></section>')
+
+
 def render_unit(u):
     n = u['unit_number']
     CUR['unit'] = n
@@ -3739,6 +3760,8 @@ def render_unit(u):
             # .block resets the running 'continued' label; .cend clears it again where the block ends
             flow = ' flow' if t == 'recite' and plan(f'recflow-{n}') == 1 else ''
             out.append(f'<div class="block b-{esc(t)}{flow}" id="b{n}-{esc(t)}"><div class="cstart"></div>' + fn(b, u) + '<div class="cend"></div></div>')
+            if t == 'text' and u.get('grammar_note'):
+                out.append(grammar_box(u))
         k += 1
     out.append('</section>')
     return '\n'.join(out)
@@ -5272,6 +5295,7 @@ def build_html(plan=None):
     bm = bd.get('back_matter') or {}
     body.append(back_review(bm.get('review') or {}))
     body.append(appendix(bm.get('appendix') or {}))
+    body.append(grammar_index(bd['units']))
     present = [i for i in G['IMAGES'] if has_png(i)]
     c = G['CFG']
     note = (f'<div class="screen-note">CFCS 中文课本 {c["book_zh"]} · {c["book_en"]} {esc(bd.get("band_name_en"))} · design render '

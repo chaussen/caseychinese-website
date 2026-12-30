@@ -59,7 +59,7 @@
      {
       "zh": "带回家",
       "pinyin": "dài huí jiā",
-      "en": "Take home. Five days, two short tasks a day. The listen-and-speak track is for everyone. The read-and-write track is for Stream L and for anyone who wants more. Some units include the extension reading. There are no recordings: you read aloud yourself, and where a task asks you to say something to someone at home, you can record yourself instead. Stream S is the speaking and culture pathway; Stream L is the literacy pathway, which adds the extension characters and the written homework. Everyone is in the same classroom, and you can move between them."
+      "en": "Take home. Five days, two short tasks a day. Everyone does the listen-and-speak task. The read-and-write task is for anyone who wants more. Some units include the extension reading. There are no recordings: you read aloud yourself, and where a task asks you to say something to someone at home, you can record yourself instead."
      },
      {
       "zh": "这一课我会",
@@ -79,7 +79,7 @@
      {
       "zh": "拼音的写法",
       "pinyin": "pīnyīn de xiěfǎ",
-      "en": "Pinyin in this series follows the national standard (GB/T 16159): a word is written as one unit — shàngkè, chīfàn, yì jiā rén — not syllable by syllable. Proper names take a capital. 谁 is written shéi. The measure word 个 carries its full tone: yí gè. Neutral tones follow 《现代汉语词典》 (7th edition)."
+      "en": "Pinyin is written word by word (shàngkè, chīfàn, yì jiā rén), not syllable by syllable. Names take a capital letter. 谁 is written shéi, and 个 is written with its tone: yí gè."
      },
      {
       "zh": "核心与拓展",
@@ -2952,6 +2952,22 @@
        "bridge_note_en": "Connects B2 country-level awareness (澳大利亚) to local community life that B4 later extends to civic volunteering."
       }
      ],
+     "grammar_note": {
+      "pattern": "从……往……走",
+      "note_zh": "说从哪儿走，走到哪儿。",
+      "note_en": "From a place, towards a direction, walk.",
+      "examples": [
+       {
+        "zh": "从学校往右走。",
+        "pinyin": "Cóng xuéxiào wǎng yòu zǒu."
+       },
+       {
+        "zh": "从我家往左走十分钟就到了。",
+        "pinyin": "Cóng wǒ jiā wǎng zuǒ zǒu shí fēnzhōng jiù dào le."
+       }
+      ],
+      "note_pinyin": "Shuō cóng nǎr zǒu, zǒudào nǎr."
+     },
      "s_support": [
       "久",
       "交",
@@ -5468,6 +5484,22 @@
        "bridge_note_en": "Links B2 hobby/sport words (运动) directly to long-term health habits in B3."
       }
      ],
+     "grammar_note": {
+      "pattern": "为了……，要……",
+      "note_zh": "先说想要什么，再说怎么做。",
+      "note_en": "为了 gives the aim; 要 gives what to do.",
+      "examples": [
+       {
+        "zh": "为了身体好，我们要多吃蔬菜。",
+        "pinyin": "Wèile shēntǐ hǎo, wǒmen yào duō chī shūcài."
+       },
+       {
+        "zh": "为了身体好，要少吃糖。",
+        "pinyin": "Wèile shēntǐ hǎo, yào shǎo chī táng."
+       }
+      ],
+      "note_pinyin": "Xiān shuō xiǎng yào shénme, zài shuō zěnme zuò."
+     },
      "s_support": [
       "专",
       "丙",
@@ -7923,6 +7955,22 @@
        "bridge_note_en": "Connects B2 distance words (远) to time-distance comparisons between old trains and high-speed rail."
       }
      ],
+     "grammar_note": {
+      "pattern": "A 没有 B 那么……",
+      "note_zh": "说 A 不到 B。",
+      "note_en": "A is not as … as B.",
+      "examples": [
+       {
+        "zh": "票也没那么贵。",
+        "pinyin": "Piào yě méi nàme guì."
+       },
+       {
+        "zh": "坐汽车没有坐火车那么方便。",
+        "pinyin": "Zuò qìchē méiyǒu zuò huǒchē nàme fāngbiàn."
+       }
+      ],
+      "note_pinyin": "Shuō A bu dào B."
+     },
      "s_support": [
       "主",
       "享",
@@ -10480,6 +10528,22 @@
        "bridge_note_en": "Links B1 personal naming (名字) to shared written heritage that B4 later explores through intercultural identity."
       }
      ],
+     "grammar_note": {
+      "pattern": "A 和 B 一样",
+      "note_zh": "两样相同。",
+      "note_en": "A is the same as B; a describing word can follow.",
+      "examples": [
+       {
+        "zh": "墨尔本和北京一样，都是大城市。",
+        "pinyin": "Mò'ěrběn hé Běijīng yíyàng, dōu shì dà chéngshì."
+       },
+       {
+        "zh": "我的书和你的书一样。",
+        "pinyin": "Wǒ de shū hé nǐ de shū yíyàng."
+       }
+      ],
+      "note_pinyin": "Liǎng yàng xiāng tóng."
+     },
      "s_support": [
       "且",
       "丰",
@@ -12968,6 +13032,22 @@
        "bridge_note_en": "Builds on B1 classroom object 书 into literary storytelling traditions."
       }
      ],
+     "grammar_note": {
+      "pattern": "虽然……，可是……",
+      "note_zh": "前面是一件事，后面相反。",
+      "note_en": "Although …, but …. Chinese keeps both.",
+      "examples": [
+       {
+        "zh": "虽然他们见面很难，可是每年都能见一次面。",
+        "pinyin": "Suīrán tāmen jiànmiàn hěn nán, kěshì měi nián dōu néng jiàn yí cì miàn."
+       },
+       {
+        "zh": "虽然下雨，可是我们很高兴。",
+        "pinyin": "Suīrán xià yǔ, kěshì wǒmen hěn gāoxìng."
+       }
+      ],
+      "note_pinyin": "Qiánmiàn shì yí jiàn shì, hòumiàn xiāngfǎn."
+     },
      "s_support": [
       "业",
       "丝",
@@ -15432,6 +15512,22 @@
        "bridge_note_en": "Transforms B1 classroom questions (问题) into evaluating online information and technology habits."
       }
      ],
+     "grammar_note": {
+      "pattern": "对……好 / 不好",
+      "note_zh": "说一件事给什么带来好处。",
+      "note_en": "Good or bad for: 对 + thing + 好 / 不好.",
+      "examples": [
+       {
+        "zh": "手机看得太久，对眼睛不好。",
+        "pinyin": "Shǒujī kàn de tài jiǔ, duì yǎnjing bù hǎo."
+       },
+       {
+        "zh": "多走路对身体好。",
+        "pinyin": "Duō zǒulù duì shēntǐ hǎo."
+       }
+      ],
+      "note_pinyin": "Shuō yí jiàn shì gěi shénme dài lái hǎochu."
+     },
      "s_support": [
       "举",
       "佳",
@@ -17831,6 +17927,22 @@
        "bridge_note_en": "Recycles B2 park scenery (树) within persuasive writing about sustainability."
       }
      ],
+     "grammar_note": {
+      "pattern": "把＋东西＋动词＋……",
+      "note_zh": "说对一样东西做了什么。",
+      "note_en": "把 puts the thing before the verb, then says what happens to it.",
+      "examples": [
+       {
+        "zh": "我们把垃圾分成三类。",
+        "pinyin": "Wǒmen bǎ lājī fēnchéng sān lèi."
+       },
+       {
+        "zh": "请把书放在桌子上。",
+        "pinyin": "Qǐng bǎ shū fàng zài zhuōzi shàng."
+       }
+      ],
+      "note_pinyin": "Shuō duì yíyàng dōngxi zuò le shénme."
+     },
      "s_support": [
       "丢",
       "乌",
@@ -20181,6 +20293,22 @@
        "bridge_note_en": "Connects B1 family core (家人) to intergenerational traditions celebrated at Lunar New Year."
       }
      ],
+     "grammar_note": {
+      "pattern": "除了……，还……",
+      "note_zh": "说一个，再说别的。",
+      "note_en": "Besides …, also ….",
+      "examples": [
+       {
+        "zh": "除夕那天，我们除了吃饺子，还会看电视。",
+        "pinyin": "Chúxī nà tiān, wǒmen chúle chī jiǎozi, hái huì kàn diànshì."
+       },
+       {
+        "zh": "除了中文，我还学英文。",
+        "pinyin": "Chúle Zhōngwén, wǒ hái xué Yīngwén."
+       }
+      ],
+      "note_pinyin": "Shuō yí gè, zài shuō biéde."
+     },
      "s_support": [
       "兽",
       "冲",
