@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Task lines on the student page (John, 31 Dec 2026: 全书学生页口径一次性定死).
 
-    python3 instruction_check.py              # all four books; fails only for Book 1, counts the others
+    python3 instruction_check.py              # all four books
     python3 instruction_check.py --selftest
 
   I1  every exercise and test question opens with a verb from the fixed list, so the child sees what to do
   I2  the verb fits the skill in the data (skill 听说 or 读写, kept for this check and the teacher's book)
   I3  Book 1's built page prints no 听说 / 读写 label on an exercise (the take-home tables keep their two columns)
 
-Books 2-4 are counted only: their pages wait for John's word.
+I1 and I2 hold for all four books. I3 reads a built page, so it covers Book 1 only until the others are built.
 """
 import json
 import os
@@ -18,7 +18,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 HEAR_SAY = '听说问演指猜唱做数'
 READ_WRITE = '读写圈连选填排画找涂抄描做数'
 VERBS = set(HEAR_SAY + READ_WRITE)
-GATED = (1,)
+GATED = (1, 2, 3, 4)
+BUILT = (1,)
 
 
 def lines(doc):
@@ -72,7 +73,7 @@ def main(argv):
             for w, c, z in got:
                 if c:
                     print(f'FAIL {c} B{b} {w}: {z}')
-            tags = labels(os.path.join(HERE, 'design', f'book{b}', f'book{b}_design.html'))
+            tags = labels(os.path.join(HERE, 'design', f'book{b}', f'book{b}_design.html')) if b in BUILT else []
             for ex, t in tags:
                 print(f'FAIL I3 B{b} exercise {ex}: label {t}')
             bad += n1 + n2 + len(tags)
