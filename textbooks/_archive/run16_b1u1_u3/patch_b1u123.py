@@ -120,6 +120,10 @@ def unit(n, new_items):
     return u, B, {old: out[k - 1] for old, k in at.items()}
 
 
+# John, 30 Dec: a writing exercise may offer Pinyin as an option (a hint, not a way of teaching)
+NEW_WORDS = dict(hint_zh='生词可写拼音', hint_pinyin='Shēngcí kě xiě pīnyīn', hint_en='Pinyin is fine for new words.')
+
+
 def finish(n, B, E):
     """E: the exercises by OLD number."""
     want = PLAN[f'B1U{n}']
@@ -362,6 +366,17 @@ u['blocks'].append(test_block([
 # front matter: the numbers of characters are the ones the book now teaches
 fm = D['bands'][0]['front_matter']
 par = fm['dear_student']['paragraphs']
+# the writing exercises where a child puts in words of their own, by printed number; the name line in
+# Unit 1 has none, since any name can be written on it
+HINTS = {1: {14: NEW_WORDS}, 2: {13: NEW_WORDS, 19: NEW_WORDS, 20: NEW_WORDS}, 3: {13: NEW_WORDS, 14: NEW_WORDS, 23: NEW_WORDS}}
+for n, hints in HINTS.items():
+    B = {b['type']: b for b in UNITS[n - 1]['blocks']}
+    for i in B['exercises']['items']:
+        if i['n'] in hints:
+            assert i['kind'] in ('write_sentence', 'draw_label'), (n, i['n'], i['kind'])
+            i.update(hints[i['n']])
+    B['extension']['writing_task'].update(NEW_WORDS)
+
 for k, a, b in ((2, '每一课有七个要写的字（第三课有十个）、十三到十六个要认的字', '每一课有七到十个要写的字，要认的字有十二到十八个'),
                 (6, '你会写五十九个字，会读二十四个拓展字，还会认一百二十二个常用字', '你会写六十七个字，会读二十九个拓展字，还会认一百二十个常用字'),
                 (6, '还可以再多写二十四个', '还可以再多写二十九个')):
