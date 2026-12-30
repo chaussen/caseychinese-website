@@ -214,6 +214,8 @@ E[9].update(stem_zh=['你好我', '是叫人', '不再见'], answer=['你好我'
 E[17]['answer'] = ['她', '他', '她', '我']
 E[17]['answer_note'] = {'zh': '① 画王老师；② 画明明；③ 画小红；④ 画自己。', 'en': 'Draw Ms Wang for 1, Mingming for 2, Xiaohong for 3 and yourself for 4.'}
 E[21]['answer'] = ['我叫……。']
+# the name goes on a ruled line: letters of a name do not fit squares
+E[13].update(model_first=True, response_ui='blank', prompt_en='Write 我叫 and your own name, like the example.')
 finish(1, B, E)
 B['i_can']['statements'].append({'zh': '我会自己写“你好”“再见”和“我叫……”。', 'en': 'On my own I can write 你好, 再见 and 我叫…….',
                                  'pinyin': 'Wǒ huì zìjǐ xiě “nǐ hǎo” “zàijiàn” hé “wǒ jiào ……”.'})

@@ -2544,7 +2544,7 @@
          "label_zh": "写名字",
          "prompt_zh": "照样子，写一写你的名字。",
          "prompt_pinyin": "Zhào yàngzi, xiě yi xiě nǐ de míngzi.",
-         "prompt_en": "Copy the model, then write 我叫 with your own name.",
+         "prompt_en": "Write 我叫 and your own name, like the example.",
          "stem_zh": [
           "我叫明明。",
           "我叫＿＿。"
@@ -2560,7 +2560,8 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "response_ui": "grid",
+         "response_ui": "blank",
+         "model_first": true,
          "must_write": [
           "我",
           "叫"

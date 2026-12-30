@@ -3544,9 +3544,10 @@ def b_extension(b, u):
         need = sum(len(re.sub(r'[（(][^）)]*[）)]|＿+|……', '', s)) + 4 * len(re.findall(r'＿+|……', s)) for s in sc)
         rows = math.ceil(wt.get('cells', max(2 * per, need)) / per)
         sq = f'<span class="{"tz" if G["BOOK"] <= 2 else "tz gz"}" style="width:{cell}mm;height:{cell}mm"></span>'
+        # two columns fill top to bottom, so an odd count would read 1, 3, 2: it stands in one column
         out.append(f'<div class="wtask xr-wk" id="w{n}">' + subhead('拓展写作', FURN_PY['拓展写作'], 'Writing', f'st{n}') + '<div class="chbox xr-wt">'
                    + zh(wt.get('zh'), P(wt.get('pinyin')), S('body')) + en(wt.get('en'), 'en-s')
-                   + f'<div class="xr-sc{" xr-sc2" if G["BOOK"] <= 2 else ""}">' + ''.join(zh(s, None, S('home'), cls='xr-scl') for s in sc) + '</div>'
+                   + f'<div class="xr-sc{" xr-sc2" if G["BOOK"] <= 2 and len(sc) % 2 == 0 else ""}">' + ''.join(zh(s, None, S('home'), cls='xr-scl') for s in sc) + '</div>'
                    + '<div class="tzrows">' + f'<div class="tzrow" style="height:{cell}mm">{sq * per}</div>' * rows + '</div></div></div>')
     elif wt:
         sc = wt.get('scaffold_zh') or []
