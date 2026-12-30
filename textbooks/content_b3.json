@@ -5716,6 +5716,7 @@
         "排队",
         "安全",
         "身体",
+        "水果",
         "早饭",
         "常常",
         "觉得",
@@ -5737,6 +5738,7 @@
         "",
         "",
         "páiduì",
+        "",
         "",
         "",
         "",
@@ -7515,6 +7517,69 @@
           "没有改，下午两点十分开。"
          ],
          "response_ui": "blank"
+        },
+        {
+         "n": 24,
+         "kind": "listen_answer",
+         "label_zh": "回头看：听",
+         "prompt_zh": "听一听：听完回答三个问题。",
+         "prompt_pinyin": "Tīng yi tīng: Tīng wán huídá sān gè wèntí.",
+         "prompt_en": "Listen, then answer the three questions. This looks back over the last three units.",
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "response_ui": "none",
+         "script_zh": "从我家出发，往前走五分钟就到公园了。为了身体好，我常常早上去那儿跑步。今年冬天，我们想坐火车去北方玩三天。",
+         "questions_zh": [
+          "从他家到公园要走几分钟？",
+          "他为什么早上去公园跑步？",
+          "今年冬天他们想怎么去北方？"
+         ],
+         "answer": [
+          "走五分钟。",
+          "为了身体好。",
+          "坐火车去。"
+         ]
+        },
+        {
+         "n": 25,
+         "kind": "ask_answer",
+         "label_zh": "回头看：说",
+         "prompt_zh": "问一问：问同学三个问题：你家旁边有什么？你常常吃什么？你想去哪儿玩？记下来，告诉大家。",
+         "prompt_pinyin": "Wèn yi wèn: Wèn tóngxué sān gè wèntí: Nǐ jiā pángbiān yǒu shénme? Nǐ chángcháng chī shénme? Nǐ xiǎng qù nǎr wán? Jì xiàlai, gàosu dàjiā.",
+         "prompt_en": "Ask a classmate what is near their home, what they often eat and where they would like to go. Note it and tell the class.",
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none",
+         "answer": [
+          "他家旁边有一个公园。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
+        },
+        {
+         "n": 26,
+         "kind": "write_sentence",
+         "label_zh": "回头看：写",
+         "prompt_zh": "写一写：写一张小纸条，请朋友星期天和你去一个地方：去哪儿，怎么走，带什么吃的。写三句。",
+         "prompt_pinyin": "Xiě yi xiě: Xiě yì zhāng xiǎo zhǐtiáo, qǐng péngyou xīngqītiān hé nǐ qù yí gè dìfang: Qù nǎr, zěnme zǒu, dài shénme chī de. Xiě sān jù.",
+         "prompt_en": "Write a three-sentence note inviting a friend out on Sunday: where, how to get there and what food to bring.",
+         "stream": "core",
+         "purpose": "WS",
+         "skill": "读写",
+         "response_ui": "grid",
+         "answer": [
+          "星期天我们去公园吧。",
+          "从我家往前走五分钟就到了。",
+          "请你带一点水果。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
@@ -13237,20 +13302,26 @@
         "难",
         "国家",
         "中国",
+        "北京",
         "一样",
         "不一样",
         "比",
         "最",
         "差不多",
+        "人口",
         "现代",
         "冰",
+        "正好",
         "故事",
         "从前",
         "以前",
+        "后来",
         "王",
         "见面",
         "记住",
         "一次",
+        "织女",
+        "牛郎",
         "高兴"
        ],
        "recycle_pinyin": [
@@ -13290,7 +13361,13 @@
         "",
         "",
         "",
+        "",
+        "",
         "xiàndài",
+        "",
+        "",
+        "",
+        "",
         "",
         "",
         "",
@@ -15083,6 +15160,69 @@
           "每天半个小时，星期六一个小时。"
          ],
          "response_ui": "blank"
+        },
+        {
+         "n": 24,
+         "kind": "listen_answer",
+         "label_zh": "回头看：听",
+         "prompt_zh": "听一听：听完回答三个问题。",
+         "prompt_pinyin": "Tīng yi tīng: Tīng wán huídá sān gè wèntí.",
+         "prompt_en": "Listen, then answer the three questions. This looks back over the last three units.",
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "response_ui": "none",
+         "script_zh": "墨尔本现在是冬天，北京正好是夏天。昨天晚上，我和北京的奶奶视频，她给我讲了一个故事。后来，妈妈说手机用得太久了，让我休息眼睛。",
+         "questions_zh": [
+          "北京现在是什么季节？",
+          "奶奶给他做了什么？",
+          "妈妈为什么让他休息眼睛？"
+         ],
+         "answer": [
+          "是夏天。",
+          "给他讲了一个故事。",
+          "因为手机用得太久了。"
+         ]
+        },
+        {
+         "n": 25,
+         "kind": "speak",
+         "label_zh": "回头看：说",
+         "prompt_zh": "说一说：用三句话给同学讲一个第五课的故事。听的同学问一个问题，你回答。",
+         "prompt_pinyin": "Shuō yi shuō: Yòng sān jù huà gěi tóngxué jiǎng yí gè dì-wǔ kè de gùshi. Tīng de tóngxué wèn yí gè wèntí, nǐ huídá.",
+         "prompt_en": "Retell one story from Unit 5 in three sentences. Your listener asks one question and you answer it.",
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说",
+         "response_ui": "none",
+         "answer": [
+          "这个故事讲的是牛郎和织女。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
+        },
+        {
+         "n": 26,
+         "kind": "write_sentence",
+         "label_zh": "回头看：写",
+         "prompt_zh": "写一写：中国和澳大利亚有什么一样？有什么不一样？各写一句，再写一句你喜欢哪儿，为什么。",
+         "prompt_pinyin": "Xiě yi xiě: Zhōngguó hé Àodàlìyà yǒu shénme yíyàng? Yǒu shénme bù yíyàng? Gè xiě yí jù, zài xiě yí jù nǐ xǐhuan nǎr, wèishénme.",
+         "prompt_en": "Write one thing China and Australia share, one difference, and which you like and why.",
+         "stream": "core",
+         "purpose": "WS",
+         "skill": "读写",
+         "response_ui": "grid",
+         "answer": [
+          "中国和澳大利亚一样，都很大。",
+          "澳大利亚人口没有中国那么多。",
+          "我喜欢澳大利亚，因为我的家在这里。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },

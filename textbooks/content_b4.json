@@ -5589,15 +5589,20 @@
        "recycle_words": [
         "希望",
         "愿意",
+        "梦想",
         "大学",
+        "目标",
+        "实现",
         "真实",
         "一定",
+        "一步一步",
         "工作",
         "以后",
         "别人",
         "同意",
         "发现",
         "名字",
+        "看清",
         "打算",
         "好处",
         "主意",
@@ -5609,6 +5614,7 @@
         "明星",
         "真的",
         "假新闻",
+        "转发",
         "原来",
         "原因"
        ],
@@ -5628,9 +5634,15 @@
         "",
         "",
         "",
+        "kànqīng",
+        "",
+        "",
+        "",
+        "",
         "",
         "",
         "lùyīn",
+        "",
         "",
         "",
         "",
@@ -7443,6 +7455,70 @@
           "不要问他为什么，因为大家都应该尊重每一个人。"
          ],
          "response_ui": "blank"
+        },
+        {
+         "n": 22,
+         "kind": "listen_answer",
+         "label_zh": "回头看：听",
+         "prompt_zh": "听一听：听完回答三个问题。",
+         "prompt_pinyin": "Tīng yi tīng: Tīng wán huídá sān gè wèntí.",
+         "prompt_en": "Listen, then answer the three questions. This looks back over the last three units.",
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "response_ui": "none",
+         "script_zh": "小红说：我的梦想是当记者。现在我每天看新闻，可是看到网上的新闻，我不急着转发。我认为，快的新闻不一定是真的，这个问题值得大家认真讨论。",
+         "questions_zh": [
+          "小红的梦想是什么？",
+          "看到网上的新闻，她急着转发吗？",
+          "她认为什么问题值得讨论？"
+         ],
+         "answer": [
+          "当记者。",
+          "不急着转发。",
+          "快的新闻不一定是真的。"
+         ]
+        },
+        {
+         "n": 23,
+         "kind": "speak",
+         "label_zh": "回头看：说",
+         "prompt_zh": "说一说：你同意“快的新闻不一定是真的”吗？用“我认为……，因为……”说两句，再听听同学的看法。",
+         "prompt_pinyin": "Shuō yi shuō: Nǐ tóngyì “kuài de xīnwén bù yídìng shì zhēnde” ma? Yòng “wǒ rènwéi ……, yīnwèi ……” shuō liǎng jù, zài tīng tīng tóngxué de kànfǎ.",
+         "prompt_en": "Do you agree that fast news is not always true? Say two sentences with 我认为……因为……, then hear your classmate’s view.",
+         "stream": "core",
+         "purpose": "SP",
+         "skill": "听说",
+         "response_ui": "none",
+         "answer": [
+          "我认为快的新闻不一定是真的，因为写的人可能没有看清楚。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
+        },
+        {
+         "n": 24,
+         "kind": "write_sentence",
+         "label_zh": "回头看：写",
+         "prompt_zh": "写一写：为了实现一个目标，这个月你打算做什么？写四句，用一次“如果……就……”。",
+         "prompt_pinyin": "Xiě yi xiě: Wèile shíxiàn yí gè mùbiāo, zhège yuè nǐ dǎsuàn zuò shénme? Xiě sì jù, yòng yí cì “rúguǒ …… jiù ……”.",
+         "prompt_en": "Write four sentences about what you plan to do this month towards a goal. Use 如果……就…… once.",
+         "stream": "core",
+         "purpose": "WS",
+         "skill": "读写",
+         "response_ui": "grid",
+         "answer": [
+          "我的目标是说好中文。",
+          "如果有时间，我就天天练习。",
+          "这个月我每天读一课。",
+          "一步一步，我一定能做到。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
@@ -13000,10 +13076,12 @@
         "别人",
         "同意",
         "名字",
+        "书店",
         "饭馆",
         "选课",
         "而是",
         "打算",
+        "好处",
         "年级",
         "报纸",
         "杂志",
@@ -13025,6 +13103,7 @@
         "提出",
         "文化",
         "汉字",
+        "汉语",
         "墨尔本",
         "金矿",
         "华人",
@@ -13033,6 +13112,7 @@
         "练习",
         "找工作",
         "周末",
+        "经验",
         "面试",
         "简历",
         "简单",
@@ -13041,13 +13121,18 @@
         "认真",
         "生活",
         "开始",
-        "没关系"
+        "没关系",
+        "整理",
+        "积累"
        ],
        "recycle_pinyin": [
         "",
         "",
         "",
         "bìyè",
+        "",
+        "",
+        "",
         "",
         "",
         "",
@@ -13099,8 +13184,11 @@
         "",
         "",
         "",
+        "",
         "kāishǐ",
-        ""
+        "",
+        "",
+        "jīlěi"
        ],
        "recognise_chars": [
         "招",
@@ -14842,6 +14930,70 @@
           "两个名字都喜欢。"
          ],
          "response_ui": "blank"
+        },
+        {
+         "n": 23,
+         "kind": "listen_answer",
+         "label_zh": "回头看：听",
+         "prompt_zh": "听一听：听完回答三个问题。",
+         "prompt_pinyin": "Tīng yi tīng: Tīng wán huídá sān gè wèntí.",
+         "prompt_en": "Listen, then answer the three questions. This looks back over the last three units.",
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "response_ui": "none",
+         "script_zh": "明明现在在一家书店工作。他说，在书店工作，既能练习说中文，又能积累经验。过年的时候，他们家里仍然说汉语，吃饺子。",
+         "questions_zh": [
+          "明明在哪儿工作？",
+          "在那儿工作有什么好处？",
+          "过年的时候他们家做什么？"
+         ],
+         "answer": [
+          "在一家书店工作。",
+          "既能练习说中文，又能积累经验。",
+          "说汉语，吃饺子。"
+         ]
+        },
+        {
+         "n": 24,
+         "kind": "ask_answer",
+         "label_zh": "回头看：说",
+         "prompt_zh": "问一问：问同学：你家里有什么从前传下来的东西或者习惯？你为什么喜欢它？记下来，告诉大家。",
+         "prompt_pinyin": "Wèn yi wèn: Wèn tóngxué: Nǐ jiā lǐ yǒu shénme cóngqián chuán xiàlai de dōngxi huòzhě xíguàn? Nǐ wèishénme xǐhuan tā? Jì xiàlai, gàosu dàjiā.",
+         "prompt_en": "Ask a classmate about something or a custom handed down in their family and why they like it. Note it and tell the class.",
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none",
+         "answer": [
+          "他家过年一定吃饺子。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
+        },
+        {
+         "n": 25,
+         "kind": "write_sentence",
+         "label_zh": "回头看：写",
+         "prompt_zh": "写一写：申请工作以前要做什么？工作的时候为什么要会和别人沟通？写四句。",
+         "prompt_pinyin": "Xiě yi xiě: Shēnqǐng gōngzuò yǐqián yào zuò shénme? Gōngzuò de shíhou wèishénme yào huì hé biéren gōutōng? Xiě sì jù.",
+         "prompt_en": "Write four sentences: what to do before applying for a job, and why talking things through matters at work.",
+         "stream": "core",
+         "purpose": "WS",
+         "skill": "读写",
+         "response_ui": "grid",
+         "answer": [
+          "申请工作以前，要先整理简历。",
+          "还要想一想自己会做什么。",
+          "工作的时候常常要和别人一起做事。",
+          "会沟通，事情才做得好。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
