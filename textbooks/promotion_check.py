@@ -18,7 +18,8 @@
       example sentences, speaking and say models)
   P8  a recognise character is used in no exercise of its unit
   P9  a recognise character is met only once in its unit outside the character list and word list
-  P10 a recognise character does not come back in the review of two later units
+  P10 a recognise character does not come back in two later units (their review, or their 必写 cards:
+       writing it later counts, John, 31 Dec 2026)
   P13 a must_know word has a character that is taught only in a later book with no named
       outcome (late_outcomes), or a must_know
       word of round 9 was dropped although its characters could have been taught (must_know_kept)
@@ -181,6 +182,7 @@ def check(books=(1, 2, 3, 4), T=None):
     seq = [(b, u.n) for b in (1, 2, 3, 4) for u in allu[b]]
     review = {(b, u.n): set((u.B.get('review') or {}).get('recognise_chars') or []) | set((u.B.get('review') or {}).get('read_chars') or [])
               for b in allu for u in allu[b]}
+    written = {(b, u.n): {x['character'] for x in u.B['characters_core']['cards']} for b in allu for u in allu[b]}
     for b in books:
         units = allu[b]
         for u in units:
@@ -206,11 +208,11 @@ def check(books=(1, 2, 3, 4), T=None):
                     F('P9', w, f'{c}: met only {u.sentences.count(c) + n_ex} time(s) outside the lists')
                 k = seq.index((b, u.n))
                 later = seq[k + 1:]
-                back = sum(1 for y in later if c in review[y])
+                back = comes_back(c, later, review, written)
                 if len(later) < 3:                     # the last units also come back in the book's own review
                     back += c in (docs[b]['bands'][0]['back_matter']['review']['blocks'][0].get('recognise_chars') or [])
                 if back < min(2, len(later) + 1):
-                    F('P10', w, f'{c}: comes back in the review of {back} later unit(s)')
+                    F('P10', w, f'{c}: comes back in {back} later unit(s), in review or to write')
             for x in u.B['characters_core'].get('recognise_cards') or []:
                 if not x['word']:
                     continue
@@ -272,6 +274,11 @@ def cn(n):
     return CN[n // 100] + '百' + ('' if not r else ('零' + CN[r] if r < 10 else (('一' if r < 20 else '') + cn(r))))
 
 
+def comes_back(c, later, review, written):
+    """How many later units bring the character back: in their review, or by teaching everyone to write it."""
+    return sum(1 for y in later if c in review[y] or c in written[y])
+
+
 def typed_numbers(doc, b, units):
     """The front matter states how many characters a book has to recognise; the number is the schedule's."""
     fm = doc['bands'][0]['front_matter']
@@ -294,6 +301,8 @@ def selftest():
     assert '明' not in s and '红' not in s and '妈' not in s and '林' not in s, s
     assert '按' not in clean('按次序排一排。', 2, 1, True)
     assert cn(16) == '十六' and cn(120) == '一百二十' and cn(112) == '一百一十二' and cn(96) == '九十六'
+    rv, wr = {1: {'向'}, 2: set(), 3: set()}, {1: set(), 2: set(), 3: {'向'}}
+    assert comes_back('向', [1, 2, 3], rv, wr) == 2 and comes_back('向', [2], rv, wr) == 0
     print('selftest ok')
 
 
