@@ -2282,7 +2282,7 @@
           "zh": "年、月、日、星期、上午或者下午、几点：大的在前面，小的在后面。",
           "en": "Year, month, day, weekday, 上午 or 下午, hour: big before small. Writing 2027年3月6日 with numerals is also correct; 日 is the written form of 号."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "ME",
          "skill": "读写",
          "response_ui": "blank"
@@ -2330,7 +2330,7 @@
           "zh": "一刻钟是十五分钟。七点半，加一刻钟，再加一刻钟，加半个小时，是八点半。走回家要半个小时，再走到学校又要半个小时，所以是九点半。读完以后，可以问一问：今天晚上睡觉以前，文文可以先做什么？",
           "en": "一刻钟 is 15 minutes. 7:30 + a quarter of an hour + a quarter of an hour + half an hour = 8:30. Home again takes half an hour and back to school another half, so 9:30. 留在家里 means left behind at home. If there is time, ask what Wenwen could do tonight before bed so that it does not happen again."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "UR",
          "skill": "读写",
          "response_ui": "blank",
@@ -2609,6 +2609,44 @@
           "zh": "答案可以不一样。",
           "en": "Sample answers."
          }
+        }
+       ],
+       "sections": [
+        {
+         "before": 1,
+         "zh": "听一听",
+         "pinyin": "Tīng yi tīng",
+         "en": "Listen"
+        },
+        {
+         "before": 3,
+         "zh": "读一读：字和词",
+         "pinyin": "Dú yi dú: zì hé cí",
+         "en": "Read characters and words"
+        },
+        {
+         "before": 7,
+         "zh": "读一读：短文和句子",
+         "pinyin": "Dú yi dú: duǎnwén hé jùzi",
+         "en": "Read passages and sentences"
+        },
+        {
+         "before": 12,
+         "zh": "听一听，读一读",
+         "pinyin": "Tīng yi tīng, dú yi dú",
+         "en": "Listen and read"
+        },
+        {
+         "before": 16,
+         "zh": "问一问，写一写",
+         "pinyin": "Wèn yi wèn, xiě yi xiě",
+         "en": "Ask, then write"
+        },
+        {
+         "before": 20,
+         "zh": "说一说",
+         "pinyin": "Shuō yi shuō",
+         "en": "Talk"
         }
        ]
       },
@@ -3328,6 +3366,7 @@
       "班",
       "田",
       "电",
+      "短",
       "确",
       "示",
       "种",
@@ -4937,7 +4976,7 @@
           "zh": "先放上面一排左边和右边的书，再放中间的，最后放下面一排。第3小题的书没有提示，别的书都放好了，就知道它在哪儿。放好以后，请学生把六个书名读一遍。",
           "en": "C and B take the two ends of the top row, so E goes between them; then A under E, and F to the left of A. No clue names D (小鸟说的话): it takes the last empty place. Afterwards children read the six titles aloud from top left to bottom right."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "UR",
          "skill": "读写",
          "response_ui": "none"
@@ -5330,7 +5369,7 @@
           "zh": "每个同学说一个好的地方，比如：“你的日期写对了。”",
           "en": "Each reader tells the writer one strength, e.g. 你的日期写对了 (you wrote the date correctly)."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "UR",
          "skill": "读写",
          "response_ui": "blank",
@@ -5433,6 +5472,44 @@
           "读"
          ],
          "pinyin_ok": true
+        }
+       ],
+       "sections": [
+        {
+         "before": 1,
+         "zh": "听一听",
+         "pinyin": "Tīng yi tīng",
+         "en": "Listen"
+        },
+        {
+         "before": 3,
+         "zh": "读一读：字和词",
+         "pinyin": "Dú yi dú: zì hé cí",
+         "en": "Read characters and words"
+        },
+        {
+         "before": 6,
+         "zh": "写一写",
+         "pinyin": "Xiě yi xiě",
+         "en": "Write"
+        },
+        {
+         "before": 10,
+         "zh": "读一读：短文和句子",
+         "pinyin": "Dú yi dú: duǎnwén hé jùzi",
+         "en": "Read passages and sentences"
+        },
+        {
+         "before": 12,
+         "zh": "听一听，问一问",
+         "pinyin": "Tīng yi tīng, wèn yi wèn",
+         "en": "Listen and ask"
+        },
+        {
+         "before": 17,
+         "zh": "写一写，说一说",
+         "pinyin": "Xiě yi xiě, shuō yi shuō",
+         "en": "Write, then talk"
         }
        ]
       },
@@ -8018,7 +8095,7 @@
           "zh": "春节在一月或者二月，中秋节在九月或者十月（农历八月十五）。",
           "en": "Spring Festival falls in January or February, Mid-Autumn in September or October (the 15th of the eighth lunar month). Why the seasons are opposite (the two halves of the earth) is read in the extension text 王老师的冬天; 立春 is in the culture box."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "DL",
          "skill": "读写",
          "questions_zh": [
@@ -8123,7 +8200,7 @@
           "zh": "老师先写好两张卡。A 卡：北京，晴天，零下五度；悉尼，晴天，三十度。B 卡：上海，下雨，八度；墨尔本，刮风，二十四度。",
           "en": "Write the two cards before the lesson. Card A: Beijing sunny, minus 5; Sydney sunny, 30. Card B: Shanghai rain, 8; Melbourne windy, 24. Partners compare charts at the end."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "SI",
          "skill": "听说",
          "response_ui": "none"
@@ -8397,6 +8474,44 @@
           "冷"
          ],
          "pinyin_ok": true
+        }
+       ],
+       "sections": [
+        {
+         "before": 1,
+         "zh": "读一读，听一听",
+         "pinyin": "Dú yi dú, tīng yi tīng",
+         "en": "Read and listen"
+        },
+        {
+         "before": 6,
+         "zh": "写一写",
+         "pinyin": "Xiě yi xiě",
+         "en": "Write"
+        },
+        {
+         "before": 11,
+         "zh": "读一读：短文和句子",
+         "pinyin": "Dú yi dú: duǎnwén hé jùzi",
+         "en": "Read passages and sentences"
+        },
+        {
+         "before": 16,
+         "zh": "听一听，说一说",
+         "pinyin": "Tīng yi tīng, shuō yi shuō",
+         "en": "Listen and talk"
+        },
+        {
+         "before": 20,
+         "zh": "写天气，报天气",
+         "pinyin": "Xiě tiānqì, bào tiānqì",
+         "en": "Write and report the weather"
+        },
+        {
+         "before": 26,
+         "zh": "回头看一看",
+         "pinyin": "Huítóu kàn yi kàn",
+         "en": "Looking back"
         }
        ]
       },
@@ -10667,7 +10782,7 @@
           "zh": "“扌”就是“手”，“𧾷”就是“足”，“氵”就是“水”。写了“跟”和“活”也对：“跟”有足字旁，“活”有三点水。",
           "en": "扌 is 手 (hand), 𧾷 is 足 (foot), 氵 is 水 (water), each written narrower on the left. 跟 is also right for 𧾷 and 活 for 氵; children read them in this unit but do not have to write them."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "RC",
          "skill": "读写",
          "response_ui": "blank",
@@ -10998,8 +11113,8 @@
          "n": 12,
          "kind": "ask_answer",
          "label_zh": "猜一猜我的运动",
-         "prompt_zh": "猜一猜：同学想一个运动，你问五个问题。",
-         "prompt_en": "Your partner thinks of a sport or activity. Ask up to five yes/no questions with V不V, then guess.",
+         "prompt_zh": "猜一猜：同学想一个运动，你问五个问题。猜完了，说一说：我喜欢……，也喜欢……。",
+         "prompt_en": "Your partner thinks of a sport or activity. Ask up to five yes/no questions with V不V, then guess. Then say two things you like: 我喜欢……，也喜欢…… (I like … and also …).",
          "questions_zh": [
           "要不要球？",
           "用不用手？",
@@ -11089,7 +11204,7 @@
           "zh": "答案可以不一样。小声说，别的人不能听到。每个人都当一次第一个人。",
           "en": "Sample exchange. Keep voices low so that C hears it only from B. Everyone starts once. Listen for 告诉我, 活动 and 次才学会."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "SP",
          "skill": "听说",
          "response_ui": "none"
@@ -11207,7 +11322,7 @@
           "zh": "答案可以不一样。墨尔本的公园，也可以说自己看到的。用“有人……，有人……”。",
           "en": "Sample answers with 有人……，有人…… (some people … others …), as in the text. For Melbourne, children may add what they have seen themselves."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "SI",
          "skill": "听说",
          "response_ui": "none"
@@ -11412,7 +11527,7 @@
          "prompt_zh": "问一问：问三个同学运动会上想做什么，记下来，再告诉大家。",
          "prompt_pinyin": "Wèn yi wèn: Wèn sān gè tóngxué yùndònghuì shàng xiǎng zuò shénme, jì xiàlai, zài gàosu dàjiā.",
          "prompt_en": "Ask three classmates what they would like to do at sports day, note it and tell the class.",
-         "stream": "L",
+         "stream": "core",
          "purpose": "SI",
          "skill": "听说",
          "response_ui": "none",
@@ -11424,6 +11539,44 @@
           "zh": "答案可以不一样。",
           "en": "Sample answers."
          }
+        }
+       ],
+       "sections": [
+        {
+         "before": 1,
+         "zh": "听一听",
+         "pinyin": "Tīng yi tīng",
+         "en": "Listen"
+        },
+        {
+         "before": 4,
+         "zh": "听一听，记一记",
+         "pinyin": "Tīng yi tīng, jì yi jì",
+         "en": "Listen and note down"
+        },
+        {
+         "before": 7,
+         "zh": "读一读",
+         "pinyin": "Dú yi dú",
+         "en": "Read"
+        },
+        {
+         "before": 12,
+         "zh": "猜一猜，说一说",
+         "pinyin": "Cāi yi cāi, shuō yi shuō",
+         "en": "Guess and talk"
+        },
+        {
+         "before": 15,
+         "zh": "写一写",
+         "pinyin": "Xiě yi xiě",
+         "en": "Write"
+        },
+        {
+         "before": 19,
+         "zh": "约一约",
+         "pinyin": "Yuē yì yuē",
+         "en": "Make a plan with a friend"
         }
        ]
       },
@@ -12179,7 +12332,6 @@
       "界",
       "登",
       "皮",
-      "短",
       "码",
       "秒",
       "筋",
@@ -12188,6 +12340,7 @@
       "类",
       "系",
       "累",
+      "约",
       "级",
       "绩",
       "网",
@@ -14041,7 +14194,7 @@
          "purpose": "UR",
          "skill": "读写",
          "response_ui": "blank",
-         "stream": "core",
+         "stream": "L",
          "must_write": [
           "地"
          ]
@@ -14211,7 +14364,7 @@
           "zh": "墨尔本的土地是库林国（Kulin Nation）的沃伦哲利乌依沃伦（Wurundjeri Woi-wurrung）人和布努隆／布恩沃伦（Bunurong／Boon Wurrung）人的。我们向过去和现在的长老表示敬意。",
           "en": "Melbourne is on the lands of the Wurundjeri Woi-wurrung and Bunurong / Boon Wurrung peoples of the Kulin Nation; our school in Casey is on Bunurong Country. Pay respect to Elders past and present. Bring a published map of the Aboriginal languages of Victoria (it is not printed here) and keep its credit line; do not invent Chinese names beyond those given here."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "MZ",
          "skill": "读写",
          "response_ui": "blank",
@@ -14505,6 +14658,50 @@
          },
          "must_write": [],
          "pinyin_ok": true
+        }
+       ],
+       "sections": [
+        {
+         "before": 1,
+         "zh": "听一听",
+         "pinyin": "Tīng yi tīng",
+         "en": "Listen"
+        },
+        {
+         "before": 4,
+         "zh": "听一听，画一画",
+         "pinyin": "Tīng yi tīng, huà yi huà",
+         "en": "Listen and draw"
+        },
+        {
+         "before": 6,
+         "zh": "写一写",
+         "pinyin": "Xiě yi xiě",
+         "en": "Write"
+        },
+        {
+         "before": 10,
+         "zh": "听一听，说一说",
+         "pinyin": "Tīng yi tīng, shuō yi shuō",
+         "en": "Listen and talk"
+        },
+        {
+         "before": 12,
+         "zh": "读一读",
+         "pinyin": "Dú yi dú",
+         "en": "Read"
+        },
+        {
+         "before": 15,
+         "zh": "问一问，说一说",
+         "pinyin": "Wèn yi wèn, shuō yi shuō",
+         "en": "Ask and talk"
+        },
+        {
+         "before": 18,
+         "zh": "画地图，写一写",
+         "pinyin": "Huà dìtú, xiě yi xiě",
+         "en": "Draw a map, then write"
         }
        ]
       },
@@ -15264,7 +15461,6 @@
       "满",
       "珀",
       "箭",
-      "约",
       "维",
       "草",
       "覀",
@@ -17075,7 +17271,7 @@
          "purpose": "FW",
          "skill": "读写",
          "response_ui": "none",
-         "stream": "core"
+         "stream": "L"
         },
         {
          "kind": "write_sentence",
@@ -17263,7 +17459,7 @@
           "zh": "中文买东西时常说“我要……”“我想买……”“给我来一个……”，都对，加上“请问”“谢谢”会更有礼貌。英文的 May I、Could I、Can I、have、please，中文都不用一个一个说。说的时候笑一笑，买好了说“谢谢”。",
           "en": "Not needed word for word: May I / Could I / Can I, have, please. 我想买…… and 给我来一个…… are right too. “May I … please?” becomes 我要……: in a Chinese shop this is usual and not rude, with a smile and 谢谢 at the end. Talk with the class about how a Chinese-speaking tourist might sound in a Melbourne shop, and why (teacher talk). 红包 and 讨价还价 are in the culture box."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "ME",
          "skill": "读写",
          "stem_en": [
@@ -17696,6 +17892,50 @@
           "要"
          ],
          "pinyin_ok": true
+        }
+       ],
+       "sections": [
+        {
+         "before": 1,
+         "zh": "读一读，听一听",
+         "pinyin": "Dú yi dú, tīng yi tīng",
+         "en": "Read and listen"
+        },
+        {
+         "before": 5,
+         "zh": "选一选，排一排",
+         "pinyin": "Xuǎn yi xuǎn, pái yi pái",
+         "en": "Choose and order"
+        },
+        {
+         "before": 8,
+         "zh": "写一写",
+         "pinyin": "Xiě yi xiě",
+         "en": "Write"
+        },
+        {
+         "before": 12,
+         "zh": "说一说，买一买",
+         "pinyin": "Shuō yi shuō, mǎi yì mǎi",
+         "en": "Talk and shop"
+        },
+        {
+         "before": 17,
+         "zh": "小市场",
+         "pinyin": "Xiǎo shìchǎng",
+         "en": "The little market"
+        },
+        {
+         "before": 22,
+         "zh": "听一听",
+         "pinyin": "Tīng yi tīng",
+         "en": "Listen"
+        },
+        {
+         "before": 26,
+         "zh": "回头看一看",
+         "pinyin": "Huítóu kàn yi kàn",
+         "en": "Looking back"
         }
        ]
       },
@@ -18605,6 +18845,7 @@
         "分钟",
         "树",
         "以后",
+        "号",
         "买",
         "东西",
         "钱",
@@ -18781,6 +19022,7 @@
         "fēnzhōng",
         "shù",
         "yǐhòu",
+        "hào",
         "mǎi",
         "dōngxi",
         "qián",
@@ -20258,7 +20500,7 @@
           "zh": "这是农历的日子，所以每年我们日历上的日子都不一样。五月初五、正月初一有“初”：农历每个月的前十天都这样说，从初一到初十；十五就不加“初”了。可以再问：八月初三是第几天？",
           "en": "These are lunar dates, so the calendar date moves every year. The 2027 dates are given; check the current year's on a calendar with the class. 五月初五 and 正月初一 have 初: the first ten days of a lunar month are said this way, 初一 to 初十, and the fifteenth is not. You can go on to ask which day 八月初三 is."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "RM",
          "skill": "读写",
          "response_ui": "none"
@@ -20446,7 +20688,7 @@
           "zh": "请学生说一说：哪几个字帮你猜到了？最后一个是字谜：“太阳”是“日”，“日”和“月”在一起，就是“明”。“与”就是“和”，“或甜或咸”就是“有的甜，有的咸”，写的时候常常这样用。学得快的学生，可以自己写一个灯谜。",
           "en": "Ask which words gave each answer away. The last riddle makes a character: the sun is 日, and 日 beside 月 is 明. 与 is the written word for 和; 或甜或咸 means 'some sweet, some savoury'. Quick finishers can write a riddle of their own for the class."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "FW",
          "skill": "读写",
          "response_ui": "none"
@@ -20719,7 +20961,7 @@
           "zh": "答案可以不一样。说故事的人用“从前”“后来”。",
           "en": "Sample retelling. Check that the narrator uses 从前 and 后来 and that the new ending is in Chinese."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "SP",
          "skill": "听说",
          "prompt_pinyin": "Yǎn yi yǎn: Xiān tīng lǎoshī jiǎng cháng'é de gùshi, zài fēn zǔ yòng zhǐ zuò jǐ gè xiǎo rén. Yí gè rén shuō “cóngqián …… hòulái ……”, zuìhòu huàn yí gè xīn de jié wěi.",
@@ -20922,7 +21164,7 @@
          "prompt_zh": "写一写：你们家过一个什么节？吃什么？写三句，用一次“过”。",
          "prompt_pinyin": "Xiě yi xiě: Nǐmen jiā guò yí gè shénme jié? Chī shénme? Xiě sān jù, yòng yí cì “guò”.",
          "prompt_en": "Which festival does your family keep, and what do you eat? Write three sentences and use 过 once.",
-         "stream": "L",
+         "stream": "core",
          "purpose": "WS",
          "skill": "读写",
          "response_ui": "grid",
@@ -20937,6 +21179,44 @@
          },
          "must_write": [],
          "pinyin_ok": true
+        }
+       ],
+       "sections": [
+        {
+         "before": 1,
+         "zh": "听一听",
+         "pinyin": "Tīng yi tīng",
+         "en": "Listen"
+        },
+        {
+         "before": 3,
+         "zh": "问号和“吗”",
+         "pinyin": "Wènhào hé “ma”",
+         "en": "Questions with 吗"
+        },
+        {
+         "before": 6,
+         "zh": "写一写",
+         "pinyin": "Xiě yi xiě",
+         "en": "Write"
+        },
+        {
+         "before": 11,
+         "zh": "听一听，读一读",
+         "pinyin": "Tīng yi tīng, dú yi dú",
+         "en": "Listen and read"
+        },
+        {
+         "before": 16,
+         "zh": "问一问，说一说",
+         "pinyin": "Wèn yi wèn, shuō yi shuō",
+         "en": "Ask and talk"
+        },
+        {
+         "before": 19,
+         "zh": "做海报，写一写",
+         "pinyin": "Zuò hǎibào, xiě yi xiě",
+         "en": "Make a poster and write"
         }
        ]
       },
@@ -23424,7 +23704,7 @@
           "zh": "老师先做好字卡和英文卡。中文：A 比 B ＋ 高。第一行看课文：小红比明明高。第二、第三行，两种次序都对（“昨天比今天冷”“我跑得比方方快”）。第三行也可以说“方方比我跑得快”。英文：A is taller than B。",
           "en": "Make the word cards and the English cards first. Chinese puts the describing word at the end, after 比 + B: 小红比明明高 (Xiaohong than Mingming tall). English puts it before \"than\". Row 1 follows the text: Xiaohong is taller. In rows 2 and 3 either order of the two people or days is correct, and in row 3 方方比我跑得快 is right as well."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "FG",
          "skill": "读写",
          "response_ui": "none"
@@ -23858,7 +24138,7 @@
           "zh": "这里的对话用的是第三张卡。老师听一听：哥哥有没有把哪一天、几点、做什么都告诉 Leo？接电话的人不能只说“他不在”，要问一问“你有什么事？”",
           "en": "Sample call for card 3. Listen for the relay: does the brother pass on the day, the time and the event? Whoever answers should not stop at 他不在; they ask 你有什么事？ On a real call many people say 喂 (wéi) first."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "SP",
          "skill": "听说",
          "response_ui": "none"
@@ -23916,7 +24196,7 @@
           "zh": "答案可以不一样。没有对不对，每个人的画像都不一样。",
           "en": "Sample labels. There is no right answer: every portrait is different. Respect every language a child names."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "DL",
          "skill": "读写",
          "response_ui": "blank",
@@ -24042,7 +24322,7 @@
          "prompt_zh": "填一填：用“帮、助、聪、明”填，每个字用一次。",
          "prompt_pinyin": "Tián yi tián: Yòng “bāng, zhù, cōng, míng” tián, měi gè zì yòng yí cì.",
          "prompt_en": "Fill each blank with one of the four 拓展 characters, using each once.",
-         "stream": "L",
+         "stream": "core",
          "purpose": "FW",
          "skill": "读写",
          "response_ui": "blank",
@@ -24125,6 +24405,50 @@
           "zh": "答案可以不一样。",
           "en": "Sample answers."
          }
+        }
+       ],
+       "sections": [
+        {
+         "before": 1,
+         "zh": "听一听，唱一唱",
+         "pinyin": "Tīng yi tīng, chàng yi chàng",
+         "en": "Listen and sing"
+        },
+        {
+         "before": 3,
+         "zh": "读一读：字和词",
+         "pinyin": "Dú yi dú: zì hé cí",
+         "en": "Read characters and words"
+        },
+        {
+         "before": 7,
+         "zh": "写一写",
+         "pinyin": "Xiě yi xiě",
+         "en": "Write"
+        },
+        {
+         "before": 11,
+         "zh": "听一听，说一说",
+         "pinyin": "Tīng yi tīng, shuō yi shuō",
+         "en": "Listen and talk"
+        },
+        {
+         "before": 16,
+         "zh": "写一写，演一演",
+         "pinyin": "Xiě yi xiě, yǎn yi yǎn",
+         "en": "Write and act"
+        },
+        {
+         "before": 20,
+         "zh": "写一写：我的朋友",
+         "pinyin": "Xiě yi xiě: wǒ de péngyou",
+         "en": "Write about a friend"
+        },
+        {
+         "before": 23,
+         "zh": "听一听",
+         "pinyin": "Tīng yi tīng",
+         "en": "Listen"
         }
        ]
       },
@@ -32012,6 +32336,7 @@
         "班",
         "田",
         "电",
+        "短",
         "确",
         "示",
         "种",
@@ -32131,6 +32456,7 @@
         "bān",
         "tián",
         "diàn",
+        "duǎn",
         "què",
         "shì",
         "zhǒng",
@@ -32481,7 +32807,6 @@
         "界",
         "登",
         "皮",
-        "短",
         "码",
         "秒",
         "筋",
@@ -32490,6 +32815,7 @@
         "类",
         "系",
         "累",
+        "约",
         "级",
         "绩",
         "网",
@@ -32550,7 +32876,6 @@
         "jiè",
         "dēng",
         "pí",
-        "duǎn",
         "mǎ",
         "miǎo",
         "jīn",
@@ -32559,6 +32884,7 @@
         "lèi",
         "xì",
         "lèi",
+        "yuē",
         "jí",
         "jì",
         "wǎng",
@@ -32611,7 +32937,6 @@
         "满",
         "珀",
         "箭",
-        "约",
         "维",
         "草",
         "覀",
@@ -32654,7 +32979,6 @@
         "mǎn",
         "pò",
         "jiàn",
-        "yuē",
         "wéi",
         "cǎo",
         "xī",

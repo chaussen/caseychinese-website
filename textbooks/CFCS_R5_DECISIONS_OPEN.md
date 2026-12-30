@@ -398,5 +398,14 @@ For John to confirm or change:
 - **recognise_schedule.json** has one dated `changes` entry: 162 characters added as read-only, 73 removed because they are now written. Book 4 units now list up to 23.
 - **Support characters** 24 lines of P4 wait for a person: the title 闯关小挑战, the tracing and test task words (描 顺 页, approved in Book 1), and the radicals printed on new cards (寸 户 矢 糸 耂 斤 曰 廴 欠 豕). John approved all 16 the same day (O78), and they are in support_approved.json.
 - **P10, 向 (B4U5), SIGNED (John, 31 Dec 2026: "Yes, count it", O79):** `promotion_check.py` now counts a later unit that teaches the character in its 必写 cards as bringing it back, as well as a review list. 拓展 cards don't count, because writing them is optional.
-- **Changed checks:** `instruction_check.py` lets standard prompts stand without a second verb (John's ruling 1B: 看笔顺, 看拼音, 照…, 看图，…). `level_marks_check.py` reads Book 1 only: Books 2 to 4 have the table's characters but not yet Book 1's layout (sections, 必学/拓展 marks, first two exercises), which waits with their page design.
+- **Changed checks:** `instruction_check.py` lets standard prompts stand without a second verb (John's ruling 1B: 看笔顺, 看拼音, 照…, 看图，…). `level_marks_check.py` was limited to Book 1 here; replaced the same day (next section).
 - Radical names added for 黑 色 非 里 户 母 自 香 and ten components (radical_names.json). New support readings only added; no curated reading changed.
+
+## 31 Dec 2026: John "Both, A first" (O80) — decisions below UNSIGNED
+
+- **Changed check:** `level_marks_check.py` reads all four books. In Books 2 to 4 these stay Book 1 only: M3 (at least six do-alone tasks), M5 (first two exercises with pictures; no unit is reordered), M7 and M9 (year/term words and "need not": every hit in Books 2 to 4 is story text, such as 十年级 in B4U1, or encouragement, such as 慢一点也没关系). M6 is printed as a note, not a failure: 24 key words or characters in Books 2 to 4 were never in any required exercise.
+- **Sentence patterns:** `level_marks.core_sentence_frames` in the 24 Book 2 to 4 unit files are new, written from each unit's 核心句型.
+- **拓展:** 5 or 6 a unit. Every listening exercise is 必学, including eight that were marked 拓展 before. Chosen by reading each task; not tried in class.
+- **Tests:** part 4 of the 24 Book 2 to 4 tests asks six questions about the 课文 in place of English matching. Book 1's tests are unchanged.
+- **Character notes:** 38 rewritten; the hand-typed lists of memory-aid cards are removed from the tagging notes (each card's `etymology.kind` is the record).
+- B2U4 exercise 12 now ends with 我喜欢……，也喜欢…… (the unit's sentence was in no exercise).

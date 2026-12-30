@@ -2,23 +2,23 @@
 """Levels and sections of the exercises: 必学, 拓展 (stream "L"; called 选做 below), what a child can do alone (solo, teacher page only)
 and the section headings (John, 29 and 30 Dec 2026, on versions 2 and 3 of the B1U4 trial).
 
-    python3 level_marks_check.py            # Book 1, the book already rebuilt to the new layout
+    python3 level_marks_check.py            # all four books (M3, M5, M7, M9: Book 1 only)
     python3 level_marks_check.py --selftest
 
   M1  at least four listening exercises, and every one of them is 必学
   M2  every 基础写 character is written, and every core sentence pattern used, in a 必学 exercise
       (the patterns: vcaa/units/bNuNN.json, level_marks.core_sentence_frames)
-  M3  Books 1-2: at least six exercises marked solo, and only kinds a child can do without the teacher or a partner
+  M3  Book 1: at least six exercises marked solo, and only kinds a child can do without the teacher or a partner
   M4  five to seven 选做 exercises; no 必学 exercise is built on a 选做 one (follows)
-  M5  Books 1-2: the first two exercises need no earlier characters: one heard and done, one matched to pictures (no
+  M5  Book 1: the first two exercises need no earlier characters: one heard and done, one matched to pictures (no
       match needed when the first already shows a picture for every choice)
-  M6  every character the class reads in this unit stands in the text or in a 必学 exercise, and every must-know
+  M6  (a note, not a failure, in Books 2-4: these words were never in an exercise) every character the class reads in this unit stands in the text or in a 必学 exercise, and every must-know
       word in a 必学 exercise
-  M7  no week, term or year level in the student text of the unit
+  M7  Book 1: no week, term or year level in the student text of the unit
   M8  the headings among the exercises (exercises.sections): each stands over two exercises or more, no two are alike,
       at most one exercise stands before the first; a heading that says 听 has a listening exercise and one that says 写
       a writing one, and none starts with a 选做 exercise
-  M9  no "you need not / it is fine not to" on the student pages of the unit: they say what a child can do
+  M9  Book 1: no "you need not / it is fine not to" on the student pages of the unit: they say what a child can do
 """
 import json
 import os
@@ -52,7 +52,7 @@ def pictured(name, item):
     return all(f'exercises item {item["n"]} option {o}' in have for o in item['options'])
 
 
-def check(name, u, frames):
+def check(name, u, frames, notes=None):
     B = {b['type']: b for b in u['blocks']}
     its = B['exercises']['items']
     must = [i for i in its if i.get('stream') != 'L']
@@ -76,7 +76,7 @@ def check(name, u, frames):
         if not any(re.search(f, s) for s in said):
             bad('M2', f'no 必学 exercise uses the pattern {f}')
     solo = [i for i in its if i.get('solo')]
-    if name[1] in '12' and len(solo) < 6:
+    if name[1] == '1' and len(solo) < 6:
         bad('M3', f'{len(solo)} exercises to do alone')
     for i in solo:
         # a writing item only as a 选做 one with its example printed (what a quick child does alone)
@@ -88,7 +88,7 @@ def check(name, u, frames):
     for i in must:
         if i.get('follows') in opt:
             bad('M4', f'exercise {i["n"]} is built on {i["follows"]}, which is 选做')
-    if name[1] in '12':
+    if name[1] == '1':      # Books 2-4 have no pictures yet, and no unit is reordered for this (John, 30 Dec)
         a, b = its[0], its[1]
         heard = a['kind'] == 'listen_point' and a['n'] not in opt
         seen = b['kind'] == 'match' and b.get('pairs') and all(p.get('icon') or p.get('pic') for p in b['pairs']) and b['n'] not in opt
@@ -97,13 +97,14 @@ def check(name, u, frames):
     met = '\n'.join(said) + flat(B['text'].get('paragraphs_zh')) + flat([x.get('line_zh') for x in B['text'].get('turns') or []])
     read = [c['character'] for t in ('characters_core', 'extension') for c in B[t].get('cards') or []]
     read += [c if isinstance(c, str) else c['character'] for c in B['characters_core'].get('recognise_row') or []]
+    gap = bad if name[1] == '1' or notes is None else lambda c, m: notes.append((c, name, m))
     for c in read:
         if c not in met:
-            bad('M6', f'{c} is read in no 必学 exercise and not in the text')
+            gap('M6', f'{c} is read in no 必学 exercise and not in the text')
     for w in B['vocabulary']['must_know']:
         if not any(w in s for s in said):
-            bad('M6', f'must-know word {w} stands in no 必学 exercise')
-    for b in u['blocks']:
+            gap('M6', f'must-know word {w} stands in no 必学 exercise')
+    for b in u['blocks'] if name[1] == '1' else []:      # M7, M9: in Books 2-4 the hits are story text; open for John
         for k, v in _student(b):
             if TIME.search(v):
                 bad('M7', f'{b["type"]}.{k}: {v[:40]}')
@@ -177,16 +178,17 @@ def main(argv):
     if '--selftest' in argv:
         selftest()
         return 0
-    # Book 1 only: Books 2-4 have the table's characters but not yet the rebuilt layout these rules describe
-    names = sorted(n for n in load('character_progression_v2.json').get('writing_table_v3', {}).get('units', {}) if n.startswith('B1'))
-    fails = []
+    names = sorted(load('character_progression_v2.json').get('writing_table_v3', {}).get('units', {}))
+    fails, notes = [], []
     for name in names:
         b, n = int(name[1]), int(name[3])
         u = load(f'content_b{b}.json')['bands'][0]['units'][n - 1]
-        fails += check(name, u, (load(f'vcaa/units/b{b}u{n:02d}.json').get('level_marks') or {}).get('core_sentence_frames'))
+        fails += check(name, u, (load(f'vcaa/units/b{b}u{n:02d}.json').get('level_marks') or {}).get('core_sentence_frames'), notes)
     for c, w, m in fails:
         print(f'FAIL {c} {w}: {m}')
-    print(f'level_marks_check: units {", ".join(names) or "none"}: {len(fails)} failure(s)')
+    for c, w, m in notes:
+        print(f'NOTE {c} {w}: {m}')
+    print(f'level_marks_check: units {", ".join(names) or "none"}: {len(fails)} failure(s), {len(notes)} note(s)')
     return 1 if fails else 0
 
 
