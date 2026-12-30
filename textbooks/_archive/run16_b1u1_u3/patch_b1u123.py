@@ -43,10 +43,10 @@ for u in UNITS[:5]:
                 OLD.setdefault(c['character'], c)
 
 # ---------------------------------------------------------------- order of the exercises, in OLD numbers (0 and 't' are new)
-ORDER = {1: [1, 2, 3, 8, 4, 5, 6, 7, 9, 10, 11, 13, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22],
+ORDER = {1: [1, 2, 3, 8, 4, 'r', 5, 6, 7, 9, 10, 11, 13, 'k', 12, 14, 15, 16, 17, 18, 19, 20, 21, 22],
          2: [1, 0, 2, 3, 6, 8, 4, 5, 7, 9, 10, 11, 12, 15, 14, 16, 21, 18, 19, 22, 13, 17, 20, 23],
          3: [1, 3, 2, 4, 5, 14, 11, 6, 12, 7, 8, 9, 10, 'w', 13, 15, 16, 17, 21, 18, 20, 19, 22, 23]}
-NEW = {n: {old: k for k, old in enumerate(o, 1) if old not in (0, 'w')} for n, o in ORDER.items()}
+NEW = {n: {old: k for k, old in enumerate(o, 1) if isinstance(old, int) and old} for n, o in ORDER.items()}
 
 CN = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二', '十三', '十四', '十五', '十六', '十七', '十八', '十九',
       '二十', '二十一', '二十二', '二十三', '二十四', '二十五']
@@ -108,7 +108,7 @@ def unit(n, new_items):
     for k in ('exercises', 'speaking', 'take_home', 'activity'):
         B[k].update(refs(B[k], m))
     items = {i['n']: i for i in B['exercises']['items']}
-    assert sorted(items) == sorted(x for x in ORDER[n] if x not in (0, 'w')), (n, sorted(items))
+    assert sorted(items) == sorted(x for x in ORDER[n] if isinstance(x, int) and x), (n, sorted(items))
     items.update(new_items)
     out = [dict(items[old], n=k) for k, old in enumerate(ORDER[n], 1)]
     for i in out:
@@ -189,7 +189,26 @@ def choice_write(chars, py, en, answer):
 
 
 # ================================================================ Unit 1
-u, B, E = unit(1, {})
+RADICAL = {'kind': 'find_radical', 'label_zh': '找一找单人旁', 'prompt_zh': '找一找有单人旁的字，圈出来。',
+           'prompt_pinyin': 'Zhǎo yi zhǎo yǒu dānrénpáng de zì, quān chūlai.',
+           'prompt_en': 'Which characters have 亻 on the left (单人旁)? Circle them.',
+           'options': ['你', '好', '们', '叫', '他', '她', '什', '我'],
+           'options_pinyin': ['nǐ', 'hǎo', 'men', 'jiào', 'tā', 'tā', 'shén', 'wǒ'],
+           'answer': ['你', '们', '他', '什'],
+           'answer_note': {'zh': '“亻”就是“人”。“她”的左边是“女”，不是“亻”：和“他”比一比。',
+                           'en': '亻 is 人, a person. 她 has 女 on the left, not 亻: compare it with 他.'},
+           'stream': 'core', 'purpose': 'RC', 'skill': '读写', 'response_ui': 'none'}
+ABOUT_ME = {'kind': 'write_sentence', 'label_zh': '是和不是', 'prompt_zh': '照第一句写两句话，说说你自己。第一句是例子。',
+            'prompt_pinyin': 'Zhào dì-yī jù xiě liǎng jù huà, shuōshuo nǐ zìjǐ. Dì-yī jù shì lìzi.',
+            'prompt_en': 'Write two sentences about yourself like the first one, which is the example: what you are and what you are not.',
+            'stem_zh': ['我不是老师。', '我是＿＿。', '我不是＿＿。'],
+            'stem_pinyin': ['Wǒ bú shì lǎoshī.', 'Wǒ shì ＿＿.', 'Wǒ bú shì ＿＿.'],
+            'model_first': True, 'answer': ['我不是老师。', '我是学生。', '我不是王老师。'],
+            'answer_note': {'zh': '“我”“是”“不”写汉字，别的词可以看着书抄，也可以写拼音。',
+                            'en': 'Write 我, 是 and 不 in characters; other words may be copied from the book or written in Pinyin.'},
+            'must_write': ['我', '是', '不'], 'pinyin_ok': True,
+            'stream': 'core', 'purpose': 'WS', 'skill': '读写', 'response_ui': 'grid'}
+u, B, E = unit(1, {'r': RADICAL, 'k': ABOUT_ME})
 # three to a row: the nine characters stay on one page (by eye)
 E[9].update(stem_zh=['你好我', '是叫人', '不再见'], answer=['你好我', '是叫人', '不再见'])
 E[17]['answer'] = ['她', '他', '她', '我']
