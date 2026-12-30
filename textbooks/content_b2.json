@@ -12737,6 +12737,7 @@
         "可是",
         "好看",
         "地",
+        "打",
         "游",
         "画",
         "玩",
@@ -12850,6 +12851,7 @@
         "kěshì",
         "hǎokàn",
         "dì",
+        "dǎ",
         "yóu",
         "huà",
         "wán",
@@ -14647,6 +14649,32 @@
          "skill": "读写",
          "follows": 19,
          "response_ui": "grid"
+        },
+        {
+         "n": 21,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：妈妈打电话请你买东西。老师读两遍。回答问题。",
+         "prompt_en": "Listen to Mum on the phone asking you to buy things. Your teacher reads it twice. Answer the questions.",
+         "script_zh": [
+          "你好，是我，妈妈。回家的时候，请你去市场买点东西。",
+          "买两斤苹果，一斤三块五，两斤一共七块。",
+          "再买一个西瓜。如果西瓜太贵了，就买香蕉。",
+          "我给了你二十块。买完以后，剩下的钱给我。"
+         ],
+         "questions_zh": [
+          "妈妈要你买几斤苹果？一共多少钱？",
+          "如果西瓜太贵了，买什么？",
+          "妈妈给了你多少钱？"
+         ],
+         "answer": [
+          "两斤苹果，一共七块。",
+          "买香蕉。",
+          "二十块。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },
@@ -19993,6 +20021,31 @@
          "skill": "读写",
          "follows": 20,
          "response_ui": "grid"
+        },
+        {
+         "n": 22,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：三个同学说自己的朋友。老师读两遍。回答问题。",
+         "prompt_en": "Listen to three classmates talking about a friend. Your teacher reads it twice. Answer the questions.",
+         "script_zh": [
+          "我的朋友很高，她很会打篮球，可是不会游泳。",
+          "我的朋友比我矮一点，他很会画画，常常帮我。",
+          "我的朋友很喜欢唱歌，星期六我们一起去唱歌。"
+         ],
+         "questions_zh": [
+          "第一个朋友什么做得好？什么做不好？",
+          "第二个朋友比说话的人高还是矮？",
+          "第三个朋友和说话的人星期六做什么？"
+         ],
+         "answer": [
+          "篮球打得好，游泳游得不好。",
+          "比说话的人矮一点。",
+          "一起去唱歌。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },

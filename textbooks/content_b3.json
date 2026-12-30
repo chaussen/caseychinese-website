@@ -7435,6 +7435,31 @@
          "purpose": "SP",
          "skill": "听说",
          "response_ui": "none"
+        },
+        {
+         "n": 23,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：火车站换了上车的门。老师读两遍。回答问题。",
+         "prompt_en": "Listen to a change of platform door at the railway station. Your teacher reads it twice. Answer the questions.",
+         "script_zh": [
+          "各位旅客请注意。去上海的火车，现在改在八号门上车。",
+          "开车时间没有改，还是下午两点十分。",
+          "要去上海的旅客，请到八号门。谢谢。"
+         ],
+         "questions_zh": [
+          "这个火车去哪儿？",
+          "现在在几号门上车？",
+          "开车时间改了没有？几点开？"
+         ],
+         "answer": [
+          "去上海。",
+          "八号门。",
+          "没有改，下午两点十分开。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },
@@ -14908,6 +14933,33 @@
          "purpose": "SP",
          "skill": "听说",
          "response_ui": "none"
+        },
+        {
+         "n": 23,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：爸爸和小东说看手机的时间。老师读两遍。回答问题。",
+         "prompt_en": "Listen to Dad and Xiaodong talk about phone time. Your teacher reads it twice. Answer the questions.",
+         "script_zh": [
+          "爸爸：小东，你今天看手机看了多长时间了？",
+          "小东：一个多小时。我在跟同学说话。",
+          "爸爸：手机用得太久，对眼睛不好。以后每天半个小时，好不好？",
+          "小东：星期六可以多一点吗？",
+          "爸爸：可以。星期六一个小时。"
+         ],
+         "questions_zh": [
+          "小东今天看手机多长时间了？他在做什么？",
+          "爸爸为什么不让他看太久？",
+          "最后说好了什么？"
+         ],
+         "answer": [
+          "一个多小时，在跟同学说话。",
+          "因为手机用得太久对眼睛不好。",
+          "每天半个小时，星期六一个小时。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },

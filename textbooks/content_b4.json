@@ -2394,6 +2394,32 @@
          "purpose": "WS",
          "skill": "读写",
          "response_ui": "grid"
+        },
+        {
+         "n": 21,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：高老师跟同学说怎么做计划。老师读两遍。用中文回答问题。",
+         "prompt_en": "Listen to Teacher Gao on making a plan. Your teacher reads it twice. Answer in Chinese.",
+         "script_zh": [
+          "很多同学告诉我，他们有一个很大的梦想。这很好。",
+          "可是只有梦想不够，还要有小计划。",
+          "比如，你想当医生，这个学期可以先做一件事：每个星期问一位医生一个问题，记下来。",
+          "计划可以改，不要怕改。"
+         ],
+         "questions_zh": [
+          "高老师说只有什么不够？",
+          "高老师举的例子是什么职业？这个学期可以先做什么？",
+          "计划可以不可以改？"
+         ],
+         "answer": [
+          "只有梦想不够，还要有小计划。",
+          "医生。每个星期问一位医生一个问题，记下来。",
+          "可以改。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },
@@ -2915,6 +2941,7 @@
      ],
      "s_support": [
       "专",
+      "举",
       "乎",
       "习",
       "亲",
@@ -4835,6 +4862,33 @@
          "purpose": "WT",
          "skill": "读写",
          "response_ui": "grid"
+        },
+        {
+         "n": 21,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：奶奶要转发一条消息，小红跟她说话。老师读两遍。用中文回答问题。",
+         "prompt_en": "Listen to Grandma about to forward a message and Xiaohong’s reply. Your teacher reads it twice. Answer in Chinese.",
+         "script_zh": [
+          "奶奶：小红，你看，手机上说，喝热水可以不生病。我要发给大家。",
+          "小红：奶奶，先别急着发。这是谁说的？",
+          "奶奶：上面没有写。",
+          "小红：没有写是谁说的，也没有时间，我们先查一查，好吗？",
+          "奶奶：好吧，查清楚了再发。"
+         ],
+         "questions_zh": [
+          "奶奶手机上的消息说了什么？",
+          "小红发现这条消息少了什么？",
+          "最后奶奶决定怎么做？"
+         ],
+         "answer": [
+          "说喝热水可以不生病。",
+          "没有写是谁说的，也没有时间。",
+          "查清楚了再发。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },
@@ -5342,7 +5396,6 @@
      "s_support": [
       "且",
       "丝",
-      "举",
       "乱",
       "争",
       "令",
@@ -7316,6 +7369,31 @@
          "purpose": "WT",
          "skill": "读写",
          "response_ui": "grid"
+        },
+        {
+         "n": 21,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：社区冰箱的负责人对新来的同学说话。老师读两遍。用中文回答问题。",
+         "prompt_en": "Listen to the person in charge of the community fridge briefing new helpers. Your teacher reads it twice. Answer in Chinese.",
+         "script_zh": [
+          "欢迎你们来帮忙。社区冰箱是大家的，谁需要，谁都可以拿。",
+          "放进来的东西，一定要写上日期。过期的东西不能放。",
+          "还有一点：看到有人来拿东西，不要问他为什么。每个人都应该被尊重。"
+         ],
+         "questions_zh": [
+          "社区冰箱里的东西谁可以拿？",
+          "放东西的时候要写上什么？",
+          "看到有人来拿东西，不要做什么？为什么？"
+         ],
+         "answer": [
+          "谁需要，谁都可以拿。",
+          "写上日期。",
+          "不要问他为什么，因为每个人都应该被尊重。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },
@@ -9750,6 +9828,32 @@
          "purpose": "WT",
          "skill": "读写",
          "response_ui": "grid"
+        },
+        {
+         "n": 20,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：爷爷说他第一次去唐人街。老师读两遍。用中文回答问题。",
+         "prompt_en": "Listen to Grandpa remembering his first visit to Chinatown. Your teacher reads it twice. Answer in Chinese.",
+         "script_zh": [
+          "我第一次去唐人街，是三十年以前。",
+          "那个时候，我不会说英文，心里很怕。",
+          "在唐人街，我看到中文的牌子，听到有人说中国话，一下子就不那么怕了。",
+          "现在我每个星期还去那儿买菜。"
+         ],
+         "questions_zh": [
+          "爷爷第一次去唐人街是什么时候？",
+          "那个时候他为什么怕？",
+          "什么让他不那么怕了？"
+         ],
+         "answer": [
+          "三十年以前。",
+          "因为他不会说英文。",
+          "看到中文的牌子，听到有人说中国话。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },
@@ -12128,6 +12232,32 @@
          "purpose": "WT",
          "skill": "读写",
          "response_ui": "grid"
+        },
+        {
+         "n": 20,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：陈店长给明明留言，说第一天上班的事。老师读两遍。用中文回答问题。",
+         "prompt_en": "Listen to Manager Chen’s message about Mingming’s first day. Your teacher reads it twice. Answer in Chinese.",
+         "script_zh": [
+          "明明，我是陈店长。欢迎你来书店工作。",
+          "你第一天上班是这个星期六，早上九点半到，不是十点。",
+          "请穿方便走路的鞋子。来了以后先找李姐，她会告诉你做什么。",
+          "如果有事不能来，请早一天打电话给我。"
+         ],
+         "questions_zh": [
+          "明明第一天上班是哪天？几点到？",
+          "来了以后先找谁？",
+          "如果不能来，要做什么？"
+         ],
+         "answer": [
+          "这个星期六，早上九点半到。",
+          "找李姐。",
+          "早一天打电话给陈店长。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },
@@ -14573,6 +14703,32 @@
          "purpose": "FC",
          "skill": "读写",
          "response_ui": "grid"
+        },
+        {
+         "n": 22,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：奶奶说安安的小名。老师读两遍。用中文回答问题。",
+         "prompt_en": "Listen to Grandma explaining An’an’s pet name. Your teacher reads it twice. Answer in Chinese.",
+         "script_zh": [
+          "安安小的时候，晚上常常不睡觉，我们都睡不好。",
+          "你爷爷说，叫他“安安”吧，希望他睡得安安静静的。",
+          "现在他长大了，在学校用英文名字，回家我们还是叫他安安。",
+          "他说，两个名字他都喜欢。"
+         ],
+         "questions_zh": [
+          "安安小的时候晚上怎么样？",
+          "爷爷为什么给他起这个小名？",
+          "现在安安喜欢哪个名字？"
+         ],
+         "answer": [
+          "晚上常常不睡觉，大家都睡不好。",
+          "希望他睡得安安静静的。",
+          "两个名字都喜欢。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },
@@ -16922,6 +17078,32 @@
          "purpose": "WT",
          "skill": "读写",
          "response_ui": "grid"
+        },
+        {
+         "n": 21,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：小文说一张画。老师读两遍。用中文回答问题。",
+         "prompt_en": "Listen to Xiaowen describing a painting. Your teacher reads it twice. Answer in Chinese.",
+         "script_zh": [
+          "这张画很简单：一条小船，一个老人，别的地方都是白的。",
+          "我第一次看的时候，觉得没有什么好看。",
+          "老师问我：白的地方是什么？我想，是水，也是天，还可能是很大的雾。",
+          "现在我很喜欢它，因为看画的人可以自己想。"
+         ],
+         "questions_zh": [
+          "画里有什么？",
+          "小文第一次看的时候觉得怎么样？",
+          "小文现在为什么喜欢这张画？"
+         ],
+         "answer": [
+          "一条小船，一个老人。",
+          "觉得没有什么好看。",
+          "因为看画的人可以自己想。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },
@@ -19334,6 +19516,32 @@
          "purpose": "WT",
          "skill": "读写",
          "response_ui": "grid"
+        },
+        {
+         "n": 21,
+         "kind": "listen_answer",
+         "purpose": "UL",
+         "skill": "听说",
+         "stream": "core",
+         "prompt_zh": "听一听：王老师听完一个同学的演讲以后说的话。老师读两遍。用中文回答问题。",
+         "prompt_en": "Listen to Teacher Wang’s feedback on a classmate’s talk. Your teacher reads it twice. Answer in Chinese.",
+         "script_zh": [
+          "你的开头很好，一个问题就让大家想听下去。",
+          "三个例子里，第二个最清楚，因为是你自己的事。",
+          "有一个地方可以改：结尾太快了。说最后一句以前，停一下，看着大家。",
+          "下次试一试，好不好？"
+         ],
+         "questions_zh": [
+          "王老师觉得开头怎么样？为什么？",
+          "哪一个例子最清楚？为什么？",
+          "结尾应该怎么改？"
+         ],
+         "answer": [
+          "很好，因为一个问题就让大家想听下去。",
+          "第二个，因为是那个同学自己的事。",
+          "说最后一句以前停一下，看着大家。"
+         ],
+         "response_ui": "blank"
         }
        ]
       },
@@ -26439,6 +26647,7 @@
        "unit": 1,
        "characters": [
         "专",
+        "举",
         "乎",
         "习",
         "亲",
@@ -26568,6 +26777,7 @@
        ],
        "pinyin": [
         "zhuān",
+        "jǔ",
         "hū",
         "xí",
         "qīn",
@@ -26701,7 +26911,6 @@
        "characters": [
         "且",
         "丝",
-        "举",
         "乱",
         "争",
         "令",
@@ -26799,7 +27008,6 @@
        "pinyin": [
         "qiě",
         "sī",
-        "jǔ",
         "luàn",
         "zhēng",
         "lìng",
