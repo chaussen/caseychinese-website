@@ -115,6 +115,7 @@ HEAD = {
     'activity': ('活动', 'Activity', 'people'),
     'speaking': ('说一说', 'Speaking', 'speech'),
     'i_can': ('这一课我会', 'What I Can Do Now', 'tickbox'),     # tick box, not the star (layout review 3, L9)
+    'self_check': ('升阶自查', 'Ready to Move Up?', 'tickbox'),
     'take_home': ('带回家', 'Take Home', 'house'),
     'extension': ('拓展', 'Going Further', 'stair'),
     'unit_test': ('闯关小挑战', 'Mini Challenge', 'pencil'),
@@ -3963,6 +3964,9 @@ def back_review(rv):
                        + f'<div class="vr-units">{units}</div><div class="cend"></div></div>')
         elif t == 'i_can':
             out.append('<div class="block ican2"><div class="cstart"></div>' + b_ican(b) + '<div class="cend"></div></div>')      # two columns: no near-empty last page (DB-07)
+        elif t == 'self_check':
+            out.append('<div class="block ican2"><div class="cstart"></div>' + header('self_check', kept=False)
+                       + ican_box(b, 'selfcheck', 'ican-free') + note + '<div class="cend"></div></div>')
     out.append('</section>')
     return '\n'.join(out)
 

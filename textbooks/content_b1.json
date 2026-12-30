@@ -6112,6 +6112,11 @@
          "pinyin": "Wǒ huì shuō bàba, māma, gēge, jiějie, dìdi, mèimei, yéye, nǎinai."
         },
         {
+         "zh": "我能听出别人说家里有几口人，有谁。",
+         "en": "I can understand who is in someone's family and how many.",
+         "pinyin": "Wǒ néng tīng chū biéren shuō jiā lǐ yǒu jǐ kǒu rén, yǒu shéi."
+        },
+        {
          "zh": "我会说“我家有＿口人”。",
          "en": "I can say how many people there are in my family.",
          "pinyin": "Wǒ huì shuō “wǒ jiā yǒu ＿ kǒu rén”."
@@ -16385,6 +16390,11 @@
          "pinyin": "Wǒ huì shuō xiǎogǒu de jiàoshēng: Zhōngwén shì “wāngwāng”, Yīngwén shì woof."
         },
         {
+         "zh": "我能听出别人说的是哪个动物。",
+         "en": "I can tell which animal someone is talking about.",
+         "pinyin": "Wǒ néng tīng chū biéren shuō de shì nǎge dòngwù."
+        },
+        {
          "zh": "我会说“一只猫”“一条鱼”，也会说为什么用“条”。",
          "en": "I can say 一只猫 and 一条鱼, and explain 条.",
          "pinyin": "Wǒ huì shuō “yì zhī māo” “yì tiáo yú”, yě huì shuō wèishénme yòng “tiáo”."
@@ -26394,6 +26404,11 @@
          "pinyin": "Wǒ huì shuō Chūnjié de shíhou dàjiā zuò shénme: tiē chūnlián, guà dēnglong, gěi hóngbāo ……"
         },
         {
+         "zh": "我能听出别人家过年做什么。",
+         "en": "I can understand what someone's family does at New Year.",
+         "pinyin": "Wǒ néng tīng chū biéren jiā guònián zuò shénme."
+        },
+        {
          "zh": "我会用“您”给老人拜年，用两只手接红包。",
          "en": "I can say 新年好 to an older person with 您 and take a red packet with both hands.",
          "pinyin": "Wǒ huì yòng “nín” gěi lǎorén bàinián, yòng liǎng zhī shǒu jiē hóngbāo."
@@ -33582,8 +33597,8 @@
          "en": "Which unit did you like best? Say three sentences on why."
         },
         {
-         "zh": "你会写的字，比一年以前多了多少？找一找，写出十个你最喜欢的。",
-         "en": "How many more characters can you write than a year ago? Pick ten favourites and write them out."
+         "zh": "你会写的字，比读这本书以前多了多少？找一找，写出十个你最喜欢的。",
+         "en": "How many more characters can you write than before this book? Pick ten favourites and write them out."
         }
        ],
        "find_task": {
@@ -33656,8 +33671,8 @@
       },
       {
        "type": "character_recall",
-       "note_zh": "一课一课地看：核心的字（多数课七个，第三课十个），你写得出来吗？写不出来的，圈出来，再写五次。拓展的三个字，愿意写的可以一起写。",
-       "note_en": "Unit by unit: can you write the core characters (seven in most units, ten in Unit 3)? Circle any you cannot and write each five more times. The three extension characters are optional.",
+       "note_zh": "一课一课地看：必写字，你写得出来吗？写不出来的，圈出来，再写五次。拓展字，愿意写的可以一起写。",
+       "note_en": "Unit by unit: can you write the 必写字? Circle any you cannot and write each five more times. The 拓展字 are optional.",
        "rows": [
         {
          "unit": 1,
@@ -34279,6 +34294,10 @@
        "type": "i_can",
        "statements": [
         {
+         "zh": "简单的问题我听得出来：叫什么名字、家里几口人、爱吃什么。",
+         "en": "I can understand simple questions: your name, your family, what you like to eat."
+        },
+        {
          "zh": "我会说“你好”，也会说我叫什么。",
          "en": "I can say hello and give my name."
         },
@@ -34315,11 +34334,38 @@
          "en": "I can read this book's 123 recognition characters."
         },
         {
-         "zh": "我会写这一本书的五十九个字；做了拓展的，还会多二十四个。",
-         "en": "I can write this book's fifty-nine characters; with the extension work, twenty-four more."
+         "zh": "我会写这一本书的七十三个必写字；做了拓展的，还会多二十六个。",
+         "en": "I can write this book's 73 必写字; with the extension work, 26 more."
         }
        ],
        "closing_line_zh": "这一本书，我最喜欢的是："
+      },
+      {
+       "type": "self_check",
+       "statements": [
+        {
+         "zh": "听一听：老师问五个问题，我能回答四个。",
+         "en": "Listen: the teacher asks five questions and I understand four."
+        },
+        {
+         "zh": "说一说：我不看书，用五句话介绍我和我家。",
+         "en": "Speak: I introduce myself and my family in five sentences without the book."
+        },
+        {
+         "zh": "读一读：任选一课的课文，我读得出来。",
+         "en": "Read: I can read the text of any unit the teacher picks."
+        },
+        {
+         "zh": "写一写：老师念十个必写字，我写对八个。",
+         "en": "Write: the teacher says ten 必写字 and I write eight of them."
+        },
+        {
+         "zh": "认一认：老师指十个认读字，我认得八个。",
+         "en": "Know by sight: the teacher points to ten characters and I know eight."
+        }
+       ],
+       "note_zh": "做到四样，就可以上下一本书。没做到的那一样，先再练一练。",
+       "note_en": "With four of the five you are ready for the next book. Practise the one you missed first."
       }
      ]
     }

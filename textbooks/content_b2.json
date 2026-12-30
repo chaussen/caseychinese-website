@@ -22,7 +22,7 @@
      "paragraphs": [
       "亲爱的同学：你好，又见面了。这是你的第二本中文书。",
       "第一本书，你学会了写五十九个字，还认识了二十四个拓展字。这一本要新学写七十二个字，每课九个；每课的“拓展”里还有四个字，大家都读，想学的也可以试着写。",
-      "这一本比第一本长一点。第一本的课文是一百多个字，这一本是两百多个。你读得完——你已经比去年懂得多啦！",
+      "这一本比第一本长一点。第一本的课文是一百多个字，这一本是两百多个。你读得完——你已经比以前懂得多啦！",
       "书上还是有拼音：还没学过的字，都带拼音；学过的字，你自己读。忘了怎么读，就翻到前面找一找。",
       "这一本书里，明明和小红长大了一点。他们上学、出去玩、买东西、过节，还交了新朋友。他们做的事，你差不多都做过。",
       "八首诗都是古人写的，有的写水，有的写山，有的写月亮，最后一首写朋友。大声读上一两遍，慢慢就记住啦。",
@@ -77,11 +77,6 @@
       "zh": "拼音",
       "pinyin": "pīnyīn",
       "en": "Book 2 still prints pinyin under every paragraph of the 课文 and the 拓展阅读, and over every line of the poems. Everywhere else, a character you have not learned yet carries its pinyin wherever it is printed, and a character you have learned carries none."
-     },
-     {
-      "zh": "不会写的字，可以写拼音。",
-      "pinyin": "Bú huì xiě de zì, kěyǐ xiě pīnyīn.",
-      "en": "If you cannot write a character yet, write its Pinyin."
      },
      {
       "zh": "题目里的字",
@@ -2066,7 +2061,7 @@
          "kind": "speak",
          "label_zh": "回答奶奶",
          "prompt_zh": "说一说：第11题里，奶奶问了两个问题。现在你来回答奶奶，也说一说你的昨天和今天。同学做奶奶，听完以后，说一件听到的事。然后换一换。",
-         "prompt_pinyin": "Dì-11 tí lǐ, nǎinai wèn le liǎng gè wèntí. Xiànzài nǐ lái huídá nǎinai, yě shuō yi shuō nǐ de zuótiān hé jīntiān. Tóngxué zuò nǎinai, tīng wán yǐhòu, shuō yí jiàn tīng dào de shì. Ránhòu huàn yi huàn.",
+         "prompt_pinyin": "Shuō yi shuō: Dì 11 tí lǐ, nǎinai wèn le liǎng gè wèntí. Xiànzài nǐ lái huídá nǎinai, yě shuō yi shuō nǐ de zuótiān hé jīntiān. Tóngxué zuò nǎinai, tīng wán yǐhòu, shuō yí jiàn tīngdào de shì. Ránhòu huàn yi huàn.",
          "prompt_en": "In item 11 Grandma ended her message with two questions. Now answer her: tell her what time it is here and what you are doing. Then tell her what you have already done today and what you did yesterday. Your partner plays Grandma, listens, and tells you one thing they heard. Then swap.",
          "stem_zh": [
           "奶奶，您好！我是＿＿。",
@@ -2325,7 +2320,7 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "prompt_pinyin": "Názhe nǐ de shíjiānxiàn, gěi quánbān shuō 《Wǒ de Yì Tiān》, zài huídá yí gè tóngxué de wèntí.",
+         "prompt_pinyin": "Shuō yi shuō: Názhe nǐ de shíjiān xiàn, gěi quánbān shuō 《 wǒ de yì tiān 》, zài huídá yí gè tóngxué de wèntí.",
          "response_ui": "none"
         }
        ]
@@ -2380,6 +2375,11 @@
         {
          "zh": "我会说几点几分：六点半、八点四十五分、四点一刻、两点。",
          "en": "I can say a time to the minute."
+        },
+        {
+         "zh": "我能听出别人说几点钟。",
+         "en": "I can understand the time when someone says it.",
+         "pinyin": "Wǒ néng tīng chū biéren shuō jǐ diǎn zhōng."
         },
         {
          "zh": "我会说时间在前面、事情在后面：我七点半吃早饭。",
@@ -4275,7 +4275,7 @@
          "kind": "read_answer",
          "label_zh": "书架上的书",
          "prompt_zh": "读一读：王老师的书架有两排，每一排有三本书。每本书放在哪儿？写上 A 到 F。",
-         "prompt_pinyin": "Wáng lǎoshī de shūjià yǒu liǎng pái, měi yì pái yǒu sān běn shū. Dú yi dú, měi běn shū fàng zài nǎr? Xiě shàng A dào F.",
+         "prompt_pinyin": "Dú yi dú: Wáng lǎoshī de shūjià yǒu liǎng pái, měi yì pái yǒu sān běn shū. Měi běn shū fàng zài nǎr? Xiě shàng A dào F.",
          "prompt_en": "Ms Wang’s bookshelf has two rows with three books in each. Read the clues and write the letter of each book in its place. One book has no clue: where must it go?",
          "passages": [
           {
@@ -4507,7 +4507,7 @@
          "kind": "ask_answer",
          "label_zh": "这个时候说什么？",
          "prompt_zh": "说一说：一个同学读，一个同学回答：这个时候，你说什么？一个人读三个，然后换一换。六个都做好了，你们再想一个。",
-         "prompt_pinyin": "Yí gè tóngxué dú, yí gè tóngxué huídá: zhège shíhou, nǐ shuō shénme? Yí gè rén dú sān gè, ránhòu huàn yi huàn. Liù gè dōu zuò hǎo le, nǐmen zài xiǎng yí gè.",
+         "prompt_pinyin": "Shuō yi shuō: Yí gè tóngxué dú, yí gè tóngxué huídá: Zhège shíhou, nǐ shuō shénme? Yí gè rén dú sān gè, ránhòu huàn yi huàn. Liù gè dōu zuò hǎo le, nǐmen zài xiǎng yí gè.",
          "prompt_en": "One of you reads a situation aloud; the other says what they would say, in Chinese. Swap after three. When you have done all six, make up a seventh for another pair.",
          "questions_zh": [
           "老师说了一句话，你没听懂。",
@@ -4592,7 +4592,7 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "prompt_pinyin": "Zhào tíshì tián wán wǔ jù huà, xiàng xīn tóngxué jièshào wǒmen bān.",
+         "prompt_pinyin": "Tián yi tián: Zhào tíshì tián wán wǔ jù huà, xiàng xīn tóngxué jièshào wǒmen bān.",
          "response_ui": "grid"
         },
         {
@@ -4619,7 +4619,7 @@
          "purpose": "WT",
          "skill": "读写",
          "follows": 17,
-         "prompt_pinyin": "Yòng dì-17 tí de jùzi, gěi xīn tóngxué xiě yì zhāng tiáozi. Sì gè bùfen dōu yào yǒu: xiě gěi shéi, yào shuō de huà, nǐ de míngzi, rìqī.",
+         "prompt_pinyin": "Xiě yi xiě: Yòng dì 17 tí de jùzi, gěi xīn tóngxué xiě yì zhāng tiáozi. Sì gè bùfen dōu yào yǒu: Xiě gěi shéi, yào shuō de huà, nǐ de míngzi, rìqī.",
          "response_ui": "grid"
         },
         {
@@ -4727,6 +4727,11 @@
         {
          "zh": "我会说“到”，还会说“上课”“起立”“请坐”。",
          "en": "I can answer the roll and lead the start of a lesson."
+        },
+        {
+         "zh": "我能听出老师叫我做什么。",
+         "en": "I can understand what the teacher asks me to do.",
+         "pinyin": "Wǒ néng tīng chū lǎoshī jiào wǒ zuò shénme."
         },
         {
          "zh": "我会说我们班有几个同学，老师是谁，教室在哪儿。",
@@ -6711,7 +6716,7 @@
          "stream": "core",
          "purpose": "FG",
          "skill": "读写",
-         "prompt_pinyin": "Gǎi yi gǎi: qùdiào duōyú de “shì”; méiyǒu “hěn” de jùzi, jiāshàng “hěn”. Bǎ zhèngquè de jùzi xiě xiàlai.",
+         "prompt_pinyin": "Xiě yi xiě: Gǎi yi gǎi. Qù diào duō yú de “shì”; méiyǒu “hěn” de jùzi, jiā shàng “hěn”. Bǎ zhèng què de jùzi xiě xiàlai.",
          "response_ui": "grid"
         },
         {
@@ -6789,7 +6794,7 @@
          "kind": "read_answer",
          "label_zh": "谁的雨伞？",
          "prompt_zh": "读一读：放学了，外面下雨。四个人说了话，想一想：每个人的伞是什么样的？",
-         "prompt_pinyin": "Fàngxué le, wàimiàn xià yǔ. Dú yi dú sì gè rén shuō de huà, xiǎng yi xiǎng: měi gè rén de sǎn shì shénme yàng de?",
+         "prompt_pinyin": "Dú yi dú: Fàngxué le, wàimiàn xià yǔ. Sì gè rén shuō le huà, xiǎng yi xiǎng: Měi gè rén de sǎn shì shénmeyàng de?",
          "prompt_en": "Four umbrellas are waiting at the classroom door. Read what the four people say and work out whose is whose. Each person has one. Then answer the last question.",
          "stem_zh": [
           "门口的伞：大黑伞、大红伞、小红伞、小黄伞",
@@ -6965,7 +6970,7 @@
          "kind": "write_sentence",
          "label_zh": "怎么回答？",
          "prompt_zh": "写一写：三个同学在问你。读他们的话，给每个人写一句回答：做什么？为什么？",
-         "prompt_pinyin": "Sān gè tóngxué zài wèn nǐ. Dú yi dú tāmen de huà, gěi měi gè rén xiě yí jù huídá: zuò shénme? Wèishénme?",
+         "prompt_pinyin": "Xiě yi xiě: Sān gè tóngxué zài wèn nǐ. Dú tāmen de huà, gěi měi gè rén xiě yí jù huídá: Zuò shénme? Wèishénme?",
          "prompt_en": "Three classmates have sent you a question about the weather. Read each one and write one line back: say what to do and why.",
          "stem_zh": [
           "小红：“外面打雷了，还下大雨。我们出去走一走，好不好？”",
@@ -7059,7 +7064,7 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "prompt_pinyin": "Àn “jǐ yuè jǐ rì, xīngqī jǐ, tiānqì” de géshì, xiě sān tiān de tiānqì rìjì.",
+         "prompt_pinyin": "Xiě yi xiě: Àn “jǐ yuè jǐ rì, xīngqī jǐ, tiānqì” de gé shì, xiě sān tiān de tiānqì rì jì.",
          "response_ui": "grid"
         },
         {
@@ -7085,7 +7090,7 @@
          "stream": "core",
          "purpose": "WT",
          "skill": "读写",
-         "prompt_pinyin": "Cóng dì-12 tí de tiānqì biǎo lǐ xuǎn sān gè dìfang, xiě nǐ de tiānqì yùbào. Biǎo shàng xiě de shì míngtiān de tiānqì, nàme jīntiān shì jǐ yuè jǐ rì?",
+         "prompt_pinyin": "Xiě yi xiě: Cóng dì 12 tí de tiānqì biǎo lǐ xuǎn sān gè dìfang, xiě nǐ de tiānqì yùbào. Biǎo shàng xiě de shì míngtiān de tiānqì, nàme jīntiān shì jǐ yuè jǐ rì?",
          "response_ui": "grid"
         },
         {
@@ -7165,6 +7170,11 @@
         {
          "zh": "我会说今天的天气：晴天、下雨了、风很大、很冷、不冷不热。",
          "en": "I can say what the weather is like today."
+        },
+        {
+         "zh": "我能听出天气预报说的是什么天气。",
+         "en": "I can understand the weather in a forecast.",
+         "pinyin": "Wǒ néng tīng chū tiānqì yùbào shuō de shì shénme tiānqì."
         },
         {
          "zh": "我会看天气表，说哪里最热，哪里下雪。",
@@ -9397,7 +9407,7 @@
          "kind": "speak",
          "label_zh": "传一传",
          "prompt_zh": "说一说：三个人一组。第一个人小声说一种自己喜欢的活动，学了几次才学会。第二个人告诉第三个人，第三个人再说回来。说对了没有？换一个人先说，再来一次。",
-         "prompt_pinyin": "Sān gè rén yì zǔ. Dì-yī gè rén xiǎoshēng shuō yì zhǒng zìjǐ xǐhuan de huódòng, xué le jǐ cì cái xuéhuì. Dì-èr gè rén gàosu dì-sān gè rén, dì-sān gè rén zài shuō huílai. Shuōduì le méiyǒu? Huàn yí gè rén xiān shuō, zài lái yí cì.",
+         "prompt_pinyin": "Shuō yi shuō: Sān gè rén yì zǔ. Dì yí gè rén xiǎoshēng shuō yì zhǒng zìjǐ xǐhuan de huódòng, xué le jǐ cì cái xuéhuì. Dì èr gè rén gàosu dì sān gè rén, dì sān gè rén zài shuō huílái. Shuō duì le méiyǒu? Huàn yí gè rén xiān shuō, zài lái yí cì.",
          "prompt_en": "In threes, pass a message on. Tell B quietly about an activity you like and how many tries it took you. B tells C. C says it back to you. Has anything changed? Then swap.",
          "stem_zh": [
           "我最喜欢的活动是＿＿。我学了＿＿次才学会。",
@@ -9443,7 +9453,7 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "prompt_pinyin": "Kàn wǔshí mǐ pǎo de chéngjì, yòng “de” xiě sān jù. Qián liǎng jù tián yi tián; dì-sān jù zìjǐ xiě, yào yòng “bǐ”.",
+         "prompt_pinyin": "Xiě yi xiě: Kàn wǔshí mǐ pǎo de chéng jì, yòng “de” xiě sān jù. Qián liǎng jù tián yi tián; dì sān jù zìjǐ xiě, yào yòng “bǐ”.",
          "response_ui": "grid"
         },
         {
@@ -9467,7 +9477,7 @@
          "stream": "core",
          "purpose": "SI",
          "skill": "听说",
-         "prompt_pinyin": "Liǎng gè rén bèi duì bèi dǎ “diànhuà”: liú gè yán (shuō qīngchu: shéi, diànhuà, xīngqī jǐ, jǐ diǎn, zuò shénme). Tóngxué xiě xiàlai, zài dú gěi nǐ tīng.",
+         "prompt_pinyin": "Shuō yi shuō: Liǎng gè rén bèi duì bèi dǎ “diànhuà”: Liú gè yán (shuō qīngchu: Shéi, diànhuà, xīngqī jǐ, jǐ diǎn, zuò shénme). Tóngxué xiě xiàlai, zài dú gěi nǐ tīng.",
          "response_ui": "none"
         },
         {
@@ -11741,7 +11751,7 @@
          "kind": "read_answer",
          "label_zh": "五张画送给谁？",
          "prompt_zh": "读一读：新年到了，我画了五张画，要送给五个人。画的后面写着他们住的地方。每张画送给谁？",
-         "prompt_pinyin": "Xīnnián dào le, wǒ huà le wǔ zhāng huà, yào sòng gěi wǔ gè rén. Huà de hòumiàn xiězhe tāmen zhù de dìfang. Dú yi dú: měi zhāng huà sòng gěi shéi?",
+         "prompt_pinyin": "Dú yi dú: Xīnnián dào le, wǒ huà le wǔ zhāng huà, yào sòng gěi wǔ gè rén. Huà de hòumiàn xiězhe tāmen zhù de dìfang. Měi zhāng huà sòng gěi shéi?",
          "prompt_en": "I have made five New Year pictures to post, with an address on the back of each. Read about the five people, then the addresses. Who gets each picture? Then look at the addresses again: which comes first in Chinese, the big place or the small one?",
          "passages": [
           {
@@ -11826,7 +11836,7 @@
          "kind": "speak",
          "label_zh": "大楼还是房子？",
          "prompt_zh": "说一说：你们家要换新家了。一个人读新家一，一个人读新家二，你想住哪一个？",
-         "prompt_pinyin": "Nǐmen jiā yào huàn xīn jiā le. Yí gè rén dú xīn jiā yī, yí gè rén dú xīn jiā èr, zài shuō yi shuō: nǐ xiǎng zhù nǎ yí gè?",
+         "prompt_pinyin": "Shuō yi shuō: Nǐmen jiā yào huàn xīn jiā le. Yí gè rén dú xīn jiā yī, yí gè rén dú xīn jiā èr, nǐ xiǎng zhù nǎ yí gè?",
          "prompt_en": "Your family is moving, and there are two homes to choose from. Partner A reads out home 1, partner B reads out home 2. Then each say which one you would choose, one good thing about it and one thing that is not so good. You may disagree.",
          "stem_zh": [
           "新家一：在悉尼的大楼里，是八楼。离学校很近，走路五分钟就到。离公园很远，开车要半个小时。",
@@ -12188,6 +12198,11 @@
         {
          "zh": "我会说“学校在我家的北边”“大海离我家不远”。",
          "en": "I can say where places are and how far."
+        },
+        {
+         "zh": "我能听出往哪边走，什么在哪儿。",
+         "en": "I can understand which way to go and where things are.",
+         "pinyin": "Wǒ néng tīng chū wǎng nǎ biān zǒu, shénme zài nǎr."
         },
         {
          "zh": "我会看地图说怎么走：往前走、往左走、往右走，也会跟着同学说的走。",
@@ -14241,7 +14256,7 @@
          "kind": "choose",
          "label_zh": "去几楼？",
          "prompt_zh": "选一选：这个购物中心很大，楼上楼下卖的东西不一样。他们要去几楼？",
-         "prompt_pinyin": "Zhège gòuwù zhōngxīn hěn dà, lóu shàng lóu xià mài de dōngxi bù yíyàng. Dú yi dú, xuǎn yi xuǎn: tāmen yào qù jǐ lóu?",
+         "prompt_pinyin": "Xuǎn yi xuǎn: Zhège gòuwù zhōngxīn hěn dà, lóu shàng lóu xià mài de dōngxi bù yíyàng. Tāmen yào qù jǐ lóu?",
          "prompt_en": "This shopping centre has five floors. Read the sign, then read what each person needs. Which floor should they go to? Two of them go to the same floor.",
          "stem_zh": [
           "弟弟的鞋小了，要买一双新的。",
@@ -14302,7 +14317,7 @@
          "stream": "core",
          "purpose": "FG",
          "skill": "读写",
-         "prompt_pinyin": "Nǐ shì mài dōngxi de rén. Dú yi dú, tián yi tián: yígòng duōshao qián? Mǎi de rén gěi le duōshao? Zhǎo duōshao?",
+         "prompt_pinyin": "Tián yi tián: Nǐ shì mài dōngxi de rén. Yígòng duōshao qián? Mǎi de rén gěi le duōshao? Zhǎo duōshao?",
          "response_ui": "grid"
         },
         {
@@ -14374,7 +14389,7 @@
          "kind": "ask_answer",
          "label_zh": "购物车里有什么？",
          "prompt_zh": "猜一猜：两个人玩。一个人想好购物车里的一样东西，不说出来；一个人问一问。猜对了，再换。",
-         "prompt_pinyin": "Liǎng gè rén wán. Yí gè rén xiǎng hǎo gòuwùchē lǐ de yí yàng dōngxi, bù shuō chūlai; yí gè rén wèn yi wèn, cāi yi cāi. Cāi duì le, zài huàn.",
+         "prompt_pinyin": "Cāi yi cāi: Liǎng gè rén wán. Yí gè rén xiǎng hǎo gòuwùchē lǐ de yíyàng dōngxi, bù shuō chūlai; yí gè rén wèn yi wèn. Cāi duì le, zài huàn.",
          "prompt_en": "What is in the shopping trolley? Partner A reads the list aloud and secretly chooses one thing. Partner B asks which measure word it takes, then one more question, and guesses. Swap when the guess is right.",
          "questions_zh": [
           "购物车里有一样东西，是衣服、大衣、鞋、筷子、伞、椅子、书，还是本子？",
@@ -14685,6 +14700,11 @@
         {
          "zh": "我会说价钱：三块五；也会写：三元五角。",
          "en": "I can say and write a price."
+        },
+        {
+         "zh": "我能听出价钱。",
+         "en": "I can understand prices.",
+         "pinyin": "Wǒ néng tīng chū jiàqian."
         },
         {
          "zh": "我认得购物中心里的字：鞋店、衣服店、书店、一共、找钱。",
@@ -16826,7 +16846,7 @@
          "stream": "core",
          "purpose": "FG",
          "skill": "读写",
-         "prompt_pinyin": "Bǎ xiàmiàn de huà gǎichéng yòng “ma” de wènjù, zài xiě huídá.",
+         "prompt_pinyin": "Xiě yi xiě: Bǎ xiàmiàn de huà gǎi chéng yòng “ma” de wèn jù, zài xiě huídá.",
          "response_ui": "grid"
         },
         {
@@ -16834,7 +16854,7 @@
          "kind": "ask_answer",
          "label_zh": "你在做什么？",
          "prompt_zh": "演一演：看六张卡，选一张，不说话。同学用“吗”问三个问题，猜一猜是哪一张。",
-         "prompt_pinyin": "Dú liù zhāng kǎ, xuǎn yì zhāng, bù shuōhuà, yǎn yi yǎn. Tóngxué yòng “ma” wèn sān gè wèntí, cāi yi cāi shì nǎ yì zhāng.",
+         "prompt_pinyin": "Yǎn yi yǎn: Kàn liù zhāng kǎ, xuǎn yì zhāng, bù shuōhuà. Tóngxué yòng “ma” wèn sān gè wèntí, cāi yi cāi shì nǎ yì zhāng.",
          "prompt_en": "Festival mime. Read the six cards and choose one in secret. Act it without speaking and hold the pose. Your partner asks up to three 吗 questions, then guesses which card it is. Swap after each card.",
          "stem_zh": [
           "坐着吃月饼",
@@ -16909,7 +16929,7 @@
          "kind": "choose",
          "label_zh": "猜灯谜",
          "prompt_zh": "读一读：灯笼上写着六个灯谜，猜一猜，选一选。每个词用一次。",
-         "prompt_pinyin": "Dēnglong shang xiězhe liù gè dēngmí. Dú yi dú, cāi yi cāi, xuǎn yi xuǎn. Měi gè cí yòng yí cì.",
+         "prompt_pinyin": "Dú yi dú: Dēnglong shàng xiězhe liù gè dēngmí, cāi yi cāi, xuǎn yi xuǎn. Měi gè cí yòng yí cì.",
          "prompt_en": "Six riddles are written on the lanterns. Read each one and choose the answer. Use each word once. Careful: one answer is not a thing but a character!",
          "stem_zh": [
           "有时候圆，有时候不圆。太阳下山了，它就出来了。＿＿",
@@ -17157,7 +17177,7 @@
          "purpose": "SI",
          "skill": "听说",
          "response_ui": "none",
-         "prompt_pinyin": "Liǎng gè rén: yí gè rén hé shàng shū, wèn wǔ gè yǒu “ma” de wèntí; yí gè rén kànzhe dì-13 tí de hǎibào huídá. Zài huàn: wèn tóngxué jiā de jiérì."
+         "prompt_pinyin": "Wèn yi wèn: Liǎng gè rén: Yí gè rén hé shàng shū, wèn wǔ gè yǒu “ma” de wèntí; yí gè rén kànzhe dì 13 tí de hǎibào huídá. Zài huàn: Wèn tóngxué jiā de jiérì."
         },
         {
          "n": 16,
@@ -17206,7 +17226,7 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "prompt_pinyin": "Xiān tīng lǎoshī jiǎng Cháng’é de gùshi, zài fēnzǔ yòng zhǐ zuò jǐ gè xiǎorén, yǎn yi yǎn. Yí gè rén shuō “cóngqián …… hòulái ……”, zuìhòu huàn yí gè xīn de jiéwěi.",
+         "prompt_pinyin": "Yǎn yi yǎn: Xiān tīng lǎoshī jiǎng cháng'é de gùshi, zài fēn zǔ yòng zhǐ zuò jǐ gè xiǎo rén. Yí gè rén shuō “cóngqián …… hòulái ……”, zuìhòu huàn yí gè xīn de jié wěi.",
          "response_ui": "none"
         },
         {
@@ -17234,7 +17254,7 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "prompt_pinyin": "Zhào tíshì tián wán sì jù huà, bǐ yi bǐ Zhōngqiūjié hé nǐ jiā de jiérì.",
+         "prompt_pinyin": "Tián yi tián: Zhào tíshì tián wán sì jù huà, bǐ yi bǐ Zhōngqiūjié hé nǐ jiā de jiérì.",
          "response_ui": "grid"
         },
         {
@@ -17261,7 +17281,7 @@
          "purpose": "DL",
          "skill": "读写",
          "follows": 18,
-         "prompt_pinyin": "Yòng dì-18 tí de jùzi, zuò yì zhāng hǎibào (xiě míng míngzi, rìqī, chī de dōngxi, huódòng hé yìsi): yìbiān shì Zhōngguó de jiérì, yìbiān shì nǐ jiā de jiérì.",
+         "prompt_pinyin": "Huà yi huà: Yòng dì 18 tí de jùzi, zuò yì zhāng hǎibào (xiě ming míngzi, rìqī, chī de dōngxi, huódòng hé yìsi): Yì biān shì Zhōngguó de jiérì, yì biān shì nǐ jiā de jiérì.",
          "response_ui": "blank"
         },
         {
@@ -17368,6 +17388,11 @@
         {
          "zh": "我会说中秋节和端午节是哪一天，大家吃什么、做什么。",
          "en": "I can say when the two festivals are and what people eat and do."
+        },
+        {
+         "zh": "我能听出别人是在问问题，还是在说一件事。",
+         "en": "I can hear whether someone is asking or telling.",
+         "pinyin": "Wǒ néng tīng chū biéren shì zài wèn wèntí, háishi zài shuō yí jiàn shì."
         },
         {
          "zh": "我会读灯谜，认得“太阳”“孩子”“坐着”，还会猜。",
@@ -19475,7 +19500,7 @@
          "kind": "match",
          "label_zh": "谁能帮忙？",
          "prompt_zh": "连一连：教室后面有一块“帮忙板”。左边的同学想请人帮忙，谁能帮他？",
-         "prompt_pinyin": "Jiàoshì hòumiàn yǒu yí kuài “bāngmáng bǎn”. Zuǒbian de tóngxué xiǎng qǐng rén bāngmáng, shéi néng bāng tā? Lián yi lián.",
+         "prompt_pinyin": "Lián yi lián: Jiàoshì hòumiàn yǒu yí kuài “bāngmáng bǎn”. Zuǒbian de tóngxué xiǎng qǐng rén bāngmáng, shéi néng bāng tā?",
          "prompt_en": "There is a helping board at the back of the classroom. Each note on the left asks for help. Match it to the friend who can help.",
          "pairs": [
           {
@@ -19685,7 +19710,7 @@
          "kind": "read_answer",
          "label_zh": "哪一天有时间？",
          "prompt_zh": "读一读：明明和小红想一起打篮球。看他们放学以后做的事，回答问题。",
-         "prompt_pinyin": "Míngming hé Xiǎohóng xiǎng yìqǐ dǎ lánqiú. Dú yi dú tāmen fàngxué yǐhòu zuò de shì, huídá wèntí.",
+         "prompt_pinyin": "Dú yi dú: Míngming hé Xiǎohóng xiǎng yìqǐ dǎ lánqiú. Kàn tāmen fàngxué yǐhòu zuò de shì, huídá wèntí.",
          "prompt_en": "Mingming and Xiaohong want to play basketball together after school. Read what each has written down for the week and find a day.",
          "passages": [
           {
@@ -19811,7 +19836,7 @@
          "kind": "speak",
          "label_zh": "请他接电话",
          "prompt_zh": "演一演：三个人。小红打电话请 Leo 去看篮球赛，要说哪一天、几点。Leo 的哥哥接电话。哥哥选一张卡，看着卡回答。如果 Leo 不能来接电话，哥哥就告诉他小红说了什么，Leo 再给小红回话。再换人演，选另一张卡。",
-         "prompt_pinyin": "Sān gè rén yǎn yi yǎn. Xiǎohóng dǎ diànhuà qǐng Leo qù kàn lánqiú sài, yào shuō nǎ yì tiān, jǐ diǎn. Leo de gēge jiē diànhuà. Gēge xuǎn yì zhāng kǎ, kànzhe kǎ huídá. Rúguǒ Leo bù néng lái jiē diànhuà, gēge jiù gàosu tā Xiǎohóng shuō le shénme, Leo zài gěi Xiǎohóng huíhuà. Zài huàn rén yǎn, xuǎn lìng yì zhāng kǎ.",
+         "prompt_pinyin": "Yǎn yi yǎn: Sān gè rén. Xiǎohóng dǎ diànhuà qǐng Leo qù kàn lánqiú sài, yào shuō nǎ yì tiān, jǐ diǎn. Leo de gēge jiē diànhuà. Gēge xuǎn yì zhāng kǎ, kànzhe kǎ huídá. Rúguǒ Leo bù néng lái jiē diànhuà, gēge jiù gàosu tā Xiǎohóng shuō le shénme, Leo zài gěi Xiǎohóng huí huà. Zài huàn rén yǎn, xuǎn lìng yì zhāng kǎ.",
          "prompt_en": "Work in threes: Xiaohong, Leo and Leo's big brother. Xiaohong phones to invite Leo to a basketball match and says the day and the time. The brother answers; he picks one card in secret and replies to fit it. If Leo cannot come to the phone, the brother passes the message on, and Leo phones back. Swap parts and pick another card.",
          "stem_zh": [
           "卡一：Leo 在家，他自己来接。",
@@ -20021,6 +20046,11 @@
         {
          "zh": "我会问同学六个问题，也会再问一个：“真的吗？为什么？”",
          "en": "I can interview a partner and ask a follow-up question."
+        },
+        {
+         "zh": "我能听出别人介绍一个同学，知道说的是谁。",
+         "en": "I can follow a description of a classmate and know who is meant.",
+         "pinyin": "Wǒ néng tīng chū biéren jièshào yí gè tóngxué, zhīdào shuō de shì shéi."
         },
         {
          "zh": "我能读懂同学写的话：“谁能帮忙？”“我很忙。”“星期六有篮球赛。”",
@@ -28614,8 +28644,8 @@
          "en": "Which unit did you like best? Say three sentences on why."
         },
         {
-         "zh": "你会写的字，比一年以前多了多少？找一找，写出十个你最喜欢的。",
-         "en": "How many more characters can you write than a year ago? Pick ten favourites and write them out."
+         "zh": "你会写的字，比读这本书以前多了多少？找一找，写出十个你最喜欢的。",
+         "en": "How many more characters can you write than before this book? Pick ten favourites and write them out."
         }
        ],
        "find_task": {
@@ -28688,8 +28718,8 @@
       },
       {
        "type": "character_recall",
-       "note_zh": "一课一课地看：核心的九个字，你写得出来吗？写不出来的，圈出来，再写五次。拓展的四个字，愿意写的可以一起写。",
-       "note_en": "Unit by unit: can you write the nine core characters? Circle any you cannot and write each five more times. The four extension characters are optional.",
+       "note_zh": "一课一课地看：必写字，你写得出来吗？写不出来的，圈出来，再写五次。拓展字，愿意写的可以一起写。",
+       "note_en": "Unit by unit: can you write the 必写字? Circle any you cannot and write each five more times. The 拓展字 are optional.",
        "rows": [
         {
          "unit": 1,
@@ -29372,6 +29402,10 @@
        "type": "i_can",
        "statements": [
         {
+         "zh": "时间、天气、价钱和怎么走，我听得出来。",
+         "en": "I can understand times, the weather, prices and directions."
+        },
+        {
          "zh": "我会说我的一天：几点起床，几点上学，几点睡觉。",
          "en": "I can describe my day: when I get up, when I go to school and when I go to bed."
         },
@@ -29408,11 +29442,38 @@
          "en": "I can read this book's 105 recognition characters."
         },
         {
-         "zh": "我会写这一本书的七十二个字；做了拓展的，还会多三十二个。",
-         "en": "I can write this book's seventy-two characters; with the extension work, thirty-two more."
+         "zh": "我会写这一本书的七十二个必写字；做了拓展的，还会多三十二个。",
+         "en": "I can write this book's 72 必写字; with the extension work, 32 more."
         }
        ],
        "closing_line_zh": "这一本书，我最喜欢的是："
+      },
+      {
+       "type": "self_check",
+       "statements": [
+        {
+         "zh": "听一听：老师说时间、天气和价钱，我听一遍能记下来。",
+         "en": "Listen: I can understand and note times, weather and prices."
+        },
+        {
+         "zh": "说一说：我不看书，说一分钟“我的一天”。",
+         "en": "Speak: I talk about my day for one minute without the book."
+        },
+        {
+         "zh": "读一读：任选一课的课文，我读得出来，也说得出大意。",
+         "en": "Read: I can read any unit text and say what it is about."
+        },
+        {
+         "zh": "写一写：我用学过的字写五句话，说一个朋友。",
+         "en": "Write: I write five sentences about a friend with characters I know."
+        },
+        {
+         "zh": "认一认：老师指十个认读字，我认得八个。",
+         "en": "Know by sight: the teacher points to ten characters and I know eight."
+        }
+       ],
+       "note_zh": "做到四样，就可以上下一本书。没做到的那一样，先再练一练。",
+       "note_en": "With four of the five you are ready for the next book. Practise the one you missed first."
       }
      ]
     }

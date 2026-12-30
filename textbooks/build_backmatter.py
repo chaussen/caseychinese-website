@@ -487,14 +487,14 @@ REVIEW = {
      "en": "How many of the eight unit titles can you name? Name them, and say what each one was about."},
     {"zh": "这一本书里，哪一课你最喜欢？为什么？说三句话。",
      "en": "Which unit did you like best? Say three sentences on why."},
-    {"zh": "你会写的字，比一年以前多了多少？找一找，写出十个你最喜欢的。",
-     "en": "How many more characters can you write than a year ago? Pick ten favourites and write them out."}],
+    {"zh": "你会写的字，比读这本书以前多了多少？找一找，写出十个你最喜欢的。",
+     "en": "How many more characters can you write than before this book? Pick ten favourites and write them out."}],
   "find_task": {"zh": "在这一本书里找一找：哪一课的字，你写得最好？",
                 "en": "Look back through the book: which unit's characters do you write best?"},
   "recite_note_zh": "这一本书的八首，你会读几首？",
   "recite_note_en": "How many of the eight can you read aloud?",
-  "recall_note_zh": "一课一课地看：核心的字（多数课七个，第三课十个），你写得出来吗？写不出来的，圈出来，再写五次。拓展的三个字，愿意写的可以一起写。",
-  "recall_note_en": "Unit by unit: can you write the core characters (seven in most units, ten in Unit 3)? Circle any you cannot and write each five more times. The three extension characters are optional.",
+  "recall_note_zh": "一课一课地看：必写字，你写得出来吗？写不出来的，圈出来，再写五次。拓展字，愿意写的可以一起写。",
+  "recall_note_en": "Unit by unit: can you write the 必写字? Circle any you cannot and write each five more times. The 拓展字 are optional.",
   "i_can": [
     {"zh": "我会说“你好”，也会说我叫什么。", "en": "I can say hello and give my name."},
     {"zh": "我会说我家有几口人，都有谁。", "en": "I can say how many people are in my family and who they are."},
@@ -504,8 +504,7 @@ REVIEW = {
     {"zh": "我会说我最爱吃什么，最爱喝什么。", "en": "I can say what I most like to eat and drink."},
     {"zh": "我会说教室里有什么，也会说东西在哪里。",
      "en": "I can say what is in a classroom, and where things are."},
-    {"zh": "我会说我家过年做什么。", "en": "I can say what my family does at New Year."},
-    {"zh": "我会写这一本书的五十九个字；做了拓展的，还会多二十四个。", "en": "I can write this book's fifty-nine characters; with the extension work, twenty-four more."}],
+    {"zh": "我会说我家过年做什么。", "en": "I can say what my family does at New Year."}],
   "closing_line_zh": "这一本书，我最喜欢的是："},
  2: {
   "title_zh": "第二册 复习", "title_en": "Book 2 Review",
@@ -514,14 +513,14 @@ REVIEW = {
      "en": "How many of the eight unit titles can you name? Name them, and say what each one was about."},
     {"zh": "这一本书里，哪一课你最喜欢？为什么？说三句话。",
      "en": "Which unit did you like best? Say three sentences on why."},
-    {"zh": "你会写的字，比一年以前多了多少？找一找，写出十个你最喜欢的。",
-     "en": "How many more characters can you write than a year ago? Pick ten favourites and write them out."}],
+    {"zh": "你会写的字，比读这本书以前多了多少？找一找，写出十个你最喜欢的。",
+     "en": "How many more characters can you write than before this book? Pick ten favourites and write them out."}],
   "find_task": {"zh": "在这一本书里找一找：哪一课的字，你写得最好？",
                 "en": "Look back through the book: which unit's characters do you write best?"},
   "recite_note_zh": "这一本书的八首诗都是古人写的。你会读几首？",
   "recite_note_en": "All eight in this book are old poems. How many can you read aloud?",
-  "recall_note_zh": "一课一课地看：核心的九个字，你写得出来吗？写不出来的，圈出来，再写五次。拓展的四个字，愿意写的可以一起写。",
-  "recall_note_en": "Unit by unit: can you write the nine core characters? Circle any you cannot and write each five more times. The four extension characters are optional.",
+  "recall_note_zh": "一课一课地看：必写字，你写得出来吗？写不出来的，圈出来，再写五次。拓展字，愿意写的可以一起写。",
+  "recall_note_en": "Unit by unit: can you write the 必写字? Circle any you cannot and write each five more times. The 拓展字 are optional.",
   "i_can": [
     {"zh": "我会说我的一天：几点起床，几点上学，几点睡觉。",
      "en": "I can describe my day: when I get up, when I go to school and when I go to bed."},
@@ -538,9 +537,7 @@ REVIEW = {
     {"zh": "我会说中秋节和端午节：哪一天，吃什么，做什么。",
      "en": "I can talk about Mid-Autumn and the Dragon Boat Festival: the day, the food and what people do."},
     {"zh": "我会说我的朋友：他多高，他会什么，我们一起做什么。",
-     "en": "I can describe a friend: how tall they are, what they can do and what we do together."},
-    {"zh": "我会写这一本书的七十二个字；做了拓展的，还会多三十二个。",
-     "en": "I can write this book's seventy-two characters; with the extension work, thirty-two more."}],
+     "en": "I can describe a friend: how tall they are, what they can do and what we do together."},],
   "closing_line_zh": "这一本书，我最喜欢的是："},
  3: {
   "title_zh": "第三册 复习", "title_en": "Book 3 Review",
@@ -549,14 +546,14 @@ REVIEW = {
      "en": "How many of the eight unit titles can you name? Name them, and say what each one was about."},
     {"zh": "这一本书里，哪一课你最喜欢？为什么？说三句话。",
      "en": "Which unit did you like best? Say three sentences on why."},
-    {"zh": "你会写的字，比一年以前多了多少？找一找，写出十个你最喜欢的。",
-     "en": "How many more characters can you write than a year ago? Pick ten favourites and write them out."}],
+    {"zh": "你会写的字，比读这本书以前多了多少？找一找，写出十个你最喜欢的。",
+     "en": "How many more characters can you write than before this book? Pick ten favourites and write them out."}],
   "find_task": {"zh": "在这一本书里找一找：哪一课的字，你写得最好？",
                 "en": "Look back through the book: which unit's characters do you write best?"},
   "recite_note_zh": "这一本书的八首诗，你会背几首？",
   "recite_note_en": "How many of the eight can you recite?",
-  "recall_note_zh": "一课一课地看：核心的十一个字，你写得出来吗？写不出来的，圈出来，再写五次。拓展的五个字，愿意写的可以一起写。",
-  "recall_note_en": "Unit by unit: can you write the eleven core characters? Circle any you cannot and write each five more times. The five extension characters are optional.",
+  "recall_note_zh": "一课一课地看：必写字，你写得出来吗？写不出来的，圈出来，再写五次。拓展字，愿意写的可以一起写。",
+  "recall_note_en": "Unit by unit: can you write the 必写字? Circle any you cannot and write each five more times. The 拓展字 are optional.",
   "i_can": [
     {"zh": "我会说我住的社区里有什么。", "en": "I can say what is in my community."},
     {"zh": "我会说什么东西对身体好，什么不好。", "en": "I can say what is good and bad for the body."},
@@ -570,9 +567,7 @@ REVIEW = {
     {"zh": "我会说四样保护环境的小事。",
      "en": "I can name four small things that protect the environment."},
     {"zh": "我会说我家过哪几个节日，各做什么。",
-     "en": "I can say which festivals my family keeps and what we do at each."},
-    {"zh": "我会写这一本书的八十八个字；做了拓展的，还会多四十个。",
-     "en": "I can write this book's eighty-eight characters; with the extension work, forty more."}],
+     "en": "I can say which festivals my family keeps and what we do at each."},],
   "closing_line_zh": "这一本书，我最喜欢的是："},
  4: {
   "title_zh": "第四册 复习", "title_en": "Book 4 Review",
@@ -587,8 +582,8 @@ REVIEW = {
                 "en": "Look back through the book: which unit's text do you now read most fluently?"},
   "recite_note_zh": "这一本书的八首都是古诗。你会背几首？还说得出它好在哪儿吗？",
   "recite_note_en": "All eight in this book are classical poems. How many can you recite — and can you say what makes each one good?",
-  "recall_note_zh": "一课一课地看：核心的十三个字，你写得出来吗？写不出来的，圈出来，再写五次。拓展的六个字，愿意写的可以一起写。",
-  "recall_note_en": "Unit by unit: can you write the thirteen core characters? Circle any you cannot and write each five more times. The six extension characters are optional.",
+  "recall_note_zh": "一课一课地看：必写字，你写得出来吗？写不出来的，圈出来，再写五次。拓展字，愿意写的可以一起写。",
+  "recall_note_en": "Unit by unit: can you write the 必写字? Circle any you cannot and write each five more times. The 拓展字 are optional.",
   "i_can": [
     {"zh": "我会说我的将来：想做什么工作，为什么，怎么一步一步做到。",
      "en": "I can talk about my future: what work I want, why, and how I will get there step by step."},
@@ -605,9 +600,7 @@ REVIEW = {
     {"zh": "我会读一首诗、一段散文，说出它好在哪儿。",
      "en": "I can read a poem or a piece of prose and say what makes it good."},
     {"zh": "我会做一个三分钟的演讲：有开头，有例子，有总结。",
-     "en": "I can give a three-minute presentation with an opening, examples and a conclusion."},
-    {"zh": "我会写这一本书的一百零四个核心字；如果做了拓展，还能多写四十八个。",
-     "en": "I can write this book's hundred and four core characters; with the extension work, forty-eight more."}],
+     "en": "I can give a three-minute presentation with an opening, examples and a conclusion."},],
   "closing_line_zh": "这一本书，我最喜欢的是："},
 }
 
@@ -626,6 +619,13 @@ def _cn(n):
     return _CN[n // 100] + '百' + ('' if not r else ('零' + _CN[r] if r < 10 else (('一' if r < 20 else '') + _cn(r))))
 
 
+_heard = {1: ('简单的问题我听得出来：叫什么名字、家里几口人、爱吃什么。', 'I can understand simple questions: your name, your family, what you like to eat.'), 2: ('时间、天气、价钱和怎么走，我听得出来。', 'I can understand times, the weather, prices and directions.'), 3: ('我能听懂广播、电话和开会里要紧的话。', 'I can catch what matters in an announcement, a phone call or a meeting.'), 4: ('我能听懂新闻、采访和电话留言，记下要点。', 'I can follow news items, interviews and messages, and note the main points.')}
+_move = {1: [('听一听：老师问五个问题，我能回答四个。', 'Listen: the teacher asks five questions and I understand four.'), ('说一说：我不看书，用五句话介绍我和我家。', 'Speak: I introduce myself and my family in five sentences without the book.'), ('读一读：任选一课的课文，我读得出来。', 'Read: I can read the text of any unit the teacher picks.'), ('写一写：老师念十个必写字，我写对八个。', 'Write: the teacher says ten 必写字 and I write eight of them.'), ('认一认：老师指十个认读字，我认得八个。', 'Know by sight: the teacher points to ten characters and I know eight.')], 2: [('听一听：老师说时间、天气和价钱，我听一遍能记下来。', 'Listen: I can understand and note times, weather and prices.'), ('说一说：我不看书，说一分钟“我的一天”。', 'Speak: I talk about my day for one minute without the book.'), ('读一读：任选一课的课文，我读得出来，也说得出大意。', 'Read: I can read any unit text and say what it is about.'), ('写一写：我用学过的字写五句话，说一个朋友。', 'Write: I write five sentences about a friend with characters I know.'), ('认一认：老师指十个认读字，我认得八个。', 'Know by sight: the teacher points to ten characters and I know eight.')], 3: [('听一听：听一个广播或者电话留言，我记得下时间和地方。', 'Listen: from an announcement or message I can note the time and place.'), ('说一说：我用两分钟讲一次旅行或者一个故事。', 'Speak: I tell about a journey or a story for two minutes.'), ('读一读：任选一篇拓展阅读，我读完能回答问题。', 'Read: I can read an extension reading and answer questions on it.'), ('写一写：我写一篇八十到一百个字的短文。', 'Write: I write a short piece of 80 to 100 characters.'), ('认一认：老师指十个认读字，我认得八个。', 'Know by sight: the teacher points to ten characters and I know eight.')], 4: [('听一听：听一段采访，我记得下两个人的看法。', "Listen: from an interview I can note two people's views."), ('说一说：我做一个三分钟的演讲，回答一个问题。', 'Speak: I give a three-minute talk and answer a question.'), ('读一读：读一篇新的短文，我说得出作者的看法。', 'Read: from a new short text I can say what the writer thinks.'), ('写一写：我写一篇两百个字的电子邮件或者文章。', 'Write: I write an email or article of 200 characters.'), ('认一认：课文里常见的词，我大多认得。', 'Know by sight: I know most of the common words in the texts.')]}
+_core_total = sum(len(unit_core(n)) for n in range(1, len(units) + 1))
+_ext_total = sum(len(unit_ext(n)) for n in range(1, len(units) + 1))
+rv['i_can'] = [{"zh": _heard[bn][0], "en": _heard[bn][1]}] + rv['i_can'] + [
+    {"zh": f"我会写这一本书的{_cn(_core_total)}个必写字；做了拓展的，还会多{_cn(_ext_total)}个。",
+     "en": f"I can write this book's {_core_total} 必写字; with the extension work, {_ext_total} more."}]
 _nr = len(recog_rows)
 rv['i_can'] = rv['i_can'][:-1] + [
     {"zh": f"我认得这一本书里的{_cn(_nr)}个认读字。", "en": f"I can read this book's {_nr} recognition characters."}] + rv['i_can'][-1:]
@@ -664,7 +664,12 @@ band['back_matter']['review'] = {
              for n in range(1, len(units) + 1)]},
   {"type": "i_can",
    "statements": rv['i_can'],
-   "closing_line_zh": rv['closing_line_zh']}
+   "closing_line_zh": rv['closing_line_zh']},
+  # 升阶自查 (John, 29 Dec 2026: each book ends with a short one). The thresholds are a draft for him.
+  {"type": "self_check",
+   "statements": [{"zh": z, "en": e} for z, e in _move[bn]],
+   "note_zh": "做到四样，就可以上下一本书。没做到的那一样，先再练一练。",
+   "note_en": "With four of the five you are ready for the next book. Practise the one you missed first."}
  ]
 }
 

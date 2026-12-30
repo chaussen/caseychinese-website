@@ -72,11 +72,6 @@
       "en": "Book 3 prints no pinyin lines under the 课文 or the 拓展阅读: you read those from the characters. A character you have not learned carries its pinyin the first time it appears in a unit, and again where an exercise needs it in an answer. Pinyin is still printed above every line of the poem."
      },
      {
-      "zh": "不会写的字，可以写拼音。",
-      "pinyin": "Bú huì xiě de zì, kěyǐ xiě pīnyīn.",
-      "en": "If you cannot write a character yet, write its Pinyin."
-     },
-     {
       "zh": "部首",
       "pinyin": "bùshǒu",
       "en": "The radical corner, inside 拓展. One component that turns up in character after character, and what it tells you about the meaning. Every unit has one."
@@ -2526,6 +2521,11 @@
         {
          "zh": "我会说社区里的地方，也会说在那儿可以做什么。",
          "en": "I can name places in my community and say what you can do there."
+        },
+        {
+         "zh": "我能听懂别人说怎么走。",
+         "en": "I can follow spoken directions.",
+         "pinyin": "Wǒ néng tīngdǒng biéren shuō zěnme zǒu."
         },
         {
          "zh": "我会用“先……，到了……往右走，再走……就到了”说怎么走。",
@@ -5075,6 +5075,11 @@
         {
          "zh": "我会说一个习惯对身体好不好，为什么，例如“吃得太快对身体不好，因为……”。",
          "en": "I can say whether a habit is good for the body and why, for example 吃得太快对身体不好，因为……."
+        },
+        {
+         "zh": "我能听懂别人早上吃什么、喝什么。",
+         "en": "I can understand what people eat and drink for breakfast.",
+         "pinyin": "Wǒ néng tīngdǒng biéren zǎoshang chī shénme, hē shénme."
         },
         {
          "zh": "我会看菜谱，用“先、再、然后、最后”说做法。",
@@ -12519,6 +12524,11 @@
          "en": "I can tell a story with 从前, 有一天, 后来, 结果 and 最后."
         },
         {
+         "zh": "我能听懂一个老故事讲的是什么。",
+         "en": "I can follow what an old story is about.",
+         "pinyin": "Wǒ néng tīngdǒng yí gè lǎo gùshi jiǎng de shì shénme."
+        },
+        {
          "zh": "我读得懂故事里的词，比如勇敢、终于、救命、几百年、往外跑。",
          "en": "I can read story words such as brave, finally, help!, hundreds of years and run outside."
         },
@@ -14981,6 +14991,11 @@
          "en": "I can find a writer's view, reasons and examples in a blog post."
         },
         {
+         "zh": "我能听懂别人问的电脑问题。",
+         "en": "I can understand someone's question about using a computer.",
+         "pinyin": "Wǒ néng tīngdǒng biéren wèn de diànnǎo wèntí."
+        },
+        {
          "zh": "我读得懂手机和网上的词，比如号码、充电、联系、搜、查、改。",
          "en": "I can read the words I meet on phones and online, such as number, charge, contact, search, look up and change."
         },
@@ -17358,6 +17373,11 @@
         {
          "zh": "我会把一篇文章和一段采访放在一起，说出问题、原因和做法。",
          "en": "I can combine an article and an interview to say the problem, its cause and what is being done."
+        },
+        {
+         "zh": "我能听懂开会决定了什么。",
+         "en": "I can catch what a meeting decided.",
+         "pinyin": "Wǒ néng tīngdǒng kāi huì juédìng le shénme."
         },
         {
          "zh": "我会说垃圾在上海和墨尔本各放进哪个桶。",
@@ -20499,8 +20519,8 @@
          "en": "Which unit did you like best? Say three sentences on why."
         },
         {
-         "zh": "你会写的字，比一年以前多了多少？找一找，写出十个你最喜欢的。",
-         "en": "How many more characters can you write than a year ago? Pick ten favourites and write them out."
+         "zh": "你会写的字，比读这本书以前多了多少？找一找，写出十个你最喜欢的。",
+         "en": "How many more characters can you write than before this book? Pick ten favourites and write them out."
         }
        ],
        "find_task": {
@@ -20573,8 +20593,8 @@
       },
       {
        "type": "character_recall",
-       "note_zh": "一课一课地看：核心的十一个字，你写得出来吗？写不出来的，圈出来，再写五次。拓展的五个字，愿意写的可以一起写。",
-       "note_en": "Unit by unit: can you write the eleven core characters? Circle any you cannot and write each five more times. The five extension characters are optional.",
+       "note_zh": "一课一课地看：必写字，你写得出来吗？写不出来的，圈出来，再写五次。拓展字，愿意写的可以一起写。",
+       "note_en": "Unit by unit: can you write the 必写字? Circle any you cannot and write each five more times. The 拓展字 are optional.",
        "rows": [
         {
          "unit": 1,
@@ -21345,6 +21365,10 @@
        "type": "i_can",
        "statements": [
         {
+         "zh": "我能听懂广播、电话和开会里要紧的话。",
+         "en": "I can catch what matters in an announcement, a phone call or a meeting."
+        },
+        {
          "zh": "我会说我住的社区里有什么。",
          "en": "I can say what is in my community."
         },
@@ -21381,11 +21405,38 @@
          "en": "I can read this book's 122 recognition characters."
         },
         {
-         "zh": "我会写这一本书的八十八个字；做了拓展的，还会多四十个。",
-         "en": "I can write this book's eighty-eight characters; with the extension work, forty more."
+         "zh": "我会写这一本书的八十八个必写字；做了拓展的，还会多四十个。",
+         "en": "I can write this book's 88 必写字; with the extension work, 40 more."
         }
        ],
        "closing_line_zh": "这一本书，我最喜欢的是："
+      },
+      {
+       "type": "self_check",
+       "statements": [
+        {
+         "zh": "听一听：听一个广播或者电话留言，我记得下时间和地方。",
+         "en": "Listen: from an announcement or message I can note the time and place."
+        },
+        {
+         "zh": "说一说：我用两分钟讲一次旅行或者一个故事。",
+         "en": "Speak: I tell about a journey or a story for two minutes."
+        },
+        {
+         "zh": "读一读：任选一篇拓展阅读，我读完能回答问题。",
+         "en": "Read: I can read an extension reading and answer questions on it."
+        },
+        {
+         "zh": "写一写：我写一篇八十到一百个字的短文。",
+         "en": "Write: I write a short piece of 80 to 100 characters."
+        },
+        {
+         "zh": "认一认：老师指十个认读字，我认得八个。",
+         "en": "Know by sight: the teacher points to ten characters and I know eight."
+        }
+       ],
+       "note_zh": "做到四样，就可以上下一本书。没做到的那一样，先再练一练。",
+       "note_en": "With four of the five you are ready for the next book. Practise the one you missed first."
       }
      ]
     },

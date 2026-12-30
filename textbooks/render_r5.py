@@ -660,6 +660,17 @@ def render_ican(b):
         out.append(zh_block(b['closing_line_zh'], P(b.get('closing_line_pinyin'))))
     return '\n'.join(out)
 
+def render_self_check(b):
+    out = [h('h2', '升阶自查 / Ready to move up?')]
+    out.append('<ul class="ican">' + ''.join(
+        f'<li>{han(s.get("zh",""), s.get("pinyin"))}'
+        + (f'<div class="py">{esc(s["pinyin"])}</div>' if s.get('pinyin') else '')
+        + f'<br><span class="en">{esc(s.get("en",""))}</span></li>'
+        for s in b.get('statements', [])) + '</ul>')
+    if b.get('note_zh'):
+        out.append(zh_block(b['note_zh'], P(b.get('note_pinyin'))) + p(b.get('note_en', ''), 'en'))
+    return '\n'.join(out)
+
 def render_home(b):
     out = [h('h2', '带回家 / Take home')]
     for tr in b.get('tracks', []):
@@ -829,6 +840,8 @@ def render_back_review(rv):
                 out.append(table(['词', '拼音'], [pair(w.get('word',''), w.get('pinyin','')) for w in u.get('words', [])]))
         elif t == 'i_can':
             out.append(render_ican(b))
+        elif t == 'self_check':
+            out.append(render_self_check(b))
     out.append('</section>')
     return '\n'.join(out)
 
