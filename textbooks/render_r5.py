@@ -724,8 +724,6 @@ def render_extension(b):
     if wt:
         out.append(h('h3', '写一写 / Writing' + (' · 拓展' if wt.get('choice') else '')))
         out.append(zh_block(wt.get('zh',''), P(wt.get('pinyin'))) + p(wt.get('en',''), 'en'))
-        if wt.get('hint_zh'):
-            out.append(zh_block(wt['hint_zh'], P(wt.get('hint_pinyin'))) + p(wt.get('hint_en', ''), 'en'))
         if wt.get('scaffold_zh'):
             out.append('<ul class="scaffold">' + ''.join(f'<li>{esc(x)}</li>' for x in ([y for y in wt['scaffold_zh'].split('\n') if y.strip()] if isinstance(wt['scaffold_zh'], str) else wt['scaffold_zh'])) + '</ul>')
     out.append(stretch_reading(b.get('stretch_reading')))

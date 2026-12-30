@@ -3249,15 +3249,6 @@ SPLIT_KINDS = ('write_paragraph', 'write_sentence', 'reorder', 'read_answer', 'f
                'translate', 'true_false', 'listen_answer', 'listen_point')
 
 
-def hint_line(x, cls='ex-hint'):
-    """An optional way of answering on a writing task (生词可写拼音): a hint for the child, never a method
-    of teaching. Printed only where the content sets one."""
-    if not x.get('hint_zh'):
-        return ''
-    return (f'<div class="{cls}">' + zh(x['hint_zh'], P(x.get('hint_pinyin')), S('prompt') - 2, tag='span')
-            + f' <span class="prompt-en" lang="en-AU">{esc(x.get("hint_en"))}</span></div>')
-
-
 def ex_item(i, n, width, wide=False, top=''):
     """One item head for the whole series (L6/L7): the filled number circle and the instruction share
     the first line; the skill tag (and the 拓展 mark on optional items, once) follow the number; the
@@ -3276,8 +3267,7 @@ def ex_item(i, n, width, wide=False, top=''):
     split = split and plan(f'nosplit-x{n}-{i.get("n")}') != 1      # run 4: the fill planner keeps it whole
     tcls = ''
     head = (zh(i.get('prompt_zh') or '', P(i.get('prompt_pinyin')), S('prompt'), cls='prompt hang', lead=lead)
-            + (f'<p class="prompt-en" lang="en-AU">{esc(i.get("prompt_en"))}</p>' if i.get('prompt_en') else '')
-            + hint_line(i))
+            + (f'<p class="prompt-en" lang="en-AU">{esc(i.get("prompt_en"))}</p>' if i.get('prompt_en') else ''))
     body = ex_body(i, n, width - hang())
     if split:
         # L3 (layout review 2): the head of an item that may break keeps its shared options and its first
@@ -3556,7 +3546,7 @@ def b_extension(b, u):
         sq = f'<span class="{"tz" if G["BOOK"] <= 2 else "tz gz"}" style="width:{cell}mm;height:{cell}mm"></span>'
         # two columns fill top to bottom, so an odd count would read 1, 3, 2: it stands in one column
         out.append(f'<div class="wtask xr-wk" id="w{n}">' + subhead('拓展写作', FURN_PY['拓展写作'], 'Writing', f'st{n}') + '<div class="chbox xr-wt">'
-                   + zh(wt.get('zh'), P(wt.get('pinyin')), S('body')) + en(wt.get('en'), 'en-s') + hint_line(wt, 'wt-hint')
+                   + zh(wt.get('zh'), P(wt.get('pinyin')), S('body')) + en(wt.get('en'), 'en-s')
                    + f'<div class="xr-sc{" xr-sc2" if G["BOOK"] <= 2 and len(sc) % 2 == 0 else ""}">' + ''.join(zh(s, None, S('home'), cls='xr-scl') for s in sc) + '</div>'
                    + '<div class="tzrows">' + f'<div class="tzrow" style="height:{cell}mm">{sq * per}</div>' * rows + '</div></div></div>')
     elif wt:
@@ -4665,8 +4655,6 @@ td.exc + td.exc { padding-right: 0; padding-left: 3mm; }
 .pill + .badge-ext { margin-left: 0; margin-right: 1.5mm; }      /* the 拓展 mark never touches the instruction */
 .prompt { margin: 0 0 .3mm; }
 .prompt-en { font-size: %(prompt_en)spt; line-height: 1.25; margin: 0 0 1.2mm %(hang)smm; }
-.ex-hint { margin: 0 0 1.2mm %(hang)smm; }
-.wt-hint { margin: 0 0 1.2mm 0; }
 .ex-b { margin-left: %(hang)smm; }
 .tiles { margin: .5mm 0 1mm; }
 .tile { display: inline-block; min-width: 14mm; text-align: center; border: .6pt solid %(ar)s; border-radius: 2mm; padding: .6mm 1.5mm;
