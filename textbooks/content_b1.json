@@ -211,17 +211,20 @@
        "extension_reading_zh": "小红的三个朋友",
        "core_characters": [
         "马",
-        "鸟",
-        "鱼",
-        "虫",
-        "猫",
-        "狗",
-        "爱"
+        "牛",
+        "朋",
+        "友",
+        "爱",
+        "他",
+        "她",
+        "这",
+        "那"
        ],
        "extension_characters": [
-        "兔",
-        "牛",
-        "羊"
+        "鱼",
+        "狗",
+        "猫",
+        "鸟"
        ]
       },
       {
@@ -7445,9 +7448,9 @@
         }
        ],
        "find_task": {
-        "zh": "先盖住上面的字，想一想：上一课哪些字只有两笔？再看一看，圈出来，读一遍。",
-        "en": "Cover the characters above and think: which ones from the last unit have only two strokes? Now look, circle them and read them aloud.",
-        "pinyin": "Xiān gàizhù shàngmiàn de zì, xiǎng yi xiǎng: shàng yí kè nǎxiē zì zhǐ yǒu liǎng bǐ? Zài kàn yi kàn, quān chūlai, dú yí biàn."
+        "zh": "想一想：上一课哪些字只有两笔？圈出来，读一遍。",
+        "en": "Think back: which characters from the last unit have only two strokes? Circle them and read them aloud.",
+        "pinyin": "Xiǎng yi xiǎng: shàng yí kè nǎxiē zì zhǐ yǒu liǎng bǐ? Quān chūlai, dú yí biàn."
        },
        "recycle_words": [
         "请",
@@ -7695,16 +7698,12 @@
        "gloss_signed_off": true,
        "follow_along": [
         {
-         "zh": "跟着老师读两遍。读“头”的时候，把手放在头上；读“手”的时候，把两只手举起来。",
-         "en": "Read it along with your teacher twice. On 头, touch your head; on 手, hold both hands up."
+         "zh": "一边读，一边做动作。",
+         "en": "Say it and do the actions."
         },
         {
          "zh": "说一说：这首儿歌里，说身体的词有几个？",
          "en": "How many body words can you find in the chant?"
-        },
-        {
-         "zh": "回家读给家里人听，一边读一边做。",
-         "en": "Read it at home and do the actions as you go."
         }
        ]
       },
@@ -8016,9 +8015,9 @@
           }
          ],
          "example_sentence": {
-          "zh": "你们好！我们是明明和小红。",
-          "pinyin": "Nǐmen hǎo! Wǒmen shì Míngming hé Xiǎohóng.",
-          "en": "Hello, everyone! We are Mingming and Xiaohong."
+          "zh": "你们好！我们是同学。",
+          "pinyin": "Nǐmen hǎo! Wǒmen shì tóngxué.",
+          "en": "Hello, everyone! We are classmates."
          },
          "status": "W"
         }
@@ -9052,7 +9051,7 @@
          "label_zh": "老师说",
          "prompt_zh": "听一听，跟着做：听到“老师说”才做。",
          "prompt_pinyin": "Tīng yi tīng, gēnzhe zuò: tīngdào “lǎoshī shuō” cái zuò.",
-         "prompt_en": "Simon says. Do the action only when your teacher starts with 老师说. Then a child leads.",
+         "prompt_en": "Simon says. Do the action only when your teacher starts with 老师说.",
          "script_zh": [
           "老师说：摸摸头！",
           "老师说：举手！",
@@ -9215,7 +9214,7 @@
          "label_zh": "猜一猜",
          "prompt_zh": "读一读，猜一猜：是身体的哪一部分？写字母。",
          "prompt_pinyin": "Dú yi dú, cāi yi cāi: shì shēntǐ de nǎ yí bùfen? Xiě zìmǔ.",
-         "prompt_en": "Read each riddle, choose the body word that solves it and write its letter. Then point to it on yourself.",
+         "prompt_en": "Read each riddle, choose the body word that solves it and write its letter.",
          "stem_zh": [
           "左一只，右一只，能听不能看：＿＿。",
           "左一只，右一只，能看不能听：＿＿。",
@@ -9380,9 +9379,9 @@
          "n": 8,
          "kind": "draw_label",
          "label_zh": "我的手",
-         "prompt_zh": "画你不写字的那只手，在手心画一颗红色的心，再把句子补完整。“左、右”可以看着抄。",
-         "prompt_pinyin": "Huà nǐ bù xiě zì de nà zhī shǒu, zài shǒuxīn huà yì kē hóngsè de xīn, zài bǎ jùzi bǔ wánzhěng. “Zuǒ, yòu” kěyǐ kànzhe chāo.",
-         "prompt_en": "Draw the hand you do not write with. Draw a red heart in the palm. Is it your left hand or your right hand? Finish the sentence with 左手 or 右手: copy 左 or 右 from the box and write 手 yourself.",
+         "prompt_zh": "把平时不写字的那只手画下来，在手心画一颗红色的心，再把句子补完整。",
+         "prompt_pinyin": "Bǎ píngshí bù xiě zì de nà zhī shǒu huà xiàlai, zài shǒuxīn huà yì kē hóngsè de xīn, zài bǎ jùzi bǔ wánzhěng.",
+         "prompt_en": "Draw the hand you do not write with. Draw a red heart in the palm. Is it your left hand or your right hand? Finish the sentence.",
          "stem_zh": [
           "左手　右手　手心",
           "这是我的＿＿＿＿，手心里有一颗心。"
@@ -9413,7 +9412,7 @@
          "label_zh": "说的是谁",
          "prompt_zh": "听一听，选一选：老师说的是谁？一共三个人。（小明是明明的弟弟。）",
          "prompt_pinyin": "Tīng yi tīng, xuǎn yi xuǎn: lǎoshī shuō de shì shéi? Yígòng sān gè rén. (Xiǎomíng shì Míngming de dìdi.)",
-         "prompt_en": "Your teacher describes three people, one after another. Listen and tick who it is each time. Xiaoming is Mingming's little brother. You can see Mingming and Xiaohong in the picture beside the text.",
+         "prompt_en": "Your teacher describes three people, one after another. Listen and tick who it is each time. Xiaoming is Mingming's little brother.",
          "script_zh": [
           "她的头发又长又黑。她对明明说：“你的手真大！”",
           "他的头发不长。他能用左手画画。",
@@ -9510,7 +9509,7 @@
          "label_zh": "填一个字",
          "prompt_zh": "填一填：头、手、大、小、长、很（每个字用一次）",
          "prompt_pinyin": "Tián yi tián: tóu, shǒu, dà, xiǎo, cháng, hěn (měi gè zì yòng yí cì)",
-         "prompt_en": "Fill each blank with 头, 手, 大, 小, 长 or 很. Use each one once. Then read the sentences to yourself.",
+         "prompt_en": "Fill each blank with 头, 手, 大, 小, 长 or 很. Use each one once.",
          "stem_zh": [
           "我天天洗＿＿。",
           "小红的＿＿发又长又黑。",
@@ -9557,9 +9556,9 @@
          "n": 12,
          "kind": "fill_blank",
          "label_zh": "填一填",
-         "prompt_zh": "看图，想一想课文里怎么说，选一个字抄一抄：只（用两次）、个（用两次）、张（用一次）。",
-         "prompt_pinyin": "Kàn tú, xiǎng yi xiǎng kèwén lǐ zěnme shuō, xuǎn yí gè zì chāo yi chāo: zhī (yòng liǎng cì), gè (yòng liǎng cì), zhāng (yòng yí cì).",
-         "prompt_en": "Look at the picture and remember how the text says it. Copy one character into each box: 只 twice, 个 twice and 张 once.",
+         "prompt_zh": "看图，选一个字抄一抄：只（用两次）、个（用两次）、张（用一次）。",
+         "prompt_pinyin": "Kàn tú, xuǎn yí gè zì chāo yi chāo: zhī (yòng liǎng cì), gè (yòng liǎng cì), zhāng (yòng yí cì).",
+         "prompt_en": "Look at the picture. Copy one character into each box: 只 twice, 个 twice and 张 once.",
          "stem_zh": [
           "我有两＿＿手。",
           "我有一＿＿头。",
@@ -9598,7 +9597,7 @@
          "label_zh": "大、小、长",
          "prompt_zh": "看图，选一选：大、小、长。有一个字用两次。",
          "prompt_pinyin": "Kàn tú, xuǎn yi xuǎn: dà, xiǎo, cháng. Yǒu yí gè zì yòng liǎng cì.",
-         "prompt_en": "Look at the pictures. Choose 大, 小 or 长 and write it. You will use one of them twice. Notice that there is no word for 'is' in these sentences.",
+         "prompt_en": "Look at the pictures. Choose 大, 小 or 长 and write it. You will use one of them twice.",
          "stem_zh": [
           "小红的头发很＿＿。",
           "明明的手很＿＿。",
@@ -9859,9 +9858,9 @@
          "n": 19,
          "kind": "write_sentence",
          "label_zh": "比一比，写一写",
-         "prompt_zh": "第一句是例子。想一想第十八题，写第二、第三句；再想一想家里人，写第四句。把整句写在格子里。第三句可以用“一样大”或“一样长”。“头发、脚”可以看着抄。",
-         "prompt_pinyin": "Dì-yī jù shì lìzi. Xiǎng yi xiǎng dì-shíbā tí, xiě dì-èr, dì-sān jù; zài xiǎng yi xiǎng jiā lǐ rén, xiě dì-sì jù. Bǎ zhěng jù xiě zài gézi lǐ. Dì-sān jù kěyǐ yòng “yíyàng dà” huò “yíyàng cháng”. “Tóufa, jiǎo” kěyǐ kànzhe chāo.",
-         "prompt_en": "Sentence 1 is the example. Write sentences 2 and 3 about you and your partner from item 18, and sentence 4 about you and someone at home. Write each whole sentence in the boxes. For sentence 3 you can use 一样大 (the same size) or 一样长 (the same length). You may copy 头发 (hair) and 脚 (feet).",
+         "prompt_zh": "第一句是例子。照第十八题比的，写第二、第三句：你们的手、脚、头发一样不一样？第四句写家里人。把整句写在格子里。",
+         "prompt_pinyin": "Dì-yī jù shì lìzi. Zhào dì-shíbā tí bǐ de, xiě dì-èr, dì-sān jù: nǐmen de shǒu, jiǎo, tóufa yíyàng bu yíyàng? Dì-sì jù xiě jiā lǐ rén. Bǎ zhěng jù xiě zài gézi lǐ.",
+         "prompt_en": "Sentence 1 is the example. Write sentences 2 and 3 about what you and your partner compared in item 18: hands, feet or hair. Write sentence 4 about you and someone at home. Write each whole sentence in the boxes.",
          "stem_zh": [
           "我的手大，你的手小。",
           "我的＿＿＿，你的＿＿＿。",
@@ -10013,9 +10012,9 @@
          "n": 23,
          "kind": "draw_label",
          "label_zh": "画一画",
-         "prompt_zh": "画一个小怪物，画上颜色，先别给同学看。自己写上“头”和“手”，别的看着抄。",
-         "prompt_pinyin": "Huà yí gè xiǎo guàiwu, huà shàng yánsè, xiān bié gěi tóngxué kàn. Zìjǐ xiě shàng “tóu” hé “shǒu”, biéde kànzhe chāo.",
-         "prompt_en": "Draw a secret creature: any number of heads, eyes, ears and hands. Colour it in, and do not show your partner yet! Label its parts. Write 头 and 手 on your own; copy the others from the box.",
+         "prompt_zh": "画一个小怪物，画上颜色，先别给同学看。再写上身体各部分的名字。",
+         "prompt_pinyin": "Huà yí gè xiǎo guàiwu, huà shàng yánsè, xiān bié gěi tóngxué kàn. Zài xiě shàng shēntǐ gè bùfen de míngzi.",
+         "prompt_en": "Draw a secret creature: any number of heads, eyes, ears and hands. Colour it in, and do not show your partner yet! Then label its parts.",
          "stem_zh": [
           "眼睛　耳朵　嘴　头发"
          ],
@@ -10045,7 +10044,7 @@
          "label_zh": "小怪物说",
          "prompt_zh": "第二十三题画的小怪物会说话！第一个是大头说的，是例子。你的小怪物说什么？把整句写在格子里。",
          "prompt_pinyin": "Dì-èrshísān tí huà de xiǎo guàiwu huì shuōhuà! Dì-yī gè shì Dàtóu shuō de, shì lìzi. Nǐ de xiǎo guàiwu shuō shénme? Bǎ zhěng jù xiě zài gézi lǐ.",
-         "prompt_en": "The creature you drew in item 23 can talk! Number 1 is what Datou says; it is the example. What does your creature say? Write each whole sentence in the boxes. For 'two' use 两, as Datou does.",
+         "prompt_en": "The creature you drew in item 23 can talk! Number 1 is what Datou says; it is the example. What does your creature say? Write each whole sentence in the boxes.",
          "stem_zh": [
           "你们好！我叫大头。我有一个头、两只耳朵。我的头很大。",
           "你们好！我叫＿＿。",
@@ -10096,7 +10095,7 @@
          "label_zh": "我说你画",
          "prompt_zh": "背对背：看着第二十三题的画，说一说你的小怪物。同学听了，画在本子上。",
          "prompt_pinyin": "Bèi duì bèi: kànzhe dì-èrshísān tí de huà, shuō yi shuō nǐ de xiǎo guàiwu. Tóngxué tīng le, huà zài běnzi shàng.",
-         "prompt_en": "Describe and draw. Sit back to back. Look at your drawing in item 23 (if you did item 24, your sentences can help) and describe your creature in four or five sentences. Your partner draws it in an exercise book and may ask 几只？ or 什么颜色？ once. Compare the two drawings, then swap.",
+         "prompt_en": "Describe and draw. Sit back to back. Look at your drawing in item 23 and describe your creature in four or five sentences. Your partner draws it in an exercise book and may ask 几只？ or 什么颜色？ once. Compare the two drawings, then swap.",
          "stem_zh": [
           "他有＿只眼睛。",
           "他的耳朵很＿＿。",
@@ -10308,9 +10307,9 @@
             "长"
            ],
            "choice": {
-            "zh": "想写拓展字吗？这五个字只写三遍，再写耳、毛、位，每个写三遍。笔顺在“拓展”里。",
-            "en": "Your choice: write the extra characters (strokes in Going Further)? Then write these five only three times each, then 耳, 毛 and 位 three times each.",
-            "pinyin": "Xiǎng xiě tuòzhǎn zì ma? Zhè wǔ gè zì zhǐ xiě sān biàn, zài xiě ěr, máo, wèi, měi gè xiě sān biàn. Bǐshùn zài “Tuòzhǎn” lǐ."
+            "zh": "上面五个字改写三遍，再把耳、毛、位各写三遍。",
+            "en": "Write the five characters above three times each instead, then 耳, 毛 and 位 three times each.",
+            "pinyin": "Shàngmiàn wǔ gè zì gǎi xiě sān biàn, zài bǎ ěr, máo, wèi gè xiě sān biàn."
            }
           },
           {
@@ -10326,9 +10325,9 @@
             "们"
            ],
            "choice": {
-            "zh": "想写拓展字吗？这四个字只写三遍，再写颜、只，每个写三遍。笔顺在“拓展”里。",
-            "en": "Your choice: write the extra characters (strokes in Going Further)? Then write these four only three times each, then 颜 and 只 three times each.",
-            "pinyin": "Xiǎng xiě tuòzhǎn zì ma? Zhè sì gè zì zhǐ xiě sān biàn, zài xiě yán, zhī, měi gè xiě sān biàn. Bǐshùn zài “Tuòzhǎn” lǐ."
+            "zh": "上面四个字改写三遍，再把颜、只各写三遍。",
+            "en": "Write the four characters above three times each instead, then 颜 and 只 three times each.",
+            "pinyin": "Shàngmiàn sì gè zì gǎi xiě sān biàn, zài bǎ yán, zhī gè xiě sān biàn."
            }
           },
           {
@@ -10360,9 +10359,9 @@
           },
           {
            "day": 5,
-           "task_zh": "把家里的一个人画出来，写三句话：头、手、头发是什么样的？“头发”可以看着书抄，不会写的字可以写拼音。",
-           "task_en": "Draw someone at home and write three sentences under the picture: what are their head, hands and hair like? Copy 头发 from the book, and use Pinyin for any character you cannot write yet.",
-           "task_pinyin": "Bǎ jiā lǐ de yí gè rén huà chūlai, xiě sān jù huà: tóu, shǒu, tóufa shì shénmeyàng de? “Tóufa” kěyǐ kànzhe shū chāo, bú huì xiě de zì kěyǐ xiě pīnyīn.",
+           "task_zh": "把家里的一个人画出来，写三句话：头、手、头发是什么样的？",
+           "task_en": "Draw someone at home and write three sentences under the picture: what are their head, hands and hair like?",
+           "task_pinyin": "Bǎ jiā lǐ de yí gè rén huà chūlai, xiě sān jù huà: tóu, shǒu, tóufa shì shénmeyàng de?",
            "purpose": "HT",
            "must_write": [
             "的",
@@ -10415,7 +10414,8 @@
           "pinyin": "Xiǎohóng de tóufa shì shénme yánsè de?",
           "en": "What colour is Xiaohong's hair?"
          },
-         "status": "W"
+         "status": "W",
+         "short_en": "(in 颜色) colour"
         },
         {
          "character": "毛",
@@ -10430,14 +10430,14 @@
          },
          "compounds": [
           {
-           "word": "毛发",
-           "pinyin": "máofà",
-           "meaning_en": "hair and fur"
-          },
-          {
            "word": "长毛",
            "pinyin": "cháng máo",
            "meaning_en": "long fur"
+          },
+          {
+           "word": "羽毛",
+           "pinyin": "yǔmáo",
+           "meaning_en": "feathers"
           }
          ],
          "example_sentence": {
@@ -10475,7 +10475,8 @@
           "pinyin": "Qǐng yí wèi tóngxué lái shuō yi shuō.",
           "en": "One student, please, to come and tell us."
          },
-         "status": "W"
+         "status": "W",
+         "short_en": "(counts people)"
         },
         {
          "character": "只",
@@ -10505,7 +10506,8 @@
           "pinyin": "Wǒ yǒu liǎng zhī ěrduo, zhǐyǒu yì zhāng zuǐ.",
           "en": "I have two ears but only one mouth."
          },
-         "status": "W"
+         "status": "W",
+         "short_en": "(counts hands, animals …); only"
         },
         {
          "character": "耳",
@@ -10540,8 +10542,8 @@
        ],
        "radical_corner": {
         "radical": "口",
-        "explain_zh": "“口”就是嘴。有“口”的字，很多和嘴有关：“叫”是用嘴叫，“名”是用嘴说出你是谁。也有一些字，“口”只是一个样子，不说嘴的事，像“右”。看到“口”，先想一想：这个字和嘴有没有关系？",
-        "explain_en": "口 is a mouth. Characters carrying it very often involve the mouth: 叫 is calling out, 名 is saying who someone is. But not always — in 右 the 口 is just part of the shape. When you meet a 口, ask yourself first whether the character has anything to do with the mouth.",
+        "explain_zh": "“口”就是嘴。有“口”的字，很多和嘴有关：“叫”是用嘴叫，“名”是用嘴说出你是谁。也有一些字，“口”只是一个样子，不说嘴的事，像“右”。",
+        "explain_en": "口 is a mouth. Characters carrying it very often involve the mouth: 叫 is calling out, 名 is saying who someone is. But not always — in 右 the 口 is just part of the shape.",
         "family": [
          {
           "character": "口",
@@ -10591,6 +10593,10 @@
           "en": "Are Xiaoming's hands big?"
          },
          {
+          "zh": "小明天天做什么？",
+          "en": "What does Xiaoming do every day?"
+         },
+         {
           "zh": "说一说：你家里，谁的手大？谁的手小？",
           "en": "Say it out loud: at home, whose hands are big and whose are small?"
          }
@@ -10605,18 +10611,14 @@
          "他的头发很＿＿，是＿＿色的。",
          "他说：“哥哥，＿＿＿＿！”"
         ],
-        "choice": true
+        "choice": true,
+        "cells": 48
        }
       },
       {
        "type": "unit_test",
        "title_zh": "闯关小挑战",
        "title_en": "Mini Challenge",
-       "note": {
-        "zh": "第一题到第四题，每个同学都做。做第一、第二题的时候，不看左边那一页；做好了，再看下一页。第五题选做：想做的同学可以做。",
-        "pinyin": "Dì-yī tí dào dì-sì tí, měi gè tóngxué dōu zuò. Zuò dì-yī, dì-èr tí de shíhou, bú kàn zuǒbian nà yí yè; zuò hǎo le, zài kàn xià yí yè. Dì-wǔ tí xuǎnzuò: xiǎng zuò de tóngxué kěyǐ zuò.",
-        "en": "Everyone does questions 1 to 4. Cover the page on the left while you do questions 1 and 2, then turn over. Question 5 is your choice (选做): try it if you would like to."
-       },
        "parts": [
         {
          "n": 1,
@@ -10810,9 +10812,9 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "用拓展字“颜、毛、位、只、耳”里的一个字写一句话，写在下面。",
-         "prompt_pinyin": "Yòng tuòzhǎn zì “yán, máo, wèi, zhī, ěr” lǐ de yí gè zì xiě yí jù huà, xiě zài xiàmiàn.",
-         "prompt_en": "Choose one of the extra characters 颜, 毛, 位, 只 and 耳 and write a sentence with it, in the white space under this box. Use Pinyin for any other character you need.",
+         "prompt_zh": "用“颜、毛、位、只、耳”里的一个字写一句话，写在下面。",
+         "prompt_pinyin": "Yòng “yán, máo, wèi, zhī, ěr” lǐ de yí gè zì xiě yí jù huà, xiě zài xiàmiàn.",
+         "prompt_en": "Choose one of 颜, 毛, 位, 只 and 耳 and write a sentence with it below.",
          "answer": [
           "我有两只手。",
           "你的头发是什么颜色的？"
@@ -10865,7 +10867,6 @@
       "受",
       "古",
       "吃",
-      "吗",
       "它",
       "实",
       "忘",
@@ -10887,8 +10888,8 @@
       "狗",
       "球",
       "疼",
-      "盖",
       "示",
+      "羽",
       "脑",
       "腿",
       "般",
@@ -10919,12 +10920,7 @@
         "很",
         "什",
         "么",
-        "们",
-        "颜",
-        "毛",
-        "位",
-        "只",
-        "耳"
+        "们"
        ],
        "say_prompts": [
         {
@@ -10944,9 +10940,9 @@
         }
        ],
        "find_task": {
-        "zh": "在上一课里找一找：哪些字画的是身体？圈出来，读一遍。",
-        "en": "Look back at the last unit: which characters are pictures of a body part? Circle them and read them aloud.",
-        "pinyin": "Zài shàng yí kè lǐ zhǎo yi zhǎo: nǎxiē zì huà de shì shēntǐ? Quān chūlai, dú yí biàn."
+        "zh": "想一想：上一课哪些字画的是身体？圈出来，读一遍。",
+        "en": "Think back: which characters from the last unit are pictures of a body part? Circle them and read them aloud.",
+        "pinyin": "Xiǎng yi xiǎng: shàng yí kè nǎxiē zì huà de shì shēntǐ? Quān chūlai, dú yí biàn."
        },
        "recycle_words": [
         "你好",
@@ -10986,6 +10982,8 @@
         "个",
         "大",
         "小",
+        "男",
+        "女",
         "家",
         "有",
         "几",
@@ -11080,6 +11078,8 @@
         "gè",
         "dà",
         "xiǎo",
+        "nán",
+        "nǚ",
         "jiā",
         "yǒu",
         "jǐ",
@@ -11155,6 +11155,11 @@
         "目",
         "足",
         "牙",
+        "颜",
+        "毛",
+        "位",
+        "只",
+        "耳",
         "还",
         "都",
         "没",
@@ -11191,6 +11196,11 @@
         "mù",
         "zú",
         "yá",
+        "yán",
+        "máo",
+        "wèi",
+        "zhǐ / zhī",
+        "ěr",
         "hái",
         "dōu",
         "méi",
@@ -11238,16 +11248,12 @@
        "gloss_signed_off": true,
        "follow_along": [
         {
-         "zh": "跟着老师读两遍，读“鹅，鹅，鹅”时把音拖长一点。",
-         "en": "Read it after your teacher twice. Hold the sound out long on 鹅, 鹅, 鹅."
-        },
-        {
          "zh": "这首诗里有几个颜色？说出来。",
          "en": "How many colours can you hear in this poem? Say them out loud."
         },
         {
-         "zh": "回家读给家里人听，记得把音拖长一点。",
-         "en": "Read it at home, and let the sound run long."
+         "zh": "鹅的毛是什么颜色的？",
+         "en": "What colour are the goose’s feathers?"
         }
        ]
       },
@@ -11291,177 +11297,107 @@
          "status": "W"
         },
         {
-         "character": "鸟",
-         "pinyin": "niǎo",
-         "meaning_en": "bird",
-         "stroke_count": 5,
-         "radical": "鸟",
+         "character": "牛",
+         "pinyin": "niú",
+         "meaning_en": "cow, ox",
+         "stroke_count": 4,
+         "radical": "牛",
          "etymology": {
           "kind": "documented",
-          "zh": "“鸟”画的是一只鸟，站着，头向上：上面一点是鸟的头，中间是身子和毛，下面本来画的是鸟的脚（繁体：鳥）。",
-          "en": "鸟 draws a bird standing side-on with its head up: the dot on top is the head, the body and feathers fill the middle, and what is now the bottom stroke was once its claws."
+          "zh": "“牛”画的是牛头，从前面看：上面两个角向上，中间一横是耳朵，下面一竖是长长的脸。",
+          "en": "牛 is an ox's head seen straight on: two horns pointing up, the ears as the crossbar, and the long face running down the middle."
          },
          "compounds": [
           {
-           "word": "小鸟",
-           "pinyin": "xiǎoniǎo",
-           "meaning_en": "a little bird"
+           "word": "牛奶",
+           "pinyin": "niúnǎi",
+           "meaning_en": "milk"
           },
           {
-           "word": "鸟儿",
-           "pinyin": "niǎor",
-           "meaning_en": "bird (the everyday, friendly word)"
+           "word": "小牛",
+           "pinyin": "xiǎoniú",
+           "meaning_en": "a calf"
           },
           {
-           "word": "鸟叫",
-           "pinyin": "niǎo jiào",
-           "meaning_en": "birdsong; a bird calling"
+           "word": "牛毛",
+           "pinyin": "niúmáo",
+           "meaning_en": "cattle hair — used of anything there is far too much of"
           }
          ],
          "example_sentence": {
-          "zh": "小鸟很小，它会叫，也会飞。",
-          "pinyin": "Xiǎoniǎo hěn xiǎo, tā huì jiào, yě huì fēi.",
-          "en": "A little bird is small; it can sing and it can fly."
+          "zh": "牛很大，牛奶是白的。",
+          "pinyin": "Niú hěn dà, niúnǎi shì bái de.",
+          "en": "Cows are big, and milk is white."
          },
          "status": "W"
         },
         {
-         "character": "鱼",
-         "pinyin": "yú",
-         "meaning_en": "fish",
+         "character": "朋",
+         "pinyin": "péng",
+         "meaning_en": "(in 朋友) friend",
          "stroke_count": 8,
-         "radical": "鱼",
+         "radical": "月",
          "etymology": {
           "kind": "documented",
-          "zh": "“鱼”画的是一条鱼，头在上面，尾在下面。中间的“田”，本来画的是鱼身上一片一片的样子（繁体：魚）。",
-          "en": "鱼 is a fish stood on its tail: head at the top, tail at the bottom. The 田 box in the middle was once the pattern of overlapping scales."
+          "zh": "“朋”今天看上去是两个“月”，可是最早画的是两串贝。古人用贝当钱，两串一样多，放在一起叫一朋。后来“朋”就说在一起的人。",
+          "en": "朋 looks like two 月 (moons) side by side. It first drew two strings of shells, which people once used as money. The two strings are equal and hang together, and so do friends."
          },
          "compounds": [
           {
-           "word": "小鱼",
-           "pinyin": "xiǎoyú",
-           "meaning_en": "a little fish"
+           "word": "朋友",
+           "pinyin": "péngyou",
+           "meaning_en": "friend"
           },
           {
-           "word": "大鱼",
-           "pinyin": "dàyú",
-           "meaning_en": "a big fish"
+           "word": "好朋友",
+           "pinyin": "hǎo péngyou",
+           "meaning_en": "a good friend"
           },
           {
-           "word": "鱼头",
-           "pinyin": "yútóu",
-           "meaning_en": "a fish head"
+           "word": "小朋友",
+           "pinyin": "xiǎopéngyou",
+           "meaning_en": "child, children"
           }
          ],
          "example_sentence": {
-          "zh": "小猫很爱吃鱼，看见小鱼就跑过来。",
-          "pinyin": "Xiǎomāo hěn ài chī yú, kànjiàn xiǎoyú jiù pǎo guòlái.",
-          "en": "The kitten loves fish and runs right over when it sees a little fish."
+          "zh": "小红是我的好朋友。",
+          "pinyin": "Xiǎohóng shì wǒ de hǎo péngyou.",
+          "en": "Xiaohong is my good friend."
          },
          "status": "W"
         },
         {
-         "character": "虫",
-         "pinyin": "chóng",
-         "meaning_en": "bug, insect",
-         "stroke_count": 6,
-         "radical": "虫",
+         "character": "友",
+         "pinyin": "yǒu",
+         "meaning_en": "(in 朋友) friend",
+         "stroke_count": 4,
+         "radical": "又",
          "etymology": {
           "kind": "documented",
-          "zh": "“虫”（繁体：蟲）本来画的是一条小蛇：头大，身子长。后来，小小的、会动的东西，都叫“虫”。",
-          "en": "虫 first drew a small snake — big head, long body. Over time it came to cover every small crawling creature, which is why it now means 'bug'."
+          "zh": "“友”画的是两只右手，一只在上，一只在下，一起做一件事。",
+          "en": "友 draws two right hands, one above the other, working at the same thing. 又, at the bottom, is one of those hands."
          },
          "compounds": [
           {
-           "word": "虫子",
-           "pinyin": "chóngzi",
-           "meaning_en": "a bug"
+           "word": "朋友",
+           "pinyin": "péngyou",
+           "meaning_en": "friend"
           },
           {
-           "word": "小虫",
-           "pinyin": "xiǎochóng",
-           "meaning_en": "a tiny bug"
+           "word": "友好",
+           "pinyin": "yǒuhǎo",
+           "meaning_en": "friendly"
           },
           {
-           "word": "虫牙",
-           "pinyin": "chóngyá",
-           "meaning_en": "a bad tooth, tooth decay"
+           "word": "朋友们",
+           "pinyin": "péngyoumen",
+           "meaning_en": "friends"
           }
          ],
          "example_sentence": {
-          "zh": "这是一只小虫子，它很小，也很可爱。",
-          "pinyin": "Zhè shì yì zhī xiǎo chóngzi, tā hěn xiǎo, yě hěn kě'ài.",
-          "en": "This is a little bug — very small, and rather sweet."
-         },
-         "status": "W"
-        },
-        {
-         "character": "猫",
-         "pinyin": "māo",
-         "meaning_en": "cat",
-         "stroke_count": 11,
-         "radical": "犭",
-         "etymology": {
-          "kind": "documented",
-          "zh": "“猫”左边是“犭”（反犬旁），多与动物有关；右边“苗”提示读音，读起来像猫叫的“喵”（繁体：貓）。",
-          "en": "猫 puts 犭, the animal radical, beside 苗 miáo, which is there for the sound — and miáo is very nearly the noise the animal itself makes."
-         },
-         "compounds": [
-          {
-           "word": "小猫",
-           "pinyin": "xiǎomāo",
-           "meaning_en": "a kitten"
-          },
-          {
-           "word": "白猫",
-           "pinyin": "báimāo",
-           "meaning_en": "a white cat"
-          },
-          {
-           "word": "猫叫",
-           "pinyin": "māo jiào",
-           "meaning_en": "a cat mewing"
-          }
-         ],
-         "example_sentence": {
-          "zh": "我家有一只猫，它是白猫，很可爱。",
-          "pinyin": "Wǒ jiā yǒu yì zhī māo, tā shì báimāo, hěn kě'ài.",
-          "en": "We have a cat at home. She is white, and very sweet."
-         },
-         "status": "W"
-        },
-        {
-         "character": "狗",
-         "pinyin": "gǒu",
-         "meaning_en": "dog",
-         "stroke_count": 8,
-         "radical": "犭",
-         "etymology": {
-          "kind": "documented",
-          "zh": "“狗”左边也是“犭”。“犭”是“犬”写小、立起来的样子，“犬”就是狗。右边的“句”，提示读音。",
-          "en": "狗 also carries 犭, which is 犬 squeezed thin and stood on end — and 犬 is the old word for dog. The 句 on the right is only there for the sound."
-         },
-         "compounds": [
-          {
-           "word": "小狗",
-           "pinyin": "xiǎogǒu",
-           "meaning_en": "a puppy"
-          },
-          {
-           "word": "大狗",
-           "pinyin": "dàgǒu",
-           "meaning_en": "a big dog"
-          },
-          {
-           "word": "狗叫",
-           "pinyin": "gǒu jiào",
-           "meaning_en": "a dog barking"
-          }
-         ],
-         "example_sentence": {
-          "zh": "我的狗很大，它常常跟着我走。",
-          "pinyin": "Wǒ de gǒu hěn dà, tā chángcháng gēnzhe wǒ zǒu.",
-          "en": "My dog is big, and he often walks along behind me."
+          "zh": "我们都是好朋友。",
+          "pinyin": "Wǒmen dōu shì hǎo péngyou.",
+          "en": "We are all good friends."
          },
          "status": "W"
         },
@@ -11499,140 +11435,774 @@
           "en": "I love my cat, and my cat loves me."
          },
          "status": "W"
+        },
+        {
+         "character": "他",
+         "pinyin": "tā",
+         "meaning_en": "he; him",
+         "stroke_count": 5,
+         "radical": "亻",
+         "etymology": {
+          "kind": "documented",
+          "zh": "左边是“亻”，说的是人；右边是“也”。说男孩子、男人，写“他”。",
+          "en": "亻 on the left says that it is a person; 也 is on the right. Write 他 for a boy or a man."
+         },
+         "compounds": [
+          {
+           "word": "他们",
+           "pinyin": "tāmen",
+           "meaning_en": "they, them"
+          },
+          {
+           "word": "他的",
+           "pinyin": "tā de",
+           "meaning_en": "his"
+          }
+         ],
+         "example_sentence": {
+          "zh": "他是明明，他爱马。",
+          "pinyin": "Tā shì Míngming, tā ài mǎ.",
+          "en": "He is Mingming. He loves horses."
+         },
+         "status": "W"
+        },
+        {
+         "character": "她",
+         "pinyin": "tā",
+         "meaning_en": "she; her",
+         "stroke_count": 6,
+         "radical": "女",
+         "etymology": {
+          "kind": "documented",
+          "zh": "以前男女都写“他”。一百多年前，有人把“亻”换成“女”，专门用来说女孩子、女人。读音没有变。",
+          "en": "他 was once written for everyone. About a hundred years ago a writer put 女 (a woman) in place of 亻, and 她 was born. The two still sound the same."
+         },
+         "compounds": [
+          {
+           "word": "她们",
+           "pinyin": "tāmen",
+           "meaning_en": "they (girls or women)"
+          },
+          {
+           "word": "她的",
+           "pinyin": "tā de",
+           "meaning_en": "her, hers"
+          }
+         ],
+         "example_sentence": {
+          "zh": "她是小红，她家有鱼。",
+          "pinyin": "Tā shì Xiǎohóng, tā jiā yǒu yú.",
+          "en": "She is Xiaohong. Her family has fish."
+         },
+         "status": "W"
+        },
+        {
+         "character": "这",
+         "pinyin": "zhè",
+         "meaning_en": "this",
+         "stroke_count": 7,
+         "radical": "辶",
+         "etymology": {
+          "kind": "documented",
+          "zh": "“这”以前写作“這”，本来的意思是“迎接”，所以有“辶”。后来大家借它来说近的东西。",
+          "en": "这 was once written 這. It first meant ‘to go and meet someone’, so it has 辶, walking. Later it was borrowed to point at something near you."
+         },
+         "compounds": [
+          {
+           "word": "这个",
+           "pinyin": "zhège",
+           "meaning_en": "this one"
+          },
+          {
+           "word": "这里",
+           "pinyin": "zhèlǐ",
+           "meaning_en": "here"
+          },
+          {
+           "word": "这么大",
+           "pinyin": "zhème dà",
+           "meaning_en": "this big"
+          }
+         ],
+         "example_sentence": {
+          "zh": "这是我的狗。",
+          "pinyin": "Zhè shì wǒ de gǒu.",
+          "en": "This is my dog."
+         },
+         "status": "W"
+        },
+        {
+         "character": "那",
+         "pinyin": "nà",
+         "meaning_en": "that",
+         "stroke_count": 6,
+         "radical": "阝",
+         "etymology": {
+          "kind": "documented",
+          "zh": "“那”右边的“阝”说的是人住的地方：这个字本来是一个地方的名字。后来大家借它来说远的东西。",
+          "en": "阝 on the right stands for a town: 那 was first the name of a place. Later it was borrowed to point at something further away."
+         },
+         "compounds": [
+          {
+           "word": "那个",
+           "pinyin": "nàge",
+           "meaning_en": "that one"
+          },
+          {
+           "word": "那里",
+           "pinyin": "nàlǐ",
+           "meaning_en": "there"
+          },
+          {
+           "word": "那些",
+           "pinyin": "nàxiē",
+           "meaning_en": "those"
+          }
+         ],
+         "example_sentence": {
+          "zh": "那是谁的猫？",
+          "pinyin": "Nà shì shéi de māo?",
+          "en": "Whose cat is that?"
+         },
+         "status": "W"
         }
        ],
        "recognise_row": [
-        "它",
         "动",
         "物",
-        "朋",
-        "友",
+        "它",
         "尾",
         "巴",
-        "常",
+        "虫",
         "虎",
         "蛇",
+        "兔",
+        "羊",
         "猪",
         "鼠",
+        "袋",
         "条",
+        "常",
         "知",
-        "道",
-        "袋"
+        "道"
        ],
        "recognise_cards": [
-        {
-         "character": "它",
-         "pinyin": "tā",
-         "word": "它们",
-         "word_pinyin": "tāmen",
-         "word_en": "they (animals and things)"
-        },
         {
          "character": "动",
          "pinyin": "dòng",
          "word": "动物",
          "word_pinyin": "dòngwù",
-         "word_en": "animal"
+         "word_en": "animal",
+         "meaning_en": "to move",
+         "words": [
+          {
+           "word": "动物",
+           "pinyin": "dòngwù",
+           "meaning_en": "animal"
+          },
+          {
+           "word": "运动",
+           "pinyin": "yùndòng",
+           "meaning_en": "sport"
+          }
+         ]
         },
         {
          "character": "物",
          "pinyin": "wù",
          "word": "动物",
          "word_pinyin": "dòngwù",
-         "word_en": "animal"
+         "word_en": "animal",
+         "meaning_en": "thing",
+         "words": [
+          {
+           "word": "动物",
+           "pinyin": "dòngwù",
+           "meaning_en": "animal"
+          },
+          {
+           "word": "礼物",
+           "pinyin": "lǐwù",
+           "meaning_en": "a present"
+          }
+         ],
+         "hint_en": "牛, an ox, is on the left."
         },
         {
-         "character": "朋",
-         "pinyin": "péng",
-         "word": "朋友",
-         "word_pinyin": "péngyou",
-         "word_en": "friend"
-        },
-        {
-         "character": "友",
-         "pinyin": "yǒu",
-         "word": "朋友",
-         "word_pinyin": "péngyou",
-         "word_en": "friend"
+         "character": "它",
+         "pinyin": "tā",
+         "word": "它",
+         "word_pinyin": "tā",
+         "word_en": "it",
+         "meaning_en": "it",
+         "words": [
+          {
+           "word": "它的",
+           "pinyin": "tā de",
+           "meaning_en": "its"
+          },
+          {
+           "word": "它们",
+           "pinyin": "tāmen",
+           "meaning_en": "they"
+          }
+         ],
+         "hint_en": "它 is for animals and things."
         },
         {
          "character": "尾",
          "pinyin": "wěi",
          "word": "尾巴",
          "word_pinyin": "wěiba",
-         "word_en": "tail"
+         "word_en": "tail",
+         "meaning_en": "tail",
+         "words": [
+          {
+           "word": "尾巴",
+           "pinyin": "wěiba",
+           "meaning_en": "tail"
+          },
+          {
+           "word": "鱼尾",
+           "pinyin": "yúwěi",
+           "meaning_en": "a fish tail"
+          }
+         ],
+         "hint_en": "毛, fur, is inside."
         },
         {
          "character": "巴",
          "pinyin": "bā",
          "word": "尾巴",
          "word_pinyin": "wěiba",
-         "word_en": "tail"
+         "word_en": "tail",
+         "meaning_en": "(in 尾巴) tail",
+         "words": [
+          {
+           "word": "尾巴",
+           "pinyin": "wěiba",
+           "meaning_en": "tail"
+          },
+          {
+           "word": "嘴巴",
+           "pinyin": "zuǐba",
+           "meaning_en": "mouth"
+          }
+         ]
         },
         {
-         "character": "常",
-         "pinyin": "cháng",
-         "word": "常常",
-         "word_pinyin": "chángcháng",
-         "word_en": "often"
+         "character": "虫",
+         "pinyin": "chóng",
+         "word": "虫子",
+         "word_pinyin": "chóngzi",
+         "word_en": "bug, insect",
+         "meaning_en": "insect, bug",
+         "words": [
+          {
+           "word": "虫子",
+           "pinyin": "chóngzi",
+           "meaning_en": "a bug"
+          },
+          {
+           "word": "小虫",
+           "pinyin": "xiǎochóng",
+           "meaning_en": "a tiny bug"
+          }
+         ],
+         "hint_en": "It began as a drawing of a snake."
         },
         {
          "character": "虎",
          "pinyin": "hǔ",
          "word": "老虎",
          "word_pinyin": "lǎohǔ",
-         "word_en": "tiger"
+         "word_en": "tiger",
+         "meaning_en": "tiger",
+         "words": [
+          {
+           "word": "老虎",
+           "pinyin": "lǎohǔ",
+           "meaning_en": "tiger"
+          },
+          {
+           "word": "小老虎",
+           "pinyin": "xiǎo lǎohǔ",
+           "meaning_en": "a tiger cub"
+          }
+         ]
         },
         {
          "character": "蛇",
          "pinyin": "shé",
          "word": "蛇",
          "word_pinyin": "shé",
-         "word_en": "snake"
+         "word_en": "snake",
+         "meaning_en": "snake",
+         "words": [
+          {
+           "word": "大蛇",
+           "pinyin": "dàshé",
+           "meaning_en": "a big snake"
+          },
+          {
+           "word": "蛇年",
+           "pinyin": "shénián",
+           "meaning_en": "Year of the Snake"
+          }
+         ],
+         "hint_en": "虫 is on the left."
+        },
+        {
+         "character": "兔",
+         "pinyin": "tù",
+         "word": "兔子",
+         "word_pinyin": "tùzi",
+         "word_en": "rabbit",
+         "meaning_en": "rabbit",
+         "words": [
+          {
+           "word": "兔子",
+           "pinyin": "tùzi",
+           "meaning_en": "rabbit"
+          },
+          {
+           "word": "白兔",
+           "pinyin": "báitù",
+           "meaning_en": "a white rabbit"
+          }
+         ],
+         "hint_en": "The dot is its little tail."
+        },
+        {
+         "character": "羊",
+         "pinyin": "yáng",
+         "word": "羊",
+         "word_pinyin": "yáng",
+         "word_en": "sheep, goat",
+         "meaning_en": "sheep, goat",
+         "words": [
+          {
+           "word": "小羊",
+           "pinyin": "xiǎoyáng",
+           "meaning_en": "a lamb"
+          },
+          {
+           "word": "羊毛",
+           "pinyin": "yángmáo",
+           "meaning_en": "wool"
+          }
+         ],
+         "hint_en": "Two horns at the top."
         },
         {
          "character": "猪",
          "pinyin": "zhū",
          "word": "小猪",
          "word_pinyin": "xiǎozhū",
-         "word_en": "piglet"
+         "word_en": "piglet",
+         "meaning_en": "pig",
+         "words": [
+          {
+           "word": "小猪",
+           "pinyin": "xiǎozhū",
+           "meaning_en": "a piglet"
+          },
+          {
+           "word": "猪年",
+           "pinyin": "zhūnián",
+           "meaning_en": "Year of the Pig"
+          }
+         ],
+         "hint_en": "犭 on the left: an animal."
         },
         {
          "character": "鼠",
          "pinyin": "shǔ",
          "word": "老鼠",
          "word_pinyin": "lǎoshǔ",
-         "word_en": "mouse, rat"
-        },
-        {
-         "character": "条",
-         "pinyin": "tiáo",
-         "word": "条",
-         "word_pinyin": "tiáo",
-         "word_en": "measure word for fish, dogs and long thin things"
-        },
-        {
-         "character": "知",
-         "pinyin": "zhī",
-         "word": "知道",
-         "word_pinyin": "zhīdào",
-         "word_en": "to know"
-        },
-        {
-         "character": "道",
-         "pinyin": "dào",
-         "word": "知道",
-         "word_pinyin": "zhīdào",
-         "word_en": "to know"
+         "word_en": "mouse, rat",
+         "meaning_en": "mouse, rat",
+         "words": [
+          {
+           "word": "老鼠",
+           "pinyin": "lǎoshǔ",
+           "meaning_en": "mouse, rat"
+          },
+          {
+           "word": "鼠年",
+           "pinyin": "shǔnián",
+           "meaning_en": "Year of the Rat"
+          }
+         ]
         },
         {
          "character": "袋",
          "pinyin": "dài",
          "word": "袋鼠",
          "word_pinyin": "dàishǔ",
-         "word_en": "kangaroo"
+         "word_en": "kangaroo",
+         "meaning_en": "bag, pocket",
+         "words": [
+          {
+           "word": "袋鼠",
+           "pinyin": "dàishǔ",
+           "meaning_en": "kangaroo"
+          },
+          {
+           "word": "口袋",
+           "pinyin": "kǒudai",
+           "meaning_en": "pocket"
+          }
+         ],
+         "hint_en": "袋鼠: a “pocket mouse”!"
+        },
+        {
+         "character": "条",
+         "pinyin": "tiáo",
+         "word": "条",
+         "word_pinyin": "tiáo",
+         "word_en": "measure word for fish, dogs and long thin things",
+         "meaning_en": "(counts long things)",
+         "words": [
+          {
+           "word": "一条鱼",
+           "pinyin": "yì tiáo yú",
+           "meaning_en": "one fish"
+          },
+          {
+           "word": "一条蛇",
+           "pinyin": "yì tiáo shé",
+           "meaning_en": "one snake"
+          }
+         ]
+        },
+        {
+         "character": "常",
+         "pinyin": "cháng",
+         "word": "常常",
+         "word_pinyin": "chángcháng",
+         "word_en": "often",
+         "meaning_en": "often",
+         "words": [
+          {
+           "word": "常常",
+           "pinyin": "chángcháng",
+           "meaning_en": "often"
+          },
+          {
+           "word": "常来",
+           "pinyin": "cháng lái",
+           "meaning_en": "to come often"
+          }
+         ]
+        },
+        {
+         "character": "知",
+         "pinyin": "zhī",
+         "word": "知道",
+         "word_pinyin": "zhīdào",
+         "word_en": "to know",
+         "meaning_en": "(in 知道) to know",
+         "words": [
+          {
+           "word": "知道",
+           "pinyin": "zhīdào",
+           "meaning_en": "to know"
+          },
+          {
+           "word": "不知道",
+           "pinyin": "bù zhīdào",
+           "meaning_en": "don’t know"
+          }
+         ]
+        },
+        {
+         "character": "道",
+         "pinyin": "dào",
+         "word": "知道",
+         "word_pinyin": "zhīdào",
+         "word_en": "to know",
+         "meaning_en": "way, road",
+         "words": [
+          {
+           "word": "知道",
+           "pinyin": "zhīdào",
+           "meaning_en": "to know"
+          },
+          {
+           "word": "道路",
+           "pinyin": "dàolù",
+           "meaning_en": "road"
+          }
+         ]
         }
-       ]
+       ],
+       "recognise_notes": {
+        "动": {
+         "meaning_en": "to move",
+         "words": [
+          {
+           "word": "动物",
+           "pinyin": "dòngwù",
+           "meaning_en": "animal"
+          },
+          {
+           "word": "运动",
+           "pinyin": "yùndòng",
+           "meaning_en": "sport"
+          }
+         ]
+        },
+        "物": {
+         "meaning_en": "thing",
+         "words": [
+          {
+           "word": "动物",
+           "pinyin": "dòngwù",
+           "meaning_en": "animal"
+          },
+          {
+           "word": "礼物",
+           "pinyin": "lǐwù",
+           "meaning_en": "a present"
+          }
+         ],
+         "hint_en": "牛, an ox, is on the left."
+        },
+        "它": {
+         "meaning_en": "it",
+         "words": [
+          {
+           "word": "它的",
+           "pinyin": "tā de",
+           "meaning_en": "its"
+          },
+          {
+           "word": "它们",
+           "pinyin": "tāmen",
+           "meaning_en": "they"
+          }
+         ],
+         "hint_en": "它 is for animals and things."
+        },
+        "尾": {
+         "meaning_en": "tail",
+         "words": [
+          {
+           "word": "尾巴",
+           "pinyin": "wěiba",
+           "meaning_en": "tail"
+          },
+          {
+           "word": "鱼尾",
+           "pinyin": "yúwěi",
+           "meaning_en": "a fish tail"
+          }
+         ],
+         "hint_en": "毛, fur, is inside."
+        },
+        "巴": {
+         "meaning_en": "(in 尾巴) tail",
+         "words": [
+          {
+           "word": "尾巴",
+           "pinyin": "wěiba",
+           "meaning_en": "tail"
+          },
+          {
+           "word": "嘴巴",
+           "pinyin": "zuǐba",
+           "meaning_en": "mouth"
+          }
+         ]
+        },
+        "虫": {
+         "meaning_en": "insect, bug",
+         "words": [
+          {
+           "word": "虫子",
+           "pinyin": "chóngzi",
+           "meaning_en": "a bug"
+          },
+          {
+           "word": "小虫",
+           "pinyin": "xiǎochóng",
+           "meaning_en": "a tiny bug"
+          }
+         ],
+         "hint_en": "It began as a drawing of a snake."
+        },
+        "虎": {
+         "meaning_en": "tiger",
+         "words": [
+          {
+           "word": "老虎",
+           "pinyin": "lǎohǔ",
+           "meaning_en": "tiger"
+          },
+          {
+           "word": "小老虎",
+           "pinyin": "xiǎo lǎohǔ",
+           "meaning_en": "a tiger cub"
+          }
+         ]
+        },
+        "蛇": {
+         "meaning_en": "snake",
+         "words": [
+          {
+           "word": "大蛇",
+           "pinyin": "dàshé",
+           "meaning_en": "a big snake"
+          },
+          {
+           "word": "蛇年",
+           "pinyin": "shénián",
+           "meaning_en": "Year of the Snake"
+          }
+         ],
+         "hint_en": "虫 is on the left."
+        },
+        "兔": {
+         "meaning_en": "rabbit",
+         "words": [
+          {
+           "word": "兔子",
+           "pinyin": "tùzi",
+           "meaning_en": "rabbit"
+          },
+          {
+           "word": "白兔",
+           "pinyin": "báitù",
+           "meaning_en": "a white rabbit"
+          }
+         ],
+         "hint_en": "The dot is its little tail."
+        },
+        "羊": {
+         "meaning_en": "sheep, goat",
+         "words": [
+          {
+           "word": "小羊",
+           "pinyin": "xiǎoyáng",
+           "meaning_en": "a lamb"
+          },
+          {
+           "word": "羊毛",
+           "pinyin": "yángmáo",
+           "meaning_en": "wool"
+          }
+         ],
+         "hint_en": "Two horns at the top."
+        },
+        "猪": {
+         "meaning_en": "pig",
+         "words": [
+          {
+           "word": "小猪",
+           "pinyin": "xiǎozhū",
+           "meaning_en": "a piglet"
+          },
+          {
+           "word": "猪年",
+           "pinyin": "zhūnián",
+           "meaning_en": "Year of the Pig"
+          }
+         ],
+         "hint_en": "犭 on the left: an animal."
+        },
+        "鼠": {
+         "meaning_en": "mouse, rat",
+         "words": [
+          {
+           "word": "老鼠",
+           "pinyin": "lǎoshǔ",
+           "meaning_en": "mouse, rat"
+          },
+          {
+           "word": "鼠年",
+           "pinyin": "shǔnián",
+           "meaning_en": "Year of the Rat"
+          }
+         ]
+        },
+        "袋": {
+         "meaning_en": "bag, pocket",
+         "words": [
+          {
+           "word": "袋鼠",
+           "pinyin": "dàishǔ",
+           "meaning_en": "kangaroo"
+          },
+          {
+           "word": "口袋",
+           "pinyin": "kǒudai",
+           "meaning_en": "pocket"
+          }
+         ],
+         "hint_en": "袋鼠: a “pocket mouse”!"
+        },
+        "条": {
+         "meaning_en": "(counts long things)",
+         "words": [
+          {
+           "word": "一条鱼",
+           "pinyin": "yì tiáo yú",
+           "meaning_en": "one fish"
+          },
+          {
+           "word": "一条蛇",
+           "pinyin": "yì tiáo shé",
+           "meaning_en": "one snake"
+          }
+         ]
+        },
+        "常": {
+         "meaning_en": "often",
+         "words": [
+          {
+           "word": "常常",
+           "pinyin": "chángcháng",
+           "meaning_en": "often"
+          },
+          {
+           "word": "常来",
+           "pinyin": "cháng lái",
+           "meaning_en": "to come often"
+          }
+         ]
+        },
+        "知": {
+         "meaning_en": "(in 知道) to know",
+         "words": [
+          {
+           "word": "知道",
+           "pinyin": "zhīdào",
+           "meaning_en": "to know"
+          },
+          {
+           "word": "不知道",
+           "pinyin": "bù zhīdào",
+           "meaning_en": "don’t know"
+          }
+         ]
+        },
+        "道": {
+         "meaning_en": "way, road",
+         "words": [
+          {
+           "word": "知道",
+           "pinyin": "zhīdào",
+           "meaning_en": "to know"
+          },
+          {
+           "word": "道路",
+           "pinyin": "dàolù",
+           "meaning_en": "road"
+          }
+         ]
+        }
+       }
       },
       {
        "type": "vocabulary",
@@ -11916,20 +12486,20 @@
        },
        "paragraphs_zh": [
         "我叫明明。我家有一只猫、一只狗。它们是我的动物朋友。",
-        "我的猫很小，是一只白猫。它爱吃鱼，一看见小鱼就跑过来。",
+        "这是我的小白猫。它爱吃鱼，一看见小鱼就跑过来。",
         "我的狗很大，尾巴也很长。我们常常带着狗到外面走一走：我走，它也走。",
-        "王老师家有两只小鸟。鸟儿会叫、会飞，它们的羽毛是黑白的。",
-        "小红家有鱼，还有一只小虫子。虫子是不是动物？我不知道。小红说：“虫子也是动物，也是我的好朋友！”",
-        "我还爱马。马很大很大，会走会跑。在动物园，我爱看老虎、蛇和袋鼠。",
+        "那两只小鸟是王老师家的。鸟儿会叫、会飞，它们的羽毛是黑白的。",
+        "这是小红，她家有鱼，还有一只小虫子。虫子是不是动物？我不知道。她说：“虫子也是动物，也是我的好朋友！”",
+        "我和爸爸都爱马。他说：“马很大，会走会跑。”在动物园，我爱看老虎、蛇和袋鼠。",
         "你家有没有动物朋友？"
        ],
        "paragraphs_pinyin": [
         "Wǒ jiào Míngming. Wǒ jiā yǒu yì zhī māo, yì zhī gǒu. Tāmen shì wǒ de dòngwù péngyou.",
-        "Wǒ de māo hěn xiǎo, shì yì zhī báimāo. Tā ài chī yú, yí kànjiàn xiǎoyú jiù pǎo guòlái.",
+        "Zhè shì wǒ de xiǎo báimāo. Tā ài chī yú, yí kànjiàn xiǎoyú jiù pǎo guòlái.",
         "Wǒ de gǒu hěn dà, wěiba yě hěn cháng. Wǒmen chángcháng dàizhe gǒu dào wàimiàn zǒu yi zǒu: wǒ zǒu, tā yě zǒu.",
-        "Wáng lǎoshī jiā yǒu liǎng zhī xiǎoniǎo. Niǎor huì jiào, huì fēi, tāmen de yǔmáo shì hēibái de.",
-        "Xiǎohóng jiā yǒu yú, hái yǒu yì zhī xiǎo chóngzi. Chóngzi shì bu shì dòngwù? Wǒ bù zhīdào. Xiǎohóng shuō: “Chóngzi yě shì dòngwù, yě shì wǒ de hǎo péngyou!”",
-        "Wǒ hái ài mǎ. Mǎ hěn dà hěn dà, huì zǒu huì pǎo. Zài dòngwùyuán, wǒ ài kàn lǎohǔ, shé hé dàishǔ.",
+        "Nà liǎng zhī xiǎoniǎo shì Wáng lǎoshī jiā de. Niǎor huì jiào, huì fēi, tāmen de yǔmáo shì hēibái de.",
+        "Zhè shì Xiǎohóng, tā jiā yǒu yú, hái yǒu yì zhī xiǎo chóngzi. Chóngzi shì bu shì dòngwù? Wǒ bù zhīdào. Tā shuō: “Chóngzi yě shì dòngwù, yě shì wǒ de hǎo péngyou!”",
+        "Wǒ hé bàba dōu ài mǎ. Tā shuō: “Mǎ hěn dà, huì zǒu huì pǎo.” Zài dòngwùyuán, wǒ ài kàn lǎohǔ, shé hé dàishǔ.",
         "Nǐ jiā yǒu méiyǒu dòngwù péngyou?"
        ],
        "after_tasks": [
@@ -12076,6 +12646,99 @@
         },
         {
          "n": 2,
+         "kind": "match",
+         "label_zh": "小动物和什么",
+         "prompt_zh": "看图，想一想，连一连。",
+         "prompt_pinyin": "Kàn tú, xiǎng yi xiǎng, lián yi lián.",
+         "prompt_en": "Look at the pictures. Match each animal to what goes with it.",
+         "pairs": [
+          {
+           "left": "鸟",
+           "left_pinyin": "niǎo",
+           "pic": "b1_u05_card_niao_bird",
+           "right": "飞 fēi · fly"
+          },
+          {
+           "left": "马",
+           "left_pinyin": "mǎ",
+           "pic": "b1_u05_card_ma_horse",
+           "right": "跑 pǎo · run"
+          },
+          {
+           "left": "鱼",
+           "left_pinyin": "yú",
+           "pic": "b1_u05_card_yu_fish",
+           "right": "水 shuǐ · water"
+          },
+          {
+           "left": "猫",
+           "left_pinyin": "māo",
+           "pic": "b1_u05_card_mao_cat",
+           "right": "吃鱼 chī yú · eat fish"
+          },
+          {
+           "left": "牛",
+           "left_pinyin": "niú",
+           "pic": "b1_u05_card_niu_cow",
+           "right": "牛奶 niúnǎi · milk"
+          }
+         ],
+         "answer": "as listed",
+         "answer_note": {
+          "zh": "第一次来的同学也能做第一题和第二题。连好，老师说“鸟”，大家说“飞！”，做动作。",
+          "en": "A child on a first visit can do items 1 and 2 with no earlier characters. Once matched, play call and response: the teacher says 鸟, the class says 飞！ and acts it."
+         },
+         "stream": "core",
+         "purpose": "RM",
+         "skill": "读写",
+         "response_ui": "none",
+         "solo": true,
+         "order": [
+          3,
+          0,
+          4,
+          2,
+          1
+         ]
+        },
+        {
+         "n": 3,
+         "kind": "match",
+         "label_zh": "连一连",
+         "prompt_zh": "看一看：这些字以前长什么样？把图片和今天的汉字连起来。",
+         "prompt_pinyin": "Kàn yi kàn: zhèxiē zì yǐqián zhǎng shénme yàng? Bǎ túpiàn hé jīntiān de Hànzì lián qǐlai.",
+         "prompt_en": "Look at the early pictures and match each one to the character it became.",
+         "pairs": [
+          {
+           "left": "马",
+           "right": "a horse with a mane and four legs"
+          },
+          {
+           "left": "鸟",
+           "right": "a bird with a beak and tail feathers"
+          },
+          {
+           "left": "鱼",
+           "right": "a fish with scales and a tail"
+          },
+          {
+           "left": "虫",
+           "right": "a worm or snake"
+          }
+         ],
+         "answer": "as listed",
+         "answer_note": {
+          "zh": "跟第四课的“目、耳、手、足”一样，这些字以前也是图画。",
+          "en": "Like 目, 耳, 手 and 足 in Unit 4, these characters began as drawings."
+         },
+         "stream": "core",
+         "purpose": "RC",
+         "skill": "读写",
+         "response_ui": "none",
+         "solo": true
+        },
+        {
+         "n": 4,
          "kind": "find_radical",
          "label_zh": "找一找",
          "prompt_zh": "找一找：哪些字有反犬旁？圈出来。",
@@ -12115,42 +12778,56 @@
          "response_ui": "none"
         },
         {
-         "n": 3,
-         "kind": "match",
-         "label_zh": "连一连",
-         "prompt_zh": "看一看：这些字以前长什么样？把图片和今天的汉字连起来。",
-         "prompt_pinyin": "Kàn yi kàn: zhèxiē zì yǐqián zhǎng shénme yàng? Bǎ túpiàn hé jīntiān de Hànzì lián qǐlai.",
-         "prompt_en": "Look at the early pictures and match each one to the character it became.",
-         "pairs": [
-          {
-           "left": "马",
-           "right": "a horse with a mane and four legs"
-          },
-          {
-           "left": "鸟",
-           "right": "a bird with a beak and tail feathers"
-          },
-          {
-           "left": "鱼",
-           "right": "a fish with scales and a tail"
-          },
-          {
-           "left": "虫",
-           "right": "a worm or snake"
-          }
+         "n": 5,
+         "kind": "choose",
+         "label_zh": "只还是条",
+         "prompt_zh": "选一选：只，还是条？",
+         "prompt_pinyin": "Xuǎn yi xuǎn: zhī, háishi tiáo?",
+         "prompt_en": "Choose 只 or 条 for each animal.",
+         "stem_zh": [
+          "一＿＿猫",
+          "一＿＿鱼",
+          "一＿＿鸟",
+          "一＿＿兔子",
+          "一＿＿蛇",
+          "一＿＿羊"
          ],
-         "answer": "as listed",
+         "stem_pinyin": [
+          "yì ＿＿ māo",
+          "yì ＿＿ yú",
+          "yì ＿＿ niǎo",
+          "yì ＿＿ tùzi",
+          "yì ＿＿ shé",
+          "yì ＿＿ yáng"
+         ],
+         "options": [
+          "条",
+          "只"
+         ],
+         "options_pinyin": [
+          "tiáo",
+          "zhī"
+         ],
+         "answer": [
+          "只",
+          "条",
+          "只",
+          "只",
+          "条",
+          "只"
+         ],
          "answer_note": {
-          "zh": "跟第四课的“目、耳、手、足”一样，这些字以前也是图画。",
-          "en": "Like 目, 耳, 手 and 足 in Unit 4, these characters began as drawings."
+          "zh": "长长的、细细的动物用“条”：鱼、蛇。小虫子常常用“只”，像课文里的“一只小虫子”。",
+          "en": "Long, thin animals take 条: a fish, a snake. Small creatures usually take 只 (一只小虫子, as in the text). Children say why in simple words (it may be in English). A dog can be 一只狗 or 一条狗. Ask: what is the same about the bodies of the animals that take 条?"
          },
          "stream": "core",
-         "purpose": "RC",
+         "purpose": "FG",
          "skill": "读写",
-         "response_ui": "none"
+         "response_ui": "none",
+         "solo": true
         },
         {
-         "n": 4,
+         "n": 6,
          "kind": "listen_point",
          "label_zh": "有几只脚",
          "prompt_zh": "听老师问，指一指：是哪个动物？有的问题要指很多个！",
@@ -12204,33 +12881,7 @@
          "response_ui": "none"
         },
         {
-         "n": 5,
-         "kind": "write_sentence",
-         "label_zh": "田字格",
-         "prompt_zh": "看笔顺，在田字格里写“马、鸟、鱼”：先描一个，再写两个。",
-         "prompt_pinyin": "Kàn bǐshùn, zài tiánzìgé lǐ xiě “mǎ, niǎo, yú”: xiān miáo yí gè, zài xiě liǎng gè.",
-         "prompt_en": "Follow the numbered strokes and write 马, 鸟 and 鱼 in the 田字格: trace one, then write two on your own.",
-         "stem_zh": [
-          "马",
-          "鸟",
-          "鱼"
-         ],
-         "answer": [
-          "马",
-          "鸟",
-          "鱼"
-         ],
-         "answer_note": {
-          "zh": "“马”三笔，“鸟”五笔，“鱼”八笔。“鱼”最下面的一横写得长一点；“马”“鸟”的最后一横短一点，不碰到右边那一笔。",
-          "en": "Strokes: 马 3, 鸟 5, 鱼 8. The bottom horizontal of 鱼 is written long, under the whole character. The last horizontal of 马 and 鸟 is short: it stops before it touches the hook on the right. Look back at item 3 and ask: which stroke was once the horse's legs, the bird's claws, the fish's tail? (The last stroke in each.)"
-         },
-         "stream": "core",
-         "purpose": "WC",
-         "skill": "读写",
-         "response_ui": "trace"
-        },
-        {
-         "n": 6,
+         "n": 7,
          "kind": "listen_answer",
          "label_zh": "妈还是马",
          "prompt_zh": "听老师读，举卡片：妈，还是马？",
@@ -12271,60 +12922,186 @@
          "response_ui": "none"
         },
         {
-         "n": 7,
-         "kind": "choose",
-         "label_zh": "只还是条",
-         "prompt_zh": "选一选：只，还是条？",
-         "prompt_pinyin": "Xuǎn yi xuǎn: zhī, háishi tiáo?",
-         "prompt_en": "Choose 只 or 条 for each animal.",
-         "stem_zh": [
-          "一＿＿猫",
-          "一＿＿鱼",
-          "一＿＿鸟",
-          "一＿＿兔子",
-          "一＿＿蛇",
-          "一＿＿羊"
+         "n": 8,
+         "kind": "ask_answer",
+         "label_zh": "这是谁，那是谁",
+         "prompt_zh": "指一指同学，问一问：这是谁？那是谁？",
+         "prompt_pinyin": "Zhǐ yi zhǐ tóngxué, wèn yi wèn: zhè shì shéi? Nà shì shéi?",
+         "prompt_en": "With a partner, point to a classmate near you, then to one further away. Ask who it is and which animal he or she loves.",
+         "questions_zh": [
+          "这是谁？",
+          "那是谁？",
+          "他爱什么动物？／她爱什么动物？"
          ],
-         "stem_pinyin": [
-          "yì ＿＿ māo",
-          "yì ＿＿ yú",
-          "yì ＿＿ niǎo",
-          "yì ＿＿ tùzi",
-          "yì ＿＿ shé",
-          "yì ＿＿ yáng"
-         ],
-         "options": [
-          "条",
-          "只"
-         ],
-         "options_pinyin": [
-          "tiáo",
-          "zhī"
+         "questions_pinyin": [
+          "Zhè shì shéi?",
+          "Nà shì shéi?",
+          "Tā ài shénme dòngwù? / Tā ài shénme dòngwù?"
          ],
          "answer": [
-          "只",
-          "条",
-          "只",
-          "只",
-          "条",
-          "只"
+          "这是明明，他是我的同学。",
+          "那是小红，她是我的好朋友。",
+          "他爱马。／她爱小鸟。"
          ],
          "answer_note": {
-          "zh": "长长的、细细的动物用“条”：鱼、蛇。小虫子常常用“只”，像课文里的“一只小虫子”。",
-          "en": "Long, thin animals take 条: a fish, a snake. Small creatures usually take 只 (一只小虫子, as in the text). Children say why in simple words (it may be in English). A dog can be 一只狗 or 一条狗. Ask: what is the same about the bodies of the animals that take 条?"
+          "zh": "答案可以不一样。身边的同学说“这是……”，坐在那边的同学说“那是……”。第十三题写的就是这样的句子。",
+          "en": "Sample answers. 这是…… for a classmate beside you, 那是…… for one across the room. Item 13 asks for the same kind of sentence in writing."
          },
          "stream": "core",
-         "purpose": "FG",
-         "skill": "读写",
+         "purpose": "SI",
+         "skill": "听说",
          "response_ui": "none"
         },
         {
-         "n": 8,
-         "kind": "choose",
+         "n": 9,
+         "kind": "speak",
+         "label_zh": "演一演，猜一猜",
+         "prompt_zh": "两个人玩：一个人选一张卡片，不说话，演一演；一个人猜。",
+         "prompt_pinyin": "Liǎng gè rén wán: yí gè rén xuǎn yì zhāng kǎpiàn, bù shuōhuà, yǎn yi yǎn; yí gè rén cāi.",
+         "prompt_en": "Animal charades. Read the cards. Choose one in secret and act it without a word. Your partner says 我知道！你是＿＿！ or 我不知道。 Swap after each card.",
+         "stem_zh": [
+          "你是老虎。你的牙很大，你走一走！",
+          "你是一条蛇。你没有脚，爬一爬！",
+          "你是小猪。你的鼻子很大，你很爱吃！",
+          "你是袋鼠。你的口袋里有一只小袋鼠。",
+          "你是小老鼠。你看见了一只大猫！",
+          "猜的人说：“我知道！你是＿＿！”"
+         ],
+         "stem_pinyin": [
+          "Nǐ shì lǎohǔ. Nǐ de yá hěn dà, nǐ zǒu yi zǒu!",
+          "Nǐ shì yì tiáo shé. Nǐ méiyǒu jiǎo, pá yi pá!",
+          "Nǐ shì xiǎozhū. Nǐ de bízi hěn dà, nǐ hěn ài chī!",
+          "Nǐ shì dàishǔ. Nǐ de kǒudai lǐ yǒu yì zhī xiǎo dàishǔ.",
+          "Nǐ shì xiǎo lǎoshǔ. Nǐ kànjiàn le yì zhī dà māo!",
+          "Cāi de rén shuō: “Wǒ zhīdào! Nǐ shì ＿＿!”"
+         ],
+         "answer": [
+          "我知道！你是老虎！",
+          "我知道！你是蛇！",
+          "我知道！你是小猪！",
+          "我知道！你是袋鼠！",
+          "我知道！你是老鼠！",
+          "我不知道。你是什么动物？"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。先一起读五张卡片，再两个人玩。猜的人要说整句“我知道！你是＿＿！”；猜不出，就说“我不知道”。",
+          "en": "Sample answers. Read the five cards together first. The guesser says the whole sentence 我知道！你是＿＿！, or 我不知道 when stuck, and the actor tries again."
+         },
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none"
+        },
+        {
+         "n": 10,
+         "kind": "fill_blank",
+         "label_zh": "找一找，写一写",
+         "prompt_zh": "看一看“马、牛、朋、友、爱、他、她、这、那”，找一找，写在田字格里，每个字写一次。",
+         "prompt_pinyin": "Kàn yi kàn “mǎ, niú, péng, yǒu, ài, tā, tā, zhè, nà”, zhǎo yi zhǎo, xiě zài tiánzìgé lǐ, měi gè zì xiě yí cì.",
+         "prompt_en": "Look closely at the nine characters of this unit. Which ones fit each line? Write each character once.",
+         "stem_zh": [
+          "画的是动物：＿＿ ＿＿",
+          "里面有“也”：＿＿ ＿＿",
+          "里面有“友”：＿＿ ＿＿",
+          "左边和右边一样：＿＿",
+          "有“走之底”：＿＿",
+          "有“右耳旁”：＿＿"
+         ],
+         "stem_pinyin": [
+          "Huà de shì dòngwù: ＿＿ ＿＿",
+          "Lǐmiàn yǒu “yě”: ＿＿ ＿＿",
+          "Lǐmiàn yǒu “yǒu”: ＿＿ ＿＿",
+          "Zuǒbian hé yòubian yíyàng: ＿＿",
+          "Yǒu “zǒuzhīdǐ”: ＿＿",
+          "Yǒu “yòu'ěrpáng”: ＿＿"
+         ],
+         "answer": [
+          "马",
+          "牛",
+          "他",
+          "她",
+          "友",
+          "爱",
+          "朋",
+          "这",
+          "那"
+         ],
+         "answer_note": {
+          "zh": "同一行里，先写哪个字都可以。“走之底”是“辶”，“右耳旁”是“阝”，字卡上都有。“友”自己也算“里面有友”。写完，九个字都写到了，看得出哪个字还要多写几遍。",
+          "en": "Any order within a row. 走之底 is 辶 and 右耳旁 is 阝: both are named on the cards. 友 counts for its own row, with 爱. All nine write characters are written once here, so the page shows which one needs more practice."
+         },
+         "stream": "core",
+         "purpose": "WC",
+         "skill": "读写",
+         "response_ui": "blank",
+         "must_write": [
+          "马",
+          "牛",
+          "朋友",
+          "爱",
+          "他",
+          "她",
+          "这",
+          "那"
+         ],
+         "solo": true
+        },
+        {
+         "n": 11,
+         "kind": "fill_blank",
+         "label_zh": "填一个字",
+         "prompt_zh": "填一填：马、牛、朋、爱、这、那（每个字用一次）",
+         "prompt_pinyin": "Tián yi tián: mǎ, niú, péng, ài, zhè, nà (měi gè zì yòng yí cì)",
+         "prompt_en": "Fill each blank with 马, 牛, 朋, 爱, 这 or 那. Use each one once.",
+         "stem_zh": [
+          "＿＿是我的手。",
+          "你看外面，＿＿是谁的狗？",
+          "小猫很＿＿吃鱼。",
+          "＿＿奶是白色的。",
+          "小红是我的好＿＿友。",
+          "＿＿很大，会走，也会跑。"
+         ],
+         "stem_pinyin": [
+          "＿＿ shì wǒ de shǒu.",
+          "Nǐ kàn wàimiàn, ＿＿ shì shéi de gǒu?",
+          "Xiǎomāo hěn ＿＿ chī yú.",
+          "＿＿ nǎi shì báisè de.",
+          "Xiǎohóng shì wǒ de hǎo ＿＿ you.",
+          "＿＿ hěn dà, huì zǒu, yě huì pǎo."
+         ],
+         "answer": [
+          "这",
+          "那",
+          "爱",
+          "牛",
+          "朋",
+          "马"
+         ],
+         "answer_note": {
+          "zh": "自己的手，用“这”；外面的狗，用“那”。",
+          "en": "Near things take 这 (my own hand), far ones 那 (a dog outside). Do 牛奶 first if the last line is hard: each character is used once."
+         },
+         "stream": "core",
+         "purpose": "FC",
+         "skill": "读写",
+         "response_ui": "blank",
+         "must_write": [
+          "马",
+          "牛",
+          "朋",
+          "爱",
+          "这",
+          "那"
+         ],
+         "solo": true
+        },
+        {
+         "n": 12,
+         "kind": "fill_blank",
          "label_zh": "他、她、它",
-         "prompt_zh": "选一选：他、她，还是它？",
-         "prompt_pinyin": "Xuǎn yi xuǎn: tā, tā, háishi tā?",
-         "prompt_en": "Choose 他 (he), 她 (she) or 它 (it, for an animal). All three sound the same: tā.",
+         "prompt_zh": "填一填：他、她、它（“它”用三次）",
+         "prompt_pinyin": "Tián yi tián: tā, tā, tā (“tā” yòng sān cì)",
+         "prompt_en": "Fill each blank with 他 (he), 她 (she) or 它 (it, for an animal). You will use 它 three times. All three sound the same: tā.",
          "stem_zh": [
           "这是我的猫，＿＿很小。",
           "这是小红，＿＿家有鱼。",
@@ -12338,16 +13115,6 @@
           "Zhè shì Míngming, ＿＿ ài mǎ.",
           "Wǒ jiā de gǒu hěn dà, ＿＿ de wěiba yě hěn cháng.",
           "Wáng lǎoshī jiā yǒu xiǎoniǎo, ＿＿men huì fēi."
-         ],
-         "options": [
-          "它",
-          "他",
-          "她"
-         ],
-         "options_pinyin": [
-          "tā",
-          "tā",
-          "tā"
          ],
          "answer": [
           "它",
@@ -12363,10 +13130,62 @@
          "stream": "core",
          "purpose": "FG",
          "skill": "读写",
-         "response_ui": "none"
+         "response_ui": "blank",
+         "solo": true,
+         "must_write": [
+          "他",
+          "她"
+         ]
         },
         {
-         "n": 9,
+         "n": 13,
+         "kind": "write_sentence",
+         "label_zh": "这是谁，那是谁",
+         "prompt_zh": "写一写家里人和朋友。第一句是例子，把整句写在格子里。",
+         "prompt_pinyin": "Xiě yi xiě jiā lǐ rén hé péngyou. Dì-yī jù shì lìzi, bǎ zhěng jù xiě zài gézi lǐ.",
+         "prompt_en": "Write about your family and friends. Sentence 1 is the example. Write each whole sentence in the boxes.",
+         "stem_zh": [
+          "这是小红，她是我的好朋友。",
+          "这是＿＿，他是我的＿＿。",
+          "那是＿＿，她爱＿＿。",
+          "我爱＿＿，＿＿也爱我。"
+         ],
+         "stem_pinyin": [
+          "Zhè shì Xiǎohóng, tā shì wǒ de hǎo péngyou.",
+          "Zhè shì ＿＿, tā shì wǒ de ＿＿.",
+          "Nà shì ＿＿, tā ài ＿＿.",
+          "Wǒ ài ＿＿, ＿＿ yě ài wǒ."
+         ],
+         "answer": [
+          "这是小红，她是我的好朋友。",
+          "这是大头，他是我的朋友。",
+          "那是妈妈，她爱小马。",
+          "我爱爸爸，爸爸也爱我。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。人的名字可以写拼音。写男的用“他”，写女的用“她”；第二句要写男孩子或者男人，第三句写女孩子或者女人。",
+          "en": "Sample answers. A name may be written in Pinyin. Sentence 2 has 他, so it is about a boy or a man; sentence 3 has 她, so a girl or a woman."
+         },
+         "stream": "core",
+         "purpose": "WS",
+         "skill": "读写",
+         "response_ui": "grid",
+         "model_first": true,
+         "pinyin_ok": true,
+         "must_write": [
+          "这",
+          "那",
+          "是",
+          "他",
+          "她",
+          "我",
+          "的",
+          "朋友",
+          "爱"
+         ]
+        },
+        {
+         "n": 14,
          "kind": "choose",
          "label_zh": "会不会",
          "prompt_zh": "看图，选一选：会 / 不会。",
@@ -12405,15 +13224,16 @@
          "answer_note": {
           "zh": "鸟会飞，马会跑；鱼不会走，猫不会飞。",
           "en": "Check: 会, 会, 不会, 不会."
-         }
+         },
+         "solo": true
         },
         {
-         "n": 10,
+         "n": 15,
          "kind": "write_sentence",
          "label_zh": "会，不会",
-         "prompt_zh": "照第九题的样子，先补全句子，再完整抄写一遍。",
-         "prompt_pinyin": "Zhào dì-jiǔ tí de yàngzi, xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn.",
-         "prompt_en": "Follow item 9: complete each sentence, then copy it out in full.",
+         "prompt_zh": "照第十四题的样子，先补全句子，再完整抄写一遍。",
+         "prompt_pinyin": "Zhào dì-shísì tí de yàngzi, xiān bǔquán jùzi, zài wánzhěng chāoxiě yí biàn.",
+         "prompt_en": "Follow item 14: complete each sentence, then copy it out in full.",
          "stem_zh": [
           "小狗会跑，不会飞。",
           "＿＿会＿＿，不会＿＿。",
@@ -12426,56 +13246,20 @@
          ],
          "answer_note": {
           "zh": "答案可以不一样。不会写的字，可以写拼音。",
-          "en": "Sample answers. Pinyin is fine for any character a child cannot yet write. These are the 会 / 不会 clues the riddle card in item 21 uses."
+          "en": "Sample answers. Pinyin is fine for any character a child cannot yet write. These are the 会 / 不会 clues the riddle card in item 25 uses."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "WS",
          "skill": "读写",
-         "follows": 9,
-         "response_ui": "grid"
+         "follows": 14,
+         "response_ui": "grid",
+         "solo": true,
+         "must_write": [],
+         "pinyin_ok": true,
+         "model_first": true
         },
         {
-         "n": 11,
-         "kind": "speak",
-         "label_zh": "演一演，猜一猜",
-         "prompt_zh": "两个人玩：一个人选一张卡片，不说话，演一演；一个人猜。",
-         "prompt_pinyin": "Liǎng gè rén wán: yí gè rén xuǎn yì zhāng kǎpiàn, bù shuōhuà, yǎn yi yǎn; yí gè rén cāi.",
-         "prompt_en": "Animal charades. Read the cards. Choose one in secret and act it without a word. Your partner says 我知道！你是＿＿！ or 我不知道。 Swap after each card.",
-         "stem_zh": [
-          "你是老虎。你的牙很大，你走一走！",
-          "你是一条蛇。你没有脚，爬一爬！",
-          "你是小猪。你的鼻子很大，你很爱吃！",
-          "你是袋鼠。你的口袋里有一只小袋鼠。",
-          "你是小老鼠。你看见了一只大猫！",
-          "猜的人说：“我知道！你是＿＿！”"
-         ],
-         "stem_pinyin": [
-          "Nǐ shì lǎohǔ. Nǐ de yá hěn dà, nǐ zǒu yi zǒu!",
-          "Nǐ shì yì tiáo shé. Nǐ méiyǒu jiǎo, pá yi pá!",
-          "Nǐ shì xiǎozhū. Nǐ de bízi hěn dà, nǐ hěn ài chī!",
-          "Nǐ shì dàishǔ. Nǐ de kǒudai lǐ yǒu yì zhī xiǎo dàishǔ.",
-          "Nǐ shì xiǎo lǎoshǔ. Nǐ kànjiàn le yì zhī dà māo!",
-          "Cāi de rén shuō: “Wǒ zhīdào! Nǐ shì ＿＿!”"
-         ],
-         "answer": [
-          "我知道！你是老虎！",
-          "我知道！你是蛇！",
-          "我知道！你是小猪！",
-          "我知道！你是袋鼠！",
-          "我知道！你是老鼠！",
-          "我不知道。你是什么动物？"
-         ],
-         "answer_note": {
-          "zh": "答案可以不一样。先一起读五张卡片，再两个人玩。猜的人要说整句“我知道！你是＿＿！”；猜不出，就说“我不知道”。",
-          "en": "Sample answers. Read the five cards together first. The guesser says the whole sentence 我知道！你是＿＿！, or 我不知道 when stuck, and the actor tries again."
-         },
-         "stream": "core",
-         "purpose": "SI",
-         "skill": "听说",
-         "response_ui": "none"
-        },
-        {
-         "n": 12,
+         "n": 16,
          "kind": "read_answer",
          "label_zh": "读一读，回答问题",
          "prompt_zh": "读课文，回答：谁家有什么动物？",
@@ -12509,48 +13293,22 @@
          "stream": "core",
          "purpose": "UT",
          "skill": "读写",
-         "response_ui": "blank"
+         "response_ui": "blank",
+         "must_write": [
+          "有",
+          "小",
+          "很",
+          "长"
+         ],
+         "pinyin_ok": true
         },
         {
-         "n": 13,
-         "kind": "read_answer",
-         "label_zh": "读一读：袋鼠",
-         "prompt_zh": "读一读，回答问题。",
-         "prompt_pinyin": "Dú yi dú, huídá wèntí.",
-         "prompt_en": "Read about an Australian animal, then answer the questions.",
-         "stem_zh": "这是袋鼠，它是澳大利亚的动物。袋鼠很大，跑得很快，不会飞。它的尾巴很长，也很大。它爱吃草。袋鼠妈妈有一个“口袋”，小袋鼠就在里面。",
-         "stem_pinyin": "Zhè shì dàishǔ, tā shì Àodàlìyà de dòngwù. Dàishǔ hěn dà, pǎo de hěn kuài, bú huì fēi. Tā de wěiba hěn cháng, yě hěn dà. Tā ài chī cǎo. Dàishǔ māma yǒu yí gè “kǒudai”, xiǎo dàishǔ jiù zài lǐmiàn.",
-         "questions_zh": [
-          "袋鼠是哪里的动物？",
-          "袋鼠爱吃什么？",
-          "小袋鼠在哪里？"
-         ],
-         "questions_pinyin": [
-          "Dàishǔ shì nǎlǐ de dòngwù?",
-          "Dàishǔ ài chī shénme?",
-          "Xiǎo dàishǔ zài nǎlǐ?"
-         ],
-         "answer": [
-          "袋鼠是澳大利亚的动物。",
-          "它爱吃草。",
-          "小袋鼠在妈妈的口袋里面。"
-         ],
-         "answer_note": {
-          "zh": "读完，说一说：中国有大熊猫，澳大利亚有袋鼠，还有考拉。",
-          "en": "Afterwards link to the culture box: China has the giant panda; Australia has the kangaroo and the koala. Kangaroos hop: they run by jumping."
-         },
-         "stream": "core",
-         "purpose": "UR",
-         "skill": "读写",
-         "response_ui": "blank"
-        },
-        {
-         "n": 14,
+         "n": 17,
          "kind": "translate",
          "label_zh": "谁爱谁",
          "prompt_zh": "读一读，用英文说一说：谁爱谁？",
          "prompt_pinyin": "Dú yi dú, yòng Yīngwén shuō yi shuō: shéi ài shéi?",
-         "prompt_en": "Read each sentence and say it in English: who does the loving? Act it out with picture cards.",
+         "prompt_en": "Read each sentence and say it in English: who does the loving?",
          "stem_zh": [
           "我爱妈妈。",
           "妈妈爱我。",
@@ -12579,7 +13337,7 @@
          "response_ui": "blank"
         },
         {
-         "n": 15,
+         "n": 18,
          "kind": "read_answer",
          "label_zh": "动物园的牌子",
          "prompt_zh": "这些牌子在动物园里。读一读，回答问题。",
@@ -12636,10 +13394,83 @@
          "stream": "core",
          "purpose": "UR",
          "skill": "读写",
-         "response_ui": "blank"
+         "response_ui": "blank",
+         "must_write": [
+          "小",
+          "手"
+         ]
         },
         {
-         "n": 16,
+         "n": 19,
+         "kind": "read_answer",
+         "label_zh": "读一读：袋鼠",
+         "prompt_zh": "读一读，回答问题。",
+         "prompt_pinyin": "Dú yi dú, huídá wèntí.",
+         "prompt_en": "Read about an Australian animal, then answer the questions.",
+         "stem_zh": "这是袋鼠，它是澳大利亚的动物。袋鼠很大，跑得很快，不会飞。它的尾巴很长，也很大。它爱吃草。袋鼠妈妈有一个“口袋”，小袋鼠就在里面。",
+         "stem_pinyin": "Zhè shì dàishǔ, tā shì Àodàlìyà de dòngwù. Dàishǔ hěn dà, pǎo de hěn kuài, bú huì fēi. Tā de wěiba hěn cháng, yě hěn dà. Tā ài chī cǎo. Dàishǔ māma yǒu yí gè “kǒudai”, xiǎo dàishǔ jiù zài lǐmiàn.",
+         "questions_zh": [
+          "袋鼠是哪里的动物？",
+          "袋鼠爱吃什么？",
+          "小袋鼠在哪里？"
+         ],
+         "questions_pinyin": [
+          "Dàishǔ shì nǎlǐ de dòngwù?",
+          "Dàishǔ ài chī shénme?",
+          "Xiǎo dàishǔ zài nǎlǐ?"
+         ],
+         "answer": [
+          "袋鼠是澳大利亚的动物。",
+          "它爱吃草。",
+          "小袋鼠在妈妈的口袋里面。"
+         ],
+         "answer_note": {
+          "zh": "读完，说一说：中国有大熊猫，澳大利亚有袋鼠，还有考拉。",
+          "en": "Afterwards link to the culture box: China has the giant panda; Australia has the kangaroo and the koala. Kangaroos hop: they run by jumping."
+         },
+         "stream": "L",
+         "purpose": "UR",
+         "skill": "读写",
+         "response_ui": "blank",
+         "must_write": []
+        },
+        {
+         "n": 20,
+         "kind": "draw_label",
+         "label_zh": "三个动物朋友",
+         "prompt_zh": "读一读，画一画：把这三个动物朋友画出来，再给它们起名字。",
+         "prompt_pinyin": "Dú yi dú, huà yi huà: bǎ zhè sān gè dòngwù péngyou huà chūlai, zài gěi tāmen qǐ míngzi.",
+         "prompt_en": "Read, then draw exactly what the lines say. Who is big? Whose tail is long? Where is the mouse? Then give each friend a name and write it.",
+         "stem_zh": [
+          "老虎和小猪是好朋友。",
+          "老虎很大，尾巴很长。小猪很小，尾巴也很小，鼻子很大。",
+          "小老鼠也是它们的朋友，它常常在老虎的头上！",
+          "老虎叫＿＿，小猪叫＿＿，小老鼠叫＿＿。"
+         ],
+         "stem_pinyin": [
+          "Lǎohǔ hé xiǎozhū shì hǎo péngyou.",
+          "Lǎohǔ hěn dà, wěiba hěn cháng. Xiǎozhū hěn xiǎo, wěiba yě hěn xiǎo, bízi hěn dà.",
+          "Xiǎo lǎoshǔ yě shì tāmen de péngyou, tā chángcháng zài lǎohǔ de tóu shàng!",
+          "Lǎohǔ jiào ＿＿, xiǎozhū jiào ＿＿, xiǎo lǎoshǔ jiào ＿＿."
+         ],
+         "answer": [
+          "画老虎（大，尾巴长）、小猪（小，鼻子大，尾巴小），小老鼠在老虎的头上。",
+          "老虎叫大黄，小猪叫小白，小老鼠叫一一。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。看看画：老虎尾巴长，小猪鼻子大，小老鼠在老虎头上。名字可以写汉字，也可以写拼音。",
+          "en": "Sample answer. Check the drawing against the lines: a long tail on the tiger, a big nose on the pig, the mouse on the tiger's head. Names may be in Hanzi or Pinyin."
+         },
+         "stream": "L",
+         "purpose": "DL",
+         "skill": "读写",
+         "response_ui": "blank",
+         "solo": true,
+         "must_write": [],
+         "pinyin_ok": true
+        },
+        {
+         "n": 21,
          "kind": "reorder",
          "label_zh": "十二生肖",
          "prompt_zh": "听老师讲故事，排一排：谁第一？",
@@ -12677,42 +13508,11 @@
          "stream": "core",
          "purpose": "UL",
          "skill": "听说",
-         "response_ui": "blank"
+         "response_ui": "blank",
+         "must_write": []
         },
         {
-         "n": 17,
-         "kind": "draw_label",
-         "label_zh": "三个动物朋友",
-         "prompt_zh": "读一读，画一画：把这三个动物朋友画出来，再给它们起名字。",
-         "prompt_pinyin": "Dú yi dú, huà yi huà: bǎ zhè sān gè dòngwù péngyou huà chūlai, zài gěi tāmen qǐ míngzi.",
-         "prompt_en": "Read, then draw exactly what the lines say. Who is big? Whose tail is long? Where is the mouse? Then give each friend a name and write it.",
-         "stem_zh": [
-          "老虎和小猪是好朋友。",
-          "老虎很大，尾巴很长。小猪很小，尾巴也很小，鼻子很大。",
-          "小老鼠也是它们的朋友，它常常在老虎的头上！",
-          "老虎叫＿＿，小猪叫＿＿，小老鼠叫＿＿。"
-         ],
-         "stem_pinyin": [
-          "Lǎohǔ hé xiǎozhū shì hǎo péngyou.",
-          "Lǎohǔ hěn dà, wěiba hěn cháng. Xiǎozhū hěn xiǎo, wěiba yě hěn xiǎo, bízi hěn dà.",
-          "Xiǎo lǎoshǔ yě shì tāmen de péngyou, tā chángcháng zài lǎohǔ de tóu shàng!",
-          "Lǎohǔ jiào ＿＿, xiǎozhū jiào ＿＿, xiǎo lǎoshǔ jiào ＿＿."
-         ],
-         "answer": [
-          "画老虎（大，尾巴长）、小猪（小，鼻子大，尾巴小），小老鼠在老虎的头上。",
-          "老虎叫大黄，小猪叫小白，小老鼠叫一一。"
-         ],
-         "answer_note": {
-          "zh": "答案可以不一样。看看画：老虎尾巴长，小猪鼻子大，小老鼠在老虎头上。名字可以写汉字，也可以写拼音。",
-          "en": "Sample answer. Check the drawing against the lines: a long tail on the tiger, a big nose on the pig, the mouse on the tiger's head. Names may be in Hanzi or Pinyin."
-         },
-         "stream": "core",
-         "purpose": "DL",
-         "skill": "读写",
-         "response_ui": "blank"
-        },
-        {
-         "n": 18,
+         "n": 22,
          "kind": "ask_answer",
          "label_zh": "问一问",
          "prompt_zh": "和同学互问互答。",
@@ -12743,7 +13543,39 @@
          "response_ui": "none"
         },
         {
-         "n": 19,
+         "n": 23,
+         "kind": "listen_answer",
+         "label_zh": "听谜语",
+         "prompt_zh": "听老师说谜语，猜一猜：它是什么？",
+         "prompt_pinyin": "Tīng lǎoshī shuō míyǔ, cāi yi cāi: tā shì shénme?",
+         "prompt_en": "Your teacher reads an animal riddle. Listen to all the clues, then guess: 它是＿＿！",
+         "script_zh": [
+          "它是黑色的。",
+          "它有一条长尾巴。",
+          "它会跑，不会飞。",
+          "它会叫：“喵喵！”",
+          "它是什么？"
+         ],
+         "questions_zh": [
+          "它是什么？"
+         ],
+         "questions_pinyin": [
+          "Tā shì shénme?"
+         ],
+         "answer": [
+          "它是猫！"
+         ],
+         "answer_note": {
+          "zh": "老师读两遍，第一遍读到第三句停一停，请学生猜。第二十五题写谜语，也是这样一句一句写。",
+          "en": "Read the riddle twice; the first time, stop after the third clue and let children guess, then read the last clue. Ask which clue told them. Item 25 writes a riddle the same way, one clue to a sentence."
+         },
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "response_ui": "none"
+        },
+        {
+         "n": 24,
          "kind": "ask_answer",
          "label_zh": "问一问，猜一猜",
          "prompt_zh": "两个人玩：一个人想一个动物，一个人问，猜一猜它是什么。",
@@ -12771,45 +13603,13 @@
           "zh": "答案可以不一样。只回答“会、不会、有、没有……”。问了三个问题，就猜：“它是＿＿！”",
           "en": "Sample answers: the thinker answers only with the verb (会 / 不会, 有 / 没有 …). After three questions the asker must guess: 它是＿＿！ The questions are the riddle clues turned round."
          },
-         "stream": "core",
+         "stream": "L",
          "purpose": "SI",
          "skill": "听说",
          "response_ui": "none"
         },
         {
-         "n": 20,
-         "kind": "listen_answer",
-         "label_zh": "听谜语",
-         "prompt_zh": "听老师说谜语，猜一猜：它是什么？",
-         "prompt_pinyin": "Tīng lǎoshī shuō míyǔ, cāi yi cāi: tā shì shénme?",
-         "prompt_en": "Your teacher reads an animal riddle. Listen to all the clues, then guess: 它是＿＿！",
-         "script_zh": [
-          "它是黑色的。",
-          "它有一条长尾巴。",
-          "它会跑，不会飞。",
-          "它会叫：“喵喵！”",
-          "它是什么？"
-         ],
-         "questions_zh": [
-          "它是什么？"
-         ],
-         "questions_pinyin": [
-          "Tā shì shénme?"
-         ],
-         "answer": [
-          "它是猫！"
-         ],
-         "answer_note": {
-          "zh": "老师读两遍，第一遍读到第三句停一停，请学生猜。第二十一题写谜语，也是这样一句一句写。",
-          "en": "Read the riddle twice; the first time, stop after the third clue and let children guess, then read the last clue. Ask which clue told them. Item 21 writes a riddle the same way, one clue to a sentence."
-         },
-         "stream": "core",
-         "purpose": "UL",
-         "skill": "听说",
-         "response_ui": "none"
-        },
-        {
-         "n": 21,
+         "n": 25,
          "kind": "write_paragraph",
          "label_zh": "动物谜语",
          "prompt_zh": "写一张动物谜语卡：照样子写三四句。再把动物画在一张纸上，先不给同学看。",
@@ -12831,15 +13631,20 @@
          "stream": "core",
          "purpose": "WT",
          "skill": "读写",
-         "response_ui": "grid"
+         "response_ui": "grid",
+         "must_write": [
+          "有",
+          "爱"
+         ],
+         "pinyin_ok": true
         },
         {
-         "n": 22,
+         "n": 26,
          "kind": "speak",
          "label_zh": "猜一猜",
-         "prompt_zh": "读第二十一题的谜语，请同学猜一猜。猜好了，给同学看你画的动物。",
-         "prompt_pinyin": "Dú dì-èrshíyī tí de míyǔ, qǐng tóngxué cāi yi cāi. Cāi hǎo le, gěi tóngxué kàn nǐ huà de dòngwù.",
-         "prompt_en": "Read your riddle from item 21 to a group. They guess with 它是＿＿！ If a guess has the wrong tone (mā for 马, máo for 猫), say it back with the right tone. Show your drawing, then answer one question: 一只还是一条？为什么？ (A horse and a cow have their own words: 一匹马, 一头牛.)",
+         "prompt_zh": "读第二十五题的谜语，请同学猜一猜。猜好了，给同学看你画的动物。",
+         "prompt_pinyin": "Dú dì-èrshíwǔ tí de míyǔ, qǐng tóngxué cāi yi cāi. Cāi hǎo le, gěi tóngxué kàn nǐ huà de dòngwù.",
+         "prompt_en": "Read your riddle from item 25 to a group. They guess with 它是＿＿！ Show your drawing, then answer one question: 一只还是一条？为什么？ (A horse and a cow have their own words: 一匹马, 一头牛.)",
          "stem_zh": [
           "它是＿＿！",
           "一只还是一条？（马：一匹，牛：一头）"
@@ -12853,14 +13658,52 @@
           "一只。（为什么用“只”、不用“条”，可以用英文说。）"
          ],
          "answer_note": {
-          "zh": "画马说“一匹”，画牛说“一头”，题里写好了。看看学生：能不能照样子写出三四句完整的话；“只、条”和“会、不会”用对了没有；能不能简单说明为什么用“只”或“条”；读谜语时声调准不准。",
-          "en": "For a horse the answer is 一匹, for a cow 一头; both are printed in the item. Checklist: three or four complete sentences copied and changed from the model, in Hanzi with Pinyin where needed; 只/条 and 会/不会 used correctly; a reason for 只 or 条 in simple words (English is fine); the reader hears whether a guess has the right tone and says it back correctly."
+          "zh": "猜的时候声调不对（把“马”说成 mā，把“猫”说成 máo），请写谜语的同学用对的声调再说一遍。画马说“一匹”，画牛说“一头”，题里写好了。看看学生：能不能照样子写出三四句完整的话；“只、条”和“会、不会”用对了没有；能不能简单说明为什么用“只”或“条”；读谜语时声调准不准。",
+          "en": "If a guess has the wrong tone (mā for 马, máo for 猫), the writer says it back with the right tone. For a horse the answer is 一匹, for a cow 一头; both are printed in the item. Checklist: three or four complete sentences copied and changed from the model, in Hanzi with Pinyin where needed; 只/条 and 会/不会 used correctly; a reason for 只 or 条 in simple words (English is fine); the reader hears whether a guess has the right tone and says it back correctly."
          },
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 21,
+         "follows": 25,
          "response_ui": "none"
+        }
+       ],
+       "sections": [
+        {
+         "before": 2,
+         "zh": "读一读：字和词",
+         "pinyin": "Dú yi dú: zì hé cí",
+         "en": "Read characters and words"
+        },
+        {
+         "before": 6,
+         "zh": "听一听，说一说",
+         "pinyin": "Tīng yi tīng, shuō yi shuō",
+         "en": "Listen and talk"
+        },
+        {
+         "before": 10,
+         "zh": "写一写",
+         "pinyin": "Xiě yi xiě",
+         "en": "Write"
+        },
+        {
+         "before": 16,
+         "zh": "读一读：短文和句子",
+         "pinyin": "Dú yi dú: duǎnwén hé jùzi",
+         "en": "Read passages and sentences"
+        },
+        {
+         "before": 21,
+         "zh": "十二生肖",
+         "pinyin": "Shí’èr shēngxiào",
+         "en": "The twelve zodiac animals"
+        },
+        {
+         "before": 23,
+         "zh": "动物谜语",
+         "pinyin": "Dòngwù míyǔ",
+         "en": "Animal riddles: listen, write and guess"
         }
        ]
       },
@@ -12902,6 +13745,11 @@
         "zh": "它是白色的。它有两只长耳朵，还有一条小尾巴。它会跑，不会飞。它爱吃草。它是什么？它是兔子！",
         "pinyin": "Tā shì báisè de. Tā yǒu liǎng zhī cháng ěrduo, hái yǒu yì tiáo xiǎo wěiba. Tā huì pǎo, bú huì fēi. Tā ài chī cǎo. Tā shì shénme? Tā shì tùzi!",
         "en": "It is white. It has two long ears and a little tail. It can run, but it cannot fly. It loves eating grass. What is it? It's a rabbit!"
+       },
+       "prompt": {
+        "zh": "读一读，再说一说你爱的动物。",
+        "pinyin": "Dú yi dú, zài shuō yi shuō nǐ ài de dòngwù.",
+        "en": "Read it aloud. Then talk about an animal you love in the same way."
        }
       },
       {
@@ -12931,6 +13779,11 @@
          "zh": "我认得动物园的牌子：老虎、蛇、袋鼠、小猪。",
          "en": "I can read the animal names on zoo signs: 老虎, 蛇, 袋鼠 and 小猪.",
          "pinyin": "Wǒ rènde dòngwùyuán de páizi: lǎohǔ, shé, dàishǔ, xiǎozhū."
+        },
+        {
+         "zh": "我会自己写“这是我的好朋友”，还会写“那是什么？”",
+         "en": "On my own I can write 这是我的好朋友 and 那是什么？",
+         "pinyin": "Wǒ huì zìjǐ xiě “zhè shì wǒ de hǎo péngyou”, hái huì xiě “nà shì shénme?”"
         }
        ],
        "closing_line_zh": "这一课里，我最喜欢的一个字是＿＿。",
@@ -12984,38 +13837,85 @@
          "days": [
           {
            "day": 1,
-           "task_zh": "写马、鸟、鱼、虫、猫、狗、爱，每个字写一行。",
-           "task_en": "Write 马, 鸟, 鱼, 虫, 猫, 狗 and 爱, one line of each.",
-           "task_pinyin": "Xiě mǎ, niǎo, yú, chóng, māo, gǒu, ài, měi gè zì xiě yì háng.",
-           "purpose": "HC"
+           "task_zh": "在本子上写马、牛、朋、友、爱，每个字写六遍。",
+           "task_en": "In your exercise book write 马, 牛, 朋, 友 and 爱, six times each.",
+           "task_pinyin": "Zài běnzi shàng xiě mǎ, niú, péng, yǒu, ài, měi gè zì xiě liù biàn.",
+           "purpose": "HC",
+           "must_write": [
+            "马",
+            "牛",
+            "朋友",
+            "爱"
+           ],
+           "choice": {
+            "zh": "上面五个字改写三遍，再把鱼、鸟、狗各写三遍。",
+            "en": "Write the five characters above three times each instead, then 鱼, 鸟 and 狗 three times each.",
+            "pinyin": "Shàngmiàn wǔ gè zì gǎi xiě sān biàn, zài bǎ yú, niǎo, gǒu gè xiě sān biàn."
+           }
           },
           {
            "day": 2,
+           "task_zh": "写他、她、这、那，每个字写六遍。",
+           "task_en": "Write 他, 她, 这 and 那, six times each.",
+           "task_pinyin": "Xiě tā, tā, zhè, nà, měi gè zì xiě liù biàn.",
+           "purpose": "HC",
+           "follows": 1,
+           "must_write": [
+            "他",
+            "她",
+            "这",
+            "那"
+           ],
+           "choice": {
+            "zh": "上面四个字改写三遍，再把猫写三遍。",
+            "en": "Write the four characters above three times each instead, then 猫 three times.",
+            "pinyin": "Shàngmiàn sì gè zì gǎi xiě sān biàn, zài bǎ māo xiě sān biàn."
+           }
+          },
+          {
+           "day": 3,
            "task_zh": "在课文里找一找“动物、朋友、尾巴、常常、知道”，圈出来，再读给家里人听。",
            "task_en": "Find 动物, 朋友, 尾巴, 常常 and 知道 in the text. Circle them, then read them to someone at home.",
            "task_pinyin": "Zài kèwén lǐ zhǎo yi zhǎo “dòngwù, péngyou, wěiba, chángcháng, zhīdào”, quān chūlai, zài dú gěi jiā lǐ rén tīng.",
            "purpose": "HF"
           },
           {
-           "day": 3,
-           "task_zh": "读拓展阅读《小红的三个朋友》，回答后面的问题。",
-           "task_en": "Read the extension text \"Xiaohong's Three Friends\" and answer the questions after it.",
-           "task_pinyin": "Dú tuòzhǎn yuèdú 《Xiǎohóng de sān gè péngyou》, huídá hòumiàn de wèntí.",
-           "purpose": "HE"
-          },
-          {
            "day": 4,
-           "task_zh": "画一张家里人的生肖表，照样子填：“爸爸属＿＿。妈妈属＿＿。”",
-           "task_en": "Make a zodiac chart for your family: draw each animal and fill in 爸爸属＿＿。妈妈属＿＿。",
-           "task_pinyin": "Huà yì zhāng jiā lǐ rén de shēngxiào biǎo, zhào yàngzi tián: “Bàba shǔ ＿＿. Māma shǔ ＿＿.”",
-           "purpose": "HW"
+           "task_zh": "不看书，写两句话，写一写你的好朋友。每一句都用“他”或者“她”。",
+           "task_en": "Close the book and write two sentences about a good friend. Use tā in both: the right one for a boy or a girl.",
+           "task_pinyin": "Bú kàn shū, xiě liǎng jù huà, xiě yi xiě nǐ de hǎo péngyou. Měi yí jù dōu yòng “tā” huòzhě “tā”.",
+           "purpose": "HW",
+           "must_write": [
+            "他",
+            "她",
+            "是",
+            "我",
+            "的",
+            "好",
+            "朋友",
+            "爱"
+           ],
+           "answer": [
+            "她是我的好朋友。",
+            "她爱马。"
+           ]
           },
           {
            "day": 5,
            "task_zh": "给你的小动物或者喜欢的动物写一张卡片，最后写“我爱你！”",
            "task_en": "Write a card to your pet or a favourite animal. End it with 我爱你！",
            "task_pinyin": "Gěi nǐ de xiǎo dòngwù huòzhě xǐhuan de dòngwù xiě yì zhāng kǎpiàn, zuìhòu xiě “Wǒ ài nǐ!”",
-           "purpose": "HT"
+           "purpose": "HT",
+           "must_write": [
+            "我",
+            "爱",
+            "你"
+           ],
+           "pinyin_ok": true,
+           "answer": [
+            "小狗，你很大，你的头也很大。",
+            "我爱你！"
+           ]
           }
          ]
         }
@@ -13025,115 +13925,150 @@
        "type": "extension",
        "cards": [
         {
-         "character": "兔",
-         "pinyin": "tù",
-         "meaning_en": "rabbit",
+         "character": "鱼",
+         "pinyin": "yú",
+         "meaning_en": "fish",
          "stroke_count": 8,
-         "radical": "兔",
+         "radical": "鱼",
          "etymology": {
           "kind": "documented",
-          "zh": "“兔”画的是一只兔子：上面是长长的耳朵，中间是身子，右下角那一点，是它的小尾巴。少了那一点，就不是“兔”了。",
-          "en": "兔 draws a rabbit: long ears on top, the body in the middle, and the dot at the bottom right is its little tail. Leave the dot off and you have written a different character altogether."
+          "zh": "“鱼”画的是一条鱼，头在上面，尾在下面。中间的“田”，本来画的是鱼身上一片一片的样子（繁体：魚）。",
+          "en": "鱼 is a fish stood on its tail: head at the top, tail at the bottom. The 田 box in the middle was once the pattern of overlapping scales."
          },
          "compounds": [
           {
-           "word": "兔子",
-           "pinyin": "tùzi",
-           "meaning_en": "a rabbit"
+           "word": "小鱼",
+           "pinyin": "xiǎoyú",
+           "meaning_en": "little fish"
           },
           {
-           "word": "小兔",
-           "pinyin": "xiǎotù",
-           "meaning_en": "a bunny"
+           "word": "大鱼",
+           "pinyin": "dàyú",
+           "meaning_en": "big fish"
           },
           {
-           "word": "白兔",
-           "pinyin": "báitù",
-           "meaning_en": "a white rabbit"
+           "word": "鱼头",
+           "pinyin": "yútóu",
+           "meaning_en": "a fish head"
           }
          ],
          "example_sentence": {
-          "zh": "小兔的耳朵很长，它爱吃草。",
-          "pinyin": "Xiǎotù de ěrduo hěn cháng, tā ài chī cǎo.",
-          "en": "A bunny's ears are long, and it loves eating grass."
+          "zh": "小猫很爱吃鱼，看见小鱼就跑过来。",
+          "pinyin": "Xiǎomāo hěn ài chī yú, kànjiàn xiǎoyú jiù pǎo guòlái.",
+          "en": "The kitten loves fish and runs right over when it sees a little fish."
          },
          "status": "W"
         },
         {
-         "character": "牛",
-         "pinyin": "niú",
-         "meaning_en": "cow, ox",
-         "stroke_count": 4,
-         "radical": "牛",
+         "character": "狗",
+         "pinyin": "gǒu",
+         "meaning_en": "dog",
+         "stroke_count": 8,
+         "radical": "犭",
          "etymology": {
           "kind": "documented",
-          "zh": "“牛”画的是牛头，从前面看：上面两个角向上，中间一横是耳朵，下面一竖是长长的脸。",
-          "en": "牛 is an ox's head seen straight on: two horns pointing up, the ears as the crossbar, and the long face running down the middle."
+          "zh": "“狗”左边也是“犭”。“犭”是“犬”写小、立起来的样子，“犬”就是狗。右边的“句”，提示读音。",
+          "en": "狗 also carries 犭, which is 犬 squeezed thin and stood on end — and 犬 is the old word for dog. The 句 on the right is only there for the sound."
          },
          "compounds": [
           {
-           "word": "牛奶",
-           "pinyin": "niúnǎi",
-           "meaning_en": "milk"
+           "word": "小狗",
+           "pinyin": "xiǎogǒu",
+           "meaning_en": "puppy"
           },
           {
-           "word": "小牛",
-           "pinyin": "xiǎoniú",
-           "meaning_en": "a calf"
+           "word": "大狗",
+           "pinyin": "dàgǒu",
+           "meaning_en": "a big dog"
           },
           {
-           "word": "牛毛",
-           "pinyin": "niúmáo",
-           "meaning_en": "cattle hair — used of anything there is far too much of"
+           "word": "狗叫",
+           "pinyin": "gǒu jiào",
+           "meaning_en": "a dog barking"
           }
          ],
          "example_sentence": {
-          "zh": "牛很大，牛奶是白的。",
-          "pinyin": "Niú hěn dà, niúnǎi shì bái de.",
-          "en": "Cows are big, and milk is white."
+          "zh": "我的狗很大，它常常跟着我走。",
+          "pinyin": "Wǒ de gǒu hěn dà, tā chángcháng gēnzhe wǒ zǒu.",
+          "en": "My dog is big, and he often walks along behind me."
          },
          "status": "W"
         },
         {
-         "character": "羊",
-         "pinyin": "yáng",
-         "meaning_en": "sheep, goat",
-         "stroke_count": 6,
-         "radical": "羊",
+         "character": "猫",
+         "pinyin": "māo",
+         "meaning_en": "cat",
+         "stroke_count": 11,
+         "radical": "犭",
          "etymology": {
           "kind": "documented",
-          "zh": "“羊”画的也是正面看到的动物头，不过头上的两只角是向下弯的，和“牛”向上弯的角刚好相反。",
-          "en": "羊 is also a head seen straight on, but its two horns curve downwards. That is the quickest way to keep the pair apart: 牛's horns go up, 羊's come down."
+          "zh": "“猫”左边是“犭”（反犬旁），多与动物有关；右边“苗”提示读音，读起来像猫叫的“喵”（繁体：貓）。",
+          "en": "猫 puts 犭, the animal radical, beside 苗 miáo, which is there for the sound — and miáo is very nearly the noise the animal itself makes."
          },
          "compounds": [
           {
-           "word": "小羊",
-           "pinyin": "xiǎoyáng",
-           "meaning_en": "a lamb"
+           "word": "小猫",
+           "pinyin": "xiǎomāo",
+           "meaning_en": "kitten"
           },
           {
-           "word": "羊毛",
-           "pinyin": "yángmáo",
-           "meaning_en": "wool"
+           "word": "白猫",
+           "pinyin": "báimāo",
+           "meaning_en": "a white cat"
           },
           {
-           "word": "白羊",
-           "pinyin": "báiyáng",
-           "meaning_en": "a white sheep"
+           "word": "猫叫",
+           "pinyin": "māo jiào",
+           "meaning_en": "a cat mewing"
           }
          ],
          "example_sentence": {
-          "zh": "羊的毛很多，是白的。",
-          "pinyin": "Yáng de máo hěn duō, shì bái de.",
-          "en": "A sheep has a great deal of wool, and it is white."
+          "zh": "我家有一只猫，它是白猫，很可爱。",
+          "pinyin": "Wǒ jiā yǒu yì zhī māo, tā shì báimāo, hěn kě'ài.",
+          "en": "We have a cat at home. She is white, and very sweet."
+         },
+         "status": "W"
+        },
+        {
+         "character": "鸟",
+         "pinyin": "niǎo",
+         "meaning_en": "bird",
+         "stroke_count": 5,
+         "radical": "鸟",
+         "etymology": {
+          "kind": "documented",
+          "zh": "“鸟”画的是一只鸟，站着，头向上：上面一点是鸟的头，中间是身子和毛，下面本来画的是鸟的脚（繁体：鳥）。",
+          "en": "鸟 draws a bird standing side-on with its head up: the dot on top is the head, the body and feathers fill the middle, and what is now the bottom stroke was once its claws."
+         },
+         "compounds": [
+          {
+           "word": "小鸟",
+           "pinyin": "xiǎoniǎo",
+           "meaning_en": "little bird"
+          },
+          {
+           "word": "鸟儿",
+           "pinyin": "niǎor",
+           "meaning_en": "bird"
+          },
+          {
+           "word": "鸟叫",
+           "pinyin": "niǎo jiào",
+           "meaning_en": "birdsong; a bird calling"
+          }
+         ],
+         "example_sentence": {
+          "zh": "小鸟很小，它会叫，也会飞。",
+          "pinyin": "Xiǎoniǎo hěn xiǎo, tā huì jiào, yě huì fēi.",
+          "en": "A little bird is small; it can sing and it can fly."
          },
          "status": "W"
         }
        ],
        "radical_corner": {
         "radical": "犭",
-        "explain_zh": "“犭”叫“反犬旁”，是“犬”写在左边时的样子，“犬”就是狗。带“犭”的字很多是四条腿的动物：猫、狗、猪、猴。看到“犭”，可以先想想：这个字是不是跟动物有关？",
-        "explain_en": "犭 is called 反犬旁, the 'side-dog' element — 犬 (the old word for dog) squeezed thin and stood upright. Characters that carry it are very often four-legged animals: 猫, 狗, 猪, 猴. When you meet a 犭, your first guess should be that the character is an animal.",
+        "explain_zh": "“犭”叫“反犬旁”，是“犬”写在左边时的样子，“犬”就是狗。带“犭”的字很多是四条腿的动物：猫、狗、猪、猴。",
+        "explain_en": "犭 is called 反犬旁, the 'side-dog' element — 犬 (the old word for dog) squeezed thin and stood upright. Characters that carry it are very often four-legged animals: 猫, 狗, 猪, 猴.",
         "family": [
          {
           "character": "犬",
@@ -13178,15 +14113,50 @@
         "after_tasks": [
          {
           "zh": "小红家院子里有几只动物？",
-          "en": "How many animals live outside Xiaohong's house?"
+          "en": "How many animals live in Xiaohong’s yard?"
          },
          {
           "zh": "谁的耳朵很长？",
           "en": "Whose ears are long?"
          },
          {
+          "zh": "兔子和羊爱吃什么？",
+          "en": "What do the rabbit and the sheep love to eat?"
+         },
+         {
           "zh": "说一说：牛会不会飞？",
           "en": "Say it out loud: can a cow fly?"
+         }
+        ],
+        "pic_mm": [
+         56,
+         37.7
+        ],
+        "pic_after": 1,
+        "strip": [
+         {
+          "character": "草",
+          "pinyin": "cǎo",
+          "meaning_en": "grass",
+          "word": "吃草",
+          "word_pinyin": "chī cǎo",
+          "word_en": "to eat grass"
+         },
+         {
+          "character": "院",
+          "pinyin": "yuàn",
+          "meaning_en": "yard",
+          "word": "院子",
+          "word_pinyin": "yuànzi",
+          "word_en": "yard"
+         },
+         {
+          "character": "慢",
+          "pinyin": "màn",
+          "meaning_en": "slow",
+          "word": "慢慢走",
+          "word_pinyin": "mànmàn zǒu",
+          "word_en": "to walk slowly"
          }
         ]
        },
@@ -13198,22 +14168,228 @@
          "它的耳朵＿＿，尾巴＿＿。",
          "它的毛＿＿。",
          "它爱吃＿＿。"
-        ]
+        ],
+        "choice": true,
+        "cells": 36
        }
+      },
+      {
+       "type": "unit_test",
+       "title_zh": "闯关小挑战",
+       "title_en": "Mini Challenge",
+       "parts": [
+        {
+         "n": 1,
+         "kind": "pinyin_write",
+         "skill": "读写",
+         "prompt_zh": "看拼音，写汉字。",
+         "prompt_pinyin": "Kàn pīnyīn, xiě Hànzì.",
+         "prompt_en": "Read the Pinyin and write the characters.",
+         "words": [
+          {
+           "answer": "小马",
+           "answer_pinyin": "xiǎomǎ",
+           "en": "little horse"
+          },
+          {
+           "answer": "大牛",
+           "answer_pinyin": "dà niú",
+           "en": "big cow"
+          },
+          {
+           "answer": "朋友",
+           "answer_pinyin": "péngyou",
+           "en": "friend"
+          },
+          {
+           "answer": "这个",
+           "answer_pinyin": "zhège",
+           "en": "this one"
+          },
+          {
+           "answer": "那个",
+           "answer_pinyin": "nàge",
+           "en": "that one"
+          }
+         ],
+         "must_write": [
+          "小",
+          "马",
+          "大",
+          "牛",
+          "朋友",
+          "这",
+          "那",
+          "个"
+         ]
+        },
+        {
+         "n": 2,
+         "kind": "write_sentences",
+         "skill": "读写",
+         "prompt_zh": "自己写四句话。",
+         "prompt_pinyin": "Zìjǐ xiě sì jù huà.",
+         "prompt_en": "Write four sentences on your own, in characters.",
+         "cues": [
+          {
+           "zh": "告诉大家：你爱妈妈。",
+           "pinyin": "Gàosu dàjiā: nǐ ài māma.",
+           "en": "Tell everyone that you love Mum."
+          },
+          {
+           "zh": "跟同学说一说你爸爸：他爱马。",
+           "pinyin": "Gēn tóngxué shuō yi shuō nǐ bàba: tā ài mǎ.",
+           "en": "Show a classmate a photo: this is your dad, and he loves horses."
+          },
+          {
+           "zh": "小红是你的好朋友。用“她”写一句话。",
+           "pinyin": "Xiǎohóng shì nǐ de hǎo péngyou. Yòng “tā” xiě yí jù huà.",
+           "en": "Xiaohong is your good friend. Say so, and start with ‘she’."
+          },
+          {
+           "zh": "外面有一只动物，你不知道是什么。怎么问？",
+           "pinyin": "Wàimiàn yǒu yì zhī dòngwù, nǐ bù zhīdào shì shénme. Zěnme wèn?",
+           "en": "There is an animal outside, a long way off. Ask what that is."
+          }
+         ],
+         "answer": [
+          "我爱妈妈。",
+          "这是我爸爸，他爱马。",
+          "她是我的好朋友。",
+          "那是什么？"
+         ],
+         "must_write": [
+          "我",
+          "爱",
+          "妈",
+          "这",
+          "是",
+          "爸",
+          "他",
+          "马",
+          "她",
+          "的",
+          "好",
+          "朋友",
+          "那",
+          "什么"
+         ]
+        },
+        {
+         "n": 3,
+         "new_page": true,
+         "kind": "listen_circle",
+         "skill": "听说",
+         "prompt_zh": "听老师说，圈一圈。",
+         "prompt_pinyin": "Tīng lǎoshī shuō, quān yi quān.",
+         "prompt_en": "Listen to your teacher and circle what you hear.",
+         "rows": [
+          [
+           "小猫",
+           "小狗",
+           "小鸟"
+          ],
+          [
+           "老虎",
+           "老鼠",
+           "兔子"
+          ],
+          [
+           "一只",
+           "一条",
+           "一个"
+          ],
+          [
+           "这个",
+           "那个",
+           "哪个"
+          ],
+          [
+           "尾巴",
+           "动物",
+           "朋友"
+          ]
+         ],
+         "script_zh": [
+          "小鸟",
+          "老鼠",
+          "一条",
+          "那个",
+          "尾巴"
+         ],
+         "answer": [
+          "小鸟",
+          "老鼠",
+          "一条",
+          "那个",
+          "尾巴"
+         ]
+        },
+        {
+         "n": 4,
+         "kind": "read_match",
+         "skill": "读写",
+         "prompt_zh": "读一读，连一连。",
+         "prompt_pinyin": "Dú yi dú, lián yi lián.",
+         "prompt_en": "Read each sentence and match it to its meaning.",
+         "pairs": [
+          {
+           "left": "这是我的好朋友。",
+           "right": "This is my good friend."
+          },
+          {
+           "left": "那是谁的马？",
+           "right": "Whose horse is that?"
+          },
+          {
+           "left": "它的尾巴很长。",
+           "right": "Its tail is long."
+          },
+          {
+           "left": "他家有两条蛇。",
+           "right": "His family has two snakes."
+          },
+          {
+           "left": "她常常跟小狗玩。",
+           "right": "She often plays with the puppy."
+          },
+          {
+           "left": "虫子也是动物。",
+           "right": "A bug is an animal too."
+          }
+         ],
+         "order": [
+          4,
+          2,
+          5,
+          0,
+          3,
+          1
+         ],
+         "answer": "as listed"
+        },
+        {
+         "n": 5,
+         "kind": "choice_write",
+         "skill": "读写",
+         "choice": true,
+         "prompt_zh": "用“鱼、狗、猫、鸟”里的一个字写一句话，写在下面。",
+         "prompt_pinyin": "Yòng “yú, gǒu, māo, niǎo” lǐ de yí gè zì xiě yí jù huà, xiě zài xiàmiàn.",
+         "prompt_en": "Choose one of 鱼, 狗, 猫 and 鸟 and write a sentence with it below.",
+         "answer": [
+          "我家有一只猫。",
+          "小鸟很小。"
+         ]
+        }
+       ]
       }
      ],
      "core_sentences": [
       {
-       "zh": "你家有没有动物？",
-       "pinyin": "Nǐ jiā yǒu méiyǒu dòngwù?",
-       "en": "Do you have any pets/animals at home?",
-       "pattern_note_en": "A-not-A yes/no question with 有没有."
-      },
-      {
-       "zh": "我家有一只猫，还有一条鱼。",
-       "pinyin": "Wǒ jiā yǒu yì zhī māo, hái yǒu yì tiáo yú.",
-       "en": "We have a cat and also a fish.",
-       "pattern_note_en": "Animal measure words: 只 (cat/bird) vs 条 (fish)."
+       "zh": "你家有没有动物？我家有一只猫，还有一条鱼。",
+       "pinyin": "Nǐ jiā yǒu méiyǒu dòngwù? Wǒ jiā yǒu yì zhī māo, hái yǒu yì tiáo yú.",
+       "en": "Do you have any animals at home? We have a cat and also a fish.",
+       "pattern_note_en": "只 for a cat or a bird, 条 for a fish."
       },
       {
        "zh": "它会飞／会跑／会走。",
@@ -13226,6 +14402,12 @@
        "pinyin": "Nǐ shǔ shénme? Wǒ shǔ __.",
        "en": "What is your zodiac animal? I am a __.",
        "pattern_note_en": "Asking and saying the zodiac animal with 属."
+      },
+      {
+       "zh": "这是小红，她是我的好朋友。",
+       "pinyin": "Zhè shì Xiǎohóng, tā shì wǒ de hǎo péngyou.",
+       "en": "This is Xiaohong. She is my good friend.",
+       "pattern_note_en": "他 for a boy or a man, 她 for a girl or a woman."
       }
      ],
      "vcaa_codes": [
@@ -13237,17 +14419,22 @@
      ],
      "s_support": [
       "久",
+      "之",
       "互",
       "今",
+      "作",
       "匹",
       "反",
       "叽",
+      "吗",
       "咩",
       "哞",
       "喳",
       "喵",
       "园",
+      "坐",
       "属",
+      "底",
       "德",
       "慢",
       "拖",
@@ -13264,7 +14451,6 @@
       "竹",
       "纸",
       "细",
-      "羽",
       "肖",
       "草",
       "莱",
@@ -13287,15 +14473,14 @@
        "type": "review",
        "read_chars": [
         "马",
-        "鸟",
-        "鱼",
-        "虫",
-        "猫",
-        "狗",
-        "爱",
-        "兔",
         "牛",
-        "羊"
+        "朋",
+        "友",
+        "爱",
+        "他",
+        "她",
+        "这",
+        "那"
        ],
        "say_prompts": [
         {
@@ -13536,27 +14721,31 @@
         "dàishǔ"
        ],
        "recognise_chars": [
-        "它",
         "动",
         "物",
-        "朋",
-        "友",
+        "它",
         "尾",
         "巴",
-        "常",
+        "虫",
         "虎",
         "蛇",
+        "兔",
+        "羊",
         "猪",
         "鼠",
+        "袋",
         "条",
+        "常",
         "知",
         "道",
-        "袋",
+        "鱼",
+        "狗",
+        "猫",
+        "鸟",
         "色",
         "绿",
         "白",
         "黑",
-        "那",
         "颜",
         "第",
         "想",
@@ -13567,27 +14756,31 @@
         "只"
        ],
        "recognise_pinyin": [
-        "tā",
         "dòng",
         "wù",
-        "péng",
-        "yǒu",
+        "tā",
         "wěi",
         "bā",
-        "cháng",
+        "chóng",
         "hǔ",
         "shé",
+        "tù",
+        "yáng",
         "zhū",
         "shǔ",
+        "dài",
         "tiáo",
+        "cháng",
         "zhī",
         "dào",
-        "dài",
+        "yú",
+        "gǒu",
+        "māo",
+        "niǎo",
         "sè",
         "lǜ",
         "bái",
         "hēi",
-        "nà",
         "yán",
         "dì",
         "xiǎng",
@@ -15643,7 +16836,6 @@
       "咖",
       "商",
       "啡",
-      "坐",
       "堡",
       "夹",
       "巧",
@@ -15945,7 +17137,12 @@
         "能",
         "目",
         "足",
-        "牙"
+        "牙",
+        "颜",
+        "毛",
+        "位",
+        "只",
+        "耳"
        ],
        "recognise_pinyin": [
         "zuò",
@@ -15981,7 +17178,12 @@
         "néng",
         "mù",
         "zú",
-        "yá"
+        "yá",
+        "yán",
+        "máo",
+        "wèi",
+        "zhǐ / zhī",
+        "ěr"
        ]
       },
       {
@@ -17962,7 +19164,6 @@
      ],
      "s_support": [
       "乙",
-      "作",
       "具",
       "华",
       "土",
@@ -18329,22 +19530,27 @@
         "椅",
         "用",
         "进",
-        "它",
         "动",
         "物",
-        "朋",
-        "友",
+        "它",
         "尾",
         "巴",
-        "常",
+        "虫",
         "虎",
         "蛇",
+        "兔",
+        "羊",
         "猪",
         "鼠",
+        "袋",
         "条",
+        "常",
         "知",
         "道",
-        "袋"
+        "鱼",
+        "狗",
+        "猫",
+        "鸟"
        ],
        "recognise_pinyin": [
         "jiào",
@@ -18363,22 +19569,27 @@
         "yǐ",
         "yòng",
         "jìn",
-        "tā",
         "dòng",
         "wù",
-        "péng",
-        "yǒu",
+        "tā",
         "wěi",
         "bā",
-        "cháng",
+        "chóng",
         "hǔ",
         "shé",
+        "tù",
+        "yáng",
         "zhū",
         "shǔ",
+        "dài",
         "tiáo",
+        "cháng",
         "zhī",
         "dào",
-        "dài"
+        "yú",
+        "gǒu",
+        "māo",
+        "niǎo"
        ]
       },
       {
@@ -20745,51 +21956,33 @@
       },
       {
        "n": 35,
-       "character": "鸟",
-       "pinyin": "niǎo",
-       "meaning_en": "bird",
-       "strokes": 5,
-       "radical": "鸟",
+       "character": "牛",
+       "pinyin": "niú",
+       "meaning_en": "cow, ox",
+       "strokes": 4,
+       "radical": "牛",
        "unit": 5
       },
       {
        "n": 36,
-       "character": "鱼",
-       "pinyin": "yú",
-       "meaning_en": "fish",
+       "character": "朋",
+       "pinyin": "péng",
+       "meaning_en": "(in 朋友) friend",
        "strokes": 8,
-       "radical": "鱼",
+       "radical": "月",
        "unit": 5
       },
       {
        "n": 37,
-       "character": "虫",
-       "pinyin": "chóng",
-       "meaning_en": "bug, insect",
-       "strokes": 6,
-       "radical": "虫",
+       "character": "友",
+       "pinyin": "yǒu",
+       "meaning_en": "(in 朋友) friend",
+       "strokes": 4,
+       "radical": "又",
        "unit": 5
       },
       {
        "n": 38,
-       "character": "猫",
-       "pinyin": "māo",
-       "meaning_en": "cat",
-       "strokes": 11,
-       "radical": "犭",
-       "unit": 5
-      },
-      {
-       "n": 39,
-       "character": "狗",
-       "pinyin": "gǒu",
-       "meaning_en": "dog",
-       "strokes": 8,
-       "radical": "犭",
-       "unit": 5
-      },
-      {
-       "n": 40,
        "character": "爱",
        "pinyin": "ài",
        "meaning_en": "to love; to be fond of",
@@ -20798,7 +21991,43 @@
        "unit": 5
       },
       {
+       "n": 39,
+       "character": "他",
+       "pinyin": "tā",
+       "meaning_en": "he; him",
+       "strokes": 5,
+       "radical": "亻",
+       "unit": 5
+      },
+      {
+       "n": 40,
+       "character": "她",
+       "pinyin": "tā",
+       "meaning_en": "she; her",
+       "strokes": 6,
+       "radical": "女",
+       "unit": 5
+      },
+      {
        "n": 41,
+       "character": "这",
+       "pinyin": "zhè",
+       "meaning_en": "this",
+       "strokes": 7,
+       "radical": "辶",
+       "unit": 5
+      },
+      {
+       "n": 42,
+       "character": "那",
+       "pinyin": "nà",
+       "meaning_en": "that",
+       "strokes": 6,
+       "radical": "阝",
+       "unit": 5
+      },
+      {
+       "n": 43,
        "character": "吃",
        "pinyin": "chī",
        "meaning_en": "to eat",
@@ -20807,7 +22036,7 @@
        "unit": 6
       },
       {
-       "n": 42,
+       "n": 44,
        "character": "喝",
        "pinyin": "hē",
        "meaning_en": "to drink",
@@ -20816,7 +22045,7 @@
        "unit": 6
       },
       {
-       "n": 43,
+       "n": 45,
        "character": "米",
        "pinyin": "mǐ",
        "meaning_en": "rice (uncooked)",
@@ -20825,7 +22054,7 @@
        "unit": 6
       },
       {
-       "n": 44,
+       "n": 46,
        "character": "水",
        "pinyin": "shuǐ",
        "meaning_en": "water",
@@ -20834,7 +22063,7 @@
        "unit": 6
       },
       {
-       "n": 45,
+       "n": 47,
        "character": "果",
        "pinyin": "guǒ",
        "meaning_en": "fruit",
@@ -20843,7 +22072,7 @@
        "unit": 6
       },
       {
-       "n": 46,
+       "n": 48,
        "character": "菜",
        "pinyin": "cài",
        "meaning_en": "vegetable; a dish of food",
@@ -20852,7 +22081,7 @@
        "unit": 6
       },
       {
-       "n": 47,
+       "n": 49,
        "character": "肉",
        "pinyin": "ròu",
        "meaning_en": "meat",
@@ -20861,7 +22090,7 @@
        "unit": 6
       },
       {
-       "n": 48,
+       "n": 50,
        "character": "书",
        "pinyin": "shū",
        "meaning_en": "book",
@@ -20870,7 +22099,7 @@
        "unit": 7
       },
       {
-       "n": 49,
+       "n": 51,
        "character": "笔",
        "pinyin": "bǐ",
        "meaning_en": "pen; pencil; writing brush",
@@ -20879,7 +22108,7 @@
        "unit": 7
       },
       {
-       "n": 50,
+       "n": 52,
        "character": "门",
        "pinyin": "mén",
        "meaning_en": "door; gate",
@@ -20888,7 +22117,7 @@
        "unit": 7
       },
       {
-       "n": 51,
+       "n": 53,
        "character": "上",
        "pinyin": "shàng",
        "meaning_en": "up, on, above; to attend (class)",
@@ -20897,7 +22126,7 @@
        "unit": 7
       },
       {
-       "n": 52,
+       "n": 54,
        "character": "下",
        "pinyin": "xià",
        "meaning_en": "down, under, below; to finish (class)",
@@ -20906,7 +22135,7 @@
        "unit": 7
       },
       {
-       "n": 53,
+       "n": 55,
        "character": "中",
        "pinyin": "zhōng",
        "meaning_en": "middle, centre; China",
@@ -20915,7 +22144,7 @@
        "unit": 7
       },
       {
-       "n": 54,
+       "n": 56,
        "character": "看",
        "pinyin": "kàn",
        "meaning_en": "to look at; to read; to watch",
@@ -20924,7 +22153,7 @@
        "unit": 7
       },
       {
-       "n": 55,
+       "n": 57,
        "character": "春",
        "pinyin": "chūn",
        "meaning_en": "spring",
@@ -20933,7 +22162,7 @@
        "unit": 8
       },
       {
-       "n": 56,
+       "n": 58,
        "character": "节",
        "pinyin": "jié",
        "meaning_en": "festival; joint, section",
@@ -20942,7 +22171,7 @@
        "unit": 8
       },
       {
-       "n": 57,
+       "n": 59,
        "character": "年",
        "pinyin": "nián",
        "meaning_en": "year",
@@ -20951,7 +22180,7 @@
        "unit": 8
       },
       {
-       "n": 58,
+       "n": 60,
        "character": "福",
        "pinyin": "fú",
        "meaning_en": "good fortune; blessing",
@@ -20960,7 +22189,7 @@
        "unit": 8
       },
       {
-       "n": 59,
+       "n": 61,
        "character": "火",
        "pinyin": "huǒ",
        "meaning_en": "fire",
@@ -20969,7 +22198,7 @@
        "unit": 8
       },
       {
-       "n": 60,
+       "n": 62,
        "character": "乐",
        "pinyin": "lè / yuè",
        "meaning_en": "happy (lè); music (yuè)",
@@ -20978,7 +22207,7 @@
        "unit": 8
       },
       {
-       "n": 61,
+       "n": 63,
        "character": "龙",
        "pinyin": "lóng",
        "meaning_en": "dragon",
@@ -21116,33 +22345,42 @@
       },
       {
        "n": 15,
-       "character": "兔",
-       "pinyin": "tù",
-       "meaning_en": "rabbit",
+       "character": "鱼",
+       "pinyin": "yú",
+       "meaning_en": "fish",
        "strokes": 8,
-       "radical": "兔",
+       "radical": "鱼",
        "unit": 5
       },
       {
        "n": 16,
-       "character": "牛",
-       "pinyin": "niú",
-       "meaning_en": "cow, ox",
-       "strokes": 4,
-       "radical": "牛",
+       "character": "狗",
+       "pinyin": "gǒu",
+       "meaning_en": "dog",
+       "strokes": 8,
+       "radical": "犭",
        "unit": 5
       },
       {
        "n": 17,
-       "character": "羊",
-       "pinyin": "yáng",
-       "meaning_en": "sheep, goat",
-       "strokes": 6,
-       "radical": "羊",
+       "character": "猫",
+       "pinyin": "māo",
+       "meaning_en": "cat",
+       "strokes": 11,
+       "radical": "犭",
        "unit": 5
       },
       {
        "n": 18,
+       "character": "鸟",
+       "pinyin": "niǎo",
+       "meaning_en": "bird",
+       "strokes": 5,
+       "radical": "鸟",
+       "unit": 5
+      },
+      {
+       "n": 19,
        "character": "面",
        "pinyin": "miàn",
        "meaning_en": "noodles; face; side",
@@ -21151,7 +22389,7 @@
        "unit": 6
       },
       {
-       "n": 19,
+       "n": 20,
        "character": "蛋",
        "pinyin": "dàn",
        "meaning_en": "egg",
@@ -21160,7 +22398,7 @@
        "unit": 6
       },
       {
-       "n": 20,
+       "n": 21,
        "character": "包",
        "pinyin": "bāo",
        "meaning_en": "to wrap; a bun; a bag",
@@ -21169,7 +22407,7 @@
        "unit": 6
       },
       {
-       "n": 21,
+       "n": 22,
        "character": "写",
        "pinyin": "xiě",
        "meaning_en": "to write",
@@ -21178,7 +22416,7 @@
        "unit": 7
       },
       {
-       "n": 22,
+       "n": 23,
        "character": "坐",
        "pinyin": "zuò",
        "meaning_en": "to sit",
@@ -21187,7 +22425,7 @@
        "unit": 7
       },
       {
-       "n": 23,
+       "n": 24,
        "character": "纸",
        "pinyin": "zhǐ",
        "meaning_en": "paper",
@@ -21196,7 +22434,7 @@
        "unit": 7
       },
       {
-       "n": 24,
+       "n": 25,
        "character": "灯",
        "pinyin": "dēng",
        "meaning_en": "lamp, lantern, light",
@@ -21205,7 +22443,7 @@
        "unit": 8
       },
       {
-       "n": 25,
+       "n": 26,
        "character": "新",
        "pinyin": "xīn",
        "meaning_en": "new",
@@ -21214,7 +22452,7 @@
        "unit": 8
       },
       {
-       "n": 26,
+       "n": 27,
        "character": "岁",
        "pinyin": "suì",
        "meaning_en": "year of age; a year passing",
@@ -21730,14 +22968,6 @@
       },
       {
        "n": 64,
-       "character": "它",
-       "pinyin": "tā",
-       "word": "它们",
-       "word_pinyin": "tāmen",
-       "unit": 5
-      },
-      {
-       "n": 65,
        "character": "动",
        "pinyin": "dòng",
        "word": "动物",
@@ -21745,7 +22975,7 @@
        "unit": 5
       },
       {
-       "n": 66,
+       "n": 65,
        "character": "物",
        "pinyin": "wù",
        "word": "动物",
@@ -21753,23 +22983,15 @@
        "unit": 5
       },
       {
+       "n": 66,
+       "character": "它",
+       "pinyin": "tā",
+       "word": "它",
+       "word_pinyin": "tā",
+       "unit": 5
+      },
+      {
        "n": 67,
-       "character": "朋",
-       "pinyin": "péng",
-       "word": "朋友",
-       "word_pinyin": "péngyou",
-       "unit": 5
-      },
-      {
-       "n": 68,
-       "character": "友",
-       "pinyin": "yǒu",
-       "word": "朋友",
-       "word_pinyin": "péngyou",
-       "unit": 5
-      },
-      {
-       "n": 69,
        "character": "尾",
        "pinyin": "wěi",
        "word": "尾巴",
@@ -21777,7 +22999,7 @@
        "unit": 5
       },
       {
-       "n": 70,
+       "n": 68,
        "character": "巴",
        "pinyin": "bā",
        "word": "尾巴",
@@ -21785,15 +23007,15 @@
        "unit": 5
       },
       {
-       "n": 71,
-       "character": "常",
-       "pinyin": "cháng",
-       "word": "常常",
-       "word_pinyin": "chángcháng",
+       "n": 69,
+       "character": "虫",
+       "pinyin": "chóng",
+       "word": "虫子",
+       "word_pinyin": "chóngzi",
        "unit": 5
       },
       {
-       "n": 72,
+       "n": 70,
        "character": "虎",
        "pinyin": "hǔ",
        "word": "老虎",
@@ -21801,11 +23023,27 @@
        "unit": 5
       },
       {
-       "n": 73,
+       "n": 71,
        "character": "蛇",
        "pinyin": "shé",
        "word": "蛇",
        "word_pinyin": "shé",
+       "unit": 5
+      },
+      {
+       "n": 72,
+       "character": "兔",
+       "pinyin": "tù",
+       "word": "兔子",
+       "word_pinyin": "tùzi",
+       "unit": 5
+      },
+      {
+       "n": 73,
+       "character": "羊",
+       "pinyin": "yáng",
+       "word": "羊",
+       "word_pinyin": "yáng",
        "unit": 5
       },
       {
@@ -21826,30 +23064,6 @@
       },
       {
        "n": 76,
-       "character": "条",
-       "pinyin": "tiáo",
-       "word": "条",
-       "word_pinyin": "tiáo",
-       "unit": 5
-      },
-      {
-       "n": 77,
-       "character": "知",
-       "pinyin": "zhī",
-       "word": "知道",
-       "word_pinyin": "zhīdào",
-       "unit": 5
-      },
-      {
-       "n": 78,
-       "character": "道",
-       "pinyin": "dào",
-       "word": "知道",
-       "word_pinyin": "zhīdào",
-       "unit": 5
-      },
-      {
-       "n": 79,
        "character": "袋",
        "pinyin": "dài",
        "word": "袋鼠",
@@ -21857,7 +23071,39 @@
        "unit": 5
       },
       {
+       "n": 77,
+       "character": "条",
+       "pinyin": "tiáo",
+       "word": "条",
+       "word_pinyin": "tiáo",
+       "unit": 5
+      },
+      {
+       "n": 78,
+       "character": "常",
+       "pinyin": "cháng",
+       "word": "常常",
+       "word_pinyin": "chángcháng",
+       "unit": 5
+      },
+      {
+       "n": 79,
+       "character": "知",
+       "pinyin": "zhī",
+       "word": "知道",
+       "word_pinyin": "zhīdào",
+       "unit": 5
+      },
+      {
        "n": 80,
+       "character": "道",
+       "pinyin": "dào",
+       "word": "知道",
+       "word_pinyin": "zhīdào",
+       "unit": 5
+      },
+      {
+       "n": 81,
        "character": "做",
        "pinyin": "zuò",
        "word": "做菜",
@@ -21865,7 +23111,7 @@
        "unit": 6
       },
       {
-       "n": 81,
+       "n": 82,
        "character": "青",
        "pinyin": "qīng",
        "word": "青菜",
@@ -21873,7 +23119,7 @@
        "unit": 6
       },
       {
-       "n": 82,
+       "n": 83,
        "character": "饭",
        "pinyin": "fàn",
        "word": "吃饭",
@@ -21881,7 +23127,7 @@
        "unit": 6
       },
       {
-       "n": 83,
+       "n": 84,
        "character": "碗",
        "pinyin": "wǎn",
        "word": "碗",
@@ -21889,7 +23135,7 @@
        "unit": 6
       },
       {
-       "n": 84,
+       "n": 85,
        "character": "最",
        "pinyin": "zuì",
        "word": "最",
@@ -21897,7 +23143,7 @@
        "unit": 6
       },
       {
-       "n": 85,
+       "n": 86,
        "character": "可",
        "pinyin": "kě",
        "word": "可以",
@@ -21905,7 +23151,7 @@
        "unit": 6
       },
       {
-       "n": 86,
+       "n": 87,
        "character": "以",
        "pinyin": "yǐ",
        "word": "可以",
@@ -21913,7 +23159,7 @@
        "unit": 6
       },
       {
-       "n": 87,
+       "n": 88,
        "character": "苹",
        "pinyin": "píng",
        "word": "苹果",
@@ -21921,7 +23167,7 @@
        "unit": 6
       },
       {
-       "n": 88,
+       "n": 89,
        "character": "鸡",
        "pinyin": "jī",
        "word": "鸡肉",
@@ -21929,7 +23175,7 @@
        "unit": 6
       },
       {
-       "n": 89,
+       "n": 90,
        "character": "子",
        "pinyin": "zǐ / zi",
        "word": "包子",
@@ -21937,7 +23183,7 @@
        "unit": 6
       },
       {
-       "n": 90,
+       "n": 91,
        "character": "茶",
        "pinyin": "chá",
        "word": "茶",
@@ -21945,7 +23191,7 @@
        "unit": 6
       },
       {
-       "n": 91,
+       "n": 92,
        "character": "就",
        "pinyin": "jiù",
        "word": "就",
@@ -21953,7 +23199,7 @@
        "unit": 6
       },
       {
-       "n": 92,
+       "n": 93,
        "character": "让",
        "pinyin": "ràng",
        "word": "让",
@@ -21961,7 +23207,7 @@
        "unit": 6
       },
       {
-       "n": 93,
+       "n": 94,
        "character": "今",
        "pinyin": "jīn",
        "word": "今天",
@@ -21969,7 +23215,7 @@
        "unit": 6
       },
       {
-       "n": 94,
+       "n": 95,
        "character": "筷",
        "pinyin": "kuài",
        "word": "筷子",
@@ -21977,7 +23223,7 @@
        "unit": 6
       },
       {
-       "n": 95,
+       "n": 96,
        "character": "吧",
        "pinyin": "ba",
        "word": "吧",
@@ -21985,7 +23231,7 @@
        "unit": 6
       },
       {
-       "n": 96,
+       "n": 97,
        "character": "教",
        "pinyin": "jiào",
        "word": "教室",
@@ -21993,7 +23239,7 @@
        "unit": 7
       },
       {
-       "n": 97,
+       "n": 98,
        "character": "室",
        "pinyin": "shì",
        "word": "教室",
@@ -22001,7 +23247,7 @@
        "unit": 7
       },
       {
-       "n": 98,
+       "n": 99,
        "character": "前",
        "pinyin": "qián",
        "word": "前面",
@@ -22009,7 +23255,7 @@
        "unit": 7
       },
       {
-       "n": 99,
+       "n": 100,
        "character": "板",
        "pinyin": "bǎn",
        "word": "黑板",
@@ -22017,7 +23263,7 @@
        "unit": 7
       },
       {
-       "n": 100,
+       "n": 101,
        "character": "后",
        "pinyin": "hòu",
        "word": "后面",
@@ -22025,7 +23271,7 @@
        "unit": 7
       },
       {
-       "n": 101,
+       "n": 102,
        "character": "老",
        "pinyin": "lǎo",
        "word": "中文老师",
@@ -22033,7 +23279,7 @@
        "unit": 7
       },
       {
-       "n": 102,
+       "n": 103,
        "character": "师",
        "pinyin": "shī",
        "word": "中文老师",
@@ -22041,7 +23287,7 @@
        "unit": 7
       },
       {
-       "n": 103,
+       "n": 104,
        "character": "里",
        "pinyin": "lǐ",
        "word": "里面",
@@ -22049,7 +23295,7 @@
        "unit": 7
       },
       {
-       "n": 104,
+       "n": 105,
        "character": "本",
        "pinyin": "běn",
        "word": "课本",
@@ -22057,7 +23303,7 @@
        "unit": 7
       },
       {
-       "n": 105,
+       "n": 106,
        "character": "开",
        "pinyin": "kāi",
        "word": "开门",
@@ -22065,7 +23311,7 @@
        "unit": 7
       },
       {
-       "n": 106,
+       "n": 107,
        "character": "去",
        "pinyin": "qù",
        "word": "去",
@@ -22073,7 +23319,7 @@
        "unit": 7
       },
       {
-       "n": 107,
+       "n": 108,
        "character": "关",
        "pinyin": "guān",
        "word": "关门",
@@ -22081,7 +23327,7 @@
        "unit": 7
       },
       {
-       "n": 108,
+       "n": 109,
        "character": "桌",
        "pinyin": "zhuō",
        "word": "桌子",
@@ -22089,7 +23335,7 @@
        "unit": 7
       },
       {
-       "n": 109,
+       "n": 110,
        "character": "椅",
        "pinyin": "yǐ",
        "word": "椅子",
@@ -22097,7 +23343,7 @@
        "unit": 7
       },
       {
-       "n": 110,
+       "n": 111,
        "character": "用",
        "pinyin": "yòng",
        "word": "用",
@@ -22105,7 +23351,7 @@
        "unit": 7
       },
       {
-       "n": 111,
+       "n": 112,
        "character": "进",
        "pinyin": "jìn",
        "word": "请进",
@@ -22113,7 +23359,7 @@
        "unit": 7
       },
       {
-       "n": 112,
+       "n": 113,
        "character": "到",
        "pinyin": "dào",
        "word": "到",
@@ -22121,7 +23367,7 @@
        "unit": 8
       },
       {
-       "n": 113,
+       "n": 114,
        "character": "过",
        "pinyin": "guò",
        "word": "过年",
@@ -22129,7 +23375,7 @@
        "unit": 8
       },
       {
-       "n": 114,
+       "n": 115,
        "character": "夜",
        "pinyin": "yè",
        "word": "年夜饭",
@@ -22137,7 +23383,7 @@
        "unit": 8
       },
       {
-       "n": 115,
+       "n": 116,
        "character": "饺",
        "pinyin": "jiǎo",
        "word": "包饺子",
@@ -22145,7 +23391,7 @@
        "unit": 8
       },
       {
-       "n": 116,
+       "n": 117,
        "character": "给",
        "pinyin": "gěi",
        "word": "给",
@@ -22153,7 +23399,7 @@
        "unit": 8
       },
       {
-       "n": 117,
+       "n": 118,
        "character": "烟",
        "pinyin": "yān",
        "word": "烟花",
@@ -22161,7 +23407,7 @@
        "unit": 8
       },
       {
-       "n": 118,
+       "n": 119,
        "character": "花",
        "pinyin": "huā",
        "word": "烟花",
@@ -22169,7 +23415,7 @@
        "unit": 8
       },
       {
-       "n": 119,
+       "n": 120,
        "character": "每",
        "pinyin": "měi",
        "word": "每年",
@@ -22177,7 +23423,7 @@
        "unit": 8
       },
       {
-       "n": 120,
+       "n": 121,
        "character": "快",
        "pinyin": "kuài",
        "word": "快乐",
@@ -22185,7 +23431,7 @@
        "unit": 8
       },
       {
-       "n": 121,
+       "n": 122,
        "character": "来",
        "pinyin": "lái",
        "word": "来",
@@ -22193,7 +23439,7 @@
        "unit": 8
       },
       {
-       "n": 122,
+       "n": 123,
        "character": "您",
        "pinyin": "nín",
        "word": "您",
@@ -22201,7 +23447,7 @@
        "unit": 8
       },
       {
-       "n": 123,
+       "n": 124,
        "character": "闹",
        "pinyin": "nào",
        "word": "热闹",
@@ -22209,7 +23455,7 @@
        "unit": 8
       },
       {
-       "n": 124,
+       "n": 125,
        "character": "挂",
        "pinyin": "guà",
        "word": "挂",
@@ -26168,7 +27414,6 @@
         "受",
         "古",
         "吃",
-        "吗",
         "它",
         "实",
         "忘",
@@ -26190,8 +27435,8 @@
         "狗",
         "球",
         "疼",
-        "盖",
         "示",
+        "羽",
         "脑",
         "腿",
         "般",
@@ -26216,7 +27461,6 @@
         "shòu",
         "gǔ",
         "chī",
-        "ma",
         "tā",
         "shí",
         "wàng",
@@ -26238,8 +27482,8 @@
         "gǒu",
         "qiú",
         "téng",
-        "gài",
         "shì",
+        "yǔ",
         "nǎo",
         "tuǐ",
         "bān",
@@ -26258,17 +27502,22 @@
        "unit": 5,
        "characters": [
         "久",
+        "之",
         "互",
         "今",
+        "作",
         "匹",
         "反",
         "叽",
+        "吗",
         "咩",
         "哞",
         "喳",
         "喵",
         "园",
+        "坐",
         "属",
+        "底",
         "德",
         "慢",
         "拖",
@@ -26285,7 +27534,6 @@
         "竹",
         "纸",
         "细",
-        "羽",
         "肖",
         "草",
         "莱",
@@ -26300,17 +27548,22 @@
        ],
        "pinyin": [
         "jiǔ",
+        "zhī",
         "hù",
         "jīn",
+        "zuò",
         "pǐ",
         "fǎn",
         "jī",
+        "ma",
         "miē",
         "mōu",
         "zhā",
         "miāo",
         "yuán",
+        "zuò",
         "shǔ",
+        "dǐ",
         "dé",
         "màn",
         "tuō",
@@ -26327,7 +27580,6 @@
         "zhú",
         "zhǐ",
         "xì",
-        "yǔ",
         "xiào",
         "cǎo",
         "lái",
@@ -26359,7 +27611,6 @@
         "咖",
         "商",
         "啡",
-        "坐",
         "堡",
         "夹",
         "巧",
@@ -26395,7 +27646,6 @@
         "kā",
         "shāng",
         "fēi",
-        "zuò",
         "bǎo",
         "jiā",
         "qiǎo",
@@ -26420,7 +27670,6 @@
        "unit": 7,
        "characters": [
         "乙",
-        "作",
         "具",
         "华",
         "土",
@@ -26434,7 +27683,6 @@
        ],
        "pinyin": [
         "yǐ",
-        "zuò",
         "jù",
         "huá",
         "tǔ",
@@ -26538,13 +27786,13 @@
       }
      ],
      "totals": {
-      "core_W": 61,
-      "extension_W": 26,
-      "band_W_total": 87,
-      "recognise_R": 124,
+      "core_W": 63,
+      "extension_W": 27,
+      "band_W_total": 90,
+      "recognise_R": 125,
       "vocabulary_rows": 319,
-      "distinct_W_cumulative_end_of_band": 87,
-      "s_support_declared": 453
+      "distinct_W_cumulative_end_of_band": 88,
+      "s_support_declared": 454
      }
     },
     "review": {
@@ -26588,12 +27836,14 @@
         "么",
         "们",
         "马",
-        "鸟",
-        "鱼",
-        "虫",
-        "猫",
-        "狗",
+        "牛",
+        "朋",
+        "友",
         "爱",
+        "他",
+        "她",
+        "这",
+        "那",
         "吃",
         "喝",
         "米",
@@ -26680,22 +27930,23 @@
         "目",
         "足",
         "牙",
-        "它",
         "动",
         "物",
-        "朋",
-        "友",
+        "它",
         "尾",
         "巴",
-        "常",
+        "虫",
         "虎",
         "蛇",
+        "兔",
+        "羊",
         "猪",
         "鼠",
+        "袋",
         "条",
+        "常",
         "知",
         "道",
-        "袋",
         "做",
         "青",
         "饭",
@@ -26806,22 +28057,23 @@
         "mù",
         "zú",
         "yá",
-        "tā",
         "dòng",
         "wù",
-        "péng",
-        "yǒu",
+        "tā",
         "wěi",
         "bā",
-        "cháng",
+        "chóng",
         "hǔ",
         "shé",
+        "tù",
+        "yáng",
         "zhū",
         "shǔ",
+        "dài",
         "tiáo",
+        "cháng",
         "zhī",
         "dào",
-        "dài",
         "zuò",
         "qīng",
         "fàn",
@@ -27039,17 +28291,20 @@
          "title_zh": "动物朋友",
          "core": [
           "马",
-          "鸟",
-          "鱼",
-          "虫",
-          "猫",
-          "狗",
-          "爱"
+          "牛",
+          "朋",
+          "友",
+          "爱",
+          "他",
+          "她",
+          "这",
+          "那"
          ],
          "extension": [
-          "兔",
-          "牛",
-          "羊"
+          "鱼",
+          "狗",
+          "猫",
+          "鸟"
          ]
         },
         {
@@ -27595,8 +28850,8 @@
          "en": "I can say what my family does at New Year."
         },
         {
-         "zh": "我认得这一本书里的一百二十四个认读字。",
-         "en": "I can read this book's 124 recognition characters."
+         "zh": "我认得这一本书里的一百二十五个认读字。",
+         "en": "I can read this book's 125 recognition characters."
         },
         {
          "zh": "我会写这一本书的五十九个字；做了拓展的，还会多二十四个。",

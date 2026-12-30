@@ -44,7 +44,7 @@ def student_pairs(item):
     if len(pairs) < 2:
         return pairs
     rights = [x.get('right', '') for x in pairs]
-    more = [{k: x[k] for k in ('icon', 'left_pinyin') if k in x} for x in pairs]
+    more = [{k: x[k] for k in ('icon', 'pic', 'left_pinyin') if k in x} for x in pairs]
     if item.get('order'):          # set by hand (the meanings of a picture match follow its pictures)
         return [{'left': x.get('left', ''), 'right': rights[o], **m} for x, o, m in zip(pairs, item['order'], more)]
     rng = random.Random(f'cfcs-r6-{CURRENT_BAND[0]}-{CURRENT_UNIT[0]}-{item.get("n")}')
@@ -476,9 +476,9 @@ PURPOSE_EN = {
 
 
 def level_zh(i, items):
-    """核心 / 拓展; in a unit rebuilt to writing table V3 (some item has solo): 必学 / 选做."""
+    """核心 / 拓展; in a unit rebuilt to writing table V3 (some item has solo): 必学 / 拓展."""
     if any(x.get('solo') for x in items):
-        return '选做' if i.get('stream') == 'L' else '必学'
+        return '拓展' if i.get('stream') == 'L' else '必学'
     return STREAM_ZH.get(i.get('stream', ''), i.get('stream', ''))
 
 
@@ -511,9 +511,9 @@ def render_exercises(b):
         label = i.get('label_zh') or KIND_ZH.get(i.get('kind', ''), i.get('kind', ''))
         out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)} · {esc(level_zh(i, items))} · <span class="skill">{esc(skill_of(i))}</span>{" · 可以自己做" if i.get("solo") and TEACHER[0] else ""}</div>')
         out.append(zh_block(i.get('prompt_zh',''), i.get('prompt_pinyin')) + p(i.get('prompt_en',''), 'en'))
-        if i.get('must_write'):
+        if i.get('must_write') and TEACHER[0]:
             # writing table V3: what the child writes from memory; the rest may be copied or written in Pinyin
-            out.append(zh_block('不看书写：' + ' '.join(i['must_write'])) + p('Try these without looking. Copy the rest, or use Pinyin.', 'en'))
+            out.append(zh_block('不看书写：' + ' '.join(i['must_write'])))
         if i.get('stem_zh'):
             stems = i['stem_zh'] if isinstance(i['stem_zh'], list) else [i['stem_zh']]
             spy = i.get('stem_pinyin') or []
@@ -672,7 +672,7 @@ def render_home(b):
                 zh += f'<div class="py">{esc(d["task_pinyin"])}</div>'
             en_ = esc(d.get('task_en',''))
             if isinstance(d.get('choice'), dict):
-                zh += zh_block('【选做】' + d['choice']['zh'], P(d['choice'].get('pinyin')))
+                zh += zh_block('【拓展】' + d['choice']['zh'], P(d['choice'].get('pinyin')))
                 en_ += '<br>' + esc(d['choice'].get('en', ''))
             rows.append([esc(d.get('day','')), zh, en_])
         out.append(table(['Day', '任务', 'English'], rows))
@@ -688,7 +688,7 @@ def render_extension(b):
         out.append('<div class="cards">')
         for c in cards:
             out.append(f'<div class="card small"><div class="char">{han(c.get("character",""), c.get("pinyin"))}</div><div class="pinyin" lang="zh-Latn-pinyin">{esc(c.get("pinyin",""))}</div>'
-                       f'<div>{esc(c.get("meaning_en",""))}</div><div class="meta">部首 {radical_html(c.get("radical",""), c.get("character"))}</div>')
+                       f'<div>{esc(" · ".join(x for x in (c.get("meaning_en"), c.get("short_en")) if x))}</div><div class="meta">部首 {radical_html(c.get("radical",""), c.get("character"))}</div>')
             out.extend(card_detail(c))
             out.append('</div>')
         out.append('</div>')
@@ -706,6 +706,10 @@ def render_extension(b):
         pys = rd.get('paragraphs_pinyin') or []
         for i, z in enumerate(rd.get('paragraphs_zh', [])):
             out.append(zh_block(z, pys[i] if i < len(pys) else None))
+        if rd.get('strip'):          # V3: the characters of the reading that the class has not met
+            out.append(h('h4', '拓展字 / Characters from this reading'))
+            out.append(table(['字', '拼音', 'English', '词', '拼音', 'English'], [[both(c['character'], c['pinyin']), esc(c['pinyin']), esc(c['meaning_en']),
+                              both(c['word'], c['word_pinyin']), esc(c['word_pinyin']), esc(c['word_en'])] for c in rd['strip']]))
         if rd.get('after_tasks'):
             out.append('<p class="endtext">阅读完 · End of reading</p>')
             out.append(h('h3', '阅读问题 / Questions about the reading'))
@@ -718,7 +722,7 @@ def render_extension(b):
             out.extend(zh_en_list(nt if isinstance(nt, list) else [nt]))
     wt = b.get('writing_task')
     if wt:
-        out.append(h('h3', '写一写 / Writing' + (' · 选做' if wt.get('choice') else '')))
+        out.append(h('h3', '写一写 / Writing' + (' · 拓展' if wt.get('choice') else '')))
         out.append(zh_block(wt.get('zh',''), P(wt.get('pinyin'))) + p(wt.get('en',''), 'en'))
         if wt.get('scaffold_zh'):
             out.append('<ul class="scaffold">' + ''.join(f'<li>{esc(x)}</li>' for x in ([y for y in wt['scaffold_zh'].split('\n') if y.strip()] if isinstance(wt['scaffold_zh'], str) else wt['scaffold_zh'])) + '</ul>')
@@ -728,10 +732,8 @@ def render_extension(b):
 def render_test(b):
     """闯关小挑战 (writing table V3). The script and the answers print only in the teacher key."""
     out = [h('h2', esc(b.get('title_zh', '')) + ' / ' + esc(b.get('title_en', '')))]
-    nt = b.get('note') or {}
-    out.append(zh_block(nt.get('zh', ''), P(nt.get('pinyin'))) + p(nt.get('en', ''), 'en'))
     for q in b.get('parts', []):
-        out.append(f'<div class="ex" data-ex="t{esc(q["n"])}"><div class="exhead">{esc(q["n"])}. {esc(q.get("skill", ""))}{" · 选做" if q.get("choice") else ""}</div>')
+        out.append(f'<div class="ex" data-ex="t{esc(q["n"])}"><div class="exhead">{esc(q["n"])}. {esc(q.get("skill", ""))}{" · 拓展" if q.get("choice") else ""}</div>')
         out.append(zh_block(q['prompt_zh'], P(q.get('prompt_pinyin'))) + p(q.get('prompt_en', ''), 'en'))
         k = q['kind']
         if k == 'listen_circle':

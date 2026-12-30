@@ -40,10 +40,17 @@ def _load(name):
 class Taught:
     def __init__(self):
         prog = _load('character_progression_v2.json')
-        late = prog.get('writing_table_v3', {}).get('units', {})
-        # half a unit later: after everything in the unit, before the next one
-        self.W = {c['character']: (c['band'], c['unit'] + (.5 if c['tier'] == 'ext' and f"B{c['band']}U{c['unit']}" in late else 0))
-                  for c in prog['characters']}
+        self.W = {c['character']: (c['band'], c['unit']) for c in prog['characters']}
+        # a card a book prints before the progression's place teaches its character there: a unit that still waits for
+        # writing table V3 keeps its cards (他 and 她 have one in B1U1; the table writes them in B1U5)
+        for p in sorted(glob.glob(os.path.join(HERE, 'content_b?.json'))):
+            with open(p, encoding='utf-8') as f:
+                band = json.load(f)['bands'][0]
+            for u in band['units']:
+                at = (band['band_number'], u['unit_number'])
+                for b in u['blocks']:
+                    for c in b.get('cards') or [] if b['type'] in ('characters_core', 'extension') else []:
+                        self.W[c['character']] = min(self.W.get(c['character'], at), at)
         self.R = {}
         for k, v in _load('recognise_schedule.json')['units'].items():
             b, u = int(k[1]), int(k[3])

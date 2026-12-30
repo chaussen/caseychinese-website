@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Levels and sections of the exercises: 必学, 选做 (stream "L"), what a child can do alone (solo, teacher page only)
+"""Levels and sections of the exercises: 必学, 拓展 (stream "L"; called 选做 below), what a child can do alone (solo, teacher page only)
 and the section headings (John, 29 and 30 Dec 2026, on versions 2 and 3 of the B1U4 trial).
 
     python3 level_marks_check.py            # the units already rebuilt to writing table V3
@@ -79,7 +79,7 @@ def check(name, u, frames):
             bad('M4', f'exercise {i["n"]} is built on {i["follows"]}, which is 选做')
     if name[1] in '12':
         a, b = its[0], its[1]
-        if not (a['kind'] == 'listen_point' and b['kind'] == 'match' and all(p.get('icon') for p in b['pairs'])
+        if not (a['kind'] == 'listen_point' and b['kind'] == 'match' and all(p.get('icon') or p.get('pic') for p in b['pairs'])
                 and not {a['n'], b['n']} & opt):
             bad('M5', 'the first two exercises are not one heard and done and one matched to pictures')
     met = '\n'.join(said) + flat(B['text'].get('paragraphs_zh'))

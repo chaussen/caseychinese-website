@@ -120,20 +120,6 @@
       "tier": "ext"
     },
     {
-      "character": "他",
-      "pinyin": "tā",
-      "band": 1,
-      "unit": 1,
-      "tier": "ext"
-    },
-    {
-      "character": "她",
-      "pinyin": "tā",
-      "band": 1,
-      "unit": 1,
-      "tier": "ext"
-    },
-    {
       "character": "的",
       "pinyin": "de",
       "band": 1,
@@ -400,36 +386,22 @@
       "tier": "core"
     },
     {
-      "character": "鸟",
-      "pinyin": "niǎo",
+      "character": "牛",
+      "pinyin": "niú",
       "band": 1,
       "unit": 5,
       "tier": "core"
     },
     {
-      "character": "鱼",
-      "pinyin": "yú",
+      "character": "朋",
+      "pinyin": "péng",
       "band": 1,
       "unit": 5,
       "tier": "core"
     },
     {
-      "character": "虫",
-      "pinyin": "chóng",
-      "band": 1,
-      "unit": 5,
-      "tier": "core"
-    },
-    {
-      "character": "猫",
-      "pinyin": "māo",
-      "band": 1,
-      "unit": 5,
-      "tier": "core"
-    },
-    {
-      "character": "狗",
-      "pinyin": "gǒu",
+      "character": "友",
+      "pinyin": "yǒu",
       "band": 1,
       "unit": 5,
       "tier": "core"
@@ -442,22 +414,57 @@
       "tier": "core"
     },
     {
-      "character": "兔",
-      "pinyin": "tù",
+      "character": "他",
+      "pinyin": "tā",
+      "band": 1,
+      "unit": 5,
+      "tier": "core"
+    },
+    {
+      "character": "她",
+      "pinyin": "tā",
+      "band": 1,
+      "unit": 5,
+      "tier": "core"
+    },
+    {
+      "character": "这",
+      "pinyin": "zhè",
+      "band": 1,
+      "unit": 5,
+      "tier": "core"
+    },
+    {
+      "character": "那",
+      "pinyin": "nà",
+      "band": 1,
+      "unit": 5,
+      "tier": "core"
+    },
+    {
+      "character": "鱼",
+      "pinyin": "yú",
       "band": 1,
       "unit": 5,
       "tier": "ext"
     },
     {
-      "character": "牛",
-      "pinyin": "niú",
+      "character": "狗",
+      "pinyin": "gǒu",
       "band": 1,
       "unit": 5,
       "tier": "ext"
     },
     {
-      "character": "羊",
-      "pinyin": "yáng",
+      "character": "猫",
+      "pinyin": "māo",
+      "band": 1,
+      "unit": 5,
+      "tier": "ext"
+    },
+    {
+      "character": "鸟",
+      "pinyin": "niǎo",
       "band": 1,
       "unit": 5,
       "tier": "ext"
@@ -1308,20 +1315,6 @@
       "band": 2,
       "unit": 7,
       "tier": "ext"
-    },
-    {
-      "character": "朋",
-      "pinyin": "péng",
-      "band": 2,
-      "unit": 8,
-      "tier": "core"
-    },
-    {
-      "character": "友",
-      "pinyin": "yǒu",
-      "band": 2,
-      "unit": 8,
-      "tier": "core"
     },
     {
       "character": "高",
@@ -3361,6 +3354,10 @@
       "B1U4": {
         "core": 9,
         "ext": 5
+      },
+      "B1U5": {
+        "core": 9,
+        "ext": 4
       }
     },
     "note": "Units listed here follow the signed writing table V3; every other unit still follows the table of December 13. A unit is added when it is rebuilt."

@@ -11,7 +11,8 @@ Multi-band since 2026-08-23 (Band 1 close). Usage:
 
 Idempotent: run it twice and diff to confirm.
 """
-import json, sys
+import json
+import os, sys
 
 path = sys.argv[1] if len(sys.argv) > 1 else 'content_b1.json'
 
@@ -63,6 +64,10 @@ def cum_WR(prog, prior, units, n, bn):
             for b in u['blocks']:
                 if b['type'] == 'characters_core':
                     R |= set(b['recognise_row'])
+                if b['type'] in ('characters_core', 'extension'):
+                    # a card this book prints teaches its character, also while a unit still waits for writing table V3
+                    # (他 and 她 have a card in B1U1; the table writes them in B1U5)
+                    W |= {c['character'] for c in b['cards']}
     # Round 5: a word taught in an EARLIER unit is not part of W or R — the
     # governance engine admits only W, R and declared support in a strict
     # context. Declaring it in s_support is what makes it legal, so the
@@ -232,7 +237,7 @@ for _k, _v in list(d['s_tier_policy'].items()):
         d['s_tier_policy'][_k] = _re.sub(r'(printed set is )\d+( characters)', r'\g<1>%d\2' % _n_lex, _v)
 
 # ---------- unit review rows (generated, R5 P5 + P2) ----------
-# read_chars: every character the previous unit taught (core + extension).
+# read_chars: every character the previous unit taught to write (core + extension; core only in a V3 unit).
 # Book boundaries carry over (B2U1 reviews B1U8). B1U1 has no review block at all
 # (Oracle D14, 2026-12-19: the first unit of the series has nothing to review).
 # recycle_words: every word an earlier unit of this book taught and this unit
@@ -240,14 +245,33 @@ for _k, _v in list(d['s_tier_policy'].items()):
 # recycles; they no longer get a second row in vocabulary.rows.
 
 
+def _v3(u):
+    return any(b['type'] == 'unit_test' for b in u['blocks'])
+
+
 def _cx(u):
     return ([c['character'] for c in blk(u, 'characters_core')['cards']]
             + [c['character'] for c in blk(u, 'extension')['cards']])
 
 
+def _written(u):
+    # a unit rebuilt to writing table V3: everyone writes the core cards only; the rest of its characters come back to be read
+    return [c['character'] for c in blk(u, 'characters_core')['cards']] if _v3(u) else _cx(u)
+
+
 # Round 10: the recognise characters come back too. Each unit's review prints the recognise characters of the
 # unit before it and of the unit three before it (across book boundaries), so every one returns twice.
 _order = [f'B{b}U{n}' for b in (1, 2, 3, 4) for n in range(1, 9)]
+
+# In a V3 unit the characters of the 拓展 frame (extension.cards) are read by everyone: they come back with the row.
+_FRAME = {}
+for _b in sorted({bn, max(1, bn - 1)}):
+    _p = os.path.join(os.path.dirname(os.path.abspath(path)), f'content_b{_b}.json')
+    for _u in (units if _b == bn else json.load(open(_p, encoding='utf-8'))['bands'][0]['units'] if os.path.exists(_p) else []):
+        if _v3(_u):
+            _cs = blk(_u, 'extension')['cards']
+            _FRAME[f"B{_b}U{_u['unit_number']}"] = [c['character'] for c in _cs]
+            _CARDPY.update({c['character']: c['pinyin'] for c in _cs if c['character'] not in _CARDPY})
 
 
 def _back(n):
@@ -256,17 +280,17 @@ def _back(n):
     for step in (1, 3):
         if k - step >= 0:
             out += [x['character'] for x in SCHED[_order[k - step]] if x['character'] not in out]
+            out += [c for c in _FRAME.get(_order[k - step], []) if c not in out]
     here = set(_cx(units[n - 1])) | set(blk(units[n - 1], 'characters_core')['recognise_row'])
     return [c for c in out if c not in here]
 
 
 _prev = None
 if bn > 1:
-    import os
     _pp = os.path.join(os.path.dirname(os.path.abspath(path)),
                        'content_b%d.json' % (bn - 1))
     if os.path.exists(_pp):
-        _prev = _cx(json.load(open(_pp))['bands'][0]['units'][-1])
+        _prev = _written(json.load(open(_pp))['bands'][0]['units'][-1])
 
 _taught = {}
 _pyof = {}
@@ -292,7 +316,7 @@ for _u in units:
         _rv['recycle_pinyin'] = [
             _pyof.get(w, '') if (bn <= 2 or any(c not in _Wn | _Rn for c in hlist(w))) else ''
             for w in _rv['recycle_words']]
-    _prev = _cx(_u)
+    _prev = _written(_u)
     for _r in blk(_u, 'vocabulary')['rows']:
         _taught.setdefault(_r['word'], _u['unit_number'])
         _pyof.setdefault(_r['word'], _r['pinyin'])
@@ -308,7 +332,7 @@ for _u in units:
         c = x['character']
         cand = [r for r in _rows if c in r['word']]
         # a unit rebuilt to writing table V3 shows the character's own meaning when the unit lists it as a word (心, not 小心)
-        v3 = any(b['type'] == 'unit_test' for b in _u['blocks'])
+        v3 = _v3(_u)
         cand.sort(key=lambda r: ((len(r['word']) == 1) != v3, len(r['word'])))
         if cand:
             w, py, en = cand[0]['word'], cand[0]['pinyin'], cand[0]['meaning_en']

@@ -212,6 +212,9 @@ def cum_WR(prog, prior, units, upto, band_number):
     for u in units:
         if u['unit_number'] <= upto:
             R |= set(blk(u, 'characters_core')['recognise_row'])
+            # a card the book prints teaches its character (as in build_backmatter.cum_WR); a card that is not where the
+            # progression says is still reported below, unit by unit
+            W |= {c['character'] for t in ('characters_core', 'extension') for c in blk(u, t)['cards']}
     return W, R
 
 

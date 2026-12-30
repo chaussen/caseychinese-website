@@ -98,7 +98,9 @@ def check_book(b, only=None):
                 pb = blocks(load(f'content_b{b - 1}.json')['bands'][0]['units'][-1])
             want = [c['character'] for c in pb['characters_core']['cards']]
             want += [c['character'] for c in pb['extension']['cards']]
-            have = (bb.get('review') or {}).get('read_chars', [])
+            have = list((bb.get('review') or {}).get('read_chars', []))
+            if 'unit_test' in pb:          # a V3 unit: its 拓展 frame is read by everyone, so it comes back among the characters to read
+                have += (bb.get('review') or {}).get('recognise_chars', [])
             if 'review' not in bb:
                 fail(f'{w} review', 'no review block (only B1U1 may have none, D14)')
             for ch in want:

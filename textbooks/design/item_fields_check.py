@@ -39,7 +39,7 @@ TONED = re.compile(r"[A-Za-zÀ-ɏ'’]*[āáǎàēéěèīíǐìōóǒòūúǔù
 def strings(x):
     if isinstance(x, dict):
         for k, v in x.items():
-            if k != 'icon':            # pairs[].icon names a drawing, not a word
+            if k not in ('icon', 'pic'):            # pairs[].icon and pairs[].pic name a drawing, not a word
                 yield from strings(v)
     elif isinstance(x, list):
         for v in x:
