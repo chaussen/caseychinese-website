@@ -316,6 +316,25 @@ def zh_en_list(items):
             out.append(p(x))
     return out
 
+def word_tiles(rec):
+    """Books 2-4: the characters to know by sight stand in their words, one tile a word, so that 23 of them
+    do not read as 23 loose characters (Gemini, 31 Dec 2026). A word inside a longer one (垃圾 in 垃圾桶) joins the longer one's tile."""
+    groups = {}
+    for c in rec:
+        groups.setdefault(c['word'], []).append(c)
+    for w in sorted(groups, key=len):
+        longer = next((v for v in groups if v != w and w in v), None)
+        if longer:
+            groups[longer] += groups.pop(w)
+    out, order = [], [c['character'] for c in rec]
+    for w, cs in sorted(groups.items(), key=lambda g: min(order.index(c['character']) for c in g[1])):
+        first = next(c for c in cs if c['word'] == w)
+        out.append(f'<div class="sightcard wordtile"><div class="char">{han(w, first.get("word_pinyin"))}</div>'
+                   f'<div class="pinyin" lang="zh-Latn-pinyin">{esc(first.get("word_pinyin", ""))}</div>'
+                   f'<div class="en">{esc(first.get("word_en", ""))}</div></div>')
+    return out
+
+
 def render_chars(b):
     out = [h('h2', '写字 / Characters')]
     cards = b.get('cards', [])
@@ -333,6 +352,9 @@ def render_chars(b):
     if rec:
         out.append(h('h3', '认一认 / Know it by sight'))
         out.append('<div class="sightcards">')
+        if CURRENT_BAND[0] >= 2 and all(c.get('word') for c in rec):
+            out.extend(word_tiles(rec))
+            rec = []
         for c in rec:
             ws = [(w['word'], w['pinyin'], w['meaning_en']) for w in c.get('words') or []]      # recognise_notes (V3 units)
             out.append(f'<div class="sightcard"><div class="char">{han(c["character"], c.get("pinyin"))}</div>'
@@ -948,6 +970,8 @@ table td:first-child { white-space: nowrap; }
 .sightcard { flex: 0 0 7rem; border: 1px solid #ddd; padding: .4rem .3rem; text-align: center; line-height: 1.35; break-inside: avoid; }
 .sightcard .sw { font-size: 1.02rem; margin-top: .25rem; border-top: 1px dotted #ddd; padding-top: .2rem; }
 .sightcard .sw .en { font-size: .75rem; line-height: 1.25; }
+.wordtile .char { white-space: nowrap; }
+.wordtile .en { font-size: .75rem; line-height: 1.25; }
 .boxes.sight .box { border-style: dashed; }
 table.lexicon td { font-size: 1.05rem; }
 .toc a { color: #111; text-decoration: none; }
