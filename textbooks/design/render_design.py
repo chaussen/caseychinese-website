@@ -3917,7 +3917,21 @@ def front_matter():
             (cells if iid else neutral).append(cell)
         out.append('<section class="fm fm-flow pinyinp"><div class="keepgrp">' + fm_head(pp.get('title_zh'), pp.get('title_en'))
                    + f'<div class="pp-body">{body}</div>'
-                   + '<div class="tones">' + ''.join(cells) + ''.join(neutral) + '</div></div></section>')
+                   + '<div class="tones">' + ''.join(cells) + ''.join(neutral) + '</div></div>'
+                   + ''.join(f'<div class="keepgrp cs-box"><div class="cs-head"><span class="cs-hz">{furn(c.get("title_zh"))}</span>'
+                             f'<span class="cs-hd-en" lang="en-AU"> · {esc(c.get("title_en"))}</span></div>'
+                             + ''.join(f'<div class="cs-item" lang="zh-Latn-pinyin">{esc("　".join(r.split()))}</div>' for r in c.get('rows') or [])
+                             + '</div>' for c in pp.get('charts') or [])
+                   + en(pp.get('note_en'), 'en-body') + '</section>')
+    sp = fm.get('stroke_page')
+    if sp:
+        def stroke_table(rows):
+            return '<table class="apx">' + ''.join(
+                f'<tr><td>{hz(x.get("zh") or x.get("name"), beside=x.get("pinyin"))}</td><td lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</td>'
+                f'<td lang="en-AU">{esc(x.get("en"))}</td><td>{hz(x.get("example"))}</td></tr>' for x in rows) + '</table>'
+        out.append('<section class="fm fm-flow"><div class="keepgrp">' + fm_head(sp.get('title_zh'), sp.get('title_en'))
+                   + en(sp.get('body_en'), 'en-body') + stroke_table(sp.get('strokes') or []) + '</div>'
+                   + '<div class="keepgrp">' + stroke_table(sp.get('rules') or []) + '</div></section>')
     if ip:
         out.append(instr)
     ct = (fm.get('contents') or {}).get('rows') or []

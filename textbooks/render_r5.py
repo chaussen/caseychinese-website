@@ -226,6 +226,17 @@ def render_front(fm):
         tones = pp.get('tones', [])
         if tones:
             out.append(table(['调', '例', '意思', '形状'], [[esc(t.get('mark','')), esc(t.get('example','')), esc(t.get('meaning_en','')), esc(t.get('shape_en',''))] for t in tones]))
+        for c in pp.get('charts', []):
+            out.append(h('h3', esc(c.get('title_zh', '')) + ' · ' + esc(c.get('title_en', ''))))
+            out.extend(f'<p lang="zh-Latn-pinyin">{esc("　".join(r.split()))}</p>' for r in c.get('rows', []))
+        if pp.get('note_en'):
+            out.append(p(pp['note_en'], 'en'))
+    sp = fm.get('stroke_page')
+    if sp:
+        out.append(h('h2', esc(sp.get('title_zh', '')) + ' / ' + esc(sp.get('title_en', ''))))
+        out.append(p(sp.get('body_en', ''), 'en'))
+        out.append(table(['笔画', '拼音', 'English', '例'], [[han(x['name'], x['pinyin']), pyspan(x['pinyin']), esc(x['en']), han(x['example'])] for x in sp.get('strokes', [])]))
+        out.append(table(['笔顺', '拼音', 'English', '例'], [[han(x['zh'], x['pinyin']), pyspan(x['pinyin']), esc(x['en']), han(x['example'])] for x in sp.get('rules', [])]))
     out.append('</section>')
     return '\n'.join(out)
 

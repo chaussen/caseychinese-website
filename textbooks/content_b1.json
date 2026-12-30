@@ -406,7 +406,7 @@
     "pinyin_page": {
      "title_zh": "拼音和声调",
      "title_en": "Pinyin and the Tones",
-     "body_en": "Chinese has four tones, plus a light one. The mark over the vowel tells you which. First tone (mā) is held flat and high, like a note sung straight. Second (má) rises, the way an English question rises. Third (mǎ) dips low and comes back up. Fourth (mà) falls sharply, like a firm 'no'. A syllable with no mark at all (ma) is the neutral tone: say it light and short. The tone is part of the word, not decoration — mā is mum and mǎ is a horse.\n\nThree words change their tone depending on what follows. 一 is yī on its own and when counting, yì before a first, second or third tone (yì tiān), and yí before a fourth tone (yí ge, yí kè). 不 is bù, but bú before a fourth tone (bú shì, bú kàn). And when two third tones meet, the first is said as a second: 你好 is written nǐ hǎo and said ní hǎo. You do not have to learn the rules to speak — you will hear them. They are here so that the pinyin in this book makes sense to you.",
+     "body_en": "Chinese has four tones, plus a light one. The mark over the vowel tells you which. First tone (mā) is held flat and high, like a note sung straight. Second (má) rises, the way an English question rises. Third (mǎ) dips low and comes back up. Fourth (mà) falls sharply, like a firm 'no'. A syllable with no mark at all (ma) is the neutral tone: say it light and short. The tone is part of the word, not decoration — mā is mum and mǎ is a horse.\n\nThree words change their tone depending on what follows. 一 is yī on its own and when counting, yì before a first, second or third tone (yì tiān), and yí before a fourth tone (yí gè, yí kè). 不 is bù, but bú before a fourth tone (bú shì, bú kàn). And when two third tones meet, the first is said as a second: 你好 is written nǐ hǎo and said ní hǎo. You do not have to learn the rules to speak — you will hear them. They are here so that the pinyin in this book makes sense to you.",
      "tones": [
       {
        "mark": "ˉ",
@@ -438,7 +438,33 @@
        "meaning_en": "(question particle)",
        "shape_en": "neutral: light and short"
       }
-     ]
+     ],
+     "charts": [
+      {
+       "title_en": "Initials (the sound a syllable starts with)",
+       "title_zh": "声母",
+       "rows": [
+        "b p m f",
+        "d t n l",
+        "g k h",
+        "j q x",
+        "zh ch sh r",
+        "z c s",
+        "y w"
+       ]
+      },
+      {
+       "title_en": "Finals (the sound it ends with)",
+       "title_zh": "韵母",
+       "rows": [
+        "a o e i u ü",
+        "ai ei ui ao ou iu ie üe er",
+        "an en in un ün",
+        "ang eng ing ong"
+       ]
+      }
+     ],
+     "note_en": "After j, q, x and y the two dots of ü are not written: ju, qu, xu and yu are read with ü. After n and l the dots stay: nǚ (woman), lǜ (green)."
     },
     "instruction_page": {
      "generated": true,
@@ -690,6 +716,105 @@
       {
        "zh": "话",
        "pinyin": "huà"
+      }
+     ]
+    },
+    "stroke_page": {
+     "title_zh": "笔画和笔顺",
+     "title_en": "Strokes and Stroke Order",
+     "body_en": "Every character is built from a few kinds of stroke, written in a set order. The character pages show each character stroke by stroke.",
+     "strokes": [
+      {
+       "name": "横",
+       "pinyin": "héng",
+       "en": "across",
+       "example": "一"
+      },
+      {
+       "name": "竖",
+       "pinyin": "shù",
+       "en": "down",
+       "example": "十"
+      },
+      {
+       "name": "撇",
+       "pinyin": "piě",
+       "en": "sweeping left",
+       "example": "人"
+      },
+      {
+       "name": "捺",
+       "pinyin": "nà",
+       "en": "sweeping right",
+       "example": "八"
+      },
+      {
+       "name": "点",
+       "pinyin": "diǎn",
+       "en": "dot",
+       "example": "六"
+      },
+      {
+       "name": "提",
+       "pinyin": "tí",
+       "en": "rising flick",
+       "example": "我"
+      },
+      {
+       "name": "折",
+       "pinyin": "zhé",
+       "en": "turn",
+       "example": "口"
+      },
+      {
+       "name": "钩",
+       "pinyin": "gōu",
+       "en": "hook",
+       "example": "小"
+      }
+     ],
+     "rules": [
+      {
+       "zh": "先横后竖",
+       "pinyin": "xiān héng hòu shù",
+       "en": "across before down",
+       "example": "十"
+      },
+      {
+       "zh": "先撇后捺",
+       "pinyin": "xiān piě hòu nà",
+       "en": "left sweep before right sweep",
+       "example": "人"
+      },
+      {
+       "zh": "从上到下",
+       "pinyin": "cóng shàng dào xià",
+       "en": "top to bottom",
+       "example": "三"
+      },
+      {
+       "zh": "从左到右",
+       "pinyin": "cóng zuǒ dào yòu",
+       "en": "left to right",
+       "example": "你"
+      },
+      {
+       "zh": "先外后里",
+       "pinyin": "xiān wài hòu lǐ",
+       "en": "outside before inside",
+       "example": "月"
+      },
+      {
+       "zh": "先里头后封口",
+       "pinyin": "xiān lǐtou hòu fēng kǒu",
+       "en": "fill the box, then close it",
+       "example": "四"
+      },
+      {
+       "zh": "先中间后两边",
+       "pinyin": "xiān zhōngjiān hòu liǎngbiān",
+       "en": "middle before the two sides",
+       "example": "小"
       }
      ]
     }
