@@ -182,6 +182,7 @@ def setup(book):
     r5.CURRENT_UNIT[0] = 0
     PLACED.clear()
     KAI_SIZES.clear()
+    G['PARTS'] = json.load(open(os.path.join(HERE, 'strokes', 'parts.json'), encoding='utf-8'))['parts']
     G['MISSING_STROKES'] = set()
 
 
@@ -348,9 +349,12 @@ def _oklab(rgb):
             .0259040371 * l + .7827717662 * m - .808675766 * s)
 
 
-def even_palette(n):
-    """The rainbow of stroke_palette with its steps set even to the eye: with no numbers, two neighbouring strokes are told apart
-    by colour alone, and equal steps of hue gave four or five greens that look the same."""
+PART_GAP = 3.5          # a step of colour between two parts of a character, in steps between two strokes
+
+
+def rainbow(at):
+    """The colours at the places `at` (0-1) of the rainbow of stroke_palette, its length measured as the eye sees it: equal
+    steps of hue gave four or five greens that look the same."""
     if 'EVEN' not in G:
         curve = [colorsys.hls_to_rgb((8 + t * 282 / 600) / 360, 0.44, 0.74) for t in range(601)]
         lab, d = [_oklab(c) for c in curve], [0.0]
@@ -358,11 +362,33 @@ def even_palette(n):
             d.append(d[-1] + math.dist(a, b))
         G['EVEN'] = curve, d
     curve, d = G['EVEN']
+    return ['#%02x%02x%02x' % tuple(round(v * 255) for v in curve[min(range(601), key=lambda k: abs(d[k] - t * d[-1]))]) for t in at]
+
+
+def part_palette(ch, n):
+    """One colour a stroke, red first and purple last, with a larger step between two parts than inside one: the colours show
+    the parts and roughly what comes first, not an exact stroke order (John, 30 Dec 2026)."""
+    parts = G['PARTS'].get(ch) or [n]
+    at, x = [], 0.0
+    for k in parts:
+        at += [x + i for i in range(k)]
+        x += k - 1 + PART_GAP
+    return rainbow([a / at[-1] if at[-1] else 0 for a in at])
+
+
+def stroke_steps(ch, mm):
+    """The strokes of a character to write in 拓展, one more in each cell: the new stroke dark, the earlier ones light. It holds
+    in a black and white copy, and no number stands on a stroke."""
+    data = G['STROKES'].get(ch)
+    if not data:
+        G['MISSING_STROKES'].add(ch)
+        return ''
     out = []
-    for i in range(n):
-        want = d[-1] * (i / (n - 1) if n > 1 else 0)
-        out.append('#%02x%02x%02x' % tuple(round(v * 255) for v in curve[min(range(601), key=lambda k: abs(d[k] - want))]))
-    return out
+    for k in range(len(data['s'])):
+        ps = ''.join(f'<path d="{p}" fill="{"#1F6B63" if i == k else "#A9B4B1"}"/>' for i, p in enumerate(data['s'][:k + 1]))
+        out.append(f'<svg class="stp" style="width:{mm}mm;height:{mm}mm" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">'
+                   f'<g transform="translate(0,900) scale(1,-1)">{ps}</g></svg>')
+    return f'<span class="stps" role="img" aria-label="{esc(ch)} stroke order">{"".join(out)}</span>'
 
 
 def stroke_plain(ch, mm):
@@ -372,7 +398,7 @@ def stroke_plain(ch, mm):
     if not data:
         G['MISSING_STROKES'].add(ch)
         return f'<span class="hz rkp" lang="zh-Hans" style="font-size:{mm * 2.5:.0f}pt">{esc(ch)}</span>'
-    cols = even_palette(len(data['s']))
+    cols = part_palette(ch, len(data['s']))
     paths = ''.join(f'<path d="{p}" fill="#fff" stroke="#fff" stroke-width="16" stroke-linejoin="round"/><path d="{p}" fill="{cols[i]}"/>'
                     for i, p in enumerate(data['s']))
     return (f'<svg class="rkp" style="width:{mm}mm;height:{mm}mm" viewBox="30 30 964 964" xmlns="http://www.w3.org/2000/svg" role="img" '
@@ -1292,13 +1318,13 @@ def pill(skill):
     return f'<span class="pill pill-{k}">{icon("ear" if k == "listen" else "pencil", "ic-s")}{tag2(skill)}</span>'
 
 
-def subhead(z, py, e, sid=''):
+def subhead(z, py, e, sid='', right=''):
     """The one second-level heading of a V3 unit, the same bar wherever it stands: 必写字 / 会认字 / 拓展字, the groups of
     exercises, 说一说 and the parts of 拓展."""
     ident = f' id="{sid}"' if sid else ''
     return (f'<div class="subh"{ident}>{hz(z, "subh-z", 14, beside=py if S("ruby") else None)}'
             + (f'<span class="subh-p" lang="zh-Latn-pinyin">{esc(py)}</span>' if S('ruby') else '')
-            + f'<span class="subh-en" lang="en-AU">{esc(e)}</span></div>')
+            + f'<span class="subh-en" lang="en-AU">{esc(e)}</span>{right}</div>')
 
 
 def ext_badge():
@@ -1899,31 +1925,48 @@ def recog_panel(rec, n=0):
             f'<span class="recog-en" lang="en-AU">Know it by sight</span></div><table class="sgrid">{grid}</table></div>')
 
 
-RO_CELL = 29.0        # mm: a character everyone reads (four cards a row)
-CH_CELL = 20.0        # mm: a character of 拓展字 beside a reading
+RO_CELL = 15.0        # mm: a character everyone reads (five a row, no box: the large cards belong to 必写字)
+RO_PER = 5
+STEP = 6.8            # mm: a cell of the stroke steps of 拓展字
 
 
 def read_only_panel(rec, n=0):
-    """会认字 in a V3 unit: the characters everyone reads, in one block with no level mark: rainbow strokes without numbers or
-    writing square, the reading, the meaning, the word of the unit and one more, and a hint on the structure where one helps."""
+    """会认字 in a V3 unit: the characters everyone reads, in one light block with no level mark: rainbow strokes without
+    numbers or writing square, the reading, the meaning, two words, and a hint on the structure where one helps."""
     if not rec:
         return ''
-    per = 4
+    per = RO_PER
 
     def card(c):
         ws = c.get('words') or ([dict(word=c['word'], pinyin=c.get('word_pinyin'), meaning_en=c.get('word_en'))] if c.get('word') else [])
-        return (f'<td class="rk"><div class="rk-h"><span class="rk-p" lang="zh-Latn-pinyin">{esc(c.get("pinyin"))}</span> '
-                f'<span class="rk-m" lang="en-AU">{re.sub(r"[一-鿿]+", lambda m: "<span class=nw>" + m[0] + "</span>", esc(c.get("meaning_en")))}</span></div>'
-                f'{stroke_plain(c["character"], RO_CELL)}'
-                + ''.join(f'<div class="rk-w">{hz(w["word"], "rk-wz", S("cmp"), beside=w.get("pinyin"))} <span class="rk-wp" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</span>'
+        return (f'<td class="rk"><table class="rk-t"><tr><td class="rk-g">{stroke_plain(c["character"], RO_CELL)}</td>'
+                f'<td class="rk-b"><div class="rk-p" lang="zh-Latn-pinyin">{esc(c.get("pinyin"))}</div>'
+                f'<div class="rk-m" lang="en-AU">{re.sub(r"[一-鿿]+", lambda m: "<span class=nw>" + m[0] + "</span>", esc(c.get("meaning_en")))}</div></td></tr></table>'
+                + ''.join(f'<div class="rk-w">{hz(w["word"], "rk-wz", 10.5, beside=w.get("pinyin"))} <span class="rk-wp" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</span>'
                           f' <span class="rk-we" lang="en-AU">{esc(w.get("meaning_en"))}</span></div>' for w in ws)
                 + (f'<div class="rk-hint" lang="en-AU">{icon("bulb", "ic-s")}{esc(c["hint_en"])}</div>' if c.get('hint_en') else '') + '</td>')
     rows = ['<tr class="rkr">' + ''.join(card(c) for c in rec[k:k + per]) + '<td class="rk0"></td>' * (per - len(rec[k:k + per])) + '</tr>'
             for k in range(0, len(rec), per)]
-    head = subhead('会认字', FURN_PY['会认字'], 'Characters to read', f'sr{n}')
+    bar = ''.join(f'<i style="background:{c}"></i>' for c in rainbow([i / 23 for i in range(24)]))
+    head = subhead('会认字', FURN_PY['会认字'], 'Characters to read', f'sr{n}',
+                   f'<span class="rbow" lang="en-AU">first <span class="rbow-b">{bar}</span> last</span>')
     cut = plan(f'rk-{n}') or len(rows)           # by eye: the rows that stand on the first page
-    return head + ''.join(f'<div class="recog recog3" id="rg{n}{"b" if k else ""}"><table class="rkgrid">{"".join(r)}</table></div>'
+    return head + ''.join(f'<div class="recog3" id="rg{n}{"b" if k else ""}"><table class="rkgrid">{"".join(r)}</table></div>'
                    for k, r in enumerate((rows[:cut], rows[cut:])) if r)
+
+
+def write_more(cs, mm=STEP):
+    """拓展字: a line for each character to write in 拓展: the character in print, its reading, a word, and its strokes one at a
+    time. The one look of a 拓展字, under 会认字 and under a reading."""
+    out = []
+    for c in cs:
+        w = (c.get('compounds') or [dict(word=c.get('word'), pinyin=c.get('word_pinyin'), meaning_en=c.get('word_en'))])[0]
+        out.append(f'<tr><td class="wm-c">{hz(c["character"], "", 20, beside=c["pinyin"])}</td>'
+                   f'<td class="wm-b"><span class="wm-p" lang="zh-Latn-pinyin">{esc(c["pinyin"])}</span> <span class="wm-m" lang="en-AU">{esc(re.sub(r"^[(]in [^)]*[)] ", "", c.get("short_en") or c["meaning_en"]))}</span>'
+                   f'</td><td class="wm-d">{hz(w["word"], "wm-w", 10.5, beside=w["pinyin"])} <span class="wm-wp" lang="zh-Latn-pinyin">{esc(w["pinyin"])}</span>'
+                   + (f' <span class="wm-e" lang="en-AU">{esc(c["word_en"])}</span>' if c.get('word_en') else '') + '</td>'
+                   f'<td class="wm-s">{stroke_steps(c["character"], mm)}</td></tr>')
+    return f'<table class="wm">{"".join(out)}</table>'
 
 
 def reading_page(b, n):
@@ -1963,14 +2006,9 @@ def reading_page(b, n):
     out.append('<table class="xr-t">' + ''.join(rows) + '</table>' if side else ''.join(rows))
     out.append('<div class="clear"></div>')
 
-    def cell(c):
-        return (f'<td class="cs"><table class="cs-t"><tr><td>{stroke_plain(c["character"], CH_CELL)}</td>'
-                f'<td class="cs-b"><div class="cs-p"><span lang="zh-Latn-pinyin">{esc(c["pinyin"])}</span> <span class="cs-m" lang="en-AU">{esc(c["meaning_en"])}</span></div>'
-                f'<div class="cs-wp" lang="zh-Latn-pinyin">{esc(c["word_pinyin"])}</div>{hz(c["word"], "cs-w", 12, beside=c["word_pinyin"])}'
-                f'<div class="cs-e" lang="en-AU">{esc(c["word_en"])}</div></td></tr></table></td>')
     if rd.get('strip'):                  # only when the reading has characters the class has not met
         out.append(f'<div class="xr-strip" id="cp{n}"><div class="xr-sh"><span class="lbl">{furn("拓展字")}</span> <span class="lbl-en" lang="en-AU">Characters from this reading</span></div>'
-                   f'<table class="chgrid"><tr>{"".join(cell(c) for c in rd["strip"])}</tr></table></div>')
+                   f'{write_more(rd["strip"], 6.6)}</div>')
     out.append(after_tasks(rd.get('after_tasks')) + '</div>')
     return ''.join(out)
 
@@ -1993,8 +2031,10 @@ def b_chars(b, u):
     if is_v3(u):
         n = u['unit_number']
         sub = subhead('必写字', FURN_PY['必写字'], 'Characters to write', f'sw{n}')
+        cs = next((x.get('cards') or [] for x in u['blocks'] if x['type'] == 'extension'), [])
+        more = (f'<div class="wmore">{subhead("拓展字", FURN_PY["拓展字"], "Going further", f"sm{n}")}<div class="chbox wm-x">{write_more(cs)}</div></div>' if cs else '')
         return (card_grid(cards, b.get('anchor'), head=header('characters_core', kept=False) + sub, bkey=(n, 'characters_core'))
-                + read_only_panel(v3_sight(u), n))
+                + read_only_panel(v3_sight(u), n) + more)
     return card_grid(cards, b.get('anchor'), head=header('characters_core', kept=False), bkey=(u['unit_number'], 'characters_core'),
                      extra=recog_panel(sight_cards(b), u['unit_number']))
 
@@ -4440,23 +4480,27 @@ table.sgrid td.sg { background: #fff; border: .5pt solid %(ar)s; border-radius: 
 .ext-cards .ccard { background: #fff; }
 
 /* writing table V3: 会认字 / 拓展字 */
-.recog3 { margin-top: 0; padding: 2mm 2mm 1mm; border-style: solid; }
-table.rkgrid { width: 100%%; border-collapse: separate; border-spacing: 1.6mm; table-layout: fixed; }
-tr.rkr { break-inside: avoid; page-break-inside: avoid; }
-td.rk { background: #fff; border: .75pt solid %(ar)s; border-radius: 2mm; padding: 1mm 1.4mm 1mm; vertical-align: top; }
-td.rk0 { background: none; border: none; }
+.recog3 { margin-top: 0; }
+table.rkgrid { width: 100%%; border-collapse: collapse; table-layout: fixed; }
+tr.rkr { break-inside: avoid; page-break-inside: avoid; border-bottom: .5pt solid %(rule)s; } table.rkgrid tr.rkr:last-child { border-bottom: none; }
+td.rk { padding: .8mm 1.5mm .9mm 0; vertical-align: top; }
 table.rk-t { border-collapse: collapse; width: 100%%; }
-.rk-t td { padding: 0; vertical-align: top; }
-.rk-h { line-height: 1.15; min-height: 9.5mm; }
-svg.rkp { display: block; margin: 0 auto; } .cs-t svg.rkp { margin: 0 1.5mm 0 0; }
-.rk-p { font: bold 14pt/1.1 %(PY)s; color: %(ad)s; }
-.rk-m .nw, .rk-m .hz { white-space: nowrap; } .rk-m { font: 9pt/1.2 %(ENB)s; color: %(ink)s; }
-.rk-w { line-height: 1.15; margin-top: .8mm; }
-.rk-wp { font: 9pt/1.1 %(PY)s; color: %(ad)s; }
+.rk-t td { padding: 0; vertical-align: middle; } td.rk-g { width: 17mm; }
+svg.rkp { display: block; }
+.rk-p { font: bold 11pt/1.1 %(PY)s; color: %(ad)s; }
+.rk-m .nw, .rk-m .hz { white-space: nowrap; } .rk-m { font: 8.5pt/1.15 %(ENB)s; color: %(ink)s; }
+.rk-w { line-height: 1.08; margin-top: .3mm; }
+.rk-wp { font: 8.5pt/1.1 %(PY)s; color: %(ad)s; }
 .rk-wz { line-height: 1.1; }
-.rk-we { font: 8.5pt %(ENB)s; color: %(soft)s; }
-.rk-hint { font: 8.5pt/1.25 %(ENB)s; color: %(ink)s; border-top: .5pt solid %(rule)s; margin-top: 1mm; padding-top: .8mm; }
-.rk-hint .ic-s { width: 3mm; height: 3mm; color: %(ac)s; vertical-align: -.4mm; margin-right: .8mm; }
+.rk-we { font: 8pt %(ENB)s; color: %(soft)s; }
+.rk-hint { font: 8pt/1.2 %(ENB)s; color: %(ink)s; margin-top: .6mm; }
+.rk-hint .ic-s { width: 2.8mm; height: 2.8mm; color: %(ac)s; vertical-align: -.4mm; margin-right: .6mm; }
+.rbow { float: right; font: 8.5pt/1.9 %(ENB)s; color: %(soft)s; } .rbow-b { white-space: nowrap; } .rbow-b i { display: inline-block; width: 1mm; height: 2mm; }
+.wmore { margin-top: 1.5mm; break-inside: avoid; page-break-inside: avoid; }
+.wm-x { padding: .9mm 2.5mm .7mm; }
+table.wm { width: 100%%; border-collapse: collapse; } .wm td { padding: .1mm 0; vertical-align: middle; line-height: 1.1; }
+td.wm-c { width: 9mm; } td.wm-b { width: 32mm; padding-right: 1mm; } td.wm-d { width: 25mm; } .wm-p { font: bold 10pt %(PY)s; color: %(ink)s; } .wm-m { font: 8pt %(ENB)s; } .wm-wp { font: 8.5pt %(PY)s; color: %(soft)s; } .wm-e { font: 8pt %(ENB)s; color: %(soft)s; } .xr-strip td.wm-b { width: 20mm; } .xr-strip td.wm-d { width: 45mm; }
+td.wm-s { line-height: 0; } svg.stp { background: #fff; border: .4pt solid #A9CFCA; margin-right: -.4pt; }
 .badge-ch, .mdl { display: inline-block; border-radius: 1.5mm; padding: 0 1.8mm; font: bold %(label)spt/1.5 %(HEI)s; text-indent: 0; margin-right: 1.5mm; vertical-align: 1mm; white-space: nowrap; }
 .badge-ch { color: #fff; background: #1F6B63; }
 .ncirc.nplain { white-space: nowrap; background: none; color: %(ad)s; border-radius: 0; box-shadow: none; font-size: 15pt; text-align: left; }
