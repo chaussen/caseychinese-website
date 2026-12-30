@@ -2,7 +2,7 @@
 """Levels and sections of the exercises: 必学, 拓展 (stream "L"; called 选做 below), what a child can do alone (solo, teacher page only)
 and the section headings (John, 29 and 30 Dec 2026, on versions 2 and 3 of the B1U4 trial).
 
-    python3 level_marks_check.py            # the units already rebuilt to writing table V3
+    python3 level_marks_check.py            # Book 1, the book already rebuilt to the new layout
     python3 level_marks_check.py --selftest
 
   M1  at least four listening exercises, and every one of them is 必学
@@ -177,7 +177,8 @@ def main(argv):
     if '--selftest' in argv:
         selftest()
         return 0
-    names = sorted(load('character_progression_v2.json').get('writing_table_v3', {}).get('units', {}))
+    # Book 1 only: Books 2-4 have the table's characters but not yet the rebuilt layout these rules describe
+    names = sorted(n for n in load('character_progression_v2.json').get('writing_table_v3', {}).get('units', {}) if n.startswith('B1'))
     fails = []
     for name in names:
         b, n = int(name[1]), int(name[3])

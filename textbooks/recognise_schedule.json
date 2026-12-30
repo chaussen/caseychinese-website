@@ -96,6 +96,60 @@
     "B1U7": "老师",
     "B1U8": "过饺来"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "what": "Writing table V3 in Books 2-4 (John, 31 Dec 2026: the B2-B4 writing-table migration first). A character with a writing card by this unit leaves its row; a character that loses its card here and is written later, or not at all, is read here.",
+   "added": {
+    "B2U1": "刷半",
+    "B2U3": "云晴阴风",
+    "B2U4": "唱歌画跳踢",
+    "B2U5": "城市洲街",
+    "B2U6": "角贵",
+    "B2U7": "团思甜粽船饼",
+    "B2U8": "助帮聪",
+    "B3U1": "局行超近邮银馆",
+    "B3U2": "健康得炼营蔬",
+    "B3U3": "乘签航途铁",
+    "B3U4": "万别较首",
+    "B3U5": "仙传怕神",
+    "B3U6": "屏戏聊软",
+    "B3U7": "圾垃境废扔染污环类草",
+    "B3U8": "俗压夕宵庙拜狮联舞除",
+    "B4U1": "力实将希愿择未标梦",
+    "B4U2": "众响娱媒播流版粉评闻集",
+    "B4U3": "争决反持支权被解讨",
+    "B4U4": "丝产唐展帝朝皇秦纪统绸迹遗",
+    "B4U5": "份司申简职聘薪资退适验",
+    "B4U6": "乡侨属异彼既此祖移籍融裔跨",
+    "B4U7": "仿喻律描散术篇艺达韵",
+    "B4U8": "其吸引据演稿终辩顺顿"
+   },
+   "removed": {
+    "B2U1": "已刻",
+    "B2U2": "说听迎",
+    "B2U3": "非但",
+    "B2U4": "星期活",
+    "B2U5": "东西北南房楼",
+    "B2U6": "衣服",
+    "B2U8": "笑忙篮",
+    "B3U1": "商参借",
+    "B3U2": "病药拉",
+    "B3U3": "李客州片",
+    "B3U4": "方汉语度",
+    "B3U5": "女男",
+    "B3U6": "改者系另",
+    "B3U7": "相干",
+    "B3U8": "香汤穿拿旧",
+    "B4U1": "趣处",
+    "B4U2": "报广告费",
+    "B4U3": "规",
+    "B4U4": "建孔",
+    "B4U5": "末队试",
+    "B4U6": "亲考重父母",
+    "B4U7": "感象部",
+    "B4U8": "准备张紧容"
+   }
   }
  ],
  "units": {
@@ -764,11 +818,6 @@
     "place": "kept"
    },
    {
-    "character": "已",
-    "pinyin": "yǐ",
-    "place": "kept"
-   },
-   {
     "character": "经",
     "pinyin": "jīng",
     "place": "kept"
@@ -794,23 +843,17 @@
     "place": "new"
    },
    {
-    "character": "刻",
-    "pinyin": "kè",
-    "place": "new",
-    "added": "2026-12-29"
+    "character": "刷",
+    "pinyin": "shuā",
+    "place": "kept"
+   },
+   {
+    "character": "半",
+    "pinyin": "bàn",
+    "place": "kept"
    }
   ],
   "B2U2": [
-   {
-    "character": "说",
-    "pinyin": "shuō",
-    "place": "kept"
-   },
-   {
-    "character": "听",
-    "pinyin": "tīng",
-    "place": "kept"
-   },
    {
     "character": "问",
     "pinyin": "wèn",
@@ -860,12 +903,6 @@
     "character": "懂",
     "pinyin": "dǒng",
     "place": "new"
-   },
-   {
-    "character": "迎",
-    "pinyin": "yíng",
-    "place": "new",
-    "added": "2026-12-29"
    }
   ],
   "B2U3": [
@@ -887,16 +924,6 @@
    {
     "character": "更",
     "pinyin": "gèng",
-    "place": "kept"
-   },
-   {
-    "character": "非",
-    "pinyin": "fēi",
-    "place": "kept"
-   },
-   {
-    "character": "但",
-    "pinyin": "dàn",
     "place": "kept"
    },
    {
@@ -934,6 +961,26 @@
     "pinyin": "gāng",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "云",
+    "pinyin": "yún",
+    "place": "kept"
+   },
+   {
+    "character": "晴",
+    "pinyin": "qíng",
+    "place": "kept"
+   },
+   {
+    "character": "阴",
+    "pinyin": "yīn",
+    "place": "kept"
+   },
+   {
+    "character": "风",
+    "pinyin": "fēng",
+    "place": "kept"
    }
   ],
   "B2U4": [
@@ -945,16 +992,6 @@
    {
     "character": "次",
     "pinyin": "cì",
-    "place": "kept"
-   },
-   {
-    "character": "星",
-    "pinyin": "xīng",
-    "place": "kept"
-   },
-   {
-    "character": "期",
-    "pinyin": "qī",
     "place": "kept"
    },
    {
@@ -970,11 +1007,6 @@
    {
     "character": "绳",
     "pinyin": "shéng",
-    "place": "new"
-   },
-   {
-    "character": "活",
-    "pinyin": "huó",
     "place": "new"
    },
    {
@@ -1002,6 +1034,31 @@
     "pinyin": "liàn",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "唱",
+    "pinyin": "chàng",
+    "place": "kept"
+   },
+   {
+    "character": "歌",
+    "pinyin": "gē",
+    "place": "kept"
+   },
+   {
+    "character": "画",
+    "pinyin": "huà",
+    "place": "kept"
+   },
+   {
+    "character": "跳",
+    "pinyin": "tiào",
+    "place": "kept"
+   },
+   {
+    "character": "踢",
+    "pinyin": "tī",
+    "place": "kept"
    }
   ],
   "B2U5": [
@@ -1009,36 +1066,6 @@
     "character": "利",
     "pinyin": "lì",
     "place": "new"
-   },
-   {
-    "character": "东",
-    "pinyin": "dōng",
-    "place": "kept"
-   },
-   {
-    "character": "西",
-    "pinyin": "xī",
-    "place": "kept"
-   },
-   {
-    "character": "北",
-    "pinyin": "běi",
-    "place": "kept"
-   },
-   {
-    "character": "南",
-    "pinyin": "nán",
-    "place": "kept"
-   },
-   {
-    "character": "房",
-    "pinyin": "fáng",
-    "place": "kept"
-   },
-   {
-    "character": "楼",
-    "pinyin": "lóu",
-    "place": "kept"
    },
    {
     "character": "钟",
@@ -1070,19 +1097,29 @@
     "pinyin": "kào",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "城",
+    "pinyin": "chéng",
+    "place": "kept"
+   },
+   {
+    "character": "市",
+    "pinyin": "shì",
+    "place": "kept"
+   },
+   {
+    "character": "洲",
+    "pinyin": "zhōu",
+    "place": "kept"
+   },
+   {
+    "character": "街",
+    "pinyin": "jiē",
+    "place": "kept"
    }
   ],
   "B2U6": [
-   {
-    "character": "衣",
-    "pinyin": "yī",
-    "place": "new"
-   },
-   {
-    "character": "服",
-    "pinyin": "fú",
-    "place": "new"
-   },
    {
     "character": "共",
     "pinyin": "gòng",
@@ -1138,6 +1175,16 @@
     "pinyin": "jù",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "角",
+    "pinyin": "jiǎo",
+    "place": "kept"
+   },
+   {
+    "character": "贵",
+    "pinyin": "guì",
+    "place": "kept"
    }
   ],
   "B2U7": [
@@ -1206,23 +1253,43 @@
     "pinyin": "chū",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "团",
+    "pinyin": "tuán",
+    "place": "kept"
+   },
+   {
+    "character": "思",
+    "pinyin": "sī",
+    "place": "kept"
+   },
+   {
+    "character": "甜",
+    "pinyin": "tián",
+    "place": "kept"
+   },
+   {
+    "character": "粽",
+    "pinyin": "zòng",
+    "place": "kept"
+   },
+   {
+    "character": "船",
+    "pinyin": "chuán",
+    "place": "kept"
+   },
+   {
+    "character": "饼",
+    "pinyin": "bǐng",
+    "place": "kept"
    }
   ],
   "B2U8": [
    {
-    "character": "笑",
-    "pinyin": "xiào",
-    "place": "kept"
-   },
-   {
     "character": "玩",
     "pinyin": "wán",
     "place": "kept"
-   },
-   {
-    "character": "忙",
-    "pinyin": "máng",
-    "place": "new"
    },
    {
     "character": "自",
@@ -1260,11 +1327,6 @@
     "place": "new"
    },
    {
-    "character": "篮",
-    "pinyin": "lán",
-    "place": "new"
-   },
-   {
     "character": "接",
     "pinyin": "jiē",
     "place": "new"
@@ -1280,14 +1342,24 @@
     "pinyin": "shào",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "助",
+    "pinyin": "zhù",
+    "place": "kept"
+   },
+   {
+    "character": "帮",
+    "pinyin": "bāng",
+    "place": "kept"
+   },
+   {
+    "character": "聪",
+    "pinyin": "cōng",
+    "place": "kept"
    }
   ],
   "B3U1": [
-   {
-    "character": "商",
-    "pinyin": "shāng",
-    "place": "kept"
-   },
    {
     "character": "场",
     "pinyin": "chǎng",
@@ -1344,20 +1416,45 @@
     "place": "new"
    },
    {
-    "character": "参",
-    "pinyin": "cān",
-    "place": "new"
-   },
-   {
-    "character": "借",
-    "pinyin": "jiè",
-    "place": "new"
-   },
-   {
     "character": "互",
     "pinyin": "hù",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "局",
+    "pinyin": "jú",
+    "place": "kept"
+   },
+   {
+    "character": "行",
+    "pinyin": "xíng / háng",
+    "place": "kept"
+   },
+   {
+    "character": "超",
+    "pinyin": "chāo",
+    "place": "kept"
+   },
+   {
+    "character": "近",
+    "pinyin": "jìn",
+    "place": "kept"
+   },
+   {
+    "character": "邮",
+    "pinyin": "yóu",
+    "place": "kept"
+   },
+   {
+    "character": "银",
+    "pinyin": "yín",
+    "place": "kept"
+   },
+   {
+    "character": "馆",
+    "pinyin": "guǎn",
+    "place": "kept"
    }
   ],
   "B3U2": [
@@ -1392,19 +1489,9 @@
     "place": "new"
    },
    {
-    "character": "病",
-    "pinyin": "bìng",
-    "place": "kept"
-   },
-   {
     "character": "饮",
     "pinyin": "yǐn",
     "place": "new"
-   },
-   {
-    "character": "药",
-    "pinyin": "yào",
-    "place": "kept"
    },
    {
     "character": "锻",
@@ -1422,11 +1509,6 @@
     "place": "new"
    },
    {
-    "character": "拉",
-    "pinyin": "lā",
-    "place": "new"
-   },
-   {
     "character": "酸",
     "pinyin": "suān",
     "place": "new"
@@ -1436,22 +1518,42 @@
     "pinyin": "kē",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "健",
+    "pinyin": "jiàn",
+    "place": "kept"
+   },
+   {
+    "character": "康",
+    "pinyin": "kāng",
+    "place": "kept"
+   },
+   {
+    "character": "得",
+    "pinyin": "dé / de",
+    "place": "kept"
+   },
+   {
+    "character": "炼",
+    "pinyin": "liàn",
+    "place": "kept"
+   },
+   {
+    "character": "营",
+    "pinyin": "yíng",
+    "place": "kept"
+   },
+   {
+    "character": "蔬",
+    "pinyin": "shū",
+    "place": "kept"
    }
   ],
   "B3U3": [
    {
     "character": "护",
     "pinyin": "hù",
-    "place": "kept"
-   },
-   {
-    "character": "李",
-    "pinyin": "lǐ",
-    "place": "kept"
-   },
-   {
-    "character": "客",
-    "pinyin": "kè",
     "place": "kept"
    },
    {
@@ -1485,11 +1587,6 @@
     "place": "new"
    },
    {
-    "character": "州",
-    "pinyin": "zhōu",
-    "place": "new"
-   },
-   {
     "character": "转",
     "pinyin": "zhuǎn",
     "place": "new"
@@ -1498,11 +1595,6 @@
     "character": "慢",
     "pinyin": "màn",
     "place": "kept"
-   },
-   {
-    "character": "片",
-    "pinyin": "piàn",
-    "place": "new"
    },
    {
     "character": "陆",
@@ -1520,6 +1612,31 @@
     "pinyin": "huàn",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "乘",
+    "pinyin": "chéng",
+    "place": "kept"
+   },
+   {
+    "character": "签",
+    "pinyin": "qiān",
+    "place": "kept"
+   },
+   {
+    "character": "航",
+    "pinyin": "háng",
+    "place": "kept"
+   },
+   {
+    "character": "途",
+    "pinyin": "tú",
+    "place": "kept"
+   },
+   {
+    "character": "铁",
+    "pinyin": "tiě",
+    "place": "kept"
    }
   ],
   "B3U4": [
@@ -1531,21 +1648,6 @@
    {
     "character": "差",
     "pinyin": "chā / chà",
-    "place": "kept"
-   },
-   {
-    "character": "方",
-    "pinyin": "fāng",
-    "place": "kept"
-   },
-   {
-    "character": "汉",
-    "pinyin": "hàn",
-    "place": "kept"
-   },
-   {
-    "character": "语",
-    "pinyin": "yǔ",
     "place": "kept"
    },
    {
@@ -1584,11 +1686,6 @@
     "place": "new"
    },
    {
-    "character": "度",
-    "pinyin": "dù",
-    "place": "new"
-   },
-   {
     "character": "冰",
     "pinyin": "bīng",
     "place": "new"
@@ -1604,14 +1701,29 @@
     "pinyin": "táng",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "万",
+    "pinyin": "wàn",
+    "place": "kept"
+   },
+   {
+    "character": "别",
+    "pinyin": "bié",
+    "place": "kept"
+   },
+   {
+    "character": "较",
+    "pinyin": "jiào",
+    "place": "kept"
+   },
+   {
+    "character": "首",
+    "pinyin": "shǒu",
+    "place": "kept"
    }
   ],
   "B3U5": [
-   {
-    "character": "女",
-    "pinyin": "nǚ",
-    "place": "kept"
-   },
    {
     "character": "织",
     "pinyin": "zhī",
@@ -1678,10 +1790,24 @@
     "place": "new"
    },
    {
-    "character": "男",
-    "pinyin": "nán",
-    "place": "new",
-    "added": "2026-12-29"
+    "character": "仙",
+    "pinyin": "xiān",
+    "place": "kept"
+   },
+   {
+    "character": "传",
+    "pinyin": "chuán",
+    "place": "kept"
+   },
+   {
+    "character": "怕",
+    "pinyin": "pà",
+    "place": "kept"
+   },
+   {
+    "character": "神",
+    "pinyin": "shén",
+    "place": "kept"
    }
   ],
   "B3U6": [
@@ -1716,18 +1842,8 @@
     "place": "kept"
    },
    {
-    "character": "改",
-    "pinyin": "gǎi",
-    "place": "new"
-   },
-   {
     "character": "查",
     "pinyin": "chá",
-    "place": "new"
-   },
-   {
-    "character": "者",
-    "pinyin": "zhě",
     "place": "new"
    },
    {
@@ -1741,11 +1857,6 @@
     "place": "new"
    },
    {
-    "character": "系",
-    "pinyin": "xì",
-    "place": "new"
-   },
-   {
     "character": "够",
     "pinyin": "gòu",
     "place": "new"
@@ -1756,10 +1867,24 @@
     "place": "new"
    },
    {
-    "character": "另",
-    "pinyin": "lìng",
-    "place": "new",
-    "added": "2026-12-29"
+    "character": "屏",
+    "pinyin": "píng",
+    "place": "kept"
+   },
+   {
+    "character": "戏",
+    "pinyin": "xì",
+    "place": "kept"
+   },
+   {
+    "character": "聊",
+    "pinyin": "liáo",
+    "place": "kept"
+   },
+   {
+    "character": "软",
+    "pinyin": "ruǎn",
+    "place": "kept"
    }
   ],
   "B3U7": [
@@ -1794,18 +1919,8 @@
     "place": "kept"
    },
    {
-    "character": "相",
-    "pinyin": "xiāng",
-    "place": "new"
-   },
-   {
     "character": "约",
     "pinyin": "yuē",
-    "place": "kept"
-   },
-   {
-    "character": "干",
-    "pinyin": "gān / gàn",
     "place": "kept"
    },
    {
@@ -1838,6 +1953,56 @@
     "pinyin": "jìng",
     "place": "new",
     "added": "2026-12-29"
+   },
+   {
+    "character": "圾",
+    "pinyin": "jī",
+    "place": "kept"
+   },
+   {
+    "character": "垃",
+    "pinyin": "lā",
+    "place": "kept"
+   },
+   {
+    "character": "境",
+    "pinyin": "jìng",
+    "place": "kept"
+   },
+   {
+    "character": "废",
+    "pinyin": "fèi",
+    "place": "kept"
+   },
+   {
+    "character": "扔",
+    "pinyin": "rēng",
+    "place": "kept"
+   },
+   {
+    "character": "染",
+    "pinyin": "rǎn",
+    "place": "kept"
+   },
+   {
+    "character": "污",
+    "pinyin": "wū",
+    "place": "kept"
+   },
+   {
+    "character": "环",
+    "pinyin": "huán",
+    "place": "kept"
+   },
+   {
+    "character": "类",
+    "pinyin": "lèi",
+    "place": "kept"
+   },
+   {
+    "character": "草",
+    "pinyin": "cǎo",
+    "place": "kept"
    }
   ],
   "B3U8": [
@@ -1872,18 +2037,8 @@
     "place": "kept"
    },
    {
-    "character": "香",
-    "pinyin": "xiāng",
-    "place": "kept"
-   },
-   {
     "character": "念",
     "pinyin": "niàn",
-    "place": "new"
-   },
-   {
-    "character": "汤",
-    "pinyin": "tāng",
     "place": "new"
    },
    {
@@ -1892,19 +2047,9 @@
     "place": "kept"
    },
    {
-    "character": "穿",
-    "pinyin": "chuān",
-    "place": "new"
-   },
-   {
     "character": "轻",
     "pinyin": "qīng",
     "place": "new"
-   },
-   {
-    "character": "拿",
-    "pinyin": "ná",
-    "place": "kept"
    },
    {
     "character": "至",
@@ -1912,21 +2057,60 @@
     "place": "new"
    },
    {
-    "character": "旧",
-    "pinyin": "jiù",
-    "place": "new",
-    "added": "2026-12-29"
+    "character": "俗",
+    "pinyin": "sú",
+    "place": "kept"
+   },
+   {
+    "character": "压",
+    "pinyin": "yā",
+    "place": "kept"
+   },
+   {
+    "character": "夕",
+    "pinyin": "xī",
+    "place": "kept"
+   },
+   {
+    "character": "宵",
+    "pinyin": "xiāo",
+    "place": "kept"
+   },
+   {
+    "character": "庙",
+    "pinyin": "miào",
+    "place": "kept"
+   },
+   {
+    "character": "拜",
+    "pinyin": "bài",
+    "place": "kept"
+   },
+   {
+    "character": "狮",
+    "pinyin": "shī",
+    "place": "kept"
+   },
+   {
+    "character": "联",
+    "pinyin": "lián",
+    "place": "kept"
+   },
+   {
+    "character": "舞",
+    "pinyin": "wǔ",
+    "place": "kept"
+   },
+   {
+    "character": "除",
+    "pinyin": "chú",
+    "place": "kept"
    }
   ],
   "B4U1": [
    {
     "character": "兴",
     "pinyin": "xìng / xīng",
-    "place": "kept"
-   },
-   {
-    "character": "趣",
-    "pinyin": "qù",
     "place": "kept"
    },
    {
@@ -1965,11 +2149,6 @@
     "place": "new"
    },
    {
-    "character": "处",
-    "pinyin": "chù",
-    "place": "new"
-   },
-   {
     "character": "错",
     "pinyin": "cuò",
     "place": "new"
@@ -1990,6 +2169,51 @@
     "pinyin": "jí",
     "place": "new",
     "added": "2026-12-28"
+   },
+   {
+    "character": "力",
+    "pinyin": "lì",
+    "place": "kept"
+   },
+   {
+    "character": "实",
+    "pinyin": "shí",
+    "place": "kept"
+   },
+   {
+    "character": "将",
+    "pinyin": "jiāng",
+    "place": "kept"
+   },
+   {
+    "character": "希",
+    "pinyin": "xī",
+    "place": "kept"
+   },
+   {
+    "character": "愿",
+    "pinyin": "yuàn",
+    "place": "kept"
+   },
+   {
+    "character": "择",
+    "pinyin": "zé",
+    "place": "kept"
+   },
+   {
+    "character": "未",
+    "pinyin": "wèi",
+    "place": "kept"
+   },
+   {
+    "character": "标",
+    "pinyin": "biāo",
+    "place": "kept"
+   },
+   {
+    "character": "梦",
+    "pinyin": "mèng",
+    "place": "kept"
    }
   ],
   "B4U2": [
@@ -1997,11 +2221,6 @@
     "character": "幅",
     "pinyin": "fú",
     "place": "new"
-   },
-   {
-    "character": "报",
-    "pinyin": "bào",
-    "place": "kept"
    },
    {
     "character": "杂",
@@ -2034,16 +2253,6 @@
     "place": "new"
    },
    {
-    "character": "广",
-    "pinyin": "guǎng",
-    "place": "kept"
-   },
-   {
-    "character": "告",
-    "pinyin": "gào",
-    "place": "kept"
-   },
-   {
     "character": "络",
     "pinyin": "luò",
     "place": "kept"
@@ -2054,16 +2263,65 @@
     "place": "kept"
    },
    {
-    "character": "费",
-    "pinyin": "fèi",
-    "place": "new",
-    "added": "2026-12-28"
-   },
-   {
     "character": "原",
     "pinyin": "yuán",
     "place": "new",
     "added": "2026-12-28"
+   },
+   {
+    "character": "众",
+    "pinyin": "zhòng",
+    "place": "kept"
+   },
+   {
+    "character": "响",
+    "pinyin": "xiǎng",
+    "place": "kept"
+   },
+   {
+    "character": "娱",
+    "pinyin": "yú",
+    "place": "kept"
+   },
+   {
+    "character": "媒",
+    "pinyin": "méi",
+    "place": "kept"
+   },
+   {
+    "character": "播",
+    "pinyin": "bō",
+    "place": "kept"
+   },
+   {
+    "character": "流",
+    "pinyin": "liú",
+    "place": "kept"
+   },
+   {
+    "character": "版",
+    "pinyin": "bǎn",
+    "place": "kept"
+   },
+   {
+    "character": "粉",
+    "pinyin": "fěn",
+    "place": "kept"
+   },
+   {
+    "character": "评",
+    "pinyin": "píng",
+    "place": "kept"
+   },
+   {
+    "character": "闻",
+    "pinyin": "wén",
+    "place": "kept"
+   },
+   {
+    "character": "集",
+    "pinyin": "jí",
+    "place": "kept"
    }
   ],
   "B4U3": [
@@ -2128,10 +2386,49 @@
     "place": "new"
    },
    {
-    "character": "规",
-    "pinyin": "guī",
-    "place": "new",
-    "added": "2026-12-28"
+    "character": "争",
+    "pinyin": "zhēng",
+    "place": "kept"
+   },
+   {
+    "character": "决",
+    "pinyin": "jué",
+    "place": "kept"
+   },
+   {
+    "character": "反",
+    "pinyin": "fǎn",
+    "place": "kept"
+   },
+   {
+    "character": "持",
+    "pinyin": "chí",
+    "place": "kept"
+   },
+   {
+    "character": "支",
+    "pinyin": "zhī",
+    "place": "kept"
+   },
+   {
+    "character": "权",
+    "pinyin": "quán",
+    "place": "kept"
+   },
+   {
+    "character": "被",
+    "pinyin": "bèi",
+    "place": "kept"
+   },
+   {
+    "character": "解",
+    "pinyin": "jiě",
+    "place": "kept"
+   },
+   {
+    "character": "讨",
+    "pinyin": "tǎo",
+    "place": "kept"
    }
   ],
   "B4U4": [
@@ -2146,18 +2443,8 @@
     "place": "kept"
    },
    {
-    "character": "建",
-    "pinyin": "jiàn",
-    "place": "kept"
-   },
-   {
     "character": "博",
     "pinyin": "bó",
-    "place": "kept"
-   },
-   {
-    "character": "孔",
-    "pinyin": "kǒng",
     "place": "kept"
    },
    {
@@ -2194,6 +2481,71 @@
     "character": "急",
     "pinyin": "jí",
     "place": "new"
+   },
+   {
+    "character": "丝",
+    "pinyin": "sī",
+    "place": "kept"
+   },
+   {
+    "character": "产",
+    "pinyin": "chǎn",
+    "place": "kept"
+   },
+   {
+    "character": "唐",
+    "pinyin": "Táng",
+    "place": "kept"
+   },
+   {
+    "character": "展",
+    "pinyin": "zhǎn",
+    "place": "kept"
+   },
+   {
+    "character": "帝",
+    "pinyin": "dì",
+    "place": "kept"
+   },
+   {
+    "character": "朝",
+    "pinyin": "cháo / zhāo",
+    "place": "kept"
+   },
+   {
+    "character": "皇",
+    "pinyin": "huáng",
+    "place": "kept"
+   },
+   {
+    "character": "秦",
+    "pinyin": "Qín",
+    "place": "kept"
+   },
+   {
+    "character": "纪",
+    "pinyin": "jì",
+    "place": "kept"
+   },
+   {
+    "character": "统",
+    "pinyin": "tǒng",
+    "place": "kept"
+   },
+   {
+    "character": "绸",
+    "pinyin": "chóu",
+    "place": "kept"
+   },
+   {
+    "character": "迹",
+    "pinyin": "jì",
+    "place": "kept"
+   },
+   {
+    "character": "遗",
+    "pinyin": "yí",
+    "place": "kept"
    }
   ],
   "B4U5": [
@@ -2203,24 +2555,9 @@
     "place": "kept"
    },
    {
-    "character": "末",
-    "pinyin": "mò",
-    "place": "new"
-   },
-   {
-    "character": "队",
-    "pinyin": "duì",
-    "place": "kept"
-   },
-   {
     "character": "向",
     "pinyin": "xiàng",
     "place": "new"
-   },
-   {
-    "character": "试",
-    "pinyin": "shì",
-    "place": "kept"
    },
    {
     "character": "加",
@@ -2256,22 +2593,67 @@
     "character": "虽",
     "pinyin": "suī",
     "place": "new"
+   },
+   {
+    "character": "份",
+    "pinyin": "fèn",
+    "place": "kept"
+   },
+   {
+    "character": "司",
+    "pinyin": "sī",
+    "place": "kept"
+   },
+   {
+    "character": "申",
+    "pinyin": "shēn",
+    "place": "kept"
+   },
+   {
+    "character": "简",
+    "pinyin": "jiǎn",
+    "place": "kept"
+   },
+   {
+    "character": "职",
+    "pinyin": "zhí",
+    "place": "kept"
+   },
+   {
+    "character": "聘",
+    "pinyin": "pìn",
+    "place": "kept"
+   },
+   {
+    "character": "薪",
+    "pinyin": "xīn",
+    "place": "kept"
+   },
+   {
+    "character": "资",
+    "pinyin": "zī",
+    "place": "kept"
+   },
+   {
+    "character": "退",
+    "pinyin": "tuì",
+    "place": "kept"
+   },
+   {
+    "character": "适",
+    "pinyin": "shì",
+    "place": "kept"
+   },
+   {
+    "character": "验",
+    "pinyin": "yàn",
+    "place": "kept"
    }
   ],
   "B4U6": [
    {
-    "character": "亲",
-    "pinyin": "qīn",
-    "place": "kept"
-   },
-   {
     "character": "证",
     "pinyin": "zhèng",
-    "place": "new"
-   },
-   {
-    "character": "考",
-    "pinyin": "kǎo",
     "place": "new"
    },
    {
@@ -2288,21 +2670,6 @@
     "character": "尊",
     "pinyin": "zūn",
     "place": "kept"
-   },
-   {
-    "character": "重",
-    "pinyin": "zhòng",
-    "place": "kept"
-   },
-   {
-    "character": "父",
-    "pinyin": "fù",
-    "place": "new"
-   },
-   {
-    "character": "母",
-    "pinyin": "mǔ",
-    "place": "new"
    },
    {
     "character": "言",
@@ -2324,6 +2691,71 @@
     "pinyin": "zú",
     "place": "new",
     "added": "2026-12-28"
+   },
+   {
+    "character": "乡",
+    "pinyin": "xiāng",
+    "place": "kept"
+   },
+   {
+    "character": "侨",
+    "pinyin": "qiáo",
+    "place": "kept"
+   },
+   {
+    "character": "属",
+    "pinyin": "shǔ",
+    "place": "kept"
+   },
+   {
+    "character": "异",
+    "pinyin": "yì",
+    "place": "kept"
+   },
+   {
+    "character": "彼",
+    "pinyin": "bǐ",
+    "place": "kept"
+   },
+   {
+    "character": "既",
+    "pinyin": "jì",
+    "place": "kept"
+   },
+   {
+    "character": "此",
+    "pinyin": "cǐ",
+    "place": "kept"
+   },
+   {
+    "character": "祖",
+    "pinyin": "zǔ",
+    "place": "kept"
+   },
+   {
+    "character": "移",
+    "pinyin": "yí",
+    "place": "kept"
+   },
+   {
+    "character": "籍",
+    "pinyin": "jí",
+    "place": "kept"
+   },
+   {
+    "character": "融",
+    "pinyin": "róng",
+    "place": "kept"
+   },
+   {
+    "character": "裔",
+    "pinyin": "yì",
+    "place": "kept"
+   },
+   {
+    "character": "跨",
+    "pinyin": "kuà",
+    "place": "kept"
    }
   ],
   "B4U7": [
@@ -2343,11 +2775,6 @@
     "place": "new"
    },
    {
-    "character": "感",
-    "pinyin": "gǎn",
-    "place": "kept"
-   },
-   {
     "character": "优",
     "pinyin": "yōu",
     "place": "kept"
@@ -2361,11 +2788,6 @@
     "character": "落",
     "pinyin": "luò",
     "place": "new"
-   },
-   {
-    "character": "象",
-    "pinyin": "xiàng",
-    "place": "kept"
    },
    {
     "character": "声",
@@ -2388,52 +2810,71 @@
     "place": "new"
    },
    {
-    "character": "部",
-    "pinyin": "bù",
-    "place": "new",
-    "added": "2026-12-28"
-   },
-   {
     "character": "叶",
     "pinyin": "yè",
     "place": "new",
     "added": "2026-12-28"
+   },
+   {
+    "character": "仿",
+    "pinyin": "fǎng",
+    "place": "kept"
+   },
+   {
+    "character": "喻",
+    "pinyin": "yù",
+    "place": "kept"
+   },
+   {
+    "character": "律",
+    "pinyin": "lǜ",
+    "place": "kept"
+   },
+   {
+    "character": "描",
+    "pinyin": "miáo",
+    "place": "kept"
+   },
+   {
+    "character": "散",
+    "pinyin": "sàn / sǎn",
+    "place": "kept"
+   },
+   {
+    "character": "术",
+    "pinyin": "shù",
+    "place": "kept"
+   },
+   {
+    "character": "篇",
+    "pinyin": "piān",
+    "place": "kept"
+   },
+   {
+    "character": "艺",
+    "pinyin": "yì",
+    "place": "kept"
+   },
+   {
+    "character": "达",
+    "pinyin": "dá",
+    "place": "kept"
+   },
+   {
+    "character": "韵",
+    "pinyin": "yùn",
+    "place": "kept"
    }
   ],
   "B4U8": [
-   {
-    "character": "准",
-    "pinyin": "zhǔn",
-    "place": "kept"
-   },
-   {
-    "character": "备",
-    "pinyin": "bèi",
-    "place": "kept"
-   },
    {
     "character": "序",
     "pinyin": "xù",
     "place": "new"
    },
    {
-    "character": "张",
-    "pinyin": "zhāng",
-    "place": "kept"
-   },
-   {
-    "character": "紧",
-    "pinyin": "jǐn",
-    "place": "kept"
-   },
-   {
     "character": "内",
     "pinyin": "nèi",
-    "place": "kept"
-   },
-   {
-    "character": "容",
-    "pinyin": "róng",
     "place": "kept"
    },
    {
@@ -2460,6 +2901,56 @@
     "character": "释",
     "pinyin": "shì",
     "place": "new"
+   },
+   {
+    "character": "其",
+    "pinyin": "qí",
+    "place": "kept"
+   },
+   {
+    "character": "吸",
+    "pinyin": "xī",
+    "place": "kept"
+   },
+   {
+    "character": "引",
+    "pinyin": "yǐn",
+    "place": "kept"
+   },
+   {
+    "character": "据",
+    "pinyin": "jù",
+    "place": "kept"
+   },
+   {
+    "character": "演",
+    "pinyin": "yǎn",
+    "place": "kept"
+   },
+   {
+    "character": "稿",
+    "pinyin": "gǎo",
+    "place": "kept"
+   },
+   {
+    "character": "终",
+    "pinyin": "zhōng",
+    "place": "kept"
+   },
+   {
+    "character": "辩",
+    "pinyin": "biàn",
+    "place": "kept"
+   },
+   {
+    "character": "顺",
+    "pinyin": "shùn",
+    "place": "kept"
+   },
+   {
+    "character": "顿",
+    "pinyin": "dùn",
+    "place": "kept"
    }
   ]
  },

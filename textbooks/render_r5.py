@@ -767,7 +767,9 @@ def render_test(b):
             out.append(table(['拼音', 'English', '汉字'], [[esc(w['answer_pinyin']), esc(w['en']), '＿' * 2 * len(w['answer'])] for w in q['words']]))
         elif k == 'write_sentences':
             for j, c in enumerate(q['cues'], 1):
-                out.append(h('p', f'({j}) ' + esc(c['pinyin']), 'py') + p(c['en'], 'en') + '<div class="wline"></div>')
+                # Books 3 and 4 print no Pinyin lines, so their cue prints in characters
+                cue = h('p', f'({j}) ' + esc(c['pinyin']), 'py') if c.get('pinyin') else h('p', f'({j}) ' + han(c['zh']))
+                out.append(cue + p(c['en'], 'en') + '<div class="wline"></div>')
         out.append('</div>')
     return '\n'.join(out)
 
