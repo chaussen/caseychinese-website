@@ -2867,9 +2867,7 @@ def ex_body_core(i, n, width, skip=False):
                 # a bracketed note in the answer (一（1笔）) is for the teacher, never traced
                 sp = trace_boxes(re.sub(r'（[^）]*）', '', a or s), width)
             else:
-                # 'boxes': the item fixes how many squares each sentence gets, in place of full rows
-                sp = (boxes(i['boxes'], width, wrap='tz-out') if i.get('boxes')
-                      else answer_boxes(nbox, width, mk(k, len(stems))))
+                sp = answer_boxes(nbox, width, mk(k, len(stems)))
             rows.append(f'<li class="si">{line}{sp}</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_paragraph':
@@ -3542,7 +3540,9 @@ def b_extension(b, u):
         cell = min(S('box'), wt.get('cell_mm') or 99)             # a long task may set a smaller square (a composition sheet)
         ov = 0.75 * 0.3528
         per = int((inner - 2 * S('pad') - 1.5 - ov) // (cell - ov))
-        rows = math.ceil(wt.get('cells', 2 * per) / per)
+        # enough squares for what a child would write: the frame's own characters and marks, plus four a blank
+        need = sum(len(re.sub(r'[（(][^）)]*[）)]|＿+|……', '', s)) + 4 * len(re.findall(r'＿+|……', s)) for s in sc)
+        rows = math.ceil(wt.get('cells', max(2 * per, need)) / per)
         sq = f'<span class="{"tz" if G["BOOK"] <= 2 else "tz gz"}" style="width:{cell}mm;height:{cell}mm"></span>'
         out.append(f'<div class="wtask xr-wk" id="w{n}">' + subhead('拓展写作', FURN_PY['拓展写作'], 'Writing', f'st{n}') + '<div class="chbox xr-wt">'
                    + zh(wt.get('zh'), P(wt.get('pinyin')), S('body')) + en(wt.get('en'), 'en-s')

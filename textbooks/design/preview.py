@@ -1,6 +1,6 @@
 """Quick preview: only the named exercises, in the book's own styles, with no page planning.
 
-    python design/preview.py OUT.pdf 1:1-3 2:2 4:takehome      (unit:exercise numbers, or a range)
+    python design/preview.py OUT.pdf 1:1-3 2:2 3:w      (unit:exercise numbers or a range; w = 拓展写作)
 
 Page breaks here are not the book's. Run render_design.py for the real pages.
 """
@@ -21,7 +21,7 @@ def wanted(args):
         unit, spec = a.split(':')
         for part in spec.split(','):
             lo, _, hi = part.partition('-')
-            want.setdefault(int(unit), set()).update(range(int(lo), int(hi or lo) + 1))
+            want.setdefault(int(unit), set()).update(['w'] if lo == 'w' else range(int(lo), int(hi or lo) + 1))
     return want
 
 
@@ -35,8 +35,8 @@ def main(argv):
     keep = set()
     missing = []
     for unit, numbers in want.items():
-        for n in sorted(numbers):
-            found = root.xpath(f'//div[@id="x{unit}-{n}"]')
+        for n in sorted(numbers, key=str):
+            found = root.xpath(f'//div[@id="w{unit}"]' if n == 'w' else f'//div[@id="x{unit}-{n}"]')
             if not found:
                 missing.append(f'{unit}:{n}')
             for el in found:

@@ -207,7 +207,7 @@ ABOUT_ME = {'kind': 'write_sentence', 'label_zh': '是和不是', 'prompt_zh': '
             'answer_note': {'zh': '“我”“是”“不”写汉字，别的词可以看着书抄，也可以写拼音。',
                             'en': 'Write 我, 是 and 不 in characters; other words may be copied from the book or written in Pinyin.'},
             'must_write': ['我', '是', '不'], 'pinyin_ok': True,
-            'stream': 'core', 'purpose': 'WS', 'skill': '读写', 'response_ui': 'grid', 'boxes': 8}
+            'stream': 'core', 'purpose': 'WS', 'skill': '读写', 'response_ui': 'grid'}
 u, B, E = unit(1, {'r': RADICAL, 'k': ABOUT_ME})
 # three to a row: the nine characters stay on one page (by eye)
 E[9].update(stem_zh=['你好我', '是叫人', '不再见'], answer=['你好我', '是叫人', '不再见'])
