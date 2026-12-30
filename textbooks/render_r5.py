@@ -802,14 +802,12 @@ def render_unit(u, band_no):
     out.append(f'<div class="unitno">第 {u["unit_number"]} 课 · Unit {u["unit_number"]}</div>')
     out.append(h('h1', esc(u.get('title_zh','')) + ' <span class="en">' + esc(u.get('title_en','')) + '</span>'))
     out.append(core_sentences(u))
-    boxed = False
     for b in u.get('blocks', []):
         fn = RENDERERS.get(b.get('type'))
         if fn:
-            if b.get('type') in ('speaking', 'i_can') and u.get('grammar_note') and not boxed:
-                out.append(render_grammar(u['grammar_note']))
-                boxed = True
             out.append(f'<div class="block {esc(b.get("type"))}">' + fn(b) + '</div>')
+            if b.get('type') == 'text' and u.get('grammar_note'):
+                out.append(render_grammar(u['grammar_note']))
     out.append('</section>')
     return '\n'.join(out)
 

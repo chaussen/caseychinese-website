@@ -4,7 +4,8 @@
     python3 instruction_check.py              # all four books
     python3 instruction_check.py --selftest
 
-  I1  every exercise and test question opens with a verb from the fixed list, so the child sees what to do
+  I1  every exercise and test question opens with a verb from the fixed list, or with a standard textbook prompt that
+      needs no verb in front (看拼音，看笔顺，看图，照…: John, 31 Dec 2026, "Exempt already-clear standard prompts")
   I2  the verb fits the skill in the data (skill 听说 or 读写, kept for this check and the teacher's book)
   I3  Book 1's built page prints no 听说 / 读写 label on an exercise (the take-home tables keep their two columns)
 
@@ -20,6 +21,8 @@ READ_WRITE = '读写圈连选填排画找涂抄描做数'
 VERBS = set(HEAR_SAY + READ_WRITE)
 GATED = (1, 2, 3, 4)
 BUILT = (1,)
+# standard prompts that stand without "写一写："-style verbs (John, 31 Dec 2026); 看图 must still be followed by a verb
+STANDARD = ('看笔顺', '看拼音', '看字卡上的笔顺', '照第', '照样子', '照例子', '照提示')
 
 
 def lines(doc):
@@ -32,7 +35,12 @@ def lines(doc):
 
 def fault(i):
     """'I1', 'I2' or None."""
-    first = (i.get('prompt_zh') or '')[:1]
+    z = i.get('prompt_zh') or ''
+    if z.startswith(STANDARD):
+        return 'I2' if i.get('skill') == '听说' else None
+    if z.startswith('看图，'):
+        z = z[3:]
+    first = z[:1]
     if first not in VERBS:
         return 'I1'
     want = {'听说': HEAR_SAY, '读写': READ_WRITE}.get(i.get('skill'))
@@ -52,10 +60,13 @@ def labels(path):
 
 
 def selftest():
-    assert fault({'prompt_zh': '看图，连一连。', 'skill': '读写'}) == 'I1'
+    assert fault({'prompt_zh': '看一看。', 'skill': '读写'}) == 'I1'
     assert fault({'prompt_zh': '听一听。', 'skill': '读写'}) == 'I2'
     assert fault({'prompt_zh': '连一连：看图。', 'skill': '读写'}) is None
     assert fault({'prompt_zh': '演一演：两个人。', 'skill': '听说'}) is None
+    assert fault({'prompt_zh': '看拼音，写汉字。', 'skill': '读写'}) is None
+    assert fault({'prompt_zh': '看图，连一连。', 'skill': '听说'}) == 'I2'
+    assert fault({'prompt_zh': '看看图。', 'skill': '读写'}) == 'I1'
     print('selftest ok')
 
 

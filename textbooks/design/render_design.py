@@ -3721,13 +3721,15 @@ def speak_ican(sb, ib, u):
 
 
 def grammar_box(u):
-    """句型 (stage 2 of the plan, 31 Dec 2026): the unit's sentence pattern with two examples, with the end-of-unit summary."""
+    """句型: a compact strip straight under the 课文 (John, 31 Dec 2026, choice 2B): the pattern and its note on one
+    line, the two examples on the next."""
     g = u['grammar_note']
-    rows = ''.join(zh(x.get('zh'), P(x.get('pinyin')), S('body')) for x in g.get('examples') or [])
-    return (f'<div class="block b-grammar" id="b{u["unit_number"]}-grammar"><div class="cstart"></div><div class="keepgrp cs-box">'
-            f'<div class="cs-head"><span class="cs-hz">{furn("句型")}</span><span class="cs-hd-en" lang="en-AU"> · Sentence Pattern</span></div>'
-            + zh(g.get('pattern'), None, S('body') + 2) + zh(g.get('note_zh'), P(g.get('note_pinyin')), S('body'))
-            + en(g.get('note_en'), 'en-s') + rows + '</div><div class="cend"></div></div>')
+    ex = ''.join(zh(x.get('zh'), P(x.get('pinyin')), S('body'), tag='span') for x in g.get('examples') or [])
+    return (f'<div class="block b-grammar" id="b{u["unit_number"]}-grammar"><div class="cstart"></div><div class="keepgrp gram">'
+            f'<div class="gr"><span class="gr-label">{furn("句型")}</span>' + zh(g.get('pattern'), None, S('body') + 1, tag='span')
+            + zh(g.get('note_zh'), P(g.get('note_pinyin')), S('body'), tag='span')
+            + f'<span class="gr-en" lang="en-AU">{esc(g.get("note_en"))}</span></div>'
+            + f'<div class="gr">{ex}</div></div><div class="cend"></div></div>')
 
 
 def grammar_index(units):
@@ -3753,9 +3755,6 @@ def render_unit(u):
     while k < len(blocks):
         b = blocks[k]
         t = b.get('type')
-        # the unit's pattern box sits with the end-of-unit summary, so it never pushes an exercise over a page turn
-        if t in ('speaking', 'i_can') and u.get('grammar_note') and not any('b-grammar' in x[:80] for x in out):
-            out.append(grammar_box(u))
         if t == 'speaking' and k + 1 < len(blocks) and blocks[k + 1].get('type') == 'i_can':
             out.append(speak_ican(b, blocks[k + 1], u))
             k += 2
@@ -3765,6 +3764,8 @@ def render_unit(u):
             # .block resets the running 'continued' label; .cend clears it again where the block ends
             flow = ' flow' if t == 'recite' and plan(f'recflow-{n}') == 1 else ''
             out.append(f'<div class="block b-{esc(t)}{flow}" id="b{n}-{esc(t)}"><div class="cstart"></div>' + fn(b, u) + '<div class="cend"></div></div>')
+            if t == 'text' and u.get('grammar_note'):
+                out.append(grammar_box(u))
         k += 1
     out.append('</section>')
     return '\n'.join(out)
@@ -4381,6 +4382,10 @@ table.op-band td { vertical-align: middle; padding-bottom: %(op_top)smm; }
 .cs-big { padding: 3mm 5mm; }
 .cs-big table.cs-grid td.cs-c { width: 100%%; padding: 3mm 0; }
 .cs-big .cs-en, .cs-big .cs-note { font-size: 10pt; }
+.gram { margin: 1.5mm 0 1mm; padding: 1mm 3mm 1.2mm; background: %(paper2)s; border-left: 2pt solid %(ar)s; break-inside: avoid; }
+.gram .gr > * { display: inline-block; vertical-align: bottom; margin: 0 4mm 0 0; }
+.gram .gr-label { font: bold %(label)spt %(HEI)s; color: %(ad)s; }
+.gram .gr-en { font-size: 8pt; color: %(soft)s; }
 .cs-head { font: bold %(label)spt %(HEI)s; color: %(ad)s; margin-bottom: 1.2mm; border-bottom: .4pt solid %(rule)s; padding-bottom: 0.7mm; }
 .cs-hd-en { font: %(label)spt %(ENH)s; color: %(soft)s; }
 table.cs-grid { width: 100%%; table-layout: fixed; border-collapse: collapse; }
