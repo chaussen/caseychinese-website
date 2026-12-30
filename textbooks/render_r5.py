@@ -762,7 +762,8 @@ def render_test(b):
         if k == 'listen_circle':
             out.append('<ol>' + ''.join('<li><div class="opts">' + ''.join(f'<span class="opt">{han(o)}</span>' for o in r) + '</div></li>' for r in q['rows']) + '</ol>')
         elif k == 'read_match':
-            out.append(table(['', ''], [[han(x['left']), esc(q['pairs'][j]['right'])] for x, j in zip(q['pairs'], q['order'])]))
+            # the right side is English (Book 1) or a Chinese answer about the 课文 (Books 2-4)
+            out.append(table(['', ''], [[han(x['left']), (han if re.match('[“《]?[\u4e00-\u9fff]', q['pairs'][j]['right']) else esc)(q['pairs'][j]['right'])] for x, j in zip(q['pairs'], q['order'])]))
         elif k == 'pinyin_write':
             out.append(table(['拼音', 'English', '汉字'], [[esc(w['answer_pinyin']), esc(w['en']), '＿' * 2 * len(w['answer'])] for w in q['words']]))
         elif k == 'write_sentences':

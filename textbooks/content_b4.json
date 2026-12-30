@@ -3253,32 +3253,32 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "我的梦想是当画家。",
-           "right": "My dream is to be a painter."
+           "left": "王老师今天问大家什么？",
+           "right": "十年以后你会在哪儿。"
           },
           {
-           "left": "目标要一步一步实现。",
-           "right": "Goals are reached step by step."
+           "left": "明明喜欢什么？",
+           "right": "画画和电脑。"
           },
           {
-           "left": "他决定明年上大学。",
-           "right": "He has decided to go to university next year."
+           "left": "小红的理想是什么？",
+           "right": "当老师。"
           },
           {
-           "left": "只要努力，就有希望。",
-           "right": "As long as you work hard, there is hope."
+           "left": "小红的短处是什么？",
+           "right": "有时候说得太多。"
           },
           {
-           "left": "选课以前先想一想。",
-           "right": "Think before you choose your subjects."
+           "left": "这半年里，明明打算画什么？",
+           "right": "二十个动物。"
           },
           {
-           "left": "长大以后我想帮助别人。",
-           "right": "When I grow up I want to help people."
+           "left": "实现梦想，除了大目标还要有什么？",
+           "right": "小计划。"
           }
          ],
          "order": [
@@ -3296,8 +3296,8 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“努、功、趣、划、计、处、望”里的一个字写一句话，写在这一页下面。",
-         "prompt_en": "Choose one of 努, 功, 趣, 划, 计, 处 and 望 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“努、功、趣、划、计、处、望”里选一个字，写一句话。",
+         "prompt_en": "Choose one of 努, 功, 趣, 划, 计, 处 and 望 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "画画很有趣。"
          ]
@@ -3501,7 +3501,6 @@
       "闯",
       "陪",
       "随",
-      "页",
       "顺",
       "顾"
      ]
@@ -5142,7 +5141,7 @@
          "prompt_en": "One fact, three readers. Take one fact from the item 8 report and write it three ways, then compare them.",
          "stem_zh": [
           "给爷爷发的消息（口语，短一点）：……",
-          "班里小杂志的标题（很短，不用写完整的句子）：……",
+          "班里小杂志的标题（几个字就行）：……",
           "班里的通知（正式，可以用“各位”“与”“请”）：……"
          ],
          "answer": [
@@ -5318,7 +5317,7 @@
         {
          "n": 17,
          "kind": "speak",
-         "prompt_zh": "说一说：用第16题的表，向全班说一个你发现的不同，用上“虽然……但是……”。说三十秒。",
+         "prompt_zh": "说一说：看着第16题的表，向全班说一个你发现的不同，用上“虽然……但是……”。说三十秒。",
          "prompt_en": "Using your item 16 table, tell the class about one difference you found, with 虽然……但是……. Speak for thirty seconds.",
          "follows": 16,
          "stem_zh": [
@@ -6179,32 +6178,32 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "看到新闻先别急着转发。",
-           "right": "Do not rush to forward news you see."
+           "left": "明明在哪儿看到那条新闻？",
+           "right": "手机上。"
           },
           {
-           "left": "这部电影很受欢迎。",
-           "right": "This film is very popular."
+           "left": "报纸的新闻发布前，谁来核对？",
+           "right": "编辑。"
           },
           {
-           "left": "网上的广告太多了。",
-           "right": "There are too many advertisements online."
+           "left": "有的人写假新闻是为了什么？",
+           "right": "赚钱。"
           },
           {
-           "left": "她每天晚上听广播。",
-           "right": "She listens to the radio every evening."
+           "left": "一个人只能看见什么？",
+           "right": "山的一面。"
           },
           {
-           "left": "先核对一下，再告诉别人。",
-           "right": "Check first, then tell others."
+           "left": "写那条新闻的人是做什么的？",
+           "right": "卖电脑的。"
           },
           {
-           "left": "他是一位很有名的明星。",
-           "right": "He is a very famous star."
+           "left": "王老师把那种广告叫什么？",
+           "right": "软广告。"
           }
          ],
          "order": [
@@ -6222,8 +6221,8 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“费、迷、剧、广、台、报、实”里的一个字写一句话，写在这一页下面。",
-         "prompt_en": "Choose one of 费, 迷, 剧, 广, 台, 报 and 实 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“费、迷、剧、广、台、报、实”里选一个字，写一句话。",
+         "prompt_en": "Choose one of 费, 迷, 剧, 广, 台, 报 and 实 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "爷爷爱看报。"
          ]
@@ -6391,6 +6390,7 @@
       "醒",
       "量",
       "陈",
+      "页",
       "验",
       "龄"
      ]
@@ -7965,7 +7965,7 @@
         {
          "n": 7,
          "kind": "write_sentence",
-         "prompt_zh": "写一写：用第5题里客气的说法，改一改下面这几句话：意思不变，但是要给对方留面子。",
+         "prompt_zh": "写一写：照第5题里客气的说法，改一改下面这几句话：意思不变，但是要给对方留面子。",
          "prompt_en": "Using the polite forms from item 5, rewrite these lines so that the point stays but nobody loses face.",
          "follows": 5,
          "stem_zh": [
@@ -9295,32 +9295,32 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "这个议题值得认真讨论。",
-           "right": "This topic deserves serious discussion."
+           "left": "王老师请大家讨论什么问题？",
+           "right": "有人吃不饱饭是谁的责任。"
           },
           {
-           "left": "政府有责任帮助穷人。",
-           "right": "The government has a duty to help the poor."
+           "left": "明明一开始认为是谁的责任？",
+           "right": "政府。"
           },
           {
-           "left": "每个人都有平等的权利。",
-           "right": "Everyone has equal rights."
+           "left": "小红认为单靠政府怎么样？",
+           "right": "不够。"
           },
           {
-           "left": "志愿服务让社区更好。",
-           "right": "Volunteering makes the community better."
+           "left": "讨论的第一个规则是什么？",
+           "right": "先听别人说完。"
           },
           {
-           "left": "我们开会想办法解决。",
-           "right": "We meet to find a solution."
+           "left": "讨论的第二个规则是什么？",
+           "right": "可以反对看法，不可以说人不好。"
           },
           {
-           "left": "一方面要关心，另一方面要行动。",
-           "right": "On one hand we must care, on the other we must act."
+           "left": "小红提出星期天做什么？",
+           "right": "去食物银行当志愿者。"
           }
          ],
          "order": [
@@ -9338,8 +9338,8 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“论、规、观、平、力、较、法、理”里的一个字写一句话，写在这一页下面。",
-         "prompt_en": "Choose one of 论, 规, 观, 平, 力, 较, 法 and 理 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“论、规、观、平、力、较、法、理”里选一个字，写一句话。",
+         "prompt_en": "Choose one of 论, 规, 观, 平, 力, 较, 法 and 理 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "大家都是平等的。"
          ]
@@ -11146,7 +11146,7 @@
          "purpose": "SP",
          "skill": "听说",
          "stream": "L",
-         "prompt_zh": "说一说：用第5题记下的数字，把华人从罗布走到金矿的故事讲给同桌听，一分钟。要用上“当时”“后来”“直到……才……”，数字要说对。同桌合上书听，听完说一说：哪个数字你没说对，或者没说清楚？要是都对，就说出自己记住的两个数字。",
+         "prompt_zh": "说一说：看着第5题记下的数字，把华人从罗布走到金矿的故事讲给同桌听，一分钟。要用上“当时”“后来”“直到……才……”，数字要说对。同桌合上书听，听完说一说：哪个数字你没说对，或者没说清楚？要是都对，就说出自己记住的两个数字。",
          "prompt_en": "Using the numbers you noted in item 5, tell your partner the story of the walk from Robe to the goldfields in one minute. Use 当时, 后来 and 直到……才……, and get the numbers right. Your partner listens with the book closed and then names any number you got wrong or did not make clear. If every number was right, your partner says two numbers they remember.",
          "stem_zh": [
           "一八五〇年代，……",
@@ -12315,32 +12315,32 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "长城是很有名的古迹。",
-           "right": "The Great Wall is a famous ancient site."
+           "left": "什么是一个朝代？",
+           "right": "一个家族统治中国的那段时间。"
           },
           {
-           "left": "丝绸之路连接了东西方。",
-           "right": "The Silk Road linked East and West."
+           "left": "小红在西安看了什么？",
+           "right": "兵马俑。"
           },
           {
-           "left": "博物馆里有很多古物。",
-           "right": "The museum holds many old objects."
+           "left": "那些兵是谁的？",
+           "right": "秦始皇的。"
           },
           {
-           "left": "一千多年以前是唐朝。",
-           "right": "More than a thousand years ago was the Tang."
+           "left": "很长一段时间里，只有中国会做什么？",
+           "right": "丝绸。"
           },
           {
-           "left": "唐人街有很长的历史。",
-           "right": "Chinatown has a long history."
+           "left": "从西安走出去的路叫什么？",
+           "right": "丝绸之路。"
           },
           {
-           "left": "这个传统一直留到现在。",
-           "right": "This tradition has lasted to today."
+           "left": "“温故而知新”是谁说的？",
+           "right": "孔子。"
           }
          ],
          "order": [
@@ -12358,8 +12358,8 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“代、孔、建、万、千、馆、慢、换”里的一个字写一句话，写在这一页下面。",
-         "prompt_en": "Choose one of 代, 孔, 建, 万, 千, 馆, 慢 and 换 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“代、孔、建、万、千、馆、慢、换”里选一个字，写一句话。",
+         "prompt_en": "Choose one of 代, 孔, 建, 万, 千, 馆, 慢 and 换 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "一万是很多。"
          ]
@@ -15184,32 +15184,32 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "面试以前要整理好简历。",
-           "right": "Tidy your résumé before an interview."
+           "left": "明明今年多大？",
+           "right": "十五岁。"
           },
           {
-           "left": "我想申请这份兼职工作。",
-           "right": "I would like to apply for this part-time job."
+           "left": "他申请什么工作？",
+           "right": "书店周末店员。"
           },
           {
-           "left": "做工作要会跟别人合作。",
-           "right": "At work you need to cooperate with others."
+           "left": "他在哪儿看到招聘启事？",
+           "right": "书店门口。"
           },
           {
-           "left": "周末我在书店打工。",
-           "right": "I work in a bookshop at weekends."
+           "left": "他以前在哪儿帮过忙？",
+           "right": "妈妈的店里。"
           },
           {
-           "left": "请问什么时候可以开始？",
-           "right": "When may I start?"
+           "left": "他踢过一年什么？",
+           "right": "足球。"
           },
           {
-           "left": "他办事很认真。",
-           "right": "He does things very carefully."
+           "left": "星期六他几点可以上班？",
+           "right": "一点。"
           }
          ],
          "order": [
@@ -15227,8 +15227,8 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“末、队、合、级、办、利、经、交”里的一个字写一句话，写在这一页下面。",
-         "prompt_en": "Choose one of 末, 队, 合, 级, 办, 利, 经 and 交 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“末、队、合、级、办、利、经、交”里选一个字，写一句话。",
+         "prompt_en": "Choose one of 末, 队, 合, 级, 办, 利, 经 and 交 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "他很会办事。"
          ]
@@ -18283,32 +18283,32 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "在两种文化里长大很特别。",
-           "right": "Growing up in two cultures is special."
+           "left": "同学是在哪儿问明明的？",
+           "right": "运动会的场边。"
           },
           {
-           "left": "我为自己的语言感到骄傲。",
-           "right": "I am proud of my language."
+           "left": "小红是在哪儿出生的？",
+           "right": "北京。"
           },
           {
-           "left": "奶奶常常告诉我从前的事。",
-           "right": "Grandma often tells me about the old days."
+           "left": "加入了外国国籍的中国人叫什么？",
+           "right": "外籍华人。"
           },
           {
-           "left": "移民要学会新的习惯。",
-           "right": "Migrants learn new habits."
+           "left": "有中国血统、国籍不是中国的人叫什么？",
+           "right": "华裔。"
           },
           {
-           "left": "他的父母都是华人。",
-           "right": "Both his parents are of Chinese descent."
+           "left": "王老师说树的什么在土里？",
+           "right": "根。"
           },
           {
-           "left": "考试的时候不要紧张。",
-           "right": "Do not be nervous in an exam."
+           "left": "明明的爷爷奶奶从哪儿来？",
+           "right": "广东。"
           }
          ],
          "order": [
@@ -18326,8 +18326,8 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“父、亲、华、母、重、短、英、安”里的一个字写一句话，写在这一页下面。",
-         "prompt_en": "Choose one of 父, 亲, 华, 母, 重, 短, 英 and 安 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“父、亲、华、母、重、短、英、安”里选一个字，写一句话。",
+         "prompt_en": "Choose one of 父, 亲, 华, 母, 重, 短, 英 and 安 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "他是我父亲。"
          ]
@@ -19984,7 +19984,7 @@
         {
          "n": 8,
          "kind": "speak",
-         "prompt_zh": "说一说：用第1题听到的停顿和押韵，把《论诗》读给同桌听。同桌听完说一说：哪儿停得好？哪儿太快了？",
+         "prompt_zh": "说一说：照第1题听到的停顿和押韵，把《论诗》读给同桌听。同桌听完说一说：哪儿停得好？哪儿太快了？",
          "prompt_en": "Using the pauses and rhymes you heard in item 1, read 论诗 aloud to your partner. Your partner then says where the pauses worked and where you went too fast.",
          "stem_zh": [
           "每一句的第四个字后面停一下。",
@@ -21119,32 +21119,32 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "这首诗表达了想家的心情。",
-           "right": "This poem expresses longing for home."
+           "left": "王老师写的题目是什么？",
+           "right": "好在哪儿。"
           },
           {
-           "left": "歌词很简单，却很动人。",
-           "right": "The lyrics are simple yet moving."
+           "left": "王老师今天说哪三样？",
+           "right": "描写、比喻、韵律。"
           },
           {
-           "left": "他把月光比作霜。",
-           "right": "The poet compares moonlight to frost."
+           "left": "看见床前一片白，以为是什么？",
+           "right": "霜。"
           },
           {
-           "left": "读诗的时候慢一点。",
-           "right": "Read the poem a little slowly."
+           "left": "“他跑起来好像风一样”用了什么？",
+           "right": "比喻。"
           },
           {
-           "left": "好的描写让人去想象。",
-           "right": "Good description lets the reader imagine."
+           "left": "宋朝的词本来是做什么用的？",
+           "right": "唱的。"
           },
           {
-           "left": "美术馆有很多好作品。",
-           "right": "The art gallery has many fine works."
+           "left": "古诗为什么好背？",
+           "right": "它押韵，又有节奏。"
           }
          ],
          "order": [
@@ -21162,8 +21162,8 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“段、象、景、感、部、轻”里的一个字写一句话，写在这一页下面。",
-         "prompt_en": "Choose one of 段, 象, 景, 感, 部 and 轻 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“段、象、景、感、部、轻”里选一个字，写一句话。",
+         "prompt_en": "Choose one of 段, 象, 景, 感, 部 and 轻 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "这首歌很感人。"
          ]
@@ -23148,7 +23148,7 @@
         {
          "n": 16,
          "kind": "speak",
-         "prompt_zh": "说一说：用第14题的提纲，把演讲的开头和第一点讲给同桌听（一分钟）。同桌听到你停下来，就在纸上画一道；听完告诉你：哪儿该停，可是没有停？",
+         "prompt_zh": "说一说：看着第14题的提纲，把演讲的开头和第一点讲给同桌听（一分钟）。同桌听到你停下来，就在纸上画一道；听完告诉你：哪儿该停，可是没有停？",
          "prompt_en": "Using your item 14 outline, give your partner the opening and first point of your talk (one minute). Your partner draws a line each time you pause, then tells you where a pause was needed but did not happen.",
          "follows": 14,
          "stem_zh": [
@@ -24075,32 +24075,32 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "各位老师，各位同学，大家好！",
-           "right": "Teachers and fellow students, hello!"
+           "left": "奶奶生病，谁给她解释医生的话？",
+           "right": "明明。"
           },
           {
-           "left": "我想先举一个身边的例子。",
-           "right": "First I want to give an example close to home."
+           "left": "明明的演讲有几个例子？",
+           "right": "三个。"
           },
           {
-           "left": "说话的时候看着听众。",
-           "right": "Look at your listeners while you speak."
+           "left": "他和爷爷奶奶每星期怎么说话？",
+           "right": "用手机。"
           },
           {
-           "left": "总的来说，学中文很有用。",
-           "right": "All in all, learning Chinese is very useful."
+           "left": "小红教明明什么？",
+           "right": "写字。"
           },
           {
-           "left": "上台以前我很紧张。",
-           "right": "I was nervous before going on stage."
+           "left": "明明将来想做什么？",
+           "right": "动画。"
           },
           {
-           "left": "请大家给他鼓掌。",
-           "right": "Please give him a round of applause."
+           "left": "奶奶说他的中文比什么还有用？",
+           "right": "药。"
           }
          ],
          "order": [
@@ -24118,8 +24118,8 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“结、张、停、始、总、容、紧、将”里的一个字写一句话，写在这一页下面。",
-         "prompt_en": "Choose one of 结, 张, 停, 始, 总, 容, 紧 and 将 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“结、张、停、始、总、容、紧、将”里选一个字，写一句话。",
+         "prompt_en": "Choose one of 结, 张, 停, 始, 总, 容, 紧 and 将 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "他总是很忙。"
          ]
@@ -31367,7 +31367,6 @@
         "闯",
         "陪",
         "随",
-        "页",
         "顺",
         "顾"
        ],
@@ -31502,7 +31501,6 @@
         "chuǎng",
         "péi",
         "suí",
-        "yè",
         "shùn",
         "gù"
        ]
@@ -31604,6 +31602,7 @@
         "醒",
         "量",
         "陈",
+        "页",
         "验",
         "龄"
        ],
@@ -31702,6 +31701,7 @@
         "xǐng",
         "liàng",
         "chén",
+        "yè",
         "yàn",
         "líng"
        ]

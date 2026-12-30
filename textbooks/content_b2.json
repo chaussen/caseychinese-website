@@ -26,7 +26,7 @@
       "书上还是有拼音：还没学过的字，都带拼音；学过的字，你自己读。忘了怎么读，就翻到前面找一找。",
       "这一本书里，明明和小红长大了一点。他们上学、出去玩、买东西、过节，还交了新朋友。他们做的事，你差不多都做过。",
       "八首诗都是古人写的，有的写水，有的写山，有的写月亮，最后一首写朋友。大声读上一两遍，慢慢就记住啦。",
-      "读完这一本，你一共会写一百六十个字，还认得很多不用写的字；光是这一本，就有一百一十个认读字，每课十到十九个。到时候，你就能自己读懂一小段中文啦。",
+      "读完这一本，你一共会写一百六十个字，会认的字还要多得多；光是这一本，就有一百一十个认读字，每课十到十九个。到时候，你就能自己读懂一小段中文啦。",
       "祝你更上一层楼。准备好了吗？我们读第一课吧！"
      ],
      "paragraphs_pinyin": null,
@@ -3127,33 +3127,33 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_pinyin": "Dú yi dú, lián yi lián.",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_pinyin": "Dú yi dú: Kèwén lǐ shì zěnme shuō de? Lián yi lián.",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "我七点半起床。",
-           "right": "I get up at half past seven."
+           "left": "明明几点起床？",
+           "right": "早上六点半。"
           },
           {
-           "left": "吃了早饭去上学。",
-           "right": "I go to school after breakfast."
+           "left": "他早饭爱吃什么？",
+           "right": "鸡蛋和面包。"
           },
           {
-           "left": "中午我吃面包。",
-           "right": "At noon I eat bread."
+           "left": "谁带明明去学校？",
+           "right": "妈妈。"
           },
           {
-           "left": "现在几点了？",
-           "right": "What time is it now?"
+           "left": "午饭以后，明明做什么？",
+           "right": "和同学在外面走一走。"
           },
           {
-           "left": "晚上九点睡觉。",
-           "right": "I go to bed at nine at night."
+           "left": "回到家，他先做什么？",
+           "right": "写汉字作业。"
           },
           {
-           "left": "昨天我很晚才睡。",
-           "right": "Yesterday I did not go to bed until late."
+           "left": "他几点上床睡觉？",
+           "right": "晚上八点半。"
           }
          ],
          "order": [
@@ -3171,9 +3171,9 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“床、已、刻”里的一个字写一句话，写在这一页下面。",
-         "prompt_pinyin": "Xiě yi xiě: Yòng “chuáng, yǐ, kè” lǐ de yí gè zì xiě yí jù huà, xiě zài zhè yí yè xiàmiàn.",
-         "prompt_en": "Choose one of 床, 已 and 刻 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“床、已、刻”里选一个字，写一句话。",
+         "prompt_pinyin": "Xiě yi xiě: Cóng “chuáng, yǐ, kè” lǐ xuǎn yí gè zì, xiě yí jù huà.",
+         "prompt_en": "Choose one of 床, 已 and 刻 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "我的床很大。"
          ]
@@ -3363,7 +3363,6 @@
       "阳",
       "陪",
       "靠",
-      "页",
       "项",
       "顺",
       "频"
@@ -5250,7 +5249,7 @@
          "n": 19,
          "kind": "write_paragraph",
          "label_zh": "给新同学的条子",
-         "prompt_zh": "写一写：用第18题的句子，给新同学写一张条子。四个部分都要有：写给谁、要说的话、你的名字、日期。",
+         "prompt_zh": "写一写：照第18题的句子，给新同学写一张条子。四个部分都要有：写给谁、要说的话、你的名字、日期。",
          "prompt_en": "Using your sentences from item 18, write a welcome note to a new classmate in four parts: who it is to, the message, your name, and the date.",
          "stem_zh": [
           "＿＿：",
@@ -5270,7 +5269,7 @@
          "purpose": "WT",
          "skill": "读写",
          "follows": 18,
-         "prompt_pinyin": "Xiě yi xiě: Yòng dì 17 tí de jùzi, gěi xīn tóngxué xiě yì zhāng tiáozi. Sì gè bùfen dōu yào yǒu: Xiě gěi shéi, yào shuō de huà, nǐ de míngzi, rìqī.",
+         "prompt_pinyin": "Xiě yi xiě: Zhào dì 18 tí de jùzi, gěi xīn tóngxué xiě yì zhāng tiáozi. Sì gè bùfen dōu yào yǒu: Xiě gěi shéi, yào shuō de huà, nǐ de míngzi, rìqī.",
          "response_ui": "grid",
          "must_write": [
           "同",
@@ -5956,33 +5955,33 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_pinyin": "Dú yi dú, lián yi lián.",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_pinyin": "Dú yi dú: Kèwén lǐ shì zěnme shuō de? Lián yi lián.",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "请再读一遍。",
-           "right": "Please read it once more."
+           "left": "学校里有几个班？",
+           "right": "八个班。"
           },
           {
-           "left": "老师问，我回答。",
-           "right": "The teacher asks and I answer."
+           "left": "明明在哪一个班？",
+           "right": "三班。"
           },
           {
-           "left": "书架在教室左边。",
-           "right": "The bookshelf is on the left of the classroom."
+           "left": "王老师教什么？",
+           "right": "中文。"
           },
           {
-           "left": "我们班有十个同学。",
-           "right": "Our class has ten students."
+           "left": "教室在大门的哪一边？",
+           "right": "左边。"
           },
           {
-           "left": "你听懂了吗？",
-           "right": "Did you understand?"
+           "left": "学校早上几点开门？",
+           "right": "八点半。"
           },
           {
-           "left": "下课了，再见！",
-           "right": "Class is over, goodbye!"
+           "left": "大门上的两个大字是什么？",
+           "right": "“欢迎”。"
           }
          ],
          "order": [
@@ -6000,9 +5999,9 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“迎、班、室”里的一个字写一句话，写在这一页下面。",
-         "prompt_pinyin": "Xiě yi xiě: Yòng “yíng, bān, shì” lǐ de yí gè zì xiě yí jù huà, xiě zài zhè yí yè xiàmiàn.",
-         "prompt_en": "Choose one of 迎, 班 and 室 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“迎、班、室”里选一个字，写一句话。",
+         "prompt_pinyin": "Xiě yi xiě: Cóng “yíng, bān, shì” lǐ xuǎn yí gè zì, xiě yí jù huà.",
+         "prompt_en": "Choose one of 迎, 班 and 室 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "我们班很大。"
          ]
@@ -8999,33 +8998,33 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_pinyin": "Dú yi dú, lián yi lián.",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_pinyin": "Dú yi dú: Kèwén lǐ shì zěnme shuō de? Lián yi lián.",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "今天天气怎么样？",
-           "right": "What is the weather like today?"
+           "left": "一年有几个季节？",
+           "right": "四个。"
           },
           {
-           "left": "外面刮大风。",
-           "right": "It is very windy outside."
+           "left": "哪一个季节风很大？",
+           "right": "春天。"
           },
           {
-           "left": "夏天太热了。",
-           "right": "Summer is too hot."
+           "left": "夏天，妈妈叫明明做什么？",
+           "right": "多喝水。"
           },
           {
-           "left": "我喜欢下雪。",
-           "right": "I like snow."
+           "left": "秋天的云是什么样的？",
+           "right": "很白，也很好看。"
           },
           {
-           "left": "出去带雨伞。",
-           "right": "Take an umbrella when you go out."
+           "left": "冬天常常下什么？",
+           "right": "雨。"
           },
           {
-           "left": "因为很冷，所以多穿一点。",
-           "right": "It is cold, so put on a bit more."
+           "left": "明明最爱哪一个季节？",
+           "right": "秋天。"
           }
          ],
          "order": [
@@ -9043,9 +9042,9 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“夏、秋、冬、季、雪”里的一个字写一句话，写在这一页下面。",
-         "prompt_pinyin": "Xiě yi xiě: Yòng “xià, qiū, dōng, jì, xuě” lǐ de yí gè zì xiě yí jù huà, xiě zài zhè yí yè xiàmiàn.",
-         "prompt_en": "Choose one of 夏, 秋, 冬, 季 and 雪 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“夏、秋、冬、季、雪”里选一个字，写一句话。",
+         "prompt_pinyin": "Xiě yi xiě: Cóng “xià, qiū, dōng, jì, xuě” lǐ xuǎn yí gè zì, xiě yí jù huà.",
+         "prompt_en": "Choose one of 夏, 秋, 冬, 季 and 雪 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "冬天下雪了。"
          ]
@@ -12020,33 +12019,33 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_pinyin": "Dú yi dú, lián yi lián.",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_pinyin": "Dú yi dú: Kèwén lǐ shì zěnme shuō de? Lián yi lián.",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "我跟爸爸一起跑步。",
-           "right": "I run together with Dad."
+           "left": "明明最爱什么运动？",
+           "right": "打球。"
           },
           {
-           "left": "他跑得比我快。",
-           "right": "He runs faster than me."
+           "left": "明明跑得快不快？",
+           "right": "不快，可是跳得很高。"
           },
           {
-           "left": "下个星期有运动会。",
-           "right": "There is a sports day next week."
+           "left": "小红喜欢什么？",
+           "right": "唱歌和画画。"
           },
           {
-           "left": "你会跳绳吗？",
-           "right": "Can you skip rope?"
+           "left": "唱歌为什么也是运动？",
+           "right": "要用气，也要用力。"
           },
           {
-           "left": "球踢得很高。",
-           "right": "The ball was kicked very high."
+           "left": "星期六下午，明明做什么？",
+           "right": "练跑步。"
           },
           {
-           "left": "我喜欢打网球。",
-           "right": "I like playing tennis."
+           "left": "星期天没事，明明做什么？",
+           "right": "去游泳。"
           }
          ],
          "order": [
@@ -12064,9 +12063,9 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“游、泳、运、步、活”里的一个字写一句话，写在这一页下面。",
-         "prompt_pinyin": "Xiě yi xiě: Yòng “yóu, yǒng, yùn, bù, huó” lǐ de yí gè zì xiě yí jù huà, xiě zài zhè yí yè xiàmiàn.",
-         "prompt_en": "Choose one of 游, 泳, 运, 步 and 活 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“游、泳、运、步、活”里选一个字，写一句话。",
+         "prompt_pinyin": "Xiě yi xiě: Cóng “yóu, yǒng, yùn, bù, huó” lǐ xuǎn yí gè zì, xiě yí jù huà.",
+         "prompt_en": "Choose one of 游, 泳, 运, 步 and 活 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "我喜欢跑步。"
          ]
@@ -13957,7 +13956,7 @@
          "n": 8,
          "kind": "write_sentence",
          "label_zh": "帮一帮客人",
-         "prompt_zh": "写一写：客人写的句子，次序是英文的。用中文的次序再写一遍，有的字要换，有的字不用写。再用英文说一说：什么换了地方？",
+         "prompt_zh": "写一写：客人写的句子，次序是英文的。用中文的次序再写一遍，有的字要换，有的字要去掉。再用英文说一说：什么换了地方？",
          "prompt_en": "A visitor wrote these sentences in English word order. Rewrite each the Chinese way (some words have to change or go) and say in English what moved.",
          "stem_zh": [
           "学校在北边我家的。",
@@ -15116,33 +15115,33 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_pinyin": "Dú yi dú, lián yi lián.",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_pinyin": "Dú yi dú: Kèwén lǐ shì zěnme shuō de? Lián yi lián.",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "我家离学校很近。",
-           "right": "My home is very near the school."
+           "left": "明明住在哪一个城市？",
+           "right": "墨尔本。"
           },
           {
-           "left": "公园在我家北边。",
-           "right": "The park is north of my home."
+           "left": "悉尼在墨尔本的哪一边？",
+           "right": "东北边。"
           },
           {
-           "left": "我住在墨尔本。",
-           "right": "I live in Melbourne."
+           "left": "公园的小河里能看到什么？",
+           "right": "鱼和水鸟。"
           },
           {
-           "left": "街上有很多车。",
-           "right": "There are many cars in the street."
+           "left": "从明明家走到学校要多久？",
+           "right": "十分钟。"
           },
           {
-           "left": "走路要十分钟。",
-           "right": "It takes ten minutes on foot."
+           "left": "爸爸开车上班要多久？",
+           "right": "二十分钟。"
           },
           {
-           "left": "海边的房子很好看。",
-           "right": "The house by the sea is pretty."
+           "left": "星期天，他们去哪儿？",
+           "right": "海边。"
           }
          ],
          "order": [
@@ -15160,9 +15159,9 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“园、公、澳、河、海”里的一个字写一句话，写在这一页下面。",
-         "prompt_pinyin": "Xiě yi xiě: Yòng “yuán, gōng, ào, hé, hǎi” lǐ de yí gè zì xiě yí jù huà, xiě zài zhè yí yè xiàmiàn.",
-         "prompt_en": "Choose one of 园, 公, 澳, 河 and 海 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“园、公、澳、河、海”里选一个字，写一句话。",
+         "prompt_pinyin": "Xiě yi xiě: Cóng “yuán, gōng, ào, hé, hǎi” lǐ xuǎn yí gè zì, xiě yí jù huà.",
+         "prompt_en": "Choose one of 园, 公, 澳, 河 and 海 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "我爱看大海。"
          ]
@@ -15237,6 +15236,7 @@
       "note_pinyin": "Shuō liǎng gè dìfang jìn bú jìn."
      },
      "s_support": [
+      "久",
       "乌",
       "交",
       "伦",
@@ -18265,33 +18265,33 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_pinyin": "Dú yi dú, lián yi lián.",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_pinyin": "Dú yi dú: Kèwén lǐ shì zěnme shuō de? Lián yi lián.",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "这件衣服多少钱？",
-           "right": "How much is this piece of clothing?"
+           "left": "他们在哪儿买东西？",
+           "right": "市场。"
           },
           {
-           "left": "一共三十块。",
-           "right": "Thirty dollars altogether."
+           "left": "米、菜和肉一共多少钱？",
+           "right": "三十五块五。"
           },
           {
-           "left": "太贵了，便宜一点吧。",
-           "right": "Too expensive, a bit cheaper please."
+           "left": "红色的衣服最后多少钱？",
+           "right": "二十五块。"
           },
           {
-           "left": "我要一双鞋。",
-           "right": "I want a pair of shoes."
+           "left": "小红看的那双鞋多少钱？",
+           "right": "四十块。"
           },
           {
-           "left": "超市里东西很多。",
-           "right": "There are lots of things in the supermarket."
+           "left": "明明给了小红多少钱？",
+           "right": "十块。"
           },
           {
-           "left": "妈妈给我钱包。",
-           "right": "Mum gives me a purse."
+           "left": "买东西要看哪两样？",
+           "right": "钱和东西好不好。"
           }
          ],
          "order": [
@@ -18309,9 +18309,9 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“卖、宜、元、便”里的一个字写一句话，写在这一页下面。",
-         "prompt_pinyin": "Xiě yi xiě: Yòng “mài, yí, yuán, biàn” lǐ de yí gè zì xiě yí jù huà, xiě zài zhè yí yè xiàmiàn.",
-         "prompt_en": "Choose one of 卖, 宜, 元 and 便 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“卖、宜、元、便”里选一个字，写一句话。",
+         "prompt_pinyin": "Xiě yi xiě: Cóng “mài, yí, yuán, biàn” lǐ xuǎn yí gè zì, xiě yí jù huà.",
+         "prompt_en": "Choose one of 卖, 宜, 元 and 便 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "一本书十元。"
          ]
@@ -21544,33 +21544,33 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_pinyin": "Dú yi dú, lián yi lián.",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_pinyin": "Dú yi dú: Kèwén lǐ shì zěnme shuō de? Lián yi lián.",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "中秋节的月亮很圆。",
-           "right": "The moon is very round at the Mid-Autumn Festival."
+           "left": "中秋节是哪一天？",
+           "right": "八月十五。"
           },
           {
-           "left": "端午节吃粽子。",
-           "right": "We eat zongzi at the Dragon Boat Festival."
+           "left": "中国是秋天的时候，澳洲呢？",
+           "right": "是春天。"
           },
           {
-           "left": "你吃过月饼吗？",
-           "right": "Have you ever eaten a mooncake?"
+           "left": "爸爸喜欢什么月饼？",
+           "right": "咸的。"
           },
           {
-           "left": "河边在赛龙舟。",
-           "right": "There is a dragon boat race by the river."
+           "left": "端午节是哪一天？",
+           "right": "五月初五。"
           },
           {
-           "left": "一家人团圆真好。",
-           "right": "It is lovely when the family is together."
+           "left": "粽子是用什么做的？",
+           "right": "米和肉。"
           },
           {
-           "left": "晚上大家看灯笼。",
-           "right": "In the evening everyone looks at the lanterns."
+           "left": "端午节要记住哪一个人？",
+           "right": "屈原。"
           }
          ],
          "order": [
@@ -21588,9 +21588,9 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“亮、端、赛、乐、圆”里的一个字写一句话，写在这一页下面。",
-         "prompt_pinyin": "Xiě yi xiě: Yòng “liàng, duān, sài, lè, yuán” lǐ de yí gè zì xiě yí jù huà, xiě zài zhè yí yè xiàmiàn.",
-         "prompt_en": "Choose one of 亮, 端, 赛, 乐 and 圆 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“亮、端、赛、乐、圆”里选一个字，写一句话。",
+         "prompt_pinyin": "Xiě yi xiě: Cóng “liàng, duān, sài, lè, yuán” lǐ xuǎn yí gè zì, xiě yí jù huà.",
+         "prompt_en": "Choose one of 亮, 端, 赛, 乐 and 圆 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "月亮很亮。"
          ]
@@ -21666,7 +21666,6 @@
       "note_pinyin": "Wèn yǐqián yǒu méiyǒu zuò guò."
      },
      "s_support": [
-      "久",
       "划",
       "办",
       "匹",
@@ -21797,6 +21796,7 @@
         "听",
         "懂",
         "走",
+        "天气",
         "气",
         "冷",
         "雨",
@@ -21985,6 +21985,7 @@
         "tīng",
         "dǒng",
         "zǒu",
+        "tiānqì",
         "qì",
         "lěng",
         "yǔ",
@@ -24642,33 +24643,33 @@
          "n": 4,
          "kind": "read_match",
          "skill": "读写",
-         "prompt_zh": "读一读，连一连。",
-         "prompt_pinyin": "Dú yi dú, lián yi lián.",
-         "prompt_en": "Read each sentence and match it to its meaning.",
+         "prompt_zh": "读一读：课文里是怎么说的？连一连。",
+         "prompt_pinyin": "Dú yi dú: Kèwén lǐ shì zěnme shuō de? Lián yi lián.",
+         "prompt_en": "Read each question about the lesson text and match it to its answer.",
          "pairs": [
           {
-           "left": "我和小红是好朋友。",
-           "right": "Xiaohong and I are good friends."
+           "left": "小红和明明，谁高一点？",
+           "right": "小红。"
           },
           {
-           "left": "他很会画画。",
-           "right": "He is very good at drawing."
+           "left": "明明很会做什么？",
+           "right": "打篮球。"
           },
           {
-           "left": "明明比我高一点。",
-           "right": "Mingming is a little taller than me."
+           "left": "小红很会做什么？",
+           "right": "画画。"
           },
           {
-           "left": "朋友帮我，真好！",
-           "right": "My friend helps me, how nice!"
+           "left": "他们都不喜欢什么天气？",
+           "right": "下雨天。"
           },
           {
-           "left": "下课一起玩吧。",
-           "right": "Let us play together after class."
+           "left": "小红帮明明做什么？",
+           "right": "读课文、练写字。"
           },
           {
-           "left": "新同学很爱笑。",
-           "right": "The new classmate likes to laugh."
+           "left": "好朋友之间是什么样的？",
+           "right": "你会的帮他，他会的帮你。"
           }
          ],
          "order": [
@@ -24686,9 +24687,9 @@
          "kind": "choice_write",
          "skill": "读写",
          "choice": true,
-         "prompt_zh": "写一写：用“矮、篮、练”里的一个字写一句话，写在这一页下面。",
-         "prompt_pinyin": "Xiě yi xiě: Yòng “ǎi, lán, liàn” lǐ de yí gè zì xiě yí jù huà, xiě zài zhè yí yè xiàmiàn.",
-         "prompt_en": "Choose one of 矮, 篮 and 练 and write a sentence with it at the bottom of this page. Use Pinyin for any other character you need.",
+         "prompt_zh": "写一写：从“矮、篮、练”里选一个字，写一句话。",
+         "prompt_pinyin": "Xiě yi xiě: Cóng “ǎi, lán, liàn” lǐ xuǎn yí gè zì, xiě yí jù huà.",
+         "prompt_en": "Choose one of 矮, 篮 and 练 and write a sentence with it. Use Pinyin for any other character you need.",
          "answer": [
           "我不矮。"
          ]
@@ -32046,7 +32047,6 @@
         "阳",
         "陪",
         "靠",
-        "页",
         "项",
         "顺",
         "频"
@@ -32166,7 +32166,6 @@
         "yáng",
         "péi",
         "kào",
-        "yè",
         "xiàng",
         "shùn",
         "pín"
@@ -32584,6 +32583,7 @@
       {
        "unit": 5,
        "characters": [
+        "久",
         "乌",
         "交",
         "伦",
@@ -32626,6 +32626,7 @@
         "首"
        ],
        "pinyin": [
+        "jiǔ",
         "wū",
         "jiāo",
         "lún",
@@ -32750,7 +32751,6 @@
       {
        "unit": 7,
        "characters": [
-        "久",
         "划",
         "办",
         "匹",
@@ -32778,7 +32778,6 @@
         "餐"
        ],
        "pinyin": [
-        "jiǔ",
         "huà",
         "bàn",
         "pǐ",
@@ -32853,7 +32852,7 @@
       "recognise_R": 110,
       "vocabulary_rows": 501,
       "distinct_W_cumulative_end_of_band": 219,
-      "s_support_declared": 430
+      "s_support_declared": 429
      }
     },
     "review": {

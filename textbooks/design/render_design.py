@@ -3586,7 +3586,9 @@ def b_test(b, u):
             pairs = [dict(left=x['left'], right=p['pairs'][j]['right']) for x, j in zip(p['pairs'], p['order'])]
             body = '<table class="match match-w tst-m">' + ''.join(
                 f'<tr><td class="ml">{hz(x["left"], "", S("stem"), force=True)}</td><td class="md"><span class="dot"></span></td>'
-                f'<td class="mgap"></td><td class="md"><span class="dot"></span></td><td class="mr" lang="en-AU">{esc(x["right"])}</td></tr>'
+                f'<td class="mgap"></td><td class="md"><span class="dot"></span></td>'
+                + (f'<td class="mr">{hz(x["right"], "", S("stem"), force=True)}</td></tr>' if re.match('[“《]?[\u4e00-\u9fff]', x['right'])
+                   else f'<td class="mr" lang="en-AU">{esc(x["right"])}</td></tr>')
                 for x in pairs) + '</table>'
         elif k == 'listen_circle':
             body = '<table class="tst-c"><tr>' + ''.join(
