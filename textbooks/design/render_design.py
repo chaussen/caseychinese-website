@@ -340,6 +340,45 @@ def stroke_cell_svg(ch, data, cell_mm, min_pt):
             f'{paths}</g><g class="nums">{nums}</g></svg>')
 
 
+def _oklab(rgb):
+    r, g, b = ((v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4) for v in rgb)
+    l, m, s = ((x if x > 0 else 0) ** (1 / 3) for x in (.4122214708 * r + .5363325363 * g + .0514459929 * b,
+                                                       .2119034982 * r + .6806995451 * g + .1073969566 * b, .0883024619 * r + .2817188376 * g + .6299787005 * b))
+    return (.2104542553 * l + .793617785 * m - .0040720468 * s, 1.9779984951 * l - 2.428592205 * m + .4505937099 * s,
+            .0259040371 * l + .7827717662 * m - .808675766 * s)
+
+
+def even_palette(n):
+    """The rainbow of stroke_palette with its steps set even to the eye: with no numbers, two neighbouring strokes are told apart
+    by colour alone, and equal steps of hue gave four or five greens that look the same."""
+    if 'EVEN' not in G:
+        curve = [colorsys.hls_to_rgb((8 + t * 282 / 600) / 360, 0.44, 0.74) for t in range(601)]
+        lab, d = [_oklab(c) for c in curve], [0.0]
+        for a, b in zip(lab, lab[1:]):
+            d.append(d[-1] + math.dist(a, b))
+        G['EVEN'] = curve, d
+    curve, d = G['EVEN']
+    out = []
+    for i in range(n):
+        want = d[-1] * (i / (n - 1) if n > 1 else 0)
+        out.append('#%02x%02x%02x' % tuple(round(v * 255) for v in curve[min(range(601), key=lambda k: abs(d[k] - want))]))
+    return out
+
+
+def stroke_plain(ch, mm):
+    """The strokes of a character to read, in rainbow order with no numbers and no writing square (John, 30 Dec 2026): a
+    thin white edge keeps strokes that touch or cross apart."""
+    data = G['STROKES'].get(ch)
+    if not data:
+        G['MISSING_STROKES'].add(ch)
+        return f'<span class="hz rkp" lang="zh-Hans" style="font-size:{mm * 2.5:.0f}pt">{esc(ch)}</span>'
+    cols = even_palette(len(data['s']))
+    paths = ''.join(f'<path d="{p}" fill="#fff" stroke="#fff" stroke-width="16" stroke-linejoin="round"/><path d="{p}" fill="{cols[i]}"/>'
+                    for i, p in enumerate(data['s']))
+    return (f'<svg class="rkp" style="width:{mm}mm;height:{mm}mm" viewBox="30 30 964 964" xmlns="http://www.w3.org/2000/svg" role="img" '
+            f'aria-label="{esc(ch)}"><g transform="translate(0,900) scale(1,-1)">{paths}</g></svg>')
+
+
 def stroke_cell(ch, mm=None, pt=None, cls=''):
     data = G['STROKES'].get(ch)
     if not data:
@@ -1832,10 +1871,10 @@ def sight_cards(b):
 
 def v3_sight(u):
     """会认字 of a V3 unit: the characters read only, then the ones the writing table gives a 选做写 card (they stand in
-    extension.cards): everyone reads them, and a student who wants more writes them too."""
+    extension.cards): everyone reads them, so they stand with the others and carry no mark (John, 30 Dec 2026)."""
     B = {b['type']: b for b in u['blocks']}
     return sight_cards(B['characters_core']) + [
-        dict(character=c['character'], pinyin=c['pinyin'], meaning_en=c.get('short_en') or c['meaning_en'], words=c['compounds'][:2], write_more=True)
+        dict(character=c['character'], pinyin=c['pinyin'], meaning_en=c.get('short_en') or c['meaning_en'], words=c['compounds'][:2])
         for c in (B.get('extension') or {}).get('cards') or []]
 
 
@@ -1860,44 +1899,31 @@ def recog_panel(rec, n=0):
             f'<span class="recog-en" lang="en-AU">Know it by sight</span></div><table class="sgrid">{grid}</table></div>')
 
 
-RO_CELL = 25.0        # mm: the stroke cell of a character everyone reads (three cards a row)
-CH_CELL = 18.0        # mm: the stroke cell in the 选做 strip
+RO_CELL = 29.0        # mm: a character everyone reads (four cards a row)
+CH_CELL = 20.0        # mm: a character of 拓展字 beside a reading
 
 
 def read_only_panel(rec, n=0):
-    """认一认 in a V3 unit: the characters everyone reads, three cards a row: the strokes in rainbow order, the reading,
-    the meaning, the word of the unit and one more, and a memory hint where one helps (recognise_notes)."""
+    """会认字 in a V3 unit: the characters everyone reads, in one block with no level mark: rainbow strokes without numbers or
+    writing square, the reading, the meaning, the word of the unit and one more, and a hint on the structure where one helps."""
     if not rec:
         return ''
-    per = 3
+    per = 4
 
     def card(c):
         ws = c.get('words') or ([dict(word=c['word'], pinyin=c.get('word_pinyin'), meaning_en=c.get('word_en'))] if c.get('word') else [])
-        few = len((G['STROKES'].get(c['character']) or {}).get('s', [])) < 12
-        return (f'<td class="rk"><table class="rk-t"><tr><td class="rk-g">{stroke_cell(c["character"], RO_CELL, 6.5 if few else 5.5, " sc-ro")}</td>'
-                f'<td class="rk-b"><div class="rk-h"><span class="rk-p" lang="zh-Latn-pinyin">{esc(c.get("pinyin"))}</span> '
-                f'<span class="rk-m" lang="en-AU">{esc(c.get("meaning_en"))}</span></div>'
-                + ''.join(f'<div class="rk-w"><span class="rk-wp" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</span>'
-                          f'{hz(w["word"], "rk-wz", S("cmp"), beside=w.get("pinyin"))} <span class="rk-we" lang="en-AU">{esc(w.get("meaning_en"))}</span></div>' for w in ws)
-                + '</td></tr></table>' + (f'<div class="rk-hint" lang="en-AU">{icon("bulb", "ic-s")}{esc(c["hint_en"])}</div>' if c.get('hint_en') else '') + '</td>')
-    more = [c for c in rec if c.get('write_more')]
-    rec = [c for c in rec if not c.get('write_more')]
+        return (f'<td class="rk"><div class="rk-h"><span class="rk-p" lang="zh-Latn-pinyin">{esc(c.get("pinyin"))}</span> '
+                f'<span class="rk-m" lang="en-AU">{re.sub(r"[一-鿿]+", lambda m: "<span class=nw>" + m[0] + "</span>", esc(c.get("meaning_en")))}</span></div>'
+                f'{stroke_plain(c["character"], RO_CELL)}'
+                + ''.join(f'<div class="rk-w">{hz(w["word"], "rk-wz", S("cmp"), beside=w.get("pinyin"))} <span class="rk-wp" lang="zh-Latn-pinyin">{esc(w.get("pinyin"))}</span>'
+                          f' <span class="rk-we" lang="en-AU">{esc(w.get("meaning_en"))}</span></div>' for w in ws)
+                + (f'<div class="rk-hint" lang="en-AU">{icon("bulb", "ic-s")}{esc(c["hint_en"])}</div>' if c.get('hint_en') else '') + '</td>')
     rows = ['<tr class="rkr">' + ''.join(card(c) for c in rec[k:k + per]) + '<td class="rk0"></td>' * (per - len(rec[k:k + per])) + '</tr>'
             for k in range(0, len(rec), per)]
-    # the last row(s): characters everyone reads that a student may also learn to write. The cards are the cards of
-    # 会认字, on the ground of 拓展 with that one word (John, 30 Dec 2026, choice B of hand-off 44); that everyone still
-    # reads them is said once, in the front matter
-    last = ''
-    if more:
-        pm = len(more) if len(more) <= 4 else 3      # more than four: three a row, like the cards above
-        last = (f'<div class="recog recog3 rk-more chbox" id="rm{n}"><div class="rk-ml">{going_further_badge()}'
-                f' <span class="lbl-en" lang="en-AU">Going further</span></div>'
-                f'<table class="rkgrid rk-c{pm}">' + ''.join('<tr class="rkr">' + ''.join(card(c) for c in more[k:k + pm])
-                + '<td class="rk0"></td>' * (pm - len(more[k:k + pm])) + '</tr>' for k in range(0, len(more), pm)) + '</table></div>')
     head = subhead('会认字', FURN_PY['会认字'], 'Characters to read', f'sr{n}')
-    cut = plan(f'rk-{n}') or len(rows)           # by eye: the rows that stand on the page of the last writing cards
+    cut = plan(f'rk-{n}') or len(rows)           # by eye: the rows that stand on the first page
     return head + ''.join(f'<div class="recog recog3" id="rg{n}{"b" if k else ""}"><table class="rkgrid">{"".join(r)}</table></div>'
-                   for k, r in enumerate((rows[:cut], rows[cut:])) if r) + last
+                   for k, r in enumerate((rows[:cut], rows[cut:])) if r)
 
 
 def reading_page(b, n):
@@ -1938,8 +1964,7 @@ def reading_page(b, n):
     out.append('<div class="clear"></div>')
 
     def cell(c):
-        few = len((G['STROKES'].get(c['character']) or {}).get('s', [])) < 10
-        return (f'<td class="cs"><table class="cs-t"><tr><td>{stroke_cell(c["character"], CH_CELL, 6 if few else 5, " sc-ch")}</td>'
+        return (f'<td class="cs"><table class="cs-t"><tr><td>{stroke_plain(c["character"], CH_CELL)}</td>'
                 f'<td class="cs-b"><div class="cs-p"><span lang="zh-Latn-pinyin">{esc(c["pinyin"])}</span> <span class="cs-m" lang="en-AU">{esc(c["meaning_en"])}</span></div>'
                 f'<div class="cs-wp" lang="zh-Latn-pinyin">{esc(c["word_pinyin"])}</div>{hz(c["word"], "cs-w", 12, beside=c["word_pinyin"])}'
                 f'<div class="cs-e" lang="en-AU">{esc(c["word_en"])}</div></td></tr></table></td>')
@@ -4418,20 +4443,19 @@ table.sgrid td.sg { background: #fff; border: .5pt solid %(ar)s; border-radius: 
 .recog3 { margin-top: 0; padding: 2mm 2mm 1mm; border-style: solid; }
 table.rkgrid { width: 100%%; border-collapse: separate; border-spacing: 1.6mm; table-layout: fixed; }
 tr.rkr { break-inside: avoid; page-break-inside: avoid; }
-td.rk { background: #fff; border: .75pt solid %(ar)s; border-radius: 2mm; padding: 1.4mm 1.2mm 1mm; vertical-align: top; }
+td.rk { background: #fff; border: .75pt solid %(ar)s; border-radius: 2mm; padding: 1mm 1.4mm 1mm; vertical-align: top; }
 td.rk0 { background: none; border: none; }
 table.rk-t { border-collapse: collapse; width: 100%%; }
 .rk-t td { padding: 0; vertical-align: top; }
-td.rk-g { width: 26mm; }
-.scell.sc-ro { width: 25mm; height: 25mm; margin: 0; border: .5pt solid %(ar)s; border-radius: 1mm; }
-.rk-h { line-height: 1.15; margin-bottom: .6mm; }
-.rk-p { font: bold 14pt %(PY)s; color: %(ad)s; }
-.rk-m { font: 10pt %(ENB)s; color: %(ink)s; }
-.rk-w { line-height: 1.12; margin-bottom: 1.1mm; }
-.rk-wp { display: block; font: 9pt/1.1 %(PY)s; color: %(ad)s; }
+.rk-h { line-height: 1.15; min-height: 9.5mm; }
+svg.rkp { display: block; margin: 0 auto; } .cs-t svg.rkp { margin: 0 1.5mm 0 0; }
+.rk-p { font: bold 14pt/1.1 %(PY)s; color: %(ad)s; }
+.rk-m .nw, .rk-m .hz { white-space: nowrap; } .rk-m { font: 9pt/1.2 %(ENB)s; color: %(ink)s; }
+.rk-w { line-height: 1.15; margin-top: .8mm; }
+.rk-wp { font: 9pt/1.1 %(PY)s; color: %(ad)s; }
 .rk-wz { line-height: 1.1; }
 .rk-we { font: 8.5pt %(ENB)s; color: %(soft)s; }
-.rk-hint { font: 9pt/1.3 %(ENB)s; color: %(ink)s; border-top: .5pt solid %(rule)s; margin-top: 1.2mm; padding-top: 1mm; }
+.rk-hint { font: 8.5pt/1.25 %(ENB)s; color: %(ink)s; border-top: .5pt solid %(rule)s; margin-top: 1mm; padding-top: .8mm; }
 .rk-hint .ic-s { width: 3mm; height: 3mm; color: %(ac)s; vertical-align: -.4mm; margin-right: .8mm; }
 .badge-ch, .mdl { display: inline-block; border-radius: 1.5mm; padding: 0 1.8mm; font: bold %(label)spt/1.5 %(HEI)s; text-indent: 0; margin-right: 1.5mm; vertical-align: 1mm; white-space: nowrap; }
 .badge-ch { color: #fff; background: #1F6B63; }
@@ -4452,20 +4476,14 @@ table.chgrid { width: 100%%; border-collapse: collapse; table-layout: fixed; }
 td.cs { padding: 0; vertical-align: top; }
 table.cs-t { border-collapse: collapse; }
 .cs-t td { padding: 0; vertical-align: middle; }
-.scell.sc-ch { width: 18mm; height: 18mm; margin: 0 1.2mm 0 0; border: .5pt solid #A9CFCA; border-radius: 1mm; }
 .cs-p { font: bold 10pt/1.1 %(PY)s; color: %(ink)s; }
 .cs-wp { font: 7.5pt/1.1 %(PY)s; color: %(soft)s; margin-top: .4mm; }
 .cs-w { line-height: 1.1; }
 .cs-e { font: 7.5pt/1.1 %(ENB)s; color: %(soft)s; }
 .sc-m { margin-top: 1.5mm; }
-/* 拓展阅读 on one page, and the last row of 会认字: the ground of 选做 */
-.recog3.rk-more { margin-top: 2.5mm; padding: 1.8mm 2mm 1mm; break-inside: avoid; page-break-inside: avoid; }
-.rk-more td.rk { border-color: #A9CFCA; }
-.rk-c4 .rk-we { display: block; }
+/* 拓展阅读 on one page */
 .xr-left { break-before: left; page-break-before: left; }
-.rk-c4 .scell.sc-ro { width: 18mm; height: 18mm; } .rk-c4 td.rk-g { width: 19mm; }
 .xr { padding-bottom: 1mm; break-inside: avoid; page-break-inside: avoid; }
-.rk-ml { margin: 0 0 .8mm 1.6mm; }
 .radcell.chbox { background: #F0F8F7; border: .9pt dashed #4F9C93; }
 .xr-sc2 { columns: 2; column-gap: 6mm; }
 .wtask.xr-wk { break-inside: avoid; page-break-inside: avoid; }
