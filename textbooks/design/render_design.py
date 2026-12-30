@@ -3847,13 +3847,19 @@ def front_matter():
                        f'<td class="cv-zh">{zh(x.get("zh"), None, S("body"), beside=x.get("pinyin"))}</td><td class="cv-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</td>'
                        f'<td class="cv-en" lang="en-AU">{esc(x.get("en"))}</td></tr>' for x in cv)
         # L9 (layout review 2): the marks the layout adds are keyed here with the same graphics
-        rows += (f'<tr><td class="cv-ic"></td><td class="cv-zh">{pill("听说")}</td><td class="cv-py" lang="zh-Latn-pinyin">tīng shuō</td>'
-                 '<td class="cv-en" lang="en-AU">Listen and speak. The tag after an item\'s number: you do this item by listening '
-                 'and talking. It is on the take-home table too.</td></tr>'
-                 f'<tr><td class="cv-ic"></td><td class="cv-zh">{pill("读写")}</td><td class="cv-py" lang="zh-Latn-pinyin">dú xiě</td>'
-                 '<td class="cv-en" lang="en-AU">Read and write. The tag after an item\'s number: you do this item by reading '
-                 'and writing.</td></tr>'
-                 f'<tr><td class="cv-ic">{icon("anchor", "ic-h")}</td><td class="cv-zh"></td><td class="cv-py"></td>'
+        # John, 31 Dec 2026: a book on writing table V3 prints no 听说 / 读写 label on an exercise (each task line
+        # opens with its verb); the two names stand only over the columns of the take-home table
+        if all(is_v3(u) for u in G['BD']['units']):
+            where = (('Listen and speak. The left-hand column of the take-home table.'),
+                     ('Read and write. The right-hand column of the take-home table.'))
+        else:
+            where = (("Listen and speak. The tag after an item's number: you do this item by listening and talking. "
+                      'It is on the take-home table too.'),
+                     ("Read and write. The tag after an item's number: you do this item by reading and writing."))
+        rows += ''.join(f'<tr><td class="cv-ic"></td><td class="cv-zh">{pill(z)}</td><td class="cv-py" lang="zh-Latn-pinyin">{y}</td>'
+                        f'<td class="cv-en" lang="en-AU">{esc(w)}</td></tr>'
+                        for z, y, w in (('听说', 'tīng shuō', where[0]), ('读写', 'dú xiě', where[1])))
+        rows += (                 f'<tr><td class="cv-ic">{icon("anchor", "ic-h")}</td><td class="cv-zh"></td><td class="cv-py"></td>'
                  '<td class="cv-en" lang="en-AU">Key character. The anchor at the corner of one card a unit marks the character '
                  'the unit is built around.</td></tr>'
                  f'<tr><td class="cv-ic">{icon("star", "ic-h vstar")}</td><td class="cv-zh"></td><td class="cv-py"></td>'
