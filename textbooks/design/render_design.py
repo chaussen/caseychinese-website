@@ -212,7 +212,7 @@ FURN_PY = {'听说': 'tīngshuō', '读写': 'dúxiě', '拓展': 'tuòzhǎn', '
            '目录': 'mùlù', '附录': 'fùlù', '词语索引': 'cíyǔ suǒyǐn', '同族字': 'tóngzú zì', '篇名': 'piānmíng',
            '会写的字（核心）': 'huì xiě de zì (héxīn)', '会写的字（拓展）': 'huì xiě de zì (tuòzhǎn)', '会认的字': 'huì rèn de zì',
            '怎么用这本书': 'zěnme yòng zhè běn shū', '亲爱的同学': "qīn'ài de tóngxué", '认识一下': 'rènshi yíxià',
-           '必写字': 'bì xiě zì', '会认字': 'huì rèn zì', '会写': 'huì xiě', '拓展字': 'tuòzhǎn zì', '选做': 'xuǎnzuò', '不看书写': 'bú kàn shū xiě', '自己写': 'zìjǐ xiě',
+           '必写字': 'bì xiě zì', '会认字': 'huì rèn zì', '拓展字': 'tuòzhǎn zì', '选做': 'xuǎnzuò', '不看书写': 'bú kàn shū xiě', '自己写': 'zìjǐ xiě',
            '闯关小挑战': 'chuǎngguān xiǎo tiǎozhàn', '例子': 'lìzi', '名字': 'míngzi', '中文课本': 'Zhōngwén kèběn', '第一册': 'dì-yī cè', '第二册': 'dì-èr cè', '启蒙': 'qǐméng', '初级': 'chūjí'}
 
 
@@ -1886,12 +1886,13 @@ def read_only_panel(rec, n=0):
     rows = ['<tr class="rkr">' + ''.join(card(c) for c in rec[k:k + per]) + '<td class="rk0"></td>' * (per - len(rec[k:k + per])) + '</tr>'
             for k in range(0, len(rec), per)]
     # the last row(s): characters everyone reads that a student may also learn to write. The cards are the cards of
-    # 会认字; only the label is on the ground of 拓展, because only the writing is
+    # 会认字, on the ground of 拓展 with that one word (John, 30 Dec 2026, choice B of hand-off 44); that everyone still
+    # reads them is said once, in the front matter
     last = ''
     if more:
         pm = len(more) if len(more) <= 5 else math.ceil(len(more) / 2)
-        last = (f'<div class="recog recog3 rk-more" id="rm{n}"><div class="rk-ml">{going_further_badge()}'
-                f'<span class="lbl">{furn("会写")}</span> <span class="lbl-en" lang="en-AU">Going further: writing</span></div>'
+        last = (f'<div class="recog recog3 rk-more chbox" id="rm{n}"><div class="rk-ml">{going_further_badge()}'
+                f' <span class="lbl-en" lang="en-AU">Going further</span></div>'
                 f'<table class="rkgrid rk-c{pm}">' + ''.join('<tr class="rkr">' + ''.join(card(c) for c in more[k:k + pm])
                 + '<td class="rk0"></td>' * (pm - len(more[k:k + pm])) + '</tr>' for k in range(0, len(more), pm)) + '</table></div>')
     head = subhead('会认字', FURN_PY['会认字'], 'Characters to read' if v3_plain() else
@@ -4508,6 +4509,7 @@ table.cs-t { border-collapse: collapse; }
 .sc-m { margin-top: 1.5mm; }
 /* 拓展阅读 on one page, and the last row of 会认字: the ground of 选做 */
 .recog3.rk-more { margin-top: 2.5mm; padding: 1.8mm 2mm 1mm; break-inside: avoid; page-break-inside: avoid; }
+.rk-more td.rk { border-color: #A9CFCA; }
 .rk-c4 .rk-we, .rk-c5 .rk-we { display: block; }
 .xr-left { break-before: left; page-break-before: left; }
 .rk-c4 .scell.sc-ro, .rk-c5 .scell.sc-ro { width: 18mm; height: 18mm; } .rk-c4 td.rk-g, .rk-c5 td.rk-g { width: 19mm; }

@@ -98,7 +98,7 @@ def b4u2(u):
     r = e['reading']
     r.pop('paragraphs_pinyin', None)
     w = e['writing_task']
-    w.update(cells=300, cell_mm=7.4, scaffold_zh=w['scaffold_zh'].replace('\n标题', '　标题').replace('\n笔名', '　笔名'))
+    w.update(cells=350, cell_mm=7.4, scaffold_zh=w['scaffold_zh'].replace('\n标题', '　标题').replace('\n笔名', '　笔名'))
     r.update(
         title_marks=[('论坛', 'lùntán')], no_picture=True, facing=True,
         before=dict(zh='谁跟谁想的不一样？', en='Who disagrees with whom?'),
