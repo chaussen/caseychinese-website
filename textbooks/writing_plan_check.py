@@ -140,7 +140,7 @@ def check(doc, plan, prog, names):
 
 
 def home_strokes(zh, main, strokes):
-    """The strokes a take-home copying line asks for: 写 X、Y，每个字写六遍 / 上面五个字改写三遍，再把 X、Y 各写三遍."""
+    """The strokes a take-home copying line asks for: 写 X、Y，每个字写六遍 / 上面五个字改成写三遍，再把 X、Y 各写三遍."""
     tot, last = 0, []
     for part in re.split('[，。？！]', zh):
         t = re.search('([两三四五六七八九十])遍', part)
@@ -171,7 +171,7 @@ def selftest():
     assert go(answer=['我不大。'], must_write=['不'])[1]
     st = dict(大=3, 小=3, 毛=4)
     assert home_strokes('在练习本上写大、小，每个字写六遍。', '', st) == 36
-    assert home_strokes('上面两个字改写三遍，再把毛、小各写三遍。', '在练习本上写大、小，每个字写六遍。', st) == 39
+    assert home_strokes('上面两个字改成写三遍，再把毛、小各写三遍。', '在练习本上写大、小，每个字写六遍。', st) == 39
     print('selftest ok')
 
 
