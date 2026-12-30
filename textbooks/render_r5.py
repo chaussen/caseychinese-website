@@ -405,7 +405,7 @@ def stretch_reading(sr):
 def render_vocab(b):
     out = [h('h2', '词语 / Vocabulary')]
     rows = [pair(r.get('word',''), r.get('pinyin','')) + [esc(r.get('meaning_en','')) + (f'<br><span class="small">{esc(r["note_en"])}</span>' if r.get('note_en') else ''),
-                                                                 f'<span class="tier">{esc(TIER_ZH.get(r.get("tier",""), r.get("tier","")))}</span>'] for r in b.get('rows', [])]
+                                                                 f'<span class="tier">{esc(TIER_ZH.get(r.get("tier",""), r.get("tier","")))}</span>' + (' <span class="tier">复习</span>' if r.get('review') else '')] for r in b.get('rows', [])]
     out.append(table(['词', '拼音', 'English', '层级'], rows))
     if b.get('must_know'):
         out.append(p('必会：' + '、'.join(b['must_know']), 'must'))

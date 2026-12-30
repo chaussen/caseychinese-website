@@ -56,6 +56,22 @@ if bn == 4 and d.get('recognise_source'):
                              'characters': ''.join(c for u in units for c in blk(u, 'characters_core')['recognise_row'])}
 
 
+# A word already listed in an earlier book or unit prints as 复习 in the later word table.
+_seen = set()
+for _b in range(1, bn):
+    _p = os.path.join(os.path.dirname(os.path.abspath(path)), f'content_b{_b}.json')
+    if os.path.exists(_p):
+        for _u in json.load(open(_p, encoding='utf-8'))['bands'][0]['units']:
+            _seen |= {r['word'] for r in blk(_u, 'vocabulary')['rows']}
+for _u in units:
+    for _r in blk(_u, 'vocabulary')['rows']:
+        if _r['word'] in _seen:
+            _r['review'] = True
+        else:
+            _r.pop('review', None)
+        _seen.add(_r['word'])
+
+
 def cum_WR(prog, prior, units, n, bn):
     W = {c['character'] for c in prog['characters'] if (c['band'], c['unit']) <= (bn, n)}
     R = set()

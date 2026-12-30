@@ -2071,6 +2071,8 @@ def b_vocab(b, u):
             cls.append('tierL')
         star = icon('star', 'ic-s vstar') if w in mk else ''
         badge = NBSP + ext_mark() if r.get('tier') == 'L' else ''
+        if r.get('review'):
+            badge += NBSP + hz('复习', 'vrev')
         note = f'<div class="vnote" lang="en-AU">{esc(r["note_en"])}</div>' if r.get('note_en') else ''
         th = ''
         if thumbs:
@@ -4637,6 +4639,7 @@ td.vpe { line-height: 1.2; }
 .vr.tierL td.vw, .vr.tierL .ve, .vr.tierL td.ve { color: %(soft)s; }
 .vstar { color: %(ac)s; fill: %(ac)s; width: 3mm; height: 3mm; margin-right: .5mm; }
 .vnote { font-size: 7.5pt; color: %(soft)s; line-height: 1.2; }
+.vrev { font-size: 7.5pt; color: %(soft)s; white-space: nowrap; }
 .sw { display: inline-block; width: 3.5mm; height: 3.5mm; border-radius: 50%%; border: .5pt solid %(soft)s; margin-right: 1mm; vertical-align: middle; }
 table.vtop { width: 100%%; table-layout: fixed; margin-bottom: 0; }
 td.vtop-l { padding-right: 4mm; }
