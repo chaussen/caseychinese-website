@@ -29,7 +29,7 @@ LISTEN = ('listen_point', 'listen_answer')
 SOLO_KINDS = {'match', 'fill_blank', 'choose', 'true_false', 'draw_label'}
 SEEN = ('prompt_zh', 'stem_zh', 'questions_zh', 'options', 'pairs', 'script_zh', 'passages')
 WRITES = ('write_sentence', 'write_paragraph', 'fill_blank', 'reorder', 'copy')
-NOT_TO = re.compile(r'不用写|不用抄|不写也|不做也|没关系|不必|(?:need not|not need to|fine not to|fine to leave)')
+NOT_TO = re.compile(r'不用写|不用抄|不写也|不做也|也没关系|不必|(?:need not|not need to|fine not to|fine to leave)')
 TIME = re.compile(r'年级|学期|第.{1,2}周|\b(?:Year|Term|Week)s? \d')
 
 
@@ -82,7 +82,7 @@ def check(name, u, frames):
         if not (a['kind'] == 'listen_point' and b['kind'] == 'match' and all(p.get('icon') or p.get('pic') for p in b['pairs'])
                 and not {a['n'], b['n']} & opt):
             bad('M5', 'the first two exercises are not one heard and done and one matched to pictures')
-    met = '\n'.join(said) + flat(B['text'].get('paragraphs_zh'))
+    met = '\n'.join(said) + flat(B['text'].get('paragraphs_zh')) + flat([x.get('line_zh') for x in B['text'].get('turns') or []])
     read = [c['character'] for t in ('characters_core', 'extension') for c in B[t].get('cards') or []]
     read += [c if isinstance(c, str) else c['character'] for c in B['characters_core'].get('recognise_row') or []]
     for c in read:

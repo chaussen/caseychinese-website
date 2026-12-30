@@ -68,6 +68,20 @@
    "removed": {
     "B1U5": "朋友"
    }
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Writing table V3 in B1U1-B1U3 (John approved the Units 4-5 version, 30 Dec 2026, and asked for it to continue). 他, 她, 哥, 姐 and 红 have no writing card in these units any more and are read only; 哥, 姐 and 红 are written later (B2U8, B2U3). 不, 个, 亚, 姓, 姨, 阿, 婆, 妹, 绿 and 数 have cards of their own now, so they leave the rows.",
+   "added": {
+    "B1U1": "他她",
+    "B1U2": "哥姐",
+    "B1U3": "红"
+   },
+   "removed": {
+    "B1U1": "不亚姓",
+    "B1U2": "个姨阿婆妹",
+    "B1U3": "绿数"
+   }
   }
  ],
  "units": {
@@ -88,19 +102,9 @@
     "place": "new"
    },
    {
-    "character": "不",
-    "pinyin": "bù",
-    "place": "kept"
-   },
-   {
     "character": "国",
     "pinyin": "guó",
     "place": "moved from Unit 8"
-   },
-   {
-    "character": "亚",
-    "pinyin": "yà",
-    "place": "new"
    },
    {
     "character": "这",
@@ -133,11 +137,6 @@
     "place": "moved from Unit 4"
    },
    {
-    "character": "姓",
-    "pinyin": "xìng",
-    "place": "new"
-   },
-   {
     "character": "了",
     "pinyin": "le",
     "place": "kept"
@@ -151,6 +150,16 @@
     "character": "对",
     "pinyin": "duì",
     "place": "moved from Unit 3"
+   },
+   {
+    "character": "他",
+    "pinyin": "tā",
+    "place": "kept"
+   },
+   {
+    "character": "她",
+    "pinyin": "tā",
+    "place": "kept"
    }
   ],
   "B1U2": [
@@ -170,11 +179,6 @@
     "place": "kept"
    },
    {
-    "character": "妹",
-    "pinyin": "mèi",
-    "place": "new"
-   },
-   {
     "character": "爷",
     "pinyin": "yé",
     "place": "kept"
@@ -185,33 +189,13 @@
     "place": "kept"
    },
    {
-    "character": "阿",
-    "pinyin": "ā",
-    "place": "new"
-   },
-   {
-    "character": "姨",
-    "pinyin": "yí",
-    "place": "new"
-   },
-   {
     "character": "外",
     "pinyin": "wài",
     "place": "moved from Unit 5"
    },
    {
-    "character": "婆",
-    "pinyin": "pó",
-    "place": "new"
-   },
-   {
     "character": "两",
     "pinyin": "liǎng",
-    "place": "kept"
-   },
-   {
-    "character": "个",
-    "pinyin": "gè",
     "place": "kept"
    },
    {
@@ -233,17 +217,22 @@
     "character": "和",
     "pinyin": "hé",
     "place": "new"
+   },
+   {
+    "character": "哥",
+    "pinyin": "gē",
+    "place": "kept"
+   },
+   {
+    "character": "姐",
+    "pinyin": "jiě",
+    "place": "kept"
    }
   ],
   "B1U3": [
    {
     "character": "色",
     "pinyin": "sè",
-    "place": "new"
-   },
-   {
-    "character": "绿",
-    "pinyin": "lǜ",
     "place": "new"
    },
    {
@@ -277,11 +266,6 @@
     "place": "kept"
    },
    {
-    "character": "数",
-    "pinyin": "shù / shǔ",
-    "place": "new"
-   },
-   {
     "character": "些",
     "pinyin": "xiē",
     "place": "kept"
@@ -299,6 +283,11 @@
    {
     "character": "只",
     "pinyin": "zhǐ / zhī",
+    "place": "kept"
+   },
+   {
+    "character": "红",
+    "pinyin": "hóng",
     "place": "kept"
    }
   ],

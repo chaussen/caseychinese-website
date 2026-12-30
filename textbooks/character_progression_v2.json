@@ -106,6 +106,13 @@
       "tier": "core"
     },
     {
+      "character": "不",
+      "pinyin": "bù",
+      "band": 1,
+      "unit": 1,
+      "tier": "core"
+    },
+    {
       "character": "再",
       "pinyin": "zài",
       "band": 1,
@@ -115,6 +122,20 @@
     {
       "character": "见",
       "pinyin": "jiàn",
+      "band": 1,
+      "unit": 1,
+      "tier": "core"
+    },
+    {
+      "character": "姓",
+      "pinyin": "xìng",
+      "band": 1,
+      "unit": 1,
+      "tier": "ext"
+    },
+    {
+      "character": "亚",
+      "pinyin": "yà",
       "band": 1,
       "unit": 1,
       "tier": "ext"
@@ -169,15 +190,36 @@
       "tier": "core"
     },
     {
-      "character": "哥",
-      "pinyin": "gē",
+      "character": "个",
+      "pinyin": "gè",
+      "band": 1,
+      "unit": 2,
+      "tier": "core"
+    },
+    {
+      "character": "也",
+      "pinyin": "yě",
+      "band": 1,
+      "unit": 2,
+      "tier": "core"
+    },
+    {
+      "character": "姨",
+      "pinyin": "yí",
       "band": 1,
       "unit": 2,
       "tier": "ext"
     },
     {
-      "character": "姐",
-      "pinyin": "jiě",
+      "character": "阿",
+      "pinyin": "ā",
+      "band": 1,
+      "unit": 2,
+      "tier": "ext"
+    },
+    {
+      "character": "婆",
+      "pinyin": "pó",
       "band": 1,
       "unit": 2,
       "tier": "ext"
@@ -185,6 +227,13 @@
     {
       "character": "弟",
       "pinyin": "dì",
+      "band": 1,
+      "unit": 2,
+      "tier": "ext"
+    },
+    {
+      "character": "妹",
+      "pinyin": "mèi",
       "band": 1,
       "unit": 2,
       "tier": "ext"
@@ -260,13 +309,6 @@
       "tier": "core"
     },
     {
-      "character": "红",
-      "pinyin": "hóng",
-      "band": 1,
-      "unit": 3,
-      "tier": "ext"
-    },
-    {
       "character": "黄",
       "pinyin": "huáng",
       "band": 1,
@@ -276,6 +318,20 @@
     {
       "character": "蓝",
       "pinyin": "lán",
+      "band": 1,
+      "unit": 3,
+      "tier": "ext"
+    },
+    {
+      "character": "绿",
+      "pinyin": "lǜ",
+      "band": 1,
+      "unit": 3,
+      "tier": "ext"
+    },
+    {
+      "character": "数",
+      "pinyin": "shù / shǔ",
       "band": 1,
       "unit": 3,
       "tier": "ext"
@@ -3351,6 +3407,18 @@
     "signed": "John, 29 Dec 2026: 签字，先做 B1U4",
     "table": "writing_plan_v3.json",
     "units": {
+      "B1U1": {
+        "core": 9,
+        "ext": 2
+      },
+      "B1U2": {
+        "core": 9,
+        "ext": 5
+      },
+      "B1U3": {
+        "core": 10,
+        "ext": 4
+      },
       "B1U4": {
         "core": 9,
         "ext": 5

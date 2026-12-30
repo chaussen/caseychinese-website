@@ -262,6 +262,9 @@ _IC = {
     'tian': '<rect x="3.5" y="3.5" width="17" height="17" rx="1.5"/><path d="M12 3.5v17M3.5 12h17" stroke-dasharray="2 1.6"/>',
     'eye': '<path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
     'stair': '<path d="M3.5 20h5v-5h5v-5h5V5h2"/>',
+    # groups of dots (count and match) and of people (a family's size): Book 1, Units 2 and 3
+    **{f'dots{n}': ''.join(f'<circle cx="{3.4 + 4.3 * (k % 5)}" cy="{(12 if n <= 5 else 8.5) + 7 * (k // 5)}" r="1.75" fill="currentColor" stroke="none"/>' for k in range(n)) for n in range(1, 11)},
+    **{f'ppl{n}': ''.join(f'<circle cx="{12 - 2.6 * (n - 1) + 5.2 * k:.1f}" cy="8" r="2"/><path d="M{12 - 2.6 * (n - 1) + 5.2 * k - 2.2:.1f} 18v-3.6a2.2 2.2 0 0 1 4.4 0V18"/>' for k in range(n)) for n in range(2, 6)},
     'house': '<path d="M3 11.5L12 4l9 7.5"/><path d="M5.5 9.8V20h13V9.8"/><path d="M10 20v-5.5h4V20"/>',
     'star': '<path d="M12 3.2l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/>',
     # 这一课我会 (layout review 3, L9): a tick box like the boxes of its own statements; the star means
@@ -6116,7 +6119,9 @@ def fill_plan(max_rounds=60, only=None):
         for n in sorted(done):
             p, tn, _ = done[n]
             keep_ = [x for x, k in tn if (pg + 1 + k) % 2 == 1 and x not in given]
-            if keep_ and not only and turn < 6:
+            # --save-units of the first units: they start the book, so their pages are known and the same pass applies
+            lead = G.get('SAVE_UNITS') and sorted(done) == list(range(1, len(done) + 1))
+            if keep_ and (not only or lead) and turn < 6:
                 given.update(keep_)
                 pins = {k: 1 for k in p if k.startswith('pin-')} | {'pin-' + x: 1 for x in keep_}
                 todo[n] = dict(seeds.get(str(n), {})) | pins | {'nosplit-' + k[4:]: 1 for k in pins}

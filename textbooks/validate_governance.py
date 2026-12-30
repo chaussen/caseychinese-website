@@ -485,7 +485,7 @@ def main():
                 [x['character'] for x in blk(u, 'extension')['cards']]]
         if len(set(allW)) != len(allW):
             errs.append(f"B{bn}: W character taught twice in band")
-        expect = (E['core'] + E['ext']) * len(units) + (3 if bn == 1 else 0)
+        expect = (E['core'] + E['ext']) * len(units) + (3 if bn == 1 and 'B1U1' not in V3 else 0)
         for t_, x in V3.items():
             if t_.startswith(f'B{bn}U'):
                 expect += x['core'] + x['ext'] - E['core'] - E['ext']
