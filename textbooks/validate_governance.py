@@ -230,7 +230,8 @@ def backmatter_currency(path):
         tmp = os.path.join(td, os.path.basename(path))
         shutil.copy(path, tmp)
         for aux in ('character_progression_v2.json', 'validate.py', 'build_backmatter.py',
-                    'instruction_pinyin.json', 'support_pinyin.json', 'recognise_schedule.json'):
+                    'instruction_pinyin.json', 'support_pinyin.json', 'recognise_schedule.json',
+                    'content_b1.json', 'content_b2.json', 'content_b3.json', 'content_b4.json'):     # the generator reads earlier books
             src = os.path.join(os.path.dirname(os.path.abspath(path)) or '.', aux)
             if os.path.exists(src):
                 shutil.copy(src, os.path.join(td, aux))

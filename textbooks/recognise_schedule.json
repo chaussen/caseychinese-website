@@ -82,6 +82,20 @@
     "B1U2": "个姨阿婆妹",
     "B1U3": "绿数"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "what": "Writing table V3 in B1U6-B1U8 (John, 31 Dec 2026: 做六到八). Characters with a writing card of their own now leave the rows; 菜, 肉, 蛋, 门, 坐, 纸, 福, 火, 乐, 新 and 岁 have no card in these units any more and are read only (all are written later in Books 2-4).",
+   "added": {
+    "B1U6": "菜肉蛋",
+    "B1U7": "门坐纸",
+    "B1U8": "福火乐新岁"
+   },
+   "removed": {
+    "B1U6": "可以子",
+    "B1U7": "老师",
+    "B1U8": "过饺来"
+   }
   }
  ],
  "units": {
@@ -472,6 +486,21 @@
   ],
   "B1U6": [
    {
+    "character": "菜",
+    "pinyin": "cài",
+    "place": "kept"
+   },
+   {
+    "character": "肉",
+    "pinyin": "ròu",
+    "place": "kept"
+   },
+   {
+    "character": "蛋",
+    "pinyin": "dàn",
+    "place": "kept"
+   },
+   {
     "character": "做",
     "pinyin": "zuò",
     "place": "kept"
@@ -497,16 +526,6 @@
     "place": "kept"
    },
    {
-    "character": "可",
-    "pinyin": "kě",
-    "place": "kept"
-   },
-   {
-    "character": "以",
-    "pinyin": "yǐ",
-    "place": "kept"
-   },
-   {
     "character": "苹",
     "pinyin": "píng",
     "place": "new"
@@ -515,11 +534,6 @@
     "character": "鸡",
     "pinyin": "jī",
     "place": "new"
-   },
-   {
-    "character": "子",
-    "pinyin": "zǐ / zi",
-    "place": "moved from Unit 8"
    },
    {
     "character": "茶",
@@ -554,6 +568,21 @@
   ],
   "B1U7": [
    {
+    "character": "门",
+    "pinyin": "mén",
+    "place": "kept"
+   },
+   {
+    "character": "坐",
+    "pinyin": "zuò",
+    "place": "kept"
+   },
+   {
+    "character": "纸",
+    "pinyin": "zhǐ",
+    "place": "kept"
+   },
+   {
     "character": "教",
     "pinyin": "jiào",
     "place": "new"
@@ -577,16 +606,6 @@
     "character": "后",
     "pinyin": "hòu",
     "place": "kept"
-   },
-   {
-    "character": "老",
-    "pinyin": "lǎo",
-    "place": "new"
-   },
-   {
-    "character": "师",
-    "pinyin": "shī",
-    "place": "new"
    },
    {
     "character": "里",
@@ -636,23 +655,38 @@
   ],
   "B1U8": [
    {
+    "character": "福",
+    "pinyin": "fú",
+    "place": "kept"
+   },
+   {
+    "character": "火",
+    "pinyin": "huǒ",
+    "place": "kept"
+   },
+   {
+    "character": "乐",
+    "pinyin": "lè / yuè",
+    "place": "kept"
+   },
+   {
+    "character": "新",
+    "pinyin": "xīn",
+    "place": "kept"
+   },
+   {
+    "character": "岁",
+    "pinyin": "suì",
+    "place": "kept"
+   },
+   {
     "character": "到",
     "pinyin": "dào",
     "place": "kept"
    },
    {
-    "character": "过",
-    "pinyin": "guò",
-    "place": "new"
-   },
-   {
     "character": "夜",
     "pinyin": "yè",
-    "place": "new"
-   },
-   {
-    "character": "饺",
-    "pinyin": "jiǎo",
     "place": "new"
    },
    {
@@ -679,11 +713,6 @@
     "character": "快",
     "pinyin": "kuài",
     "place": "new"
-   },
-   {
-    "character": "来",
-    "pinyin": "lái",
-    "place": "kept"
    },
    {
     "character": "您",

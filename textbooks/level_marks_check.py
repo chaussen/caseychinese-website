@@ -91,7 +91,7 @@ def check(name, u, frames):
     if name[1] in '12':
         a, b = its[0], its[1]
         heard = a['kind'] == 'listen_point' and a['n'] not in opt
-        seen = b['kind'] == 'match' and all(p.get('icon') or p.get('pic') for p in b['pairs']) and b['n'] not in opt
+        seen = b['kind'] == 'match' and b.get('pairs') and all(p.get('icon') or p.get('pic') for p in b['pairs']) and b['n'] not in opt
         if not (heard and (seen or pictured(name, a))):
             bad('M5', 'the first two exercises are not one heard and done and one matched to pictures')
     met = '\n'.join(said) + flat(B['text'].get('paragraphs_zh')) + flat([x.get('line_zh') for x in B['text'].get('turns') or []])

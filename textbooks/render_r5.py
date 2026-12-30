@@ -672,7 +672,7 @@ def render_home(b):
                 zh += f'<div class="py">{esc(d["task_pinyin"])}</div>'
             en_ = esc(d.get('task_en',''))
             if isinstance(d.get('choice'), dict):
-                zh += zh_block('【拓展】' + d['choice']['zh'], P(d['choice'].get('pinyin')))
+                zh += zh_block(d['choice']['zh'], P(d['choice'].get('pinyin'))).replace('>', '>【拓展】', 1)
                 en_ += '<br>' + esc(d['choice'].get('en', ''))
             rows.append([esc(d.get('day','')), zh, en_])
         out.append(table(['Day', '任务', 'English'], rows))
