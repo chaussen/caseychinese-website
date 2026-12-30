@@ -2322,6 +2322,93 @@
          "skill": "听说",
          "prompt_pinyin": "Shuō yi shuō: Názhe nǐ de shíjiān xiàn, gěi quánbān shuō 《 wǒ de yì tiān 》, zài huídá yí gè tóngxué de wèntí.",
          "response_ui": "none"
+        },
+        {
+         "n": 21,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：用“半、午、床、刷”填，每个字用一次。",
+         "prompt_pinyin": "Tián yi tián: Yòng “bàn, wǔ, chuáng, shuā” tián, měi gè zì yòng yí cì.",
+         "prompt_en": "Fill each blank with one of the four 拓展 characters, using each once.",
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "blank",
+         "stem_zh": [
+          "我早上七点＿＿起床。",
+          "中＿＿，我们在学校吃饭。",
+          "我先＿＿牙，然后吃早饭。",
+          "晚上九点，我上＿＿睡觉。"
+         ],
+         "stem_pinyin": [
+          "Wǒ zǎoshang qī diǎn ＿＿ qǐchuáng.",
+          "Zhōng ＿＿, wǒmen zài xuéxiào chīfàn.",
+          "Wǒ xiān ＿＿ yá, ránhòu chī zǎofàn.",
+          "Wǎnshang jiǔ diǎn, wǒ shàng ＿＿ shuìjiào."
+         ],
+         "options": [
+          "半",
+          "午",
+          "床",
+          "刷"
+         ],
+         "answer": [
+          "半",
+          "午",
+          "刷",
+          "床"
+         ]
+        },
+        {
+         "n": 22,
+         "kind": "true_false",
+         "prompt_zh": "读一读：看拓展阅读，选一选：对 / 不对。",
+         "prompt_pinyin": "Dú yi dú: Kàn tuòzhǎn yuèdú, xuǎn yi xuǎn: Duì / bú duì.",
+         "prompt_en": "Read the extension reading and choose 对 or 不对 for each line.",
+         "stream": "L",
+         "purpose": "UT",
+         "skill": "读写",
+         "response_ui": "none",
+         "stem_zh": [
+          "奶奶每天早上六点半起床。",
+          "奶奶先刷牙，再去外面走一走。",
+          "奶奶中午睡一个小时。",
+          "奶奶和明明说话的时候，墨尔本是晚上六点。"
+         ],
+         "stem_pinyin": [
+          "Nǎinai měitiān zǎoshang liù diǎn bàn qǐchuáng.",
+          "Nǎinai xiān shuāyá, zài qù wàimiàn zǒu yi zǒu.",
+          "Nǎinai zhōngwǔ shuì yí gè xiǎoshí.",
+          "Nǎinai hé Míngming shuōhuà de shíhou, Mò'ěrběn shì wǎnshang liù diǎn."
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "不对",
+          "对",
+          "对",
+          "不对"
+         ]
+        },
+        {
+         "n": 23,
+         "kind": "ask_answer",
+         "prompt_zh": "问一问：问两个同学星期天几点起床、中午做什么，记下来，再告诉大家谁起得早。",
+         "prompt_pinyin": "Wèn yi wèn: Wèn liǎng gè tóngxué xīngqītiān jǐ diǎn qǐchuáng, zhōngwǔ zuò shénme, jì xiàlai, zài gàosu dàjiā shéi qǐ de zǎo.",
+         "prompt_en": "Ask two classmates when they get up on Sunday and what they do at noon. Note it, then say who gets up early.",
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none",
+         "answer": [
+          "我七点起床，中午和家人吃饭。",
+          "他八点起床，我起得早。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
@@ -2800,6 +2887,7 @@
       "单",
       "句",
       "吗",
+      "告",
       "喜",
       "地",
       "填",
@@ -2871,6 +2959,7 @@
       "计",
       "认",
       "讲",
+      "诉",
       "词",
       "话",
       "请",
@@ -4690,6 +4779,94 @@
          "purpose": "UR",
          "skill": "读写",
          "response_ui": "blank"
+        },
+        {
+         "n": 21,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：用“班、教、室、读”填，每个字用一次。",
+         "prompt_pinyin": "Tián yi tián: Yòng “bān, jiào, shì, dú” tián, měi gè zì yòng yí cì.",
+         "prompt_en": "Fill each blank with one of the four 拓展 characters, using each once.",
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "blank",
+         "stem_zh": [
+          "我们＿＿有二十个同学。",
+          "王老师＿＿我们中文。",
+          "书架在教＿＿后面。",
+          "请大声＿＿课文。"
+         ],
+         "stem_pinyin": [
+          "Wǒmen ＿＿ yǒu èrshí gè tóngxué.",
+          "Wáng lǎoshī ＿＿ wǒmen Zhōngwén.",
+          "Shūjià zài jiào ＿＿ hòumiàn.",
+          "Qǐng dàshēng ＿＿ kèwén."
+         ],
+         "options": [
+          "班",
+          "教",
+          "室",
+          "读"
+         ],
+         "answer": [
+          "班",
+          "教",
+          "室",
+          "读"
+         ]
+        },
+        {
+         "n": 22,
+         "kind": "true_false",
+         "prompt_zh": "读一读：看拓展阅读，选一选：对 / 不对。",
+         "prompt_pinyin": "Dú yi dú: Kàn tuòzhǎn yuèdú, xuǎn yi xuǎn: Duì / bú duì.",
+         "prompt_en": "Read the extension reading and choose 对 or 不对 for each line.",
+         "stream": "L",
+         "purpose": "UT",
+         "skill": "读写",
+         "response_ui": "none",
+         "stem_zh": [
+          "中文三班的教室很大。",
+          "门上贴着二十个同学的名字。",
+          "中文书要放回去。",
+          "下课的时候不可以说话。"
+         ],
+         "stem_pinyin": [
+          "Zhōngwén sān bān de jiàoshì hěn dà.",
+          "Mén shàng tiēzhe èrshí gè tóngxué de míngzi.",
+          "Zhōngwén shū yào fàng huíqù.",
+          "Xiàkè de shíhou bù kěyǐ shuōhuà."
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "不对",
+          "对",
+          "对",
+          "不对"
+         ]
+        },
+        {
+         "n": 23,
+         "kind": "write_sentence",
+         "prompt_zh": "写一写：给你们班写一张小通知，写三句：上课的时候做什么，下课的时候做什么，书放在哪儿。",
+         "prompt_pinyin": "Xiě yi xiě: Gěi nǐmen bān xiě yì zhāng xiǎo tōngzhī, xiě sān jù: Shàngkè de shíhou zuò shénme, xiàkè de shíhou zuò shénme, shū fàng zài nǎr.",
+         "prompt_en": "Write a short class notice in three sentences: what to do in class, at break, and where the books go.",
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写",
+         "response_ui": "grid",
+         "answer": [
+          "上课的时候，请听老师讲。",
+          "下课的时候，可以到书架前面读书。",
+          "书要放回去。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
@@ -5174,7 +5351,6 @@
       "另",
       "合",
       "向",
-      "告",
       "周",
       "图",
       "塾",
@@ -5220,7 +5396,6 @@
       "角",
       "言",
       "识",
-      "诉",
       "语",
       "贴",
       "部",
@@ -7149,6 +7324,94 @@
          "skill": "听说",
          "follows": 20,
          "response_ui": "none"
+        },
+        {
+         "n": 22,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：用“阴、晴、季、云”填，每个字用一次。",
+         "prompt_pinyin": "Tián yi tián: Yòng “yīn, qíng, jì, yún” tián, měi gè zì yòng yí cì.",
+         "prompt_en": "Fill each blank with one of the four 拓展 characters, using each once.",
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "blank",
+         "stem_zh": [
+          "今天有很多＿＿，看不见太阳。",
+          "春天是一个很好的＿＿节。",
+          "今天是＿＿天，太阳很大。",
+          "今天是＿＿天，要下雨了。"
+         ],
+         "stem_pinyin": [
+          "Jīntiān yǒu hěn duō ＿＿, kàn bu jiàn tàiyáng.",
+          "Chūntiān shì yí gè hěn hǎo de ＿＿ jié.",
+          "Jīntiān shì ＿＿ tiān, tàiyáng hěn dà.",
+          "Jīntiān shì ＿＿ tiān, yào xià yǔ le."
+         ],
+         "options": [
+          "阴",
+          "晴",
+          "季",
+          "云"
+         ],
+         "answer": [
+          "云",
+          "季",
+          "晴",
+          "阴"
+         ]
+        },
+        {
+         "n": 23,
+         "kind": "true_false",
+         "prompt_zh": "读一读：看拓展阅读，选一选：对 / 不对。",
+         "prompt_pinyin": "Dú yi dú: Kàn tuòzhǎn yuèdú, xuǎn yi xuǎn: Duì / bú duì.",
+         "prompt_en": "Read the extension reading and choose 对 or 不对 for each line.",
+         "stream": "L",
+         "purpose": "UT",
+         "skill": "读写",
+         "response_ui": "none",
+         "stem_zh": [
+          "王老师小的时候，冬天常常下大雪。",
+          "墨尔本的冬天常常下雪。",
+          "小朋友在外面堆雪人。",
+          "中国过冬天的时候，澳洲也过冬天。"
+         ],
+         "stem_pinyin": [
+          "Wáng lǎoshī xiǎo de shíhou, dōngtiān chángcháng xià dàxuě.",
+          "Mò'ěrběn de dōngtiān chángcháng xià xuě.",
+          "Xiǎopéngyou zài wàimiàn duī xuěrén.",
+          "Zhōngguó guò dōngtiān de shíhou, Àozhōu yě guò dōngtiān."
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "对",
+          "不对",
+          "对",
+          "不对"
+         ]
+        },
+        {
+         "n": 24,
+         "kind": "speak",
+         "prompt_zh": "说一说：看看外面，像天气卡一样说三句：今天是晴天还是阴天？冷不冷？要穿什么？",
+         "prompt_pinyin": "Shuō yi shuō: Kànkan wàimiàn, xiàng tiānqì kǎ yíyàng shuō sān jù: Jīntiān shì qíngtiān háishi yīntiān? Lěng bù lěng? Yào chuān shénme?",
+         "prompt_en": "Look outside and say three sentences like the weather card: sunny or overcast? Cold or not? What should you wear?",
+         "stream": "L",
+         "purpose": "SP",
+         "skill": "听说",
+         "response_ui": "none",
+         "answer": [
+          "今天是晴天。",
+          "今天不冷。",
+          "要穿一件衣服。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
@@ -7650,6 +7913,7 @@
       "民",
       "江",
       "沉",
+      "洲",
       "活",
       "涂",
       "滨",
@@ -9663,6 +9927,93 @@
          "skill": "听说",
          "follows": 20,
          "response_ui": "none"
+        },
+        {
+         "n": 22,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：用“步、唱、歌、画”填，每个字用一次。",
+         "prompt_pinyin": "Tián yi tián: Yòng “bù, chàng, gē, huà” tián, měi gè zì yòng yí cì.",
+         "prompt_en": "Fill each blank with one of the four 拓展 characters, using each once.",
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "blank",
+         "stem_zh": [
+          "星期六早上，爸爸和我去跑＿＿。",
+          "妹妹很会＿＿歌。",
+          "我们给运动会＿＿一张大画。",
+          "老师教我们唱中文＿＿。"
+         ],
+         "stem_pinyin": [
+          "Xīngqīliù zǎoshang, bàba hé wǒ qù pǎo ＿＿.",
+          "Mèimei hěn huì ＿＿ gē.",
+          "Wǒmen gěi yùndònghuì ＿＿ yì zhāng dà huà.",
+          "Lǎoshī jiāo wǒmen chàng Zhōngwén ＿＿."
+         ],
+         "options": [
+          "步",
+          "唱",
+          "歌",
+          "画"
+         ],
+         "answer": [
+          "步",
+          "唱",
+          "画",
+          "歌"
+         ]
+        },
+        {
+         "n": 23,
+         "kind": "true_false",
+         "prompt_zh": "读一读：看拓展阅读，选一选：对 / 不对。",
+         "prompt_pinyin": "Dú yi dú: Kàn tuòzhǎn yuèdú, xuǎn yi xuǎn: Duì / bú duì.",
+         "prompt_en": "Read the extension reading and choose 对 or 不对 for each line.",
+         "stream": "L",
+         "purpose": "UT",
+         "skill": "读写",
+         "response_ui": "none",
+         "stem_zh": [
+          "运动会在星期六。",
+          "跑得不快也没关系。",
+          "不跑步的同学可以画画。",
+          "运动会下午开始。"
+         ],
+         "stem_pinyin": [
+          "Yùndònghuì zài xīngqīliù.",
+          "Pǎo de bú kuài yě méi guānxi.",
+          "Bù pǎobù de tóngxué kěyǐ huà huà.",
+          "Yùndònghuì xiàwǔ kāishǐ."
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "不对",
+          "对",
+          "对",
+          "不对"
+         ]
+        },
+        {
+         "n": 24,
+         "kind": "ask_answer",
+         "prompt_zh": "问一问：问三个同学运动会上想做什么，记下来，再告诉大家。",
+         "prompt_pinyin": "Wèn yi wèn: Wèn sān gè tóngxué yùndònghuì shàng xiǎng zuò shénme, jì xiàlai, zài gàosu dàjiā.",
+         "prompt_en": "Ask three classmates what they would like to do at sports day, note it and tell the class.",
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none",
+         "answer": [
+          "我想跑步。",
+          "他想画画。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
@@ -10155,7 +10506,6 @@
       "楼",
       "欠",
       "油",
-      "洲",
       "流",
       "田",
       "界",
@@ -12209,6 +12559,92 @@
          "skill": "听说",
          "follows": 19,
          "response_ui": "blank"
+        },
+        {
+         "n": 21,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：用“街、公、园、河”填，每个字用一次。",
+         "prompt_pinyin": "Tián yi tián: Yòng “jiē, gōng, yuán, hé” tián, měi gè zì yòng yí cì.",
+         "prompt_en": "Fill each blank with one of the four 拓展 characters, using each once.",
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "blank",
+         "stem_zh": [
+          "我家在一条大＿＿上。",
+          "我们星期天去公＿＿玩。",
+          "＿＿园里有很多花。",
+          "公园里有一条小＿＿。"
+         ],
+         "stem_pinyin": [
+          "Wǒ jiā zài yì tiáo dà ＿＿ shàng.",
+          "Wǒmen xīngqītiān qù gōng ＿＿ wán.",
+          "＿＿ yuán lǐ yǒu hěn duō huā.",
+          "Gōngyuán lǐ yǒu yì tiáo xiǎo ＿＿."
+         ],
+         "options": [
+          "街",
+          "公",
+          "园",
+          "河"
+         ],
+         "answer": [
+          "街",
+          "园",
+          "公",
+          "河"
+         ]
+        },
+        {
+         "n": 22,
+         "kind": "true_false",
+         "prompt_zh": "读一读：看拓展阅读，选一选：对 / 不对。",
+         "prompt_pinyin": "Dú yi dú: Kàn tuòzhǎn yuèdú, xuǎn yi xuǎn: Duì / bú duì.",
+         "prompt_en": "Read the extension reading and choose 对 or 不对 for each line.",
+         "stream": "L",
+         "purpose": "UT",
+         "skill": "读写",
+         "response_ui": "none",
+         "stem_zh": [
+          "学校在小红家的北边。",
+          "公园在小红家的西边。",
+          "在小红家能看到海。",
+          "地图上，上面是北。"
+         ],
+         "stem_pinyin": [
+          "Xuéxiào zài Xiǎohóng jiā de běibian.",
+          "Gōngyuán zài Xiǎohóng jiā de xībian.",
+          "Zài Xiǎohóng jiā néng kàndào hǎi.",
+          "Dìtú shàng, shàngmiàn shì běi."
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "对",
+          "不对",
+          "不对",
+          "对"
+         ]
+        },
+        {
+         "n": 23,
+         "kind": "draw_label",
+         "prompt_zh": "画一画：画一张小地图，画上你家、学校、公园和一条街，写上名字，再告诉同学从你家怎么走到公园。",
+         "prompt_pinyin": "Huà yi huà: Huà yì zhāng xiǎo dìtú, huà shàng nǐ jiā, xuéxiào, gōngyuán hé yì tiáo jiē, xiě shàng míngzi, zài gàosu tóngxué cóng nǐ jiā zěnme zǒudào gōngyuán.",
+         "prompt_en": "Draw a small map with your home, school, a park and a street. Label them, then tell a classmate how to walk from your home to the park.",
+         "stream": "L",
+         "purpose": "DL",
+         "skill": "读写",
+         "response_ui": "blank",
+         "answer": [
+          "从我家往前走，公园在学校旁边。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
@@ -14755,6 +15191,93 @@
           "二十块。"
          ],
          "response_ui": "blank"
+        },
+        {
+         "n": 22,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：用“店、便、宜、角”填，每个字用一次。",
+         "prompt_pinyin": "Tián yi tián: Yòng “diàn, biàn, yí, jiǎo” tián, měi gè zì yòng yí cì.",
+         "prompt_en": "Fill each blank with one of the four 拓展 characters, using each once.",
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "blank",
+         "stem_zh": [
+          "请问，书＿＿在哪儿？",
+          "这个书包很便＿＿。",
+          "苹果不贵，很＿＿宜。",
+          "一共三块五＿＿。"
+         ],
+         "stem_pinyin": [
+          "Qǐngwèn, shū ＿＿ zài nǎr?",
+          "Zhège shūbāo hěn biàn ＿＿.",
+          "Píngguǒ bú guì, hěn ＿＿ yí.",
+          "Yígòng sān kuài wǔ ＿＿."
+         ],
+         "options": [
+          "店",
+          "便",
+          "宜",
+          "角"
+         ],
+         "answer": [
+          "店",
+          "宜",
+          "便",
+          "角"
+         ]
+        },
+        {
+         "n": 23,
+         "kind": "true_false",
+         "prompt_zh": "读一读：看拓展阅读，选一选：对 / 不对。",
+         "prompt_pinyin": "Dú yi dú: Kàn tuòzhǎn yuèdú, xuǎn yi xuǎn: Duì / bú duì.",
+         "prompt_en": "Read the extension reading and choose 对 or 不对 for each line.",
+         "stream": "L",
+         "purpose": "UT",
+         "skill": "读写",
+         "response_ui": "none",
+         "stem_zh": [
+          "小红的钱是爷爷奶奶和妈妈给的。",
+          "那本书要十八块五。",
+          "一个星期以后，小红有二十二块。",
+          "小红买了很多玩具。"
+         ],
+         "stem_pinyin": [
+          "Xiǎohóng de qián shì yéye nǎinai hé māma gěi de.",
+          "Nà běn shū yào shíbā kuài wǔ.",
+          "Yí gè xīngqī yǐhòu, Xiǎohóng yǒu èrshí'èr kuài.",
+          "Xiǎohóng mǎi le hěn duō wánjù."
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "对",
+          "不对",
+          "对",
+          "不对"
+         ]
+        },
+        {
+         "n": 24,
+         "kind": "speak",
+         "prompt_zh": "说一说：你有二十块钱，你买什么？为什么？用“如果……，就……”说两句。",
+         "prompt_pinyin": "Shuō yi shuō: Nǐ yǒu èrshí kuài qián, nǐ mǎi shénme? Wèishénme? Yòng “rúguǒ ……, jiù ……” shuō liǎng jù.",
+         "prompt_en": "You have twenty dollars. What will you buy and why? Say two sentences with 如果……就…….",
+         "stream": "L",
+         "purpose": "SP",
+         "skill": "听说",
+         "response_ui": "none",
+         "answer": [
+          "如果我有二十块钱，我就买一本书。",
+          "如果书很贵，我就下个星期再买。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
@@ -17459,6 +17982,94 @@
          "skill": "读写",
          "follows": 20,
          "response_ui": "grid"
+        },
+        {
+         "n": 22,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：用“端、粽、赛、思”填，每个字用一次。",
+         "prompt_pinyin": "Tián yi tián: Yòng “duān, zòng, sài, sī” tián, měi gè zì yòng yí cì.",
+         "prompt_en": "Fill each blank with one of the four 拓展 characters, using each once.",
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "blank",
+         "stem_zh": [
+          "五月初五是＿＿午节。",
+          "端午节我们吃＿＿子。",
+          "端午节可以看＿＿龙舟。",
+          "中秋节的晚上，我很＿＿念奶奶。"
+         ],
+         "stem_pinyin": [
+          "Wǔyuè chūwǔ shì ＿＿ wǔ jié.",
+          "Duānwǔjié wǒmen chī ＿＿ zi.",
+          "Duānwǔjié kěyǐ kàn ＿＿ lóngzhōu.",
+          "Zhōngqiūjié de wǎnshang, wǒ hěn ＿＿ niàn nǎinai."
+         ],
+         "options": [
+          "端",
+          "粽",
+          "赛",
+          "思"
+         ],
+         "answer": [
+          "端",
+          "粽",
+          "赛",
+          "思"
+         ]
+        },
+        {
+         "n": 23,
+         "kind": "true_false",
+         "prompt_zh": "读一读：看拓展阅读，选一选：对 / 不对。",
+         "prompt_pinyin": "Dú yi dú: Kàn tuòzhǎn yuèdú, xuǎn yi xuǎn: Duì / bú duì.",
+         "prompt_en": "Read the extension reading and choose 对 or 不对 for each line.",
+         "stream": "L",
+         "purpose": "UT",
+         "skill": "读写",
+         "response_ui": "none",
+         "stem_zh": [
+          "屈原写过很多好诗。",
+          "国王很听屈原的话。",
+          "人们在水里放米给鱼吃。",
+          "屈原是八月十五跳到水里的。"
+         ],
+         "stem_pinyin": [
+          "Qū Yuán xiě guò hěn duō hǎo shī.",
+          "Guówáng hěn tīng Qū Yuán de huà.",
+          "Rénmen zài shuǐ lǐ fàng mǐ gěi yú chī.",
+          "Qū Yuán shì bāyuè shíwǔ tiào dào shuǐ lǐ de."
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "对",
+          "不对",
+          "对",
+          "不对"
+         ]
+        },
+        {
+         "n": 24,
+         "kind": "write_sentence",
+         "prompt_zh": "写一写：你们家过一个什么节？吃什么？写三句，用一次“过”。",
+         "prompt_pinyin": "Xiě yi xiě: Nǐmen jiā guò yí gè shénme jié? Chī shénme? Xiě sān jù, yòng yí cì “guò”.",
+         "prompt_en": "Which festival does your family keep, and what do you eat? Write three sentences and use 过 once.",
+         "stream": "L",
+         "purpose": "WS",
+         "skill": "读写",
+         "response_ui": "grid",
+         "answer": [
+          "我们家过春节。",
+          "过节的时候，我们吃饺子。",
+          "我很喜欢过春节。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
@@ -18013,6 +18624,7 @@
         "饭",
         "现在",
         "先",
+        "然后",
         "从",
         "放学",
         "和",
@@ -18169,6 +18781,7 @@
         "一件事",
         "发",
         "思",
+        "很快",
         "什么样",
         "拿",
         "大家",
@@ -18196,6 +18809,7 @@
         "fàn",
         "xiànzài",
         "xiān",
+        "ránhòu",
         "cóng",
         "fàngxué",
         "hé",
@@ -18352,6 +18966,7 @@
         "yí jiàn shì",
         "fā",
         "sī",
+        "hěn kuài",
         "shénme yàng",
         "ná",
         "dàjiā",
@@ -20158,6 +20773,93 @@
           "一起去唱歌。"
          ],
          "response_ui": "blank"
+        },
+        {
+         "n": 23,
+         "kind": "fill_blank",
+         "prompt_zh": "填一填：用“帮、助、聪、明”填，每个字用一次。",
+         "prompt_pinyin": "Tián yi tián: Yòng “bāng, zhù, cōng, míng” tián, měi gè zì yòng yí cì.",
+         "prompt_en": "Fill each blank with one of the four 拓展 characters, using each once.",
+         "stream": "L",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "blank",
+         "stem_zh": [
+          "请你＿＿我一个忙。",
+          "谢谢你的帮＿＿。",
+          "他很＿＿明，学得很快。",
+          "小红很聪＿＿，也很高。"
+         ],
+         "stem_pinyin": [
+          "Qǐng nǐ ＿＿ wǒ yí gè máng.",
+          "Xièxie nǐ de bāng ＿＿.",
+          "Tā hěn ＿＿ ming, xué de hěn kuài.",
+          "Xiǎohóng hěn cōng ＿＿, yě hěn gāo."
+         ],
+         "options": [
+          "帮",
+          "助",
+          "聪",
+          "明"
+         ],
+         "answer": [
+          "帮",
+          "助",
+          "聪",
+          "明"
+         ]
+        },
+        {
+         "n": 24,
+         "kind": "true_false",
+         "prompt_zh": "读一读：看拓展阅读，选一选：对 / 不对。",
+         "prompt_pinyin": "Dú yi dú: Kàn tuòzhǎn yuèdú, xuǎn yi xuǎn: Duì / bú duì.",
+         "prompt_en": "Read the extension reading and choose 对 or 不对 for each line.",
+         "stream": "L",
+         "purpose": "UT",
+         "skill": "读写",
+         "response_ui": "none",
+         "stem_zh": [
+          "新同学是两个星期前来的。",
+          "第一天下课，新同学和大家打球。",
+          "小红给新同学一张卡。",
+          "新同学的中文不好。"
+         ],
+         "stem_pinyin": [
+          "Xīn tóngxué shì liǎng gè xīngqī qián lái de.",
+          "Dì-yī tiān xiàkè, xīn tóngxué hé dàjiā dǎ qiú.",
+          "Xiǎohóng gěi xīn tóngxué yì zhāng kǎ.",
+          "Xīn tóngxué de Zhōngwén bù hǎo."
+         ],
+         "options": [
+          "对",
+          "不对"
+         ],
+         "answer": [
+          "对",
+          "不对",
+          "对",
+          "不对"
+         ]
+        },
+        {
+         "n": 25,
+         "kind": "ask_answer",
+         "prompt_zh": "问一问：问一个同学会做什么、喜欢什么、下课做什么，然后给大家介绍这个同学。",
+         "prompt_pinyin": "Wèn yi wèn: Wèn yí gè tóngxué huì zuò shénme, xǐhuan shénme, xiàkè zuò shénme, ránhòu gěi dàjiā jièshào zhège tóngxué.",
+         "prompt_en": "Ask a classmate what they can do, what they like and what they do at break, then introduce them to the class.",
+         "stream": "L",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none",
+         "answer": [
+          "这是我的同学小明。",
+          "他会打球，也喜欢看书。"
+         ],
+         "answer_note": {
+          "zh": "答案可以不一样。",
+          "en": "Sample answers."
+         }
         }
        ]
       },
@@ -27623,6 +28325,7 @@
         "单",
         "句",
         "吗",
+        "告",
         "喜",
         "地",
         "填",
@@ -27694,6 +28397,7 @@
         "计",
         "认",
         "讲",
+        "诉",
         "词",
         "话",
         "请",
@@ -27732,6 +28436,7 @@
         "dān",
         "jù",
         "ma",
+        "gào",
         "xǐ",
         "dì",
         "tián",
@@ -27803,6 +28508,7 @@
         "jì",
         "rèn",
         "jiǎng",
+        "sù",
         "cí",
         "huà",
         "qǐng",
@@ -27846,7 +28552,6 @@
         "另",
         "合",
         "向",
-        "告",
         "周",
         "图",
         "塾",
@@ -27892,7 +28597,6 @@
         "角",
         "言",
         "识",
-        "诉",
         "语",
         "贴",
         "部",
@@ -27923,7 +28627,6 @@
         "lìng",
         "hé",
         "xiàng",
-        "gào",
         "zhōu",
         "tú",
         "shú",
@@ -27969,7 +28672,6 @@
         "jiǎo",
         "yán",
         "shí",
-        "sù",
         "yǔ",
         "tiē",
         "bù",
@@ -28020,6 +28722,7 @@
         "民",
         "江",
         "沉",
+        "洲",
         "活",
         "涂",
         "滨",
@@ -28079,6 +28782,7 @@
         "mín",
         "jiāng",
         "chén",
+        "zhōu",
         "huó",
         "tú",
         "bīn",
@@ -28139,7 +28843,6 @@
         "楼",
         "欠",
         "油",
-        "洲",
         "流",
         "田",
         "界",
@@ -28211,7 +28914,6 @@
         "lóu",
         "qiàn",
         "yóu",
-        "zhōu",
         "liú",
         "tián",
         "jiè",

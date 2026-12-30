@@ -235,7 +235,7 @@ def render_front(fm):
     if sp:
         out.append(h('h2', esc(sp.get('title_zh', '')) + ' / ' + esc(sp.get('title_en', ''))))
         out.append(p(sp.get('body_en', ''), 'en'))
-        out.append(table(['笔画', '拼音', 'English', '例'], [[han(x['name'], x['pinyin']), pyspan(x['pinyin']), esc(x['en']), han(x['example'])] for x in sp.get('strokes', [])]))
+        out.append(table(['笔画', '拼音', 'English', '例'], [[han(x['zh'], x['pinyin']), pyspan(x['pinyin']), esc(x['en']), han(x['example'])] for x in sp.get('strokes', [])]))
         out.append(table(['笔顺', '拼音', 'English', '例'], [[han(x['zh'], x['pinyin']), pyspan(x['pinyin']), esc(x['en']), han(x['example'])] for x in sp.get('rules', [])]))
     out.append('</section>')
     return '\n'.join(out)
