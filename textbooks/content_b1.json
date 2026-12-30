@@ -2066,57 +2066,7 @@
          "response_ui": "none"
         },
         {
-         "kind": "match",
-         "label_zh": "什么时候说",
-         "prompt_zh": "看图，想一想：什么时候说这句话？连一连。",
-         "prompt_pinyin": "Kàn tú, xiǎng yi xiǎng: shénme shíhou shuō zhè jù huà? Lián yi lián.",
-         "prompt_en": "Look at the pictures. When do you say each greeting? Match them.",
-         "pairs": [
-          {
-           "left": "老师好",
-           "left_pinyin": "lǎoshī hǎo",
-           "pic": "b1_u01_card_laoshihao",
-           "right": "见老师 · to your teacher"
-          },
-          {
-           "left": "再见",
-           "left_pinyin": "zàijiàn",
-           "pic": "b1_u01_card_zaijian",
-           "right": "走的时候 · when you leave"
-          },
-          {
-           "left": "同学们好",
-           "left_pinyin": "tóngxuémen hǎo",
-           "pic": "b1_u01_card_tongxuemenhao",
-           "right": "见大家 · to the whole class"
-          },
-          {
-           "left": "你好",
-           "left_pinyin": "nǐ hǎo",
-           "pic": "b1_u01_card_nihao",
-           "right": "见朋友 · to a friend"
-          }
-         ],
-         "answer": "as listed",
-         "order": [
-          2,
-          0,
-          3,
-          1
-         ],
-         "answer_note": {
-          "zh": "第一次来的同学也能做第一题和第二题。连好以后，老师说一个时候，同学们说这句话。",
-          "en": "A child on a first visit can do items 1 and 2. Once matched, the teacher names a time or a person and the class says the greeting."
-         },
-         "stream": "core",
-         "purpose": "RM",
-         "skill": "读写",
-         "response_ui": "none",
          "n": 2,
-         "solo": true
-        },
-        {
-         "n": 3,
          "kind": "listen_point",
          "label_zh": "听声调",
          "prompt_zh": "听老师读，用手画声调，再圈出声调。",
@@ -2159,7 +2109,7 @@
          "response_ui": "none"
         },
         {
-         "n": 4,
+         "n": 3,
          "kind": "listen_point",
          "label_zh": "谁说的",
          "prompt_zh": "不看课文，听老师读，指一指：这句话是谁说的？",
@@ -2199,7 +2149,7 @@
          "response_ui": "none"
         },
         {
-         "n": 5,
+         "n": 4,
          "kind": "ask_answer",
          "label_zh": "请、谢谢、对不起",
          "prompt_zh": "两个人演一演：一个人说，一个人回答。",
@@ -2230,7 +2180,7 @@
          "response_ui": "none"
         },
         {
-         "n": 6,
+         "n": 5,
          "kind": "match",
          "label_zh": "连一连",
          "prompt_zh": "连一连：汉字和拼音。",
@@ -2274,7 +2224,7 @@
          "solo": true
         },
         {
-         "n": 7,
+         "n": 6,
          "kind": "choose",
          "label_zh": "汉字、拼音、英文",
          "prompt_zh": "听老师读，看一看，选一选：这是汉字、拼音，还是英文？",
@@ -2316,7 +2266,7 @@
          "response_ui": "none"
         },
         {
-         "n": 8,
+         "n": 7,
          "kind": "listen_point",
          "label_zh": "找一找",
          "prompt_zh": "听老师读，快快找到这个词，指一指。",
@@ -2380,7 +2330,7 @@
          "response_ui": "none"
         },
         {
-         "n": 9,
+         "n": 8,
          "kind": "choose",
          "label_zh": "你好还是您好",
          "prompt_zh": "说什么？选一选。",
@@ -2425,7 +2375,7 @@
          "solo": true
         },
         {
-         "n": 10,
+         "n": 9,
          "kind": "write_sentence",
          "label_zh": "描红",
          "prompt_zh": "看笔顺，先描红，再写一写。",
@@ -2462,7 +2412,7 @@
          ]
         },
         {
-         "n": 11,
+         "n": 10,
          "kind": "fill_blank",
          "label_zh": "填一填，读一读",
          "prompt_zh": "跟老师读一读，把“人、叫、是、再”填进句子里，每个字用一次，再读一读。",
@@ -2502,7 +2452,7 @@
          ]
         },
         {
-         "n": 12,
+         "n": 11,
          "kind": "reorder",
          "label_zh": "排一排",
          "prompt_zh": "排一排，再读一读。",
@@ -2547,7 +2497,7 @@
          ]
         },
         {
-         "n": 13,
+         "n": 12,
          "kind": "write_sentence",
          "label_zh": "写名字",
          "prompt_zh": "照样子，写一写你的名字。",
@@ -2576,7 +2526,7 @@
          "pinyin_ok": true
         },
         {
-         "n": 14,
+         "n": 13,
          "kind": "choose",
          "label_zh": "选一句回答",
          "prompt_zh": "读一读，选一句来回答。每句用一次。",
@@ -2633,7 +2583,7 @@
          "solo": true
         },
         {
-         "n": 15,
+         "n": 14,
          "kind": "true_false",
          "label_zh": "对不对",
          "prompt_zh": "读课文，选一选：对 / 不对。",
@@ -2676,7 +2626,7 @@
          "solo": true
         },
         {
-         "n": 16,
+         "n": 15,
          "kind": "ask_answer",
          "label_zh": "猜猜我是谁",
          "prompt_zh": "拿一张名字卡：王老师、明明、小红。同学问一问，猜猜你是谁。",
@@ -2707,7 +2657,7 @@
          "response_ui": "none"
         },
         {
-         "n": 17,
+         "n": 16,
          "kind": "read_answer",
          "label_zh": "读一读",
          "prompt_zh": "跟老师读一读，回答问题。",
@@ -2745,7 +2695,7 @@
          ]
         },
         {
-         "n": 18,
+         "n": 17,
          "kind": "draw_label",
          "label_zh": "读一读，画一画",
          "prompt_zh": "读一读，画出这四个人，在下面写“他”“她”或“我”。",
@@ -2783,7 +2733,7 @@
          ]
         },
         {
-         "n": 19,
+         "n": 18,
          "kind": "translate",
          "label_zh": "用英文说",
          "prompt_zh": "读一读，用英文说一说。最后一句，再用中文回答。",
@@ -2814,7 +2764,7 @@
          "response_ui": "blank"
         },
         {
-         "n": 20,
+         "n": 19,
          "kind": "ask_answer",
          "label_zh": "问名字",
          "prompt_zh": "问一问四个同学，每问一个，画一个笑脸。",
@@ -2842,12 +2792,12 @@
          "response_ui": "none"
         },
         {
-         "n": 21,
+         "n": 20,
          "kind": "ask_answer",
          "label_zh": "这是谁",
-         "prompt_zh": "用第二十题问到的名字，给老师介绍一个同学。",
-         "prompt_pinyin": "Yòng dì-èrshí tí wèndào de míngzi, gěi lǎoshī jièshào yí gè tóngxué.",
-         "prompt_en": "Use a name you found out in item 20. Take that classmate to the teacher and introduce them, the way Mingming introduces Xiaohong in the text. The teacher asks the questions.",
+         "prompt_zh": "用第十九题问到的名字，给老师介绍一个同学。",
+         "prompt_pinyin": "Yòng dì-shíjiǔ tí wèndào de míngzi, gěi lǎoshī jièshào yí gè tóngxué.",
+         "prompt_en": "Use a name you found out in item 19. Take that classmate to the teacher and introduce them, the way Mingming introduces Xiaohong in the text. The teacher asks the questions.",
          "questions_zh": [
           "这是谁？",
           "他（她）是不是学生？"
@@ -2867,11 +2817,11 @@
          "stream": "L",
          "purpose": "SI",
          "skill": "听说",
-         "follows": 20,
+         "follows": 19,
          "response_ui": "none"
         },
         {
-         "n": 22,
+         "n": 21,
          "kind": "draw_label",
          "label_zh": "名字卡",
          "prompt_zh": "做一张名字卡：写“我叫＿＿。”，画上自己。",
@@ -2884,25 +2834,26 @@
           "我叫……。"
          ],
          "answer_note": {
-          "zh": "名字卡背面描“你好”。第二十三题要用这张名字卡。",
-          "en": "Children trace 你好 on the back. The card is used in item 23."
+          "zh": "名字卡背面描“你好”。第二十二题要用这张名字卡。",
+          "en": "Children trace 你好 on the back. The card is used in item 22."
          },
          "stream": "core",
          "purpose": "DL",
          "skill": "读写",
          "response_ui": "blank",
+         "solo": true,
          "must_write": [
           "我",
           "叫"
          ]
         },
         {
-         "n": 23,
+         "n": 22,
          "kind": "speak",
          "label_zh": "问好圈",
-         "prompt_zh": "拿着第二十二题的名字卡，跟老师问好，跟两个同学问好，问一问他们的名字，再说“再见”，最后教大家用另一种语言说“你好”。",
-         "prompt_pinyin": "Názhe dì-èrshí’èr tí de míngzi kǎ, gēn lǎoshī wènhǎo, gēn liǎng gè tóngxué wènhǎo, wèn yi wèn tāmen de míngzi, zài shuō “zàijiàn”, zuìhòu jiāo dàjiā yòng lìng yì zhǒng yǔyán shuō “nǐ hǎo”.",
-         "prompt_en": "The greeting circle. Hold your name card from item 22. Greet the teacher, greet two classmates and ask their names, say goodbye, then teach the class hello in another language you know.",
+         "prompt_zh": "拿着第二十一题的名字卡，跟老师问好，跟两个同学问好，问一问他们的名字，再说“再见”，最后教大家用另一种语言说“你好”。",
+         "prompt_pinyin": "Názhe dì-èrshíyī tí de míngzi kǎ, gēn lǎoshī wènhǎo, gēn liǎng gè tóngxué wènhǎo, wèn yi wèn tāmen de míngzi, zài shuō “zàijiàn”, zuìhòu jiāo dàjiā yòng lìng yì zhǒng yǔyán shuō “nǐ hǎo”.",
+         "prompt_en": "The greeting circle. Hold your name card from item 21. Greet the teacher, greet two classmates and ask their names, say goodbye, then teach the class hello in another language you know.",
          "stem_zh": [
           "老师好！",
           "你好！我叫＿＿。你叫什么名字？",
@@ -2928,7 +2879,7 @@
          "stream": "core",
          "purpose": "SP",
          "skill": "听说",
-         "follows": 22,
+         "follows": 21,
          "response_ui": "none"
         }
        ],
@@ -2940,25 +2891,25 @@
          "en": "Listen and talk"
         },
         {
-         "before": 6,
+         "before": 5,
          "zh": "读一读：字和词",
          "pinyin": "Dú yi dú: zì hé cí",
          "en": "Read characters and words"
         },
         {
-         "before": 10,
+         "before": 9,
          "zh": "写一写",
          "pinyin": "Xiě yi xiě",
          "en": "Write"
         },
         {
-         "before": 14,
+         "before": 13,
          "zh": "读一读：短文和句子",
          "pinyin": "Dú yi dú: duǎnwén hé jùzi",
          "en": "Read passages and sentences"
         },
         {
-         "before": 20,
+         "before": 19,
          "zh": "问一问，说一说",
          "pinyin": "Wèn yi wèn, shuō yi shuō",
          "en": "Ask and talk"
@@ -3579,7 +3530,6 @@
       "划",
       "利",
       "十",
-      "友",
       "口",
       "另",
       "只",
@@ -3643,7 +3593,6 @@
       "明",
       "最",
       "有",
-      "朋",
       "板",
       "样",
       "案",
@@ -6731,6 +6680,7 @@
       "兴",
       "别",
       "勾",
+      "友",
       "叔",
       "右",
       "号",
@@ -6749,6 +6699,7 @@
       "旁",
       "星",
       "月",
+      "朋",
       "格",
       "横",
       "涂",
@@ -29455,7 +29406,6 @@
         "划",
         "利",
         "十",
-        "友",
         "口",
         "另",
         "只",
@@ -29519,7 +29469,6 @@
         "明",
         "最",
         "有",
-        "朋",
         "板",
         "样",
         "案",
@@ -29608,7 +29557,6 @@
         "huà",
         "lì",
         "shí",
-        "yǒu",
         "kǒu",
         "lìng",
         "zhī",
@@ -29672,7 +29620,6 @@
         "míng",
         "zuì",
         "yǒu",
-        "péng",
         "bǎn",
         "yàng",
         "àn",
@@ -29745,6 +29692,7 @@
         "兴",
         "别",
         "勾",
+        "友",
         "叔",
         "右",
         "号",
@@ -29763,6 +29711,7 @@
         "旁",
         "星",
         "月",
+        "朋",
         "格",
         "横",
         "涂",
@@ -29790,6 +29739,7 @@
         "xīng",
         "bié",
         "gōu",
+        "yǒu",
         "shū",
         "yòu",
         "hào",
@@ -29808,6 +29758,7 @@
         "páng",
         "xīng",
         "yuè",
+        "péng",
         "gé",
         "héng",
         "tú",

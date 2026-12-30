@@ -43,7 +43,7 @@ for u in UNITS[:5]:
                 OLD.setdefault(c['character'], c)
 
 # ---------------------------------------------------------------- order of the exercises, in OLD numbers (0 and 't' are new)
-ORDER = {1: [1, 0, 2, 3, 8, 4, 5, 6, 7, 9, 10, 11, 13, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22],
+ORDER = {1: [1, 2, 3, 8, 4, 5, 6, 7, 9, 10, 11, 13, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22],
          2: [1, 0, 2, 3, 6, 8, 4, 5, 7, 9, 10, 11, 12, 15, 14, 16, 21, 18, 19, 22, 13, 17, 20, 23],
          3: [1, 3, 2, 4, 5, 14, 11, 6, 12, 7, 8, 9, 10, 'w', 13, 15, 16, 17, 21, 18, 20, 19, 22, 23]}
 NEW = {n: {old: k for k, old in enumerate(o, 1) if old not in (0, 'w')} for n, o in ORDER.items()}
@@ -84,7 +84,7 @@ SECTIONS = {1: [(1, LISTEN), (4, WORDS), (9, WRITING), (12, READING), (19, ASK)]
             3: [(1, LISTEN), (11, WORDS), (7, WRITING), (15, READING), (20, ASK)]}
 # 拓展, and what a child can do alone (teacher page only). Old numbers; 0 and 't' are the new exercises.
 EXT = {1: {5, 15, 17, 18, 20}, 2: {7, 13, 14, 20, 21}, 3: {6, 16, 17, 19, 21, 'w'}}
-SOLO = {1: {0, 4, 7, 12, 14, 17}, 2: {0, 7, 10, 11, 14, 15, 18, 19}, 3: {3, 6, 8, 11, 12, 'w'}}
+SOLO = {1: {4, 7, 12, 14, 17, 21}, 2: {0, 7, 10, 11, 14, 15, 18, 19}, 3: {3, 6, 8, 11, 12, 'w'}}
 # writing tasks: old number -> (key words, may be written in Pinyin)
 WRITE = {
     1: {9: ('你好我是叫人不再见', False), 10: ('叫 是 人 再', False), 11: ('我 是 不', False), 13: ('我 叫', True),
@@ -189,17 +189,7 @@ def choice_write(chars, py, en, answer):
 
 
 # ================================================================ Unit 1
-u, B, E = unit(1, {0: match(
-    '什么时候说', '看图，想一想：什么时候说这句话？连一连。', 'Kàn tú, xiǎng yi xiǎng: shénme shíhou shuō zhè jù huà? Lián yi lián.',
-    'Look at the pictures. When do you say each greeting? Match them.',
-    [{'left': w, 'left_pinyin': p, 'pic': pic, 'right': r} for w, p, pic, r in (
-        ('老师好', 'lǎoshī hǎo', 'b1_u01_card_laoshihao', '见老师 · to your teacher'),
-        ('再见', 'zàijiàn', 'b1_u01_card_zaijian', '走的时候 · when you leave'),
-        ('同学们好', 'tóngxuémen hǎo', 'b1_u01_card_tongxuemenhao', '见大家 · to the whole class'),
-        ('你好', 'nǐ hǎo', 'b1_u01_card_nihao', '见朋友 · to a friend'))],
-    [2, 0, 3, 1],
-    {'zh': '第一次来的同学也能做第一题和第二题。连好以后，老师说一个时候，同学们说这句话。',
-     'en': 'A child on a first visit can do items 1 and 2. Once matched, the teacher names a time or a person and the class says the greeting.'})})
+u, B, E = unit(1, {})
 # three to a row: the nine characters stay on one page (by eye)
 E[9].update(stem_zh=['你好我', '是叫人', '不再见'], answer=['你好我', '是叫人', '不再见'])
 E[17]['answer'] = ['她', '他', '她', '我']

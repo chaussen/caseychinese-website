@@ -10,7 +10,8 @@ and the section headings (John, 29 and 30 Dec 2026, on versions 2 and 3 of the B
       (the patterns: vcaa/units/bNuNN.json, level_marks.core_sentence_frames)
   M3  Books 1-2: at least six exercises marked solo, and only kinds a child can do without the teacher or a partner
   M4  five to seven 选做 exercises; no 必学 exercise is built on a 选做 one (follows)
-  M5  Books 1-2: the first two exercises need no earlier characters: one heard and done, one matched to pictures
+  M5  Books 1-2: the first two exercises need no earlier characters: one heard and done, one matched to pictures (no
+      match needed when the first already shows a picture for every choice)
   M6  every character the class reads in this unit stands in the text or in a 必学 exercise, and every must-know
       word in a 必学 exercise
   M7  no week, term or year level in the student text of the unit
@@ -39,6 +40,16 @@ def flat(x):
     if isinstance(x, dict):
         x = list(x.values())
     return '\n'.join(flat(y) for y in x or []) if isinstance(x, (list, tuple)) else ''
+
+
+def pictured(name, item):
+    """True when the book has a picture for every choice of this listen-and-point exercise."""
+    if not name.startswith('B1') or item['kind'] != 'listen_point':
+        return False
+    m = load('design/book1/illustrations/manifest.json')
+    have = {e.get('anchor') for v in m.values() if isinstance(v, list) for e in v
+            if isinstance(e, dict) and e.get('unit') == int(name[3:])}
+    return all(f'exercises item {item["n"]} option {o}' in have for o in item['options'])
 
 
 def check(name, u, frames):
@@ -79,8 +90,9 @@ def check(name, u, frames):
             bad('M4', f'exercise {i["n"]} is built on {i["follows"]}, which is 选做')
     if name[1] in '12':
         a, b = its[0], its[1]
-        if not (a['kind'] == 'listen_point' and b['kind'] == 'match' and all(p.get('icon') or p.get('pic') for p in b['pairs'])
-                and not {a['n'], b['n']} & opt):
+        heard = a['kind'] == 'listen_point' and a['n'] not in opt
+        seen = b['kind'] == 'match' and all(p.get('icon') or p.get('pic') for p in b['pairs']) and b['n'] not in opt
+        if not (heard and (seen or pictured(name, a))):
             bad('M5', 'the first two exercises are not one heard and done and one matched to pictures')
     met = '\n'.join(said) + flat(B['text'].get('paragraphs_zh')) + flat([x.get('line_zh') for x in B['text'].get('turns') or []])
     read = [c['character'] for t in ('characters_core', 'extension') for c in B[t].get('cards') or []]
