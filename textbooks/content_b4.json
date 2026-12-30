@@ -23,7 +23,7 @@
  "s_tier_policy": {
   "note": "Standard v2 §4.2 / S_Tier_Policy.md. Strict contexts require W or R cumulatively, or S. S = declared pinyin-supported: this unit's vocabulary rows + culture terms + this unit's own poem title/author + unit.s_support + the standing instruction lexicon below. Contexts that are S by construction are exempt from the strict scan: the recite block, character_card.etymology, radical_corner.explain, exercise prompt_zh, review.find_task. S density is measured over character occurrences across strict contexts and capped at the per-band ceiling (B4 20%).",
   "band_4_note": "Book 3's instruction lexicon has 45 characters. Book 4 uses 40 of them, without 介, 绍, 度, 习 and 小, and adds none; the printed set is 40 characters.",
-  "etymology_tagging": "`documented` is reserved for etymologies whose analysis is attested in the historical script record. `mnemonic` is used wherever the analysis holds together only because of the simplified glyph. The test is what the analysis rests on, not which script the components happen to be printed in: 红/纸 analysed through 纟, and 课/读 through 讠, stay `documented`, because simplification changed only how an attested component is written. Locked at Band 2 open, 2026-08-30; retroactive pass applied to B1 头 笔 灯 and B3 边 体 炼. Band 4 U1–U6 carry no `mnemonic` cards: every account rests on attested script evidence. U1–U2 state 将 梦 业 选 择 标 实 现 划 闻 响 剧 through the traditional forms 將 夢 業 選 擇 標 實 現 劃 聞 響 劇; U3–U4 do the same for 议 题 论 决 该 应 权 讨 观 争 历 统 丝 绸 遗 产 汉 纪 through 議 題 論 決 該 應 權 討 觀 爭 歷 統 絲 綢 遺 產 漢 紀. 决 stays `documented` although simplification wrote 水 as 冫: the analysis rests on the attested 水 component, not on the modern glyph. U5–U6 keep the same practice: 习 职 经 验 适 简 请 资 are stated through 習 職 經 驗 適 簡 請 資, and 认 识 属 华 侨 异 乡 through 認 識 屬 華 僑 異 鄉. 适 is the sharpest case in these two units — read through 舌 the account would be `mnemonic`, so the card is written through 適 (辶 + 啇) and says plainly that the modern glyph borrows the shape of a different old character. U7–U8 carry no `mnemonic` cards either. U7 states 诗 词 达 艺 术 散 篇 韵 through 詩 詞 達 藝 篇 韻 and the earlier 埶 and 術; 达 and 艺 and 术 are the sharp cases, since read through the modern 大, 乙 and the bare 术 the accounts would be `mnemonic`, so each card is written through the attested form and says so. U8 states 讲 顺 总 结 终 据 辩 顿 through 講 順 總 結 終 據 辯 頓. 其 is `documented` on the borrowing account — the winnowing-basket picture is attested and the modern sense is a recorded loan, not a reading of the simplified glyph.",
+  "etymology_tagging": "`documented` is reserved for etymologies whose analysis is attested in the historical script record. `mnemonic` is used wherever the analysis holds together only because of the simplified glyph. The test is what the analysis rests on, not which script the components happen to be printed in: 红/纸 analysed through 纟, and 课/读 through 讠, stay `documented`, because simplification changed only how an attested component is written. Locked at Band 2 open, 2026-08-30; retroactive pass applied to B1 头 笔 灯 and B3 边 体 炼. Each card's `etymology.kind` is the record of which tag it carries; this note keeps no list. U1–U2 state 将 梦 业 选 择 标 实 现 划 闻 响 剧 through the traditional forms 將 夢 業 選 擇 標 實 現 劃 聞 響 劇; U3–U4 do the same for 议 题 论 决 该 应 权 讨 观 争 历 统 丝 绸 遗 产 汉 纪 through 議 題 論 決 該 應 權 討 觀 爭 歷 統 絲 綢 遺 產 漢 紀. 决 stays `documented` although simplification wrote 水 as 冫: the analysis rests on the attested 水 component, not on the modern glyph. U5–U6 keep the same practice: 习 职 经 验 适 简 请 资 are stated through 習 職 經 驗 適 簡 請 資, and 认 识 属 华 侨 异 乡 through 認 識 屬 華 僑 異 鄉. 适 is the sharpest case in these two units — read through 舌 the account would be `mnemonic`, so the card is written through 適 (辶 + 啇) and says plainly that the modern glyph borrows the shape of a different old character. U7 states 诗 词 达 艺 术 散 篇 韵 through 詩 詞 達 藝 篇 韻 and the earlier 埶 and 術; 达 and 艺 and 术 are the sharp cases, since read through the modern 大, 乙 and the bare 术 the accounts would be `mnemonic`, so each card is written through the attested form and says so. U8 states 讲 顺 总 结 终 据 辩 顿 through 講 順 總 結 終 據 辯 頓. 其 is `documented` on the borrowing account — the winnowing-basket picture is attested and the modern sense is a recorded loan, not a reading of the simplified glyph.",
   "instruction_lexicon": "亚全利句各圈展录快成或找拓拼换数方案正段法着组者背至英解词选遍释钟镜阅难音题指字"
  },
  "bands": [
@@ -822,8 +822,8 @@
          "radical": "扌",
          "etymology": {
           "kind": "mnemonic",
-          "zh": "扌旁。“找工作”在正式的信里常说“求职”或“应聘”。",
-          "en": "Hand radical. In a formal letter 找工作 becomes 求职 or 应聘."
+          "zh": "记一记：左边是“扌”。丢了东西，用手翻一翻，就找到了。",
+          "en": "Memory aid: the left side is the hand. When something is lost, you turn things over by hand until you find it."
          },
          "compounds": [
           {
@@ -986,9 +986,9 @@
          "stroke_count": 7,
          "radical": "曰",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "记一记：“更”好、“更”多、“更”高，都是比原来多一点。",
-          "en": "Remember it in 更好, even better: more than before."
+          "kind": "documented",
+          "zh": "“更”本来说的是改换，读 gēng。今天“更好”“更多”读 gèng，是“比原来还要……”的意思。",
+          "en": "更 first meant to change, read gēng. In 更好 and 更多 it is read gèng and means even more than before."
          },
          "compounds": [
           {
@@ -2913,9 +2913,9 @@
          "stroke_count": 5,
          "radical": "夂",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "记一记：“好处”“到处”读 chù，“相处”读 chǔ。",
-          "en": "Remember: chù in 好处 and 到处, chǔ in 相处, to get along."
+          "kind": "documented",
+          "zh": "“处”从前写作“處”，本来说的是停下来、住下来。“到处”“好处”读 chù，“相处”读 chǔ。",
+          "en": "It used to be written 處 and first meant to stop and stay. Read chù in 到处 and 好处, chǔ in 相处."
          },
          "compounds": [
           {
@@ -3863,9 +3863,9 @@
          "stroke_count": 11,
          "radical": "亻",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "读 jiǎ 是“假的”，读 jià 是“放假”。同一个字，两个读音。",
-          "en": "One character, two readings: jiǎ means fake; jià means holiday (放假)."
+          "kind": "documented",
+          "zh": "“假”左边是“亻”，本来有“借”的意思。“假的”读 jiǎ，“放假”读 jià。",
+          "en": "The left side is 亻, and 假 first had the sense of borrowing. Read jiǎ in 假的 (fake) and jià in 放假 (on holiday)."
          },
          "compounds": [
           {
@@ -4064,8 +4064,8 @@
          "radical": "二",
          "etymology": {
           "kind": "mnemonic",
-          "zh": "记一记：“这些”“那些”“一些”，都说不止一个。",
-          "en": "Remember it in 这些 and 那些: more than one."
+          "zh": "记一记：“些”上面是“此”（这个），下面是“二”：这儿有两个，就是“一些”。",
+          "en": "Memory aid: 此 (this) over 二 (two): there are two here, so there are \"some\"."
          },
          "compounds": [
           {
@@ -4098,9 +4098,9 @@
          "stroke_count": 9,
          "radical": "音",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "耳朵听到的声响。“声音”“音乐”“口音”都用它。",
-          "en": "音 is sound that reaches the ear: 声音 (sound), 音乐 (music), 口音 (accent)."
+          "kind": "documented",
+          "zh": "“音”和“言”本来很像：古人在“言”的口里加一笔，表示发出来的声音。",
+          "en": "音 and 言 (speech) began alike: a stroke added inside the mouth of 言 marks the sound that comes out."
          },
          "compounds": [
           {
@@ -6988,8 +6988,8 @@
          "radical": "母",
          "etymology": {
           "kind": "mnemonic",
-          "zh": "记一记：“每天”“每年”“每个人”，一个也不少。",
-          "en": "Remember it in 每天, every day: not one left out."
+          "zh": "记一记：“每”下面是“母”。妈妈每天、每年都在忙，一天也不少。",
+          "en": "Memory aid: 母 (mother) is at the bottom. Mum is busy every day and every year."
          },
          "compounds": [
           {
@@ -7023,8 +7023,8 @@
          "radical": "工",
          "etymology": {
           "kind": "mnemonic",
-          "zh": "记一记：“差不多”“差一点”读 chà，“差别”读 chā。",
-          "en": "Remember: chà in 差不多, nearly; chā in 差别, difference."
+          "zh": "记一记：“差”上面像“羊”少了一点儿，下面是“工”。“差不多”读 chà，“差别”读 chā。",
+          "en": "Memory aid: the top looks like a 羊 that is not quite complete, over 工. Read chà in 差不多 and chā in 差别."
          },
          "compounds": [
           {
@@ -9987,7 +9987,7 @@
          "stroke_count": 8,
          "radical": "王",
          "etymology": {
-          "kind": "mnemonic",
+          "kind": "documented",
           "zh": "繁体是“現”，左边是“王”（玉）字旁，原来说玉的光亮露出来了，后来有了“出现”“现在”。",
           "en": "现 (traditional 現) has the jade radical: the shine of jade showing, hence 出现 (appear) and 现在 (now)."
          },
@@ -10092,9 +10092,9 @@
          "stroke_count": 6,
          "radical": "彐",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "记一记：“当时”读 dāng，“上当”读 dàng。",
-          "en": "Remember: dāng in 当时, at that time; dàng in 上当, to be fooled."
+          "kind": "documented",
+          "zh": "“当”从前写作“當”，下面是“田”：两块田价值相等，就叫“当”。“当时”读 dāng，“上当”读 dàng。",
+          "en": "It used to be written 當, with 田 (field) at the bottom: two fields of equal worth. Read dāng in 当时 and dàng in 上当."
          },
          "compounds": [
           {
@@ -10127,9 +10127,9 @@
          "stroke_count": 5,
          "radical": "口",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "“古”就是很久以前，如“古代”“古迹”。",
-          "en": "古 means long ago: 古代 (ancient times), 古迹 (historic site)."
+          "kind": "documented",
+          "zh": "“古”上面是“十”，下面是“口”。古人解释：一件事经过十张口传下来，已经很久很久了。",
+          "en": "十 (ten) over 口 (mouth). An old dictionary explains it: a story passed down through ten mouths is very old."
          },
          "compounds": [
           {
@@ -15751,8 +15751,8 @@
          "radical": "讠",
          "etymology": {
           "kind": "mnemonic",
-          "zh": "繁体是“識”。“认识”“知识”的“识”。",
-          "en": "识 (traditional 識) is the 识 of 认识 (know) and 知识 (knowledge)."
+          "zh": "记一记：“识”左边是“讠”，从前写作“識”。开口问清楚，就认识了。",
+          "en": "Memory aid: the left side is speech; it used to be written 識. Ask until it is clear, and then you know."
          },
          "compounds": [
           {
@@ -17770,8 +17770,8 @@
          "radical": "亠",
          "etymology": {
           "kind": "mnemonic",
-          "zh": "记一记：“父亲”“母亲”“亲人”，都是最近的人。",
-          "en": "Remember it in 亲人, family: the people closest to you."
+          "zh": "记一记：“亲”从前写作“親”，右边有“见”。常常见面的人，最亲。",
+          "en": "Memory aid: it used to be written 親, with 见 (see) on the right. The people you see most are the closest."
          },
          "compounds": [
           {
@@ -17864,9 +17864,9 @@
          "stroke_count": 9,
          "radical": "里",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "记一记：“重要”读 zhòng，“重新”读 chóng。",
-          "en": "Remember: zhòng in 重要, important; chóng in 重新, anew."
+          "kind": "documented",
+          "zh": "“重”本来画的是一个人背着一大袋东西，所以有“重”的意思。“重要”读 zhòng，“重新”读 chóng。",
+          "en": "重 first pictured a person carrying a big sack, so it means heavy. Read zhòng in 重要 and chóng in 重新."
          },
          "compounds": [
           {
@@ -18801,8 +18801,8 @@
          "radical": "口",
          "etymology": {
           "kind": "mnemonic",
-          "zh": "一句话说完，打上句号。写得特别好的句子叫“名句”。",
-          "en": "A sentence ends with a full stop (句号). A famous fine line is a 名句."
+          "zh": "记一记：“句”是“勹”包着一个“口”：一口气说完的一段话，就是一句。",
+          "en": "Memory aid: 勹 wraps around 口 (mouth): what you say in one breath is one sentence."
          },
          "compounds": [
           {
@@ -21810,9 +21810,9 @@
          "stroke_count": 10,
          "radical": "冫",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "记一记：“准备”“准时”“标准”，都要做好、做对。",
-          "en": "Remember it in 准备, to get ready, and 准时, on time."
+          "kind": "documented",
+          "zh": "“准”常常和“準”通用。“準”本来说水面很平，平了才能当标准。",
+          "en": "准 stands in for 準, which first described the level surface of water: what is level can serve as a standard."
          },
          "compounds": [
           {
@@ -21875,9 +21875,9 @@
          "stroke_count": 6,
          "radical": "八",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "记一记：“高兴”“兴趣”读 xìng，“兴起”读 xīng。",
-          "en": "Remember: xìng in 高兴 and 兴趣; xīng in 兴起, to rise."
+          "kind": "documented",
+          "zh": "“兴”从前写作“興”，画的是几只手一起抬东西，抬起来就是“兴起”。“高兴”读 xìng，“兴起”读 xīng。",
+          "en": "It used to be written 興, several hands lifting something together: to rise. Read xìng in 高兴 and xīng in 兴起."
          },
          "compounds": [
           {
@@ -21935,9 +21935,9 @@
          "stroke_count": 6,
          "radical": "女",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "“如果”是说“要是”；“例如”是“比如”。",
-          "en": "如果 means \"if\"; 例如 means \"for example\"."
+          "kind": "documented",
+          "zh": "“如”左边是“女”，右边是“口”。古人解释它是“跟着别人的话做”，后来有了“好像”“如果”的意思。",
+          "en": "女 and 口. An old dictionary explains it as following what someone says; later it came to mean \"like\" and \"if\"."
          },
          "compounds": [
           {

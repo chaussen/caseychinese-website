@@ -9,7 +9,7 @@
  "s_tier_policy": {
   "note": "Standard v2 §4.2 / S_Tier_Policy.md. Strict contexts require W or R cumulatively, or S. S = declared pinyin-supported: this unit's vocabulary rows + culture terms + this unit's own poem title/author + unit.s_support + the standing instruction lexicon below. Contexts that are S by construction are exempt from the strict scan: the recite block, character_card.etymology, radical_corner.explain, exercise prompt_zh, review.find_task. S density is measured over character occurrences across strict contexts and capped at the per-band ceiling (B2 35%).",
   "band_2_note": "Band 2 opened on Band 1's 58-character lexicon unchanged and was trimmed at band close, not at band open, per S_Tier_Policy.md. Twenty entries were dropped — 写找拼来给用每上下家里学中文请一到前后面 — on the dead-entry test: each one either was already W or R when Band 2 opened (写 上 下 家 学 中 文 一 面 are Band 1 W; 来 到 给 用 每 里 前 后 are Band 1 backbone R) or became R inside Band 2 without ever reaching a strict context first (找 at U6, 请 at U2), leaving the entry doing no work. 拼 is the only truly dead entry in the Band 1 sense: it occurs solely inside exercises[].prompt_zh, which is S by construction. Nothing was dropped merely for becoming W or R later — 自 己 说 走 话 问 答 听 出 带 all stay, because the units before their recognise row still need them. Band 2 ships 38 characters against Band 1's 58. Round 5 added 指 and 字 (P14); the printed set is 41 characters.",
-  "etymology_tagging": "`documented` is reserved for etymologies whose analysis is attested in the historical script record. `mnemonic` is used wherever the analysis holds together only because of the simplified glyph. The test is what the analysis rests on, not which script the components happen to be printed in: 红/纸 analysed through 纟, and 课/读 through 讠, stay `documented`, because simplification changed only how an attested component is written. Locked at Band 2 open, 2026-08-30; retroactive pass applied to B1 头 笔 灯 and B3 边 体 炼. Band 2's own `mnemonic` cards: 时 点 床 师 (U1–U2), 阴 (U3), 运 动 (U4). U5 and U6 add none — every card in both units rests on attested script evidence, including 买 卖 块 园, whose accounts are stated through the traditional forms 買 賣 塊 園.",
+  "etymology_tagging": "`documented` is reserved for etymologies whose analysis is attested in the historical script record. `mnemonic` is used wherever the analysis holds together only because of the simplified glyph. The test is what the analysis rests on, not which script the components happen to be printed in: 红/纸 analysed through 纟, and 课/读 through 讠, stay `documented`, because simplification changed only how an attested component is written. Locked at Band 2 open, 2026-08-30; retroactive pass applied to B1 头 笔 灯 and B3 边 体 炼. 买 卖 块 园 are stated through the traditional forms 買 賣 塊 園. Each card's `etymology.kind` is the record of which tag it carries; this note keeps no list.",
   "instruction_lexicon": "说读听画圈遍音次出张卡片声跟着回答问题记住课同老师带在走要会录行拓展阅自己校明指字"
  },
  "bands": [
@@ -828,9 +828,9 @@
          "stroke_count": 7,
          "radical": "日",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "“时”左边是“日”，是太阳；右边是“寸”，一寸一寸，是很小的一点点。太阳一寸一寸走过去，走过去的那一点一点，就是时间。",
-          "en": "时 sets 日, the sun, beside 寸, a thumb's width — the smallest thing you can measure with your hand. The sun crosses the sky one small step at a time, and those small steps are what time is made of."
+          "kind": "documented",
+          "zh": "“时”左边是“日”：古人看太阳知道时间。从前写作“時”，右边的“寺”帮着记读音。",
+          "en": "The left side is 日 (sun): people told the time by the sun. It used to be written 時, where 寺 hints at the sound."
          },
          "compounds": [
           {
@@ -898,9 +898,9 @@
          "stroke_count": 9,
          "radical": "灬",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "“点”下面是“灬”，是四点火；上面是“占”，和古音有关。写字的时候，笔一下去，就是一“点”。时间也像钟表上的小刻度，一点一点往前走：八点、九点、十点。",
-          "en": "点 stands 占 over 灬, the four dots that come from 火. Touch the brush to the paper and what you leave is one 点, a dot. The day moves in dots too — eight o'clock, nine o'clock, ten."
+          "kind": "documented",
+          "zh": "“点”从前写作“點”，左边是“黑”：点本来是小小的黑点。下面的“灬”是“黑”留下来的，上面的“占”帮着记读音。",
+          "en": "It used to be written 點, with 黑 (black) on the left: a 点 was first a small black dot. The 灬 is what is left of 黑, and 占 hints at the sound."
          },
          "compounds": [
           {
@@ -6622,8 +6622,8 @@
          "radical": "黑",
          "etymology": {
           "kind": "documented",
-          "zh": "古人解释“黑”是火熏出来的颜色。下面四点就是“火”。",
-          "en": "An early dictionary explains 黑 as the colour smoke leaves. The four dots at the bottom are fire."
+          "zh": "古人解释“黑”是火熏出来的颜色。下面的四点就是“火”。",
+          "en": "An old dictionary explains 黑 as the colour that smoke from a fire leaves. The four dots at the bottom are 火 (fire)."
          },
          "compounds": [
           {
@@ -9636,8 +9636,8 @@
          "radical": "力",
          "etymology": {
           "kind": "mnemonic",
-          "zh": "“动”右边是“力”，画的是一只用力的手臂；左边是“云”。云没有脚，却天天在天上飘动——那是风的力。有力，才动得了。",
-          "en": "动 has 力 on the right, which draws an arm putting out effort, and 云 on the left. Cloud has no feet, yet it moves across the sky every day — that is the force of the wind. Nothing moves until something puts strength behind it."
+          "zh": "记一记：“动”右边是“力”，用力才能动。左边的“云”是简化后的写法，可以想成云在天上飘来飘去。",
+          "en": "Memory aid: 力 (strength) is on the right, and it takes strength to move. The 云 on the left is a simplified shape; picture a drifting cloud."
          },
          "compounds": [
           {
@@ -15988,9 +15988,9 @@
          "stroke_count": 8,
          "radical": "月",
          "etymology": {
-          "kind": "mnemonic",
-          "zh": "记一记：“衣服”两个字常常在一起。看见“服”，就想到身上穿的衣服。",
-          "en": "Remember it with its partner: 衣服, clothes, the things you wear."
+          "kind": "documented",
+          "zh": "“服”本来说的是做事、听从，后来把穿在身上的东西也叫“服”，所以有“衣服”“校服”。",
+          "en": "服 first meant to serve or obey. Later it also came to mean what one wears, as in 衣服 (clothes) and 校服 (school uniform)."
          },
          "compounds": [
           {
