@@ -3721,7 +3721,7 @@ def speak_ican(sb, ib, u):
 
 
 def grammar_box(u):
-    """句型 (stage 2 of the plan, 31 Dec 2026): the unit's sentence pattern with two examples, after the 课文."""
+    """句型 (stage 2 of the plan, 31 Dec 2026): the unit's sentence pattern with two examples, with the end-of-unit summary."""
     g = u['grammar_note']
     rows = ''.join(zh(x.get('zh'), P(x.get('pinyin')), S('body')) for x in g.get('examples') or [])
     return (f'<div class="block b-grammar" id="b{u["unit_number"]}-grammar"><div class="cstart"></div><div class="keepgrp cs-box">'
@@ -3753,6 +3753,9 @@ def render_unit(u):
     while k < len(blocks):
         b = blocks[k]
         t = b.get('type')
+        # the unit's pattern box sits with the end-of-unit summary, so it never pushes an exercise over a page turn
+        if t in ('speaking', 'i_can') and u.get('grammar_note') and not any('b-grammar' in x[:80] for x in out):
+            out.append(grammar_box(u))
         if t == 'speaking' and k + 1 < len(blocks) and blocks[k + 1].get('type') == 'i_can':
             out.append(speak_ican(b, blocks[k + 1], u))
             k += 2
@@ -3762,8 +3765,6 @@ def render_unit(u):
             # .block resets the running 'continued' label; .cend clears it again where the block ends
             flow = ' flow' if t == 'recite' and plan(f'recflow-{n}') == 1 else ''
             out.append(f'<div class="block b-{esc(t)}{flow}" id="b{n}-{esc(t)}"><div class="cstart"></div>' + fn(b, u) + '<div class="cend"></div></div>')
-            if t == 'text' and u.get('grammar_note'):
-                out.append(grammar_box(u))
         k += 1
     out.append('</section>')
     return '\n'.join(out)
