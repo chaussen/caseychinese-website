@@ -2867,7 +2867,9 @@ def ex_body_core(i, n, width, skip=False):
                 # a bracketed note in the answer (一（1笔）) is for the teacher, never traced
                 sp = trace_boxes(re.sub(r'（[^）]*）', '', a or s), width)
             else:
-                sp = answer_boxes(nbox, width, mk(k, len(stems)))
+                # 'boxes': the item fixes how many squares each sentence gets, in place of full rows
+                sp = (boxes(i['boxes'], width, wrap='tz-out') if i.get('boxes')
+                      else answer_boxes(nbox, width, mk(k, len(stems))))
             rows.append(f'<li class="si">{line}{sp}</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_paragraph':
