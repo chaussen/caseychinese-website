@@ -150,6 +150,16 @@
     "B4U7": "感象部",
     "B4U8": "准备张紧容"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "what": "着 is read from B1U5, where the story first needs it (带着), and leaves B2U7 (John, 31 Dec 2026: \"Add 着\").",
+   "added": {
+    "B1U5": "着"
+   },
+   "removed": {
+    "B2U7": "着"
+   }
   }
  ],
  "units": {
@@ -536,6 +546,12 @@
     "character": "道",
     "pinyin": "dào",
     "place": "kept"
+   },
+   {
+    "character": "着",
+    "pinyin": "zhe",
+    "place": "moved from B2U7",
+    "added": "2026-12-31"
    }
   ],
   "B1U6": [
@@ -1197,11 +1213,6 @@
     "character": "舟",
     "pinyin": "zhōu",
     "place": "kept"
-   },
-   {
-    "character": "着",
-    "pinyin": "zhe",
-    "place": "new"
    },
    {
     "character": "情",

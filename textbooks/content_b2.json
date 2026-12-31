@@ -4,7 +4,7 @@
  "progression_ref": "character_progression_v2.json",
  "assumed_prior_recognise": {
   "note": "Book 1 teaches 73 core characters to write and recognise plus 26 extension characters (99 total character cards; updated with U3 promoting 七、八、九 to core and adding 红、黄、蓝 as extension). The character list below is generated from Book 1's recognise_row sets; never hand-edit.",
-  "characters": "们学生国这谁也什么名了谢对他她还都没爷奶外两呢儿哪和哥姐色白黑那颜第想些太字只红左右朵眼睛鼻脚又真洗嘴心身体能目足牙动物它尾巴虫虎蛇兔羊猪鼠袋条常知道菜肉蛋做青饭碗最苹鸡茶就让今筷吧门坐纸教室前板后里本开去关桌椅用进福火乐新岁到夜给烟花每快您闹挂"
+  "characters": "们学生国这谁也什么名了谢对他她还都没爷奶外两呢儿哪和哥姐色白黑那颜第想些太字只红左右朵眼睛鼻脚又真洗嘴心身体能目足牙动物它尾巴虫虎蛇兔羊猪鼠袋条常知道着菜肉蛋做青饭碗最苹鸡茶就让今筷吧门坐纸教室前板后里本开去关桌椅用进福火乐新岁到夜给烟花每快您闹挂"
  },
  "s_tier_policy": {
   "note": "Standard v2 §4.2 / S_Tier_Policy.md. Strict contexts require W or R cumulatively, or S. S = declared pinyin-supported: this unit's vocabulary rows + culture terms + this unit's own poem title/author + unit.s_support + the standing instruction lexicon below. Contexts that are S by construction are exempt from the strict scan: the recite block, character_card.etymology, radical_corner.explain, exercise prompt_zh, review.find_task. S density is measured over character occurrences across strict contexts and capped at the per-band ceiling (B2 35%).",
@@ -26,11 +26,11 @@
       "书上还是有拼音：还没学过的字，都带拼音；学过的字，你自己读。忘了怎么读，就翻到前面找一找。",
       "这一本书里，明明和小红长大了一点。他们上学、出去玩、买东西、过节，还交了新朋友。他们做的事，你差不多都做过。",
       "八首诗都是古人写的，有的写水，有的写山，有的写月亮，最后一首写朋友。大声读上一两遍，慢慢就记住啦。",
-      "读完这一本，你一共会写一百六十个字，会认的字还要多得多；光是这一本，就有一百一十个认读字，每课十到十九个。到时候，你就能自己读懂一小段中文啦。",
+      "读完这一本，你一共会写一百六十个字，会认的字还要多得多；光是这一本，就有一百零九个认读字，每课十到十九个。到时候，你就能自己读懂一小段中文啦。",
       "祝你更上一层楼。准备好了吗？我们读第一课吧！"
      ],
      "paragraphs_pinyin": null,
-     "en": "Hello again — this is your second Chinese book. In Book 1 you learned to write 73 core characters and met 26 extension characters (99 in total). In this book you will write 87 more (10 to 12 per unit), with 3 to 5 extension characters per unit to read and optionally write. This book is longer than the last: Book 1's texts ran to a hundred-odd characters, these run to two hundred and more. You will get through them — you understand more than you did a year ago. There is still pinyin: every character you have not learned yet carries it, and you read the ones you have learned on your own. Mingming and Xiaohong are a little older in this book: they go to school, go out, buy things, keep festivals and make friends. What they do, you have done too. The eight poems are all old ones: one about water, one about mountains, one about the moon, and the last about friendship. Read them aloud, twice over, and they will stay with you. By the end of this book you will write 160 core characters, and this book alone gives you 110 more to know by sight, ten to nineteen a unit — enough to read short Chinese paragraphs on your own! May you climb one storey higher. Now, open Unit 1."
+     "en": "Hello again — this is your second Chinese book. In Book 1 you learned to write 73 core characters and met 26 extension characters (99 in total). In this book you will write 87 more (10 to 12 per unit), with 3 to 5 extension characters per unit to read and optionally write. This book is longer than the last: Book 1's texts ran to a hundred-odd characters, these run to two hundred and more. You will get through them — you understand more than you did a year ago. There is still pinyin: every character you have not learned yet carries it, and you read the ones you have learned on your own. Mingming and Xiaohong are a little older in this book: they go to school, go out, buy things, keep festivals and make friends. What they do, you have done too. The eight poems are all old ones: one about water, one about mountains, one about the moon, and the last about friendship. Read them aloud, twice over, and they will stay with you. By the end of this book you will write 160 core characters, and this book alone gives you 109 more to know by sight, ten to nineteen a unit — enough to read short Chinese paragraphs on your own! May you climb one storey higher. Now, open Unit 1."
     },
     "conventions": [
      {
@@ -41,7 +41,7 @@
      {
       "zh": "认一认",
       "pinyin": "rèn yi rèn",
-      "en": "Know it by sight. Ten to nineteen characters a unit, 110 in the book, each with a word it belongs to. You read these; you do not have to write them. They come back in later units for you to read again."
+      "en": "Know it by sight. Ten to nineteen characters a unit, 109 in the book, each with a word it belongs to. You read these; you do not have to write them. They come back in later units for you to read again."
      },
      {
       "zh": "诵读",
@@ -382,6 +382,7 @@
      "诗",
      "诵",
      "部",
+     "零",
      "首"
     ],
     "instruction_page": {
@@ -19684,7 +19685,6 @@
        "recognise_row": [
         "咸",
         "舟",
-        "着",
         "情",
         "啊",
         "笼",
@@ -19716,13 +19716,6 @@
          "word": "舟",
          "word_pinyin": "zhōu",
          "word_en": "a boat (the older word)"
-        },
-        {
-         "character": "着",
-         "pinyin": "zhe",
-         "word": "写着",
-         "word_pinyin": "xiězhe",
-         "word_en": "to have (words) written on it"
         },
         {
          "character": "情",
@@ -22519,7 +22512,6 @@
        "recognise_chars": [
         "咸",
         "舟",
-        "着",
         "情",
         "啊",
         "笼",
@@ -22561,7 +22553,6 @@
        "recognise_pinyin": [
         "xián",
         "zhōu",
-        "zhe",
         "qíng",
         "a",
         "lóng",
@@ -26994,14 +26985,6 @@
       },
       {
        "n": 80,
-       "character": "着",
-       "pinyin": "zhe",
-       "word": "写着",
-       "word_pinyin": "xiězhe",
-       "unit": 7
-      },
-      {
-       "n": 81,
        "character": "情",
        "pinyin": "qíng",
        "word": "情",
@@ -27009,7 +26992,7 @@
        "unit": 7
       },
       {
-       "n": 82,
+       "n": 81,
        "character": "啊",
        "pinyin": "a",
        "word": "啊",
@@ -27017,7 +27000,7 @@
        "unit": 7
       },
       {
-       "n": 83,
+       "n": 82,
        "character": "笼",
        "pinyin": "lóng",
        "word": "灯笼",
@@ -27025,7 +27008,7 @@
        "unit": 7
       },
       {
-       "n": 84,
+       "n": 83,
        "character": "发",
        "pinyin": "fā",
        "word": "发",
@@ -27033,7 +27016,7 @@
        "unit": 7
       },
       {
-       "n": 85,
+       "n": 84,
        "character": "与",
        "pinyin": "yǔ",
        "word": "与",
@@ -27041,7 +27024,7 @@
        "unit": 7
       },
       {
-       "n": 86,
+       "n": 85,
        "character": "阳",
        "pinyin": "yáng",
        "word": "阳历",
@@ -27049,7 +27032,7 @@
        "unit": 7
       },
       {
-       "n": 87,
+       "n": 86,
        "character": "猜",
        "pinyin": "cāi",
        "word": "猜一猜",
@@ -27057,7 +27040,7 @@
        "unit": 7
       },
       {
-       "n": 88,
+       "n": 87,
        "character": "或",
        "pinyin": "huò",
        "word": "或者",
@@ -27065,7 +27048,7 @@
        "unit": 7
       },
       {
-       "n": 89,
+       "n": 88,
        "character": "孩",
        "pinyin": "hái",
        "word": "小孩",
@@ -27073,7 +27056,7 @@
        "unit": 7
       },
       {
-       "n": 90,
+       "n": 89,
        "character": "初",
        "pinyin": "chū",
        "word": "初一",
@@ -27081,7 +27064,7 @@
        "unit": 7
       },
       {
-       "n": 91,
+       "n": 90,
        "character": "团",
        "pinyin": "tuán",
        "word": "团圆",
@@ -27089,7 +27072,7 @@
        "unit": 7
       },
       {
-       "n": 92,
+       "n": 91,
        "character": "思",
        "pinyin": "sī",
        "word": "思",
@@ -27097,7 +27080,7 @@
        "unit": 7
       },
       {
-       "n": 93,
+       "n": 92,
        "character": "甜",
        "pinyin": "tián",
        "word": "甜",
@@ -27105,7 +27088,7 @@
        "unit": 7
       },
       {
-       "n": 94,
+       "n": 93,
        "character": "粽",
        "pinyin": "zòng",
        "word": "粽子",
@@ -27113,7 +27096,7 @@
        "unit": 7
       },
       {
-       "n": 95,
+       "n": 94,
        "character": "船",
        "pinyin": "chuán",
        "word": "船",
@@ -27121,7 +27104,7 @@
        "unit": 7
       },
       {
-       "n": 96,
+       "n": 95,
        "character": "饼",
        "pinyin": "bǐng",
        "word": "饼",
@@ -27129,7 +27112,7 @@
        "unit": 7
       },
       {
-       "n": 97,
+       "n": 96,
        "character": "玩",
        "pinyin": "wán",
        "word": "一起玩",
@@ -27137,7 +27120,7 @@
        "unit": 8
       },
       {
-       "n": 98,
+       "n": 97,
        "character": "自",
        "pinyin": "zì",
        "word": "自己",
@@ -27145,7 +27128,7 @@
        "unit": 8
       },
       {
-       "n": 99,
+       "n": 98,
        "character": "己",
        "pinyin": "jǐ",
        "word": "自己",
@@ -27153,7 +27136,7 @@
        "unit": 8
       },
       {
-       "n": 100,
+       "n": 99,
        "character": "工",
        "pinyin": "gōng",
        "word": "工作",
@@ -27161,7 +27144,7 @@
        "unit": 8
       },
       {
-       "n": 101,
+       "n": 100,
        "character": "作",
        "pinyin": "zuò",
        "word": "工作",
@@ -27169,7 +27152,7 @@
        "unit": 8
       },
       {
-       "n": 102,
+       "n": 101,
        "character": "之",
        "pinyin": "zhī",
        "word": "之间",
@@ -27177,7 +27160,7 @@
        "unit": 8
       },
       {
-       "n": 103,
+       "n": 102,
        "character": "间",
        "pinyin": "jiān",
        "word": "之间",
@@ -27185,7 +27168,7 @@
        "unit": 8
       },
       {
-       "n": 104,
+       "n": 103,
        "character": "卡",
        "pinyin": "kǎ",
        "word": "生日卡",
@@ -27193,7 +27176,7 @@
        "unit": 8
       },
       {
-       "n": 105,
+       "n": 104,
        "character": "接",
        "pinyin": "jiē",
        "word": "接球",
@@ -27201,7 +27184,7 @@
        "unit": 8
       },
       {
-       "n": 106,
+       "n": 105,
        "character": "介",
        "pinyin": "jiè",
        "word": "介绍",
@@ -27209,7 +27192,7 @@
        "unit": 8
       },
       {
-       "n": 107,
+       "n": 106,
        "character": "绍",
        "pinyin": "shào",
        "word": "介绍",
@@ -27217,7 +27200,7 @@
        "unit": 8
       },
       {
-       "n": 108,
+       "n": 107,
        "character": "助",
        "pinyin": "zhù",
        "word": "帮助",
@@ -27225,7 +27208,7 @@
        "unit": 8
       },
       {
-       "n": 109,
+       "n": 108,
        "character": "帮",
        "pinyin": "bāng",
        "word": "帮",
@@ -27233,7 +27216,7 @@
        "unit": 8
       },
       {
-       "n": 110,
+       "n": 109,
        "character": "聪",
        "pinyin": "cōng",
        "word": "聪明",
@@ -33363,7 +33346,7 @@
       "core_W": 87,
       "extension_W": 33,
       "band_W_total": 120,
-      "recognise_R": 110,
+      "recognise_R": 109,
       "vocabulary_rows": 501,
       "distinct_W_cumulative_end_of_band": 219,
       "s_support_declared": 429
@@ -33544,7 +33527,6 @@
         "贵",
         "咸",
         "舟",
-        "着",
         "情",
         "啊",
         "笼",
@@ -33656,7 +33638,6 @@
         "guì",
         "xián",
         "zhōu",
-        "zhe",
         "qíng",
         "a",
         "lóng",
@@ -34508,8 +34489,8 @@
          "en": "I can describe a friend: how tall they are, what they can do and what we do together."
         },
         {
-         "zh": "我认得这一本书里的一百一十个认读字。",
-         "en": "I can read this book's 110 recognition characters."
+         "zh": "我认得这一本书里的一百零九个认读字。",
+         "en": "I can read this book's 109 recognition characters."
         },
         {
          "zh": "我会写这一本书的八十七个必写字；做了拓展的，还会多三十三个。",
