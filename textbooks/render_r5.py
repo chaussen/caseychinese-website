@@ -331,7 +331,11 @@ def word_tiles(rec):
         first = next(c for c in cs if c['word'] == w)
         out.append(f'<div class="sightcard wordtile"><div class="char">{han(w, first.get("word_pinyin"))}</div>'
                    f'<div class="pinyin" lang="zh-Latn-pinyin">{esc(first.get("word_pinyin", ""))}</div>'
-                   f'<div class="en">{esc(first.get("word_en", ""))}</div></div>')
+                   f'<div class="en">{esc(first.get("word_en", ""))}</div>'
+                   # a character whose own reading the word does not show (two readings, or a light tone) gets it under the word
+                   + ''.join(f'<div class="en">{han(c["character"])} {esc(c["pinyin"])}</div>' for c in cs
+                             if c.get('pinyin') and c['pinyin'].lower() not in first.get('word_pinyin', '').lower())
+                   + '</div>')
     return out
 
 
@@ -800,9 +804,11 @@ def render_test(b):
             out.append(table(['拼音', 'English', '汉字'], [[esc(w['answer_pinyin']), esc(w['en']), '＿' * 2 * len(w['answer'])] for w in q['words']]))
         elif k == 'write_sentences':
             for j, c in enumerate(q['cues'], 1):
-                # Books 3 and 4 print no Pinyin lines, so their cue prints in characters
-                cue = h('p', f'({j}) ' + esc(c['pinyin']), 'py') if c.get('pinyin') else h('p', f'({j}) ' + han(c['zh']))
-                out.append(cue + p(c['en'], 'en') + '<div class="wline"></div>')
+                # the cue never prints in characters, which would give the answer away; Books 3 and 4 have no
+                # Pinyin lines, so their cue is the English alone
+                cue = (h('p', f'({j}) ' + esc(c['pinyin']), 'py') + p(c['en'], 'en') if c.get('pinyin')
+                       else p(f'({j}) ' + c['en'], 'en'))
+                out.append(cue + '<div class="wline"></div>')
         out.append('</div>')
     return '\n'.join(out)
 
