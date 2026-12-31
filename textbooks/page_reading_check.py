@@ -171,6 +171,7 @@ def check(book, path, show=None):
                 notes = [c['etymology']['zh'] for c in b.get('cards') or [] if (c.get('etymology') or {}).get('zh')]
                 if b.get('radical_corner'):
                     notes.append(b['radical_corner'].get('explain_zh') or '')
+                    notes.append((b['radical_corner'].get('also') or {}).get('explain_zh') or '')
                 for z in notes:
                     k = re.sub(r'\s+', '', z)[:14]
                     if k and k in text:

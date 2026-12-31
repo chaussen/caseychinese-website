@@ -1638,7 +1638,7 @@ def measure():
             add(f'panel-rg{n}', W('full'), read_only_panel(v3_sight(u), n) if is_v3(u) else recog_panel(sight_cards(cc), n))
         ext = B.get('extension') or {}
         if ext.get('radical_corner'):
-            add(f'panel-rc{n}', W('full'), radical_corner(ext['radical_corner'], n))
+            add(f'panel-rc{n}', W('full'), radical_corners(ext['radical_corner'], n))
         if 'speaking' in B and 'i_can' in B:
             add(f'spk{n}c', W('col'), speak_card(B['speaking'], u, f'spk{n}c'))
             add(f'ican{n}c', W('col'), ican_box(B['i_can'], f'ican{n}c'))
@@ -2032,15 +2032,17 @@ def sight_row(chars):
 
 def b_chars(b, u):
     cards = b.get('cards') or []
+    rc = next((x.get('radical_corner') for x in u['blocks'] if x['type'] == 'extension'), None)     # core, not 拓展
+    corner = radical_corners(rc, u['unit_number']) if rc else ''
     if is_v3(u):
         n = u['unit_number']
         sub = subhead('必写字', FURN_PY['必写字'], 'Characters to write', f'sw{n}')
         cs = next((x.get('cards') or [] for x in u['blocks'] if x['type'] == 'extension'), [])
         more = (f'<div class="wmore">{subhead("拓展字", FURN_PY["拓展字"], "Going further", f"sm{n}")}<div class="chbox wm-x">{write_more(cs)}</div></div>' if cs else '')
         return (card_grid(cards, b.get('anchor'), head=header('characters_core', kept=False) + sub, bkey=(n, 'characters_core'))
-                + read_only_panel(v3_sight(u), n) + more)
+                + read_only_panel(v3_sight(u), n) + corner + more)
     return card_grid(cards, b.get('anchor'), head=header('characters_core', kept=False), bkey=(u['unit_number'], 'characters_core'),
-                     extra=recog_panel(sight_cards(b), u['unit_number']))
+                     extra=recog_panel(sight_cards(b), u['unit_number']) + corner)
 
 
 def b_vocab(b, u):
@@ -3465,10 +3467,15 @@ def b_home(b, u):
             f'</tr></thead><tbody>{rows}</tbody></table>')
 
 
-def radical_corner(rc, n):
+def radical_corners(rc, n):
+    """The unit's corner, and a second one where it has one (radical_corner.also)."""
+    return radical_corner(rc, n) + (radical_corner(rc['also'], n, '-also') if rc.get('also') else '')
+
+
+def radical_corner(rc, n, suffix=''):
     """Radical corner (L18): one full-width panel on a fixed sub-grid: picture and radical at the left,
     the explanation and the family chips (four to a row, fixed width) at the right."""
-    spot = ''.join(fig(p) for p in imgs(n, 'extension', lambda e: e['anchor'].startswith('radical corner')))
+    spot = ''.join(fig(p) for p in ([] if suffix else imgs(n, 'extension', lambda e: e['anchor'].startswith('radical corner'))))
     fam = ''.join(f'<span class="fchip">{hz(x.get("character"), "fc-g", beside=x.get("pinyin"))}<span class="fc-py" lang="zh-Latn-pinyin">{esc(x.get("pinyin"))}</span>'
                   f'<span class="fc-en" lang="en-AU">{esc(x.get("meaning_en"))}</span></span>' for x in rc.get('family') or [])
     radc = (f'<span class="radc{" top" if rc.get("radical") in TOP_RADICALS else ""}">'
@@ -3477,7 +3484,7 @@ def radical_corner(rc, n):
     explain = '' if S('ruby') else zh(rc.get('explain_zh'), None, S('body') - 2)      # Books 1-2: English only
     lab = f'<div class="rc-lab">{furn("部首")} <span lang="en-AU">Radical corner</span></div>'
     bar = subhead('部首', FURN_PY['部首'], 'Radical corner', f'sb{n}') if v3_now() else ''
-    return (bar + f'<div class="radcell" id="rc{n}">{"" if bar else lab}'
+    return (bar + f'<div class="radcell{" chbox" if v3_now() else ""}" id="rc{n}{suffix}">{"" if bar else lab}'
             f'<table class="rc-t"><tr><td class="rc-spot">{spot}</td><td class="rc-rad">{radc}</td>'
             '<td class="rc-txt">' + explain + en(rc.get('explain_en'), 'en-s')
             + f'<div class="fam">{fam}</div></td></tr></table></div>')
@@ -3491,17 +3498,12 @@ def b_extension(b, u):
     out = []
     v3 = is_v3(u)
     cards = [] if v3 else b.get('cards') or []        # V3: they stand in 会认字
-    rc = b.get('radical_corner')
     head = header('extension', kept=False)
     if cards:
-        out.append(card_grid(cards, None, cls='ext-cards', head=head, bkey=(n, 'extension'),
-                             extra=radical_corner(rc, n) if rc else ''))
+        out.append(card_grid(cards, None, cls='ext-cards', head=head, bkey=(n, 'extension')))
     else:
         # a reading too long for one page with its questions opens on a left page: the questions then face it
         out.append('<div class="xr-left">' + keep(head) + '</div>' if (b.get('reading') or {}).get('facing') else keep(head))
-        if rc:
-            h = radical_corner(rc, n)
-            out.append(h.replace('class="radcell"', 'class="radcell chbox"', 1) if v3 else h)
     rd = b.get('reading')
     if rd and v3:
         out.append(reading_page(b, n))

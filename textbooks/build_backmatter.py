@@ -128,11 +128,12 @@ def strict_strings(u):
                     walk(v, k)
             if b['type'] == 'extension':
                 rc = b.get('radical_corner')
-                if rc:
+                while rc:
                     for k, v in rc.items():
-                        if k in ('explain_zh', 'explain_en'):
+                        if k in ('explain_zh', 'explain_en', 'also'):
                             continue
                         walk(v, k)
+                    rc = rc.get('also')
                 walk(b.get('reading') or {}, 'reading')
                 walk(b.get('writing_task') or {}, 'writing_task')
             continue
@@ -442,9 +443,9 @@ poems = [{"unit": u['unit_number'], "title_zh": blk(u, 'recite')['title_zh'],
           "lines": len(blk(u, 'recite')['lines']),
           "gloss_signed_off": blk(u, 'recite')['gloss_signed_off']} for u in units]
 
-radicals = [{"unit": u['unit_number'], "radical": blk(u, 'extension')['radical_corner']['radical'],
-             "family": [f['character'] for f in blk(u, 'extension')['radical_corner']['family']]}
-            for u in units if 'radical_corner' in blk(u, 'extension')]
+radicals = [{"unit": u['unit_number'], "radical": rc['radical'], "family": [f['character'] for f in rc['family']]}
+            for u in units if 'radical_corner' in blk(u, 'extension')
+            for rc in (blk(u, 'extension')['radical_corner'], blk(u, 'extension')['radical_corner'].get('also')) if rc]
 # Band 4 carries no radical_corner (R2-XB policy, Round 2: radical-family framing is
 # below the cohort's level at Band 4 — see qa-protocol / Oracle v1.3 D3 register note).
 # radicals is therefore [] for band 4; appendix['radical_corners'] is an honest empty list.

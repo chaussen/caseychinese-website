@@ -726,6 +726,19 @@ def render_home(b):
         out.append(p(pc['note_zh']) + p(pc.get('note_en', ''), 'en'))
     return '\n'.join(out)
 
+def render_radical(rc):
+    """部首: printed with the unit's characters, not under 拓展; a second corner where the unit has one."""
+    out = [h('h3', '部首 / Radical')]
+    out.append(f'<div class="radical">{radical_html(rc.get("radical",""), en=True)}</div>')
+    out.append((zh_block(rc.get('explain_zh','')) if notes_zh() else '') + p(rc.get('explain_en',''), 'en'))
+    fam = rc.get('family', [])
+    if fam:
+        out.append('<div class="small">' + ' · '.join(f'<span>{both(x.get("character",""), x.get("pinyin",""))}</span> {esc(x.get("meaning_en",""))}' for x in fam) + '</div>')
+    if rc.get('also'):
+        out.append(render_radical(rc['also']))
+    return '\n'.join(out)
+
+
 def render_extension(b):
     out = [h('h2', '拓展 / Extension')]
     cards = b.get('cards', [])
@@ -737,14 +750,6 @@ def render_extension(b):
             out.extend(card_detail(c))
             out.append('</div>')
         out.append('</div>')
-    rc = b.get('radical_corner')
-    if rc:
-        out.append(h('h3', '部首 / Radical'))
-        out.append(f'<div class="radical">{radical_html(rc.get("radical",""), en=True)}</div>')
-        out.append((zh_block(rc.get('explain_zh','')) if notes_zh() else '') + p(rc.get('explain_en',''), 'en'))
-        fam = rc.get('family', [])
-        if fam:
-            out.append('<div class="small">' + ' · '.join(f'<span>{both(x.get("character",""), x.get("pinyin",""))}</span> {esc(x.get("meaning_en",""))}' for x in fam) + '</div>')
     rd = b.get('reading')
     if rd:
         out.append(h('h3', '拓展阅读 · ' + esc(rd.get('title_zh','')) + (f' <span class="en">{esc(rd["title_en"])}</span>' if rd.get('title_en') else '')))
@@ -831,6 +836,9 @@ def render_unit(u, band_no):
         fn = RENDERERS.get(b.get('type'))
         if fn:
             out.append(f'<div class="block {esc(b.get("type"))}">' + fn(b) + '</div>')
+            rc = next((x.get('radical_corner') for x in u['blocks'] if x['type'] == 'extension'), None)
+            if b.get('type') == 'characters_core' and rc:
+                out.append('<div class="block radical-core">' + render_radical(rc) + '</div>')
             if b.get('type') == 'text' and u.get('grammar_note'):
                 out.append(render_grammar(u['grammar_note']))
     out.append('</section>')
