@@ -2699,8 +2699,10 @@ def ex_body_core(i, n, width, skip=False):
         out.append(pairing_table(i, n, width))
     elif kind == 'listen_answer' and i.get('tick_each'):
         # one choice a question: every question has its own row of names to tick
+        # the column of names states its width: with Pinyin it is measured without its ruby and runs off the page
+        wide = (f' style="width:{round(sum(label_mm(o, st) + 8 for o in opts), 1)}mm"' if S('ruby') else '')
         out.append('<table class="tft tick3">' + ''.join(
-            f'<tr class="tf"><td class="tf-s">{zh(q, qpy_, st, cls="sub", lead=subn(k + 1))}</td><td class="tfbox">'
+            f'<tr class="tf"><td class="tf-s">{zh(q, qpy_, st, cls="sub", lead=subn(k + 1))}</td><td class="tfbox"{wide}>'
             + ''.join(tick() + zh(o, opy[j] if j < len(opy) else None, st, cls='hz', tag='span') + ' ' for j, o in enumerate(opts)) + '</td></tr>'
             for k, (q, qpy_) in enumerate(zip(i['questions_zh'], i.get('questions_pinyin') or [None] * 9))) + '</table>')
     elif kind == 'listen_answer':
@@ -6188,7 +6190,7 @@ def fill_plan(max_rounds=60, only=None):
     front, done, given = _front_pages(), {}, set()
     seeds = plan_seeds()
     todo = {n: dict(seeds.get(str(n), {})) for n in units}
-    for turn in range(7):
+    for turn in range(31):     # each round plans one unit again; six rounds left splits in a longer book
         with ctx.Pool(min(4, len(todo), os.cpu_count() or 4)) as pool:
             jobs = [pool.apply_async(_plan_one, (n, max_rounds, sd)) for n, sd in sorted(todo.items(), reverse=True)]
             for j in jobs:
@@ -6206,7 +6208,7 @@ def fill_plan(max_rounds=60, only=None):
             keep_ = [x for x, k in tn if (pg + 1 + k) % 2 == 1 and x not in given]
             # --save-units of the first units: they start the book, so their pages are known and the same pass applies
             lead = G.get('SAVE_UNITS') and sorted(done) == list(range(1, len(done) + 1))
-            if keep_ and (not only or lead) and turn < 6:
+            if keep_ and (not only or lead) and turn < 30:
                 given.update(keep_)
                 pins = {k: 1 for k in p if k.startswith('pin-')} | {'pin-' + x: 1 for x in keep_}
                 todo[n] = dict(seeds.get(str(n), {})) | pins | {'nosplit-' + k[4:]: 1 for k in pins}
