@@ -214,7 +214,7 @@ FURN_PY = {'听说': 'tīngshuō', '读写': 'dúxiě', '拓展': 'tuòzhǎn', '
            '目录': 'mùlù', '附录': 'fùlù', '词语索引': 'cíyǔ suǒyǐn', '同族字': 'tóngzú zì', '篇名': 'piānmíng',
            '会写的字（核心）': 'huì xiě de zì (héxīn)', '会写的字（拓展）': 'huì xiě de zì (tuòzhǎn)', '会认的字': 'huì rèn de zì',
            '怎么用这本书': 'zěnme yòng zhè běn shū', '亲爱的同学': "qīn'ài de tóngxué", '认识一下': 'rènshi yíxià',
-           '必写字': 'bì xiě zì', '会认字': 'huì rèn zì', '拓展字': 'tuòzhǎn zì', '自己写': 'zìjǐ xiě',
+           '必写字': 'bì xiě zì', '会认字': 'huì rèn zì', '拓展字': 'tuòzhǎn zì', '拓展写': 'tuòzhǎn xiě', '自己写': 'zìjǐ xiě',
            '闯关小挑战': 'chuǎngguān xiǎo tiǎozhàn', '例子': 'lìzi', '名字': 'míngzi', '中文课本': 'Zhōngwén kèběn', '第一册': 'dì-yī cè', '第二册': 'dì-èr cè', '启蒙': 'qǐméng', '初级': 'chūjí'}
 
 
@@ -1643,7 +1643,7 @@ def measure():
                 add(f'{t}{n}', W('full'), BLOCKS[t](b, u))
         cc = B.get('characters_core') or {}
         if sight_cards(cc):
-            add(f'panel-rg{n}', W('full'), read_only_panel(v3_sight(u), n) if is_v3(u) else recog_panel(sight_cards(cc), n))
+            add(f'panel-rg{n}', W('full'), read_only_panel(sight_cards(cc), n) if is_v3(u) else recog_panel(sight_cards(cc), n))
         ext = B.get('extension') or {}
         if ext.get('radical_corner'):
             add(f'panel-rc{n}', W('full'), radical_corners(ext['radical_corner'], n))
@@ -1907,15 +1907,6 @@ def sight_cards(b):
     return b.get('recognise_cards') or [dict(character=c, pinyin=G['READING'].get(c, '')) for c in b.get('recognise_row') or []]
 
 
-def v3_sight(u):
-    """会认字 of a V3 unit: the characters read only, then the ones the writing table gives a 选做写 card (they stand in
-    extension.cards): everyone reads them, so they stand with the others and carry no mark (John, 30 Dec 2026)."""
-    B = {b['type']: b for b in u['blocks']}
-    return sight_cards(B['characters_core']) + [
-        dict(character=c['character'], pinyin=c['pinyin'], meaning_en=c.get('short_en') or c['meaning_en'], words=c['compounds'][:2])
-        for c in (B.get('extension') or {}).get('cards') or []]
-
-
 def recog_panel(rec, n=0):
     """认一认 (round 10): one card a character in rows of equal cards, at most eight a row (11-16 cards make two
     rows, the second at most one short), the character with its reading over it, then a word it is met in."""
@@ -1967,18 +1958,24 @@ def read_only_panel(rec, n=0):
                    for k, r in enumerate((rows[:cut], rows[cut:])) if r)
 
 
-def write_more(cs, mm=STEP):
-    """拓展字: a line for each character to write in 拓展: the character in print, its reading, a word, and its strokes one at a
-    time. The one look of a 拓展字, under 会认字 and under a reading."""
+def write_more(cs, mm=STEP, in_sight=False):
+    """拓展字: a line for each character to write in 拓展: the character, its reading, a word, and its strokes one at a time.
+    in_sight: the lines that close 会认字. Everyone reads these characters, so this is the only place they stand there: no
+    frame, the character drawn like its neighbours, both its words, and the tag says that only the writing is 拓展."""
     out = []
     for c in cs:
-        w = (c.get('compounds') or [dict(word=c.get('word'), pinyin=c.get('word_pinyin'), meaning_en=c.get('word_en'))])[0]
-        out.append(f'<tr><td class="wm-c">{hz(c["character"], "", 20, beside=c["pinyin"])}</td>'
+        ws = c.get('compounds') or [dict(word=c.get('word'), pinyin=c.get('word_pinyin'), meaning_en=c.get('word_en'))]
+        w = ws[0]
+        first = stroke_plain(c['character'], 12.0) if in_sight else hz(c['character'], '', 20, beside=c['pinyin'])
+        tag = f'<div class="wm-t"><span class="badge-ch">{tag2("拓展写")}</span></div>' if in_sight else ''
+        two = ''.join(f'<div>{hz(x["word"], "wm-w", 10.5, beside=x["pinyin"])} <span class="wm-wp" lang="zh-Latn-pinyin">{esc(x["pinyin"])}</span>'
+                      f' <span class="wm-e" lang="en-AU">{esc(x.get("meaning_en"))}</span></div>' for x in ws[1:2]) if in_sight else ''
+        out.append(f'<tr><td class="wm-c">{first}</td>'
                    f'<td class="wm-b"><span class="wm-p" lang="zh-Latn-pinyin">{esc(c["pinyin"])}</span> <span class="wm-m" lang="en-AU">{esc(re.sub(r"^[(]in [^)]*[)] ", "", c.get("short_en") or c["meaning_en"]))}</span>'
-                   f'</td><td class="wm-d">{hz(w["word"], "wm-w", 10.5, beside=w["pinyin"])} <span class="wm-wp" lang="zh-Latn-pinyin">{esc(w["pinyin"])}</span>'
-                   + (f' <span class="wm-e" lang="en-AU">{esc(c["word_en"])}</span>' if c.get('word_en') else '') + '</td>'
+                   f'{tag}</td><td class="wm-d">{hz(w["word"], "wm-w", 10.5, beside=w["pinyin"])} <span class="wm-wp" lang="zh-Latn-pinyin">{esc(w["pinyin"])}</span>'
+                   + (f' <span class="wm-e" lang="en-AU">{esc(c.get("word_en") or w.get("meaning_en"))}</span>' if c.get('word_en') or in_sight else '') + two + '</td>'
                    f'<td class="wm-s">{stroke_steps(c["character"], mm)}</td></tr>')
-    return f'<table class="wm">{"".join(out)}</table>'
+    return f'<table class="wm{" wm-in" if in_sight else ""}">{"".join(out)}</table>'
 
 
 def reading_page(b, n):
@@ -2046,9 +2043,9 @@ def b_chars(b, u):
         n = u['unit_number']
         sub = subhead('必写字', FURN_PY['必写字'], 'Characters to write', f'sw{n}')
         cs = next((x.get('cards') or [] for x in u['blocks'] if x['type'] == 'extension'), [])
-        more = (f'<div class="wmore">{subhead("拓展字", FURN_PY["拓展字"], "Going further", f"sm{n}")}<div class="chbox wm-x">{write_more(cs)}</div></div>' if cs else '')
+        more = f'<div class="wmore" id="wm{n}">{write_more(cs, 6.2, in_sight=True)}</div>' if cs else ''
         return (card_grid(cards, b.get('anchor'), head=header('characters_core', kept=False) + sub, bkey=(n, 'characters_core'))
-                + read_only_panel(v3_sight(u), n) + corner + more)
+                + read_only_panel(sight_cards(b), n) + more + corner)
     return card_grid(cards, b.get('anchor'), head=header('characters_core', kept=False), bkey=(u['unit_number'], 'characters_core'),
                      extra=recog_panel(sight_cards(b), u['unit_number']) + corner)
 
@@ -3093,7 +3090,11 @@ def ex_body_core(i, n, width, skip=False):
             toks = [t for t in re.findall(r"[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü']{3,}", G['IMAGES'][pid]['anchor'])
                     if not t.isascii()]
             txt = [json.dumps(p.get('zh'), ensure_ascii=False) for p in pss]
-            home.setdefault(next((k for k, t in enumerate(txt) if any(x in t for x in toks)), 0), []).append(pid)
+            word = G['IMAGES'][pid].get('panel_word')
+            hit = next((k for k, t in enumerate(txt) if (word in t if word else any(x in t for x in toks))), None)
+            if hit is None and len(pss) > 1:
+                sys.exit(f'U{n}Q{i["n"]}: picture {pid} matches no panel; give its manifest entry a panel_word')
+            home.setdefault(hit or 0, []).append(pid)
         out.append(passage_panels(i, n, home))
         qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
         ans = as_list(i.get('answer'))
@@ -4676,7 +4677,8 @@ svg.rkp { display: block; }
 .rk-hint .ic-s { width: 2.8mm; height: 2.8mm; color: %(ac)s; vertical-align: -.4mm; margin-right: .6mm; }
 .rbow { float: right; font: 8.5pt/1.9 %(ENB)s; color: %(soft)s; } .rbow-b { white-space: nowrap; } .rbow-b i { display: inline-block; width: 1mm; height: 2mm; }
 .wmore { margin-top: 1.5mm; break-inside: avoid; page-break-inside: avoid; }
-.wm-x { padding: .9mm 2.5mm .7mm; }
+table.wm-in td.wm-c { width: 14mm; } table.wm-in td.wm-b { width: 30mm; } table.wm-in td.wm-d { width: 41mm; } table.wm-in td { border-top: .3mm solid #D5E3E0; padding: .5mm 0; }
+.wm-t { margin-top: .4mm; }
 table.wm { width: 100%%; border-collapse: collapse; } .wm td { padding: .1mm 0; vertical-align: middle; line-height: 1.1; }
 td.wm-c { width: 9mm; } td.wm-b { width: 32mm; padding-right: 1mm; } td.wm-d { width: 25mm; } .wm-p { font: bold 10pt %(PY)s; color: %(ink)s; } .wm-m { font: 8pt %(ENB)s; } .wm-wp { font: 8.5pt %(PY)s; color: %(soft)s; } .wm-e { font: 8pt %(ENB)s; color: %(soft)s; } .xr-strip td.wm-b { width: 20mm; } .xr-strip td.wm-d { width: 45mm; }
 td.wm-s { line-height: 0; } svg.stp { background: #fff; border: .4pt solid #A9CFCA; margin-right: -.4pt; }

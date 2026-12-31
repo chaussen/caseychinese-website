@@ -9203,7 +9203,8 @@
           "huángsè",
           "lǜsè",
           "lánsè"
-         ]
+         ],
+         "needs_sight_of": 12
         },
         {
          "kind": "write_sentence",
@@ -16450,7 +16451,8 @@
          ],
          "example_pinyin": [
           "Xiǎogǒu huì pǎo, bú huì fēi."
-         ]
+         ],
+         "needs_sight_of": 14
         },
         {
          "n": 16,
@@ -19655,7 +19657,7 @@
          "label_zh": "客人要什么",
          "prompt_zh": "听老师读，圈一圈：客人要什么？",
          "prompt_pinyin": "Tīng lǎoshī dú, quān yi quān: kèrén yào shénme?",
-         "prompt_en": "At the café. A customer orders from the menu in item 16. Listen and circle the three things the customer wants.",
+         "prompt_en": "At the café. A customer orders. Listen and circle the three things the customer wants.",
          "script_zh": [
           "阿姨，您好！我要一碗牛肉面，还要一份饺子。",
           "我要喝茶。谢谢！"
@@ -20274,7 +20276,7 @@
          "label_zh": "排一排",
          "prompt_zh": "排一排，写 1、2、3、4：在饭店，你说什么？",
          "prompt_pinyin": "Pái yi pái, xiě 1, 2, 3, 4: Zài fàndiàn, nǐ shuō shénme?",
-         "prompt_en": "At the café. Number the cards to make what a customer says. Then read it aloud, as the customer in item 5 did.",
+         "prompt_en": "At the café. Number the cards to make what a customer says. Then read it aloud, as if you were the customer.",
          "stem_zh": [
           [
            "我",
@@ -20346,7 +20348,8 @@
          ],
          "example_pinyin": [
           "Wǒ yào liǎng gè bāozi."
-         ]
+         ],
+         "needs_sight_of": 16
         },
         {
          "kind": "write_sentence",
