@@ -10,6 +10,7 @@ move a page break in bookN/plan_seeds.json, then render again.
 """
 import logging
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,8 +25,9 @@ def broken(facts):
 
 
 def apart(facts):
-    """(item, source) for each exercise that must see an earlier one (needs_sight_of) and starts where it cannot: not on
-    the page where the source ends, nor on the page facing it (an even page and the odd page after it)."""
+    """(item, source) for each exercise that names another (第N题) and starts where its reader cannot see it: not on the
+    page where that one ends, nor on the page facing it (an even page and the odd page after it). An item whose reader
+    need not see it says why (ref_apart: own_work, the child's own card or drawing; printed_here)."""
     pages = {}
     for p, f in enumerate(facts, 1):
         for i in f['ids']:
@@ -34,12 +36,41 @@ def apart(facts):
     for u in R.G['BD']['units']:
         for b in u['blocks']:
             for i in b['items'] if b['type'] == 'exercises' else []:
-                if not i.get('needs_sight_of'):
+                named = [_cn(m) for m in re.findall(r'第([一二三四五六七八九十]+)题', i.get('prompt_zh') or '')]
+                if i.get('ref_apart') in ('own_work', 'printed_here'):
                     continue
-                x, s = (f'x{u["unit_number"]}-{k}' for k in (i['n'], i['needs_sight_of']))
-                a, c = pages.get(s), pages.get(x)
-                if not a or not c or not (a[-1] == c[0] or a[-1] // 2 == c[0] // 2):
-                    out.append((f'{x} p{c and c[0]}', f'{s} p{a and a[-1]}'))
+                for src in named:
+                    x, s = (f'x{u["unit_number"]}-{k}' for k in (i['n'], src))
+                    a, c = pages.get(s), pages.get(x)
+                    if src != i['n'] and (not a or not c or not (a[-1] == c[0] or a[-1] // 2 == c[0] // 2)):
+                        out.append((f'{x} p{c and c[0]}', f'{s} p{a and a[-1]}'))
+    return out
+
+
+def _cn(s):
+    digits = '零一二三四五六七八九十'
+    a, t, c = s.partition('十')
+    return (digits.index(a) if a else 1) * 10 + (digits.index(c) if c else 0) if t else digits.index(s)
+
+
+def spills(doc):
+    """(page, class, mm, text) for text in a table cell that runs past the cell's edge, into its neighbour."""
+    from weasyprint.formatting_structure import boxes as B
+
+    def walk(box):
+        yield box
+        for c in getattr(box, 'children', ()) or ():
+            yield from walk(c)
+    out = []
+    for p, page in enumerate(doc.pages, 1):
+        for cell in walk(page._page_box):
+            if isinstance(cell, B.TableCellBox):
+                right = cell.border_box_x() + cell.border_width()
+                over = [(t.position_x + t.width - right, t.text) for t in walk(cell) if isinstance(t, B.TextBox) and t.text.strip()]
+                worst, text = max(over, default=(0, ''))
+                if worst > 3.8:                       # 1 mm
+                    el = cell.element
+                    out.append((p, el.get('class') if el is not None else None, round(worst * 25.4 / 96, 1), text[:30]))
     return out
 
 
@@ -63,8 +94,11 @@ def main(argv):
     parted = apart(R.page_facts(doc))
     for x, s in parted:
         print(f'  FAIL {x} has to be seen beside {s}')
-    print(f'page_turn_check: {len(bad) + len(split) + len(parted)} failure(s)')
-    return 1 if bad or split or parted else 0
+    over = spills(doc)
+    for p, cls, mm, text in over:
+        print(f'  FAIL p{p}: {text!r} runs {mm} mm out of its cell ({cls})')
+    print(f'page_turn_check: {len(bad) + len(split) + len(parted) + len(over)} failure(s)')
+    return 1 if bad or split or parted or over else 0
 
 
 if __name__ == '__main__':

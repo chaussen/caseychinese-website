@@ -36,6 +36,18 @@ def main():
         seen += 1
         if not w.get('cells') and have < need:           # a hand-set 'cells' count is a decision already made
             bad.append(f'w{n}: {have} squares, the frame needs about {need}')
+    # within one item, frames printed alike get the same number of squares
+    for ol in root.xpath('//div[contains(@class,"kind-write_sentence")]//ol'):
+        ids = ol.xpath('ancestor::div[starts-with(@id,"x")][1]/@id')
+        n, q = (int(x) for x in ids[0][1:].split('-')[:2])
+        item = next(i for x in units[n - 1]['blocks'] if x['type'] == 'exercises' for i in x['items'] if i['n'] == q)
+        room = {}
+        for stem, li in zip(item.get('stem_zh') or [], ol.xpath('./li[contains(@class,"si")]')):
+            if sq(li) and not li.xpath('.//*[contains(@class,"tz-trace")]'):
+                room.setdefault(stem, set()).add(sq(li))
+        for stem, got in room.items():
+            if len(got) > 1:
+                bad.append(f'{ids[0]}: the frame {stem} gets {sorted(got)} squares')
     for b in bad:
         print('FAIL', b)
     print(f'writing_space_check: {seen} writing places, {len(bad)} failure(s)')

@@ -1438,7 +1438,7 @@
          "word": "对不起",
          "word_pinyin": "duìbuqǐ",
          "word_en": "sorry",
-         "meaning_en": "right; (in 对不起) sorry",
+         "meaning_en": "right, correct",
          "words": [
           {
            "word": "对不起",
@@ -1715,7 +1715,7 @@
          "hint_en": "讠, speech, is on the left."
         },
         "对": {
-         "meaning_en": "right; (in 对不起) sorry",
+         "meaning_en": "right, correct",
          "words": [
           {
            "word": "对不起",
@@ -3115,7 +3115,8 @@
          "purpose": "SP",
          "skill": "听说",
          "follows": 23,
-         "response_ui": "oral"
+         "response_ui": "oral",
+         "ref_apart": "own_work"
         },
         {
          "n": 25,
@@ -5971,7 +5972,8 @@
             "没有",
             "有，住在小红家"
            ],
-           "key": "有，住在小红家"
+           "key": "有，住在小红家",
+           "answers_both": true
           },
           {
            "by": "tick",
@@ -6272,7 +6274,8 @@
          "stream": "core",
          "purpose": "SI",
          "skill": "听说",
-         "response_ui": "oral"
+         "response_ui": "oral",
+         "ref_apart": "own_work"
         },
         {
          "n": 24,
@@ -8816,7 +8819,7 @@
          "stream": "core",
          "purpose": "UL",
          "skill": "听说",
-         "response_ui": "tick",
+         "response_ui": "mixed",
          "must_write": [
           "八",
           "四",
@@ -9204,8 +9207,7 @@
           "huángsè",
           "lǜsè",
           "lánsè"
-         ],
-         "needs_sight_of": 12
+         ]
         },
         {
          "kind": "write_sentence",
@@ -9403,7 +9405,7 @@
          "label_zh": "我们的颜色",
          "prompt_zh": "说一说：想一想第十七题里的话，你们学校的校服是什么颜色的？在中国吉利不吉利？",
          "prompt_pinyin": "Shuō yi shuō: xiǎng yi xiǎng dì-shíqī tí lǐ de huà, nǐmen xuéxiào de xiàofú shì shénme yánsè de? Zài Zhōngguó jílì bu jílì?",
-         "prompt_en": "Say what colours your school uniform (or your team) is. Would they be lucky in China? (The reason may be in English.)",
+         "prompt_en": "Think of the sentences in item 17. Say what colours your school uniform (or your team) is. Would they be lucky in China? (The reason may be in English.)",
          "stem_zh": [
           "我们的校服是＿色和＿色的。",
           "在中国，＿色很吉利。"
@@ -9460,7 +9462,7 @@
          "stream": "L",
          "purpose": "UR",
          "skill": "读写",
-         "response_ui": "tick",
+         "response_ui": "mixed",
          "reply": [
           {
            "by": "write",
@@ -13057,7 +13059,8 @@
          ],
          "example_pinyin": [
           "Wǒ de shǒu dà, nǐ de shǒu xiǎo."
-         ]
+         ],
+         "ref_apart": "own_work"
         },
         {
          "n": 20,
@@ -16496,8 +16499,7 @@
          ],
          "example_pinyin": [
           "Xiǎogǒu huì pǎo, bú huì fēi."
-         ],
-         "needs_sight_of": 14
+         ]
         },
         {
          "n": 16,
@@ -16512,7 +16514,8 @@
           "明明的狗，尾巴是什么样的？",
           "明明常常带着谁到外面走一走？",
           "鸟儿会做什么？",
-          "虫子是不是动物？小红说什么？"
+          "虫子是不是动物？",
+          "小红说什么？"
          ],
          "questions_pinyin": [
           "Wáng lǎoshī jiā yǒu shénme dòngwù?",
@@ -16520,7 +16523,8 @@
           "Míngming de gǒu, wěiba shì shénmeyàng de?",
           "Míngming chángcháng dàizhe shéi dào wàimiàn zǒu yi zǒu?",
           "Niǎor huì zuò shénme?",
-          "Chóngzi shì bu shì dòngwù? Xiǎohóng shuō shénme?"
+          "Chóngzi shì bu shì dòngwù?",
+          "Xiǎohóng shuō shénme?"
          ],
          "answer": [
           "王老师家有两只小鸟。",
@@ -16528,7 +16532,8 @@
           "明明的狗，尾巴很长。",
           "明明带着狗到外面走一走。",
           "鸟儿会叫，也会飞。",
-          "是。小红说：“虫子也是动物！”"
+          "虫子是动物。",
+          "小红说：“虫子也是动物！”"
          ],
          "answer_note": {
           "zh": "明明：猫、狗；王老师：小鸟；小红：鱼、虫子。",
@@ -16591,6 +16596,15 @@
             "不是"
            ],
            "key": "是"
+          },
+          {
+           "by": "tick",
+           "options": [
+            "虫子也是动物！",
+            "虫子不是动物！",
+            "我不知道。"
+           ],
+           "key": "虫子也是动物！"
           }
          ]
         },
@@ -16704,7 +16718,8 @@
             "三条：都是黑的",
             "两条：一条绿的，一条黑的"
            ],
-           "key": "两条：一条绿的，一条黑的"
+           "key": "两条：一条绿的，一条黑的",
+           "answers_both": true
           },
           {
            "by": "tick",
@@ -20074,7 +20089,8 @@
             "两个人都喝茶",
             "明明喝水，小红喝牛奶"
            ],
-           "key": "明明喝水，小红喝牛奶"
+           "key": "明明喝水，小红喝牛奶",
+           "answers_both": true
           },
           {
            "by": "tick",
@@ -20177,7 +20193,7 @@
          "stream": "L",
          "purpose": "UR",
          "skill": "读写",
-         "response_ui": "tick",
+         "response_ui": "mixed",
          "pinyin_ok": true,
          "reply": [
           {
@@ -20204,7 +20220,8 @@
             "It means “I don’t like them”: he wants other food.",
             "It means “I’m full”: a polite way to say no more."
            ],
-           "key": "It means “I’m full”: a polite way to say no more."
+           "key": "It means “I’m full”: a polite way to say no more.",
+           "answers_both": true
           }
          ],
          "must_write": [
@@ -20223,7 +20240,7 @@
          "prompt_en": "Read the menu, then tick and write.",
          "passages": [
           {
-           "label_zh": "菜单　吃的",
+           "label_zh": "吃的",
            "zh": [
             "米饭",
             "牛肉面",
@@ -20264,7 +20281,7 @@
          "stream": "core",
          "purpose": "UR",
          "skill": "读写",
-         "response_ui": "tick",
+         "response_ui": "mixed",
          "pinyin_ok": true,
          "reply": [
           {
@@ -20292,7 +20309,8 @@
          ],
          "must_write": [
           "六"
-         ]
+         ],
+         "passages_title_zh": "菜单"
         },
         {
          "n": 17,
@@ -20409,8 +20427,7 @@
          ],
          "example_pinyin": [
           "Wǒ yào liǎng gè bāozi."
-         ],
-         "needs_sight_of": 16
+         ]
         },
         {
          "kind": "write_sentence",
@@ -20592,7 +20609,7 @@
          "label_zh": "在饭店",
          "prompt_zh": "演一演：三个人演“在饭店”，用上第十九题写的话。每个客人点两样吃的、一样喝的，再说一句“我不要……，谢谢。”服务员把客人点的东西再说一遍。",
          "prompt_pinyin": "Yǎn yi yǎn: sān gè rén yǎn “zài fàndiàn”, yòng shàng dì-shíjiǔ tí xiě de huà. Měi gè kèrén diǎn liǎng yàng chī de, yí yàng hē de, zài shuō yí jù “wǒ búyào ……, xièxie.” Fúwùyuán bǎ kèrén diǎn de dōngxi zài shuō yí biàn.",
-         "prompt_en": "The café. In threes: one server and two customers, with the menu from item 16. Using the sentences from item 19, each customer orders two foods and one drink (可乐 kělè is on the menu too: a loan word, said not written) and politely says no to one thing. The server then repeats the order with the numbers.",
+         "prompt_en": "The café. In threes: one server and two customers. Using the sentences from item 19, each customer orders two foods and one drink and politely says no to one thing. The server then repeats the order with the numbers.",
          "stem_zh": [
           "你好！请坐。你们吃什么？",
           "请给我＿＿，还要＿＿。",
@@ -20621,7 +20638,30 @@
          "purpose": "SP",
          "skill": "听说",
          "follows": 19,
-         "response_ui": "oral"
+         "response_ui": "oral",
+         "bank_zh": [
+          "米饭",
+          "牛肉面",
+          "青菜包",
+          "饺子",
+          "青菜",
+          "水",
+          "牛奶",
+          "茶",
+          "可乐"
+         ],
+         "bank_pinyin": [
+          "mǐfàn",
+          "niúròumiàn",
+          "qīngcàibāo",
+          "jiǎozi",
+          "qīngcài",
+          "shuǐ",
+          "niúnǎi",
+          "chá",
+          "kělè"
+         ],
+         "ref_apart": "own_work"
         },
         {
          "n": 26,
@@ -24040,7 +24080,8 @@
             "不对"
            ]
           }
-         ]
+         ],
+         "ref_apart": "own_work"
         },
         {
          "n": 25,
@@ -24075,7 +24116,8 @@
          "purpose": "SP",
          "skill": "听说",
          "follows": 20,
-         "response_ui": "oral"
+         "response_ui": "oral",
+         "ref_apart": "own_work"
         }
        ],
        "sections": [
@@ -27033,19 +27075,22 @@
          "stem_pinyin": "Míngming:　Chūnjié kuài dào le! Xīngqīliù, wǒ wàipó hé āyí dōu lái wǒ jiā, nǐ yě lái ba! Wǒmen yìqǐ bāo jiǎozi, guà dēnglong, hǎo bu hǎo? Wǒ jiā mén shàng yǒu hóng chūnlián, hěn hǎo zhǎo.　Xiǎohóng",
          "questions_zh": [
           "小红请明明哪天来？",
-          "那天小红家是不是很热闹？谁会来？",
+          "那天小红家是不是很热闹？",
+          "谁会来？",
           "他们一起做什么？",
           "小红家门上有什么？"
          ],
          "questions_pinyin": [
           "Xiǎohóng qǐng Míngming nǎ tiān lái?",
-          "Nà tiān Xiǎohóng jiā shì bu shì hěn rènao? Shéi huì lái?",
+          "Nà tiān Xiǎohóng jiā shì bu shì hěn rènao?",
+          "Shéi huì lái?",
           "Tāmen yìqǐ zuò shénme?",
           "Xiǎohóng jiā mén shàng yǒu shénme?"
          ],
          "answer": [
           "星期六。",
-          "是，小红的外婆和阿姨都来，明明也来。",
+          "是。",
+          "小红的外婆和阿姨都来，明明也来。",
           "他们一起包饺子、挂灯笼。",
           "有红春联。"
          ],
@@ -27067,6 +27112,14 @@
             "星期一"
            ],
            "key": "星期六"
+          },
+          {
+           "by": "tick",
+           "options": [
+            "是",
+            "不是"
+           ],
+           "key": "是"
           },
           {
            "by": "tick",
@@ -27417,7 +27470,8 @@
          "skill": "听说",
          "follows": 14,
          "response_ui": "oral",
-         "extend": "open_role"
+         "extend": "open_role",
+         "ref_apart": "printed_here"
         },
         {
          "n": 24,
@@ -27481,7 +27535,8 @@
          "purpose": "SP",
          "skill": "听说",
          "follows": 20,
-         "response_ui": "oral"
+         "response_ui": "oral",
+         "ref_apart": "own_work"
         },
         {
          "n": 26,

@@ -2526,7 +2526,7 @@ def _li_mm(h, w):
 
 # How a task is answered (John, 31 Dec 2026): oral = said, pointed to or acted; the others name the mark the
 # child makes. answer_check.py holds each kind to its modes and the instruction to the matching verb.
-VALID_RESPONSE_UI = ('none', 'oral', 'blank', 'trace', 'grid', 'circle', 'tick', 'line', 'letter', 'number', 'draw', 'colour')
+VALID_RESPONSE_UI = ('mixed', 'none', 'oral', 'blank', 'trace', 'grid', 'circle', 'tick', 'line', 'letter', 'number', 'draw', 'colour')
 
 
 def resolve_response_ui(item, default='grid'):
@@ -2931,7 +2931,8 @@ def ex_body_core(i, n, width, skip=False):
             a = ans[k] if k < len(ans) and isinstance(ans[k], str) else s
             if G['BOOK'] == 1:          # a bracketed note in an answer is not written
                 a = re.sub(r'（[^）]*）', '', a)
-            nbox = hanlen(a) + 1      # answer read for length only
+            same = [x for j, x in enumerate(ans) if j < len(stems) and stems[j] == s and isinstance(x, str)]
+            nbox = max([hanlen(a)] + [hanlen(re.sub(r'（[^）]*）', '', x)) for x in same]) + 1      # answers read for length only
             if k == 0 and i.get('model_first'):          # the model is read, never copied: no grid under it
                 rows.append('<li class="si si-model">' + zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1)
                                                             + f'<span class="mdl">{tag2("例子")}</span>') + '</li>')
@@ -3274,17 +3275,19 @@ def passage_panels(i, n, pics=None):
     lists = len(pss) == 2 and all(len(x) >= 3 and max(map(hanlen, x)) <= 12 for x in ls)      # a menu: its two lists side by side
     # round 10: three or more short notices (the zoo's signs) stand two to a row
     short_ = len(pss) >= 3 and all(sum(hanlen(t) for t in x) <= 42 for x in ls) and not pics
+    title = i.get('passages_title_zh')
     for k, ps in enumerate(pss):
         lab = ps.get('label_zh') or ''
         paras = ps.get('zh') if isinstance(ps.get('zh'), list) else [ps.get('zh') or '']
         pic = ''.join(fig(p, 'ex-pic') for p in (pics or {}).get(k, []))
         out.append('<div class="passage">' + pic + (f'<p class="pslab">{hz(lab, size=S("stem"))}</p>' if lab else '')
                    + ''.join(zh_lines(x, None, S('stem'), cls='para') for x in paras) + '<div class="clear"></div></div>')
+    head = f'<p class="pslab pstitle">{hz(title, size=S("stem"))}</p>' if title else ''
     if short_:
-        return '<table class="menu2">' + ''.join('<tr>' + ''.join(f'<td>{x}</td>' for x in out[k:k + 2]) + '</tr>' for k in range(0, len(out), 2)) + '</table>'
+        return head + '<table class="menu2">' + ''.join('<tr>' + ''.join(f'<td>{x}</td>' for x in out[k:k + 2]) + '</tr>' for k in range(0, len(out), 2)) + '</table>'
     if lists:
-        return '<table class="menu2"><tr>' + ''.join(f'<td>{x}</td>' for x in out) + '</tr></table>'
-    return ''.join(out)
+        return head + '<table class="menu2"><tr>' + ''.join(f'<td>{x}</td>' for x in out) + '</tr></table>'
+    return head + ''.join(out)
 
 
 # The content fields each kind prints itself; ex_body_core() prints any other the item has as a plain list, so no
@@ -4665,8 +4668,9 @@ table.rkgrid { width: 100%%; border-collapse: collapse; table-layout: fixed; }
 tr.rkr { break-inside: avoid; page-break-inside: avoid; border-bottom: .5pt solid %(rule)s; } table.rkgrid tr.rkr:last-child { border-bottom: none; }
 td.rk { padding: .8mm 1.5mm .9mm 0; vertical-align: top; }
 table.rk-t { border-collapse: collapse; width: 100%%; }
-.rk-t td { padding: 0; vertical-align: middle; } td.rk-g { width: 17mm; }
+.rk-t td { padding: 0; vertical-align: middle; } td.rk-g { width: 15.2mm; }
 svg.rkp { display: block; }
+.pstitle { text-align: center; margin: 0 0 .8mm; }
 .rk-p { font: bold 11pt/1.1 %(PY)s; color: %(ad)s; }
 .rk-m .nw, .rk-m .hz { white-space: nowrap; } .rk-m { font: 8.5pt/1.15 %(ENB)s; color: %(ink)s; }
 .rk-w { line-height: 1.08; margin-top: .3mm; }
@@ -4677,10 +4681,10 @@ svg.rkp { display: block; }
 .rk-hint .ic-s { width: 2.8mm; height: 2.8mm; color: %(ac)s; vertical-align: -.4mm; margin-right: .6mm; }
 .rbow { float: right; font: 8.5pt/1.9 %(ENB)s; color: %(soft)s; } .rbow-b { white-space: nowrap; } .rbow-b i { display: inline-block; width: 1mm; height: 2mm; }
 .wmore { margin-top: 1.5mm; break-inside: avoid; page-break-inside: avoid; }
-table.wm-in td.wm-c { width: 14mm; } table.wm-in td.wm-b { width: 30mm; } table.wm-in td.wm-d { width: 41mm; } table.wm-in td { border-top: .3mm solid #D5E3E0; padding: .5mm 0; }
+table.wm-in td.wm-c { width: 14mm; } table.wm-in td.wm-b { width: 30mm; } table.wm-in td.wm-d { width: 39mm; } table.wm-in td { border-top: .3mm solid #D5E3E0; padding: .5mm 0; }
 .wm-t { margin-top: .4mm; }
 table.wm { width: 100%%; border-collapse: collapse; } .wm td { padding: .1mm 0; vertical-align: middle; line-height: 1.1; }
-td.wm-c { width: 9mm; } td.wm-b { width: 32mm; padding-right: 1mm; } td.wm-d { width: 25mm; } .wm-p { font: bold 10pt %(PY)s; color: %(ink)s; } .wm-m { font: 8pt %(ENB)s; } .wm-wp { font: 8.5pt %(PY)s; color: %(soft)s; } .wm-e { font: 8pt %(ENB)s; color: %(soft)s; } .xr-strip td.wm-b { width: 20mm; } .xr-strip td.wm-d { width: 45mm; }
+td.wm-c { width: 9mm; } td.wm-b { width: 32mm; padding-right: 1mm; } td.wm-d { width: 25mm; padding-right: 2mm; } .wm-p { font: bold 10pt %(PY)s; color: %(ink)s; } .wm-m { font: 8pt %(ENB)s; } .wm-wp { font: 8.5pt %(PY)s; color: %(soft)s; } .wm-e { font: 8pt %(ENB)s; color: %(soft)s; } .xr-strip td.wm-b { width: 20mm; } .xr-strip td.wm-d { width: 45mm; }
 td.wm-s { line-height: 0; } svg.stp { background: #fff; border: .4pt solid #A9CFCA; margin-right: -.4pt; }
 .badge-ch, .mdl { display: inline-block; border-radius: 1.5mm; padding: 0 1.8mm; font: bold %(label)spt/1.5 %(HEI)s; text-indent: 0; margin-right: 1.5mm; vertical-align: 1mm; white-space: nowrap; }
 .badge-ch { color: #fff; background: #1F6B63; }

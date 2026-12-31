@@ -15,6 +15,9 @@
   A8  one place to write: a sentence frame with squares is written whole in them (整句写在格子里), and no
       instruction asks to complete a line and then copy it out
   A9  a reading (passages) carries no Pinyin of its own: the page prints readings, so one typed in prints twice
+  A10 response_ui is "mixed" exactly when reply[] holds more than one way of answering
+  A11 a line with two question marks has choices marked as answering both (reply.answers_both)
+  A12 the English prompt names the same other items as the Chinese one (item N / 第N题)
 """
 import json
 import os
@@ -22,16 +25,22 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MODES = {'listen_point': ('oral', 'circle', 'colour'), 'listen_answer': ('oral', 'tick', 'line', 'number', 'blank'),
+MODES = {'listen_point': ('oral', 'circle', 'colour'), 'listen_answer': ('oral', 'tick', 'line', 'number', 'blank', 'mixed'),
          'match': ('line',), 'find_radical': ('circle',), 'true_false': ('tick',), 'fill_blank': ('blank',),
          'choose': ('circle', 'letter', 'blank'), 'reorder': ('number', 'letter'), 'write_sentence': ('grid', 'trace'),
          'write_paragraph': ('grid',), 'draw_label': ('draw',), 'translate': ('oral',), 'ask_answer': ('oral', 'draw'),
-         'speak': ('oral', 'draw'), 'read_answer': ('tick', 'blank')}
+         'speak': ('oral', 'draw'), 'read_answer': ('tick', 'blank', 'mixed')}
 VERB = {'circle': '圈', 'tick': '勾', 'line': '连', 'letter': '字母|写 A', 'blank': '写|填|抄', 'number': '写',
-        'grid': '写', 'trace': '描', 'draw': '画|填|记|涂|标', 'colour': '涂', 'oral': '.'}
+        'grid': '写', 'trace': '描', 'draw': '画|填|记|涂|标', 'colour': '涂', 'oral': '.', 'mixed': '勾'}
 REASONS = ('new_text', 'own_words', 'open_role')
 HEAD = {'听': '听', '说': '说|问|演|猜', '读': '读', '写': '写|描|填', '问': '问', '画': '画', '演': '演', '比': '比'}
 HAN = re.compile(r'[\u4e00-\u9fff]')
+CN = '零一二三四五六七八九十'
+
+
+def cn(s):
+    a, t, c = s.partition('十')
+    return (CN.index(a) if a else 1) * 10 + (CN.index(c) if c else 0) if t else CN.index(s)
 
 
 def check(doc):
@@ -51,6 +60,18 @@ def check(doc):
                 bad('A1', f'{kind} answered by {ui!r}')
             elif not re.search(VERB[ui], z):
                 bad('A2', f'{ui} but the instruction does not say so: {z}')
+            ways = {r.get('by') for r in i.get('reply') or []}
+            if (ui == 'mixed') != (len(ways) > 1):
+                bad('A10', f'answered by {sorted(ways)}, declared {ui!r}')
+            if ui == 'mixed' and 'write' in ways and '写' not in z:
+                bad('A2', f'some answers are written and the instruction does not say so: {z}')
+            for q, r in zip(i.get('questions_zh') or [], i.get('reply') or []):
+                if q.count('？') > 1 and not r.get('answers_both'):
+                    bad('A11', f'two questions, one set of choices: {q}')
+            named = {cn(m) for m in re.findall(r'第([一二三四五六七八九十]+)题', z)}
+            english = {int(m) for m in re.findall(r'items? (\d+)', i.get('prompt_en') or '')}
+            if named != english:
+                bad('A12', f'Chinese names items {sorted(named)}, English {sorted(english)}')
             if '选一选' in z:
                 bad('A2', f'选一选 names no action: {z}')
             if kind == 'read_answer' or i.get('reply'):
@@ -137,6 +158,9 @@ def selftest():
     assert 'A5' in codes(lambda i, ex: i(1, 7).update(stream='L'))
     assert 'A6' in codes(lambda i, ex: ex(1)['sections'][0].update(zh='写一写'))
     assert 'A7' in codes(lambda i, ex: i(4, 23).update(prompt_zh='画一个小怪物。'))
+    assert 'A10' in codes(lambda i, ex: i(6, 16).update(response_ui='tick'))
+    assert 'A11' in codes(lambda i, ex: i(5, 16)['questions_zh'].__setitem__(5, '虫子是不是动物？小红说什么？'))
+    assert 'A12' in codes(lambda i, ex: i(3, 18).update(prompt_en='Say it.'))
     print('selftest ok')
 
 
