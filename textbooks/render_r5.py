@@ -544,7 +544,10 @@ def render_exercises(b):
         label = i.get('label_zh') or KIND_ZH.get(i.get('kind', ''), i.get('kind', ''))
         # John, 31 Dec 2026: no 听说 / 读写 label on a student's page; the teacher copy keeps it
         skill = f' · <span class="skill">{esc(skill_of(i))}</span>' if TEACHER[0] else ''
-        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)} · {esc(level_zh(i, items, bool(heads)))}{skill}</div>')
+        # a student sees one level word, 拓展; 必学 is the default and prints nothing (John, 29 Dec 2026)
+        lv = level_zh(i, items, bool(heads))
+        level = f' · {esc(lv)}' if lv == '拓展' or TEACHER[0] else ''
+        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)}{level}{skill}</div>')
         out.append(zh_block(i.get('prompt_zh',''), i.get('prompt_pinyin')) + p(i.get('prompt_en',''), 'en'))
         if i.get('must_write') and TEACHER[0]:
             # writing table V3: what the child writes from memory; the rest may be copied or written in Pinyin
