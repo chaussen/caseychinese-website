@@ -224,6 +224,16 @@ def radical_name(glyph, character=None):
     return {'zh': e['zh'], 'pinyin': e['pinyin'], 'en': e['en'], **(e.get('by_character') or {}).get(character or '', {})}
 
 
+def corner_name(glyph, family):
+    """The name over a radical corner or an index row, which stands for its whole family: a X字旁 whose family also
+    holds characters with the part elsewhere (口: 叫, but 名 and 右) is called X字部."""
+    nm = radical_name(glyph)
+    if nm and nm['zh'].endswith('字旁') and any(
+            c != glyph and radical_name(glyph, c)['zh'] != nm['zh'] for c in family):
+        nm = dict(nm, zh=nm['zh'][:-1] + '部', pinyin=nm['pinyin'].replace('páng', 'bù'))
+    return nm
+
+
 if __name__ == '__main__':
     import sys
     for s in sys.argv[1:]:

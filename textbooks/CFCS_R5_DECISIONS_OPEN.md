@@ -435,3 +435,14 @@ For John to confirm or change:
 - **Added:** B1U1 exercise 25 (吗 questions, spoken); B1U8 exercises 26 to 28 (looking back); an example on seven writing tasks. Nothing cut.
 - **Not taken from the rewrite:** tasks that need new pictures; tracing 拓展字 with blank squares (table V3: 选做 has no blank squares); a second 看拼音，写汉字 in each unit (every unit test has one); judging wrong sentences; one monster drawing.
 
+
+## 31 Dec 2026: Gemini's review of ac66a20 (O87) — choices and checks below UNSIGNED
+
+- **One place to write:** a sentence frame with squares under it prints its gaps as ……, never a second line; five tasks no longer say "complete, then copy out".
+- **Never broken over pages:** a 拓展 box and a sentence-writing exercise stay whole; no exercise runs over a page turn (the planner no longer lets one through to save space). Book 1 goes from 219 to 226 pages.
+- **Changed check, needs signing:** `design/page_turn_check.py` also fails a 拓展 box or writing exercise on two pages.
+- **New rules, need signing:** `answer_check.py` A8 (one place to write) and A9 (no typed Pinyin in a reading). `design/item_fields_check.py` reads the dotted gaps.
+- **拓展:** no core task moved. Each unit already ends with a new reading and a new writing task. One spoken role play added under the reading in Units 1, 2, 3, 4 and 7.
+- **Radicals:** a corner or index row whose family holds the part in another position says 字部 (口字部); 名 and 右 say 口字底.
+- **Not changed:** 黄 蓝 绿 数 stay in 会认字 (John, 30 Dec: everyone reads them; their strokes are under 拓展字 on the next page); 口字旁 on 叫 and 吃 is right; the section heading over U4 exercises 18 to 20 is right.
+- **Still open:** 着 is used in three Book 1 units and scheduled at B2U7; a change to the recognise schedule is John's to sign.

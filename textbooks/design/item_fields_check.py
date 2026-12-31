@@ -134,6 +134,10 @@ def check(book, path):
                                 and 'design' in os.path.basename(path)):
                             pick = i.get('options' if k == 'stem_zh' else 'options_pinyin') or []
                             s = s.replace('＿＿', '（' + ' / '.join(pick) + '）') if pick else s
+                        # a frame with squares under it prints its gaps as …… (printed book; render_design.framed)
+                        if (i.get('response_ui') == 'grid' and k in ('stem_zh', 'stem_pinyin') and '看拼音' not in i.get('prompt_zh', '')
+                                and 'design' in os.path.basename(path)):
+                            s = re.sub('[＿_]+', '……', s)
                         if s.strip():
                             n += 1
                             if not (T.has_py(s) if py else T.has(s)):

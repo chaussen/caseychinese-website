@@ -12,6 +12,9 @@
   A5  拓展 (stream "L") states why it asks more than the core: new_text, own_words or open_role
   A6  no heading names an action that no exercise under it asks for
   A7  no 怪物 on a student page
+  A8  one place to write: a sentence frame with squares is written whole in them (整句写在格子里), and no
+      instruction asks to complete a line and then copy it out
+  A9  a reading (passages) carries no Pinyin of its own: the page prints readings, so one typed in prints twice
 """
 import json
 import os
@@ -67,6 +70,15 @@ def check(doc):
                         bad('A3', f'reply mode {r.get("by")!r}')
             if re.search('照例子|照样子|第一[个句]是例子', z) and not i.get('example_zh'):
                 bad('A4', f'no example_zh: {z}')
+            framed = isinstance(i.get('stem_zh'), list) and any('＿' in s or '……' in s for s in i['stem_zh'] if isinstance(s, str))
+            if kind == 'write_sentence' and ui == 'grid' and framed and '整句写在格子里' not in z and '看拼音' not in z:
+                bad('A8', f'a frame with squares, and no word that the sentence goes in them: {z}')
+            if re.search('抄写一遍|再抄', z):
+                bad('A8', f'asks for the sentence twice: {z}')
+            for psg in i.get('passages') or []:
+                for line in psg.get('zh') or []:
+                    if re.search('[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]', line):
+                        bad('A9', f'Pinyin typed into a reading: {line}')
             if i.get('model_first'):
                 bad('A4', 'model_first: the model is still a numbered sub-item')
             if i.get('stream') == 'L' and i.get('extend') not in REASONS:
@@ -118,6 +130,9 @@ def selftest():
     assert 'A2' in codes(lambda i, ex: i(1, 7).update(prompt_zh='选一选，圈一圈。'))
     assert 'A3' in codes(lambda i, ex: i(1, 18)['reply'].__setitem__(0, {'by': 'write', 'key': '她是澳大利亚人'}))
     assert 'A3' in codes(lambda i, ex: i(1, 18).pop('reply'))
+    assert 'A8' in codes(lambda i, ex: i(1, 14).update(prompt_zh='照例子写两句话。'))
+    assert 'A8' in codes(lambda i, ex: i(1, 14).update(prompt_zh='先补全句子，再完整抄写一遍，整句写在格子里。'))
+    assert 'A9' in codes(lambda i, ex: i(6, 16)['passages'][1]['zh'].append('可乐　kělè'))
     assert 'A4' in codes(lambda i, ex: i(1, 14).pop('example_zh'))
     assert 'A5' in codes(lambda i, ex: i(1, 7).update(stream='L'))
     assert 'A6' in codes(lambda i, ex: ex(1)['sections'][0].update(zh='写一写'))

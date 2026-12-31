@@ -2,7 +2,7 @@
 # Render a minimal readable edition from content_b1..b4.json.
 import json, os, html, re, random, sys
 
-from page_ruby import PageRuby, covered, radical_name
+from page_ruby import PageRuby, corner_name, covered, radical_name
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, '_r5_reader')
@@ -139,9 +139,9 @@ def notes_zh():
     return CURRENT_BAND[0] >= 3
 
 
-def radical_html(glyph, character=None, en=False):
+def radical_html(glyph, character=None, en=False, family=None):
     """A radical and what it is called: 亻 单人旁."""
-    nm = radical_name(glyph, character)
+    nm = corner_name(glyph, family) if family else radical_name(glyph, character)
     out = f'<span class="part" data-part="1">{esc(glyph)}</span>'
     if nm:
         out += ' ' + (both(nm['zh'], nm['pinyin']) if CURRENT_BAND[0] <= 2 else esc(nm['zh']))
@@ -745,7 +745,7 @@ def render_home(b):
 def render_radical(rc):
     """部首: printed with the unit's characters, not under 拓展; a second corner where the unit has one."""
     out = [h('h3', '部首 / Radical')]
-    out.append(f'<div class="radical">{radical_html(rc.get("radical",""), en=True)}</div>')
+    out.append(f'<div class="radical">{radical_html(rc.get("radical",""), en=True, family=[x.get("character") for x in rc.get("family") or []])}</div>')
     out.append((zh_block(rc.get('explain_zh','')) if notes_zh() else '') + p(rc.get('explain_en',''), 'en'))
     fam = rc.get('family', [])
     if fam:
@@ -885,7 +885,7 @@ def render_appendix(ap):
     rc = ap.get('radical_corners', [])
     if rc:
         out.append(h('h2', '部首'))
-        out.append(table(['课', '部首', '同族字'], [[esc(x.get('unit','')), radical_html(x.get('radical','')), esc(' '.join(x.get('family', [])))] for x in rc]))
+        out.append(table(['课', '部首', '同族字'], [[esc(x.get('unit','')), radical_html(x.get('radical',''), family=x.get('family')), esc(' '.join(x.get('family', [])))] for x in rc]))
     ss = ap.get('s_support_index', [])
     if ss:
         out.append(h('h2', '带拼音的字'))

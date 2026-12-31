@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Does any exercise, 拓展阅读 or 拓展写作 run over a page turn (from an odd page to the even page behind it)?
+"""Does any exercise, 拓展阅读 or 拓展写作 run over a page turn (from an odd page to the even page behind it),
+or does a 拓展 exercise or a sentence-writing exercise break over two pages at all?
 
     python3 design/page_turn_check.py --book 1
 
@@ -13,6 +14,13 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render_design as R
+
+
+def broken(facts):
+    """(page, item) for each exercise that must stay whole (render_design.kept_whole) and stands on two pages."""
+    whole = {f'x{u["unit_number"]}-{i["n"]}' for u in R.G['BD']['units'] for b in u['blocks']
+             if b['type'] == 'exercises' for i in b['items'] if R.kept_whole(i)}
+    return [(q, i) for q in range(1, len(facts)) for i in sorted(facts[q - 1]['ids'] & facts[q]['ids'] & whole, key=R._nat)]
 
 
 def main(argv):
@@ -29,8 +37,11 @@ def main(argv):
     print(f'book {argv[1]}: {len(doc.pages)} pages; running blocks over a page turn (allowed): {len(runs)}')
     for q, i in bad:
         print(f'  FAIL p{q}-{q + 1}: {i}')
-    print(f'page_turn_check: {len(bad)} failure(s)')
-    return 1 if bad else 0
+    split = broken(R.page_facts(doc))
+    for q, i in split:
+        print(f'  FAIL p{q}-{q + 1}: {i} is one box or one writing task and breaks over two pages')
+    print(f'page_turn_check: {len(bad) + len(split)} failure(s)')
+    return 1 if bad or split else 0
 
 
 if __name__ == '__main__':

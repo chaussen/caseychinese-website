@@ -41,7 +41,7 @@ import render_r5 as r5                      # noqa: E402  (helpers only; never m
 from pinyin_align import align              # noqa: E402
 from page_readings import COMPONENTS        # noqa: E402
 import page_ruby                            # noqa: E402
-from page_ruby import PageRuby, covered, join, pinyin_line, radical_name, words      # noqa: E402
+from page_ruby import PageRuby, corner_name, covered, join, pinyin_line, radical_name, words      # noqa: E402
 
 page_ruby.NAMES.add('中文')          # Zhōngwén, as the books' own lines write it
 
@@ -1299,9 +1299,15 @@ def part_html(glyph, cls=''):
     return f'<span class="hz {cls}" lang="zh-Hans" data-part="1">{esc(glyph)}</span>'
 
 
-def radical_name_html(glyph, character=None, en_too=True):
-    """What a radical is called: 单人旁 dānrénpáng standing person."""
-    nm = radical_name(glyph, character)
+def framed(s, py=None):
+    """A sentence frame whose squares stand under it: its gaps print as ……, so the squares are the one place to write."""
+    gap = lambda x: re.sub('[＿_]+', '……', x) if isinstance(x, str) else x
+    return gap(s), gap(py)
+
+
+def radical_name_html(glyph, character=None, en_too=True, family=None):
+    """What a radical is called: 单人旁 dānrénpáng standing person. With a family: the name that fits all of it."""
+    nm = corner_name(glyph, family) if family else radical_name(glyph, character)
     if not nm:
         return ''
     if not S('ruby'):
@@ -2934,10 +2940,11 @@ def ex_body_core(i, n, width, skip=False):
                                                             + f'<span class="mdl">{tag2("例子")}</span>') + '</li>')
                 continue
             word = False            # 看拼音，写汉字: exactly the word's squares, beside its pinyin
+            sh, ph = framed(s, spy[k] if k < len(spy) else None) if ui == 'grid' else (s, spy[k] if k < len(spy) else None)
             if colour_row(s, st):
                 line = f'<div class="crow-w">{subn(k + 1)}{colour_row(s, st)}</div>'
             elif re.search(r'[\u4e00-\u9fff]', s or ''):
-                line = zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1))
+                line = zh(sh, ph, st, cls='sub', lead=subn(k + 1))
             else:
                 word = G['BOOK'] == 1 and ui == 'grid'
                 line = f'<p class="pyl stem-py sub" lang="zh-Latn-pinyin">{subn(k + 1)}{esc(s.replace("＿", "").strip() if word else s)}</p>'
@@ -2957,8 +2964,8 @@ def ex_body_core(i, n, width, skip=False):
             rows.append(f'<li class="si">{line}{sp}</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_paragraph':
-        out.append('<div class="scaffold">' + ''.join(zh(s, None, st - 1, tag='span', cls='scf') for s in stems) + '</div>')
         ui = resolve_response_ui(i, default='grid')
+        out.append('<div class="scaffold">' + ''.join(zh(framed(s)[0] if ui == 'grid' else s, None, st - 1, tag='span', cls='scf') for s in stems) + '</div>')
         if ui == 'none':
             pass
         elif ui == 'blank':
@@ -3345,6 +3352,12 @@ SPLIT_KINDS = ('write_paragraph', 'write_sentence', 'reorder', 'read_answer', 'f
                'translate', 'true_false', 'listen_answer', 'listen_point')
 
 
+def kept_whole(i):
+    """An exercise that never breaks over pages, whatever its length: a 拓展 box (one frame, one task) and a sentence
+    to write (its frame, its example and its squares stand together)."""
+    return i.get('stream') == 'L' or i.get('response_ui') == 'grid'
+
+
 def ex_item(i, n, width, wide=False, top=''):
     """One item head for the whole series (L6/L7): the filled number circle and the instruction share
     the first line; the skill tag (and the 拓展 mark on optional items, once) follow the number; the
@@ -3361,6 +3374,7 @@ def ex_item(i, n, width, wide=False, top=''):
     nsub = n_parts(i)
     split = wide and ((kind in SPLIT_KINDS and nsub >= 3) or kind == 'write_paragraph' or plan(f'split-x{n}-{i.get("n")}'))
     split = split and plan(f'nosplit-x{n}-{i.get("n")}') != 1      # run 4: the fill planner keeps it whole
+    split = split and not kept_whole(i)
     tcls = ''
     head = (zh(i.get('prompt_zh') or '', P(i.get('prompt_pinyin')), S('prompt'), cls='prompt hang', lead=lead)
             + (f'<p class="prompt-en" lang="en-AU">{esc(i.get("prompt_en"))}</p>' if i.get('prompt_en') else ''))
@@ -3571,7 +3585,7 @@ def radical_corner(rc, n, suffix=''):
                   f'<span class="fc-en" lang="en-AU">{esc(x.get("meaning_en"))}</span></span>' for x in rc.get('family') or [])
     radc = (f'<span class="radc{" top" if rc.get("radical") in TOP_RADICALS else ""}">'
             f'{part_html(rc.get("radical"))}</span>'
-            f'<div class="rc-name">{radical_name_html(rc.get("radical"))}</div>')
+            f'<div class="rc-name">{radical_name_html(rc.get("radical"), family=[x.get("character") for x in rc.get("family") or []])}</div>')
     explain = '' if S('ruby') else zh(rc.get('explain_zh'), None, S('body') - 2)      # Books 1-2: English only
     lab = f'<div class="rc-lab">{furn("部首")} <span lang="en-AU">Radical corner</span></div>'
     bar = subhead('部首', FURN_PY['部首'], 'Radical corner', f'sb{n}') if v3_now() else ''
@@ -4157,7 +4171,7 @@ def appendix(ap):
     rcs = ap.get('radical_corners') or []
     if rcs:
         out.append('<div class="keepgrp">' + h2('部首', 'Radical corners') + tbl([th('课'), th('部首'), th('同族字')], [
-            [esc(x.get('unit')), part_html(x.get('radical'), 'apx-zh') + ' ' + radical_name_html(x.get('radical'), en_too=False), ' '.join(hz(c, 'apx-zh') for c in x.get('family') or [])] for x in rcs]) + '</div>')
+            [esc(x.get('unit')), part_html(x.get('radical'), 'apx-zh') + ' ' + radical_name_html(x.get('radical'), en_too=False, family=x.get('family')), ' '.join(hz(c, 'apx-zh') for c in x.get('family') or [])] for x in rcs]) + '</div>')
     tot = ap.get('totals') or {}
     rows = [[hz(TOTAL_LABEL[k][0]), f'<span lang="en-AU">{esc(TOTAL_LABEL[k][1])}</span>', esc(v)]
             for k, v in tot.items() if k in TOTAL_LABEL]
@@ -6289,9 +6303,6 @@ def fill_plan(max_rounds=60, only=None):
             for j in jobs:
                 n, p, rnd, ok, tn, hole = j.get()
                 print(f'fill planner: unit {n} {"settled" if ok else "NOT SETTLED (stopped)"} after {rnd} layouts, {p[f"np-{n}"]} pages', flush=True)
-                if n in done and hole > max(45, done[n][2]):
-                    print(f'fill planner: unit {n}: that leaves {hole} mm empty at a page foot, so the item runs over the leaf as before', flush=True)
-                    continue
                 done[n] = (p, tn, hole)
         # an item whose text would stand on a right-hand page and its questions overleaf is kept whole, and its unit
         # planned again (a unit that changes its length turns the pages after it over, so look again)
