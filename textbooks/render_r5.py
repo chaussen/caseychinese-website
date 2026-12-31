@@ -809,12 +809,12 @@ def render_grammar(g):
     out = [h('h2', '句型 / Sentence pattern'), zh_block(g.get('pattern', '')),
            zh_block(g.get('note_zh', ''), P(g.get('note_pinyin'))), p(g.get('note_en', ''), 'en')]
     out.extend(zh_block(x.get('zh', ''), P(x.get('pinyin'))) for x in g.get('examples', []))
-    return '<div class="block grammar">' + '\n'.join(out) + '</div>'
+    return '<div class="block grammar">' + '\n'.join(out) + '</div>' + (render_grammar(g['also']) if g.get('also') else '')
 
 
 def render_grammar_index(units):
-    rows = [[esc(u['unit_number']), han(u['grammar_note']['pattern']), han(u['grammar_note']['examples'][0]['zh'])]
-            for u in units if u.get('grammar_note')]
+    rows = [[esc(u['unit_number']), han(g['pattern']), han(g['examples'][0]['zh'])]
+            for u in units if u.get('grammar_note') for g in (u['grammar_note'], u['grammar_note'].get('also')) if g]
     if not rows:
         return ''
     return ('<section class="appendix" data-backmatter="1">' + h('h2', '句型索引 / Sentence patterns')

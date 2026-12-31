@@ -3723,11 +3723,16 @@ def speak_ican(sb, ib, u):
 
 
 def grammar_box(u):
+    """One strip a pattern: the unit's own, and a second where it has one (grammar_note.also)."""
+    g = u['grammar_note']
+    return strip(u, g, '') + (strip(u, g['also'], '-also') if g.get('also') else '')
+
+
+def strip(u, g, suffix):
     """句型: a compact strip straight under the 课文 (John, 31 Dec 2026, choice 2B): the pattern and its note on one
     line, the two examples on the next."""
-    g = u['grammar_note']
     ex = ''.join(zh(x.get('zh'), P(x.get('pinyin')), S('body'), tag='span') for x in g.get('examples') or [])
-    return (f'<div class="block b-grammar" id="b{u["unit_number"]}-grammar"><div class="cstart"></div><div class="keepgrp gram">'
+    return (f'<div class="block b-grammar" id="b{u["unit_number"]}-grammar{suffix}"><div class="cstart"></div><div class="keepgrp gram">'
             f'<div class="gr"><span class="gr-label">{furn("句型")}</span>' + zh(g.get('pattern'), None, S('body') + 1, tag='span')
             + zh(g.get('note_zh'), P(g.get('note_pinyin')), S('body'), tag='span')
             + f'<span class="gr-en" lang="en-AU">{esc(g.get("note_en"))}</span></div>'
@@ -3736,9 +3741,9 @@ def grammar_box(u):
 
 def grammar_index(units):
     """One index page a book: every pattern and the unit that shows it."""
-    rows = ''.join(f'<tr><td><span class="ucirc">{esc(u["unit_number"])}</span></td><td>{hz(u["grammar_note"]["pattern"])}</td>'
-                   f'<td>{hz(u["grammar_note"]["examples"][0]["zh"])}</td></tr>'
-                   for u in units if u.get('grammar_note'))
+    rows = ''.join(f'<tr><td><span class="ucirc">{esc(u["unit_number"])}</span></td><td>{hz(g["pattern"])}</td>'
+                   f'<td>{hz(g["examples"][0]["zh"])}</td></tr>'
+                   for u in units if u.get('grammar_note') for g in (u['grammar_note'], u['grammar_note'].get('also')) if g)
     if not rows:
         return ''
     return ('<section class="back appendix">' + fm_head('句型索引', 'Sentence Patterns')
