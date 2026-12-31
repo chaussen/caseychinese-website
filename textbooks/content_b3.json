@@ -2192,7 +2192,7 @@
           }
          ],
          "questions_zh": [
-          "这四件事，要去哪几个地方做？",
+          "这四件事，一共要去哪几个地方做？",
           "明明和爸爸十一点半出门。他们先去哪儿，再去哪儿？为什么？",
           "哪一件事可以吃完午饭再做？为什么？",
           "为什么吃饭以前一定要取钱？",
@@ -5204,15 +5204,16 @@
         {
          "n": 6,
          "kind": "write_sentence",
-         "prompt_zh": "写一写：习惯小医生。读六个人的习惯，给每个人写完一句话：用“……得……”说他们怎么做，再说对身体好不好，为什么。最后用“从明天起……”给自己写一句。",
-         "prompt_en": "Habit doctor. Read about six people's habits and finish the sentence for each: say how the person does it with ……得……, then whether it is good for the body and why. Finally write one sentence about yourself with 从明天起…….",
+         "prompt_zh": "写一写：习惯小医生。读七个人的习惯，给每个人写完一句话：用“……得……”说他们怎么做，再说对身体好不好，为什么。最后用“从明天起……”给自己写一句。",
+         "prompt_en": "Habit doctor. Read about seven people's habits and finish the sentence for each: say how the person does it with ……得……, then whether it is good for the body and why. Finally write one sentence about yourself with 从明天起…….",
          "stem_zh": [
           "他五分钟就吃完了午饭。他吃得＿＿，对身体＿＿，因为＿＿。",
           "她天天晚上十二点才睡觉。她睡得＿＿，对身体＿＿，因为＿＿。",
           "他早上、中午、晚上都喝甜饮料。他喝得＿＿，对身体＿＿，因为＿＿。",
           "她跑步的时候，同学们都跟不上她。她跑得＿＿，对身体＿＿，因为＿＿。",
           "他天天吃蔬菜，饭后还吃水果。他吃得＿＿，对身体＿＿，因为＿＿。",
-          "她一个下午吃了五包零食。她吃得＿＿，对身体＿＿，因为＿＿。",
+          "她一个下午吃了五包零食，越来越胖。她吃得＿＿，对身体＿＿，因为＿＿。",
+          "他不想胖，天天不吃午饭，越来越瘦。他吃得＿＿，对身体＿＿，因为＿＿。",
           "你自己呢？从明天起，我早上＿＿，晚上＿＿。"
          ],
          "answer": [
@@ -5222,6 +5223,7 @@
           "她跑得很快，对身体很好，因为运动让身体健康。",
           "他吃得很健康，对身体很好，因为蔬菜和水果有很多营养。",
           "她吃得太多，对身体不好，因为零食里油多、盐多。",
+          "他吃得太少，对身体不好，因为身体没有营养。",
           "从明天起，我早上吃一个苹果，晚上九点睡觉。"
          ],
          "answer_note": {
@@ -11899,8 +11901,8 @@
         {
          "n": 19,
          "kind": "write_sentence",
-         "prompt_zh": "写一写：方格和标点。照第14题李文信的第二段，给她写一写你住的地方：现在是什么季节，跟北京一样吗，天气怎么样，你家住在什么样的地方，你几点上学、几点回家。写在方格里，每个标点占一格。",
-         "prompt_en": "Squares and punctuation. Following the second paragraph of Li Wen's letter, tell her about where you live: the season (is it the same as in Beijing?), the weather, what kind of place your home is, and when you go to and come back from school. Write in squares, one punctuation mark per square.",
+         "prompt_zh": "写一写：方格和标点。照第14题李文信的第二段，给她写一写你住的地方：现在是什么季节，跟北京一样吗，天气怎么样，你家住在什么样的地方，离学校近不近，你几点上学、几点回家。写在方格里，每个标点占一格。",
+         "prompt_en": "Squares and punctuation. Following the second paragraph of Li Wen's letter, tell her about where you live: the season (is it the same as in Beijing?), the weather, what kind of place your home is, whether it is near school, and when you go to and come back from school. Write in squares, one punctuation mark per square.",
          "stem_zh": [
           "你那儿现在是＿＿，我们这儿正好是＿＿，外面＿＿度。",
           "我家住在＿＿，旁边有＿＿。",
@@ -11908,7 +11910,7 @@
          ],
          "answer": [
           "你那儿现在是冬天，我们这儿正好是夏天，外面三十度。",
-          "我家住在一条安静的路上，旁边有一个大公园。",
+          "我家住在一条安静的路上，离学校很近，旁边有一个大公园。",
           "我每天早上八点半去学校，下午四点回家。"
          ],
          "answer_note": {
@@ -14302,6 +14304,10 @@
           {
            "left": "我们在雨里等了一个小时，",
            "right": "车还没有来。"
+          },
+          {
+           "left": "织女是天上的神仙，",
+           "right": "能用天上的线织云彩。"
           },
           {
            "left": "听到有人叫“救命”，",
@@ -23903,21 +23909,23 @@
         {
          "n": 10,
          "kind": "write_sentence",
-         "prompt_zh": "写一写：大卫的信息。大卫今年第一次跟朋友过中国节日，给你发来五条信息。他哪儿想错了，或者哪儿不明白？给每一条回一两句话。",
-         "prompt_en": "David's messages. This is David's first year of keeping Chinese festivals with friends, and he sends you five messages. What has he got wrong, or what does he not understand? Reply to each in one or two sentences.",
+         "prompt_zh": "写一写：大卫的信息。大卫今年第一次跟朋友过中国节日，给你发来六条信息。他哪儿想错了，或者哪儿不明白？给每一条回一两句话。",
+         "prompt_en": "David's messages. This is David's first year of keeping Chinese festivals with friends, and he sends you six messages. What has he got wrong, or what does he not understand? Reply to each in one or two sentences.",
          "stem_zh": [
           "大卫：小文家门上的“福”字贴倒了！我要不要告诉她？",
           "大卫：菜单上写着“汤圆”，我以为是一碗汤，可是里面都是圆圆的东西。为什么叫汤圆呢？",
           "大卫：小文说十二月有个节日叫冬至，可是我们这儿十二月是夏天啊！",
           "大卫：昨天我去看龙舟比赛了，真有意思！端午节就是比谁的船快，对吗？",
-          "大卫：明天我去小文家拜年，穿平常的旧衣服可以吗？见到她奶奶，先说什么？"
+          "大卫：明天我去小文家拜年，穿平常的旧衣服可以吗？见到她奶奶，先说什么？",
+          "大卫：过年去小文家，要送礼物吗？送什么礼物好？"
          ],
          "answer": [
           "没有贴错！“倒”和“到”读音一样，“福”字倒过来贴，就是“福到了”。",
           "汤圆是圆的，煮好以后跟汤一起吃，所以叫汤圆。",
           "冬至是中国的节日，那时候中国是冬天，澳大利亚是夏天。在中国那天夜最长，在这里白天最长。",
           "不只是比赛。大家赛龙舟、吃粽子，也是为了纪念屈原。",
-          "旧衣服也没关系，可是过年大家都喜欢穿新衣服，红的最好。见到她奶奶，先说“新年好”，再说“祝您身体健康”。"
+          "旧衣服也没关系，可是过年大家都喜欢穿新衣服，红的最好。见到她奶奶，先说“新年好”，再说“祝您身体健康”。",
+          "可以送礼物，比如水果或者点心。送礼物的时候用两只手。"
          ],
          "answer_note": {
           "zh": "意思对就可以。前四条的原因在课文和文化角里找得到。看：有没有先回答大卫的问题，再说原因；对长辈有没有用“您”。",

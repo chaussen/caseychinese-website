@@ -2403,12 +2403,12 @@
          "prompt_en": "Interview. In pairs: A asks B the three questions below; after B answers, A checks once with 你的意思是……吗？. Then A tells the class one of B’s ideas: “他说……” or “她说……”. Swap roles.",
          "questions_zh": [
           "问题一：你最大的兴趣是什么？是怎么开始的？",
-          "问题二：今年你最想做成的一件事是什么？",
+          "问题二：你的理想是什么？今年你最大的愿望是什么？",
           "问题三：想到将来，你最怕的是什么？"
          ],
          "answer": [
           "我最大的兴趣是踢足球。我七岁的时候，爸爸带我去看了一场比赛，我就喜欢上了。",
-          "今年我最大的愿望，是学会游泳。",
+          "我的理想是当医生。今年我最大的愿望，是学会游泳。",
           "我最怕的是，我喜欢的事将来不能变成我的工作。"
          ],
          "answer_note": {
@@ -7305,12 +7305,6 @@
          "tier": "core"
         },
         {
-         "word": "社会议题",
-         "pinyin": "shèhuì yìtí",
-         "meaning_en": "a social issue",
-         "tier": "core"
-        },
-        {
          "word": "讨论",
          "pinyin": "tǎolùn",
          "meaning_en": "to discuss",
@@ -7634,6 +7628,7 @@
         "解决",
         "应该",
         "平等",
+        "观点",
         "公平",
         "权利",
         "责任",
@@ -7641,7 +7636,6 @@
         "政府",
         "支持",
         "反对",
-        "社会议题",
         "会议",
         "问题",
         "了解",
@@ -8298,16 +8292,18 @@
         {
          "n": 14,
          "kind": "ask_answer",
-         "prompt_zh": "说一说：四个人一组讨论第11题通知里的办法：一个人主持，两个人的看法不一样，一个人做记录。用课文里的两个讨论规则和第5题客气的说法；不同意的时候，至少说一次“我同意你的看法，不过从另一个角度看，……”。八分钟以内，大家要定下一个办法。",
-         "prompt_en": "In groups of four, discuss the plan in the item 11 notice: one chairs, two take different views, one takes notes. Use the two discussion rules from the text and the polite forms from item 5; when you disagree, say 我同意你的看法，不过从另一个角度看，…… at least once. Agree on one plan within eight minutes.",
+         "prompt_zh": "说一说：四个人一组讨论一个社会议题，就是第11题通知里的办法：一个人主持，两个人的看法不一样，一个人做记录。用课文里的两个讨论规则和第5题客气的说法；不同意的时候，至少说一次“我同意你的看法，不过从另一个角度看，……”。八分钟以内，大家要定下一个办法。",
+         "prompt_en": "In groups of four, discuss a social issue, the plan in the item 11 notice: one chairs, two take different views, one takes notes. Use the two discussion rules from the text and the polite forms from item 5; when you disagree, say 我同意你的看法，不过从另一个角度看，…… at least once. Agree on one plan within eight minutes.",
          "questions_zh": [
-          "主持：今天我们讨论学生会的办法。你支持吗？为什么？",
+          "主持：今天我们讨论学生会的办法。你的观点是什么？支持吗？为什么？",
           "除了收食物，我们还可以做什么？",
+          "主持：这个办法对每个同学都平等吗？",
           "主持：大家都说完了。我们最后定哪一个办法？"
          ],
          "answer": [
           "我支持，因为食物银行的食物常常不够，每人带一份并不难。——我同意你的看法，不过从另一个角度看，有的同学自己家里也不够吃，每个星期都要带，他们会觉得没面子。",
           "我们可以几个人一起，星期天轮着去食物银行帮忙；也可以请超市把多出来的面包送给他们。",
+          "不太平等。有的同学家里没有多的食物，所以带不带都应该可以。",
           "我们定下来：一个月收一次，箱子放在图书馆门口，带不带都不用写名字。"
          ],
          "answer_note": {
@@ -9723,7 +9719,6 @@
         "原来",
         "社会",
         "议题",
-        "社会议题",
         "讨论",
         "会议",
         "问题",
@@ -9759,7 +9754,6 @@
         "",
         "",
         "lùyīn",
-        "",
         "",
         "",
         "",
@@ -11044,12 +11038,14 @@
          "questions_zh": [
           "明明问“学它有什么用”，王老师为什么先问小红去西安的事？",
           "明明说“和我们这里一样”，他想到的是什么？",
-          "从上课到下课，明明对学历史的看法有什么变化？"
+          "从上课到下课，明明对学历史的看法有什么变化？",
+          "王老师写下的是哪几个朝代？"
          ],
          "answer": [
           "她想让明明自己发现，两千多年以前的人离我们并不远，他们也是有名有姓的人。",
           "他想到墨尔本的街上也有很多从别的国家来的人，就像唐朝的长安一样。",
-          "一开始他觉得学历史没有用，因为都是很久以前的事；下课以前他说，学历史不仅是为了记住古人，也是为了知道我们自己从哪里来。"
+          "一开始他觉得学历史没有用，因为都是很久以前的事；下课以前他说，学历史不仅是为了记住古人，也是为了知道我们自己从哪里来。",
+          "是秦、汉、唐、明四个朝代。"
          ],
          "answer_note": {
           "zh": "三题都要用课文里的事说明理由，不能只写“有用”“没用”。第3小题要说出前后两种看法。",
@@ -11220,8 +11216,8 @@
         {
          "n": 6,
          "kind": "fill_blank",
-         "prompt_zh": "填一填：用框里的词填空，说一说小红去西安的事和兵马俑的故事。每个词用一次：后来 · 了 · 直到 · 当时 · 过 · 已经 · 仍然 · 自从",
-         "prompt_en": "Fill the blanks to tell Xiaohong’s trip to Xi’an and the story of the terracotta warriors. Use each word once: 后来 · 了 · 直到 · 当时 · 过 · 已经 · 仍然 · 自从.",
+         "prompt_zh": "填一填：用框里的词填空，说一说小红去西安的经历和兵马俑的故事。每个词用一次：后来 · 了 · 直到 · 当时 · 过 · 已经 · 仍然 · 自从",
+         "prompt_en": "Fill the blanks to tell Xiaohong’s experience of her trip to Xi’an and the story of the terracotta warriors. Use each word once: 后来 · 了 · 直到 · 当时 · 过 · 已经 · 仍然 · 自从.",
          "stem_zh": [
           "你以前去＿＿西安吗？——去年夏天去的。",
           "我们一家在西安住＿＿五天。",
@@ -14526,12 +14522,14 @@
          "prompt_en": "Interview practice. In pairs, one plays the manager and one the applicant, two minutes each. Make answers specific with 第一, 第二 or 例如; the applicant checks one of the manager’s questions with 您刚才的意思是……吗？ and uses 既能……，又能…… once when saying why the job suits them. Then swap.",
          "questions_zh": [
           "请你先介绍一下你自己。",
+          "你将来想做什么职业？",
           "你为什么觉得这份工作适合你？",
           "请说一件你和别人合作的事。",
           "如果客人问的东西你不知道，你会怎么办？"
          ],
          "answer": [
           "店长您好！我叫小红，今年十五岁，在中文学校学习。我还没有打工的经验，可是做过一些事。例如，周末我常在图书馆帮忙。",
+          "我将来想当老师，所以现在想多学习跟人说话。",
           "我觉得这份工作适合我。第一，我喜欢书，也会说中文和英文；第二，在这里工作，我既能练习说中文，又能积累工作经验。",
           "例如，去年我和三个同学一起办了一份班里的小报，我写新闻，别的同学画画。",
           "您刚才的意思是，客人问我一本我没听说过的书吗？（店长：对。）我会先说“请等一下，我去问一问”，再去问同事。例如，在学校书展上，有人问我一本我不知道的书，我就去问了老师。"
@@ -17423,8 +17421,8 @@
          "purpose": "SI",
          "skill": "听说",
          "stream": "core",
-         "prompt_zh": "说一说：三个人一组，每个人代表第14题里的一篇文章（短文、故事、读者来信），用那一篇的看法和根据回答：移民的孩子在学校应该用哪个名字？（短文没有直接说名字：代表短文的同学从“不用选一个”想一想，明明会怎么回答。）别人说完，用第12题的说法回应。一共六分钟，最后说出你们三个人都同意的一点。",
-         "prompt_en": "In groups of three, each person speaks for one of the item 14 texts (the essay, the story, the reader’s letter), using its view and evidence to answer: which name should migrants’ children use at school? (The essay does not mention names: its speaker works out Mingming’s answer from 不用选一个.) Respond to each other with the item 12 phrases. Six minutes in all; finish with one point all three of you agree on.",
+         "prompt_zh": "说一说：三个人一组，每个人代表第14题里的一篇文章（短文、故事、读者来信），用那一篇的看法和根据回答：移民的孩子在学校应该用哪个名字？名字和一个人的身份有什么关系？（短文没有直接说名字：代表短文的同学从“不用选一个”想一想，明明会怎么回答。）别人说完，用第12题的说法回应。一共六分钟，最后说出你们三个人都同意的一点。",
+         "prompt_en": "In groups of three, each person speaks for one of the item 14 texts (the essay, the story, the reader’s letter), using its view and evidence to answer: which name should migrants’ children use at school, and what has a name to do with who you are (身份)? (The essay does not mention names: its speaker works out Mingming’s answer from 不用选一个.) Respond to each other with the item 12 phrases. Six minutes in all; finish with one point all three of you agree on.",
          "questions_zh": [
           "我代表《……》。这篇文章认为……，根据是……",
           "我同意……的看法，因为……",
@@ -23352,7 +23350,7 @@
          "prompt_zh": "写一写：给你的演讲写三种不同的开头，再写一句用中文向这片土地的传统主人致敬的话。",
          "prompt_en": "Write three different openings for your talk, and one sentence in Chinese acknowledging the Traditional Owners of the land.",
          "stem_zh": [
-          "用一件真事开头：……",
+          "用讲故事开头（讲一件真事）：……",
           "用一个问题开头：……",
           "用一样东西开头：……",
           "致敬的话：……"
@@ -29734,16 +29732,6 @@
        "unit": 3
       },
       {
-       "word": "社会议题",
-       "pinyin": "shèhuì yìtí",
-       "meaning_en": "a social issue",
-       "tier": "core",
-       "units": [
-        3
-       ],
-       "unit": 3
-      },
-      {
        "word": "身份",
        "pinyin": "shēnfèn",
        "meaning_en": "identity",
@@ -32806,7 +32794,7 @@
       "extension_W": 60,
       "band_W_total": 147,
       "recognise_R": 165,
-      "vocabulary_rows": 427,
+      "vocabulary_rows": 426,
       "distinct_W_cumulative_end_of_band": 523,
       "s_support_declared": 573
      }
@@ -33734,6 +33722,10 @@
            "pinyin": "píngděng"
           },
           {
+           "word": "观点",
+           "pinyin": "guāndiǎn"
+          },
+          {
            "word": "公平",
            "pinyin": "gōngpíng"
           },
@@ -33760,10 +33752,6 @@
           {
            "word": "反对",
            "pinyin": "fǎnduì"
-          },
-          {
-           "word": "社会议题",
-           "pinyin": "shèhuì yìtí"
           },
           {
            "word": "会议",

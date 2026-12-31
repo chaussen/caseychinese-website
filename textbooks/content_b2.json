@@ -10125,12 +10125,6 @@
          "tier": "core"
         },
         {
-         "word": "动一动",
-         "pinyin": "dòng yi dòng",
-         "meaning_en": "get moving a bit",
-         "tier": "core"
-        },
-        {
          "word": "不动",
          "pinyin": "bú dòng",
          "meaning_en": "not moving, still",
@@ -10511,6 +10505,7 @@
        "must_know": [
         "运动",
         "打球",
+        "打篮球",
         "踢足球",
         "跑步",
         "游泳",
@@ -10519,7 +10514,6 @@
         "星期六",
         "运动会",
         "动",
-        "动一动",
         "不动",
         "打",
         "球"
@@ -17316,8 +17310,8 @@
          "n": 9,
          "kind": "write_sentence",
          "label_zh": "找钱",
-         "prompt_zh": "填一填：你是卖东西的人。一共多少钱？买的人给了多少？找多少？",
-         "prompt_en": "You are the seller. Read what was bought and fill in: how much in total? How much did the buyer pay? How much change?",
+         "prompt_zh": "填一填：你是卖东西的人。一共多少钱？买的人给了多少？要找钱吗？找多少？",
+         "prompt_en": "You are the seller. Read what was bought and fill in: how much in total? How much did the buyer pay? Is there change to give? How much?",
          "stem_zh": [
           "（书：十二块；给二十块）一共＿＿块，你给我＿＿块，找你＿＿块。",
           "（面包四块、牛奶三块五；给十块）一共＿＿，你给我＿＿块，找你＿＿。",
@@ -17339,7 +17333,7 @@
          "stream": "core",
          "purpose": "FG",
          "skill": "读写",
-         "prompt_pinyin": "Tián yi tián: Nǐ shì mài dōngxi de rén. Yígòng duōshao qián? Mǎi de rén gěi le duōshao? Zhǎo duōshao?",
+         "prompt_pinyin": "Tián yi tián: Nǐ shì mài dōngxi de rén. Yígòng duōshao qián? Mǎi de rén gěi le duōshao? Yào zhǎo qián ma? Zhǎo duōshao?",
          "response_ui": "grid",
          "must_write": [
           "块",
@@ -24041,11 +24035,15 @@
          "prompt_en": "Act two short scenes. Someone praises you: answer the modest way (哪里哪里) or the thank-you way (谢谢). You give a small gift with both hands: the other person answers. Then tell your partner in Chinese what people in your family say (我妈妈说：“……”).",
          "questions_zh": [
           "你的字写得真好！",
+          "你真聪明！",
+          "小朋友，你长高了！",
           "这是一个小礼物，送给你。",
           "你家里的人听到好话，说什么？"
          ],
          "answer": [
           "哪里哪里。／谢谢！",
+          "哪里哪里。",
+          "真的吗？谢谢您！",
           "谢谢你！（两只手接）",
           "我妈妈说：“谢谢！”"
          ],
@@ -24085,15 +24083,15 @@
          "n": 16,
          "kind": "write_sentence",
          "label_zh": "猜一猜是谁",
-         "prompt_zh": "写一写：想一个同学，写三句，只写好的地方。读给大家听，大家猜一猜是谁。",
-         "prompt_en": "Think of a classmate. Write three kind clues, read them out, and the class guesses who it is.",
+         "prompt_zh": "写一写：想一个同学，写三句，只写好的地方，可以用“聪明”“友好”。读给大家听，大家猜一猜是谁。",
+         "prompt_en": "Think of a classmate. Write three kind clues (you may use 聪明, clever, and 友好, friendly), read them out, and the class guesses who it is.",
          "stem_zh": [
           "他／她很＿＿。",
           "他／她很会＿＿。",
           "他／她喜欢＿＿。"
          ],
          "answer": [
-          "她很高。",
+          "她很聪明，对同学很友好。",
           "她很会画画。",
           "她喜欢唱歌。"
          ],
@@ -28037,16 +28035,6 @@
         6
        ],
        "unit": 6
-      },
-      {
-       "word": "动一动",
-       "pinyin": "dòng yi dòng",
-       "meaning_en": "get moving a bit",
-       "tier": "core",
-       "units": [
-        4
-       ],
-       "unit": 4
       },
       {
        "word": "读",
@@ -33174,7 +33162,7 @@
       "extension_W": 33,
       "band_W_total": 120,
       "recognise_R": 110,
-      "vocabulary_rows": 501,
+      "vocabulary_rows": 500,
       "distinct_W_cumulative_end_of_band": 219,
       "s_support_declared": 429
      }
@@ -33979,6 +33967,10 @@
            "pinyin": "dǎ qiú"
           },
           {
+           "word": "打篮球",
+           "pinyin": "dǎ lánqiú"
+          },
+          {
            "word": "踢足球",
            "pinyin": "tī zúqiú"
           },
@@ -34009,10 +34001,6 @@
           {
            "word": "动",
            "pinyin": "dòng"
-          },
-          {
-           "word": "动一动",
-           "pinyin": "dòng yi dòng"
           },
           {
            "word": "不动",
