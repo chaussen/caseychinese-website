@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Levels and sections of the exercises: 必学, 拓展 (stream "L"; called 选做 below), what a child can do alone (solo, teacher page only)
+"""Levels and sections of the exercises: 必学, 拓展 (stream "L"; called 选做 below)
 and the section headings (John, 29 and 30 Dec 2026, on versions 2 and 3 of the B1U4 trial).
 
-    python3 level_marks_check.py            # all four books (M3, M5, M7, M9: Book 1 only)
+    python3 level_marks_check.py            # all four books (M5, M7, M9: Book 1 only)
     python3 level_marks_check.py --selftest
 
   M1  at least four listening exercises, and every one of them, and every task with a teacher script, is 必学
   M2  every 基础写 character is written, and every core sentence pattern used, in a 必学 exercise
       (the patterns: vcaa/units/bNuNN.json, level_marks.core_sentence_frames)
-  M3  Book 1: at least six exercises marked solo, and only kinds a child can do without the teacher or a partner
   M4  five to seven 选做 exercises; no 必学 exercise is built on a 选做 one (follows)
   M5  Book 1: the first two exercises need no earlier characters: one heard and done, one matched to pictures (no
       match needed when the first already shows a picture for every choice)
@@ -27,7 +26,6 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LISTEN = ('listen_point', 'listen_answer')
-SOLO_KINDS = {'match', 'fill_blank', 'choose', 'true_false', 'draw_label'}
 SEEN = ('prompt_zh', 'stem_zh', 'questions_zh', 'options', 'pairs', 'script_zh', 'passages')
 WRITES = ('write_sentence', 'write_paragraph', 'fill_blank', 'reorder', 'copy')
 NOT_TO = re.compile(r'不用写|不用抄|不写也|不做也|也没关系|不必|(?:need not|not need to|fine not to|fine to leave)')
@@ -75,14 +73,6 @@ def check(name, u, frames, notes=None):
     for f in frames or ['(?!)']:
         if not any(re.search(f, s) for s in said):
             bad('M2', f'no 必学 exercise uses the pattern {f}')
-    solo = [i for i in its if i.get('solo')]
-    if name[1] == '1' and len(solo) < 6:
-        bad('M3', f'{len(solo)} exercises to do alone')
-    for i in solo:
-        # a writing item only as a 选做 one with its example printed (what a quick child does alone)
-        kind = i['kind'] in SOLO_KINDS or i['kind'] == 'write_sentence' and i['n'] in opt and i.get('model_first')
-        if not kind or re.search('老师|同学|问一问|说一说', flat(i.get('prompt_zh'))) and '别给同学看' not in i['prompt_zh']:
-            bad('M3', f'exercise {i["n"]} ({i["kind"]}) is marked solo')
     if not 5 <= len(opt) <= 7:
         bad('M4', f'{len(opt)} 选做 exercises')
     for i in must:
@@ -162,7 +152,6 @@ def selftest():
     assert 'M1' in codes(lambda e, x: e[9].update(stream='L'))
     assert 'M1' in codes(lambda e, x: e[18].update(stream='L', script_zh=['你好']))
     assert 'M2' in codes(lambda e, x: [i.update(must_write=[c for c in i.get('must_write') or [] if '么' not in c]) for i in e.values()])
-    assert 'M3' in codes(lambda e, x: e[18].update(solo=True))
     assert 'M4' in codes(lambda e, x: e[18].update(stream='L'))
     assert 'M5' in codes(lambda e, x: [p.pop('icon') for p in e[2]['pairs']])
     assert 'M6' in codes(lambda e, x: e[21].update(stem_zh='他的头很大。'))

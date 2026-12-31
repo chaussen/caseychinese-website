@@ -238,7 +238,6 @@ The weight on the page follows the weight in class: 基础写 characters have fu
 | Field | Purpose |
 |---|---|
 | `stream: "L"` | 选做: the one 选做 label and a light dashed frame round the exercise |
-| `solo: true` | a child can do it quietly, without the teacher or a partner. Data for the teacher page, which lists these numbers; nothing is printed on the student pages |
 | `pairs[].icon`, `pairs[].left_pinyin` | the small drawing and the reading beside a word, for the picture match that a child on a first visit can do |
 | `options_en` | the English under each option tile, for the same child |
 | `order` | the right-hand column of a match in a fixed order (indexes into `pairs`), where it must follow a picture |

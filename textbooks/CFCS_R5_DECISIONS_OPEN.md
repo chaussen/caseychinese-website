@@ -416,3 +416,12 @@ For John to confirm or change:
 - **Unused words:** the 24 words and characters now stand in a required task. 动一动 (B2U4) and 社会议题 (B4U3) left the key word lists; 打篮球 and 观点 take their places.
 - **School years:** no year level or school term addresses the reader or a character. 年级 stays as a taught word; the Australian Year 12 fact in the B4U5 culture note stays.
 - **Speaking back to 必学:** B2U3 25, B2U6 25, B2U8 17, B3U1 18, B3U2 16, B3U3 16. Now 拓展 instead: B2U3 12, B2U6 11, B2U8 13, B3U1 7, B3U2 14, B3U3 3. B3U2's heading over 15 and 16 is now 猜一猜，演一演.
+
+## 31 Dec 2026: closing pass (O83, O84) — choices below UNSIGNED
+
+- “每个词都要用上” taken out of the seven Book 3 speaking prompts that carried it (Units 2-8, not only 5 and 8): now “尽量多用”.
+- `solo` marks removed from Book 1 (58). Changed check, needs signing: `level_marks_check.py` rule M3 (six do-alone exercises) removed with its self-test.
+- Reading edition: the 听说 / 读写 label prints on the teacher copy only (`render_r5.py`).
+- 香蕉, 草莓 added to the Book 3 Unit 2 word list as L rows. 蕉 and 莓 stay support characters with Pinyin; the recognise schedule is not changed.
+- 呢 吧 着 还是 come back in one speaking task each in Book 1 Unit 8, Book 2 Units 4 and 8 (all four) and Book 3 Unit 4 (呢, 还是).
+

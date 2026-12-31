@@ -509,8 +509,8 @@ PURPOSE_EN = {
 
 
 def level_zh(i, items, sectioned=False):
-    """核心 / 拓展; in a unit with section headings (or some item solo): 必学 / 拓展."""
-    if sectioned or any(x.get('solo') for x in items):
+    """核心 / 拓展; in a unit with section headings: 必学 / 拓展."""
+    if sectioned:
         return '拓展' if i.get('stream') == 'L' else '必学'
     return STREAM_ZH.get(i.get('stream', ''), i.get('stream', ''))
 
@@ -542,7 +542,9 @@ def render_exercises(b):
             out.append(h('h3', f'{x["zh"]} / {x["en"]}'))
         out.append(f'<div class="ex" data-ex="{esc(i.get("n",""))}">')
         label = i.get('label_zh') or KIND_ZH.get(i.get('kind', ''), i.get('kind', ''))
-        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)} · {esc(level_zh(i, items, bool(heads)))} · <span class="skill">{esc(skill_of(i))}</span>{" · 可以自己做" if i.get("solo") and TEACHER[0] else ""}</div>')
+        # John, 31 Dec 2026: no 听说 / 读写 label on a student's page; the teacher copy keeps it
+        skill = f' · <span class="skill">{esc(skill_of(i))}</span>' if TEACHER[0] else ''
+        out.append(f'<div class="exhead">{esc(i.get("n",""))}. {esc(label)} · {esc(level_zh(i, items, bool(heads)))}{skill}</div>')
         out.append(zh_block(i.get('prompt_zh',''), i.get('prompt_pinyin')) + p(i.get('prompt_en',''), 'en'))
         if i.get('must_write') and TEACHER[0]:
             # writing table V3: what the child writes from memory; the rest may be copied or written in Pinyin
