@@ -1,7 +1,10 @@
 {
  "_about": "Layout choices made by eye for Book 1; the fill planner starts from them (render_design.py, plan_seeds). wsc: a wide picture's scale. pin/nosplit: an item kept whole, so its text and its questions are never a page turn apart. solo: a pair of items set one under the other. tight / lead: mm less after an item / mm more between its sentences. nogrow: no extra writing rows. tclear: the title and setting of a dialogue stand beside its picture, and the first line starts below at full width. pb: the element opens a page. apw: the scale of an activity picture. brk: a box that may break. noside -1: the picture stays beside the questions. Many of these keep an exercise off the two sides of one leaf (an odd page and the even page behind it). spw: the scale of the picture beside an exercise. al: the lines each answer of a reading gets. rk: the rows of the reading cards that stand on their first page. A pb of 0: the element is never made to open a page.",
  "1": {},
- "2": {},
+ "2": {
+  "pin-x2-10": 1,
+  "nosplit-x2-10": 1
+ },
  "3": {
   "al-x3-16": 1
  },
@@ -99,7 +102,11 @@
  "6": {},
  "7": {},
  "8": {
-  "pb-x8-14": 1,
-  "pb-x8-19": 1
+  "pin-x8-2": 1,
+  "nosplit-x8-2": 1,
+  "pin-x8-9": 1,
+  "nosplit-x8-9": 1,
+  "pin-x8-13": 1,
+  "nosplit-x8-13": 1
  }
 }

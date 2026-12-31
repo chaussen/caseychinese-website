@@ -2978,6 +2978,9 @@ def ex_body_core(i, n, width, skip=False):
         labels = opts if len(opts) == 2 else None
         gapc = 'tf-gap' if v3_now() else 'tf-lead'
         rows = []
+        # with Pinyin the box column states its width, or its labels are measured without their ruby
+        wide = (f' style="width:{round(sum(max(hanlen(x) * S("body") * 0.3528, py_mm(o or "", S("body") * .6)) + 7 for x, o in zip(labels, list(opy) + ["", ""])), 1)}mm"'
+                if labels and S('ruby') else '')
         for k, s in enumerate(stems):
             if labels:
                 box = ''.join(tick() + (zh(x, opy[j], S('body'), cls='hz', tag='span') if j < len(opy) and opy[j] else hz(x, size=S('body')))
@@ -2986,9 +2989,10 @@ def ex_body_core(i, n, width, skip=False):
                 box = '<span class="ansbox"></span>'
             rows.append(f'<tr class="tf"><td class="tf-s">' + zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1))
                         # V3 units: no leader; two fresh readers took it for a line to write on
-                        + f'</td><td class="{gapc}"></td><td class="tfbox">{box}</td></tr>')
-        # round 10: where every statement fits one line its cell is only as wide as the text, so the leader runs from it
-        fit = labels and max((label_mm(x, st) for x in stems), default=0) + SUBIND + 48 < width
+                        + f'</td><td class="{gapc}"></td><td class="tfbox"{wide}>{box}</td></tr>')
+        # round 10: where every statement fits one line its cell is only as wide as the text, so the leader runs from it.
+        # Not with Pinyin: WeasyPrint sizes a one-line ruby cell too narrow, and the boxes ran off the page.
+        fit = labels and not S('ruby') and max((label_mm(x, st) for x in stems), default=0) + SUBIND + 48 < width
         out.append(f'<table class="tft{" tft1" if fit else ""}">' + ''.join(rows) + '</table>')
     elif kind == 'read_answer':
         if stems:
@@ -3507,14 +3511,18 @@ def b_extension(b, u):
     v3 = is_v3(u)
     cards = [] if v3 else b.get('cards') or []        # V3: they stand in 会认字
     head = header('extension', kept=False)
+    facing = (b.get('reading') or {}).get('facing')
     if cards:
         out.append(card_grid(cards, None, cls='ext-cards', head=head, bkey=(n, 'extension')))
+    elif v3 and b.get('reading') and not facing:
+        pass                    # the bar goes with the reading's page below, or it is left alone at a page foot
     else:
         # a reading too long for one page with its questions opens on a left page: the questions then face it
         out.append('<div class="xr-left">' + keep(head) + '</div>' if (b.get('reading') or {}).get('facing') else keep(head))
     rd = b.get('reading')
     if rd and v3:
-        out.append(reading_page(b, n))
+        page = reading_page(b, n)
+        out.append('<div class="keepgrp">' + head + page + '</div>' if not (cards or facing) else page)
     elif rd:
         pics = imgs(n, 'extension', lambda e: e['anchor'].startswith('拓展阅读'))
         wide = [p for p in pics if G['IMAGES'][p]['placement'] == 'wide']
