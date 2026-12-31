@@ -425,3 +425,13 @@ For John to confirm or change:
 - 香蕉, 草莓 added to the Book 3 Unit 2 word list as L rows. 蕉 and 莓 stay support characters with Pinyin; the recognise schedule is not changed.
 - 呢 吧 着 还是 come back in one speaking task each in Book 1 Unit 8, Book 2 Units 4 and 8 (all four) and Book 3 Unit 4 (呢, 还是).
 
+## 31 Dec 2026: John's Book 1 priority (O85, O86) — choices and checks below UNSIGNED
+
+- **Answer marks:** every Book 1 exercise names one of eleven `response_ui` values (oral, circle, tick, line, letter, number, colour, draw, blank, trace, grid). None says `none`. Gemini proposed thirteen; 对/不对 boxes are a `tick`, its four writing boxes are blank, trace and grid.
+- **New check, needs signing:** `answer_check.py` (kind and mode agree; the instruction names the act; a reading question is ticked or writes at most four taught characters; examples stand apart; 拓展 gives its reason; headings match; no 怪物).
+- **Changed check, needs signing:** `level_marks_check.py` M4 is one to five 拓展 a unit in Book 1 (was five to seven); Books 2 to 4 unchanged. M6 self-test uses a made-up word.
+- **拓展 in Book 1:** only a new passage, writing without a frame or an open role play: 13 exercises (were 44).
+- **Unit 4:** no monsters. Real people in exercises 21 to 25, the class picture (the monster on the board painted over with a line drawing), the speaking model and the test word 很大. Exercise 22 uses a picture put together from three pictures already in the book. Exercise 15 writes three sentences like an example in place of riddles.
+- **Added:** B1U1 exercise 25 (吗 questions, spoken); B1U8 exercises 26 to 28 (looking back); an example on seven writing tasks. Nothing cut.
+- **Not taken from the rewrite:** tasks that need new pictures; tracing 拓展字 with blank squares (table V3: 选做 has no blank squares); a second 看拼音，写汉字 in each unit (every unit test has one); judging wrong sentences; one monster drawing.
+

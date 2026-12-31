@@ -1930,7 +1930,7 @@
    "file": "images/b1_u04_activity.png",
    "unit": 4,
    "block": "activity",
-   "anchor": "activity 大家画一个怪物",
+   "anchor": "activity 大家画一个人",
    "placement": "inset",
    "aspect": "4:3",
    "print_size_mm": [
@@ -1943,12 +1943,11 @@
    ],
    "size": "673x508",
    "gen_batch": "D",
-   "alt_zh": "王老师在黑板上画一个有四只手、两只小耳朵的怪物，同学们举手说。",
-   "alt_en": "Ms Wang draws a monster with four hands and two small ears on the board while children call out.",
-   "purpose": "Shows the class monster: children call out one part each and the teacher draws exactly that.",
+   "alt_zh": "王老师在黑板上画一个人，同学们举手说。",
+   "alt_en": "Ms Wang draws a person on the board while children call out.",
+   "purpose": "Shows the class portrait: children call out one part each and the teacher draws exactly that.",
    "must_show": [
-    "Ms Wang drawing a friendly monster on the board",
-    "the monster has four hands and small ears",
+    "Ms Wang drawing a person on the board",
     "children with hands up"
    ],
    "must_not_show": [
@@ -1973,7 +1972,8 @@
     538,
     406
    ],
-   "slot_note": "Printed inside the exercise item or panel at 45.6 x 34.4 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
+   "slot_note": "Printed inside the exercise item or panel at 45.6 x 34.4 mm. The full picture is more than enough; blank paper above and below the drawing is not printed.",
+   "edit_note": "31 Dec 2026: the monster on the board was painted out and a plain line drawing of a child put in its place."
   },
   {
    "id": "b1_u04_radical",
@@ -5865,11 +5865,11 @@
    "added_run4": true
   },
   {
-   "id": "b1_u04_ex09_monsters",
-   "file": "images/b1_u04_ex09_monsters.png",
+   "id": "b1_u04_ex22_people",
+   "file": "images/b1_u04_ex22_people.png",
    "unit": 4,
    "block": "exercises",
-   "anchor": "exercises item 22 (three little monsters A B C)",
+   "anchor": "exercises item 22 (听一听，指一指)",
    "placement": "wide",
    "aspect": "9:4",
    "print_size_mm": [
@@ -5882,35 +5882,24 @@
    ],
    "size": "2126x945",
    "gen_batch": "D",
-   "alt_zh": "三个小怪物。",
-   "alt_en": "Three little monsters.",
-   "purpose": "Item 20: the child hears a three-sentence description and chooses A, B or C (the letters print as tiles under the picture). Left to right the monsters are A, B, C.",
+   "alt_zh": "三张图：A 头发很长的小红；B 明明举起两只手；C 哥哥和弟弟洗手。",
+   "alt_en": "Three pictures: A Xiaohong, her hair very long; B Mingming holding up both hands; C two brothers washing their hands.",
+   "purpose": "Three real children to tell apart by ear.",
    "must_show": [
-    "three friendly little monsters in a row, left to right:",
-    "A: two eyes, four ears, long hair",
-    "B: one big eye, four ears, no hair, a big mouth",
-    "C: one big eye, two ears, no hair, a small mouth",
-    "all the same size and colour so only these parts differ"
+    "long hair",
+    "two raised hands",
+    "washing hands"
    ],
    "must_not_show": [
     "letters or labels",
     "anything scary: teeth, claws, horns"
    ],
    "characters": [],
-   "prompt": "Minimalist illustration in the style of a mainland Chinese primary-school textbook, with the quiet feel of Chinese ink-and-wash painting (水墨淡彩, 白描): confident brush-ink outlines that vary in thickness, very few details, simple rounded shapes, flat pale washes of traditional mineral colours (soft indigo, pale ochre, cinnabar red, celadon green, light ink grey) on plain rice-paper white, lots of empty space (留白), backgrounds suggested with a few strokes or left blank. Children drawn simply and naturally, about five heads tall, small calm features, dot-like eyes, no blush gradients. Hand-painted, printed-book look; not digital, not glossy. Wide 9:4 panoramic landscape illustration that prints across the full text width (18 cm) but only 8 cm high: every figure in one row or two shallow rows, each face large and clear enough for a child to point at, plain simple background. Scene: Three friendly round little monsters standing in a row, all the same size and the same pale celadon colour, smiling. Left: two eyes, four ears, long flowing hair, a small mouth. Middle: one big eye, four ears, no hair, a big wide smiling mouth. Right: one big eye, two ears, no hair, a small mouth. Nothing else differs between them. Absolutely no text anywhere in the image: no letters, no numbers, no Chinese characters, no pseudo-writing, no signage, no labels, no logos, no watermark.",
+   "prompt": "Composed from b1_u04_ex05_compare (panel 1), b1_u04_ex04_body and b1_u04_ext_reading; not generated.",
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow",
    "order": 136,
    "position": "Full text width (both columns), at most 80 mm high: exercise pictures to point at, big group scenes, the front-matter line-up.",
-   "added_run4": true,
-   "slot_mm": [
-    94.1,
-    32.8
-   ],
-   "slot_px": [
-    1111,
-    387
-   ],
-   "slot_note": "Printed inside the exercise item or panel at 94.1 x 32.8 mm. The full picture is more than enough; blank paper above and below the drawing is not printed."
+   "added_run4": true
   },
   {
    "id": "b1_u05_ex03_old_drawings",

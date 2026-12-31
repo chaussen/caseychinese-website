@@ -25,7 +25,8 @@ sys.path.insert(0, TB)
 from page_readings import COMPONENTS          # noqa: E402
 PY_CLS = {'rt', 'py', 'cpy', 'pyl', 'pinyin'}
 ITEM = ('prompt_zh', 'prompt_pinyin', 'prompt_en', 'stem_zh', 'stem_pinyin', 'stem_en', 'questions_zh', 'questions_pinyin',
-        'questions_en', 'options', 'options_pinyin', 'options_en', 'passages', 'pairs')
+        'questions_en', 'options', 'options_pinyin', 'options_en', 'passages', 'pairs', 'example_zh', 'example_pinyin',
+        'bank_zh', 'bank_pinyin')
 # fields of the other blocks that are data or for the teacher, never printed in a student book
 NOT_PRINTED = {'type', 'form', 'text_type', 'kind', 'status', 'tier', 'stream', 'anchor', 'recognise_row', 'gloss_signed_off',
                'teacher_claims', 'teacher_note', 'purpose', 'must_know', 'mode', 'ref_id', 'focus', 'response_ui', 'dynasty', 'day', 'n',
@@ -128,10 +129,19 @@ def check(book, path):
                     if py and any(c in COMPONENTS for z in strings(i.get(k.replace('pinyin', 'zh'))) for c in z):
                         continue                   # a line that shows a character part (⺮) has a reading on each character
                     for s in strings(i.get(k)):
+                        # a line to circle in prints its choices where the blank stands (printed book)
+                        if (i.get('response_ui') == 'circle' and k in ('stem_zh', 'stem_pinyin') and '＿' in s
+                                and 'design' in os.path.basename(path)):
+                            pick = i.get('options' if k == 'stem_zh' else 'options_pinyin') or []
+                            s = s.replace('＿＿', '（' + ' / '.join(pick) + '）') if pick else s
                         if s.strip():
                             n += 1
                             if not (T.has_py(s) if py else T.has(s)):
                                 fails.append((un, f'item {i["n"]} {i["kind"]}', k, s))
+                for s in [o for r in i.get('reply') or [] for o in r.get('options') or []]:     # R3: the printed choices
+                    n += 1
+                    if not T.has(s):
+                        fails.append((un, f'item {i["n"]} {i["kind"]}', 'reply.options', s))
                 for s in strings(i.get('script_zh')):
                     if len(plain(s)) >= 6 and plain(s) not in seen and T.has(s):
                         fails.append((un, f'item {i["n"]} {i["kind"]}', 'script_zh is printed', s))

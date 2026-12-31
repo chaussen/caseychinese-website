@@ -556,6 +556,10 @@ def render_exercises(b):
         if i.get('must_write') and TEACHER[0]:
             # writing table V3: what the child writes from memory; the rest may be copied or written in Pinyin
             out.append(zh_block('不看书写：' + ' '.join(i['must_write'])))
+        for k, x in enumerate(i.get('example_zh') or []):      # the model stands apart, unnumbered (31 Dec 2026)
+            out.append(line_with_py('Example · ', x, (i.get('example_pinyin') or [None] * 9)[k]))
+        for k, x in enumerate(i.get('bank_zh') or []):
+            out.append(line_with_py('· ', x, (i.get('bank_pinyin') or [None] * 9)[k]))
         if i.get('stem_zh'):
             stems = i['stem_zh'] if isinstance(i['stem_zh'], list) else [i['stem_zh']]
             spy = i.get('stem_pinyin') or []
@@ -590,6 +594,9 @@ def render_exercises(b):
             qpy = i.get('questions_pinyin') or []
             for k, q in enumerate(qs):
                 out.append(line_with_py('? ', q, qpy[k] if k < len(qpy) else None))
+                for r in (i.get('reply') or [])[k:k + 1]:
+                    out.append('<div class="opts">' + ''.join(f'<span class="opt">☐ {han(o, None)}</span>' for o in r['options']) + '</div>'
+                               if r['by'] == 'tick' else '<div class="wline"></div>')
         for q in i.get('questions_en') or []:
             out.append(f'<p class="stem en">? {esc(q)}</p>')
             out.append('<div class="wline"></div>')

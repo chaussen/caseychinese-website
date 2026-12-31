@@ -8,7 +8,9 @@ and the section headings (John, 29 and 30 Dec 2026, on versions 2 and 3 of the B
   M1  at least four listening exercises, and every one of them, and every task with a teacher script, is 必学
   M2  every 基础写 character is written, and every core sentence pattern used, in a 必学 exercise
       (the patterns: vcaa/units/bNuNN.json, level_marks.core_sentence_frames)
-  M4  five to seven 选做 exercises; no 必学 exercise is built on a 选做 one (follows)
+  M4  Book 1: one to five 选做 exercises, only what asks more than the core (answer_check.py A5; John, 31 Dec 2026);
+      Books 2-4: five to seven, as before;
+      no 必学 exercise is built on a 选做 one (follows)
   M5  Book 1: the first two exercises need no earlier characters: one heard and done, one matched to pictures (no
       match needed when the first already shows a picture for every choice)
   M6  (a note, not a failure, in Books 2-4: these words were never in an exercise) every character the class reads in this unit stands in the text or in a 必学 exercise, and every must-know
@@ -26,7 +28,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LISTEN = ('listen_point', 'listen_answer')
-SEEN = ('prompt_zh', 'stem_zh', 'questions_zh', 'options', 'pairs', 'script_zh', 'passages')
+SEEN = ('prompt_zh', 'example_zh', 'reply', 'stem_zh', 'questions_zh', 'options', 'pairs', 'script_zh', 'passages')
 WRITES = ('write_sentence', 'write_paragraph', 'fill_blank', 'reorder', 'copy')
 NOT_TO = re.compile(r'不用写|不用抄|不写也|不做也|也没关系|不必|(?:need not|not need to|fine not to|fine to leave)')
 TIME = re.compile(r'年级|学期|第.{1,2}周|\b(?:Year|Term|Week)s? \d')
@@ -73,7 +75,8 @@ def check(name, u, frames, notes=None):
     for f in frames or ['(?!)']:
         if not any(re.search(f, s) for s in said):
             bad('M2', f'no 必学 exercise uses the pattern {f}')
-    if not 5 <= len(opt) <= 7:
+    lo, hi = (1, 5) if name[1] == '1' else (5, 7)
+    if not lo <= len(opt) <= hi:
         bad('M4', f'{len(opt)} 选做 exercises')
     for i in must:
         if i.get('follows') in opt:
@@ -152,9 +155,9 @@ def selftest():
     assert 'M1' in codes(lambda e, x: e[9].update(stream='L'))
     assert 'M1' in codes(lambda e, x: e[18].update(stream='L', script_zh=['你好']))
     assert 'M2' in codes(lambda e, x: [i.update(must_write=[c for c in i.get('must_write') or [] if '么' not in c]) for i in e.values()])
-    assert 'M4' in codes(lambda e, x: e[18].update(stream='L'))
+    assert 'M4' in codes(lambda e, x: [e[n].update(stream='L') for n in (2, 3, 4, 5, 8)])
     assert 'M5' in codes(lambda e, x: [p.pop('icon') for p in e[2]['pairs']])
-    assert 'M6' in codes(lambda e, x: e[21].update(stem_zh='他的头很大。'))
+    assert 'M6' in codes(lambda e, x: next(b for b in x['blocks'] if b['type'] == 'vocabulary')['must_know'].append('恐龙'))
     sec = lambda x: next(b for b in x['blocks'] if b['type'] == 'exercises')['sections']
     assert 'M8' in codes(lambda e, x: sec(x)[0].update(before=3))
     assert 'M8' in codes(lambda e, x: sec(x)[1].update(before=9))

@@ -673,6 +673,8 @@ def kcls(size):
 
 
 def blank_html(style='line'):
+    if style.startswith('<'):
+        return style
     if style == 'box1':
         return '<span class="bl-box"><span class="tz tz-in"></span></span>'
     if style == 'box3':
@@ -2363,7 +2365,7 @@ def join_rows(parts, ch):
     return '<br>'.join(''.join(parts[j] for j in c) for c in ch)
 
 
-def opt_tiles(opts, pys, swatch=False, cls='', avail=None, ens=None):
+def opt_tiles(opts, pys, swatch=False, cls='', avail=None, ens=None, letters=False):
     """ens: the English under each tile (options_en), for the item a first-visit child does (hand-off 28, §4)."""
     ens = ens or []
     tiles, ws = [], []
@@ -2374,13 +2376,14 @@ def opt_tiles(opts, pys, swatch=False, cls='', avail=None, ens=None):
     for k, o in enumerate(opts):
         sw = f'<span class="sw" style="background:{SWATCH[o]}"></span>' if swatch and o in SWATCH else ''
         p = pys[k] if k < len(pys) else ''
-        tiles.append(f'<span class="tile {cls}">{sw}{hz(o, "tile-zh", st, beside=p)}'
+        lt = f'<span class="opt-l" lang="en-AU">{chr(65 + k)}</span>' if letters and not re.match('[A-F] ', o) else ''
+        tiles.append(f'<span class="tile {cls}">{lt}{sw}{hz(o, "tile-zh", st, beside=p)}'
                      + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p) if p.strip() else NBSP}</span>' if p else '')
                      + (f'<span class="tile-en" lang="en-AU">{esc(ens[k])}</span>' if k < len(ens) else '') + '</span>')
         # a tile: its content (at least 14 mm, WeasyPrint sets min-width on the content), padding 3 mm,
         # border .42 mm, margin 1.5 mm
         cw = max(label_mm(o, st) + (4.5 if sw else 0), py_mm(p, 8.5) if p else 0, py_mm(ens[k], 8.5) if k < len(ens) else 0)
-        ws.append(max(14 if 'ctile' not in cls else 11, cw + .5) + 3.42 + 1.5)
+        ws.append(max(14 if 'ctile' not in cls else 11, cw + .5 + (5 if lt else 0)) + 3.42 + 1.5)
     if avail is None:
         avail = W('full') - hang() - 1
     return '<div class="tiles">' + join_rows(tiles, balanced_rows(ws, avail)) + '</div>'
@@ -2515,17 +2518,19 @@ def _li_mm(h, w):
     lat = sum(1 for c in txt if c.isascii() and c.isalpha())
     line = st * 0.3528 * (1.75 if S('ruby') else 1.6) + (rt_pt(st) * 0.3528 + 0.8 if S('ruby') and han else 0)
     nl = max(1, math.ceil((han * st * 0.3528 + lat * 1.6) / max(20, w - SUBIND)))
-    return nl * line + h.count('class="tzrow"') * (S('box') + 0.27) + h.count('<span></span>') * 7 * (h.count('enlines') > 0) + 2.4
+    return nl * line + h.count('class="tzrow"') * (S('box') + 0.27) + h.count('<span></span>') * 9 * (h.count('enlines') > 0) + 2.4
 
 
-VALID_RESPONSE_UI = ('none', 'blank', 'trace', 'grid')
+# How a task is answered (John, 31 Dec 2026): oral = said, pointed to or acted; the others name the mark the
+# child makes. answer_check.py holds each kind to its modes and the instruction to the matching verb.
+VALID_RESPONSE_UI = ('none', 'oral', 'blank', 'trace', 'grid', 'circle', 'tick', 'line', 'letter', 'number', 'draw', 'colour')
 
 
 def resolve_response_ui(item, default='grid'):
-    """Return explicit optional response_ui ('none'|'blank'|'trace'|'grid') or safe default."""
+    """Return the explicit response_ui (one of VALID_RESPONSE_UI) or a safe default."""
     raw = (item.get('response_ui') or '').strip().lower()
     if raw in VALID_RESPONSE_UI:
-        return raw
+        return 'none' if raw == 'oral' else raw          # said, pointed to or acted: nothing to write on
     if item.get('answer_lang') == 'en' and default == 'grid':
         return 'blank'
     return default
@@ -2610,6 +2615,42 @@ def left_py(p):
     return (f' <span class="mpy" lang="zh-Latn-pinyin">{esc(p["left_pinyin"])}</span>') if p.get('left_pinyin') and S('ruby') else ''
 
 
+def example_html(i, st):
+    """R6: the model sentences of an item, apart from the numbered sub-items; and the words to copy, if any."""
+    out = ''
+    ex = i.get('example_zh') or []
+    if ex:
+        py = (i.get('example_pinyin') or []) if S('ruby') else []
+        out += ('<table class="eg"><tr><td class="eg-t">' + tag2('例子') + '<span class="eg-en" lang="en-AU">Example</span></td><td>'
+                + ''.join(zh(x, py[k] if k < len(py) and py[k] else None, st) for k, x in enumerate(ex)) + '</td></tr></table>')
+    bank = i.get('bank_zh') or []
+    if bank:
+        py = (i.get('bank_pinyin') or []) if S('ruby') else []
+        out += ('<div class="wbank">' + ''.join(zh(x, py[k] if k < len(py) else None, st - 1, tag='span', cls='wb')
+                                                for k, x in enumerate(bank)) + '</div>')
+    return out
+
+
+def reply_html(r, width, st):
+    """R3: how one reading question is answered: tick one printed choice, or write the word in its squares."""
+    if r['by'] == 'write':
+        after = f'<span class="wr-a">{hz(r["after"], "", st)}</span>' if r.get('after') else ''
+        return f'<div class="wr-r">{boxes(hanlen(r["key"]), width)}{after}</div>'
+    return '<div class="treply">' + ''.join(
+        '<span class="tk">' + tick() + (zh(o, None, st - 1, tag='span', cls='hz') if re.search('[\u4e00-\u9fff]', o)
+                                        else f'<span class="tk-en" lang="en-AU">{esc(o)}</span>') + '</span>'
+        for o in r['options']) + '</div>'
+
+
+def colour_row(s, st):
+    """第一排：三　三　三 — the label, then one box round each number, to colour."""
+    m = re.fullmatch(r'(第.排)：((?:[一二三四五六七八九十][\s\u3000]*)+)', s or '')
+    if not m:
+        return None
+    return (f'<table class="crow"><tr><td class="cr-l">' + zh(m.group(1) + '：', None, st, tag='span') + '</td>'
+            + ''.join(f'<td class="cbox">{hz(c, "", st + 4)}</td>' for c in re.findall(r'\S', m.group(2))) + '</tr></table>')
+
+
 def ex_body_core(i, n, width, skip=False):
     kind = i.get('kind')
     opts = i.get('options') or []
@@ -2641,6 +2682,7 @@ def ex_body_core(i, n, width, skip=False):
             wv = round((W('full') - hang()) * sc, 1) if isinstance(sc, float) and sc > 0 and G['IMAGES'][iid]['placement'] == 'wide' else 0
             out.append(f'<div class="wsc">{fig(iid, size=(wv, 0))}</div>' if wv else fig(iid, 'ex-wide'))
     out.append(pre_x)
+    out.append(example_html(i, st))
     lines_ = item_space(i, n)[1] if item_space(i, n)[0] == 'lines' else 0
     if kind == 'listen_point':
         card_ids = card_strip_ids(n, i)
@@ -2707,6 +2749,7 @@ def ex_body_core(i, n, width, skip=False):
             for k, (q, qpy_) in enumerate(zip(i['questions_zh'], i.get('questions_pinyin') or [None] * 9))) + '</table>')
     elif kind == 'listen_answer':
         nbox = item_space(i, n)[0] == 'nbox'
+        shown = resolve_response_ui(i, default='none' if opts else 'grid') != 'none' or G['BOOK'] != 1
         qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
         qrows = [f'<li class="si">' + zh(q, qpy[k] if k < len(qpy) else None, st, cls='sub' if len(qs) > 1 else '',
                                           lead=subn(k + 1) if len(qs) > 1 else '') + '</li>' for k, q in enumerate(qs)]
@@ -2743,7 +2786,7 @@ def ex_body_core(i, n, width, skip=False):
                 st_ = f' style="margin-right:{gap}mm"' if gap is not None else ''
                 if gap is not None and k == len(opts) - 1:
                     st_ = ' style="margin-right:0"'
-                chips.append(f'<span class="ochip"{st_}>{pic}<span class="oc-row">{"" if nbox else '<span class="tickc"></span>'}{hz(o, "tile-zh", st, beside=p)}</span>'
+                chips.append(f'<span class="ochip"{st_}>{pic}<span class="oc-row">{'' if nbox or not shown else '<span class="tickc"></span>'}{hz(o, "tile-zh", st, beside=p)}</span>'
                              + (f'<span class="tile-py" lang="zh-Latn-pinyin">{esc(p)}</span>' if p else '')
                              + ('<span class="nbox"></span>' if nbox else '') + '</span>')
             out.append('<div class="ochips">' + (join_rows(chips, ch) if ch else ''.join(chips)) + '</div>' + PRE)
@@ -2751,7 +2794,9 @@ def ex_body_core(i, n, width, skip=False):
         qen = as_list(i.get('questions_en'))
         tot = len(qs) + len(qen)
         ui = resolve_response_ui(i, default='none' if opts else 'grid')
-        if not opts and qs and lines_:
+        if i.get('reply'):
+            qrows = [q[:-5] + reply_html(i['reply'][k], width, st) + '</li>' for k, q in enumerate(qrows)]
+        elif not opts and qs and lines_:
             qrows = [q[:-5] + enl(k, tot, lines_) + '</li>' for k, q in enumerate(qrows)]
         elif not opts and qs and ui != 'none':
             ans = as_list(i.get('answer'))
@@ -2812,11 +2857,26 @@ def ex_body_core(i, n, width, skip=False):
             rows.append('<li class="si">' + zh(s, spy[k] if k < len(spy) else None, st, blanks=sty, cls='sub', lead=subn(k + 1)) + '</li>')
         out.append(stem_list(rows, stems, width, bw))
     elif kind == 'choose':
-        if opts:
-            out.append(opt_tiles(opts, opy, avail=width - hang() - 1) + PRE)
-        rows = ['<li class="si">' + zh(s, spy[k] if k < len(spy) else None, st, blank='paren', cls='sub', lead=subn(k + 1)) + '</li>'
-                for k, s in enumerate(stems)]
-        out.append(stem_list(rows, stems, width))
+        mode = resolve_response_ui(i, default='letter')
+        rows = []
+        if mode == 'circle':
+            ipy = i.get('options_pinyin') or []
+            pick = '（' + ' / '.join(opts) + '）'
+            shown_ = []
+            for k, x in enumerate(stems):
+                line = x.replace('＿＿', pick) if opts else x
+                py = spy[k] if k < len(spy) else None
+                if py and opts and '＿＿' in x:
+                    py = py.replace('＿＿', '（' + ' / '.join(ipy) + '）') if len(ipy) == len(opts) else None
+                shown_.append(line)
+                rows.append('<li class="si si-pick">' + zh(line, py, st, cls='sub', lead=subn(k + 1)) + '</li>')
+            out.append(stem_list(rows, shown_, width))
+        else:
+            if opts:
+                out.append(opt_tiles(opts, opy, avail=width - hang() - 1, letters=mode == 'letter') + PRE)
+            rows = ['<li class="si">' + zh(s, spy[k] if k < len(spy) else None, st, blank='paren' if mode == 'letter' else 'box1',
+                                           cls='sub', lead=subn(k + 1)) + '</li>' for k, s in enumerate(stems)]
+            out.append(stem_list(rows, stems, width))
     elif kind == 'reorder':
         ans = as_list(i.get('answer'))
         ui = resolve_response_ui(i, default='grid')
@@ -2834,10 +2894,11 @@ def ex_body_core(i, n, width, skip=False):
                     + '</table>' + ('<div class="nrow">' + icon('arrow', 'ic-s flip').join(['<span class="nbox"></span>'] * len(toks)) + '</div>' if lett else '')
                     + '</li>')
                 continue
-            if len(toks) >= 8:
+            if len(toks) >= 8 or ui == 'number':
                 # many cards (the twelve animals): the child numbers them, so each has a box for its number
-                half = math.ceil(len(toks) / 2) if len(toks) <= 12 else len(toks)
-                rows.append('<li class="si"><div class="tiles ntiles">' + ''.join(
+                half = math.ceil(len(toks) / 2) if 8 <= len(toks) <= 12 else len(toks)
+                num = subn(k + 1) if len(stems) > 1 else ''
+                rows.append(f'<li class="si"><div class="tiles ntiles">{num}' + ''.join(
                     ('<br>' if j == half else '') + f'<span class="ntile"><span class="rtile">{hz(t, "", st + 3, force=any(any(need(x)) for x in toks))}</span>'
                     '<span class="nbox"></span></span>' for j, t in enumerate(toks)) + '</div></li>')
                 continue
@@ -2865,15 +2926,21 @@ def ex_body_core(i, n, width, skip=False):
         rows = []
         for k, s in enumerate(stems):
             a = ans[k] if k < len(ans) and isinstance(ans[k], str) else s
+            if G['BOOK'] == 1:          # a bracketed note in an answer is not written
+                a = re.sub(r'（[^）]*）', '', a)
             nbox = hanlen(a) + 1      # answer read for length only
             if k == 0 and i.get('model_first'):          # the model is read, never copied: no grid under it
                 rows.append('<li class="si si-model">' + zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1)
                                                             + f'<span class="mdl">{tag2("例子")}</span>') + '</li>')
                 continue
-            if re.search(r'[\u4e00-\u9fff]', s or ''):
+            word = False            # 看拼音，写汉字: exactly the word's squares, beside its pinyin
+            if colour_row(s, st):
+                line = f'<div class="crow-w">{subn(k + 1)}{colour_row(s, st)}</div>'
+            elif re.search(r'[\u4e00-\u9fff]', s or ''):
                 line = zh(s, spy[k] if k < len(spy) else None, st, cls='sub', lead=subn(k + 1))
             else:
-                line = f'<p class="pyl stem-py sub" lang="zh-Latn-pinyin">{subn(k + 1)}{esc(s)}</p>'
+                word = G['BOOK'] == 1 and ui == 'grid'
+                line = f'<p class="pyl stem-py sub" lang="zh-Latn-pinyin">{subn(k + 1)}{esc(s.replace("＿", "").strip() if word else s)}</p>'
             if ui == 'none':
                 sp = ''
             elif ui == 'blank' or i.get('answer_lang') == 'en':
@@ -2881,8 +2948,12 @@ def ex_body_core(i, n, width, skip=False):
             elif ui == 'trace':
                 # a bracketed note in the answer (一（1笔）) is for the teacher, never traced
                 sp = trace_boxes(re.sub(r'（[^）]*）', '', a or s), width)
+            elif word:
+                sp = boxes(hanlen(a), width)
+            elif G['BOOK'] == 1 and colour_row(s, st):
+                sp = boxes(len(a) + 2, width)      # a short fixed sentence: its characters and two spare, not a full row
             else:
-                sp = answer_boxes(nbox, width, mk(k, len(stems)))
+                sp = answer_boxes(nbox, width, 0 if G['BOOK'] == 1 else mk(k, len(stems)))
             rows.append(f'<li class="si">{line}{sp}</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_paragraph':
@@ -3028,7 +3099,9 @@ def ex_body_core(i, n, width, skip=False):
         for k, q in enumerate(qs):
             a = ans[k] if k < len(ans) and isinstance(ans[k], str) else ''
             alen = hanlen(a) if a else 10
-            if ui == 'none':
+            if i.get('reply'):
+                sp = reply_html(i['reply'][k], width, st)
+            elif ui == 'none':
                 sp = ''
             elif ui == 'blank' or i.get('answer_lang') == 'en':
                 sp = enl(k, tot, plan(f'al-x{n}-{i["n"]}') or 2)      # al: the lines an answer gets, by eye
@@ -3119,10 +3192,9 @@ def stem_list(rows, stems, width, blank=4.2):
 SPACES = {1: [
     (1, 'ask_answer', '画一个笑脸', 'faces', 4),
     (2, 'ask_answer', '把同学的家人画出来', 'box', 52),
-    (3, 'listen_answer', '听老师读（或听录音），写一写', 'lines', 1),
     (3, 'ask_answer', '画一张颜色表', 'tally', (6, 1)),
     (4, 'ask_answer', '左手还是右手', 'tally', (2, 1, ('左手', '右手'))),
-    (4, 'read_answer', '把大头画出来', 'box', 62),
+    (4, 'read_answer', '把爷爷画出来', 'box', 62),
     (6, 'listen_answer', '早饭的写 1', 'nbox', None),
     (7, 'listen_answer', '大家在哪里找课本', 'nbox', None),
 ]}
@@ -4609,6 +4681,21 @@ td.mpic-p { width: 19mm; }
 .mpy { font: %(prompt_en)spt %(ENB)s; color: %(ad)s; }
 .badge-ch .rt { color: #fff; }
 .mdl { color: %(ink)s; background: %(paper3)s; }
+table.eg { border-collapse: collapse; margin: .6mm 0 2.4mm; }
+table.eg td { border: .35mm dashed %(ink)s; padding: 1mm 3mm; vertical-align: middle; }
+table.eg td.eg-t { border-right: 0; font-weight: bold; white-space: nowrap; }
+table.eg td + td { border-left: 0; }
+.eg-en { display: block; font-size: %(label)spt; }
+.treply { margin: 1mm 0 1.8mm; }
+.tk { display: inline-block; margin: 0 7mm 1mm 0; white-space: nowrap; }
+.tk .tick { margin-right: 1.5mm; }
+.wr-r { margin: 1mm 0 1.8mm; }
+.wr-r .tzrows, .wr-r .tzrow { display: inline-block; vertical-align: middle; }
+.wr-a { margin-left: 2mm; vertical-align: middle; }
+.opt-l { display: inline-block; font: bold %(label)spt %(HEI)s; margin-right: 1.8mm; vertical-align: 1mm; }
+table.crow { display: inline-table; border-collapse: separate; border-spacing: 2mm 0; }
+table.crow td.cr-l { vertical-align: middle; }
+table.crow td.cbox { width: 11mm; height: 11mm; border: .4mm solid %(ink)s; border-radius: 2mm; text-align: center; vertical-align: middle; }
 table.chgrid { width: 100%%; border-collapse: collapse; table-layout: fixed; }
 td.cs { padding: 0; vertical-align: top; }
 table.cs-t { border-collapse: collapse; }
@@ -4875,7 +4962,7 @@ tr.pm-gap td { height: 12mm; }
 table.pairt { width: 100%%; }
 table.pairt td.pq { width: 1%%; white-space: nowrap; } table.pairt td.po { width: 1%%; white-space: nowrap; padding-left: 1.5mm; }
 /* ruled answer lines for English answers (run 4): one weight, dark enough to write on and to print */
-.enlines span { display: block; border-bottom: 0.3mm solid #ADA69F; height: 7mm; }
+.enlines span { display: block; border-bottom: 0.3mm solid #ADA69F; height: 9mm; }
 .si > p + .enlines { break-before: avoid; page-break-before: avoid; }
 .enlines { break-inside: avoid; page-break-inside: avoid; }
 
@@ -6002,14 +6089,15 @@ def plan_unit(n, pages, plan, notes):
                     plan['grow-' + x] = have + add
                     gap -= add * row_mm
                     changed = True
-            elif kind in GRID_KINDS and have < (2 if gap >= 45 else 1) and full_width(x, items, plan) and (
+            elif kind in GRID_KINDS and not (G['BOOK'] == 1) and have < (2 if gap >= 45 else 1) and full_width(x, items, plan) and (
                     len(as_list(items[x].get('questions_zh') if kind == 'read_answer' else items[x].get('stem_zh')))
                     * row_mm <= gap - 8) and len(as_list(items[x].get('questions_zh') if kind == 'read_answer' else items[x].get('stem_zh'))):
                 nsub = len(as_list(items[x].get('questions_zh') if kind == 'read_answer' else items[x].get('stem_zh')))
                 plan['grow-' + x] = have + 1
                 gap -= nsub * row_mm
                 changed = True
-            elif plan.get('growl-' + x) is None and full_width(x, items, plan) and not (kind in GRID_KINDS and have >= 1):
+            elif (plan.get('growl-' + x) is None and full_width(x, items, plan) and not (kind in GRID_KINDS and have >= 1)
+                  and not (G['BOOK'] == 1 and kind in ('write_sentence', 'reorder', 'read_answer'))):
                 # run 6 (B4 pp. 15, 16, 143, 146): a row (or ruled line) more for every sub-item does not fit, so
                 # only the last sub-items of the item get one, as many as fit, from the last up
                 it = items[x]
