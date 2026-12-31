@@ -556,6 +556,69 @@
        "pinyin": "zì"
       }
      ]
+    },
+    "pinyin_page": {
+     "title_zh": "拼音和声调",
+     "title_en": "Pinyin and the Tones",
+     "body_en": "Chinese has four tones, plus a light one. The mark over the vowel tells you which. First tone (mā) is held flat and high, like a note sung straight. Second (má) rises, the way an English question rises. Third (mǎ) dips low and comes back up. Fourth (mà) falls sharply, like a firm 'no'. A syllable with no mark at all (ma) is the neutral tone: say it light and short. The tone is part of the word, not decoration — mā is mum and mǎ is a horse.\n\nThree words change their tone depending on what follows. 一 is yī on its own and when counting, yì before a first, second or third tone (yì tiān), and yí before a fourth tone (yí gè, yí kè). 不 is bù, but bú before a fourth tone (bú shì, bú kàn). And when two third tones meet, the first is said as a second: 你好 is written nǐ hǎo and said ní hǎo. You do not have to learn the rules to speak — you will hear them. They are here so that the pinyin in this book makes sense to you.",
+     "tones": [
+      {
+       "mark": "ˉ",
+       "example": "mā",
+       "meaning_en": "mum",
+       "shape_en": "high and flat"
+      },
+      {
+       "mark": "ˊ",
+       "example": "má",
+       "meaning_en": "hemp",
+       "shape_en": "rising"
+      },
+      {
+       "mark": "ˇ",
+       "example": "mǎ",
+       "meaning_en": "horse",
+       "shape_en": "dipping, then rising"
+      },
+      {
+       "mark": "ˋ",
+       "example": "mà",
+       "meaning_en": "to scold",
+       "shape_en": "falling"
+      },
+      {
+       "mark": "—",
+       "example": "ma",
+       "meaning_en": "(question particle)",
+       "shape_en": "neutral: light and short"
+      }
+     ],
+     "charts": [
+      {
+       "title_en": "Initials (the sound a syllable starts with)",
+       "title_zh": "声母",
+       "rows": [
+        "b p m f",
+        "d t n l",
+        "g k h",
+        "j q x",
+        "zh ch sh r",
+        "z c s",
+        "y w"
+       ]
+      },
+      {
+       "title_en": "Finals (the sound it ends with)",
+       "title_zh": "韵母",
+       "rows": [
+        "a o e i u ü",
+        "ai ei ui ao ou iu ie üe er",
+        "an en in un ün",
+        "ang eng ing ong"
+       ]
+      }
+     ],
+     "note_en": "After j, q, x and y the two dots of ü are not written: ju, qu, xu and yu are read with ü. After n and l the dots stay: nǚ (woman), lǜ (green)."
     }
    },
    "units": [
@@ -1566,6 +1629,7 @@
          "pinyin": "le",
          "meaning_en": "marks something completed: 吃了饭 'once the meal was eaten'",
          "tier": "core",
+         "note_en": "A second use. In Book 1, 了 marked a change: 我九岁了.",
          "review": true
         },
         {
@@ -16517,6 +16581,7 @@
          "pinyin": "máo",
          "meaning_en": "ten cents (in speech)",
          "tier": "core",
+         "note_en": "A second meaning. In Book 1, 毛 meant hair or fur.",
          "review": true
         },
         {

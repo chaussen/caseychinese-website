@@ -2095,7 +2095,10 @@ def b_vocab(b, u):
         k0 = max(1, int(G['IMAGES'][side[0]]['print_size_mm'][1] // 9.2))
     # beside the figure one column (tinted every other row); then rows of cols words, reading left to
     # right, the tint every other grid row
-    rows = [row(k, r, (k % 2 == 0) if k < k0 else ((k - k0) // cols) % 2 == 0) for k, r in enumerate(rows_data)]
+    # words met before stand in one short strip under the table (word and Pinyin only), so the table holds the new ones
+    again = [r for r in rows_data if r.get('review')]
+    rows = [row(k, r, (k % 2 == 0) if k < k0 else ((k - k0) // cols) % 2 == 0)
+            for k, r in enumerate([r for r in rows_data if not r.get('review')])]
     note = icon('star', 'ic-s vstar') + 'must know' if mk else ''
     if S('ruby') and any(r.get('tier') == 'L' for r in rows_data):
         note += ('\u2003' if note else '') + ext_mark() + ' going further'
@@ -2113,6 +2116,11 @@ def b_vocab(b, u):
     grid = ''.join(f'<tr{" class=vz" if (i // cols) % 2 == 0 else ""}>' + ''.join(f'<td>{x}</td>' for x in rows[i:i + cols]) + '<td></td>' * (cols - len(rows[i:i + cols])) + '</tr>'
                    for i in range(0, len(rows), cols))
     out.append(f'<table class="vocab vc{cols}">{grid}</table>')
+    if again:
+        chips = ''.join(f'<span class="chip">{hz(r.get("word"), beside=r.get("pinyin"))}<span class="chip-py" lang="zh-Latn-pinyin">{esc(r.get("pinyin"))}</span></span>'
+                        for r in again)
+        out.append(f'<div class="keepgrp vagain"><div class="sub-h">{hz("复习")}<span class="sub-en" lang="en-AU">Words you have met</span></div>'
+                   f'<div class="chips">{chips}</div></div>')
     return ''.join(out)
 
 
