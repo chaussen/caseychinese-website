@@ -13018,22 +13018,35 @@
         "en": "Look at the characters from the last unit: which one has 车 on the left? Circle it."
        },
        "recycle_words": [
+        "社区",
         "图书馆",
+        "医院",
+        "医生",
+        "商场",
+        "餐厅",
         "旁边",
         "左边",
         "右边",
         "远",
         "大树",
         "离",
+        "营养",
+        "蔬菜",
+        "水果",
         "牛奶",
         "常常",
         "觉得",
+        "生病",
         "累",
         "重要",
         "一件事",
         "祝",
         "像",
+        "飞机",
+        "地铁",
         "出发",
+        "护照",
+        "行李",
         "小时",
         "张",
         "别的",
@@ -13062,7 +13075,16 @@
         "",
         "",
         "",
+        "",
+        "",
+        "",
+        "",
+        "",
         "dàshù",
+        "",
+        "",
+        "",
+        "",
         "",
         "",
         "",
@@ -13071,6 +13093,10 @@
         "zhòngyào",
         "",
         "zhù",
+        "",
+        "",
+        "",
+        "",
         "",
         "",
         "",
@@ -15072,6 +15098,68 @@
          "purpose": "SP",
          "skill": "听说",
          "response_ui": "none"
+        },
+        {
+         "n": 24,
+         "kind": "fill_blank",
+         "label_zh": "回头看：词",
+         "prompt_zh": "填一填：这些词前面学过。用框里的词填空，每个词用一次：护照 · 商场 · 餐厅 · 社区 · 行李 · 医院 · 地铁 · 营养。",
+         "prompt_en": "Words from earlier units. Fill each blank with a word from the box, using each word once.",
+         "stem_zh": [
+          "生病了，要去＿＿看医生。",
+          "星期六晚上，我们在一家中国＿＿吃饭。",
+          "蔬菜和水果很有＿＿。",
+          "坐飞机去中国，一定要带＿＿。",
+          "爷爷帮我拿很重的＿＿。",
+          "在上海，我们常常坐＿＿去看朋友。",
+          "星期天很多人去＿＿买东西。",
+          "我家旁边的＿＿中心有中文课。"
+         ],
+         "answer": [
+          "医院",
+          "餐厅",
+          "营养",
+          "护照",
+          "行李",
+          "地铁",
+          "商场",
+          "社区"
+         ],
+         "answer_note": {
+          "zh": "先读全部的句子，再填。",
+          "en": "Read every sentence first, then fill in."
+         },
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "none",
+         "must_write": [
+          "医",
+          "院",
+          "行",
+          "地",
+          "场"
+         ],
+         "pinyin_ok": true
+        },
+        {
+         "n": 25,
+         "kind": "ask_answer",
+         "label_zh": "回头看：说",
+         "prompt_zh": "说一说：从第24题里选三个词，每个词说一句自己的话。同桌听完，说出你用了哪三个词。",
+         "prompt_en": "Choose three words from item 24 and say a sentence of your own with each. Your partner names the three words you used.",
+         "answer": [
+          "（各人不一样。）"
+         ],
+         "answer_note": {
+          "zh": "句子是自己的就好。",
+          "en": "Any sentence of the student's own is fine."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none",
+         "follows": 24
         }
        ],
        "sections": [
@@ -15122,6 +15210,12 @@
          "zh": "改编故事，演出来",
          "pinyin": "Gǎibiān gùshi, yǎn chūlái",
          "en": "Retell the story and perform"
+        },
+        {
+         "before": 24,
+         "zh": "回头看一看",
+         "pinyin": "Huítóu kàn yi kàn",
+         "en": "Looking back"
         }
        ]
       },
@@ -22355,17 +22449,22 @@
         "比较",
         "最",
         "差不多",
+        "汉语",
         "文化",
         "世界",
         "冰",
         "正好",
         "故事",
         "传说",
+        "神话",
+        "神仙",
         "从前",
         "以前",
         "很久很久以前",
         "后来",
+        "勇敢",
         "见面",
+        "生气",
         "怕",
         "怪",
         "一次",
@@ -22374,14 +22473,18 @@
         "七夕",
         "高兴",
         "男孩",
+        "电视",
         "电话",
         "手机",
+        "上网",
         "网上",
         "信息",
+        "发信息",
         "视频",
         "有用",
         "能",
         "玩",
+        "机器",
         "聊天",
         "生活",
         "理由",
@@ -22449,7 +22552,16 @@
         "",
         "",
         "",
+        "",
+        "",
+        "",
+        "",
+        "",
         "gāoxìng",
+        "",
+        "",
+        "",
+        "",
         "",
         "",
         "",
@@ -24412,6 +24524,75 @@
          "response_ui": "none",
          "stream": "core",
          "skill": "读写"
+        },
+        {
+         "n": 24,
+         "kind": "fill_blank",
+         "label_zh": "回头看：词",
+         "prompt_zh": "填一填：这些词前面学过。用框里的词填空，每个词用一次：发信息 · 汉语 · 生气 · 机器 · 电视 · 勇敢 · 上网 · 神话。",
+         "prompt_en": "Words from earlier units. Fill each blank with a word from the box, using each word once.",
+         "stem_zh": [
+          "小东很＿＿，看见大狗也不怕。",
+          "弟弟拿走了我的书，我很＿＿。",
+          "奶奶给我讲了一个天上神仙的＿＿。",
+          "我常常用手机给朋友＿＿。",
+          "晚上我们一家人一起看＿＿。",
+          "我常常＿＿找学习上要用的东西。",
+          "中文也叫＿＿。",
+          "洗衣机是帮人洗衣服的＿＿。"
+         ],
+         "answer": [
+          "勇敢",
+          "生气",
+          "神话",
+          "发信息",
+          "电视",
+          "上网",
+          "汉语",
+          "机器"
+         ],
+         "answer_note": {
+          "zh": "先读全部的句子，再填。",
+          "en": "Read every sentence first, then fill in."
+         },
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "none",
+         "must_write": [
+          "生",
+          "气",
+          "话",
+          "信",
+          "息",
+          "电",
+          "视",
+          "上",
+          "网",
+          "汉",
+          "语",
+          "机"
+         ],
+         "pinyin_ok": true
+        },
+        {
+         "n": 25,
+         "kind": "ask_answer",
+         "label_zh": "回头看：说",
+         "prompt_zh": "说一说：从第24题里选三个词，每个词说一句自己的话。同桌听完，说出你用了哪三个词。",
+         "prompt_en": "Choose three words from item 24 and say a sentence of your own with each. Your partner names the three words you used.",
+         "answer": [
+          "（各人不一样。）"
+         ],
+         "answer_note": {
+          "zh": "句子是自己的就好。",
+          "en": "Any sentence of the student's own is fine."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none",
+         "follows": 24
         }
        ],
        "sections": [
@@ -24462,6 +24643,12 @@
          "zh": "说一说，写一写",
          "pinyin": "Shuō yi shuō, xiě yi xiě",
          "en": "Talk, then write"
+        },
+        {
+         "before": 24,
+         "zh": "回头看一看",
+         "pinyin": "Huítóu kàn yi kàn",
+         "en": "Looking back"
         }
        ]
       },

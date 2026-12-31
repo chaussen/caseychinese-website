@@ -12793,8 +12793,10 @@
        },
        "recycle_words": [
         "将来",
+        "愿望",
         "愿意",
         "成功",
+        "理想",
         "挑战",
         "选择",
         "工作",
@@ -12810,8 +12812,12 @@
         "手艺",
         "好处",
         "年级",
+        "媒体",
         "新闻",
+        "电视",
+        "电视台",
         "广告",
+        "直播",
         "明星",
         "真的",
         "马上",
@@ -12820,13 +12826,20 @@
         "原来",
         "原因",
         "问题",
+        "解决",
         "办法",
         "想法",
+        "观点",
         "应该",
         "答应",
+        "公平",
         "权利",
         "利用",
+        "义务",
+        "帮助",
         "管理",
+        "需要",
+        "规则",
         "历史",
         "经历",
         "文化",
@@ -12836,6 +12849,8 @@
         "特别"
        ],
        "recycle_pinyin": [
+        "",
+        "",
         "",
         "",
         "",
@@ -12871,6 +12886,17 @@
         "",
         "",
         "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "guīzé",
         "",
         "",
         "",
@@ -14694,6 +14720,66 @@
          "response_ui": "blank",
          "must_write": [],
          "pinyin_ok": true
+        },
+        {
+         "n": 22,
+         "kind": "fill_blank",
+         "label_zh": "回头看：词",
+         "prompt_zh": "填一填：这些词前面学过。用框里的词填空，每个词用一次：直播 · 义务 · 愿望 · 观点 · 解决 · 理想 · 公平 · 媒体。",
+         "prompt_en": "Words from earlier units. Fill each blank with a word from the box, using each word once.",
+         "stem_zh": [
+          "我的＿＿是当一名医生。",
+          "过生日的时候，他在心里说了一个＿＿。",
+          "现在的＿＿很多，消息有真有假。",
+          "昨天晚上电视台＿＿了一场足球比赛。",
+          "遇到问题，我们要一起想办法＿＿。",
+          "比赛的规则对每个人都一样，这样才＿＿。",
+          "有人觉得，帮助需要帮助的人是每个人的＿＿。",
+          "开会的时候，每个人都可以说出自己的＿＿。"
+         ],
+         "answer": [
+          "理想",
+          "愿望",
+          "媒体",
+          "直播",
+          "解决",
+          "公平",
+          "义务",
+          "观点"
+         ],
+         "answer_note": {
+          "zh": "先读全部的句子，再填。",
+          "en": "Read every sentence first, then fill in."
+         },
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "none",
+         "must_write": [
+          "想",
+          "体",
+          "点"
+         ],
+         "pinyin_ok": true
+        },
+        {
+         "n": 23,
+         "kind": "ask_answer",
+         "label_zh": "回头看：说",
+         "prompt_zh": "说一说：从第22题里选三个词，每个词说一句自己的话。同桌听完，说出你用了哪三个词。",
+         "prompt_en": "Choose three words from item 22 and say a sentence of your own with each. Your partner names the three words you used.",
+         "answer": [
+          "（各人不一样。）"
+         ],
+         "answer_note": {
+          "zh": "句子是自己的就好。",
+          "en": "Any sentence of the student's own is fine."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none",
+         "follows": 22
         }
        ],
        "sections": [
@@ -14732,6 +14818,12 @@
          "zh": "写一写，听一听",
          "pinyin": "Xiě yi xiě, tīng yi tīng",
          "en": "Write and listen"
+        },
+        {
+         "before": 22,
+         "zh": "回头看一看",
+         "pinyin": "Huítóu kàn yi kàn",
+         "en": "Looking back"
         }
        ]
       },
@@ -21721,6 +21813,7 @@
         "别人",
         "同意",
         "名字",
+        "书店",
         "饭馆",
         "而是",
         "打算",
@@ -21730,6 +21823,7 @@
         "年级",
         "录音",
         "真的",
+        "假的",
         "大众",
         "手机",
         "马上",
@@ -21745,7 +21839,12 @@
         "经历",
         "文化",
         "传统",
+        "发展",
+        "古代",
+        "现代",
+        "丝绸之路",
         "兵马俑",
+        "博物馆",
         "孔子",
         "汉字",
         "唐人街",
@@ -21755,6 +21854,9 @@
         "牌子",
         "特别",
         "练习",
+        "打工",
+        "店员",
+        "招聘",
         "适合",
         "办公室",
         "认真",
@@ -21763,8 +21865,12 @@
         "没关系",
         "方向",
         "一份",
+        "认识",
         "自己",
+        "移民",
         "中华",
+        "祖先",
+        "融合",
         "语言",
         "尊重",
         "习惯",
@@ -21772,6 +21878,7 @@
         "中文名",
         "考试",
         "拿",
+        "文学",
         "作品",
         "表达",
         "描写",
@@ -21788,6 +21895,7 @@
         "部分"
        ],
        "recycle_pinyin": [
+        "",
         "",
         "",
         "",
@@ -21833,6 +21941,12 @@
         "",
         "",
         "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
         "Mò'ěrběn",
         "",
         "",
@@ -21842,7 +21956,15 @@
         "",
         "",
         "",
+        "",
+        "",
+        "",
         "qǐfā",
+        "",
+        "",
+        "",
+        "",
+        "",
         "",
         "",
         "",
@@ -23743,6 +23865,76 @@
          "response_ui": "none",
          "stream": "core",
          "skill": "读写"
+        },
+        {
+         "n": 24,
+         "kind": "fill_blank",
+         "label_zh": "回头看：词",
+         "prompt_zh": "填一填：这些词前面学过。用框里的词填空，每个词用一次：移民 · 融合 · 博物馆 · 现代 · 招聘 · 发展 · 认识 · 丝绸之路 · 打工 · 祖先。",
+         "prompt_en": "Words from earlier units. Fill each blank with a word from the box, using each word once.",
+         "stem_zh": [
+          "这个城市最近几年＿＿得很快。",
+          "星期天我们去＿＿看中国古代的东西。",
+          "很久以前，中国的丝绸从＿＿运到很远的国家。",
+          "他的爷爷是从中国来到澳大利亚的＿＿。",
+          "清明节是中国人记念＿＿的日子。",
+          "书店门口写着：“＿＿星期天的店员。”",
+          "很多高中生放假的时候去＿＿。",
+          "这家饭馆的菜把两个国家的味道＿＿在一起。",
+          "在中文学校，我＿＿了很多新朋友。",
+          "这是一座很＿＿的大楼，一点儿也不像老房子。"
+         ],
+         "answer": [
+          "发展",
+          "博物馆",
+          "丝绸之路",
+          "移民",
+          "祖先",
+          "招聘",
+          "打工",
+          "融合",
+          "认识",
+          "现代"
+         ],
+         "answer_note": {
+          "zh": "先读全部的句子，再填。",
+          "en": "Read every sentence first, then fill in."
+         },
+         "stream": "core",
+         "purpose": "FW",
+         "skill": "读写",
+         "response_ui": "none",
+         "must_write": [
+          "物",
+          "路",
+          "民",
+          "先",
+          "打",
+          "工",
+          "认",
+          "识",
+          "现"
+         ],
+         "pinyin_ok": true
+        },
+        {
+         "n": 25,
+         "kind": "ask_answer",
+         "label_zh": "回头看：说",
+         "prompt_zh": "说一说：从第24题里选三个词，每个词说一句自己的话。同桌听完，说出你用了哪三个词。",
+         "prompt_en": "Choose three words from item 24 and say a sentence of your own with each. Your partner names the three words you used.",
+         "answer": [
+          "（各人不一样。）"
+         ],
+         "answer_note": {
+          "zh": "句子是自己的就好。",
+          "en": "Any sentence of the student's own is fine."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none",
+         "follows": 24
         }
        ],
        "sections": [
@@ -23787,6 +23979,12 @@
          "zh": "写一写，听一听",
          "pinyin": "Xiě yi xiě, tīng yi tīng",
          "en": "Write and listen"
+        },
+        {
+         "before": 24,
+         "zh": "回头看一看",
+         "pinyin": "Huítóu kàn yi kàn",
+         "en": "Looking back"
         }
        ]
       },
