@@ -9424,6 +9424,99 @@
          "skill": "听说",
          "follows": 23,
          "response_ui": "none"
+        },
+        {
+         "n": 25,
+         "kind": "listen_answer",
+         "label_zh": "回头看：听",
+         "prompt_zh": "听一听，回答三个问题。",
+         "prompt_pinyin": "Tīng yi tīng, huídá sān gè wèntí.",
+         "prompt_en": "Listen, then answer the three questions. This looks back over the last three units.",
+         "script_zh": "我叫明明。我家有四口人：爸爸、妈妈、妹妹和我。我有三个好同学。",
+         "questions_zh": [
+          "这个人叫什么？",
+          "他家里有谁？",
+          "他有几个好同学？"
+         ],
+         "questions_pinyin": [
+          "Zhège rén jiào shénme?",
+          "Tā jiā lǐ yǒu shéi?",
+          "Tā yǒu jǐ gè hǎo tóngxué?"
+         ],
+         "answer": [
+          "明明。",
+          "爸爸、妈妈、妹妹和他。",
+          "三个。"
+         ],
+         "answer_note": {
+          "zh": "老师读两遍。",
+          "en": "Read it twice."
+         },
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "response_ui": "none"
+        },
+        {
+         "n": 26,
+         "kind": "ask_answer",
+         "label_zh": "回头看：说",
+         "prompt_zh": "问一问：问一个同学三个问题：你叫什么名字？你家有几口人？红色和黄色，你喜欢哪个？记下来，告诉大家一件事。",
+         "prompt_pinyin": "Wèn yi wèn: wèn yí gè tóngxué sān gè wèntí: nǐ jiào shénme míngzi? Nǐ jiā yǒu jǐ kǒu rén? Hóngsè hé huángsè, nǐ xǐhuan nǎge? Jì xiàlai, gàosu dàjiā yí jiàn shì.",
+         "prompt_en": "Ask a classmate three questions: their name, how many are in their family, and whether they like red or yellow. Note the answers and tell the class one thing.",
+         "questions_zh": [
+          "你叫什么名字？",
+          "你家有几口人？",
+          "红色和黄色，你喜欢哪个？"
+         ],
+         "answer": [
+          "我叫小红。",
+          "我家有三口人。",
+          "我喜欢红色。"
+         ],
+         "answer_note": {
+          "zh": "答案不一样。",
+          "en": "Answers vary."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none"
+        },
+        {
+         "n": 27,
+         "kind": "write_sentence",
+         "label_zh": "回头看：写",
+         "prompt_zh": "写一写：写三句，说说你自己。",
+         "prompt_pinyin": "Xiě yi xiě: xiě sān jù, shuōshuo nǐ zìjǐ.",
+         "prompt_en": "Write three sentences about yourself.",
+         "stem_zh": [
+          "我叫＿＿。",
+          "我家有＿口人。",
+          "我有＿＿个＿＿。"
+         ],
+         "answer": [
+          "我叫明明。",
+          "我家有四口人。",
+          "我有一个妹妹。"
+         ],
+         "answer_note": {
+          "zh": "答案不一样。",
+          "en": "Answers vary."
+         },
+         "stream": "core",
+         "purpose": "WS",
+         "skill": "读写",
+         "response_ui": "grid",
+         "must_write": [
+          "我",
+          "家",
+          "有",
+          "口",
+          "人",
+          "个"
+         ],
+         "pinyin_ok": true
         }
        ],
        "sections": [
@@ -9456,6 +9549,12 @@
          "zh": "问一问，说一说",
          "pinyin": "Wèn yi wèn, shuō yi shuō",
          "en": "Ask and talk"
+        },
+        {
+         "before": 25,
+         "zh": "回头看一看",
+         "pinyin": "Huítóu kàn yi kàn",
+         "en": "Looking back"
         }
        ]
       },
@@ -10117,6 +10216,7 @@
       "事",
       "交",
       "从",
+      "件",
       "传",
       "伸",
       "信",
@@ -17423,7 +17523,9 @@
         "字",
         "数字",
         "头",
+        "头发",
         "手",
+        "眼睛",
         "长",
         "洗手",
         "大人",
@@ -17532,7 +17634,9 @@
         "zì",
         "shùzì",
         "tóu",
+        "tóufa",
         "shǒu",
+        "yǎnjing",
         "cháng",
         "xǐshǒu",
         "dàren",
@@ -19978,6 +20082,102 @@
          "skill": "听说",
          "follows": 19,
          "response_ui": "none"
+        },
+        {
+         "n": 26,
+         "kind": "listen_answer",
+         "label_zh": "回头看：听",
+         "prompt_zh": "听一听，回答三个问题。",
+         "prompt_pinyin": "Tīng yi tīng, huídá sān gè wèntí.",
+         "prompt_en": "Listen, then answer the three questions. This looks back over the last three units.",
+         "script_zh": "我的朋友叫小红。她的头发很长，眼睛很大。她爱吃水果，也爱喝水。",
+         "questions_zh": [
+          "她的头发长不长？",
+          "她爱吃什么？",
+          "她爱喝什么？"
+         ],
+         "questions_pinyin": [
+          "Tā de tóufa cháng bu cháng?",
+          "Tā ài chī shénme?",
+          "Tā ài hē shénme?"
+         ],
+         "answer": [
+          "很长。",
+          "水果。",
+          "水。"
+         ],
+         "answer_note": {
+          "zh": "老师读两遍。",
+          "en": "Read it twice."
+         },
+         "stream": "core",
+         "purpose": "UL",
+         "skill": "听说",
+         "response_ui": "none"
+        },
+        {
+         "n": 27,
+         "kind": "ask_answer",
+         "label_zh": "回头看：说",
+         "prompt_zh": "问一问：问一个同学三个问题：你的手大不大？你爱吃什么？你爱喝牛奶还是爱喝水？记下来，告诉大家一件事。",
+         "prompt_pinyin": "Wèn yi wèn: wèn yí gè tóngxué sān gè wèntí: nǐ de shǒu dà bu dà? Nǐ ài chī shénme? Nǐ ài hē niúnǎi háishi ài hē shuǐ? Jì xiàlai, gàosu dàjiā yí jiàn shì.",
+         "prompt_en": "Ask a classmate three questions: are their hands big, what they love to eat, and whether they prefer milk or water? Note the answers and tell the class one thing.",
+         "questions_zh": [
+          "你的手大不大？",
+          "你爱吃什么？",
+          "你爱喝牛奶还是爱喝水？"
+         ],
+         "answer": [
+          "我的手很小。",
+          "我爱吃面包。",
+          "我爱喝水。"
+         ],
+         "answer_note": {
+          "zh": "答案不一样。",
+          "en": "Answers vary."
+         },
+         "stream": "core",
+         "purpose": "SI",
+         "skill": "听说",
+         "response_ui": "none"
+        },
+        {
+         "n": 28,
+         "kind": "write_sentence",
+         "label_zh": "回头看：写",
+         "prompt_zh": "写一写：写三句，说说你的朋友。",
+         "prompt_pinyin": "Xiě yi xiě: xiě sān jù, shuōshuo nǐ de péngyou.",
+         "prompt_en": "Write three sentences about your friend.",
+         "stem_zh": [
+          "我的朋友叫＿＿。",
+          "他（她）的头发很＿。",
+          "他（她）爱吃＿＿。"
+         ],
+         "answer": [
+          "我的朋友叫小红。",
+          "她的头发很长。",
+          "她爱吃水果。"
+         ],
+         "answer_note": {
+          "zh": "答案不一样。",
+          "en": "Answers vary."
+         },
+         "stream": "core",
+         "purpose": "WS",
+         "skill": "读写",
+         "response_ui": "grid",
+         "must_write": [
+          "我",
+          "的",
+          "朋",
+          "友",
+          "头",
+          "很",
+          "长",
+          "爱",
+          "吃"
+         ],
+         "pinyin_ok": true
         }
        ],
        "sections": [
@@ -20010,6 +20210,12 @@
          "zh": "问一问，说一说",
          "pinyin": "Wèn yi wèn, shuō yi shuō",
          "en": "Ask and talk"
+        },
+        {
+         "before": 26,
+         "zh": "回头看一看",
+         "pinyin": "Huítóu kàn yi kàn",
+         "en": "Looking back"
         }
        ]
       },
@@ -32951,6 +33157,7 @@
         "事",
         "交",
         "从",
+        "件",
         "传",
         "伸",
         "信",
@@ -33047,6 +33254,7 @@
         "shì",
         "jiāo",
         "cóng",
+        "jiàn",
         "chuán",
         "shēn",
         "xìn",
@@ -33509,7 +33717,7 @@
       "recognise_R": 123,
       "vocabulary_rows": 320,
       "distinct_W_cumulative_end_of_band": 99,
-      "s_support_declared": 454
+      "s_support_declared": 455
      }
     },
     "review": {
