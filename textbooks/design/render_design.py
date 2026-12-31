@@ -3060,9 +3060,14 @@ def pairing_table(i, n, width):
     qs, qpy = as_list(i.get('questions_zh')), as_list(i.get('questions_pinyin')) if S('ruby') else []
     op, opy = i['options'], i.get('options_pinyin') or [] if S('ruby') else []
     dot = '<td class="md"><span class="dot"></span></td>'
+    ql = oc = ''
+    if S('ruby'):       # WeasyPrint measures a one-line ruby cell too narrow: both columns state a width and may wrap
+        qw = round(min(width * .34, max(label_mm(q, st) for q in qs) + 8), 1)
+        ow = round(min(width - qw - 26, max(label_mm(o, st) * 1.25 for o in op) + 6), 1)
+        ql, oc = (f' style="width:{w}mm; white-space:normal"' for w in (qw, ow))
     return ('<table class="match pairt">' + ''.join(
-        f'<tr><td class="pq">{zh(q, qpy[k] if k < len(qpy) else None, st)}</td>{dot}<td></td>{dot}'
-        f'<td class="po">{zh(op[k], opy[k] if k < len(opy) else None, st)}</td></tr>' for k, q in enumerate(qs)) + '</table>')
+        f'<tr><td class="pq"{ql}>{zh(q, qpy[k] if k < len(qpy) else None, st)}</td>{dot}<td></td>{dot}'
+        f'<td class="po"{oc}>{zh(op[k], opy[k] if k < len(opy) else None, st)}</td></tr>' for k, q in enumerate(qs)) + '</table>')
 
 
 def picture_match(i, n, width):
