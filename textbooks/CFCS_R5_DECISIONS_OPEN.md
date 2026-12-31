@@ -409,3 +409,4 @@ For John to confirm or change:
 - **Tests:** part 4 of the 24 Book 2 to 4 tests asks six questions about the 课文 in place of English matching. Book 1's tests are unchanged.
 - **Character notes:** 38 rewritten; the hand-typed lists of memory-aid cards are removed from the tagging notes (each card's `etymology.kind` is the record).
 - B2U4 exercise 12 now ends with 我喜欢……，也喜欢…… (the unit's sentence was in no exercise).
+- **After Gemini's reply to hand-off 52:** B1U6 exercises 2 and 6 have a teacher script, so they are 必学 (exercise 14 takes the fifth 拓展 place). `level_marks_check.py` M1 now counts any task with a teacher script as listening. The Book 4 tagging note no longer carries a hand-typed list of characters.

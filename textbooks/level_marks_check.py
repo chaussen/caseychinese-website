@@ -5,7 +5,7 @@ and the section headings (John, 29 and 30 Dec 2026, on versions 2 and 3 of the B
     python3 level_marks_check.py            # all four books (M3, M5, M7, M9: Book 1 only)
     python3 level_marks_check.py --selftest
 
-  M1  at least four listening exercises, and every one of them is 必学
+  M1  at least four listening exercises, and every one of them, and every task with a teacher script, is 必学
   M2  every 基础写 character is written, and every core sentence pattern used, in a 必学 exercise
       (the patterns: vcaa/units/bNuNN.json, level_marks.core_sentence_frames)
   M3  Book 1: at least six exercises marked solo, and only kinds a child can do without the teacher or a partner
@@ -64,7 +64,7 @@ def check(name, u, frames, notes=None):
     ls = [i for i in its if i['kind'] in LISTEN]
     if len(ls) < 4:
         bad('M1', f'{len(ls)} listening exercises')
-    for i in ls:
+    for i in ls + [i for i in its if i.get('script_zh') and i['kind'] not in LISTEN]:     # a teacher script is listening too
         if i['n'] in opt:
             bad('M1', f'listening exercise {i["n"]} is 选做')
     written = set(flat([i.get('must_write') for i in must]))
@@ -160,6 +160,7 @@ def selftest():
         change(ex(x), x)
         return {c for c, _, _ in check('B1U4', x, fr)}
     assert 'M1' in codes(lambda e, x: e[9].update(stream='L'))
+    assert 'M1' in codes(lambda e, x: e[18].update(stream='L', script_zh=['你好']))
     assert 'M2' in codes(lambda e, x: [i.update(must_write=[c for c in i.get('must_write') or [] if '么' not in c]) for i in e.values()])
     assert 'M3' in codes(lambda e, x: e[18].update(solo=True))
     assert 'M4' in codes(lambda e, x: e[18].update(stream='L'))
