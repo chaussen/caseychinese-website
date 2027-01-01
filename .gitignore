@@ -1,5 +1,6 @@
-# Claude Code
-.claude/
+# Claude Code (local settings stay out; shared skills are tracked)
+.claude/*
+!.claude/skills/
 
 # Internal docs
 init.md

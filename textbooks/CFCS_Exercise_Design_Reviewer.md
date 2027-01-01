@@ -16,7 +16,7 @@ Nobody read the **set**. So B1U1 item 16 asked the same three questions as item 
 
 - **Never the session that wrote the change.** If only one session is available it records `self-review`, and the gate treats this side as provisional until an independent reader confirms it.
 - It does not judge naturalness or idiom (the language agent's lane; the language agent outranks this role on wording). It does not judge text form or level (the pedagogy reviewer's lane). Where lanes disagree on a string, both views go to John.
-- Model: any subagent may run on Opus (John, 19 Dec: "Opus is fine for tasks"), never Fable unless John names it. Record the model.
+- Model: never Opus or Fable unless John asks for it by name (1 Jan 2027; replaces the 19 Dec ruling). Record the model.
 
 ## 3. The item fields this role reads
 

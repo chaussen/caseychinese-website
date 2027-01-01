@@ -13,7 +13,7 @@ Every unit now has a teacher-side Unit of Work record (`vcaa/units/bNuMM.json`) 
 - **Never** the session that wrote the unit, its record or the progression spine. If only one is available it records `self-review`, and the side stays provisional until an independent reader confirms it.
 - It does not judge idiom (language agent outranks it on wording), item mechanics such as purpose codes and stage order (exercise-design reviewer), text form and level (pedagogy reviewer) or pages (layout reviewer). Where lanes meet on one string, both views go to John.
 - It never edits books, records, `character_progression_v2.json` or the ledger. It writes only its review files.
-- Model: Opus (John, 19 Dec 2026), never Fable unless John names it. Record the model.
+- Model: never Opus or Fable unless John asks for it by name (1 Jan 2027; replaces the 19 Dec ruling). Record the model.
 
 ## 3. What it owns
 

@@ -16,7 +16,7 @@ Every earlier reviewer read the content: idiom (language agent), structure and c
 - It reviews the rendered PDF, not the HTML or the code. Code is read only to name a cause.
 - It does not judge wording, idiom, level or exercise design (other lanes). Labels the layout adds (item titles, chips, tags, block headers) are in its lane.
 - It writes only its review files and, when the contract changes, this file. It never edits the renderer, the design system or content.
-- Model: any subagent on Opus (John, 19 Dec 2026), never Fable unless John names it. Record the model.
+- Model: never Opus or Fable unless John asks for it by name (1 Jan 2027; replaces the 19 Dec ruling). Record the model.
 
 ## 3. How a review runs
 

@@ -19,6 +19,7 @@ Whoever you are — a chat session, Claude Code, a design agent, a person — th
 | Curriculum alignment and progression (the fifth reviewer, run 4) | `textbooks/CFCS_Curriculum_Reviewer.md`, run with `textbooks/vcaa_check.py`; teacher-side data and the Unit of Work records in `textbooks/vcaa/` (never printed in a student book) |
 | John's observations, logged the same day | `textbooks/CFCS_John_Observations.md` — read before any review |
 | Authoring loop and budgets | `textbooks/Rebuild_Workflow_v4.md` |
+| John's standing rules for student pages, on one page | `textbooks/STUDENT_PAGE_RULES.md` |
 | Settled rulings | `textbooks/CFCS_QA_Decisions_Ledger.json` — **only John (or someone he delegates to in writing) writes entries** |
 | What is decided but not yet applied | `textbooks/CFCS_R5_DECISIONS_OPEN.md` — read this before starting work |
 | How the rules were reconciled | `textbooks/CFCS_R5_Rule_Library_Consolidation.md` |
@@ -49,6 +50,7 @@ cd textbooks
 for n in 1 2 3 4; do python3 pinyin_sync.py content_b$n.json --fix; done
 for k in 1 2; do for n in 1 2 3 4; do python3 build_backmatter.py content_b$n.json; done; done
 # checks
+python3 check_all.py                             # all of the below plus the page checks in one go; NOT RUN is not a pass
 for n in 1 2 3 4; do python3 validate_governance.py content_b$n.json; done   # 0 errors: structure, schedule, palette, density, generated blocks current
 python3 promotion_check.py                      # 0: every recognise character is really taught; none that meets the rule is left in support
 python3 r5_check.py                             # 0: Round 5 decisions + D14

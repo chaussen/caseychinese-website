@@ -446,3 +446,11 @@ For John to confirm or change:
 - **Radicals:** a corner or index row whose family holds the part in another position says 字部 (口字部); 名 and 右 say 口字底.
 - **Not changed:** 黄 蓝 绿 数 stay in 会认字 (John, 30 Dec: everyone reads them; their strokes are under 拓展字 on the next page); 口字旁 on 叫 and 吃 is right; the section heading over U4 exercises 18 to 20 is right.
 - **Still open:** 着 is used in three Book 1 units and scheduled at B2U7; a change to the recognise schedule is John's to sign.
+
+## 1 Jan 2027: workflow files (installed on John's yes; not merged)
+
+- Added: `.claude/skills/cfcs-textbook-work/SKILL.md`, `textbooks/STUDENT_PAGE_RULES.md`, `textbooks/check_all.py` (runs the existing checks; changes no rule).
+- Model line in the curriculum, exercise-design and layout reviewers and in the upgrade plan: no Opus unless John asks for it by name (O93).
+- Observations O91 to O93 record rulings that were only in session notes.
+- `.gitignore`: `.claude/` is still ignored except `.claude/skills/`.
+

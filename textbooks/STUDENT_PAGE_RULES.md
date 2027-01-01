@@ -1,0 +1,22 @@
+# Student page rules (digest)
+
+One page of John's standing rules for student books. The full wording is in `CFCS_John_Observations.md`; if this digest and that log differ, the log wins. O-numbers are rows there.
+
+## Words on the page
+- No instructions on how to use or teach the 课文 and 词汇 parts (O59). Optional solving hints inside exercises are fine (O68).
+- No 生词可写拼音 or 喜欢可写拼音 (O70, O76).
+- No 听说 / 读写 label on body exercises; each stem starts with a fixed verb (O71). Already clear prompts such as 看拼音，写汉字 need no second verb (O73). 带回家 keeps its two columns.
+- Write 会认 or 必认, not 不用写. Required work carries no label (O53).
+- No VCAA codes or curriculum explanation (O19). No fixed year level, term or week (O51).
+
+## Layout
+- The title band has the lesson badge and the Chinese and English titles only, no character strip (O54, O67).
+- Core characters get the room; optional ones are compact (O53). No 拓展 frame around characters everyone must recognise (O62).
+- Rainbow strokes stay in the lesson; 会认字 carry no stroke numbers; 必写字 keep the full card (O62).
+- Patterns and 词语 come after the text, with a faithful, darker pale-grey English note (O89; mock-up not yet approved).
+- Listening scripts live in the JSON and are never printed (O88).
+
+## Content
+- Don't lower the coverage ceiling; light rolling review every 2 to 3 units (O57).
+- A lone teacher must be able to set each task in one sentence, and students don't flip back to do it (O52, O57).
+- When unsure whether to add or cut an exercise, add it. This does not apply to labels and headings (O83, O84).
