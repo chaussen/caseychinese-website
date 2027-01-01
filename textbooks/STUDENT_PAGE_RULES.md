@@ -20,3 +20,13 @@ One page of John's standing rules for student books. The full wording is in `CFC
 - Don't lower the coverage ceiling; light rolling review every 2 to 3 units (O57).
 - A lone teacher must be able to set each task in one sentence, and students don't flip back to do it (O52, O57).
 - When unsure whether to add or cut an exercise, add it. This does not apply to labels and headings (O83, O84).
+
+## Exercises, Book 1 (John's sign-off, 1 Jan 2027)
+`exercise_page_check.py` and `design/page_turn_check.py` enforce these.
+- Plain kit: nothing beyond the book and a pencil. No held-up cards, made name cards, crayons or red paper. The word 卡片 is fine when the card is printed.
+- In listening tasks colour words are circled, never written or coloured in.
+- An item that needs another item is seen beside it: same page or facing page. The child's own drawing or table is no exception. It names the item (第N题) and carries `follows`.
+- Sentence lines with different patterns each have their own model beside them. Lines of one pattern say `one_pattern`.
+- Chinese and English name the same objects.
+- Two or more actions are numbered steps (`steps_zh`). Split into two numbers only when one task crosses two skill modes or two classroom formations.
+- After any renumbering, 第N题, "item N", `follows`, picture anchors and the VCAA exercise map move with the items.

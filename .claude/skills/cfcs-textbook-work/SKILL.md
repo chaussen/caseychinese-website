@@ -23,6 +23,7 @@ The agents settle design and detail between themselves. John rules on real dispu
 
 ## Before saying it is fixed
 
+- Moving, adding or splitting an exercise? Move every number that points at it (see the last line of `STUDENT_PAGE_RULES.md`). A check of the number set alone does not see a reorder.
 - Run `python3 check_all.py`. NOT RUN and OPEN are not passes. Installing a missing module needs John's yes.
 - Read the changed JSON field. If a page was rendered, look at that page too. Say which of the two you did.
 

@@ -26,8 +26,9 @@ def broken(facts):
 
 def apart(facts):
     """(item, source) for each exercise that names another (第N题) and starts where its reader cannot see it: not on the
-    page where that one ends, nor on the page facing it (an even page and the odd page after it). An item whose reader
-    need not see it says why (ref_apart: own_work, the child's own card or drawing; printed_here)."""
+    page where that one ends, nor on the page facing it (an even page and the odd page after it). `follows` counts as
+    naming. The child's own card, table or drawing is still on another page, so it is no exemption (John, 1 Jan 2027);
+    only ref_apart: printed_here, where the item prints what it needs itself, is one."""
     pages = {}
     for p, f in enumerate(facts, 1):
         for i in f['ids']:
@@ -37,8 +38,10 @@ def apart(facts):
         for b in u['blocks']:
             for i in b['items'] if b['type'] == 'exercises' else []:
                 named = [_cn(m) for m in re.findall(r'第([一二三四五六七八九十]+)题', i.get('prompt_zh') or '')]
-                if i.get('ref_apart') in ('own_work', 'printed_here'):
+                if i.get('ref_apart') == 'printed_here':
                     continue
+                if i.get('follows'):
+                    named = sorted(set(named) | {i['follows']})
                 for src in named:
                     x, s = (f'x{u["unit_number"]}-{k}' for k in (i['n'], src))
                     a, c = pages.get(s), pages.get(x)

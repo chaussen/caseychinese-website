@@ -128,7 +128,10 @@ def check(book, path):
                         continue
                     if py and any(c in COMPONENTS for z in strings(i.get(k.replace('pinyin', 'zh'))) for c in z):
                         continue                   # a line that shows a character part (⺮) has a reading on each character
-                    for s in strings(i.get(k)):
+                    # an instruction with typed steps prints as its verb, then the steps one by one (render_design.steps_head)
+                    parts = (i.get(k) if not i.get('steps_zh') or k not in ('prompt_zh', 'prompt_en') else
+                             [i[k].split('：', 1)[0] + '：', *i['steps_zh']] if k == 'prompt_zh' else i.get('steps_en'))
+                    for s in strings(parts):
                         # a line to circle in prints its choices where the blank stands (printed book)
                         if (i.get('response_ui') == 'circle' and k in ('stem_zh', 'stem_pinyin') and '＿' in s
                                 and 'design' in os.path.basename(path)):

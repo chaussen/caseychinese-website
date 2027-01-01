@@ -2686,7 +2686,7 @@ def left_py(p):
 def example_html(i, st):
     """R6: the model sentences of an item, apart from the numbered sub-items; and the words to copy, if any."""
     out = ''
-    ex = i.get('example_zh') or []
+    ex = [] if models_per_line(i) else i.get('example_zh') or []
     if ex:
         py = (i.get('example_pinyin') or []) if S('ruby') else []
         out += ('<table class="eg"><tr><td class="eg-t">' + tag2('例子') + '<span class="eg-en" lang="en-AU">Example</span></td><td>'
@@ -2697,6 +2697,19 @@ def example_html(i, st):
         out += ('<div class="wbank">' + ''.join(zh(x, py[k] if k < len(py) else None, st - 1, tag='span', cls='wb')
                                                 for k, x in enumerate(bank)) + '</div>')
     return out
+
+
+def models_per_line(i):
+    """A write item whose lines each have their own pattern has one model a line (EXAMPLE_STEM_ALIGN): the model
+    then stands on its own line, not in one box above line (1)."""
+    ex, st = i.get('example_zh') or [], as_list(i.get('stem_zh'))
+    return i.get('kind') == 'write_sentence' and len(st) > 1 and len(ex) == len(st)
+
+
+def line_model(i, k, st):
+    py = (i.get('example_pinyin') or []) if S('ruby') else []
+    return ('<div class="eg-line">' + zh(i['example_zh'][k], py[k] if k < len(py) else None, st - 1, cls='egl',
+                                         lead=f'<span class="mdl">{tag2("例子")}</span>') + '</div>')
 
 
 def reply_html(r, width, st):
@@ -2803,7 +2816,9 @@ def ex_body_core(i, n, width, skip=False):
                     rr.append('<li class="si">' + zh_lines(x, spy[k] if k < len(spy) else None, st, cls='sub', lead=lead, row=True) + '</li>')
                 else:      # pinyin-only rows (tones): printed as pinyin, not as learner Chinese
                     rr.append(f'<li class="si"><p class="pyl stem-py tone-row sub" lang="zh-Latn-pinyin">{lead}{esc(x)}</p></li>')
-            tones = len(rr) >= 6 and width > 100 and all('tone-row' in x for x in rr)
+            # short rows to circle in (four colour words) stand two by two, as the tone rows do
+            tones = len(rr) >= 6 and width > 100 and (all('tone-row' in x for x in rr)
+                                                       or all(hanlen(x) <= 8 for x in stems))
             out.append(f'<ol class="stems{" two" if tones else ""}">' + ''.join(rr) + '</ol>')
     elif kind == 'listen_answer' and is_pairing(i):
         out.append(pairing_table(i, n, width))
@@ -2909,6 +2924,13 @@ def ex_body_core(i, n, width, skip=False):
             f'<td class="mgap"{gap}></td><td class="md"><span class="dot"></span></td><td class="mr" lang="en-AU">{esc(p["right"])}</td></tr>'
             for p in pairs) + '</table>')
     elif kind == 'fill_blank':
+        if i.get('stroke_ref'):
+            cells = [f'<td class="sref-c">{hz(c, "", st + 4)}</td><td class="sref-s">{stroke_steps(c, 6.4)}</td>'
+                     for c in i['stroke_ref']]
+            per = 2 if width > 100 else 1
+            cells += ['<td></td><td></td>'] * (-len(cells) % per)
+            out.append('<table class="sref">' + ''.join(
+                '<tr>' + ''.join(cells[k:k + per]) + '</tr>' for k in range(0, len(cells), per)) + '</table>')
         ans = as_list(i.get('answer'))
         nblank = sum(s.count('＿＿') for s in stems if isinstance(s, str))
         styles = []
@@ -3027,7 +3049,8 @@ def ex_body_core(i, n, width, skip=False):
                 sp = boxes(len(a) + 2, width)      # a short fixed sentence: its characters and two spare, not a full row
             else:
                 sp = answer_boxes(nbox, width, 0 if G['BOOK'] == 1 else mk(k, len(stems)))
-            rows.append(f'<li class="si">{line}{sp}</li>')
+            model = line_model(i, k, st) if models_per_line(i) else ''
+            rows.append(f'<li class="si">{model}{line}{sp}</li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'write_paragraph':
         ui = resolve_response_ui(i, default='grid')
@@ -3425,9 +3448,9 @@ SPLIT_KINDS = ('write_paragraph', 'write_sentence', 'reorder', 'read_answer', 'f
 
 
 def kept_whole(i):
-    """An exercise that never breaks over pages, whatever its length: a 拓展 box (one frame, one task) and a sentence
-    to write (its frame, its example and its squares stand together)."""
-    return i.get('stream') == 'L' or i.get('response_ui') == 'grid'
+    """An exercise that never breaks over pages, whatever its length: a 拓展 box (one frame, one task), a sentence
+    to write (its frame, its example and its squares stand together) and a drawing (its instruction and its box)."""
+    return i.get('stream') == 'L' or i.get('response_ui') == 'grid' or i.get('kind') == 'draw_label'
 
 
 def ex_item(i, n, width, wide=False, top=''):
@@ -3448,8 +3471,11 @@ def ex_item(i, n, width, wide=False, top=''):
     split = split and plan(f'nosplit-x{n}-{i.get("n")}') != 1      # run 4: the fill planner keeps it whole
     split = split and not kept_whole(i)
     tcls = ''
-    head = (zh(i.get('prompt_zh') or '', P(i.get('prompt_pinyin')), S('prompt'), cls='prompt hang', lead=lead)
-            + (f'<p class="prompt-en" lang="en-AU">{esc(i.get("prompt_en"))}</p>' if i.get('prompt_en') else ''))
+    if i.get('steps_zh'):
+        head = steps_head(i, lead)
+    else:
+        head = (zh(i.get('prompt_zh') or '', P(i.get('prompt_pinyin')), S('prompt'), cls='prompt hang', lead=lead)
+                + (f'<p class="prompt-en" lang="en-AU">{esc(i.get("prompt_en"))}</p>' if i.get('prompt_en') else ''))
     body = ex_body(i, n, width - hang())
     if split:
         # L3 (layout review 2): the head of an item that may break keeps its shared options and its first
@@ -3467,6 +3493,21 @@ def ex_item(i, n, width, wide=False, top=''):
     body = body.replace(PRE, '')
     return (f'<div class="ex kind-{esc(kind)}{" ex-split" if split else ""}{" chbox" if opt and v3_now() else ""}{" ex-sec" if "subh" in top else ""}" data-ex="{esc(i.get("n"))}" id="x{n}-{esc(i.get("n"))}">'
             f'<div class="ex-top{tcls}">{top}{head}</div><div class="ex-b">' + body + '</div></div>')
+
+
+def steps_head(i, lead):
+    """An instruction of two or more actions, one numbered line each: the verb (说一说：) on the first line, then the
+    steps with their own Pinyin and English. The data carries the list (steps_zh); nothing is parsed here."""
+    zs, ens = i['steps_zh'], i.get('steps_en') or []
+    spy = (i.get('steps_pinyin') or []) if S('ruby') else []
+    head_zh = (i.get('prompt_zh') or '').split('：', 1)[0] + '：'
+    head_py = (i.get('prompt_pinyin') or '').split(':', 1)[0] + ':'
+    return (zh(head_zh, P(head_py), S('prompt'), cls='prompt hang', lead=lead)
+            + f'<ol class="psteps" style="margin-left:{hang()}mm">' + ''.join(
+                '<li>' + zh(x, P(spy[k]) if k < len(spy) else None, S('prompt'), cls='prompt pstep',
+                            lead=f'<span class="stepno">{k + 1}</span>')
+                + (f'<p class="prompt-en pstep-en" lang="en-AU">{esc(ens[k])}</p>' if k < len(ens) else '') + '</li>'
+                for k, x in enumerate(zs)) + '</ol>')
 
 
 def b_exercises(b, u):
@@ -5069,6 +5110,15 @@ td.sl-l { width: 9mm; font: 800 12pt %(ENH)s; color: %(ad)s; vertical-align: top
 table.menu2 { width: 100%%; table-layout: fixed; border-collapse: collapse; }
 table.menu2 td { vertical-align: top; padding: 0 2mm 0 0; } table.menu2 td + td { padding: 0 0 0 2mm; }
 .wb { display: inline-block; margin: 0 4mm; }
+ol.psteps { list-style: none; margin: .6mm 0 1.6mm; padding: 0; }
+ol.psteps li { margin: 0 0 1mm; break-inside: avoid; }
+.stepno { display: inline-block; min-width: 4.6mm; margin-right: 1.4mm; border: .3mm solid %(ink)s; border-radius: 1.2mm;
+          text-align: center; font-weight: bold; font-size: %(label)spt; }
+.pstep-en { margin: 0 0 0 6.6mm; }
+.eg-line { border-left: .6mm dashed %(ink)s; padding-left: 2mm; margin: .4mm 0 .8mm; }
+table.sref { border-collapse: collapse; margin: .6mm 0 2mm; }
+table.sref td { vertical-align: middle; padding: .5mm 1mm; }
+table.sref td.sref-s { padding-right: 5mm; }
 .wbank { background: %(paper2)s; border-radius: 2mm; padding: 1mm 3mm; margin: .5mm 0 1.5mm; text-align: center; }
 table.draw4 { width: 100%%; table-layout: fixed; border-collapse: separate; border-spacing: 0; margin: 1mm 0 1.5mm; }
 table.draw4 tr:first-child td { border: .9pt solid %(ar)s; border-left-width: 0; vertical-align: top; padding: 1.5mm; background: #fff; }
