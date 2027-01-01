@@ -1,5 +1,5 @@
 {
- "_about": "Reader verdicts on exercise_check.py advisories (ED8-ED10). key is printed by exercise_check.py --json. Run 3, 19 Dec 2026; unsigned until John signs.",
+ "_about": "Reader verdicts on exercise_check.py advisories (ED8-ED10, ED14). key is printed by exercise_check.py --json. Run 3, 19 Dec 2026; unsigned until John signs.",
  "verdicts": [
   {
    "key": "B2U6|8|key|太贵了便宜一点好不好",
@@ -8,7 +8,7 @@
    "date": "2026-12-19"
   },
   {
-   "key": "B1U3|4|17|文文喜欢什么颜色|你喜欢什么颜色",
+   "key": "B1U3|4|15|文文喜欢什么颜色|你喜欢什么颜色",
    "verdict": "intended: item 3 asks what the listening speaker (文文) likes, answered from the script; item 13 asks the partner about themselves. Input, then the same pattern as output.",
    "by": "run-3 fix b1",
    "date": "2026-12-19"
@@ -26,7 +26,7 @@
    "date": "2026-12-19"
   },
   {
-   "key": "B1U1|21|24|你好你叫什么名字|你好我叫你叫什么名字",
+   "key": "B1U1|7|25|你好你叫什么名字|你好我叫你叫什么名字",
    "verdict": "intended: item 19 practises the name question with a partner; item 22, the greeting circle, uses it with two classmates (practise, then use). The English task and the teacher's checklist always asked for it; the Chinese lines now show it.",
    "by": "round 11",
    "date": "2026-12-29"
@@ -36,6 +36,78 @@
    "verdict": "intended: item 14 practises asking for a lower price with a partner; item 18, the classroom market, uses the same line for real (practise, then use). The prompt of item 18 asks for it, so the frame shows it.",
    "by": "round 12",
    "date": "2026-12-29"
+  },
+  {
+   "key": "ED14|B1U1|说一说拿着第题的名字卡跟老师问好跟两个同学问好问一问他们的名字再说再见最后教大家用另一种语言说你好|做一张名字卡写我叫画上自己",
+   "verdict": "passes: The name card can be a drawing, and the lines to say are printed.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U2|问一问看同学在第题画的家人他们是哪国人|画一画把你的家人画出来写上他们是谁",
+   "verdict": "passes: It needs the partner’s drawing, not the labels on it.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U2|说一说拿着第题的全家画说说你的家|画一画把你的家人画出来写上他们是谁",
+   "verdict": "passes: A drawing of the family is enough to talk from.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U3|做一做全班一起做一张颜色表每个人在自己喜欢的颜色下面画一个○两个人一起照第题的样子说一说用一只手比出数字最后老师说一种颜色你指一指|写一写用第题的表把句子写完整整句写在格子里",
+   "verdict": "passes: The class graph is circles, and the sentence frames are printed.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U4|问一问问四个同学左手还是右手把这张表填好再数一数|",
+   "verdict": "passes: The table takes tally marks.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U4|说一说背对背看着第题的画说你画的人同学听了画在本子上|画一画你的一个家人先别给同学看再写上身体各部分的名字",
+   "verdict": "passes: It needs the drawing, not the labels.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U5|听老师讲故事写一写1到12谁第一|",
+   "verdict": "passes: Only the numbers 1 to 12 are written.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U5|猜一猜想一个动物说三句话请同学猜可以读第题的谜语卡猜好了有画就给同学看|写一张动物谜语卡照样子写三四句再把动物画在一张纸上先不给同学看",
+   "verdict": "passes: The riddle is said aloud; reading the card is optional.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U6|听老师读小红说的话写一写早饭的写1午饭的写2晚饭的写3|",
+   "verdict": "passes: Only the numbers 1 to 3 are written.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U6|演一演三个人演在饭店看第题的菜单每个客人点两样吃的一样喝的再说一句我不要谢谢服务员把客人点的东西再说一遍|读菜单勾一勾写一写",
+   "verdict": "passes: The menu is printed.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U7|听一听写一写1234大家在哪里找课本|",
+   "verdict": "passes: Only the numbers 1 to 4 are written.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
+  },
+  {
+   "key": "ED14|B1U7|说一说换一个同学看着第题的画告诉同学四样东西在哪里同学听一听画在教室图上比一比再换一换最后指课本上一个字说一说是怎么写的|画一画把你的教室画出来写上门黑板桌子书笔在画的下面再写三句话",
+   "verdict": "passes: It needs the drawing; the character pointed at is printed in the book.",
+   "by": "Claude, who arranged this item; a second reader signs before it enters the book",
+   "date": "2027-01-01"
   }
  ]
 }

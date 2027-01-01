@@ -384,7 +384,7 @@ def main():
                 else:
                     if t.get('paragraphs_pinyin') is not None:
                         errs.append(f"{tag}: paragraphs_pinyin must be null in B3–B4")
-            elif t.get('turns'):
+            elif t.get('turns') and not t.get('paragraphs_zh'):   # a passage with a dialogue before it: the passage is measured
                 tz = ''.join(x['line_zh'] for x in t['turns'])
             else:
                 tz = ''.join(t.get('paragraphs_zh') or [])

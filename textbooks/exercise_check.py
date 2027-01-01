@@ -211,6 +211,67 @@ def check_home(loc, u, items, fails, adv, waivers):
                 adv.append((loc, tag(st, dd), 'TH7', f'close to {where} ({j:.2f}): "{s2}"', waivers.get(key), key))
 
 
+# ED14 (John, 1 Jan 2027: Book 1 listens and speaks before it writes; hand-offs 67-71). The test: can a child who has
+# written no Chinese characters, here or earlier, and whose classmates have not either, still do it with what is
+# printed, said or drawn? Drawing, ticks and digits are not writing.
+WRITE_WORDS = re.compile(r'记下来|写下来|写上|抄|你写|(?<!怎么)写的')     # 怎么写的 asks how a character is written
+LISTEN_KINDS = ('listen_point', 'listen_answer')
+
+
+def writing_gate(i, by_n):
+    """'fail' (needs writing), 'judge' (a person decides, once) or None, for one listening or speaking item."""
+    own = bool(i.get('must_write')) or any(r.get('by') == 'write' for r in i.get('reply') or [])
+    p = i.get('prompt_zh', '')
+    if own or WRITE_WORDS.search(p):
+        return 'fail'
+    refs = set(text_refs({'p': p})) | ({i['follows']} if i.get('follows') else set())
+    if any(by_n.get(r, {}).get('must_write') for r in refs) or '填' in p or '写一写' in p:
+        return 'judge'
+    return None
+
+
+def gate_key(loc, i, by_n):
+    """Item text and target text with exercise numbers removed: an edit reopens the verdict, a renumbering does not."""
+    bare = lambda t: norm(re.sub(r'第([一二三四五六七八九十]+|[0-9]+)题', '第题', t))
+    f = i.get('follows')
+    return f'ED14|{loc}|{bare(i.get("prompt_zh", ""))}|{bare(by_n.get(f, {}).get("prompt_zh", "")) if f else ""}'
+
+
+def check_gate(loc, u, items, by_n, fails, adv, waivers):
+    for i in items:
+        if i.get('kind') in LISTEN_KINDS and not i.get('script_zh'):
+            fails.append((loc, i['n'], 'ED14', 'a listening item with no script_zh'))
+        if i.get('skill') != '听说' or not loc.startswith('B1'):
+            continue
+        g = writing_gate(i, by_n)
+        if g == 'fail':
+            fails.append((loc, i['n'], 'ED14', 'listening or speaking item that needs writing'))
+        elif g == 'judge':
+            key = gate_key(loc, i, by_n)
+            adv.append((loc, i['n'], 'ED14', f'leans on writing, needs a verdict: {i.get("prompt_zh", "")[:30]}', waivers.get(key), key))
+    if loc.startswith('B1'):
+        for b in u['blocks']:
+            for t in (b.get('tracks') or []) if b.get('type') == 'take_home' else []:
+                for d in t.get('days', []) if t.get('stream') == 'listen_speak' else []:
+                    if WRITE_WORDS.search(d.get('task_zh', '')):
+                        fails.append((loc, f'day {d["day"]}', 'ED14', 'listening and speaking home task that needs writing'))
+
+
+def selftest():
+    """Golden cases of the gate (hand-offs 70 and 71)."""
+    draw = {'n': 1, 'must_write': ['书'], 'prompt_zh': '画一画：把你的教室画出来。'}
+    by = {1: draw}
+    it = lambda **kw: dict(dict(n=2, skill='听说', prompt_zh=''), **kw)
+    assert writing_gate(it(prompt_zh='听老师读，写一写，勾一勾。', must_write=['八']), by) == 'fail'
+    assert writing_gate(it(prompt_zh='演一演：用上第一题写的话。', follows=1), by) == 'fail'
+    assert writing_gate(it(prompt_zh='看着第一题的画说。最后指一个你写的字。', follows=1), by) == 'fail'
+    assert writing_gate(it(prompt_zh='看着第一题的画说。最后指课本上一个字，说一说是怎么写的。', follows=1), by) == 'judge'
+    assert writing_gate(it(prompt_zh='听老师讲故事，写一写 1 到 12。'), by) == 'judge'
+    assert writing_gate(it(prompt_zh='问四个同学，把这张表填好。'), by) == 'judge'
+    assert writing_gate(it(prompt_zh='说一说你的家。'), by) is None
+    print('selftest ok')
+
+
 def check_book(b, waivers):
     d = json.load(open(os.path.join(HERE, f'content_b{b}.json')))
     fails, adv = [], []
@@ -333,6 +394,7 @@ def check_book(b, waivers):
                             key = f'{loc}|{n0}|{where}|{k}'
                             adv.append((loc, n0, 'ED12', f'question "{q0}" is also asked in {where}', waivers.get(key), key))
         check_home(loc, u, items, fails, adv, waivers)
+        check_gate(loc, u, items, by_n, fails, adv, waivers)
         # ED9
         here = {norm(ln): (i['n'], ln) for i in items for ln in lines_of(i) if is_q(ln)}
         for k, (nn, ln) in here.items():
@@ -348,11 +410,15 @@ def main():
     ap.add_argument('--book', type=int)
     ap.add_argument('--json')
     ap.add_argument('--quiet', action='store_true')
+    ap.add_argument('--selftest', action='store_true')
     a = ap.parse_args()
+    if a.selftest:
+        return selftest()
     wpath = os.path.join(HERE, 'exercise_design_waivers.json')
     waivers = {}
     if os.path.exists(wpath):
-        waivers = {w['key']: w['verdict'] for w in json.load(open(wpath)).get('verdicts', [])}
+        waivers = {w['key']: w['verdict'] for w in json.load(open(wpath)).get('verdicts', [])
+                   if w.get('verdict') and (w.get('by') or not w['key'].startswith('ED14|'))}   # a blank verdict or 'by' is unjudged
     books = [a.book] if a.book else [1, 2, 3, 4]
     report, total_f, total_open = {}, 0, 0
     for b in books:

@@ -2102,8 +2102,16 @@ def b_vocab(b, u):
     # right, the tint every other grid row
     # words met before stand in one short strip under the table (word and Pinyin only), so the table holds the new ones
     again = [r for r in rows_data if r.get('review')]
-    rows = [row(k, r, (k % 2 == 0) if k < k0 else ((k - k0) // cols) % 2 == 0)
-            for k, r in enumerate([r for r in rows_data if not r.get('review')])]
+    new = [r for r in rows_data if not r.get('review')]
+    more_rows = []
+    if G['BOOK'] == 1:
+        t_ = next(x for x in u['blocks'] if x['type'] == 'text')
+        met = ''.join([x['line_zh'] for x in t_.get('turns') or []] + (t_.get('paragraphs_zh') or []))
+        main = [r for r in new if r.get('tier') != 'L' and (r['word'] in met or r['word'] in mk)]
+        main.sort(key=lambda r: met.find(r['word']) if r['word'] in met else len(met))
+        more_rows = [r for r in new if r not in main]
+        new = main
+    rows = [row(k, r, (k % 2 == 0) if k < k0 else ((k - k0) // cols) % 2 == 0) for k, r in enumerate(new)]
     note = icon('star', 'ic-s vstar') + 'must know' if mk else ''
     if S('ruby') and any(r.get('tier') == 'L' for r in rows_data):
         note += ('\u2003' if note else '') + ext_mark() + ' going further'
@@ -2121,6 +2129,11 @@ def b_vocab(b, u):
     grid = ''.join(f'<tr{" class=vz" if (i // cols) % 2 == 0 else ""}>' + ''.join(f'<td>{x}</td>' for x in rows[i:i + cols]) + '<td></td>' * (cols - len(rows[i:i + cols])) + '</tr>'
                    for i in range(0, len(rows), cols))
     out.append(f'<table class="vocab vc{cols}">{grid}</table>')
+    if more_rows:
+        cells = [row(k, r, (k // cols) % 2 == 0) for k, r in enumerate(more_rows)]
+        grid2 = ''.join(f'<tr{" class=vz" if (i // cols) % 2 == 0 else ""}>' + ''.join(f'<td>{x}</td>' for x in cells[i:i + cols])
+                        + '<td></td>' * (cols - len(cells[i:i + cols])) + '</tr>' for i in range(0, len(cells), cols))
+        out.append(f'<div class="vmore">{subhead("更多词语", "gèng duō cíyǔ", "More words", f"vm{n}")}<table class="vocab vc{cols}">{grid2}</table></div>')
     if again:
         chips = ''.join(f'<span class="chip">{hz(r.get("word"), beside=r.get("pinyin"))}<span class="chip-py" lang="zh-Latn-pinyin">{esc(r.get("pinyin"))}</span></span>'
                         for r in again)
@@ -2180,6 +2193,41 @@ def _mix(a, b, t):
     return '#%02X%02X%02X' % tuple(round(x * t + y * (1 - t)) for x, y in zip(a, b))
 
 
+def en_foot(lines):
+    """The English of a text, as one pale grey footer directly under it, numbered like the Chinese lines.
+    (A page footnote would be truer to "footer", but WeasyPrint moves it to the next page when the page is full.)"""
+    if not any(lines):
+        return ''
+    body = ' '.join(f'<span class="ef-n">{k}</span>\u00a0{esc(x)}' for k, x in enumerate(lines, 1) if x)
+    return f'<p class="enfoot" lang="en-AU">{body}</p>'
+
+
+def ln_mark(k):
+    return f'<span class="ln-n">{k}</span>'
+
+
+def dialogue_part(b, u):
+    """The dialogue that stands before a passage: speaker, line, reading; no picture; English at the page foot."""
+    n = u['unit_number']
+    turns = b.get('turns') or []
+    gr = speaker_grounds(turns)
+    rows = []
+    for tk, t in enumerate(turns, 1):
+        sp = t.get('speaker_zh', '')
+        line = zh(t.get('line_zh'), t.get('line_pinyin') if S('ruby') else None, S('text'), cls='tline')
+        av = G['SPEAKER_IMG'].get(sp)
+        chip = fig(av) if av else ''
+        bg, ring = gr.get(sp, (NEUTRAL['paper2'], NEUTRAL['rule']))
+        bord = f';border:.75pt solid {ring}' if ring != 'none' else ''
+        name = zh(sp, t.get('speaker_pinyin'), S('speaker'), cls='spk-zh', tag='div')
+        rows.append(f'<div class="turn" id="d{n}-{tk}"><div class="spk">{chip}{name}</div>'
+                    f'<div class="tb" style="background:{bg}{bord}">{ln_mark(tk)}{line}</div></div>')
+    return (subhead('对话', 'duìhuà', 'Dialogue', f'dl{n}')
+            + zh(b['dialogue_title_zh'], b.get('dialogue_title_pinyin'), S('text_title'), cls='t-title')
+            + en(b.get('dialogue_title_en'), 'setting-en') + '<div class="dialogue">' + ''.join(rows) + '</div>'
+            + '<div class="clear"></div>' + en_foot([x.get('line_en') for x in turns]))
+
+
 def b_text(b, u):
     n = u['unit_number']
     show_py = r5.render_text_pinyin(G['BOOK'], b) and S('ruby')
@@ -2197,6 +2245,11 @@ def b_text(b, u):
     else:
         out = ['<div class="keepgrp">' + header('text', kept=False) + pic + KWN + '</div>'
                if wide else keep(header('text', kept=False), ph) + pic]
+    dual = bool(b.get('turns') and b.get('paragraphs_zh'))
+    if dual:
+        # the picture belongs to the passage: header, dialogue, then the passage under its own heading
+        out = [keep(header('text', kept=False), 45), dialogue_part(b, u), subhead('短文', 'duǎnwén', 'Passage', f'ps{n}'), pic]
+        k_pic = 0
     out.append(zh(b.get('title_zh'), P(b.get('title_pinyin')), S('text_title'), cls='t-title'))
     st = b.get('setting') or {}
     if st.get('zh'):
@@ -2208,7 +2261,8 @@ def b_text(b, u):
     below = b.get('form') == 'dialogue' and scene and not k_pic and plan(f'tclear-{n}')
     if below:
         out.append('<div class="clear brk-ok"></div>')
-    if b.get('form') == 'dialogue':
+    foot_on = G['BOOK'] == 1
+    if b.get('form') == 'dialogue' and not dual:
         turns = b.get('turns') or []
         gr = speaker_grounds(turns)
         rows = []
@@ -2229,7 +2283,7 @@ def b_text(b, u):
                 bord = f';border:.75pt solid {ring}' if ring != 'none' else ''
                 name = zh(sp, t.get('speaker_pinyin'), S('speaker'), cls='spk-zh', tag='div')
                 rows.append(f'<div class="turn" id="t{n}-{tk}"{clr}><div class="spk">{chip}{name}</div>'
-                            f'<div class="tb" style="background:{bg}{bord}{mr}">{line}</div></div>')
+                            f'<div class="tb" style="background:{bg}{bord}{mr}">{ln_mark(tk) if foot_on else ""}{line}</div></div>')
             else:
                 rows.append(f'<div class="turn turn-s" id="t{n}-{tk}"><div class="spk"><div class="spk-zh hz {kcls(S("speaker"))}" lang="zh-Hans">{esc(sp)}</div></div>'
                             f'<div class="tb-s">{line}</div></div>')
@@ -2240,9 +2294,14 @@ def b_text(b, u):
         for k, z in enumerate(b.get('paragraphs_zh') or [], 1):
             if k_pic == k:
                 out.append(pic)
-            out.append(f'<div id="t{n}-{k}">' + zh(z, pys[k - 1] if show_py and k - 1 < len(pys) else None, S('text'), cls='para') + '</div>')
+            paras = b.get('paragraphs_zh')
+            mark = ln_mark(k) if foot_on and b.get('paragraphs_en') else ''
+            out.append(f'<div id="t{n}-{k}">' + mark + zh(z, pys[k - 1] if show_py and k - 1 < len(pys) else None, S('text'), cls='para') + '</div>')
         out.append('</div>')
     out.append('<div class="clear"></div>')
+    if foot_on:       # the faithful English of the text just printed (line_en or paragraphs_en)
+        out.append(en_foot([t.get('line_en') for t in b.get('turns') or []] if b.get('form') == 'dialogue' and not dual
+                           else b.get('paragraphs_en') or []))
     out.append(after_tasks(b.get('after_tasks')))
     return ''.join(out)
 
@@ -3523,6 +3582,12 @@ def ican_box(b, key, cls=''):
         close = ('<div class="closing">' + zh(b['closing_line_zh'], P(b.get('closing_line_pinyin')), S('body'), blank='box1')
                  + '</div>')
     body = f'<ul class="ican">{"".join(lis)}</ul>{close}'
+    w_from = next((k for k, x in enumerate(b.get('statements') or []) if x.get('write')), None)
+    if w_from is not None and cls == 'ican-free':
+        cells = [f'<div class="icl">{x[4:-5]}</div>' for x in lis]
+        head = '<div class="ic-sub">' + zh('写一写', 'Xiě yi xiě', S('body'), tag='span') + ' <span class="sub-en" lang="en-AU">Write</span></div>'
+        return (f'<div class="ican-box ican-free" id="m-{key}">{pair_rows(cells[:w_from], "prow ican-t")}'
+                f'<div class="keepgrp">{head}{pair_rows(cells[w_from:], "prow ican-t")}{close}</div></div>')
     if cls == 'ican-free':      # full width: statements two to a row (left, right), the closing line under them
         cells = [f'<div class="icl">{x[4:-5]}</div>' for x in lis]
         # L3 (layout review 2): the closing line keeps the last row, and a last row of one statement keeps
@@ -3709,6 +3774,11 @@ def b_test(b, u):
             body = '<table class="tst-c"><tr>' + ''.join(
                 f'<td>{subn(j + 1)}' + ''.join(f'<div class="tst-o">{hz(o, "", S("stem"), force=True)}</div>' for o in r) + '</td>'
                 for j, r in enumerate(p['rows'])) + '</tr></table>'
+        elif k == 'speak':
+            pys = p.get('stem_pinyin') or []
+            body = '<ol class="stems">' + ''.join(
+                f'<li class="si">' + zh(z, pys[j] if S('ruby') and j < len(pys) else None, S('stem'), cls='sub', lead=subn(j + 1)) + '</li>'
+                for j, z in enumerate(p['stem_zh'])) + '</ol>'
         elif k == 'pinyin_write':
             body = '<table class="tst-p"><tr>' + ''.join(
                 f'<td>{subn(j + 1)}<div class="tst-py" lang="zh-Latn-pinyin">{esc(w["answer_pinyin"])}</div>'
@@ -3743,13 +3813,14 @@ BLOCKS = {
 }
 
 
-def core_sentences_box(u):
+def core_sentences_box(u, after_text=False):
     """Compact core sentences summary box on unit opener (B1R-004)."""
     cs = u.get('core_sentences') or []
     if not cs:
         return ''
     cells = []
-    cs_pt = 20 if S('ruby') and not any(b['type'] == 'review' for b in u['blocks']) else max(10.5, S('body') - 1.5)
+    big = not after_text and not any(b['type'] == 'review' for b in u['blocks'])
+    cs_pt = 20 if S('ruby') and big else max(10.5, S('body') - 1.5)
     for item in cs:
         z_txt = (item.get('zh') or '').replace('__', '＿＿')
         py_txt = P(item.get('pinyin'))
@@ -3765,7 +3836,7 @@ def core_sentences_box(u):
             f'</div>'
         )
     rows = []
-    if not any(b['type'] == 'review' for b in u['blocks']):
+    if big:
         # Unit 1 has no review: its key sentences stand one under the other, larger, and fill the opening page
         big = ''.join(f'<tr><td class="cs-c">{c}</td></tr>' for c in cells)
         return ('<div class="cs-box cs-big"><div class="cs-head"><span class="cs-hz">' + furn('核心句型') + '</span>'
@@ -3818,7 +3889,7 @@ def opener(u):
             f'<table class="op-band"><tr><td class="op-nc">{op_num(n)}</td>'
             f'<td class="op-titles">{title_pinyin(u.get("title_zh"), "op-py")}<div class="op-zh" lang="zh-Hans"{PYDONE if S("ruby") else ""} style="font-size:{tsize}pt">{esc(u.get("title_zh"))}</div>'
             f'<div class="op-en" lang="en-AU">{esc(u.get("title_en"))}</div></td></tr></table>'
-            f'{core_sentences_box(u)}'
+            f'{core_sentences_box(u) if G["BOOK"] != 1 else ""}'
             f'</div></div>')
 
 
@@ -3865,6 +3936,21 @@ def grammar_index(units):
             + f'<table class="apx">{rows}</table></section>')
 
 
+def print_order(u):
+    """The order Book 1 prints a unit in (John, 1 Jan 2027: listen and speak before writing; the text first).
+    The content file keeps its canonical block order, which the checks read."""
+    blocks = u['blocks']
+    if G['BOOK'] != 1:
+        return blocks
+    by = {b['type']: b for b in blocks}
+    chant = by.get('recite', {}).get('author') == '本书原创'      # an original chant opens; a classical poem closes
+    order = ['review', 'recite' if chant else None, 'text', 'vocabulary', 'characters_core', 'culture', 'exercises',
+             'activity', 'speaking', 'i_can', 'take_home', 'extension', None if chant else 'recite', 'unit_test']
+    out = [by[t] for t in order if t and t in by]
+    assert len(out) == len(blocks), f'print order drops a block in unit {u["unit_number"]}'
+    return out
+
+
 def render_unit(u):
     n = u['unit_number']
     CUR['unit'] = n
@@ -3872,7 +3958,7 @@ def render_unit(u):
     CUR['v3_sample'] = bool(u.get('v3_sample'))
     r5.CURRENT_UNIT[0] = n
     out = [f'<section class="unit u{n}" data-unit="{n}">', opener(u)]
-    blocks = u['blocks']
+    blocks = print_order(u)
     k = 0
     while k < len(blocks):
         b = blocks[k]
@@ -3886,6 +3972,9 @@ def render_unit(u):
             # .block resets the running 'continued' label; .cend clears it again where the block ends
             flow = ' flow' if t == 'recite' and plan(f'recflow-{n}') == 1 else ''
             out.append(f'<div class="block b-{esc(t)}{flow}" id="b{n}-{esc(t)}"><div class="cstart"></div>' + fn(b, u) + '<div class="cend"></div></div>')
+            if t == 'text' and G['BOOK'] == 1 and u.get('core_sentences'):      # sentence patterns stand after the text
+                out.append(f'<div class="block b-cs" id="b{n}-cs"><div class="cstart"></div><div class="keepgrp">'
+                           f'{core_sentences_box(u, after_text=True)}</div><div class="cend"></div></div>')
             if t == 'text' and u.get('grammar_note'):
                 out.append(grammar_box(u))
         k += 1
@@ -4260,6 +4349,13 @@ def page_css(spare=0):
     # (layout review 4, L14), as on unit openers
     out.append('@page :nth(1 of back) { @top-left { content: none; } @top-right { content: none; } }')
     out.append(f'@page front:left {{ @bottom-left {{ {folio} }} }}')
+    if G['BOOK'] == 1:
+        out.append('.enfoot { font: 7.4pt/1.4 ' + PY + '; color: #6A6460; border-top: .5pt solid #D8D2CC; padding-top: 1mm; margin: 1mm 0 3mm; break-before: avoid; page-break-before: avoid; }')
+        out.append('.ef-n { font-weight: 800; color: ' + c['ad'] + '; }')
+        out.append('.ln-n { float: left; margin: 0 1.4mm 0 0; font: 800 7pt/1.9 ' + NUM + '; color: ' + c['ad'] + '; }')
+        out.append('.unit > .b-recite { break-before: auto; page-break-before: auto; }')
+        out.append('.prose > div { break-inside: avoid; page-break-inside: avoid; }')     # a line number stays with its line
+        out.append('.ic-sub { font-size: 11pt; font-weight: bold; color: ' + c['ad'] + '; margin: 2mm 0 1mm; }')
     out.append(f'@page front:right {{ @bottom-right {{ {folio} }} }}')
     # the reset sits on zero-height markers, never on the block itself: string(cont, start) looks at the
     # first element of each page, and a block running on from the page before is that element

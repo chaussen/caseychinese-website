@@ -28,9 +28,11 @@ def row(name, ok, detail):
 
 def text_of(u):
     t=block(u,'text'); return t
-def text_str(t):
-    if 'turns' in t: return ' '.join(x['line_zh'] for x in t['turns'])
-    return ' '.join(t['paragraphs_zh'])
+def text_str(t, both=False):
+    # where a unit has a passage, the passage is the text measured; `both` adds the dialogue before it
+    turns=' '.join(x['line_zh'] for x in t.get('turns') or [])
+    if not t.get('paragraphs_zh'): return turns
+    return (turns+' ' if both and turns else '')+' '.join(t['paragraphs_zh'])
 def ex_strs(u):  # instruction wording (prompt_zh) is excluded: it is classroom language, not item content
     for it in block(u,'exercises')['items']:
         if it['kind']=='draw_label': continue  # stems are classroom instructions
@@ -92,7 +94,7 @@ def main():
         seq=[(b,i+1) for b in (1,2,3,4) for i in range(8)]
         seen={p['pattern']:None for p in REG['patterns']}
         for (b,un) in seq:
-            u=data[b][un-1]; ts=MW.sub('',text_str(text_of(u)))
+            u=data[b][un-1]; ts=MW.sub('',text_str(text_of(u), both=True))
             for p in REG['patterns']:
                 if seen[p['pattern']] is None and all(k in ts for k in p['match']): seen[p['pattern']]=(b,un)
             for n,s in ex_strs(u):
