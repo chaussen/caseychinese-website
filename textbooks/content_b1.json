@@ -28,11 +28,11 @@
      "paragraphs_pinyin": [
       "Qīn'ài de tóngxué: Nǐ hǎo! Zhè shì nǐ de dì-yī běn Zhōngwén shū.",
       "Zhè běn shū yǒu bā kè. Dì-yī kè, nǐ xuéhuì shuō “nǐ hǎo”; dì-bā kè, nǐ xuéhuì shuō “xīnnián kuàilè”.",
-      "Měi yí kè yǒu jiǔ dào shí gè yào xiě de zì, yào rèn de zì yǒu shí'èr dào shíbā gè, hái yǒu yì shǒu lǎng dú de r gē huò gǔshī hé yí gè xiǎo gùshi.",
+      "Měi yí kè yǒu jiǔ dào shí gè yào xiě de zì, yào rèn de zì yǒu shí'èr dào shíbā gè, hái yǒu yì shǒu lǎng dú de érgē huò gǔshī hé yí gè xiǎo gùshi.",
       "Zì xiě de bù hǎo méi guānxi, zhǐyào měitiān liàn yìdiǎn, mànmàn de, nǐ jiù huì fāxiàn zìjǐ jìnbù la!",
       "Shū shàng de pīnyīn shì nǐ de xiǎo bāngshǒu. Hái méi xuéguo de zì, shàngmiàn dōu yǒu pīnyīn; xuéguo de zì, jiù yào zìjǐ dú la!",
       "Zhōngwén shì yòng lái gēn rén shuōhuà de. Xuéhuì le, jiù shuō gěi bàba māma tīng, shuō gěi yéye nǎinai tīng, shuō gěi tóngxué tīng.",
-      "Dú wán zhè běn shū, nǐ huì xiě qīshí sān gè zì, huì dú èrshí liù gè tuòzhǎn zì, hái huì rèn yìbǎi èrshísì gè cháng yòng zì, hái néng lǎng dú bā shǒu r gē hé gǔshī. “Tuòzhǎn” lǐ de zì dàjiā dōu huì dú, xiǎng tiǎozhàn de xiǎopéngyou hái kěyǐ zài duō xiě èrshí liù gè.",
+      "Dú wán zhè běn shū, nǐ huì xiě qīshí sān gè zì, huì dú èrshí liù gè tuòzhǎn zì, hái huì rèn yìbǎi èrshísì gè cháng yòng zì, hái néng lǎng dú bā shǒu érgē hé gǔshī. “Tuòzhǎn” lǐ de zì dàjiā dōu huì dú, xiǎng tiǎozhàn de xiǎopéngyou hái kěyǐ zài duō xiě èrshí liù gè.",
       "Zhù nǐ Zhōngwén yuè xué yuè hǎo! Xiànzài, wǒmen kāishǐ ba!"
      ],
      "en": "Dear student, hello — this is your first Chinese book. It has eight units: in Unit 1 you learn to say hello, and in Unit 8 you learn to wish someone a happy New Year. Each unit has between nine and ten characters to write, between 12 and 18 to recognise, one chant or old poem to read aloud, and a short story. If your characters come out badly, that is fine: write a little every day and in a month you will see the progress yourself. The book has pinyin to help you: every character you have not learned yet carries it. Once you have learned a character, you read it on your own. Chinese is for talking to people: say what you learn to your parents, to your grandparents and to your classmates. By the end of this book you will write 73 core characters, read 26 extension characters, and recognise 124 common characters by sight — and you will read eight chants and poems aloud. Everyone reads the characters in each 拓展 section; if you also write them, you can write 26 more. May your Chinese go from strength to strength. Now, we begin."
@@ -2146,11 +2146,13 @@
         },
         {
          "zh": "他是谁？他叫什么？",
-         "en": "Look at the boy: who is he, and what is he called?"
+         "en": "Look at the boy: who is he, and what is he called?",
+         "picture": "b1_avatar_mingming"
         },
         {
          "zh": "她是谁？她叫什么？",
-         "en": "Look at the girl: who is she, and what is she called?"
+         "en": "Look at the girl: who is she, and what is she called?",
+         "picture": "b1_avatar_xiaohong"
         }
        ]
       },
@@ -2493,7 +2495,8 @@
          "purpose": "SI",
          "skill": "听说",
          "follows": 7,
-         "response_ui": "oral"
+         "response_ui": "oral",
+         "ref_apart": "own_work"
         },
         {
          "n": 9,
@@ -6252,9 +6255,9 @@
          "n": 20,
          "kind": "write_sentence",
          "label_zh": "写一写",
-         "prompt_zh": "照第十二题的样子写你自己的家：把句子写完整，整句写在格子里。",
-         "prompt_pinyin": "Zhào dì-shí’èr tí de yàngzi xiě nǐ zìjǐ de jiā: Bǎ jùzi xiě wánzhěng, zhěng jù xiě zài gézi lǐ.",
-         "prompt_en": "Follow item 12, but write about your own family. Complete each sentence and write it whole in the squares.",
+         "prompt_zh": "照例子写你自己的家：把句子写完整，整句写在格子里。",
+         "prompt_pinyin": "Zhào lìzi xiě nǐ zìjǐ de jiā: bǎ jùzi xiě wánzhěng, zhěng jù xiě zài gézi lǐ.",
+         "prompt_en": "Follow the example, but write about your own family. Complete each sentence and write it whole in the squares.",
          "stem_zh": [
           "我有＿＿。",
           "我没有＿＿。"
@@ -6270,7 +6273,6 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "follows": 12,
          "response_ui": "grid",
          "must_write": [
           "我",
@@ -9138,7 +9140,7 @@
          "label_zh": "我的颜色表",
          "prompt_zh": "听老师读，给数字涂颜色。",
          "prompt_pinyin": "Tīng lǎoshī dú, gěi shùzì tú yánsè.",
-         "prompt_en": "Make a colour key. Listen and colour round the edge of each number card in the colour your teacher says. Keep it for the next item.",
+         "prompt_en": "Make a colour key. Listen and colour round the edge of each number card in the colour your teacher says. Keep it: you use it again later in this unit.",
          "script_zh": [
           "数字一是红色的。",
           "数字三是蓝色的。",
@@ -9707,7 +9709,8 @@
           "huángsè",
           "lǜsè",
           "lánsè"
-         ]
+         ],
+         "ref_apart": "own_work"
         },
         {
          "kind": "write_sentence",
@@ -9859,7 +9862,8 @@
          ],
          "example_pinyin": [
           "Xǐhuan lǜsè de yǒu liǎng gè."
-         ]
+         ],
+         "ref_apart": "own_work"
         },
         {
          "n": 24,
@@ -17397,9 +17401,9 @@
          "n": 24,
          "kind": "write_sentence",
          "label_zh": "会，不会",
-         "prompt_zh": "照第十四题的样子写一写：把句子写完整，整句写在格子里。",
-         "prompt_pinyin": "Zhào dì-shísì tí de yàngzi xiě yi xiě: Bǎ jùzi xiě wánzhěng, zhěng jù xiě zài gézi lǐ.",
-         "prompt_en": "Follow item 14. Complete each sentence and write it whole in the squares.",
+         "prompt_zh": "照例子写一写：把句子写完整，整句写在格子里。",
+         "prompt_pinyin": "Zhào lìzi xiě yi xiě: bǎ jùzi xiě wánzhěng, zhěng jù xiě zài gézi lǐ.",
+         "prompt_en": "Follow the example. Complete each sentence and write it whole in the squares.",
          "stem_zh": [
           "＿＿会＿＿，不会＿＿。",
           "＿＿会＿＿，不会＿＿。"
@@ -17415,7 +17419,6 @@
          "stream": "core",
          "purpose": "WS",
          "skill": "读写",
-         "follows": 14,
          "response_ui": "grid",
          "must_write": [],
          "pinyin_ok": true,

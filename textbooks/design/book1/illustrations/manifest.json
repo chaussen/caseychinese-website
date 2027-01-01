@@ -793,8 +793,8 @@
    "id": "b1_avatar_wenwen",
    "file": "images/b1_avatar_wenwen.png",
    "unit": 1,
-   "block": "exercises",
-   "anchor": "dropped in run 4 (not placed) · was: exercises item 2 option 文文",
+   "block": "text",
+   "anchor": "text speaker chip 文文",
    "placement": "avatar",
    "aspect": "1:1 (printed in a circle)",
    "print_size_mm": [
@@ -809,7 +809,7 @@
    "gen_batch": "B",
    "alt_zh": "文文",
    "alt_en": "Wenwen",
-   "purpose": "Portrait above the name 文文 in the 'who is speaking?' listening item, so the child can point.",
+   "purpose": "Speaker chip for 文文 (she speaks again from 1 Jan 2027). The art is a stand-in cut from b1_fm_meet_characters; redraw from the prompt with the next pictures.",
    "must_show": [
     "Wenwen's face, glasses, hair in a bun, mint-green collar"
    ],
@@ -825,9 +825,7 @@
    "negative_prompt": "text, letters, words, numbers, digits, Chinese characters, pseudo-Chinese characters, fake writing, calligraphy, captions, speech bubbles, labels, signage, logo, watermark, signature, frame, border, soft watercolour blur, airbrush, glossy digital painting, smooth gradients, 3D shading, rim light, bokeh, highly detailed background, cute big-eyed cartoon, anime, chibi, pastel kawaii, generic AI illustration look, caricature, slanted-eye stereotype, stereotyped costume, conical straw hat, queue hairstyle, Japanese clothing, kimono, Korean hanbok, pagoda clutter, extra fingers, missing fingers, fused fingers, deformed hands, extra limbs, distorted face, asymmetrical eyes, creepy, scary, gloomy, snow",
    "order": 15,
    "position": "13 mm circle in the speaker column of a dialogue, or above a name option.",
-   "anchor_before_run4": "exercises item 2 option 文文",
-   "dropped_run4": true,
-   "dropped_reason_run4": "B1U1 item 2 is now a tone item; no 文文 option and no 文文 speaker anywhere in Book 1."
+   "anchor_before_run4": "exercises item 2 option 文文"
   },
   {
    "id": "b1_u01_activity",

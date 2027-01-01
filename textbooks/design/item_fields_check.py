@@ -31,7 +31,7 @@ ITEM = ('prompt_zh', 'prompt_pinyin', 'prompt_en', 'stem_zh', 'stem_pinyin', 'st
 NOT_PRINTED = {'type', 'form', 'text_type', 'kind', 'status', 'tier', 'stream', 'anchor', 'recognise_row', 'gloss_signed_off',
                'teacher_claims', 'teacher_note', 'purpose', 'must_know', 'mode', 'ref_id', 'focus', 'response_ui', 'dynasty', 'day', 'n',
                'stroke_count', 'recognise_pinyin', 'radical', 'items', 'vcaa_codes', 's_support', 'spiral_links', 'title_pinyin',
-               'speaker_pinyin'}
+               'speaker_pinyin', 'picture', 'ref_apart'}
 
 
 TONED = re.compile(r"[A-Za-zÀ-ɏ'’]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ][A-Za-zÀ-ɏ'’]*")

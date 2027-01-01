@@ -444,16 +444,28 @@ def render_text(b):
     if st:
         out.append(zh_block(st.get('zh',''), P(st.get('pinyin'))) + p(st.get('en',''), 'en'))
     show_py = render_text_pinyin(CURRENT_BAND[0], b)
-    if b.get('paragraphs_zh'):
-        pys = b.get('paragraphs_pinyin') or []
-        for i, z in enumerate(b['paragraphs_zh']):
+    def passage():
+        pys, ens = b.get('paragraphs_pinyin') or [], b.get('paragraphs_en') or []
+        for i, z in enumerate(b.get('paragraphs_zh') or []):
             out.append(zh_block(z, pys[i] if i < len(pys) and show_py else None))
+            if i < len(ens):
+                out.append(p(ens[i], 'en'))
+    # a Book 1 unit with both reads the dialogue first, then the passage, as the design edition prints it
+    dual = bool(b.get('dialogue_title_zh'))
+    if dual:
+        out.append(h('h3', esc(b['dialogue_title_zh'])) + p(b.get('dialogue_title_en', ''), 'en'))
+    else:
+        passage()
     for t in b.get('turns', []) or []:
         lp = t.get('line_pinyin') if show_py and covered(t.get('line_zh', ''), t.get('line_pinyin')) else None
         sp = both(t.get('speaker_zh', ''), t.get('speaker_pinyin')) if show_py else esc(t.get('speaker_zh', ''))
         out.append(f'<p class="turn"><span class="speaker">{sp}</span>：{han(t.get("line_zh", ""), lp)}</p>')
         if lp:
             out.append(pyline(lp))
+        if t.get('line_en'):
+            out.append(p(t['line_en'], 'en'))
+    if dual:
+        passage()
     out.append('<p class="endtext">课文完 · End of text</p>')
     if b.get('after_tasks'):
         out.append(h('h3', '课文问题 / Questions about the text'))
@@ -807,6 +819,9 @@ def render_test(b):
         elif k == 'read_match':
             # the right side is English (Book 1) or a Chinese answer about the 课文 (Books 2-4)
             out.append(table(['', ''], [[han(x['left']), (han if re.match('[“《]?[\u4e00-\u9fff]', q['pairs'][j]['right']) else esc)(q['pairs'][j]['right'])] for x, j in zip(q['pairs'], q['order'])]))
+        elif k == 'speak':
+            pys = q.get('stem_pinyin') or []
+            out.append(''.join(zh_block(z, pys[j] if j < len(pys) else None) for j, z in enumerate(q.get('stem_zh') or [])))
         elif k == 'pinyin_write':
             out.append(table(['拼音', 'English', '汉字'], [[esc(w['answer_pinyin']), esc(w['en']), '＿' * 2 * len(w['answer'])] for w in q['words']]))
         elif k == 'write_sentences':

@@ -2154,7 +2154,9 @@ def after_tasks(tasks, title_zh='读后'):
     cells = []
     for k, t in enumerate(tasks, 1):
         p = pill('听说') if (t.get('zh') or '').startswith('说一说') else ''
-        cells.append('<div class="aq">' + zh(t.get('zh'), P(t.get('pinyin')), S('body'), cls='sub', lead=stepn(k) + p, marks=t.get('marks'))
+        pic = fig(t['picture']) if t.get('picture') in G['IMAGES'] else ''      # who the question is about
+        cells.append('<div class="aq">' + (f'<span class="aq-pic">{pic}</span>' if pic else '')
+                     + zh(t.get('zh'), P(t.get('pinyin')), S('body'), cls='sub', lead=stepn(k) + p, marks=t.get('marks'))
                      + en(t.get('en'), 'en-s') + '</div>')
     return (f'<div class="after"><div class="keepgrp"><div class="after-h"><span class="lbl">{furn(title_zh)}</span>'
             f'<span class="lbl-en" lang="en-AU">After reading</span></div>{pair_rows(cells[:2])}'
@@ -4534,6 +4536,8 @@ ol.stems > li > .tzrows.tz-out { margin-left: -%(subind)smm; }
 .fig-lab { position: absolute; z-index: 1; font: bold 7pt/1.25 %(PY)s; color: #8A2A20; background: #FFFFFF; border: .4pt solid #C9A9A0; border-radius: 1mm; padding: 0 .6mm; white-space: nowrap; }
 .recite-p ol.follow.follow-1 { grid-template-columns: minmax(0, 1fr); row-gap: 1mm; }
 .xr-sc.xr-run .xr-scl { display: inline-block; margin: 0 7mm 0 0; vertical-align: bottom; }
+.aq-pic { float: right; margin: 0 0 1mm 2mm; }
+.aq-pic .fig { width: 11mm !important; height: 11mm !important; }
 a.pref { color: inherit; text-decoration: none; font-weight: bold; }
 a.pref::after { content: "(page " target-counter(attr(href), page) ")"; }
 .fig .ph { display: none; }
