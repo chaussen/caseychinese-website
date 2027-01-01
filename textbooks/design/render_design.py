@@ -519,6 +519,8 @@ def fig(img_id, cls='', size=None, shrunk=False):
     if has:
         out.append(f'<img src="{img_src(img_id)}" alt="{esc(alt)}"{pos} '
                    "onerror=\"this.parentNode.classList.add('broken')\">")
+    for lab in e.get('labels') or []:          # names set over the art (x, y: per cent of its width and height)
+        out.append(f'<span class="fig-lab" style="left:{lab["x"]}%;top:{lab["y"]}%">{esc(lab["text"])}</span>')
     out.append(f'<div class="ph{" ph-sm" if small else ""}{" ph-xs" if tiny else ""}" title="{esc(img_id)} · {esc(brief(e))}" '
                f'role="img" aria-label="{esc(alt)}">')
     if tiny:
@@ -1884,7 +1886,9 @@ def b_recite(b, u):
     fa = b.get('follow_along') or []
     foot = ''
     if fa:
-        foot = ('<ol class="steps follow">' + ''.join(
+        # a long step would make a tall narrow column: then the steps stand one under another (Book 1)
+        one = ' follow-1' if S('ruby') and any(hanlen(x.get('zh') or '') > 24 for x in fa) else ''
+        foot = (f'<ol class="steps follow{one}">' + ''.join(
             '<li>' + zh(s.get('zh'), P(s.get('pinyin')), S('body') - 1, cls='sub', lead=stepn(k + 1)) + en(s.get('en'), 'en-s') + '</li>'
             for k, s in enumerate(fa)) + '</ol>')
     # L1/L4 (layout review 2): one panel in three parts that never split: the poem (with its picture and
@@ -2107,7 +2111,7 @@ def b_vocab(b, u):
     if G['BOOK'] == 1:
         t_ = next(x for x in u['blocks'] if x['type'] == 'text')
         met = ''.join([x['line_zh'] for x in t_.get('turns') or []] + (t_.get('paragraphs_zh') or []))
-        main = [r for r in new if r.get('tier') != 'L' and (r['word'] in met or r['word'] in mk)]
+        main = [r for r in new if r['word'] in met or r['word'] in mk]      # said in a text: never under 更多词语
         main.sort(key=lambda r: met.find(r['word']) if r['word'] in met else len(met))
         more_rows = [r for r in new if r not in main]
         new = main
@@ -2960,8 +2964,11 @@ def ex_body_core(i, n, width, skip=False):
                 # many cards (the twelve animals): the child numbers them, so each has a box for its number
                 half = math.ceil(len(toks) / 2) if 8 <= len(toks) <= 12 else len(toks)
                 num = subn(k + 1) if len(stems) > 1 else ''
+                cpy = spy[k] if k < len(spy) and isinstance(spy[k], list) else []
+                face = lambda j, t: (zh(t, cpy[j], st + 3, tag='span', cls='hz') if j < len(cpy)
+                                     else hz(t, "", st + 3, force=any(any(need(x)) for x in toks)))
                 rows.append(f'<li class="si"><div class="tiles ntiles">{num}' + ''.join(
-                    ('<br>' if j == half else '') + f'<span class="ntile"><span class="rtile">{hz(t, "", st + 3, force=any(any(need(x)) for x in toks))}</span>'
+                    ('<br>' if j == half else '') + f'<span class="ntile"><span class="rtile">{face(j, t)}</span>'
                     '<span class="nbox"></span></span>' for j, t in enumerate(toks)) + '</div></li>')
                 continue
             ft = any(any(need(t)) for t in toks)
@@ -3630,8 +3637,12 @@ def b_home(b, u):
         if not d:
             return '<td class="hc"></td>'
         # no cross-reference chip (L8): the task text says what it builds on
+        line = en(d.get('task_en'), 'en-xs')
+        if poem and f'《{poem}》' in (d.get('task_zh') or ''):
+            line = line.replace('</p>', f' <a class="pref" href="#rc-{u["unit_number"]}"></a></p>')
         return (f'<td class="hc"><span class="h-tick">{tick()}</span>'
-                + zh(d.get('task_zh'), P(d.get('task_pinyin')), S('home')) + en(d.get('task_en'), 'en-xs') + choice_line(d) + '</td>')
+                + zh(d.get('task_zh'), P(d.get('task_pinyin')), S('home')) + line + choice_line(d) + '</td>')
+    poem = next((x.get('title_zh') for x in u['blocks'] if x['type'] == 'recite'), None)
     rows = ''.join(f'<tr id="h{u["unit_number"]}-{d}"><td class="hday"><span class="dayc">{icon("sun", "ic-sun")}<span class="day-n">{d}</span></span></td>'
                    f'{cell(ls, d)}{cell(rw, d)}</tr>' for d in days)
     # the header keeps the table head and the first day row (about 30 mm in Book 1, 22 mm in Book 4)
@@ -3728,9 +3739,11 @@ def b_extension(b, u):
         rows = math.ceil(wt.get('cells', max(2 * per, need)) / per)
         sq = f'<span class="{"tz" if G["BOOK"] <= 2 else "tz gz"}" style="width:{cell}mm;height:{cell}mm"></span>'
         # two columns fill top to bottom, so an odd count would read 1, 3, 2: it stands in one column
+        # Book 1: short starters run on one after another, so the poem and its steps keep to one page
+        run = G['BOOK'] == 1 and len(sc) > 1 and sum(hanlen(x) for x in sc) <= 30
         out.append(f'<div class="wtask xr-wk" id="w{n}">' + subhead('拓展写作', FURN_PY['拓展写作'], 'Writing', f'st{n}') + '<div class="chbox xr-wt">'
                    + zh(wt.get('zh'), P(wt.get('pinyin')), S('body')) + en(wt.get('en'), 'en-s')
-                   + f'<div class="xr-sc{" xr-sc2" if G["BOOK"] <= 2 and len(sc) % 2 == 0 else ""}">' + ''.join(zh(s, None, S('home'), cls='xr-scl') for s in sc) + '</div>'
+                   + f'<div class="xr-sc{" xr-run" if run else " xr-sc2" if G["BOOK"] <= 2 and len(sc) % 2 == 0 else ""}">' + ''.join(zh(s, None, S('home'), cls='xr-scl') for s in sc) + '</div>'
                    + '<div class="tzrows">' + f'<div class="tzrow" style="height:{cell}mm">{sq * per}</div>' * rows + '</div></div></div>')
     elif wt:
         sc = wt.get('scaffold_zh') or []
@@ -4518,6 +4531,11 @@ ol.stems > li > .tzrows.tz-out { margin-left: -%(subind)smm; }
 .fig img { display: block; width: 100%%; height: 100%%; object-fit: cover; object-position: 50%% 50%%; }
 .fig-card img, .fig-icon img, .fig-avatar img, .fig-spot img { object-fit: contain; }
 .fig-avatar { border-radius: 50%%; }
+.fig-lab { position: absolute; z-index: 1; font: bold 7pt/1.25 %(PY)s; color: #8A2A20; background: #FFFFFF; border: .4pt solid #C9A9A0; border-radius: 1mm; padding: 0 .6mm; white-space: nowrap; }
+.recite-p ol.follow.follow-1 { grid-template-columns: minmax(0, 1fr); row-gap: 1mm; }
+.xr-sc.xr-run .xr-scl { display: inline-block; margin: 0 7mm 0 0; vertical-align: bottom; }
+a.pref { color: inherit; text-decoration: none; font-weight: bold; }
+a.pref::after { content: "(page " target-counter(attr(href), page) ")"; }
 .fig .ph { display: none; }
 .fig.no-img .ph, .fig.broken .ph { display: block; }
 .fig.broken img { display: none; }

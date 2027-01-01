@@ -27024,9 +27024,9 @@
         {
          "speaker_zh": "小红",
          "speaker_pinyin": "Xiǎohóng",
-         "line_zh": "你今年几岁了？",
-         "line_pinyin": "Nǐ jīnnián jǐ suì le?",
-         "line_en": "How old are you this year?"
+         "line_zh": "过年了，我们都大一岁了。你几岁了？",
+         "line_pinyin": "Guònián le, wǒmen dōu dà yí suì le. Nǐ jǐ suì le?",
+         "line_en": "It's New Year, so we are all a year older. How old are you?"
         },
         {
          "speaker_zh": "明明",
@@ -27406,7 +27406,7 @@
           "过年的时候，谁给你红包？",
           "你家过年热闹不热闹？谁来你家？",
           "你爱吃饺子还是爱吃面条？",
-          "老师坐着吗？",
+          "你家门口挂着什么？",
           "我们一起拜年吧！"
          ],
          "questions_pinyin": [
@@ -27415,7 +27415,7 @@
           "Guònián de shíhou, shéi gěi nǐ hóngbāo?",
           "Nǐ jiā guònián rènao bu rènao? Shéi lái nǐ jiā?",
           "Nǐ ài chī jiǎozi háishi ài chī miàntiáo?",
-          "Lǎoshī zuòzhe ma?",
+          "Nǐ jiā ménkǒu guàzhe shénme?",
           "Wǒmen yìqǐ bàinián ba!"
          ],
          "answer": [
@@ -27424,7 +27424,7 @@
           "＿＿给我红包。",
           "很热闹！＿＿来我家。／不热闹，我家人不多。",
           "我爱吃饺子。你呢？",
-          "老师坐着。",
+          "我家门口挂着＿＿。／没有挂东西。",
           "好的！"
          ],
          "answer_note": {
@@ -27637,7 +27637,7 @@
          "label_zh": "排一排",
          "prompt_zh": "读课文，排一排：先做什么，后做什么？写 1、2、3、4、5。",
          "prompt_pinyin": "Dú kèwén, pái yi pái: Xiān zuò shénme, hòu zuò shénme? Xiě 1, 2, 3, 4, 5.",
-         "prompt_en": "Read the diary and number the five pictures in order.",
+         "prompt_en": "Read the diary and number the five cards in order.",
          "stem_zh": [
           [
            "包饺子",
@@ -27657,7 +27657,16 @@
          "stream": "core",
          "purpose": "UT",
          "skill": "读写",
-         "response_ui": "number"
+         "response_ui": "number",
+         "stem_pinyin": [
+          [
+           "bāo jiǎozi",
+           "kàn yānhuā",
+           "dào yéye nǎinai jiā",
+           "yéye gěi hóngbāo",
+           "chī niányèfàn"
+          ]
+         ]
         },
         {
          "n": 13,
@@ -27666,8 +27675,8 @@
          "prompt_zh": "读小红的新年卡，勾一勾。",
          "prompt_pinyin": "Dú Xiǎohóng de xīnnián kǎ, gōu yì gōu.",
          "prompt_en": "Read Xiaohong’s New Year card to her grandparents and tick the answers.",
-         "stem_zh": "爷爷、奶奶：　新年快乐！我今年八岁了。我爱你们！　小红",
-         "stem_pinyin": "Yéye, nǎinai:　Xīnnián kuàilè! Wǒ jīnnián bā suì le. Wǒ ài nǐmen!　Xiǎohóng",
+         "stem_zh": "爷爷、奶奶：　新年快乐！我今年九岁了。我爱你们！　小红",
+         "stem_pinyin": "Yéye, nǎinai:　Xīnnián kuàilè! Wǒ jīnnián jiǔ suì le. Wǒ ài nǐmen!　Xiǎohóng",
          "questions_zh": [
           "这张卡是给谁的？",
           "这张卡是谁写的？",
@@ -27879,16 +27888,22 @@
          "label_zh": "给小红打电话",
          "prompt_zh": "演一演：明明读了第十五题的字条，给小红打电话。两个人演。",
          "prompt_pinyin": "Yǎn yi yǎn: Míngming dú le dì-shíwǔ tí de zìtiáo, gěi Xiǎohóng dǎ diànhuà. Liǎng gè rén yǎn.",
-         "prompt_en": "Mingming has read Xiaohong's message in item 15 and phones her. Sit back to back and act out the call. Then make your own: change who comes along and what you bring.",
+         "prompt_en": "Mingming has read Xiaohong's message in item 15 and phones her. Sit back to back and act out the call, one of you as Mingming and one as Xiaohong. Then make your own: change who comes along and what you bring.",
          "questions_zh": [
           "（明明）小红，你好！我是明明。星期六我可以去你家！",
+          "（小红）太好了！快来吧！",
           "（明明）我和弟弟一起去，好不好？",
-          "（明明）我想给你外婆买水果。她最爱吃什么？"
+          "（小红）好！你们都来吧！",
+          "（明明）我想给你外婆买水果。她最爱吃什么？",
+          "（小红）谢谢你！她最爱吃苹果。"
          ],
          "questions_pinyin": [
           "(Míngming) Xiǎohóng, nǐ hǎo! Wǒ shì Míngming. Xīngqīliù wǒ kěyǐ qù nǐ jiā!",
+          "(Xiǎohóng) Tài hǎo le! Kuài lái ba!",
           "(Míngming) Wǒ hé dìdi yìqǐ qù, hǎo bu hǎo?",
-          "(Míngming) Wǒ xiǎng gěi nǐ wàipó mǎi shuǐguǒ. Tā zuì ài chī shénme?"
+          "(Xiǎohóng) Hǎo! Nǐmen dōu lái ba!",
+          "(Míngming) Wǒ xiǎng gěi nǐ wàipó mǎi shuǐguǒ. Tā zuì ài chī shénme?",
+          "(Xiǎohóng) Xièxie nǐ! Tā zuì ài chī píngguǒ."
          ],
          "answer": [
           "（小红）太好了！快来吧！",
@@ -28218,7 +28233,10 @@
           "爷爷",
           "奶奶"
          ],
-         "pinyin_ok": true
+         "pinyin_ok": true,
+         "stem_pinyin": [
+          "Chūnjié　guònián　yéye　nǎinai　fú"
+         ]
         },
         {
          "n": 26,
@@ -28492,7 +28510,7 @@
           {
            "day": 2,
            "task_zh": "说三句：“我今年＿岁了。我属＿＿。新年快乐！”",
-           "task_en": "Say three sentences: 我今年＿岁了。我属＿＿。新年快乐！",
+           "task_en": "Say three sentences: 我今年＿岁了。我属＿＿。新年快乐！ Your animal goes by birth year: 2018 狗, 2019 猪, 2020 鼠, 2021 牛, 2022 虎 (the lunar year starts in late January or February, so a January birthday counts as the year before).",
            "task_pinyin": "Shuō sān jù: “Wǒ jīnnián ＿ suì le. Wǒ shǔ ＿＿. Xīnnián kuàilè!”",
            "purpose": "HS"
           },
