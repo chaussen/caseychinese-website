@@ -2634,13 +2634,13 @@ def ex_body(i, n, width):
     wc = round(width - pw - 4, 1)
     narrow = ex_body_core(i, n, wc, skip=True).replace(PRE, '')
     below = ''
-    if i.get('kind') in SIDE_GRID and '<li class="si">' in narrow:
+    if i.get('kind') in SIDE_GRID and re.search(r'<li class="si[ "]', narrow):
         full = ex_body_core(i, n, width, skip=True).replace(PRE, '')
         def parts(h):
             a = h.index('<ol class="stems')
             b = h.index('>', a) + 1
             e = h.rindex('</ol>')
-            return h[:a], [x for x in re.split(r'(?=<li class="si">)', h[b:e]) if x], h[e + 5:]
+            return h[:a], [x for x in re.split(r'(?=<li class="si[ "])', h[b:e]) if x], h[e + 5:]
         pre_n, lis_n, tail_n = parts(narrow)
         _, lis_f, tail_f = parts(full)
         if wv_side and reorder_tiles_only(i) and len(lis_n) == 1 and '<div class="rtiles' in lis_n[0]:
@@ -2721,6 +2721,36 @@ def reply_html(r, width, st):
         '<span class="tk">' + tick() + (zh(o, None, st - 1, tag='span', cls='hz') if re.search('[\u4e00-\u9fff]', o)
                                         else f'<span class="tk-en" lang="en-AU">{esc(o)}</span>') + '</span>'
         for o in r['options']) + '</div>'
+
+
+def stroke_line(s, k, i, st):
+    """The head of a tracing row: each character with its strokes, one more in each cell, and (stroke_count_box) a box for
+    the number of strokes the child counts. The squares to trace and write follow it."""
+    groups = ''.join(f'<span class="sgrp">{hz(c, "", st)} {stroke_steps(c, 5.6)}</span>'
+                     for c in s if '\u4e00' <= c <= '\u9fff')
+    # the reading stands beside 笔: a ruby over it would make each of ten rows a line taller
+    count = (f'<span class="scount"><span class="sbox"></span>{hz("笔", "", st, beside="bǐ")} <span class="mpy" lang="zh-Latn-pinyin">bǐ</span></span>'
+             if i.get('stroke_count_box') else '')
+    return f'<div class="sline">{subn(k + 1)}{groups}{count}</div>'
+
+
+def chip_rows(stems, spy, st):
+    """Rows of colour words to circle in (一：红色　黄色 …): each word a light chip, every other row tinted, so six rows of
+    six words do not read as one wall (John, 2 Jan 2027). None where the rows are of another kind."""
+    rows = []
+    for k, x in enumerate(stems):
+        m = re.fullmatch(r'([一二三四五六七八九十]：)((?:\S色[\s\u3000]*){5,})', x if isinstance(x, str) else '')
+        if not m:
+            return None
+        words = m.group(2).split()
+        py = (spy[k] if k < len(spy) and spy[k] else '').replace(':', ' ').replace('：', ' ').split()
+        if len(py) != len(words) + 1:       # the label's reading, then one a word; none where the line has no Pinyin
+            py = [None] * (len(words) + 1)
+        rows.append(((m.group(1), py[0]), list(zip(words, py[1:]))))
+    return '<table class="chiprows">' + ''.join(
+        f'<tr><td class="chl">{subn(k + 1)}{zh(lab, lpy, st, tag="span")}</td><td>'
+        + ''.join(f'<span class="cchip">{zh(w, wpy, st, tag="span")}</span>' for w, wpy in words) + '</td></tr>'
+        for k, ((lab, lpy), words) in enumerate(rows)) + '</table>'
 
 
 def colour_row(s, st):
@@ -2805,7 +2835,10 @@ def ex_body_core(i, n, width, skip=False):
             out.append(f'<table class="letters" style="width:{pw:.1f}mm"><tr>' + ''.join(f'<td><span class="tile">{hz(o, "tile-zh", st)}</span></td>' for o in opts) + '</tr></table>')
         elif opts:
             out.append(opt_tiles(opts, opy, swatch=(G['BOOK'] == 1 and n == 3), avail=width - hang() - 1, ens=i.get('options_en')))
-        if stems:      # run 4: rows the child circles in (tone rows, picture-word rows)
+        chips_ = chip_rows(stems, spy, st) if stems and G['BOOK'] == 1 else None
+        if chips_:
+            out.append(chips_)
+        elif stems:      # run 4: rows the child circles in (tone rows, picture-word rows)
             rr = []
             for k, x in enumerate(stems):
                 x = x if isinstance(x, str) else ' '.join(x)
@@ -2878,7 +2911,8 @@ def ex_body_core(i, n, width, skip=False):
         tot = len(qs) + len(qen)
         ui = resolve_response_ui(i, default='none' if opts else 'grid')
         if i.get('reply'):
-            qrows = [q[:-5] + reply_html(i['reply'][k], width, st) + '</li>' for k, q in enumerate(qrows)]
+            qrows = [q[:-5].replace('<li class="si">', '<li class="si si-r">', 1) + reply_html(i['reply'][k], width, st) + '</li>'
+                     for k, q in enumerate(qrows)]
         elif not opts and qs and lines_:
             qrows = [q[:-5] + enl(k, tot, lines_) + '</li>' for k, q in enumerate(qrows)]
         elif not opts and qs and ui != 'none':
@@ -2912,8 +2946,9 @@ def ex_body_core(i, n, width, skip=False):
         # at full width (L2, layout review 2) the table spans the measure: the meanings start at the right
         # column's text indent and the gap between the two rows of dots takes the rest
         solo = width > 100
-        gap = f' style="width:{W("col") + 4 - hang() - 26 - 10:.1f}mm"' if solo else ''
-        ml = ''
+        lw_ = 40 if solo and any(p.get('left_pinyin') for p in pairs) else MATCH_ML
+        gap = f' style="width:{W("col") + 4 - hang() - lw_ - 10:.1f}mm"' if solo else ''
+        ml = f' style="width:{lw_}mm"' if lw_ != MATCH_ML else ''
         geom = None if solo else match_geom(i)
         if geom and geom != (MATCH_ML, MATCH_GAP):      # half width, fitted columns (layout review 3)
             ml = f' style="width:{geom[0]}mm"'
@@ -2944,7 +2979,8 @@ def ex_body_core(i, n, width, skip=False):
             c = s.count('＿＿')
             sty = styles[k0:k0 + c] if styles else []
             k0 += c
-            rows.append('<li class="si">' + zh(s, spy[k] if k < len(spy) else None, st, blanks=sty, cls='sub', lead=subn(k + 1)) + '</li>')
+            two_ = ' si-2b' if c >= 2 else ''
+            rows.append(f'<li class="si{two_}">' + zh(s, spy[k] if k < len(spy) else None, st, blanks=sty, cls='sub', lead=subn(k + 1)) + '</li>')
         out.append(stem_list(rows, stems, width, bw))
     elif kind == 'choose':
         mode = resolve_response_ui(i, default='letter')
@@ -3036,6 +3072,8 @@ def ex_body_core(i, n, width, skip=False):
             else:
                 word = G['BOOK'] == 1 and ui == 'grid'
                 line = f'<p class="pyl stem-py sub" lang="zh-Latn-pinyin">{subn(k + 1)}{esc(s.replace("＿", "").strip() if word else s)}</p>'
+            if ui == 'trace' and i.get('stroke_ref'):
+                line = stroke_line(s, k, i, st)
             if ui == 'none':
                 sp = ''
             elif ui == 'blank' or i.get('answer_lang') == 'en':
@@ -3109,9 +3147,9 @@ def ex_body_core(i, n, width, skip=False):
         stems_en = as_list(i.get('stem_en'))
         for k, s in enumerate(stems):
             rows.append('<li class="si">' + zh(s, spy[k] if k < len(spy) else None, st, cls='sub',
-                                               lead=subn(k + 1) + icon("speech", "ic-s say-ic")) + '</li>')
+                                               lead=subn(k + 1)) + '</li>')
         for k, s in enumerate(stems_en, len(rows)):
-            rows.append(f'<li class="si"><p class="stem-en sub" lang="en-AU">{subn(k + 1)}{icon("speech", "ic-s say-ic")}{esc(s)}</p></li>')
+            rows.append(f'<li class="si"><p class="stem-en sub" lang="en-AU">{subn(k + 1)}{esc(s)}</p></li>')
         out.append('<ol class="stems">' + ''.join(rows) + '</ol>')
     elif kind == 'ask_answer' and item_space(i, n)[0] == 'box' and width > 100 and not stems:
         # the questions at the left, the box to draw in at the right
@@ -3209,7 +3247,8 @@ def ex_body_core(i, n, width, skip=False):
                 sp = trace_boxes(a or q, width)
             else:
                 sp = answer_boxes(alen + 1, width, mk(k, tot))
-            rows.append('<li class="si">' + zh(q, qpy[k] if k < len(qpy) else None, st, cls='sub', lead=subn(k + 1))
+            li_ = '<li class="si si-r">' if i.get('reply') else '<li class="si">'       # its ticks stay with it
+            rows.append(li_ + zh(q, qpy[k] if k < len(qpy) else None, st, cls='sub', lead=subn(k + 1))
                         + (f'<p class="enq enq-u" lang="en-AU">{esc(qen[k])}</p>' if both else '') + sp + '</li>')
         # run 4: questions answered in English print in English with ruled lines, numbered on after the Chinese ones
         for k, q in enumerate([] if both else qen):
@@ -3292,7 +3331,7 @@ def stem_list(rows, stems, width, blank=4.2):
 SPACES = {1: [
     (1, 'ask_answer', '画一个笑脸', 'faces', 4),
     (2, 'ask_answer', '把同学的家人画出来', 'box', 52),
-    (3, 'ask_answer', '画一张颜色表', 'tally', (6, 1)),
+    (3, 'ask_answer', '在颜色表里记一记', 'tally', (6, 1, ('红色', '黄色', '蓝色', '绿色', '黑色', '白色'))),
     (4, 'ask_answer', '左手还是右手', 'tally', (2, 1, ('左手', '右手'))),
     (4, 'read_answer', '把爷爷画出来', 'box', 62),
     (6, 'listen_answer', '早饭的写 1', 'nbox', None),
@@ -5020,6 +5059,21 @@ td.exc + td.exc { padding-right: 0; padding-left: 3mm; }
 /* a full-width writing item may break between the rows of a sub-item's boxes: the sentence keeps its
    first row, and a row never stands alone on either page */
 .ex-split.kind-write_sentence ol.stems > li, .ex-split.kind-read_answer ol.stems > li { break-inside: auto; page-break-inside: auto; }
+.ex-split ol.stems > li.si-r { break-inside: avoid; page-break-inside: avoid; }
+.sline { margin: 0 0 .3mm; line-height: 1.2; break-after: avoid; page-break-after: avoid; }
+.sline + .tzrows { break-before: avoid; page-break-before: avoid; }
+.sgrp { display: inline-block; white-space: nowrap; margin-right: 5mm; }
+.sgrp .stps { vertical-align: -1.2mm; }
+.scount { display: inline-block; white-space: nowrap; }
+.sbox { display: inline-block; width: 6mm; height: 6mm; border: .75pt solid %(ad)s; margin-right: 1mm; vertical-align: -1.8mm; }
+table.chiprows { width: 100%%; border-collapse: collapse; margin: 1.5mm 0 1mm; }
+table.chiprows tr { break-inside: avoid; page-break-inside: avoid; }
+table.chiprows td { padding: 1mm 1mm .8mm; vertical-align: middle; }
+table.chiprows tr:nth-child(odd) td { background: %(paper2)s; }
+td.chl { width: 22mm; white-space: nowrap; }
+.cchip { display: inline-block; white-space: nowrap; background: #fff; border: .6pt solid %(ar)s; border-radius: 5mm; padding: .4mm 2.4mm; margin: 0 2mm 0 0; }
+.kind-fill_blank ol.stems > li.si-2b { margin-bottom: 4mm; }
+.si-2b .bl-line { width: 4em; }
 .si > p + .tzrows, .si > .rtiles + .tzrows { break-before: avoid; page-break-before: avoid; }
 /* round 10: a split item never sends its last sub-item over alone */
 .ex-split ol.stems > li:last-child:nth-child(n+3) { break-before: avoid; page-break-before: avoid; }
@@ -5115,7 +5169,7 @@ ol.psteps li { margin: 0 0 1mm; break-inside: avoid; }
 .stepno { display: inline-block; min-width: 4.6mm; margin-right: 1.4mm; border: .3mm solid %(ink)s; border-radius: 1.2mm;
           text-align: center; font-weight: bold; font-size: %(label)spt; }
 .pstep-en { margin: 0 0 0 6.6mm; }
-.eg-line { border-left: .6mm dashed %(ink)s; padding-left: 2mm; margin: .4mm 0 .8mm; }
+.eg-line { border: .45mm dashed %(ink)s; border-radius: 1.5mm; padding: .6mm 2mm; margin: .6mm 0 1.2mm; }
 table.sref { border-collapse: collapse; margin: .6mm 0 2mm; }
 table.sref td { vertical-align: middle; padding: .5mm 1mm; }
 table.sref td.sref-s { padding-right: 5mm; }
@@ -5155,7 +5209,7 @@ table.pairt td.pq { width: 1%%; white-space: nowrap; } table.pairt td.po { width
 .enlines { break-inside: avoid; page-break-inside: avoid; }
 
 /* activity */
-.act-band { background: %(ac)s; color: #fff; border-radius: 2.5mm 2.5mm 0 0; margin: -%(pad)smm -%(pad)smm 2mm; padding: 1.2mm %(pad)smm; }
+.act-band { background: %(ac)s; color: #fff; border-radius: 2.5mm 2.5mm 0 0; margin: -%(pad)smm -%(pad)smm 2mm; padding: 2mm %(pad)smm 1.4mm; }
 .act-band .rt { color: #fff; }
 .act-zh { margin-right: 2.5mm; } .act-en { font: bold %(tab_en)spt %(ENH)s; }
 .activity .fr { margin-top: 0; }
@@ -5370,6 +5424,7 @@ FURNITURE_CLASSES = {
     'pill': 'skill pill (Hei)', 'badge-ch': '拓展 badge (Hei)', 'mdl': '例子 tag (Hei)', 'hh-z': '听说 / 读写 column heads of 带回家 (Hei)',
     'tst-name': 'name line of the test (Hei)', 'badge-ext': '拓展 badge (Hei)', 'tpill': 'stroke-count / radical chip (Hei)',
     'imp-title': 'imprint title (Song)', 'on-z': 'unit number 第N课 (Song)', 'cs-hz': '核心句型 label (Hei)',
+    'rw-tag': 'small tag (tag2), which carries its own reading: a second one must not follow (例子 lìzi lìzi)',
     'cs-ext': '（拓展） (Hei)', 'ex-lab': '组词 / 例句 label (Hei)', 'ety-lab': '字源 / 记一记 label (Hei)', 'ex-lab': '组词 / 例句 label (Hei)', 'follows': 'follow chip 第N题 (Hei)',
     'recog-h': '认一认 label (Hei)', 'sub-h': '拓展阅读 / 写一写 label (Hei)', 'lbl': '读后 label (Hei)',
     'rc-lab': '部首 label (Hei)', 'cv-school-zh': 'cover school name (Hei)', 'cv-glyph': 'cover pigment mark (Song)',

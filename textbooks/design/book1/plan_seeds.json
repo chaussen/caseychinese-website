@@ -1,8 +1,13 @@
 {
- "_about": "Layout choices made by eye for Book 1; the fill planner starts from them (render_design.py, plan_seeds). wsc: a wide picture's scale. pin/nosplit: an item kept whole, so its text and its questions are never a page turn apart. solo: a pair of items set one under the other. tight / lead: mm less after an item / mm more between its sentences. nogrow: no extra writing rows. tclear: the title and setting of a dialogue stand beside its picture, and the first line starts below at full width. pb: the element opens a page. apw: the scale of an activity picture. brk: a box that may break. noside -1: the picture stays beside the questions. Many of these keep an exercise off the two sides of one leaf (an odd page and the even page behind it). spw: the scale of the picture beside an exercise. al: the lines each answer of a reading gets. rk: the rows of the reading cards that stand on their first page. A pb of 0: the element is never made to open a page. The item-numbered seeds were cleared on 1 Jan 2027, when Book 1 exercises were reordered and renumbered.",
+ "_about": "Layout choices made by eye for Book 1; the fill planner starts from them (render_design.py, plan_seeds). wsc: a wide picture's scale. pin/nosplit: an item kept whole, so its text and its questions are never a page turn apart. solo: a pair of items set one under the other. tight / lead: mm less after an item / mm more between its sentences. nogrow: no extra writing rows. tclear: the title and setting of a dialogue stand beside its picture, and the first line starts below at full width. pb: the element opens a page. apw: the scale of an activity picture. brk: a box that may break. noside -1: the picture stays beside the questions. Many of these keep an exercise off the two sides of one leaf (an odd page and the even page behind it). spw: the scale of the picture beside an exercise. al: the lines each answer of a reading gets. rk: the rows of the reading cards that stand on their first page. A pb of 0: the element is never made to open a page. The item-numbered seeds were cleared on 1 Jan 2027, when Book 1 exercises were reordered and renumbered. 2 Jan 2027: x3-15, x7-18 and x8-6 kept whole and x4-23 opens a page, so no lone line runs over.",
  "1": {},
  "2": {},
- "3": {},
+ "3": {
+  "nosplit-x3-15": 1,
+  "nosplit-x3-7": 1,
+  "nosplit-x3-19": 1,
+  "nosplit-x3-13": 1
+ },
  "4": {
   "apw-4": 0.8,
   "big-b1_u04_activity": -1,
@@ -12,16 +17,21 @@
   "tight-b4-activity": -2,
   "tight-b4-i_can": 0,
   "tight-b4-speaking": -3,
-  "tpic-4": 2
+  "tpic-4": 2,
+  "pb-x4-23": 1,
+  "nosplit-x4-12": 1,
+  "nosplit-x4-10": 1
  },
  "5": {},
  "6": {},
  "7": {
   "nosplit-x7-16": 1,
-  "pb-x7-23": 1
+  "pb-x7-23": 1,
+  "nosplit-x7-18": 1
  },
  "8": {
   "nosplit-x8-11": 1,
-  "nosplit-x8-26": 1
+  "nosplit-x8-26": 1,
+  "nosplit-x8-6": 1
  }
 }

@@ -28,5 +28,8 @@ One page of John's standing rules for student books. The full wording is in `CFC
 - An item that needs another item is seen beside it: same page or facing page. The child's own drawing or table is no exception. It names the item (第N题) and carries `follows`.
 - Sentence lines with different patterns each have their own model beside them. Lines of one pattern say `one_pattern`.
 - Chinese and English name the same objects.
-- Two or more actions are numbered steps (`steps_zh`). Split into two numbers only when one task crosses two skill modes or two classroom formations.
-- After any renumbering, 第N题, "item N", `follows`, picture anchors and the VCAA exercise map move with the items.
+- Numbered steps (`steps_zh`) only for turns or roles, or a short checklist of separate actions (John, 2 Jan 2027). A setup sentence is not a step: write one line above the models, and send no child back to another page. Mark an extra step as optional in its own words (还可以……). Split into two numbers only when one task crosses two skill modes or two classroom formations.
+- A sub-item keeps its question with its ticks, options and first row of squares, and no single sub-item is left alone on the next page.
+- 看笔顺 always prints the strokes of every character traced (`stroke_ref`); "count its strokes" has a box for the number.
+- Options stand in the order the instruction says them (四，还是十？). A question quoted in the English is asked in the Chinese too.
+- After any renumbering, 第N题, "item N", `follows`, picture anchors and the VCAA exercise map move with the items. Then check every line of `exercise_ref_stamps.json` by eye and rewrite it with `exercise_page_check.py --stamp`.

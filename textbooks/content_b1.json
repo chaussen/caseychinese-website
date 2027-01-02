@@ -2971,6 +2971,17 @@
           "不",
           "再",
           "见"
+         ],
+         "stroke_ref": [
+          "你",
+          "好",
+          "我",
+          "是",
+          "叫",
+          "人",
+          "不",
+          "再",
+          "见"
          ]
         },
         {
@@ -3155,9 +3166,9 @@
          "n": 25,
          "kind": "speak",
          "label_zh": "问好圈",
-         "prompt_zh": "说一说：跟老师问好。跟两个同学问好，问一问他们的名字。说“再见”。教大家用另一种语言说“你好”。",
-         "prompt_pinyin": "Shuō yi shuō: gēn lǎoshī wènhǎo. Gēn liǎng gè tóngxué wènhǎo, wèn yi wèn tāmen de míngzi. Shuō “zàijiàn”. Jiāo dàjiā yòng lìng yì zhǒng yǔyán shuō “nǐ hǎo”.",
-         "prompt_en": "Greet your teacher. Greet two classmates and ask their names. Say goodbye. Teach the class hello in another language you know.",
+         "prompt_zh": "说一说：跟老师问好。跟两个同学问好，问一问他们的名字。说“再见”。还可以教大家用另一种语言说“你好”。",
+         "prompt_pinyin": "Shuō yi shuō: gēn lǎoshī wènhǎo. Gēn liǎng gè tóngxué wènhǎo, wèn yi wèn tāmen de míngzi. Shuō “zàijiàn”. Hái kěyǐ jiāo dàjiā yòng lìng yì zhǒng yǔyán shuō “nǐ hǎo”.",
+         "prompt_en": "Greet your teacher. Greet two classmates and ask their names. Say goodbye. Bonus (optional): teach the class hello in another language you know.",
          "stem_zh": [
           "老师好！您好吗？",
           "你好！我叫＿＿。你叫什么名字？",
@@ -3188,19 +3199,19 @@
           "跟老师问好。",
           "跟两个同学问好，问一问他们的名字。",
           "说“再见”。",
-          "教大家用另一种语言说“你好”。"
+          "还可以教大家用另一种语言说“你好”。"
          ],
          "steps_pinyin": [
           "Gēn lǎoshī wènhǎo.",
           "Gēn liǎng gè tóngxué wènhǎo, wèn yi wèn tāmen de míngzi.",
           "Shuō “zàijiàn”.",
-          "Jiāo dàjiā yòng lìng yì zhǒng yǔyán shuō “nǐ hǎo”."
+          "Hái kěyǐ jiāo dàjiā yòng lìng yì zhǒng yǔyán shuō “nǐ hǎo”."
          ],
          "steps_en": [
           "Greet your teacher.",
           "Greet two classmates and ask their names.",
           "Say goodbye.",
-          "Teach the class hello in another language you know."
+          "Bonus (optional): teach the class hello in another language you know."
          ]
         }
        ],
@@ -5371,9 +5382,9 @@
          "n": 1,
          "kind": "listen_point",
          "label_zh": "听一听，指一指",
-         "prompt_zh": "听一听，指一指：老师说谁，你指谁。先看课文旁边明明的照片，再看这张图。照片里没有这个人，就说“没有”。",
-         "prompt_pinyin": "Tīng yi tīng, zhǐ yi zhǐ: lǎoshī shuō shéi, nǐ zhǐ shéi. Xiān kàn kèwén pángbiān Míngming de zhàopiàn, zài kàn zhè zhāng tú. Zhàopiàn lǐ méiyǒu zhège rén, jiù shuō “méiyǒu”.",
-         "prompt_en": "Your teacher names a family member: point to that person. Look at Mingming's photos beside the text first, then at this picture. If the person is not in the photos, say 没有.",
+         "prompt_zh": "听一听，指一指：老师说谁，你指谁。",
+         "prompt_pinyin": "Tīng yi tīng, zhǐ yi zhǐ: lǎoshī shuō shéi, nǐ zhǐ shéi.",
+         "prompt_en": "Your teacher names a family member: point to that person.",
          "script_zh": [
           "爸爸",
           "妈妈",
@@ -5411,32 +5422,17 @@
           "弟弟",
           "爷爷",
           "奶奶",
-          "姐姐（明明的照片里没有；这张图里有）",
-          "妹妹（明明的照片里没有；这张图里有）"
+          "姐姐",
+          "妹妹"
          ],
          "answer_note": {
-          "zh": "先看课文旁边明明的照片，再看这张图。明明没有姐姐、妹妹：学生看照片的时候说“没有”，再在这张图里指出姐姐和妹妹。",
-          "en": "Use Mingming's photos beside the text first (爷爷 and 奶奶 are in a photo of their own), then the family picture printed with this item. Mingming has no older or younger sister: when you name one, children say 没有 for the photos, then point to her in the family picture here."
+          "zh": "指完了，再叫一次，顺序不一样。",
+          "en": "Then call the family words again in a different order."
          },
          "stream": "core",
          "purpose": "RL",
          "skill": "听说",
-         "response_ui": "oral",
-         "steps_zh": [
-          "老师说谁，你指谁。",
-          "先看课文旁边明明的照片，再看这张图。",
-          "照片里没有这个人，就说“没有”。"
-         ],
-         "steps_pinyin": [
-          "Lǎoshī shuō shéi, nǐ zhǐ shéi.",
-          "Xiān kàn kèwén pángbiān Míngming de zhàopiàn, zài kàn zhè zhāng tú.",
-          "Zhàopiàn lǐ méiyǒu zhège rén, jiù shuō “méiyǒu”."
-         ],
-         "steps_en": [
-          "Your teacher names a family member: point to that person.",
-          "Look at Mingming's photos beside the text first, then at this picture.",
-          "If the person is not in the photos, say 没有."
-         ]
+         "response_ui": "oral"
         },
         {
          "kind": "match",
@@ -6228,6 +6224,17 @@
          "skill": "读写",
          "response_ui": "trace",
          "must_write": [
+          "的",
+          "爸",
+          "妈",
+          "家",
+          "有",
+          "几",
+          "口",
+          "个",
+          "也"
+         ],
+         "stroke_ref": [
           "的",
           "爸",
           "妈",
@@ -8975,12 +8982,12 @@
           "Lǎoshī shuō de shì “sì”, háishi “shí”?"
          ],
          "options": [
-          "十",
-          "四"
+          "四",
+          "十"
          ],
          "options_pinyin": [
-          "shí",
-          "sì"
+          "sì",
+          "shí"
          ],
          "answer": [
           "四",
@@ -9224,9 +9231,9 @@
          "n": 8,
          "kind": "ask_answer",
          "label_zh": "问一问，数一数",
-         "prompt_zh": "问一问：问四个同学，画一张颜色表，再数一数。",
-         "prompt_pinyin": "Wèn yi wèn: wèn sì gè tóngxué, huà yì zhāng yánsè biǎo, zài shǔ yi shǔ.",
-         "prompt_en": "Colour survey. Draw a table with a column for each colour. Ask four classmates this question and make a tally mark under their colour. Then count each colour in Chinese.",
+         "prompt_zh": "问一问：问四个同学，在颜色表里记一记，再数一数。",
+         "prompt_pinyin": "Wèn yi wèn: wèn sì gè tóngxué, zài yánsè biǎo lǐ jì yi jì, zài shǔ yi shǔ.",
+         "prompt_en": "Colour survey. Ask four classmates this question and make a tally mark in the table under their colour. Then count each colour in Chinese.",
          "questions_zh": [
           "你喜欢什么颜色？",
           "几个人喜欢红色？"
@@ -9296,12 +9303,12 @@
           "Wǒmen bān yǒu shí ＿＿ gè tóngxué."
          ],
          "options": [
-          "二",
-          "两"
+          "两",
+          "二"
          ],
          "options_pinyin": [
-          "èr",
-          "liǎng"
+          "liǎng",
+          "èr"
          ],
          "answer": [
           "两",
@@ -9538,8 +9545,8 @@
          "n": 16,
          "kind": "translate",
          "label_zh": "用英文说",
-         "prompt_zh": "读一读：老师读文化角里的三句话，你用英文说一说。",
-         "prompt_pinyin": "Dú yi dú: lǎoshī dú wénhuàjiǎo lǐ de sān jù huà, nǐ yòng Yīngwén shuō yi shuō.",
+         "prompt_zh": "听一听：老师读文化角里的三句话，你用英文说一说。",
+         "prompt_pinyin": "Tīng yi tīng: lǎoshī dú wénhuà jiǎo lǐ de sān jù huà, nǐ yòng Yīngwén shuō yi shuō.",
          "prompt_en": "Your teacher reads three lines from the culture box. Say what they mean in English.",
          "stem_zh": [
           "中国人很喜欢八。",
@@ -9557,8 +9564,8 @@
           "Chinese people do not much like four (四 sounds like 死, death)."
          ],
          "stream": "core",
-         "purpose": "MZ",
-         "skill": "读写",
+         "purpose": "UL",
+         "skill": "听说",
          "response_ui": "oral",
          "answer_note": {
           "zh": "参考文化角三句话，学生用英文复述要点即可。",
@@ -9671,7 +9678,20 @@
           "八",
           "九",
           "十"
-         ]
+         ],
+         "stroke_ref": [
+          "一",
+          "二",
+          "三",
+          "十",
+          "四",
+          "五",
+          "六",
+          "七",
+          "八",
+          "九"
+         ],
+         "stroke_count_box": true
         },
         {
          "n": 20,
@@ -13633,9 +13653,9 @@
          "n": 22,
          "kind": "write_sentence",
          "label_zh": "比一比，写一写",
-         "prompt_zh": "写一写：跟同学比一比手、脚、头发。写两句：你们一样不一样？第三句写家里人。整句写在格子里。",
-         "prompt_pinyin": "Xiě yi xiě: gēn tóngxué bǐ yi bǐ shǒu, jiǎo, tóufa. Xiě liǎng jù: nǐmen yíyàng bu yíyàng? Dì sān jù xiě jiā lǐ rén. Zhěng jù xiě zài gézi lǐ.",
-         "prompt_en": "Compare hands, feet and hair with your partner. Write two sentences: are you the same or different? Make the third sentence about someone at home. Write each whole sentence in the boxes.",
+         "prompt_zh": "写一写：比一比手、脚和头发，照例子写三句话，整句写在格子里。",
+         "prompt_pinyin": "Xiě yi xiě: bǐ yi bǐ shǒu, jiǎo hé tóufa, zhào lìzi xiě sān jù huà, zhěng jù xiě zài gézi lǐ.",
+         "prompt_en": "Compare hands, feet and hair: write three sentences like the examples, each whole sentence in the boxes.",
          "stem_zh": [
           "我的＿＿＿，你的＿＿＿。",
           "我们的＿＿一样＿＿。",
@@ -13680,21 +13700,6 @@
           "Wǒ de shǒu dà, nǐ de shǒu xiǎo.",
           "Wǒmen de tóufa yíyàng cháng.",
           "Bàba de shǒu hěn dà, wǒ de shǒu hěn xiǎo."
-         ],
-         "steps_zh": [
-          "跟同学比一比手、脚、头发。",
-          "写两句：你们一样不一样？",
-          "第三句写家里人。整句写在格子里。"
-         ],
-         "steps_pinyin": [
-          "Gēn tóngxué bǐ yi bǐ shǒu, jiǎo, tóufa.",
-          "Xiě liǎng jù: nǐmen yíyàng bu yíyàng?",
-          "Dì sān jù xiě jiā lǐ rén. Zhěng jù xiě zài gézi lǐ."
-         ],
-         "steps_en": [
-          "Compare hands, feet and hair with your partner.",
-          "Write two sentences: are you the same or different?",
-          "Make the third sentence about someone at home. Write each whole sentence in the boxes."
          ]
         },
         {
@@ -13730,8 +13735,8 @@
          "n": 24,
          "kind": "speak",
          "label_zh": "我说你画",
-         "prompt_zh": "说一说：背对背，看着第二十三题的画，说你画的人。同学听了，画在本子上。",
-         "prompt_pinyin": "Shuō yi shuō: Bèi duì bèi, kànzhe dì-èrshísān tí de huà, shuō nǐ huà de rén. Tóngxué tīng le, huà zài běnzi shàng.",
+         "prompt_zh": "说一说：背对背，看着第二十三题的画，说你画的人。同学听了，画在本子上，可以问一次“什么颜色？”。",
+         "prompt_pinyin": "Shuō yi shuō: bèi duì bèi, kànzhe dì-èrshísān tí de huà, shuō nǐ huà de rén. Tóngxué tīng le, huà zài běnzi shàng, kěyǐ wèn yí cì “shénme yánsè?”.",
          "prompt_en": "Describe and draw. Sit back to back. Look at your drawing in item 23 and describe the person in four or five sentences. Your partner draws them in an exercise book and may ask 什么颜色？ once. Compare the two drawings, then swap.",
          "stem_zh": [
           "他（她）的眼睛很＿＿。",
@@ -16954,12 +16959,12 @@
           "yì ＿＿ yáng"
          ],
          "options": [
-          "条",
-          "只"
+          "只",
+          "条"
          ],
          "options_pinyin": [
-          "tiáo",
-          "zhī"
+          "zhī",
+          "tiáo"
          ],
          "answer": [
           "只",
@@ -17625,8 +17630,8 @@
          "n": 26,
          "kind": "speak",
          "label_zh": "猜一猜",
-         "prompt_zh": "猜一猜：想一个动物，说三句话，请同学猜。可以读第二十五题的谜语卡。猜好了，有画就给同学看。",
-         "prompt_pinyin": "Cāi yi cāi: xiǎng yí gè dòngwù, shuō sān jù huà, qǐng tóngxué cāi. Kěyǐ dú dì-èrshíwǔ tí de míyǔ kǎ. Cāi hǎo le, yǒu huà jiù gěi tóngxué kàn.",
+         "prompt_zh": "猜一猜：想一个动物，说三句话，请同学猜。可以读第二十五题的谜语卡。猜好了，有画就给同学看，再回答：一只还是一条？",
+         "prompt_pinyin": "Cāi yi cāi: xiǎng yí gè dòngwù, shuō sān jù huà, qǐng tóngxué cāi. Kěyǐ dú dì-èrshíwǔ tí de míyǔ kǎ. Cāi hǎo le, yǒu huà jiù gěi tóngxué kàn, zài huídá: yì zhī háishi yì tiáo?",
          "prompt_en": "Think of an animal and say three clues. Your group guesses with 它是＿＿！ You may read your riddle card from item 25. If you made a drawing, show it. Then answer: 一只还是一条？ (A horse and a cow have their own words: 一匹马, 一头牛.)",
          "stem_zh": [
           "它是＿＿色的。它有＿＿。它会＿＿。",
@@ -17655,12 +17660,12 @@
          "steps_zh": [
           "想一个动物，说三句话，请同学猜。",
           "可以读第二十五题的谜语卡。",
-          "猜好了，有画就给同学看。"
+          "猜好了，有画就给同学看，再回答：一只还是一条？"
          ],
          "steps_pinyin": [
           "Xiǎng yí gè dòngwù, shuō sān jù huà, qǐng tóngxué cāi.",
           "Kěyǐ dú dì-èrshíwǔ tí de míyǔ kǎ.",
-          "Cāi hǎo le, yǒu huà jiù gěi tóngxué kàn."
+          "Cāi hǎo le, yǒu huà jiù gěi tóngxué kàn, zài huídá: yì zhī háishi yì tiáo?"
          ],
          "steps_en": [
           "Think of an animal and say three clues. Your group guesses with 它是＿＿！",
@@ -21184,6 +21189,17 @@
           "子",
           "可",
           "以"
+         ],
+         "stroke_ref": [
+          "吃",
+          "喝",
+          "水",
+          "果",
+          "面",
+          "包",
+          "子",
+          "可",
+          "以"
          ]
         },
         {
@@ -24624,6 +24640,17 @@
          "skill": "读写",
          "response_ui": "trace",
          "must_write": [
+          "书",
+          "上",
+          "下",
+          "中",
+          "看",
+          "写",
+          "老",
+          "师",
+          "在"
+         ],
+         "stroke_ref": [
           "书",
           "上",
           "下",
@@ -28353,6 +28380,17 @@
          "skill": "读写",
          "response_ui": "trace",
          "must_write": [
+          "春",
+          "年",
+          "节",
+          "过",
+          "来",
+          "去",
+          "爷",
+          "奶",
+          "了"
+         ],
+         "stroke_ref": [
           "春",
           "年",
           "节",

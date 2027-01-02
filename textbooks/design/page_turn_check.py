@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Does any exercise, 拓展阅读 or 拓展写作 run over a page turn (from an odd page to the even page behind it),
-or does a 拓展 exercise or a sentence-writing exercise break over two pages at all?
+or does a 拓展 exercise or a sentence-writing exercise break over two pages at all? And on any page break:
+does a sub-item part from its ticks, options or boxes, or is one sub-item left alone on the next page?
+(John, 2 Jan 2027: Book 1 U3 items 15 and 19.)
 
     python3 design/page_turn_check.py --book 1
 
@@ -56,6 +58,68 @@ def _cn(s):
     return (digits.index(a) if a else 1) * 10 + (digits.index(c) if c else 0) if t else digits.index(s)
 
 
+def sub_items(doc):
+    """{(item id, sub-item number): {page: (has a line to read, has a row of squares)}} for every exercise sub-item."""
+    out, order = {}, {}
+
+    def walk(box, page, item, sub):
+        el = getattr(box, 'element', None)
+        if el is not None:
+            eid = el.get('id') or ''
+            if re.fullmatch(r'x\d+-\d+', eid):
+                item = eid
+            if el.tag == 'li' and 'si' in (el.get('class') or '').split() and item:
+                seen = order.setdefault(item, [])
+                if el not in seen:
+                    seen.append(el)
+                sub = (item, seen.index(el) + 1)
+        if sub and type(box).__name__ in ('LineBox', 'BlockReplacedBox', 'InlineReplacedBox'):
+            line, rows = out.setdefault(sub, {}).get(page, (False, False))
+            out[sub][page] = (True, rows)
+        if sub and el is not None and 'tz' in (el.get('class') or '').split():
+            line, rows = out.setdefault(sub, {}).get(page, (False, False))
+            out[sub][page] = (line, True)
+        for c in getattr(box, 'children', ()) or ():
+            walk(c, page, item, sub)
+
+    for p, page in enumerate(doc.pages, 1):
+        walk(page._page_box, p, None, None)
+    return out
+
+
+def parted_subs(subs):
+    """(page, message). A writing frame may run on by whole rows once its sentence and first row stand together."""
+    out, items = [], {}
+    for (item, k), pages in subs.items():
+        for p in pages:
+            items.setdefault(item, {}).setdefault(p, set()).add(k)
+        if len(pages) > 1:
+            first = pages[min(pages)]
+            writing = any(rows for _, rows in pages.values())
+            if not writing or not first[1]:
+                out.append((min(pages), f'{item} sub-item ({k}) is split from its ticks, options or squares'))
+    for item, pages in items.items():
+        total = len(set().union(*pages.values()))
+        if total >= 3 and len(pages) > 1:
+            for p in sorted(pages):
+                if len(pages[p]) == 1 and (p == min(pages) or pages[p] - pages.get(p - 1, set())):
+                    out.append((p, f'{item} leaves sub-item ({min(pages[p])}) alone on its page'))
+    return out
+
+
+def boxes_over(facts, subs):
+    """(page, message) for an exercise that runs on to the next page with no numbered sub-item there: a lone box or line
+    under no instruction (Book 1 U8 item 6)."""
+    pages = {}
+    for p, f in enumerate(facts, 1):
+        for i in f['ids']:
+            if re.fullmatch(r'x\d+-\d+', i):
+                pages.setdefault(i, []).append(p)
+    with_sub = {(item, p) for (item, _), on in subs.items() for p in on}
+    return [(p, f'{item} runs on here with no numbered sub-item') for item, on in pages.items()
+            for p in sorted(on)[1:] if (item, p) not in with_sub]
+
+
 def spills(doc):
     """(page, class, mm, text) for text in a table cell that runs past the cell's edge, into its neighbour."""
     from weasyprint.formatting_structure import boxes as B
@@ -97,11 +161,19 @@ def main(argv):
     parted = apart(R.page_facts(doc))
     for x, s in parted:
         print(f'  FAIL {x} has to be seen beside {s}')
+    subs = sub_items(doc)
+    orphans = parted_subs(subs) + boxes_over(R.page_facts(doc), subs)
+    for p, message in orphans:
+        print(f'  FAIL p{p}: {message}')
+    with open(R.G['OUT_HTML'], encoding='utf-8') as f:
+        twice = len(re.findall(r'class="rb"><span class="hz hzi"', f.read()))        # 例子 lìzi lìzi
+    if twice:
+        print(f'  FAIL {twice} small tag(s) print their reading twice')
     over = spills(doc)
     for p, cls, mm, text in over:
         print(f'  FAIL p{p}: {text!r} runs {mm} mm out of its cell ({cls})')
-    print(f'page_turn_check: {len(bad) + len(split) + len(parted) + len(over)} failure(s)')
-    return 1 if bad or split or parted or over else 0
+    print(f'page_turn_check: {len(bad) + len(split) + len(parted) + len(over) + len(orphans) + bool(twice)} failure(s)')
+    return 1 if bad or split or parted or over or orphans or twice else 0
 
 
 if __name__ == '__main__':
