@@ -6,7 +6,7 @@ Reads bookN/images/<id>.png (never changed) and writes bookN/images_print/<id>.p
 with a transparent background. The cover and the unit openers are left as they
 are: openers keep their paper and get a brushed lower edge in render_design.py.
 """
-import json, os, sys
+import hashlib, json, os, sys
 import numpy as np
 from PIL import Image, ImageDraw
 
@@ -86,12 +86,17 @@ def main():
     out = os.path.join(root, 'images_print')
     os.makedirs(out, exist_ok=True)
     n = 0
+    made = {}  # picture id -> sha256 of the source its print copy was made from
     for e in man['images']:
         src = os.path.join(root, 'images', e['id'] + '.png')
         if e['placement'] in SKIP or not os.path.exists(src):
             continue
         soften(src).save(os.path.join(out, e['id'] + '.png'), optimize=True)
+        made[e['id']] = hashlib.sha256(open(src, 'rb').read()).hexdigest()
         n += 1
+    with open(os.path.join(out, 'sources.json'), 'w') as f:
+        json.dump(made, f, indent=1, sort_keys=True)
+        f.write('\n')
     brush_edge().save(os.path.join(out, 'brush_edge.png'), optimize=True)
     print(f'{n} print copies and the opener brush edge written to {out}')
 

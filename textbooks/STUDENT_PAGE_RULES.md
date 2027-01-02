@@ -15,6 +15,11 @@ One page of John's standing rules for student books. The full wording is in `CFC
 - Rainbow strokes stay in the lesson; 会认字 carry no stroke numbers; 必写字 keep the full card (O62).
 - Patterns and 词语 come after the text, with a faithful, darker pale-grey English note (O89; mock-up not yet approved).
 - Listening scripts live in the JSON and are never printed (O88).
+- A heading or sub-heading never ends a page. An activity's check line moves only together with its last step.
+- An exercise or box under half a page is never split.
+- Cards to be numbered under a picture strip stand one under each panel (manifest `panels`), in the order of the pictures shown.
+- The page prints `images_print/`. After changing a picture run `design/soften_images.py --book N`; `design/print_copy_check.py` fails if a copy is old.
+- A picture shows who the text says does the action.
 
 ## Content
 - Don't lower the coverage ceiling; light rolling review every 2 to 3 units (O57).
@@ -31,5 +36,7 @@ One page of John's standing rules for student books. The full wording is in `CFC
 - Numbered steps (`steps_zh`) only for turns or roles, or a short checklist of separate actions (John, 2 Jan 2027). A setup sentence is not a step: write one line above the models, and send no child back to another page. Mark an extra step as optional in its own words (还可以……). Split into two numbers only when one task crosses two skill modes or two classroom formations.
 - A sub-item keeps its question with its ticks, options and first row of squares, and no single sub-item is left alone on the next page.
 - 看笔顺 always prints the strokes of every character traced (`stroke_ref`); "count its strokes" has a box for the number.
-- Options stand in the order the instruction says them (四，还是十？). A question quoted in the English is asked in the Chinese too.
+- Options stand in the order the instruction says them (四，还是十？ 张、个，还是口？), and the English lists them in that order. Meanings said to follow the pictures do (`order`). A question quoted in the English is asked in the Chinese too.
+- Read polyphones by their sense in the line: 只 the measure word is zhī.
+- Tracing is worded "Follow the stroke order". One of a pair takes 只 (两只耳朵), not 个.
 - After any renumbering, 第N题, "item N", `follows`, picture anchors and the VCAA exercise map move with the items. Then check every line of `exercise_ref_stamps.json` by eye and rewrite it with `exercise_page_check.py --stamp`.

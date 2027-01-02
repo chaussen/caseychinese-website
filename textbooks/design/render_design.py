@@ -1641,6 +1641,8 @@ def measure():
                         add(f'x{n}-{i["n"]}', W('col'), ex_item(i, n, W('col')))
                     elif i.get('kind') == 'draw_label':        # the planner may shrink its drawing box
                         add(f'x{n}-{i["n"]}', W('full'), ex_item(i, n, W('full'), wide=True))
+                    elif not kept_whole(i):                                        # may it break at all?
+                        add(f'sx{n}-{i["n"]}', W('full'), ex_item(i, n, W('full'), wide=True))
             elif t in ('culture', 'activity', 'review', 'recite'):
                 add(f'{t}{n}', W('full'), BLOCKS[t](b, u))
         cc = B.get('characters_core') or {}
@@ -2254,7 +2256,9 @@ def b_text(b, u):
     dual = bool(b.get('turns') and b.get('paragraphs_zh'))
     if dual:
         # the picture belongs to the passage: header, dialogue, then the passage under its own heading
-        out = [keep(header('text', kept=False), 45), dialogue_part(b, u), subhead('短文', 'duǎnwén', 'Passage', f'ps{n}'), pic]
+        bar = subhead('短文', 'duǎnwén', 'Passage', f'ps{n}')
+        out = [keep(header('text', kept=False), 45), dialogue_part(b, u),
+               '<div class="keepgrp">' + bar + pic + KWN + '</div>' if wide else keep(bar, ph) + pic]
         k_pic = 0
     out.append(zh(b.get('title_zh'), P(b.get('title_pinyin')), S('text_title'), cls='t-title'))
     st = b.get('setting') or {}
@@ -2616,7 +2620,8 @@ def ex_body(i, n, width):
     # run 6 (B1 p80): the fill planner may set an item's one wide picture at two-thirds of the measure
     # beside its short sub-items (wside), same aspect, when that brings the item up onto a short page
     wpics = [p for p in ex_pics(i, n) if G['IMAGES'][p]['placement'] == 'wide']
-    if width > 100 and not side and len(wpics) == 1 and len(ex_pics(i, n)) == 1 and plan(f'wside-x{n}-{i["n"]}') == 1:
+    if (width > 100 and not side and len(wpics) == 1 and len(ex_pics(i, n)) == 1 and plan(f'wside-x{n}-{i["n"]}') == 1
+            and not G['IMAGES'][wpics[0]].get('panels')):          # a panel strip stays over its cards
         p = wpics[0]
         w0, h0 = G['IMAGES'][p]['print_size_mm']
         wv = round(W('two3') - hang(), 1)
@@ -3027,6 +3032,12 @@ def ex_body_core(i, n, width, skip=False):
                 cpy = spy[k] if k < len(spy) and isinstance(spy[k], list) else []
                 face = lambda j, t: (zh(t, cpy[j], st + 3, tag='span', cls='hz') if j < len(cpy)
                                      else hz(t, "", st + 3, force=any(any(need(x)) for x in toks)))
+                sw = strip_width(i, n, len(toks))
+                if sw:
+                    rows.append(f'<li class="si"><table class="stripcols" style="width:{sw}mm"><tr>'
+                                + ''.join(f'<td><span class="rtile">{face(j, t)}</span></td>' for j, t in enumerate(toks))
+                                + '</tr><tr>' + '<td><span class="nbox"></span></td>' * len(toks) + '</tr></table></li>')
+                    continue
                 rows.append(f'<li class="si"><div class="tiles ntiles">{num}' + ''.join(
                     ('<br>' if j == half else '') + f'<span class="ntile"><span class="rtile">{face(j, t)}</span>'
                     '<span class="nbox"></span></span>' for j, t in enumerate(toks)) + '</div></li>')
@@ -3047,7 +3058,8 @@ def ex_body_core(i, n, width, skip=False):
             rows.append(f'<li class="si"><div class="rtiles sub">{subn(k + 1)}'
                         + ''.join(f'<span class="rtile">{hz(t, "", st, force=ft)}</span>' for t in toks) + '</div>'
                         + sp + '</li>')
-        solo = len(stems) == 1 and '<table class="slines">' in rows[0] or '<div class="tiles ntiles">' in rows[0]
+        solo = len(stems) == 1 and any(x in rows[0] for x in ('<table class="slines">', '<div class="tiles ntiles">',
+                                                              '<table class="stripcols"'))
         out.append(f'<ol class="stems{" nosub" if solo else ""}">' + ''.join(rows) + '</ol>')
     elif kind == 'write_sentence':
         ans = as_list(i.get('answer'))
@@ -3331,7 +3343,8 @@ def stem_list(rows, stems, width, blank=4.2):
 SPACES = {1: [
     (1, 'ask_answer', '画一个笑脸', 'faces', 4),
     (2, 'ask_answer', '把同学的家人画出来', 'box', 52),
-    (3, 'ask_answer', '在颜色表里记一记', 'tally', (6, 1, ('红色', '黄色', '蓝色', '绿色', '黑色', '白色'))),
+    (3, 'ask_answer', '在颜色表里记一记', 'tally', (6, 1, (('红色', 'hóngsè'), ('黄色', 'huángsè'), ('蓝色', 'lánsè'), ('绿色', 'lǜsè'),
+                                                ('黑色', 'hēisè'), ('白色', 'báisè')))),
     (4, 'ask_answer', '左手还是右手', 'tally', (2, 1, ('左手', '右手'))),
     (4, 'read_answer', '把爷爷画出来', 'box', 62),
     (6, 'listen_answer', '早饭的写 1', 'nbox', None),
@@ -3366,7 +3379,8 @@ def space_html(i, n):
     if what == 'tally':
         c, r, heads = (tuple(arg) + (None,))[:3]          # heads: the column heads, where the page gives them
         row = lambda k: f'<tr class="{k}">' + '<td></td>' * c + '</tr>'
-        top = ('<tr class="ty-h">' + ''.join(f'<td class="ty-t">{hz(x, "", S("stem"))}</td>' for x in heads) + '</tr>') if heads else row('ty-h')
+        head = lambda x: zh(x[0], x[1], S('stem'), tag='span') if isinstance(x, tuple) else hz(x, '', S('stem'))   # (word, reading)
+        top = ('<tr class="ty-h">' + ''.join(f'<td class="ty-t">{head(x)}</td>' for x in heads) + '</tr>') if heads else row('ty-h')
         return '<table class="tally">' + top + row('ty-b') * r + row('ty-h') + '</table>'
     if what == 'bag':
         return f'<div class="bagbox">{BAG}</div>'
@@ -3471,6 +3485,18 @@ def reorder_tiles_only(i):
             and sum(hanlen(t) for t in st[0]) <= 24)
 
 
+def strip_width(i, n, cards):
+    """The printed width of the item's wide picture when it is a strip of exactly `cards` equal panels (manifest
+    "panels"), else None: the cards to number are then set one under each panel."""
+    if i.get('kind') != 'reorder' or len(as_list(i.get('stem_zh'))) != 1:
+        return None
+    for p in ex_pics(i, n):
+        e = G['IMAGES'][p]
+        if e['placement'] == 'wide' and e.get('panels') == cards:
+            return round(min(e['print_size_mm'][0], W('full') - hang()), 1)
+    return None
+
+
 def n_parts(i):
     """The parts an item may break between: its sub-items, and (run 4) its English questions and the labelled
     text panels of a read_answer, each of which is a part of its own."""
@@ -3492,6 +3518,9 @@ def kept_whole(i):
     return i.get('stream') == 'L' or i.get('response_ui') == 'grid' or i.get('kind') == 'draw_label'
 
 
+SHORT_EX = TEXT_H / 2    # mm: an exercise shorter than half a page is never split over two pages
+
+
 def ex_item(i, n, width, wide=False, top=''):
     """One item head for the whole series (L6/L7): the filled number circle and the instruction share
     the first line; the skill tag (and the 拓展 mark on optional items, once) follow the number; the
@@ -3509,6 +3538,9 @@ def ex_item(i, n, width, wide=False, top=''):
     split = wide and ((kind in SPLIT_KINDS and nsub >= 3) or kind == 'write_paragraph' or plan(f'split-x{n}-{i.get("n")}'))
     split = split and plan(f'nosplit-x{n}-{i.get("n")}') != 1      # run 4: the fill planner keeps it whole
     split = split and not kept_whole(i)
+    # measured alone (a two-column item at column width, where it is taller): under half a page it stays in one piece
+    h = mh(f'sx{n}-{i.get("n")}') or mh(f'x{n}-{i.get("n")}')
+    split = split and (h or SHORT_EX) >= SHORT_EX
     tcls = ''
     if i.get('steps_zh'):
         head = steps_head(i, lead)
@@ -3635,11 +3667,20 @@ def b_activity(b, u):
         w_ = max([(size_(p) or G['IMAGES'][p]['print_size_mm'])[0] for p in imgs(n, 'activity')] + [0])
         body = (f'<ol class="{ol_cls}">{"".join(steps[:-2])}</ol>{pics}<ol class="{ol_cls}">{"".join(steps[-2:])}</ol>'
                 + (say.replace('say-model"', f'say-model" style="margin-right:{w_ + 4}mm"') if w_ else say))
+    end = '<div class="clear"></div>' + minimum
+    if minimum and len(steps) > 1 and S('ruby'):
+        # the check line moves only together with the last step (never a lone box after a page turn)
+        last = f'<ol class="{ol_cls}">{steps[-1]}</ol>'
+        tail = '<div class="keepgrp">' + last + (say.replace('say-model"', f'say-model" style="margin-right:{w_ + 4}mm"') if late and w_ else say) + end + '</div>'
+        if late:
+            body = f'<ol class="{ol_cls}">{"".join(steps[:-2])}</ol>{pics}<ol class="{ol_cls}">{steps[-2]}</ol>'
+        else:
+            body = f'{pics}<ol class="{ol_cls}">{"".join(steps[:-1])}</ol>'
+        body, end = body + tail, ''
     box = (f'<div class="activity box-tint {bxc(key)}" id="m-{key}">'
            + f'<div class="act-band">{hz(b.get("title_zh"), "act-zh", S("body") + 1)}'
            f'<span class="act-en" lang="en-AU">{esc(b.get("title_en"))}</span></div>'
-           + body + '<div class="clear"></div>'
-           + minimum + '</div>')
+           + body + end + '</div>')
     return boxed(key, header('activity', kept=False), box, ph)
 
 
@@ -5161,6 +5202,10 @@ td.sl-l { width: 9mm; font: 800 12pt %(ENH)s; color: %(ad)s; vertical-align: top
 .ntile { display: inline-block; text-align: center; margin: 0 7mm 2mm 0; }
 .ntile .rtile { display: block; margin: 0 auto 1mm; min-width: 11mm; }
 .ntile .nbox { display: block; margin: 0 auto; }
+.stripcols { table-layout: fixed; border-collapse: collapse; margin: 0 0 2mm; }
+.stripcols td { text-align: center; vertical-align: top; padding: 0; }
+.stripcols .rtile { display: inline-block; margin: 0 0 1mm; }
+.stripcols .nbox { display: block; margin: 0 auto; }
 table.menu2 { width: 100%%; table-layout: fixed; border-collapse: collapse; }
 table.menu2 td { vertical-align: top; padding: 0 2mm 0 0; } table.menu2 td + td { padding: 0 0 0 2mm; }
 .wb { display: inline-block; margin: 0 4mm; }
@@ -6567,7 +6612,7 @@ def fill_plan(max_rounds=60, only=None):
     return plan
 
 
-HEADING_CLASSES = {'bh', 'act-band', 'sub-h', 'after-h', 'fm-h', 'apx-h'}
+HEADING_CLASSES = {'bh', 'act-band', 'sub-h', 'subh', 'after-h', 'fm-h', 'apx-h'}
 KEEP_MM = 20          # a heading must have at least this much of its own content under it on its page
 
 
@@ -6604,6 +6649,7 @@ def layout_report(doc):
     first, page_els = {}, []
     stranded, overflow, side, tall, clash = [], [], [], [], []
     blanks, blanks_bad = [0], []
+    step_pg, min_pg = {}, {}           # activity id -> pages holding its steps / its check line
 
     def leaves(b, out):
         # the boxes of a line in reading order; an answer box wrapper is one leaf
@@ -6637,6 +6683,12 @@ def layout_report(doc):
             if name == 'MarginBox' or 'cover' in cls:
                 return
             in_head = any(a[1] & HEADING_CLASSES for a in anc)
+            act = next((a[0].get('id') for a in anc if a[0] is not None and 'activity' in a[1]), None)
+            if act and el is not None:
+                if 'minimum' in cls:
+                    min_pg.setdefault(act, set()).add(pg)
+                elif el.tag == 'li' and any('steps' in a[1] for a in anc):
+                    step_pg.setdefault(act, set()).add(pg)
             if cls & HEADING_CLASSES and name in ('BlockBox', 'TableBox') and not in_head:
                 blk = next((a[0] for a in reversed(anc) if a[1] & {'block', 'pair2', 'unit', 'fm', 'back', 'extp',
                                                                    'ext-reading', 'wtask', 'activity'}), None)
@@ -6720,7 +6772,20 @@ def layout_report(doc):
     return dict(u1=starts[0] if units else None, counts=counts, starts={n: first.get(f'u{n}') for n in units},
                 back=first.get('back'), stranded=out, overflow=sorted(set(overflow))[:20], side=side[:40],
                 tall=tall, card_max=max((c[1] for c in card_h), default=0), limit=limit,
-                blanks=blanks[0], blanks_bad=blanks_bad, clash=clash)
+                blanks=blanks[0], blanks_bad=blanks_bad, clash=clash,
+                lone_check=sorted(min(v) for k, v in min_pg.items() if not v & step_pg.get(k, set())),
+                short_split=short_split(page_facts(doc)))
+
+
+def short_split(facts):
+    """Exercises under half a page that still stand on two pages."""
+    on = {}
+    for q, f in enumerate(facts, 1):
+        for i, mm_ in f['span'].items():
+            if re.match(r'^x\d+-\d+$', i):
+                on.setdefault(i, []).append((q, mm_))
+    return [(v[0][0], i) for i, v in sorted(on.items(), key=lambda kv: _nat(kv[0]))
+            if len(v) > 1 and sum(m for _, m in v) < SHORT_EX]
 
 
 def leaf_turns(facts):
@@ -6895,6 +6960,10 @@ def main(argv):
               + ('' if not r['blanks_bad'] else ' (CHECK FAILS): ' + ', '.join(f'p{p} {t!r}' for p, t in r['blanks_bad'][:12])))
         print(f'character cards: tallest {r["card_max"]} mm (limit {r["limit"]} mm); over the limit: '
               + (', '.join(f'p{p} {t} {h} mm' for p, h, t in r['tall']) or 'none'))
+        print('activity check line alone after a page turn: '
+              + (', '.join(f'p{p}' for p in r['lone_check']) or 'none'))
+        print('exercises under half a page split over two pages: '
+              + (', '.join(f'p{p} {i}' for p, i in r['short_split']) or 'none'))
         fill_report(doc, r)
         turned, runs = leaf_turns(page_facts(doc))
         print(f'exercises, readings and writing tasks over a page turn (odd page to even page): {len(turned)}'

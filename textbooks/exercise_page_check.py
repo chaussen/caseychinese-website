@@ -16,7 +16,12 @@ REFERENCES             第N题 and "item N" point at an item of the unit; a pict
                        a reference stays on the item it was written about (exercise_ref_stamps.json; --stamp rewrites it
                        after a person has checked every reference listed there).
 STROKE_ORDER           看笔顺 prints the strokes (stroke_ref) of every character traced; "count its strokes" has a box.
-OPTION_ORDER           options stand in the order the instruction says them (四，还是十？).
+OPTION_ORDER           two or more options stand in the order the instruction says them (四，还是十？ 张、个，还是口？). The English
+                       lists them in that order too.
+STROKE_WORDING         tracing is worded "Follow the stroke order".
+PAIRED_MEASURE         one of a pair takes 只 (条 for legs), not 个.
+PICTURE_ORDER          "in the same order as the pictures" is set by hand (`order`), never by the shuffle.
+MEASURE_READING        只 offered as a measure word is read zhī.
 QUESTION_PARITY        a Chinese question quoted in the English is asked in the Chinese instruction too.
 
 Two page rules need the laid-out page and are in design/page_turn_check.py: a sub-item keeps its ticks, and no sub-item
@@ -72,9 +77,26 @@ def check_page_words(i):
     if i.get('response_ui') == 'trace' and re.search(r'几笔|count (its|the) strokes', asked + ' ' + text(i.get('prompt_en')), re.I) \
             and not i.get('stroke_count_box'):
         out.append('STROKE_ORDER the strokes are counted and there is no box for the number')
-    m = re.search(r'([\u4e00-\u9fff]{1,2})，?还是([\u4e00-\u9fff]{1,2})[？?]', re.sub('[“”]', '', asked))
-    if m and i.get('options') == [m.group(2), m.group(1)]:
-        out.append(f'OPTION_ORDER the instruction says {m.group(1)}、{m.group(2)} and the options are reversed')
+    opts = i.get('options') or []
+    said = re.sub('[“”]', '', asked).split('：')[-1]
+    at = [said.find(x) for x in opts if isinstance(x, str)]
+    if '还是' in said and len(at) == len(opts) >= 2 and min(at) >= 0 and at != sorted(at):
+        want = '、'.join(sorted(opts, key=said.find))
+        out.append(f'OPTION_ORDER the instruction says {want} and the options stand {"、".join(opts)}')
+    en = text(i.get('prompt_en'))
+    zopts = [x for x in opts if isinstance(x, str) and re.fullmatch(r'[\u4e00-\u9fff]+', x)]
+    at_en = [en.find(x) for x in zopts]
+    if len(zopts) == len(opts) >= 2 and min(at_en) >= 0 and at_en != sorted(at_en):
+        out.append(f'OPTION_ORDER the English lists {"、".join(sorted(zopts, key=en.find))} and the options stand {"、".join(opts)}')
+    if re.search('numbered strokes', en, re.I):
+        out.append('STROKE_WORDING write "Follow the stroke order"')
+    m = re.search(r'两个[长大小]?(耳朵|眼睛|手(?!指)|脚|腿|翅膀)', text(i))
+    if m:
+        out.append(f'PAIRED_MEASURE {m.group(0)} takes 只 (条 for legs)')
+    if re.search('same order as the pictures', text(i.get('prompt_en'))) and i.get('pairs') and not i.get('order'):
+        out.append('PICTURE_ORDER the meanings are said to follow the pictures and are left to the shuffle')
+    if '只' in opts and re.search(r'[：:,，] ?[Zz]hǐ\b', text(i.get('prompt_pinyin'))):
+        out.append('MEASURE_READING 只 the measure word is read zhǐ')
     zh = asked + text(i.get('steps_zh'))
     for q in re.findall(r'[\u4e00-\u9fff][\u4e00-\u9fff，、]*？', text(i.get('prompt_en')) + ' ' + text(i.get('steps_en'))):
         if q not in zh:
@@ -167,11 +189,18 @@ def selftest():
                       ('STROKE_ORDER', dict(ok, prompt_zh='看笔顺，先描红。', response_ui='trace', stem_zh=['一二'], stroke_ref=['一'])),
                       ('STROKE_ORDER', dict(ok, prompt_zh='描一描，数一数有几笔。', response_ui='trace', stem_zh=['一'])),
                       ('OPTION_ORDER', dict(ok, prompt_zh='指一指：四，还是十？', options=['十', '四'])),
+                      ('OPTION_ORDER', dict(ok, prompt_zh='圈一圈：张、个，还是口？', options=['个', '口', '张'])),
+                      ('OPTION_ORDER', dict(ok, prompt_en='Circle 您好 or 你好.', options=['你好', '您好'])),
+                      ('STROKE_WORDING', dict(ok, prompt_en='Follow the numbered strokes.')),
+                      ('PAIRED_MEASURE', dict(ok, example_zh='它有两个长耳朵。')),
+                      ('PICTURE_ORDER', dict(ok, prompt_en='The meanings are in the same order as the pictures.', pairs=[{}])),
+                      ('MEASURE_READING', dict(ok, prompt_zh='圈一圈：只，还是条？', options=['只', '条'],
+                                               prompt_pinyin='Quān yi quān: Zhǐ, háishi tiáo?')),
                       ('QUESTION_PARITY', dict(ok, steps_en=['Then answer: 一只还是一条？'], steps_zh=['问好。'], steps_pinyin=['a'],
                                                prompt_zh='说一说：问好。'))]:
         got = check_item(bad, {1, 2})
         assert any(x.startswith(rule) for x in got), (rule, got)
-    print('exercise_page_check selftest: 11 cases ok')
+    print('exercise_page_check selftest: 17 cases ok')
     return 0
 
 

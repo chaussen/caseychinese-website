@@ -19,7 +19,7 @@ CHECKS = [f'validate_governance.py content_b{n}.json' for n in range(1, 5)] + [
     'exercise_page_check.py --selftest', 'exercise_page_check.py',
     # these read rendered HTML: after a content edit they judge the OLD pages until the render is redone
     'page_reading_check.py', 'design/item_fields_check.py', 'design/print_once_check.py',
-    'design/writing_space_check.py', 'design/page_turn_check.py --book 1',
+    'design/writing_space_check.py', 'design/page_turn_check.py --book 1', 'design/print_copy_check.py --book 1',
 ]
 
 

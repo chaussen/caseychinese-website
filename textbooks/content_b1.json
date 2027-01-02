@@ -2280,7 +2280,7 @@
          "label_zh": "谁说的",
          "prompt_zh": "听一听：不看课文，指一指这句话是谁说的。",
          "prompt_pinyin": "Tīng yi tīng: bú kàn kèwén, zhǐ yi zhǐ zhè jù huà shì shéi shuō de.",
-         "prompt_en": "Do not look at the text. Your teacher reads five lines from it. Point to the name of the person who said each one: Ms Wang, Mingming or Xiaohong.",
+         "prompt_en": "Do not look at the text. Your teacher reads five lines from it. Point to the name of the person who said each one: Xiaohong, Ms Wang or Mingming.",
          "script_zh": [
           "我是中文老师。",
           "我不是中国人，我是澳大利亚人。",
@@ -2635,14 +2635,14 @@
           "你好 ＿＿"
          ],
          "options": [
-          "英文",
           "汉字",
-          "拼音"
+          "拼音",
+          "英文"
          ],
          "options_pinyin": [
-          "Yīngwén",
           "Hànzì",
-          "pīnyīn"
+          "pīnyīn",
+          "Yīngwén"
          ],
          "answer": [
           "拼音",
@@ -2667,7 +2667,7 @@
          "label_zh": "你好还是您好",
          "prompt_zh": "圈一圈：说什么？",
          "prompt_pinyin": "Quān yi quān: Shuō shénme?",
-         "prompt_en": "What do you say? Circle 你好, 您好 or 再见 in each line.",
+         "prompt_en": "What do you say? Circle 再见, 你好 or 您好 in each line.",
          "stem_zh": [
           "见到同学小红：“小红，＿＿！”",
           "见到王老师：“王老师，＿＿！”",
@@ -2942,7 +2942,7 @@
          "label_zh": "描红",
          "prompt_zh": "看笔顺，先描红。",
          "prompt_pinyin": "Kàn bǐshùn, xiān miáohóng.",
-         "prompt_en": "Follow the numbered strokes. Trace each character, then write it once on your own.",
+         "prompt_en": "Follow the stroke order. Trace each character, then write it once on your own.",
          "stem_zh": [
           "你好我",
           "是叫人",
@@ -5586,8 +5586,8 @@
          "n": 5,
          "kind": "listen_point",
          "label_zh": "他是谁",
-         "prompt_zh": "听老师读，猜一猜：他是谁？",
-         "prompt_pinyin": "Tīng lǎoshī dú, cāi yi cāi: Tā shì shéi?",
+         "prompt_zh": "听老师读，猜一猜：是谁？",
+         "prompt_pinyin": "Tīng lǎoshī dú, cāi yi cāi: shì shéi?",
          "prompt_en": "Family riddles. Listen to each clue and point to the word: who is it? Then say it in a sentence: 他是我爷爷。",
          "script_zh": [
           "他是我爸爸的爸爸。",
@@ -6192,7 +6192,7 @@
          "label_zh": "田字格",
          "prompt_zh": "看笔顺，在田字格里先描一个，再写两个。",
          "prompt_pinyin": "Kàn bǐshùn, zài tiánzìgé lǐ xiān miáo yí gè, zài xiě liǎng gè.",
-         "prompt_en": "Follow the numbered strokes. In each 田字格 row, trace the character once, then write it twice on your own.",
+         "prompt_en": "Follow the stroke order. In each 田字格 row, trace the character once, then write it twice on your own.",
          "stem_zh": [
           "的",
           "爸",
@@ -6432,8 +6432,8 @@
           "我家有……口人。"
          ],
          "answer_note": {
-          "zh": "答案可以不一样。第二句、第四句写自己的家。",
-          "en": "Sample answers. Lines 2 and 4 are about the child's own family."
+          "zh": "答案可以不一样。两句都写自己的家。",
+          "en": "Sample answers. Both lines are about the child's own family."
          },
          "stream": "core",
          "purpose": "WS",
@@ -9379,14 +9379,14 @@
           "Huángsè de kǎpiàn yǒu liǎng ＿＿."
          ],
          "options": [
+          "张",
           "个",
-          "口",
-          "张"
+          "口"
          ],
          "options_pinyin": [
+          "zhāng",
           "gè",
-          "kǒu",
-          "zhāng"
+          "kǒu"
          ],
          "answer": [
           "张",
@@ -9620,8 +9620,8 @@
           "方方：你想要哪一张？文文：我要那张白色的。方方：白色的有两张，你要第几张？文文：我要第二张，谢谢你！"
          ],
          "answer_note": {
-          "zh": "排好以后，两个人一人读方方，一人读文文。下一题的“卡片店”就可以这样说。",
-          "en": "Clues: 哪一张 asks first; 白色的 answers it; 第几张 asks again; 第二张 answers and says thank you. Partners then read the two parts. The next item, the card shop, can use the same lines."
+          "zh": "排好以后，两个人一人读方方，一人读文文。第九题的“卡片店”也可以这样说。",
+          "en": "Clues: 哪一张 asks first; 白色的 answers it; 第几张 asks again; 第二张 answers and says thank you. Partners then read the two parts. The card shop in item 9 can use the same lines."
          },
          "stream": "core",
          "purpose": "UR",
@@ -9634,7 +9634,7 @@
          "label_zh": "描红",
          "prompt_zh": "看笔顺，先描红，再数一数有几笔。",
          "prompt_pinyin": "Kàn bǐshùn, xiān miáohóng, zài shǔ yi shǔ yǒu jǐ bǐ.",
-         "prompt_en": "Follow the numbered strokes and trace each number. Count its strokes.",
+         "prompt_en": "Follow the stroke order and trace each number. Count its strokes.",
          "stem_zh": [
           "一",
           "二",
@@ -16893,7 +16893,13 @@
          "stream": "core",
          "purpose": "RC",
          "skill": "读写",
-         "response_ui": "line"
+         "response_ui": "line",
+         "order": [
+          1,
+          2,
+          3,
+          0
+         ]
         },
         {
          "n": 12,
@@ -16940,7 +16946,7 @@
          "kind": "choose",
          "label_zh": "只还是条",
          "prompt_zh": "圈一圈：只，还是条？",
-         "prompt_pinyin": "Quān yi quān: Zhǐ, háishi tiáo?",
+         "prompt_pinyin": "Quān yi quān: zhī, háishi tiáo?",
          "prompt_en": "Circle 只 or 条 for each animal.",
          "stem_zh": [
           "一＿＿猫",
@@ -17527,8 +17533,8 @@
           "我爱爸爸，爸爸也爱我。"
          ],
          "answer_note": {
-          "zh": "答案可以不一样。人的名字可以写拼音。写男的用“他”，写女的用“她”；第二句要写男孩子或者男人，第三句写女孩子或者女人。",
-          "en": "Sample answers. A name may be written in Pinyin. Sentence 2 has 他, so it is about a boy or a man; sentence 3 has 她, so a girl or a woman."
+          "zh": "答案可以不一样。人的名字可以写拼音。写男的用“他”，写女的用“她”；第一句要写男孩子或者男人，第二句写女孩子或者女人。",
+          "en": "Sample answers. A name may be written in Pinyin. Sentence 1 has 他, so it is about a boy or a man; sentence 2 has 她, so a girl or a woman."
          },
          "stream": "core",
          "purpose": "WS",
@@ -17620,10 +17626,10 @@
          ],
          "pinyin_ok": true,
          "example_zh": [
-          "它是白色的。它有两个长耳朵。它爱吃草。"
+          "它是白色的。它有两只长耳朵。它会跑。它爱吃草。"
          ],
          "example_pinyin": [
-          "Tā shì báisè de. Tā yǒu liǎng gè cháng ěrduo. Tā ài chī cǎo."
+          "Tā shì báisè de. Tā yǒu liǎng zhī cháng ěrduo. Tā huì pǎo. Tā ài chī cǎo."
          ]
         },
         {
@@ -20664,14 +20670,14 @@
           "Wǒmen yào sān ＿＿ niúròumiàn."
          ],
          "options": [
-          "点",
           "碗",
-          "个"
+          "个",
+          "点"
          ],
          "options_pinyin": [
-          "diǎn",
           "wǎn",
-          "gè"
+          "gè",
+          "diǎn"
          ],
          "answer": [
           "碗",
@@ -27819,7 +27825,7 @@
           "Wǒmen jiā guònián ＿＿."
          ],
          "answer": [
-          "奶奶，新年好！",
+          "老师，新年好！",
           "老师，春节快乐！",
           "我们家过年吃饺子。／我们去唐人街看舞龙。",
           "（可以说英文）At Christmas we eat together too, but we don't get red packets."
